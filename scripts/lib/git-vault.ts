@@ -13,8 +13,9 @@ import {
   RunHistoryEntry,
 } from "./types.js";
 import { buildFingerprint, findMatchingClone, QuestionFingerprint } from "./dedupe.js";
+import { isUnproxiedAzureRunner } from "./http.js";
 
-const MAX_JSONL_SHARD_BYTES = 45 * 1024 * 1024; // 45 MB (< half of GitHub's 100 MB limit)
+const MAX_JSONL_SHARD_BYTES = 45 * 1024 * 1024;
 
 async function ensureDir(dir: string) {
   await fs.mkdir(dir, { recursive: true });
@@ -101,7 +102,7 @@ async function downloadDiagramToRepoWebp(
 ): Promise<AssetRecord | null> {
   try {
     const res = await fetch(imageUrl, {
-      headers: { "User-Agent": "Mozilla/5.0 (compatible; ExamVaultArchiver/3.0)" },
+      headers: { "User-Agent": "Mozilla/5.0 (compatible; ExamVaultArchiver/3.3)" },
       signal: AbortSignal.timeout(15_000),
     });
     if (!res.ok) return null;
@@ -303,13 +304,53 @@ export async function loadCursors(): Promise<CrawlCursorEntry[]> {
   }
 }
 
-export async function upsertCursor(entry: CrawlCursorEntry): Promise<void> {
+export async function saveCursors(list: CrawlCursorEntry[]): Promise<void> {
   await ensureDir(path.dirname(CURSORS_PATH));
+  await fs.writeFile(CURSORS_PATH, JSON.stringify(list, null, 2) + "\n", "utf8");
+}
+
+export async function upsertCursor(entry: CrawlCursorEntry): Promise<void> {
   const list = await loadCursors();
   const idx = list.findIndex((c) => c.cursorKey === entry.cursorKey);
   if (idx >= 0) list[idx] = entry;
   else list.push(entry);
-  await fs.writeFile(CURSORS_PATH, JSON.stringify(list, null, 2) + "\n", "utf8");
+  await saveCursors(list);
+}
+
+/**
+ * Exponential WAF Backoff & ASN Quarantine:
+ * - Strike 1: wait 30m
+ * - Strike 2: wait 2h (120m)
+ * - Strike 3+: if 0 items ever harvested on an unproxied Azure runner, mark `asn_quarantined`
+ *   (24h Azure check, or instant unlock when run locally / via CRAWL_PROXY_URL). Otherwise wait 8h.
+ */
+export async function recordCursorBlock(
+  base: Omit<CrawlCursorEntry, "status" | "updatedAt" | "consecutiveBlocks" | "nextRetryAfter">,
+  prev?: CrawlCursorEntry
+): Promise<void> {
+  const strikes = (prev?.consecutiveBlocks ?? 0) + 1;
+  const onAzure = isUnproxiedAzureRunner();
+
+  let status: CrawlCursorEntry["status"] = "blocked";
+  let waitMinutes = 30;
+
+  if (strikes === 1) waitMinutes = 30;
+  else if (strikes === 2) waitMinutes = 120;
+  else if (strikes >= 3 && base.totalHarvested === 0 && onAzure) {
+    status = "asn_quarantined";
+    waitMinutes = 24 * 60;
+  } else {
+    waitMinutes = 480;
+  }
+
+  const nextRetryAfter = new Date(Date.now() + waitMinutes * 60_000).toISOString();
+  await upsertCursor({
+    ...base,
+    status,
+    consecutiveBlocks: strikes,
+    nextRetryAfter,
+    updatedAt: new Date().toISOString(),
+  });
 }
 
 export async function loadRunHistory(): Promise<RunHistoryEntry[]> {

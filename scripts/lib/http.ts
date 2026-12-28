@@ -22,6 +22,15 @@ export interface RuntimeConfig {
   lastTuningAction: string;
 }
 
+const DEFAULT_ADAPTER_ORDER = [
+  "inbox",
+  "github-datasets",
+  "myschoolgist",
+  "passnownow",
+  "assure",
+  "public-classroom",
+];
+
 export function loadRuntimeConfigSync(): RuntimeConfig {
   try {
     const raw = fs.readFileSync(path.resolve("vault/ledger/runtime-config.json"), "utf8");
@@ -32,17 +41,12 @@ export function loadRuntimeConfigSync(): RuntimeConfig {
       loopBreakSeconds: parsed.loopBreakSeconds ?? 60,
       idleBreakSeconds: parsed.idleBreakSeconds ?? 300,
       userAgentIndex: parsed.userAgentIndex ?? 0,
-      requestDelayMs: parsed.requestDelayMs ?? 600,
+      requestDelayMs: parsed.requestDelayMs ?? 650,
       maxPagesPerAdapter: parsed.maxPagesPerAdapter ?? 60,
       forcePlaywrightAdapters: parsed.forcePlaywrightAdapters ?? [],
-      adapterPriorityOrder: parsed.adapterPriorityOrder ?? [
-        "inbox",
-        "github-datasets",
-        "passnownow",
-        "assure",
-        "nigerian-scholars",
-        "public-classroom",
-      ],
+      adapterPriorityOrder: (parsed.adapterPriorityOrder ?? DEFAULT_ADAPTER_ORDER).filter(
+        (a) => a !== "nigerian-scholars"
+      ),
       lastTuningAction: parsed.lastTuningAction ?? "Default config",
     };
   } catch {
@@ -52,20 +56,24 @@ export function loadRuntimeConfigSync(): RuntimeConfig {
       loopBreakSeconds: 60,
       idleBreakSeconds: 300,
       userAgentIndex: 0,
-      requestDelayMs: 600,
+      requestDelayMs: 650,
       maxPagesPerAdapter: 60,
       forcePlaywrightAdapters: [],
-      adapterPriorityOrder: [
-        "inbox",
-        "github-datasets",
-        "passnownow",
-        "assure",
-        "nigerian-scholars",
-        "public-classroom",
-      ],
+      adapterPriorityOrder: DEFAULT_ADAPTER_ORDER,
       lastTuningAction: "Default fallback config",
     };
   }
+}
+
+/**
+ * Returns true when running on GitHub's standard Azure datacenter VM without a custom residential proxy.
+ */
+export function isUnproxiedAzureRunner(): boolean {
+  const onGhHosted =
+    process.env.GITHUB_ACTIONS === "true" &&
+    (process.env.RUNNER_ENVIRONMENT === "github-hosted" || !process.env.RUNNER_ENVIRONMENT);
+  const hasProxy = Boolean(process.env.CRAWL_PROXY_URL?.trim());
+  return onGhHosted && !hasProxy;
 }
 
 const WAF_BLOCK_PATTERNS =
@@ -77,33 +85,70 @@ export function isWafChallengeOrBlock(status: number, bodyText: string): boolean
   return false;
 }
 
+/**
+ * 2-Strike Per-Host WAF Circuit Breaker:
+ * As soon as a host (e.g. myschool.ng or www.assure.ng) blocks 2 requests in the same run,
+ * we trip its circuit immediately instead of hammering 75 more URLs against Cloudflare.
+ */
+const hostBlockStrikes = new Map<string, number>();
+const CIRCUIT_BREAKER_THRESHOLD = 2;
+
+function getHost(url: string): string {
+  try {
+    return new URL(url).hostname.toLowerCase();
+  } catch {
+    return url;
+  }
+}
+
+export function isHostCircuitOpen(url: string): boolean {
+  return (hostBlockStrikes.get(getHost(url)) ?? 0) >= CIRCUIT_BREAKER_THRESHOLD;
+}
+
+function recordHostOutcome(url: string, blocked: boolean) {
+  const host = getHost(url);
+  if (blocked) {
+    const next = (hostBlockStrikes.get(host) ?? 0) + 1;
+    hostBlockStrikes.set(host, next);
+    if (next === CIRCUIT_BREAKER_THRESHOLD) {
+      console.warn(
+        `[CircuitBreaker] Tripped for ${host} after ${next} consecutive WAF blocks — halting further hits to ${host} this leg.`
+      );
+    }
+  } else {
+    hostBlockStrikes.set(host, 0);
+  }
+}
+
 let sharedBrowser: Browser | null = null;
 
 async function getStealthBrowser(): Promise<Browser> {
   if (!sharedBrowser) {
+    const proxyServer = process.env.CRAWL_PROXY_URL?.trim();
     sharedBrowser = await chromium.launch({
       headless: true,
       args: ["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+      ...(proxyServer ? { proxy: { server: proxyServer } } : {}),
     });
   }
   return sharedBrowser;
 }
 
-/**
- * Shared HTTP fetcher wired to vault/ledger/runtime-config.json.
- * Accurately flags HTTP 403/429/503 and Cloudflare Turnstile pages as `blocked: true`
- * so cursors are never falsely marked 'completed' on datacenter IP challenges.
- */
 export async function fetchHtmlWithFallback(
   url: string,
   options: { timeoutMs?: number; allowPlaywrightFallback?: boolean; adapterName?: string } = {}
-): Promise<{ html: string | null; blocked: boolean; status: number }> {
+): Promise<{ html: string | null; blocked: boolean; status: number; circuitOpen?: boolean }> {
+  if (isHostCircuitOpen(url)) {
+    return { html: null, blocked: true, status: 403, circuitOpen: true };
+  }
+
   const cfg = loadRuntimeConfigSync();
   const ua = USER_AGENT_POOL[cfg.userAgentIndex % USER_AGENT_POOL.length];
   const timeoutMs = options.timeoutMs ?? 20_000;
   const allowPlaywright = options.allowPlaywrightFallback ?? true;
+  const hasProxy = Boolean(process.env.CRAWL_PROXY_URL?.trim());
   const forcePlaywright =
-    Boolean(options.adapterName) && cfg.forcePlaywrightAdapters.includes(options.adapterName!);
+    hasProxy || (Boolean(options.adapterName) && cfg.forcePlaywrightAdapters.includes(options.adapterName!));
 
   if (!forcePlaywright) {
     try {
@@ -116,9 +161,13 @@ export async function fetchHtmlWithFallback(
         signal: AbortSignal.timeout(timeoutMs),
       });
 
-      if (res.status === 404) return { html: null, blocked: false, status: 404 };
+      if (res.status === 404) {
+        recordHostOutcome(url, false);
+        return { html: null, blocked: false, status: 404 };
+      }
       const text = await res.text();
       if (res.ok && !isWafChallengeOrBlock(res.status, text)) {
+        recordHostOutcome(url, false);
         return { html: text, blocked: false, status: res.status };
       }
     } catch {
@@ -127,6 +176,7 @@ export async function fetchHtmlWithFallback(
   }
 
   if (!allowPlaywright) {
+    recordHostOutcome(url, true);
     return { html: null, blocked: true, status: 0 };
   }
 
@@ -147,28 +197,36 @@ export async function fetchHtmlWithFallback(
     const status = resp?.status() ?? 200;
     await context.close();
 
-    if (status === 404) return { html: null, blocked: false, status: 404 };
+    if (status === 404) {
+      recordHostOutcome(url, false);
+      return { html: null, blocked: false, status: 404 };
+    }
     if (isWafChallengeOrBlock(status, html)) {
+      recordHostOutcome(url, true);
       return { html: null, blocked: true, status };
     }
+    recordHostOutcome(url, false);
     return { html, blocked: false, status };
   } catch {
+    recordHostOutcome(url, true);
     return { html: null, blocked: true, status: 0 };
   }
 }
 
-/**
- * Fetches JSON (such as WordPress /wp-json/wp/v2/posts) via native fetch first,
- * falling back to headless Chromium if an upstream WAF blocks Node's TLS fingerprint.
- */
 export async function fetchJsonWithHeaders<T = any>(
   url: string,
   extraHeaders: Record<string, string> = {},
   adapterName?: string
-): Promise<{ data: T | null; headers: Headers | null; status: number; blocked: boolean }> {
+): Promise<{ data: T | null; headers: Headers | null; status: number; blocked: boolean; circuitOpen?: boolean }> {
+  if (isHostCircuitOpen(url)) {
+    return { data: null, headers: null, status: 403, blocked: true, circuitOpen: true };
+  }
+
   const cfg = loadRuntimeConfigSync();
   const ua = USER_AGENT_POOL[cfg.userAgentIndex % USER_AGENT_POOL.length];
-  const forcePlaywright = Boolean(adapterName) && cfg.forcePlaywrightAdapters.includes(adapterName!);
+  const hasProxy = Boolean(process.env.CRAWL_PROXY_URL?.trim());
+  const forcePlaywright =
+    hasProxy || (Boolean(adapterName) && cfg.forcePlaywrightAdapters.includes(adapterName!));
 
   if (!forcePlaywright) {
     try {
@@ -181,10 +239,12 @@ export async function fetchJsonWithHeaders<T = any>(
         signal: AbortSignal.timeout(25_000),
       });
       if (res.status === 400 || res.status === 404) {
+        recordHostOutcome(url, false);
         return { data: null, headers: res.headers, status: res.status, blocked: false };
       }
       const rawText = await res.text();
       if (res.ok && !isWafChallengeOrBlock(res.status, rawText)) {
+        recordHostOutcome(url, false);
         return { data: JSON.parse(rawText) as T, headers: res.headers, status: res.status, blocked: false };
       }
     } catch {
@@ -204,21 +264,25 @@ export async function fetchJsonWithHeaders<T = any>(
     });
     const page = await context.newPage();
     const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30_000 });
-    await page.waitForTimeout(1500);
+    await page.waitForTimeout(1600);
     const status = resp?.status() ?? 200;
     if (status === 400 || status === 404) {
       await context.close();
+      recordHostOutcome(url, false);
       return { data: null, headers: null, status, blocked: false };
     }
     const bodyText = await page.evaluate(() => document.body?.innerText ?? "");
     await context.close();
 
     if (isWafChallengeOrBlock(status, bodyText)) {
+      recordHostOutcome(url, true);
       return { data: null, headers: null, status, blocked: true };
     }
     const parsed = JSON.parse(bodyText.trim()) as T;
+    recordHostOutcome(url, false);
     return { data: parsed, headers: null, status, blocked: false };
   } catch {
+    recordHostOutcome(url, true);
     return { data: null, headers: null, status: 0, blocked: true };
   }
 }

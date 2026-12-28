@@ -1,9 +1,9 @@
 import * as cheerio from "cheerio";
 import pLimit from "p-limit";
 import { ExamBody, RawHarvestedQuestion } from "../lib/types.js";
-import { fetchHtmlWithFallback, loadRuntimeConfigSync } from "../lib/http.js";
+import { fetchHtmlWithFallback, isHostCircuitOpen, loadRuntimeConfigSync } from "../lib/http.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody } from "../lib/normalize.js";
-import { loadCursors, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
+import { loadCursors, recordCursorBlock, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
 export const CLASSROOM_SUBJECTS: Array<{ slug: string; code: string }> = [
   { slug: "english-language", code: "ENG" },
@@ -239,9 +239,19 @@ export async function harvestPublicClassroom(
 
   outer: for (const subj of subjects) {
     for (const ex of EXAM_FILTERS) {
+      if (isHostCircuitOpen("https://myschool.ng")) {
+        break outer;
+      }
+
       const cursorKey = `classroom:${subj.code}:${ex.param}`;
       const existing = cursorMap.get(cursorKey);
-      if (existing?.status === "completed") continue;
+      if (
+        existing?.status === "completed" ||
+        existing?.status === "blocked" ||
+        existing?.status === "asn_quarantined"
+      ) {
+        continue;
+      }
 
       let pageNum = existing?.nextPage ?? 1;
       let cumulative = existing?.totalHarvested ?? 0;
@@ -263,17 +273,40 @@ export async function harvestPublicClassroom(
         );
 
         if (res.blocked) {
-          console.warn(`[Classroom] Temporary WAF block on ${cursorKey} p.${pageNum}; saving cursor for next window.`);
-          await upsertCursor({
-            cursorKey,
-            source: "public-classroom",
-            subjectCode: subj.code,
-            examBody: ex.body,
-            nextPage: pageNum,
-            totalHarvested: cumulative,
-            status: "blocked",
-            updatedAt: new Date().toISOString(),
-          });
+          await recordCursorBlock(
+            {
+              cursorKey,
+              source: "public-classroom",
+              subjectCode: subj.code,
+              examBody: ex.body,
+              nextPage: pageNum,
+              totalHarvested: cumulative,
+            },
+            existing
+          );
+          if (isHostCircuitOpen("https://myschool.ng")) {
+            // Apply exponential backoff to remaining active classroom cursors without hammering the host
+            for (const s2 of subjects) {
+              for (const e2 of EXAM_FILTERS) {
+                const k2 = `classroom:${s2.code}:${e2.param}`;
+                const ex2 = cursorMap.get(k2);
+                if (!ex2 || ex2.status === "active") {
+                  await recordCursorBlock(
+                    {
+                      cursorKey: k2,
+                      source: "public-classroom",
+                      subjectCode: s2.code,
+                      examBody: e2.body,
+                      nextPage: ex2?.nextPage ?? 1,
+                      totalHarvested: ex2?.totalHarvested ?? 0,
+                    },
+                    ex2
+                  );
+                }
+              }
+            }
+            break outer;
+          }
           break;
         }
 
@@ -286,6 +319,8 @@ export async function harvestPublicClassroom(
             nextPage: pageNum,
             totalHarvested: cumulative,
             status: "completed",
+            consecutiveBlocks: 0,
+            nextRetryAfter: null,
             updatedAt: new Date().toISOString(),
           });
           break;
@@ -308,6 +343,8 @@ export async function harvestPublicClassroom(
           nextPage: pageNum + 1,
           totalHarvested: cumulative,
           status: nextStatus,
+          consecutiveBlocks: 0,
+          nextRetryAfter: null,
           updatedAt: new Date().toISOString(),
         });
 

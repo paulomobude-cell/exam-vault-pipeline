@@ -15,24 +15,30 @@ async function main() {
 
   const runtimeCfg = loadRuntimeConfigSync();
   const repo = process.env.GITHUB_REPOSITORY ?? "paulomobude-cell/exam-vault-pipeline";
-  const loopStateLabel = runtimeCfg.continuousLoopEnabled
-    ? `ALWAYS-ON SELF-RELAY (${runtimeCfg.loopBreakSeconds}s active break / ${runtimeCfg.idleBreakSeconds}s cooldown break)`
-    : "PAUSED (`continuousLoopEnabled: false`)";
+
+  const activeCursors = (telemetry.cursors ?? []).filter((c) => c.status === "active");
+  const blockedCursors = (telemetry.cursors ?? []).filter((c) => c.status === "blocked");
+  const quarantinedCursors = (telemetry.cursors ?? []).filter((c) => c.status === "asn_quarantined");
+
+  const nextWakeIso = [...blockedCursors, ...quarantinedCursors]
+    .map((c) => c.nextRetryAfter)
+    .filter((t): t is string => Boolean(t))
+    .sort()[0];
 
   const statusBadge =
-    telemetry.lastRunStatus === "healthy"
-      ? "🟢 HEALTHY"
-      : telemetry.lastRunStatus === "continuing"
-        ? "🔵 CONTINUOUS HARVEST LOOP ACTIVE"
+    telemetry.lastRunStatus === "continuing"
+      ? "🔵 CONTINUOUS HARVEST LOOP ACTIVE"
+      : telemetry.lastRunStatus === "standby_cooldown"
+        ? `🟡 SMART STANDBY (WAITING FOR WAF COOLDOWN -> ${nextWakeIso ?? "scheduled"})`
         : telemetry.lastRunStatus === "degraded"
-          ? "🔴 DEGRADED (AUTO-TUNER RECOVERING NEXT LEG)"
-          : "⚪ IDLE";
+          ? "🔴 DEGRADED (AUTO-TUNER RECOVERING)"
+          : "🟢 HEALTHY";
 
   const markdownBody = `## ${statusBadge}
 **Last Heartbeat:** \`${telemetry.updatedAt}\`
-**Continuous Daemon Mode:** \`${loopStateLabel}\`
+**Smart WAF Engine:** \`2-Strike Host Circuit Breaker + Exponential Backoff + Azure ASN Quarantine\`
+**Cursor States:** \`${activeCursors.length} active\` · \`${blockedCursors.length} cooling down\` · \`${quarantinedCursors.length} ASN-quarantined (need residential IP or CRAWL_PROXY_URL)\`
 **Last Auto-Tune Action:** \`${runtimeCfg.lastTuningAction}\`
-**Active Priority Queue:** \`${runtimeCfg.adapterPriorityOrder.join(" -> ")}\` (Delay: \`${runtimeCfg.requestDelayMs}ms\`, Batch: \`${runtimeCfg.maxPagesPerAdapter}p\`, Forced Chromium: \`${runtimeCfg.forcePlaywrightAdapters.join(",") || "none"}\`)
 
 ### Vault Totals (Committed in \`vault/\`)
 | Metric | Count |
@@ -54,7 +60,7 @@ async function main() {
 | Subject | Canonical Qs | With Key | Appearances |
 | :--- | ---: | ---: | ---: |
 ${(telemetry.bySubject ?? [])
-  .slice(0, 25)
+  .slice(0, 28)
   .map(
     (s) =>
       `| **${s.subjectCode}** | ${s.canonical.toLocaleString()} | ${s.withAnswerKey.toLocaleString()} | ${s.appearances.toLocaleString()} |`
@@ -62,7 +68,7 @@ ${(telemetry.bySubject ?? [])
   .join("\n")}
 
 ---
-*Auto-updated after every leg via \`GITHUB_TOKEN\`. To pause continuous relay, set \`"continuousLoopEnabled": false\` in \`vault/ledger/runtime-config.json\`.*
+*Smart Self-Relay: Chains next run after \`${runtimeCfg.loopBreakSeconds}s\` ONLY while \`active\` cursors exist; automatically enters quiet standby when remaining cursors are waiting on WAF backoff timers.*
 `;
 
   if (process.env.GH_TOKEN) {
@@ -92,24 +98,15 @@ ${(telemetry.bySubject ?? [])
     }
   }
 
-  // CONTINUOUS SELF-RELAY DAEMON:
-  // Only executes inside the main harvester workflow (where MAX_RUNTIME_MINUTES is set), never inside watchdog-monitor.yml
+  // SMART CONTINUOUS SELF-RELAY:
+  // Only self-dispatch immediately after 60s break if there are ACTUALLY runnable ('active') cursors!
+  // Never spin-loop on 'blocked' or 'asn_quarantined' cursors whose nextRetryAfter hasn't arrived yet.
   const isHarvesterJob = process.env.GITHUB_ACTIONS === "true" && Boolean(process.env.MAX_RUNTIME_MINUTES);
   if (isHarvesterJob && process.env.GH_TOKEN && runtimeCfg.continuousLoopEnabled) {
-    const hasPendingCursors = (telemetry.cursors ?? []).some(
-      (c) => c.status === "active" || c.status === "blocked"
-    );
-    const lastRunYield = telemetry.recentRuns?.[0]?.itemsFetched ?? 0;
-
-    if (telemetry.lastRunStatus === "continuing" || hasPendingCursors) {
-      // Take a 1-min break (60s) when actively pulling items, or a 5-min break (300s) if upstream cursors are cooling down
-      const breakSec =
-        lastRunYield > 0
-          ? Math.max(30, runtimeCfg.loopBreakSeconds)
-          : Math.max(60, runtimeCfg.idleBreakSeconds);
-
+    if (activeCursors.length > 0 || telemetry.lastRunStatus === "continuing") {
+      const breakSec = Math.max(30, runtimeCfg.loopBreakSeconds);
       console.log(
-        `[ContinuousRelay] Sleeping ${breakSec}s break before auto-dispatching next harvest leg on ${repo}...`
+        `[SmartRelay] ${activeCursors.length} active cursor(s) ready. Sleeping ${breakSec}s break then dispatching next leg...`
       );
       await new Promise((r) => setTimeout(r, breakSec * 1000));
 
@@ -117,12 +114,13 @@ ${(telemetry.bySubject ?? [])
         execFileSync("gh", ["workflow", "run", "ingest-exams.yml", "--repo", repo, "--ref", "main"], {
           stdio: "inherit",
         });
-        console.log("[ContinuousRelay] Dispatched next continuous leg of ingest-exams.yml!");
       } catch (err) {
-        console.warn("[ContinuousRelay] Could not self-dispatch next leg (cron fallback will catch it):", err);
+        console.warn("[SmartRelay] Dispatch warning:", err);
       }
     } else {
-      console.log("[ContinuousRelay] All configured cursors reached 100% completion. Entering standby.");
+      console.log(
+        `[SmartStandby] 0 runnable 'active' cursors right now (${blockedCursors.length} cooling down, ${quarantinedCursors.length} ASN-quarantined; earliest retry: ${nextWakeIso ?? "none"}). Entering quiet standby until timer expires.`
+      );
     }
   }
 }

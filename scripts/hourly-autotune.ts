@@ -1,7 +1,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { loadCursors, loadRunHistory, upsertCursor } from "./lib/git-vault.js";
-import { loadRuntimeConfigSync, RuntimeConfig, USER_AGENT_POOL } from "./lib/http.js";
+import { loadCursors, loadRunHistory, saveCursors } from "./lib/git-vault.js";
+import { isUnproxiedAzureRunner, loadRuntimeConfigSync, RuntimeConfig, USER_AGENT_POOL } from "./lib/http.js";
+import { CrawlCursorEntry } from "./lib/types.js";
 
 interface AutotuneEvent {
   timestamp: string;
@@ -14,99 +15,115 @@ const LOG_PATH = path.resolve("vault/ledger/autotune-log.json");
 
 async function main() {
   const cfg = loadRuntimeConfigSync();
-  const cursors = await loadCursors();
+  const rawCursors = await loadCursors();
   const runs = await loadRunHistory();
   const changes: string[] = [];
   const nowMs = Date.now();
+  const onAzure = isUnproxiedAzureRunner();
 
-  // 0. Heal any web cursors that were prematurely marked 'completed' with 0 harvested due to HTTP 403/Turnstile on page 1
-  let healedZeroWebCursors = 0;
-  for (const c of cursors) {
-    if (
-      (c.source === "nigerian-scholars" || c.source === "public-classroom") &&
-      c.status === "completed" &&
-      c.totalHarvested === 0 &&
-      c.nextPage <= 2
-    ) {
+  // 1. Compact ledger: purge retired nigerianscholars:* rows and collapse completed gh-tree:<repo>:<file> entries
+  const completedTreePrefixes = new Set(
+    rawCursors
+      .filter((c) => c.cursorKey.startsWith("gh-tree:") && c.cursorKey.endsWith(":__ALL__") && c.status === "completed")
+      .map((c) => c.cursorKey.replace(/:__ALL__$/, ""))
+  );
+
+  const compacted: CrawlCursorEntry[] = [];
+  let removedBloat = 0;
+
+  for (const c of rawCursors) {
+    if ((c.source as string) === "nigerian-scholars" || c.cursorKey.startsWith("nigerianscholars:")) {
+      removedBloat++;
+      continue;
+    }
+    const matchedTreePrefix = Array.from(completedTreePrefixes).find(
+      (pref) => c.cursorKey.startsWith(`${pref}:`) && c.cursorKey !== `${pref}:__ALL__`
+    );
+    if (matchedTreePrefix) {
+      removedBloat++;
+      continue;
+    }
+    compacted.push(c);
+  }
+
+  if (removedBloat > 0) {
+    changes.push(`Compacted cursor ledger (removed ${removedBloat} completed sub-file / retired entries).`);
+  }
+
+  // 2. Smart WAF Backoff & Residential/Proxy Unlock:
+  let unlockedReady = 0;
+  let quarantinedCount = 0;
+
+  for (const c of compacted) {
+    // If running locally on a residential ISP or with CRAWL_PROXY_URL, unlock ASN-quarantined & blocked cursors immediately
+    if (!onAzure && (c.status === "asn_quarantined" || c.status === "blocked")) {
       c.status = "active";
-      c.nextPage = 1;
+      c.consecutiveBlocks = 0;
+      c.nextRetryAfter = null;
       c.updatedAt = new Date().toISOString();
-      await upsertCursor(c);
-      healedZeroWebCursors++;
+      unlockedReady++;
+      continue;
+    }
+
+    if (c.status === "blocked") {
+      const strikes = c.consecutiveBlocks ?? 1;
+      // Upgrade persistent zero-yield Azure blocks straight to asn_quarantined so we stop hammering Cloudflare
+      if (onAzure && strikes >= 3 && c.totalHarvested === 0) {
+        c.status = "asn_quarantined";
+        c.nextRetryAfter = new Date(nowMs + 24 * 60 * 60_000).toISOString();
+        c.updatedAt = new Date().toISOString();
+        quarantinedCount++;
+        continue;
+      }
+
+      const retryEpoch = c.nextRetryAfter
+        ? Date.parse(c.nextRetryAfter)
+        : Date.parse(c.updatedAt) + 30 * 60_000;
+
+      if (Number.isFinite(retryEpoch) && nowMs >= retryEpoch) {
+        c.status = "active";
+        c.updatedAt = new Date().toISOString();
+        unlockedReady++;
+      }
+    } else if (c.status === "asn_quarantined" && c.nextRetryAfter) {
+      const retryEpoch = Date.parse(c.nextRetryAfter);
+      if (Number.isFinite(retryEpoch) && nowMs >= retryEpoch) {
+        c.status = "active";
+        c.updatedAt = new Date().toISOString();
+        unlockedReady++;
+      }
     }
   }
-  if (healedZeroWebCursors > 0) {
-    changes.push(`Reset ${healedZeroWebCursors} zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection.`);
-  }
 
-  // 1. Inspect blocked cursors -> rotate UA, force Playwright for that source, and re-activate after 15-min cooldown
-  const blockedCursors = cursors.filter((c) => c.status === "blocked");
-  if (blockedCursors.length > 0) {
+  if (quarantinedCount > 0) {
+    changes.push(
+      `Moved ${quarantinedCount} datacenter-blocked cursor(s) to 'asn_quarantined' (24h Azure pause; unlocks immediately via local residential run or CRAWL_PROXY_URL).`
+    );
+  }
+  if (unlockedReady > 0) {
     cfg.userAgentIndex = (cfg.userAgentIndex + 1) % USER_AGENT_POOL.length;
-    changes.push(`Rotated User-Agent pool index to #${cfg.userAgentIndex} (${blockedCursors.length} blocked cursor(s)).`);
-
-    const blockedSources = new Set(blockedCursors.map((c) => c.source));
-    for (const src of blockedSources) {
-      if (!cfg.forcePlaywrightAdapters.includes(src)) {
-        cfg.forcePlaywrightAdapters.push(src);
-        changes.push(`Enabled direct Playwright Chromium bypass for adapter '${src}'.`);
-      }
-    }
-
-    let unblockedCount = 0;
-    for (const bc of blockedCursors) {
-      const ageMinutes = (nowMs - new Date(bc.updatedAt).getTime()) / 60_000;
-      if (!Number.isFinite(ageMinutes) || ageMinutes >= 15) {
-        bc.status = "active";
-        bc.updatedAt = new Date().toISOString();
-        await upsertCursor(bc);
-        unblockedCount++;
-      }
-    }
-    if (unblockedCount > 0) {
-      changes.push(`Re-queued ${unblockedCount} cooled-down cursor(s) (>=15m) from 'blocked' -> 'active'.`);
-    }
-  } else {
-    const lastRun = runs[0];
-    if (lastRun && lastRun.status !== "failed") {
-      if (cfg.requestDelayMs > 400) {
-        cfg.requestDelayMs = Math.max(400, cfg.requestDelayMs - 100);
-        changes.push(`Clean run streak: tightened requestDelayMs to ${cfg.requestDelayMs}ms.`);
-      }
-      if (lastRun.newCanonical > 100 && cfg.maxPagesPerAdapter < 110) {
-        cfg.maxPagesPerAdapter = Math.min(110, cfg.maxPagesPerAdapter + 15);
-        changes.push(`High yield (+${lastRun.newCanonical} Qs): scaled maxPagesPerAdapter to ${cfg.maxPagesPerAdapter}.`);
-      }
-    }
+    changes.push(`Unlocked ${unlockedReady} cursor(s) whose backoff window expired & rotated UA to #${cfg.userAgentIndex}.`);
   }
 
-  if (runs[0]?.status === "failed" && cfg.maxPagesPerAdapter > 30) {
-    cfg.maxPagesPerAdapter = Math.max(30, Math.floor(cfg.maxPagesPerAdapter * 0.6));
-    changes.push(`Previous run failed: reduced maxPagesPerAdapter to ${cfg.maxPagesPerAdapter}.`);
-  }
+  await saveCursors(compacted);
 
-  // Always keep github-datasets near the front whenever new tree targets exist
-  const desiredPriority = [
-    "inbox",
-    "github-datasets",
-    "passnownow",
-    "assure",
-    "nigerian-scholars",
-    "public-classroom",
-  ];
-  const activeSources = new Set(cursors.filter((c) => c.status === "active").map((c) => c.source));
+  // 3. Ensure newly added adapters (myschoolgist) and active adapters sit at the front of the queue
+  const baseOrder = ["inbox", "github-datasets", "myschoolgist", "passnownow", "assure", "public-classroom"];
+  const activeSources = new Set(compacted.filter((c) => c.status === "active").map((c) => c.source));
   const prioritized = [
-    ...desiredPriority.filter((a) => a === "inbox" || a === "github-datasets" || activeSources.has(a as any)),
-    ...desiredPriority.filter((a) => a !== "inbox" && a !== "github-datasets" && !activeSources.has(a as any)),
+    ...baseOrder.filter((a) => a === "inbox" || a === "github-datasets" || a === "myschoolgist" || activeSources.has(a as any)),
+    ...baseOrder.filter((a) => a !== "inbox" && a !== "github-datasets" && a !== "myschoolgist" && !activeSources.has(a as any)),
   ];
+
   if (JSON.stringify(prioritized) !== JSON.stringify(cfg.adapterPriorityOrder)) {
     cfg.adapterPriorityOrder = prioritized;
-    changes.push(`Updated adapter priority queue to [${prioritized.join(" -> ")}].`);
+    changes.push(`Updated priority queue to [${prioritized.join(" -> ")}].`);
   }
 
+  void runs;
   cfg.updatedAt = new Date().toISOString();
   cfg.lastTuningAction =
-    changes.length > 0 ? changes.join(" | ") : "Continuous loop audit passed — parameters optimal.";
+    changes.length > 0 ? changes.join(" | ") : "Smart WAF & cursor audit passed — no noisy retries.";
 
   await fs.mkdir(path.dirname(CONFIG_PATH), { recursive: true });
   await fs.writeFile(CONFIG_PATH, JSON.stringify(cfg, null, 2) + "\n", "utf8");
@@ -123,7 +140,7 @@ async function main() {
       changes,
       resultingConfig: cfg,
     });
-    await fs.writeFile(LOG_PATH, JSON.stringify(existingLog.slice(0, 100), null, 2) + "\n", "utf8");
+    await fs.writeFile(LOG_PATH, JSON.stringify(existingLog.slice(0, 80), null, 2) + "\n", "utf8");
     console.log(`[Autotune] Applied ${changes.length} adjustment(s):\n - ${changes.join("\n - ")}`);
   }
 }

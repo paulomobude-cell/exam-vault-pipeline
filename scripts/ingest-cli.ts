@@ -1,16 +1,15 @@
 import fs from "node:fs/promises";
 import crypto from "node:crypto";
-import { appendRunHistory, VaultIngestor } from "./lib/git-vault.js";
+import { appendRunHistory, loadCursors, VaultIngestor } from "./lib/git-vault.js";
 import { closeSharedBrowser, loadRuntimeConfigSync } from "./lib/http.js";
 import { harvestGithubDatasets } from "./harvesters/github-repos.js";
+import { harvestMySchoolGist } from "./harvesters/myschoolgist.js";
 import { harvestPublicClassroom } from "./harvesters/public-classroom.js";
-import { harvestNigerianScholars } from "./harvesters/nigerian-scholars.js";
 import { harvestPassnownow } from "./harvesters/passnownow.js";
 import { harvestAssurePortal } from "./harvesters/assure-ng.js";
 import { harvestInboxJsonDumps } from "./harvesters/inbox-files.js";
 import { buildAndWritePublicTelemetry } from "./3-build-telemetry.js";
 
-// Keep each hourly cron leg under 50 minutes so hourly schedules never pile up
 const MAX_RUNTIME_MINUTES = Number(process.env.MAX_RUNTIME_MINUTES ?? "50");
 
 function getArg(flag: string, fallback = ""): string {
@@ -47,8 +46,7 @@ async function main() {
   let keyConflicts = 0;
   let needsContinuation = false;
 
-  const adaptersToRun =
-    sourceMode === "all" ? runtimeCfg.adapterPriorityOrder : [sourceMode];
+  const adaptersToRun = sourceMode === "all" ? runtimeCfg.adapterPriorityOrder : [sourceMode];
 
   try {
     for (const adapter of adaptersToRun) {
@@ -70,8 +68,8 @@ async function main() {
         clonesLinked += s.clonesLinked;
         keyConflicts += s.keyConflicts;
         if (s.hasMoreWork) needsContinuation = true;
-      } else if (adapter === "assure") {
-        const s = await harvestAssurePortal(ingestor, {
+      } else if (adapter === "myschoolgist") {
+        const s = await harvestMySchoolGist(ingestor, {
           maxPagesThisRun: Math.max(15, Math.floor(maxPages / 2)),
           deadlineEpochMs,
         });
@@ -90,10 +88,9 @@ async function main() {
         clonesLinked += s.clonesLinked;
         keyConflicts += s.keyConflicts;
         if (s.hasMoreWork) needsContinuation = true;
-      } else if (adapter === "nigerian-scholars") {
-        const s = await harvestNigerianScholars(ingestor, {
-          subjectFilter: subjectFilter || undefined,
-          maxPagesThisRun: maxPages,
+      } else if (adapter === "assure") {
+        const s = await harvestAssurePortal(ingestor, {
+          maxPagesThisRun: Math.max(15, Math.floor(maxPages / 2)),
           deadlineEpochMs,
         });
         itemsFetched += s.fetched;
@@ -115,6 +112,19 @@ async function main() {
       }
     }
 
+    const updatedCursors = await loadCursors();
+    const anyReadyActive = updatedCursors.some((c) => c.status === "active");
+    const anyCoolingDown = updatedCursors.some(
+      (c) => c.status === "blocked" || c.status === "asn_quarantined"
+    );
+
+    const runStatus =
+      needsContinuation || anyReadyActive
+        ? "continuing"
+        : anyCoolingDown
+          ? "standby_cooldown"
+          : "completed";
+
     await appendRunHistory({
       runId,
       source: sourceMode,
@@ -122,18 +132,22 @@ async function main() {
       newCanonical,
       clonesLinked,
       keyConflicts,
-      status: needsContinuation ? "continuing" : "completed",
+      status: runStatus,
       timestamp: new Date().toISOString(),
     });
 
     const telemetry = await buildAndWritePublicTelemetry(
-      needsContinuation ? "continuing" : "healthy",
+      runStatus === "continuing"
+        ? "continuing"
+        : runStatus === "standby_cooldown"
+          ? "standby_cooldown"
+          : "healthy",
       sourceMode
     );
 
-    await setGithubOutput("needs_continuation", needsContinuation ? "true" : "false");
+    await setGithubOutput("needs_continuation", anyReadyActive || needsContinuation ? "true" : "false");
     console.log(
-      `[Done] Harvested ${itemsFetched} items (+${newCanonical} canonical, ${clonesLinked} clones). Vault total: ${telemetry.totals.canonicalQuestions}`
+      `[Done] Harvested ${itemsFetched} items (+${newCanonical} canonical, ${clonesLinked} clones). Status: ${runStatus}. Vault total: ${telemetry.totals.canonicalQuestions}`
     );
   } catch (err: any) {
     await appendRunHistory({

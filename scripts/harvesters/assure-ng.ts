@@ -1,7 +1,7 @@
 import { RawHarvestedQuestion } from "../lib/types.js";
-import { fetchJsonWithHeaders } from "../lib/http.js";
+import { fetchJsonWithHeaders, isHostCircuitOpen } from "../lib/http.js";
 import { extractMcqsFromHtmlArticle } from "./passnownow.js";
-import { loadCursors, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
+import { loadCursors, recordCursorBlock, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
 interface AssureWpPost {
   id: number;
@@ -32,8 +32,13 @@ export async function harvestAssurePortal(
 
   outer: for (const stream of ASSURE_SEARCH_STREAMS) {
     const existing = cursorMap.get(stream.key);
-    // Respect 'blocked' cooldown until hourly-autotune flips it back to 'active'
-    if (existing?.status === "completed" || existing?.status === "blocked") continue;
+    if (
+      existing?.status === "completed" ||
+      existing?.status === "blocked" ||
+      existing?.status === "asn_quarantined"
+    ) {
+      continue;
+    }
 
     let pageNum = existing?.nextPage ?? 1;
     let cumulative = existing?.totalHarvested ?? 0;
@@ -45,8 +50,10 @@ export async function harvestAssurePortal(
       }
 
       const url = `https://www.assure.ng/wp-json/wp/v2/posts?search=${encodeURIComponent(stream.query)}&per_page=20&page=${pageNum}&_fields=id,link,title,content`;
+      if (isHostCircuitOpen(url)) break outer;
+
       console.log(`[Assure.ng] Fetching ${stream.query} assessments page ${pageNum}...`);
-      const { data, status, blocked } = await fetchJsonWithHeaders<AssureWpPost[]>(url, {}, "assure");
+      const { data, status, blocked, circuitOpen } = await fetchJsonWithHeaders<AssureWpPost[]>(url, {}, "assure");
 
       if (status === 400 || status === 404 || (Array.isArray(data) && data.length === 0)) {
         await upsertCursor({
@@ -57,22 +64,26 @@ export async function harvestAssurePortal(
           nextPage: pageNum,
           totalHarvested: cumulative,
           status: "completed",
+          consecutiveBlocks: 0,
+          nextRetryAfter: null,
           updatedAt: new Date().toISOString(),
         });
         break;
       }
 
       if (blocked || !data) {
-        await upsertCursor({
-          cursorKey: stream.key,
-          source: "assure",
-          subjectCode: "MULTI",
-          examBody: stream.examHint,
-          nextPage: pageNum,
-          totalHarvested: cumulative,
-          status: "blocked",
-          updatedAt: new Date().toISOString(),
-        });
+        await recordCursorBlock(
+          {
+            cursorKey: stream.key,
+            source: "assure",
+            subjectCode: "MULTI",
+            examBody: stream.examHint,
+            nextPage: pageNum,
+            totalHarvested: cumulative,
+          },
+          existing
+        );
+        if (circuitOpen || isHostCircuitOpen(url)) break outer;
         break;
       }
 
@@ -108,6 +119,8 @@ export async function harvestAssurePortal(
         nextPage: pageNum,
         totalHarvested: cumulative,
         status: data.length < 20 ? "completed" : "active",
+        consecutiveBlocks: 0,
+        nextRetryAfter: null,
         updatedAt: new Date().toISOString(),
       });
 
