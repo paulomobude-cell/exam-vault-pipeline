@@ -1,0 +1,29 @@
+{
+  "name": "exam-vault-pipeline",
+  "version": "2.0.0",
+  "description": "100% GitHub-native autonomous OCR, deduplication, Python-verified answer audit, sharded JSONL/SQL vault, and live Pages report for JAMB, WAEC, NECO, and Post-UTME.",
+  "private": false,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "ingest": "tsx scripts/ingest-cli.ts",
+    "telemetry": "tsx scripts/3-build-telemetry.ts",
+    "monitor": "tsx scripts/monitor-watchdog.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "^1.4.0",
+    "dotenv": "^16.4.7",
+    "p-limit": "^6.2.0",
+    "pdf-to-img": "^4.4.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}
