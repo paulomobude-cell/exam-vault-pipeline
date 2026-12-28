@@ -3,11 +3,6 @@ import { fetchJsonWithHeaders } from "../lib/http.js";
 import { extractMcqsFromHtmlArticle } from "./passnownow.js";
 import { loadCursors, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
-/**
- * ASSURE Educational Services (`https://www.assure.ng`) Zero-Key WP-JSON Harvester:
- * Pulls full 50-question WASSCE, NECO, and JAMB Readiness Assessment & Practice Test posts
- * published publicly via `/wp-json/wp/v2/posts`.
- */
 interface AssureWpPost {
   id: number;
   link: string;
@@ -37,7 +32,8 @@ export async function harvestAssurePortal(
 
   outer: for (const stream of ASSURE_SEARCH_STREAMS) {
     const existing = cursorMap.get(stream.key);
-    if (existing?.status === "completed") continue;
+    // Respect 'blocked' cooldown until hourly-autotune flips it back to 'active'
+    if (existing?.status === "completed" || existing?.status === "blocked") continue;
 
     let pageNum = existing?.nextPage ?? 1;
     let cumulative = existing?.totalHarvested ?? 0;
@@ -50,7 +46,7 @@ export async function harvestAssurePortal(
 
       const url = `https://www.assure.ng/wp-json/wp/v2/posts?search=${encodeURIComponent(stream.query)}&per_page=20&page=${pageNum}&_fields=id,link,title,content`;
       console.log(`[Assure.ng] Fetching ${stream.query} assessments page ${pageNum}...`);
-      const { data, status } = await fetchJsonWithHeaders<AssureWpPost[]>(url);
+      const { data, status, blocked } = await fetchJsonWithHeaders<AssureWpPost[]>(url, {}, "assure");
 
       if (status === 400 || status === 404 || (Array.isArray(data) && data.length === 0)) {
         await upsertCursor({
@@ -66,7 +62,7 @@ export async function harvestAssurePortal(
         break;
       }
 
-      if (!data) {
+      if (blocked || !data) {
         await upsertCursor({
           cursorKey: stream.key,
           source: "assure",
@@ -83,7 +79,6 @@ export async function harvestAssurePortal(
       const batch: RawHarvestedQuestion[] = [];
       for (const post of data) {
         const title = post.title?.rendered ?? "";
-        // Focus on Practice Test / Readiness Assessment / Questions posts (skip pure syllabus PDF announcements)
         if (!/Question|Assessment|Practice\s+Test|Quiz/i.test(title)) continue;
         batch.push(
           ...extractMcqsFromHtmlArticle(

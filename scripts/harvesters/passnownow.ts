@@ -23,7 +23,6 @@ export function extractMcqsFromHtmlArticle(
 ): RawHarvestedQuestion[] {
   const cleanTitle = cleanHtmlFragmentToMd(titleHtml);
 
-  // Strictly block Junior Secondary / Basic Education subjects from entering the senior vault
   if (JSS_EXCLUSION_REGEX.test(cleanTitle) || JSS_EXCLUSION_REGEX.test(postUrl)) {
     return [];
   }
@@ -32,13 +31,11 @@ export function extractMcqsFromHtmlArticle(
   const dashMatch = cleanTitle.match(/(?:Assessment|Practice\s+Test|Questions)\s*[–\-:]\s*([^(–\-]+)/i);
   const rawSubj = braceMatch ? braceMatch[1] : dashMatch ? dashMatch[1] : cleanTitle;
   const subjectCode = normalizeSubjectCode(rawSubj);
-  // Skip article if it does not map cleanly to a recognized JAMB/WAEC/NECO/Post-UTME subject
   if (!subjectCode) return [];
 
   const { examBody, institutionCode } = normalizeExamBody(`${cleanTitle} ${defaultExamHint}`);
 
   const $ = cheerio.load(contentHtml);
-  // Remove inline promo links before extracting options
   $("a[href*='classwork-support'], .sharedaddy, .jp-relatedposts").remove();
 
   const results: RawHarvestedQuestion[] = [];
@@ -177,19 +174,20 @@ export function extractMcqsFromHtmlArticle(
   return results;
 }
 
+const PASSNOWNOW_STREAMS = [
+  { cursorKey: "passnownow:wp-api:exercises", query: "Exercises", examHint: "WAEC" },
+  { cursorKey: "passnownow:wp-api:ss3", query: "Exercises SS3", examHint: "WAEC" },
+  { cursorKey: "passnownow:wp-api:ss2", query: "Exercises SS2", examHint: "WAEC" },
+  { cursorKey: "passnownow:wp-api:ss1", query: "Exercises SS1", examHint: "WAEC" },
+];
+
 export async function harvestPassnownow(
   ingestor: VaultIngestor,
   options: { maxPagesThisRun: number; deadlineEpochMs: number }
 ) {
-  const cursorKey = "passnownow:wp-api:exercises";
   const cursors = await loadCursors();
-  const existing = cursors.find((c) => c.cursorKey === cursorKey);
-  if (existing?.status === "completed") {
-    return { pagesCrawled: 0, fetched: 0, newCanonical: 0, clonesLinked: 0, keyConflicts: 0, hasMoreWork: false };
-  }
+  const cursorMap = new Map(cursors.map((c) => [c.cursorKey, c]));
 
-  let pageNum = existing?.nextPage ?? 1;
-  let cumulative = existing?.totalHarvested ?? 0;
   let pagesCrawled = 0;
   let fetched = 0;
   let newCanonical = 0;
@@ -197,60 +195,29 @@ export async function harvestPassnownow(
   let keyConflicts = 0;
   let hasMoreWork = false;
 
-  while (true) {
-    if (pagesCrawled >= options.maxPagesThisRun || Date.now() >= options.deadlineEpochMs) {
-      hasMoreWork = true;
-      break;
-    }
+  outer: for (const stream of PASSNOWNOW_STREAMS) {
+    const existing = cursorMap.get(stream.cursorKey);
+    if (existing?.status === "completed" || existing?.status === "blocked") continue;
 
-    const apiUrl = `https://passnownow.com/wp-json/wp/v2/posts?search=SS&per_page=25&page=${pageNum}&_fields=id,link,title,content`;
-    console.log(`[Passnownow] Querying WP REST API page ${pageNum}...`);
-    const { data, status } = await fetchJsonWithHeaders<WpPostJson[]>(apiUrl);
+    let pageNum = existing?.nextPage ?? 1;
+    let cumulative = existing?.totalHarvested ?? 0;
 
-    if (status === 400 || status === 404 || (Array.isArray(data) && data.length === 0)) {
-      await upsertCursor({
-        cursorKey,
-        source: "passnownow",
-        subjectCode: "MULTI",
-        examBody: "WAEC",
-        nextPage: pageNum,
-        totalHarvested: cumulative,
-        status: "completed",
-        updatedAt: new Date().toISOString(),
-      });
-      break;
-    }
-
-    if (!data) {
-      const htmlRes = await fetchHtmlWithFallback(`https://passnownow.com/page/${pageNum}/?s=Classwork+Series+SS`, {
-        adapterName: "passnownow",
-      });
-      if (!htmlRes.html) {
-        await upsertCursor({
-          cursorKey,
-          source: "passnownow",
-          subjectCode: "MULTI",
-          examBody: "WAEC",
-          nextPage: pageNum,
-          totalHarvested: cumulative,
-          status: "blocked",
-          updatedAt: new Date().toISOString(),
-        });
-        break;
+    while (true) {
+      if (pagesCrawled >= options.maxPagesThisRun || Date.now() >= options.deadlineEpochMs) {
+        hasMoreWork = true;
+        break outer;
       }
-      const $ = cheerio.load(htmlRes.html);
-      const links: string[] = [];
-      $("article a, h2 a, h3 a").each((_, a) => {
-        const href = $(a).attr("href") ?? "";
-        if (href.includes("passnownow.com/classwork-series") && !links.includes(href)) links.push(href);
-      });
 
-      if (links.length === 0) {
+      const apiUrl = `https://passnownow.com/wp-json/wp/v2/posts?search=${encodeURIComponent(stream.query)}&per_page=25&page=${pageNum}&_fields=id,link,title,content`;
+      console.log(`[Passnownow] Querying '${stream.query}' page ${pageNum}...`);
+      const { data, status, blocked } = await fetchJsonWithHeaders<WpPostJson[]>(apiUrl, {}, "passnownow");
+
+      if (status === 400 || status === 404 || (Array.isArray(data) && data.length === 0)) {
         await upsertCursor({
-          cursorKey,
+          cursorKey: stream.cursorKey,
           source: "passnownow",
           subjectCode: "MULTI",
-          examBody: "WAEC",
+          examBody: stream.examHint,
           nextPage: pageNum,
           totalHarvested: cumulative,
           status: "completed",
@@ -259,72 +226,114 @@ export async function harvestPassnownow(
         break;
       }
 
-      const pageBatch: RawHarvestedQuestion[] = [];
-      for (const link of links) {
-        const postHtml = await fetchHtmlWithFallback(link, { adapterName: "passnownow" });
-        if (!postHtml.html) continue;
-        const $p = cheerio.load(postHtml.html);
-        const title = $p("h1").first().html() ?? $p("title").text();
-        const content = $p(".entry-content, .post-content, article").first().html() ?? "";
-        pageBatch.push(...extractMcqsFromHtmlArticle(title, content, link, `passnownow:${link.slice(-28)}`, "WAEC"));
+      if (blocked || !data) {
+        const htmlRes = await fetchHtmlWithFallback(
+          `https://passnownow.com/page/${pageNum}/?s=${encodeURIComponent(stream.query)}`,
+          { adapterName: "passnownow" }
+        );
+        if (!htmlRes.html) {
+          await upsertCursor({
+            cursorKey: stream.cursorKey,
+            source: "passnownow",
+            subjectCode: "MULTI",
+            examBody: stream.examHint,
+            nextPage: pageNum,
+            totalHarvested: cumulative,
+            status: htmlRes.status === 404 ? "completed" : "blocked",
+            updatedAt: new Date().toISOString(),
+          });
+          break;
+        }
+        const $ = cheerio.load(htmlRes.html);
+        const links: string[] = [];
+        $("article a, h2 a, h3 a").each((_, a) => {
+          const href = $(a).attr("href") ?? "";
+          if (href.includes("passnownow.com/classwork-series") && !links.includes(href)) links.push(href);
+        });
+
+        if (links.length === 0) {
+          await upsertCursor({
+            cursorKey: stream.cursorKey,
+            source: "passnownow",
+            subjectCode: "MULTI",
+            examBody: stream.examHint,
+            nextPage: pageNum,
+            totalHarvested: cumulative,
+            status: "completed",
+            updatedAt: new Date().toISOString(),
+          });
+          break;
+        }
+
+        const pageBatch: RawHarvestedQuestion[] = [];
+        for (const link of links) {
+          const postHtml = await fetchHtmlWithFallback(link, { adapterName: "passnownow" });
+          if (!postHtml.html) continue;
+          const $p = cheerio.load(postHtml.html);
+          const title = $p("h1").first().html() ?? $p("title").text();
+          const content = $p(".entry-content, .post-content, article").first().html() ?? "";
+          pageBatch.push(
+            ...extractMcqsFromHtmlArticle(title, content, link, `passnownow:${link.slice(-28)}`, stream.examHint)
+          );
+        }
+
+        const stats = await ingestor.ingestBatch(pageBatch);
+        pagesCrawled++;
+        fetched += pageBatch.length;
+        cumulative += pageBatch.length;
+        newCanonical += stats.newCanonical;
+        clonesLinked += stats.clonesLinked;
+        keyConflicts += stats.keyConflicts;
+        pageNum++;
+
+        await upsertCursor({
+          cursorKey: stream.cursorKey,
+          source: "passnownow",
+          subjectCode: "MULTI",
+          examBody: stream.examHint,
+          nextPage: pageNum,
+          totalHarvested: cumulative,
+          status: "active",
+          updatedAt: new Date().toISOString(),
+        });
+        continue;
       }
 
-      const stats = await ingestor.ingestBatch(pageBatch);
+      const batch: RawHarvestedQuestion[] = [];
+      for (const post of data) {
+        const qs = extractMcqsFromHtmlArticle(
+          post.title?.rendered ?? "",
+          post.content?.rendered ?? "",
+          post.link,
+          `passnownow:${post.id}`,
+          stream.examHint
+        );
+        batch.push(...qs);
+      }
+
+      const stats = await ingestor.ingestBatch(batch);
       pagesCrawled++;
-      fetched += pageBatch.length;
-      cumulative += pageBatch.length;
+      fetched += batch.length;
+      cumulative += batch.length;
       newCanonical += stats.newCanonical;
       clonesLinked += stats.clonesLinked;
       keyConflicts += stats.keyConflicts;
       pageNum++;
 
       await upsertCursor({
-        cursorKey,
+        cursorKey: stream.cursorKey,
         source: "passnownow",
         subjectCode: "MULTI",
-        examBody: "WAEC",
+        examBody: stream.examHint,
         nextPage: pageNum,
         totalHarvested: cumulative,
-        status: "active",
+        status: data.length < 25 ? "completed" : "active",
         updatedAt: new Date().toISOString(),
       });
-      continue;
+
+      if (data.length < 25) break;
+      await new Promise((r) => setTimeout(r, 500));
     }
-
-    const batch: RawHarvestedQuestion[] = [];
-    for (const post of data) {
-      const qs = extractMcqsFromHtmlArticle(
-        post.title?.rendered ?? "",
-        post.content?.rendered ?? "",
-        post.link,
-        `passnownow:${post.id}`,
-        "WAEC"
-      );
-      batch.push(...qs);
-    }
-
-    const stats = await ingestor.ingestBatch(batch);
-    pagesCrawled++;
-    fetched += batch.length;
-    cumulative += batch.length;
-    newCanonical += stats.newCanonical;
-    clonesLinked += stats.clonesLinked;
-    keyConflicts += stats.keyConflicts;
-    pageNum++;
-
-    await upsertCursor({
-      cursorKey,
-      source: "passnownow",
-      subjectCode: "MULTI",
-      examBody: "WAEC",
-      nextPage: pageNum,
-      totalHarvested: cumulative,
-      status: data.length < 25 ? "completed" : "active",
-      updatedAt: new Date().toISOString(),
-    });
-
-    if (data.length < 25) break;
-    await new Promise((r) => setTimeout(r, 600));
   }
 
   return { pagesCrawled, fetched, newCanonical, clonesLinked, keyConflicts, hasMoreWork };

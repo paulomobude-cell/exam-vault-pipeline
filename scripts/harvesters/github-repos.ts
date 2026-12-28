@@ -16,16 +16,10 @@ interface GithubTreeRepoTarget {
   branch: string;
   pathPrefix: string;
   allowedFilenameRegex: RegExp;
+  excludedPathRegex?: RegExp;
   isPythonDictLiteral?: boolean;
 }
 
-/**
- * Direct high-yield open JSON files across public Nigerian exam repositories:
- * - Fuhad912/ThinkRight (15 JAMB subjects)
- * - Tolu23456/Naija_Academy (multi-year JAMB CBT bank)
- * - zero7065/Exampadi (master-bank JAMB, WAEC, NECO, Post-UTME + 9 subject seed batches)
- * - VicThagOd/Campus-Guide (14 large JAMB JSON subject vaults, ~12 MB of questions + solutions + diagrams)
- */
 const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
   // ThinkRight
   { cursorKey: "gh:ThinkRight:english", rawUrl: "https://raw.githubusercontent.com/Fuhad912/ThinkRight/main/data/english.json", defaultSubject: "ENG", defaultExam: "JAMB" },
@@ -47,7 +41,7 @@ const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
   // Naija_Academy
   { cursorKey: "gh:NaijaAcademy:cbt", rawUrl: "https://raw.githubusercontent.com/Tolu23456/Naija_Academy/main/cbt_questions.json", defaultExam: "JAMB" },
 
-  // Campus-Guide (Large JAMB vaults with solutions & ALOC Cloudinary diagram links)
+  // Campus-Guide
   { cursorKey: "gh:CampusGuide:english", rawUrl: "https://raw.githubusercontent.com/VicThagOd/Campus-Guide/main/src/data/jamb/english.json", defaultSubject: "ENG", defaultExam: "JAMB" },
   { cursorKey: "gh:CampusGuide:mathematics", rawUrl: "https://raw.githubusercontent.com/VicThagOd/Campus-Guide/main/src/data/jamb/mathematics.json", defaultSubject: "MTH", defaultExam: "JAMB" },
   { cursorKey: "gh:CampusGuide:physics", rawUrl: "https://raw.githubusercontent.com/VicThagOd/Campus-Guide/main/src/data/jamb/physics.json", defaultSubject: "PHY", defaultExam: "JAMB" },
@@ -62,7 +56,7 @@ const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
   { cursorKey: "gh:CampusGuide:geography", rawUrl: "https://raw.githubusercontent.com/VicThagOd/Campus-Guide/main/src/data/jamb/geography.json", defaultSubject: "GEO", defaultExam: "JAMB" },
   { cursorKey: "gh:CampusGuide:wounds_to_wings", rawUrl: "https://raw.githubusercontent.com/VicThagOd/Campus-Guide/main/src/data/jamb/wounds_to_wings.json", defaultSubject: "ENG", defaultExam: "JAMB" },
 
-  // Exampadi Master Banks & Multi-Exam Batches (JAMB, WAEC, NECO, Post-UTME)
+  // Exampadi Master Banks & Multi-Exam Batches
   { cursorKey: "gh:Exampadi:master:jamb", rawUrl: "https://raw.githubusercontent.com/zero7065/Exampadi/main/src/data/questions/master-bank/jamb.json", defaultExam: "JAMB" },
   { cursorKey: "gh:Exampadi:master:waec", rawUrl: "https://raw.githubusercontent.com/zero7065/Exampadi/main/src/data/questions/master-bank/waec.json", defaultExam: "WAEC" },
   { cursorKey: "gh:Exampadi:master:neco", rawUrl: "https://raw.githubusercontent.com/zero7065/Exampadi/main/src/data/questions/master-bank/neco.json", defaultExam: "NECO" },
@@ -78,15 +72,26 @@ const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
   { cursorKey: "gh:Exampadi:seed:09", rawUrl: "https://raw.githubusercontent.com/zero7065/Exampadi/main/scripts/seed-data/batch-09-theory.json", defaultExam: "WAEC" },
 ];
 
-/**
- * Multi-hundred-file GitHub repositories crawled automatically via GitHub's Git Trees REST API
- * using the built-in `GITHUB_TOKEN` (or unauthenticated public GitHub API):
- * - sam-oye/questions (~200+ year-by-year 1980–2023 JAMB & WAEC JSON and Python dict dumps)
- * - abasiono23/Knowzoneai (180+ JAMB, WAEC, and NECO paper packs across 10 subjects)
- * - VicThagOd/Campus-Guide (Post-UTME Faculty Screening batches across Engineering, Medicine, Law, Management)
- * - miwas1/Ossuary (Curated JAMB & WAEC Biology and Mathematics banks)
- */
 const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
+  {
+    cursorKeyPrefix: "gh-tree:mystudyos1",
+    owner: "mystudyos",
+    repo: "mystudyos1",
+    branch: "main",
+    pathPrefix: "Json/",
+    allowedFilenameRegex: /\.json$/i,
+    // Strictly exclude BECE / JSS files
+    excludedPathRegex: /Json\/BECE\//i,
+  },
+  {
+    cursorKeyPrefix: "gh-tree:exam-prep-ng",
+    owner: "donne4real",
+    repo: "exam-prep-ng",
+    branch: "main",
+    pathPrefix: "public/data/banks/",
+    // Only senior JAMB, WAEC, NECO banks (skip bece-*.json)
+    allowedFilenameRegex: /^(?:jamb|waec|neco)-[a-z-]+\.json$/i,
+  },
   {
     cursorKeyPrefix: "gh-tree:Knowzoneai",
     owner: "abasiono23",
@@ -140,29 +145,31 @@ export function normalizeArbitraryJsonItem(
   if (!item || typeof item !== "object") return null;
 
   const rawStem = String(
-    item.question ?? item.stem ?? item.q ?? item.questionText ?? item.prompt ?? item.text ?? ""
+    item.question ?? item.stem ?? item.q ?? item.questionText ?? item.prompt ?? item.body ?? item.text ?? ""
   ).trim();
   if (!rawStem || rawStem.length < 4) return null;
-  const stemMd = /<[a-z][\s\S]*>/i.test(rawStem) ? cleanHtmlFragmentToMd(rawStem) : rawStem;
+  const stemMd =
+    /<[a-z][\s\S]*>|\\[\(\[]/i.test(rawStem) ? cleanHtmlFragmentToMd(rawStem) : rawStem;
 
   const options: Array<{ key: string; textMd: string }> = [];
   const letters = ["A", "B", "C", "D", "E"];
+  const rawOpts = item.options ?? item.choices ?? null;
 
-  if (Array.isArray(item.options)) {
-    item.options.forEach((opt: any, i: number) => {
+  if (Array.isArray(rawOpts)) {
+    rawOpts.forEach((opt: any, i: number) => {
       if (i >= 5) return;
       const text =
         typeof opt === "string"
           ? opt
-          : String(opt?.text ?? opt?.textMd ?? opt?.value ?? opt?.option ?? opt?.label ?? "");
-      const cleaned = text.trim().replace(/^[A-Ea-e][.)]\s*/, "");
+          : String(opt?.text ?? opt?.textMd ?? opt?.value ?? opt?.option ?? opt?.label ?? opt?.content ?? "");
+      const cleaned = cleanHtmlFragmentToMd(text.trim().replace(/^[A-Ea-e][.):]\s*/, ""));
       if (cleaned) options.push({ key: letters[i], textMd: cleaned });
     });
-  } else if (item.options && typeof item.options === "object") {
-    for (const k of Object.keys(item.options)) {
+  } else if (rawOpts && typeof rawOpts === "object") {
+    for (const k of Object.keys(rawOpts)) {
       const cleanK = k.trim().toUpperCase().replace(/^OPTION_?/i, "");
-      if (letters.includes(cleanK) && item.options[k] !== null && item.options[k] !== undefined) {
-        const val = String(item.options[k]).trim();
+      if (letters.includes(cleanK) && rawOpts[k] !== null && rawOpts[k] !== undefined) {
+        const val = cleanHtmlFragmentToMd(String(rawOpts[k]).trim());
         if (val) options.push({ key: cleanK, textMd: val });
       }
     }
@@ -172,13 +179,12 @@ export function normalizeArbitraryJsonItem(
       if (item[k]) {
         const keyLetter = k.slice(-1).toUpperCase();
         if (!options.some((o) => o.key === keyLetter)) {
-          options.push({ key: keyLetter, textMd: String(item[k]).trim() });
+          options.push({ key: keyLetter, textMd: cleanHtmlFragmentToMd(String(item[k]).trim()) });
         }
       }
     }
   }
 
-  // Handle numeric indices (0..4) OR letter answers ('A'..'E') OR full option-text matches
   let answerKey: string | null = null;
   const numericIdx =
     typeof item.answerIndex === "number"
@@ -198,31 +204,34 @@ export function normalizeArbitraryJsonItem(
       item.correct_option ??
       item.correctOption ??
       item.correctAnswer ??
+      item.correct_answer ??
       item.key ??
       item.answers ??
       item.answer ??
       null;
 
     if (rawAns !== null && rawAns !== undefined) {
-      const s = String(rawAns).trim();
+      const s = String(rawAns).trim().replace(/^[(\[]?([A-Ea-e])[)\].]$/, "$1");
       if (/^[A-Ea-e]$/.test(s)) {
         answerKey = s.toUpperCase();
       } else if (/^[0-4]$/.test(s) && typeof rawAns !== "string") {
         answerKey = letters[Number(s)] ?? null;
       } else {
-        const matchedOpt = options.find((o) => o.textMd.toLowerCase() === s.toLowerCase());
+        const strippedAns = cleanHtmlFragmentToMd(s.replace(/^[A-Ea-e][.):]\s*/, ""));
+        const matchedOpt = options.find((o) => o.textMd.toLowerCase() === strippedAns.toLowerCase());
         if (matchedOpt) answerKey = matchedOpt.key;
       }
     }
   }
 
-  const subjectCode = normalizeSubjectCode(
-    String(item.subject ?? item.subjectSlug ?? item.subjectCode ?? fallbackSubject)
-  );
+  const subjectCode =
+    normalizeSubjectCode(String(item.subject ?? item.subjectSlug ?? item.subjectCode ?? fallbackSubject)) ||
+    normalizeSubjectCode(fallbackSubject);
+  if (!subjectCode) return null;
 
   const rawExamField = Array.isArray(item.exam)
     ? item.exam[0]
-    : (item.exam ?? item.exam_type ?? item.examType ?? item.type ?? fallbackExam);
+    : (item.exam ?? item.exam_type ?? item.examType ?? item.board ?? item.type ?? fallbackExam);
   const { examBody, institutionCode } = normalizeExamBody(String(rawExamField ?? fallbackExam));
 
   const examYear = Number.parseInt(String(item.year ?? item.exam_year ?? item.examYear ?? "0"), 10) || 0;
@@ -256,23 +265,21 @@ export function normalizeArbitraryJsonItem(
   };
 }
 
-/**
- * Extracts array of question objects from any JSON wrapper shape:
- * [...], { questions: [...] }, { data: [...] }, { items: [...] }, or { sections: [{ questions: [...] }] }
- */
 function extractQuestionArrayFromJson(
   parsed: any
 ): { items: any[]; topExam?: string; topSubject?: string; topYear?: number } {
   if (Array.isArray(parsed)) return { items: parsed };
   if (!parsed || typeof parsed !== "object") return { items: [] };
 
-  const topExam = typeof parsed.exam === "string" ? parsed.exam : undefined;
+  const topExam = typeof parsed.exam === "string" ? parsed.exam : typeof parsed.board === "string" ? parsed.board : undefined;
   const topSubject = typeof parsed.subject === "string" ? parsed.subject : undefined;
   const topYear = typeof parsed.year === "number" ? parsed.year : undefined;
 
-  if (Array.isArray(parsed.questions)) return { items: parsed.questions, topExam, topSubject, topYear };
-  if (Array.isArray(parsed.data)) return { items: parsed.data, topExam, topSubject, topYear };
-  if (Array.isArray(parsed.items)) return { items: parsed.items, topExam, topSubject, topYear };
+  for (const key of ["questions", "data", "items", "bank", "records", "pool"]) {
+    if (Array.isArray(parsed[key])) {
+      return { items: parsed[key], topExam, topSubject, topYear };
+    }
+  }
 
   if (Array.isArray(parsed.sections)) {
     const flat: any[] = [];
@@ -285,13 +292,16 @@ function extractQuestionArrayFromJson(
     return { items: flat, topExam, topSubject, topYear };
   }
 
+  // Fallback: pick first array property whose elements look like question objects
+  for (const val of Object.values(parsed)) {
+    if (Array.isArray(val) && val.length > 0 && typeof val[0] === "object") {
+      return { items: val, topExam, topSubject, topYear };
+    }
+  }
+
   return { items: [] };
 }
 
-/**
- * Safely parses Python list-of-dict past question files (e.g. sam-oye/questions/*.py)
- * without executing Python or eval(), converting single-quoted Python dicts into valid JSON objects.
- */
 function parsePythonQuestionDicts(pySource: string): any[] {
   const out: any[] = [];
   const dictBlocks = pySource.match(/\{[^{}]*'question'\s*:[^{}]*(?:\{[^{}]*\}[^{}]*)?\}/g) ?? [];
@@ -333,28 +343,35 @@ function inferMetaFromRepoPath(filePath: string): { subject: string; exam: strin
   else if (lower.includes("waec") || /\/wques/.test(lower)) exam = "WAEC";
   else if (lower.includes("faculty") || lower.includes("putme") || lower.includes("post")) exam = "POST_UTME";
 
-  let subject = "ENG";
-  const segments = lower.split(/[\/\-_.]+/);
-  for (const seg of segments) {
-    if (["jamb", "waec", "neco", "subject", "uploaded", "apps", "server", "data", "exams", "json", "py"].includes(seg)) {
-      continue;
-    }
-    if (
-      /^(english|math|mathematics|mth|physics|phy|chemistry|chem|biology|bio|biol|economics|government|commerce|literature|geography|accounting|crs|crk|irs|irk|agriculture|history|civic|computer)$/.test(
-        seg
-      )
-    ) {
-      subject = normalizeSubjectCode(seg);
-      break;
+  const baseName = (filePath.split("/").pop() ?? "")
+    .replace(/\.(?:json|py)$/i, "")
+    .replace(/^(?:jamb|waec|neco)[-_]/i, "")
+    .replace(/[-_]p\d+$/i, "");
+
+  let subject = normalizeSubjectCode(baseName);
+
+  if (!subject) {
+    const segments = lower.split(/[\/\-_.]+/);
+    for (const seg of segments) {
+      if (["jamb", "waec", "neco", "json", "public", "data", "banks", "subject", "uploaded", "apps", "server", "exams", "py"].includes(seg)) {
+        continue;
+      }
+      const mapped = normalizeSubjectCode(seg);
+      if (mapped) {
+        subject = mapped;
+        break;
+      }
     }
   }
 
-  if (/chem/.test(lower)) subject = "CHM";
-  else if (/phy/.test(lower)) subject = "PHY";
-  else if (/mth|math/.test(lower)) subject = "MTH";
-  else if (/bio/.test(lower)) subject = "BIO";
-  else if (/geo/.test(lower)) subject = "GEO";
-  else if (/eng/.test(lower)) subject = "ENG";
+  if (!subject) {
+    if (/chem/.test(lower)) subject = "CHM";
+    else if (/phy/.test(lower)) subject = "PHY";
+    else if (/mth|math/.test(lower)) subject = "MTH";
+    else if (/bio/.test(lower)) subject = "BIO";
+    else if (/geo/.test(lower)) subject = "GEO";
+    else subject = "ENG";
+  }
 
   return { subject, exam, year };
 }
@@ -362,7 +379,7 @@ function inferMetaFromRepoPath(filePath: string): { subject: string; exam: strin
 async function fetchGithubRepoTreeFiles(target: GithubTreeRepoTarget): Promise<string[]> {
   const headers: Record<string, string> = {
     Accept: "application/vnd.github+json",
-    "User-Agent": "ExamVaultHarvester/3.1",
+    "User-Agent": "ExamVaultHarvester/3.2",
   };
   if (process.env.GH_TOKEN) {
     headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
@@ -379,6 +396,7 @@ async function fetchGithubRepoTreeFiles(target: GithubTreeRepoTarget): Promise<s
     .filter((node) => {
       if (node.type !== "blob") return false;
       if (!node.path.startsWith(target.pathPrefix)) return false;
+      if (target.excludedPathRegex && target.excludedPathRegex.test(node.path)) return false;
       const base = node.path.split("/").pop() ?? "";
       return target.allowedFilenameRegex.test(base);
     })
@@ -387,7 +405,7 @@ async function fetchGithubRepoTreeFiles(target: GithubTreeRepoTarget): Promise<s
 
 export async function harvestGithubDatasets(
   ingestor: VaultIngestor,
-  deadlineEpochMs = Date.now() + 60 * 60 * 1000
+  deadlineEpochMs = Date.now() + 50 * 60 * 1000
 ) {
   const cursors = await loadCursors();
   const completedKeys = new Set(cursors.filter((c) => c.status === "completed").map((c) => c.cursorKey));
@@ -398,7 +416,6 @@ export async function harvestGithubDatasets(
   let keyConflicts = 0;
   let hasMoreWork = false;
 
-  // 1. Harvest direct high-yield multi-MB JSON files
   for (const src of SEED_GITHUB_FILES) {
     if (completedKeys.has(src.cursorKey)) continue;
     if (Date.now() >= deadlineEpochMs) {
@@ -408,10 +425,7 @@ export async function harvestGithubDatasets(
 
     try {
       const res = await fetch(src.rawUrl, { signal: AbortSignal.timeout(30_000) });
-      if (!res.ok) {
-        console.warn(`[GitHubDataset] Skip ${src.cursorKey}: HTTP ${res.status}`);
-        continue;
-      }
+      if (!res.ok) continue;
       const parsed = await res.json();
       const { items, topExam, topSubject, topYear } = extractQuestionArrayFromJson(parsed);
 
@@ -444,16 +458,12 @@ export async function harvestGithubDatasets(
         status: "completed",
         updatedAt: new Date().toISOString(),
       });
-
-      console.log(
-        `[GitHubDataset] ${src.cursorKey}: ${normalized.length} parsed (+${stats.newCanonical} new, ${stats.clonesLinked} clones)`
-      );
+      console.log(`[GitHubDataset] ${src.cursorKey}: ${normalized.length} parsed (+${stats.newCanonical} new)`);
     } catch (err) {
       console.warn(`[GitHubDataset] Failed ${src.cursorKey}:`, err);
     }
   }
 
-  // 2. Harvest multi-hundred-file GitHub tree repositories (Knowzoneai, sam-oye/questions, Campus-Guide Post-UTME, Ossuary)
   for (const target of TREE_REPO_TARGETS) {
     const repoDoneKey = `${target.cursorKeyPrefix}:__ALL__`;
     if (completedKeys.has(repoDoneKey)) continue;

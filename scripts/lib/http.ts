@@ -11,6 +11,9 @@ export const USER_AGENT_POOL = [
 
 export interface RuntimeConfig {
   updatedAt: string;
+  continuousLoopEnabled: boolean;
+  loopBreakSeconds: number;
+  idleBreakSeconds: number;
   userAgentIndex: number;
   requestDelayMs: number;
   maxPagesPerAdapter: number;
@@ -22,19 +25,41 @@ export interface RuntimeConfig {
 export function loadRuntimeConfigSync(): RuntimeConfig {
   try {
     const raw = fs.readFileSync(path.resolve("vault/ledger/runtime-config.json"), "utf8");
-    return JSON.parse(raw) as RuntimeConfig;
+    const parsed = JSON.parse(raw) as Partial<RuntimeConfig>;
+    return {
+      updatedAt: parsed.updatedAt ?? new Date().toISOString(),
+      continuousLoopEnabled: parsed.continuousLoopEnabled ?? true,
+      loopBreakSeconds: parsed.loopBreakSeconds ?? 60,
+      idleBreakSeconds: parsed.idleBreakSeconds ?? 300,
+      userAgentIndex: parsed.userAgentIndex ?? 0,
+      requestDelayMs: parsed.requestDelayMs ?? 600,
+      maxPagesPerAdapter: parsed.maxPagesPerAdapter ?? 60,
+      forcePlaywrightAdapters: parsed.forcePlaywrightAdapters ?? [],
+      adapterPriorityOrder: parsed.adapterPriorityOrder ?? [
+        "inbox",
+        "github-datasets",
+        "passnownow",
+        "assure",
+        "nigerian-scholars",
+        "public-classroom",
+      ],
+      lastTuningAction: parsed.lastTuningAction ?? "Default config",
+    };
   } catch {
     return {
       updatedAt: new Date().toISOString(),
+      continuousLoopEnabled: true,
+      loopBreakSeconds: 60,
+      idleBreakSeconds: 300,
       userAgentIndex: 0,
-      requestDelayMs: 450,
+      requestDelayMs: 600,
       maxPagesPerAdapter: 60,
       forcePlaywrightAdapters: [],
       adapterPriorityOrder: [
         "inbox",
         "github-datasets",
-        "assure",
         "passnownow",
+        "assure",
         "nigerian-scholars",
         "public-classroom",
       ],
@@ -43,11 +68,31 @@ export function loadRuntimeConfigSync(): RuntimeConfig {
   }
 }
 
+const WAF_BLOCK_PATTERNS =
+  /Just a moment\.\.\.|cf-browser-verification|cf-turnstile|_cf_chl_opt|challenge-platform|Attention Required!|Verify you are human|Access denied|sucuri_cloudproxy_js|Checking your browser/i;
+
+export function isWafChallengeOrBlock(status: number, bodyText: string): boolean {
+  if (status === 401 || status === 403 || status === 429 || status === 503) return true;
+  if (WAF_BLOCK_PATTERNS.test(bodyText)) return true;
+  return false;
+}
+
 let sharedBrowser: Browser | null = null;
 
+async function getStealthBrowser(): Promise<Browser> {
+  if (!sharedBrowser) {
+    sharedBrowser = await chromium.launch({
+      headless: true,
+      args: ["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+    });
+  }
+  return sharedBrowser;
+}
+
 /**
- * Shared HTTP fetcher wired to vault/ledger/runtime-config.json so the hourly self-tuner
- * can rotate User-Agents, adjust polite delays, or force Playwright Chromium per adapter.
+ * Shared HTTP fetcher wired to vault/ledger/runtime-config.json.
+ * Accurately flags HTTP 403/429/503 and Cloudflare Turnstile pages as `blocked: true`
+ * so cursors are never falsely marked 'completed' on datacenter IP challenges.
  */
 export async function fetchHtmlWithFallback(
   url: string,
@@ -72,11 +117,9 @@ export async function fetchHtmlWithFallback(
       });
 
       if (res.status === 404) return { html: null, blocked: false, status: 404 };
-      if (res.ok) {
-        const text = await res.text();
-        if (!text.includes("Just a moment...") && !text.includes("cf-browser-verification")) {
-          return { html: text, blocked: false, status: res.status };
-        }
+      const text = await res.text();
+      if (res.ok && !isWafChallengeOrBlock(res.status, text)) {
+        return { html: text, blocked: false, status: res.status };
       }
     } catch {
       // Fall through to Playwright Chromium fallback
@@ -88,19 +131,24 @@ export async function fetchHtmlWithFallback(
   }
 
   try {
-    if (!sharedBrowser) {
-      sharedBrowser = await chromium.launch({ headless: true });
-    }
-    const context = await sharedBrowser.newContext({ userAgent: ua });
+    const browser = await getStealthBrowser();
+    const context = await browser.newContext({
+      userAgent: ua,
+      viewport: { width: 1366, height: 768 },
+      locale: "en-NG",
+    });
+    await context.addInitScript(() => {
+      Object.defineProperty(navigator, "webdriver", { get: () => false });
+    });
     const page = await context.newPage();
     const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30_000 });
-    await page.waitForTimeout(Math.max(1200, cfg.requestDelayMs));
+    await page.waitForTimeout(Math.max(1800, cfg.requestDelayMs));
     const html = await page.content();
     const status = resp?.status() ?? 200;
     await context.close();
 
     if (status === 404) return { html: null, blocked: false, status: 404 };
-    if (html.includes("Just a moment...") || html.includes("Access denied")) {
+    if (isWafChallengeOrBlock(status, html)) {
       return { html: null, blocked: true, status };
     }
     return { html, blocked: false, status };
@@ -109,26 +157,69 @@ export async function fetchHtmlWithFallback(
   }
 }
 
+/**
+ * Fetches JSON (such as WordPress /wp-json/wp/v2/posts) via native fetch first,
+ * falling back to headless Chromium if an upstream WAF blocks Node's TLS fingerprint.
+ */
 export async function fetchJsonWithHeaders<T = any>(
   url: string,
-  extraHeaders: Record<string, string> = {}
-): Promise<{ data: T | null; headers: Headers | null; status: number }> {
+  extraHeaders: Record<string, string> = {},
+  adapterName?: string
+): Promise<{ data: T | null; headers: Headers | null; status: number; blocked: boolean }> {
   const cfg = loadRuntimeConfigSync();
   const ua = USER_AGENT_POOL[cfg.userAgentIndex % USER_AGENT_POOL.length];
+  const forcePlaywright = Boolean(adapterName) && cfg.forcePlaywrightAdapters.includes(adapterName!);
+
+  if (!forcePlaywright) {
+    try {
+      const res = await fetch(url, {
+        headers: {
+          "User-Agent": ua,
+          Accept: "application/json,text/plain,*/*",
+          ...extraHeaders,
+        },
+        signal: AbortSignal.timeout(25_000),
+      });
+      if (res.status === 400 || res.status === 404) {
+        return { data: null, headers: res.headers, status: res.status, blocked: false };
+      }
+      const rawText = await res.text();
+      if (res.ok && !isWafChallengeOrBlock(res.status, rawText)) {
+        return { data: JSON.parse(rawText) as T, headers: res.headers, status: res.status, blocked: false };
+      }
+    } catch {
+      // Fall through to Playwright JSON extraction
+    }
+  }
+
   try {
-    const res = await fetch(url, {
-      headers: {
-        "User-Agent": ua,
-        Accept: "application/json",
-        ...extraHeaders,
-      },
-      signal: AbortSignal.timeout(25_000),
+    const browser = await getStealthBrowser();
+    const context = await browser.newContext({
+      userAgent: ua,
+      viewport: { width: 1366, height: 768 },
+      locale: "en-NG",
     });
-    if (!res.ok) return { data: null, headers: res.headers, status: res.status };
-    const data = (await res.json()) as T;
-    return { data, headers: res.headers, status: res.status };
+    await context.addInitScript(() => {
+      Object.defineProperty(navigator, "webdriver", { get: () => false });
+    });
+    const page = await context.newPage();
+    const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30_000 });
+    await page.waitForTimeout(1500);
+    const status = resp?.status() ?? 200;
+    if (status === 400 || status === 404) {
+      await context.close();
+      return { data: null, headers: null, status, blocked: false };
+    }
+    const bodyText = await page.evaluate(() => document.body?.innerText ?? "");
+    await context.close();
+
+    if (isWafChallengeOrBlock(status, bodyText)) {
+      return { data: null, headers: null, status, blocked: true };
+    }
+    const parsed = JSON.parse(bodyText.trim()) as T;
+    return { data: parsed, headers: null, status, blocked: false };
   } catch {
-    return { data: null, headers: null, status: 0 };
+    return { data: null, headers: null, status: 0, blocked: true };
   }
 }
 

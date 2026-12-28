@@ -1,18 +1,21 @@
 {
-  "updatedAt": "2026-12-28T14:43:08.327Z",
+  "updatedAt": "2026-12-28T15:02:00.000Z",
+  "continuousLoopEnabled": true,
+  "loopBreakSeconds": 60,
+  "idleBreakSeconds": 300,
   "userAgentIndex": 1,
-  "requestDelayMs": 800,
+  "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
     "assure"
   ],
   "adapterPriorityOrder": [
     "inbox",
-    "assure",
-    "passnownow",
     "github-datasets",
+    "passnownow",
+    "assure",
     "nigerian-scholars",
     "public-classroom"
   ],
-  "lastTuningAction": "Rotated User-Agent pool index to #1 due to 3 blocked cursor(s). | Increased requestDelayMs backoff to 800ms. | Enabled direct Playwright Chromium bypass for adapter 'assure'. | Re-ordered adapter priority to [inbox -> assure -> passnownow -> github-datasets -> nigerian-scholars -> public-classroom] so unfinished sources drain first."
+  "lastTuningAction": "Armed continuous self-relay loop (60s active break / 300s idle break) + added 78 new WAEC/NECO/JAMB GitHub banks."
 }
