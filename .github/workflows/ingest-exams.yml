@@ -1,4 +1,4 @@
-name: Exam Vault Harvester (Hourly Self-Tuning)
+name: Exam Vault Harvester (Continuous Self-Relay)
 
 on:
   push:
@@ -7,8 +7,9 @@ on:
       - "inbox/**.json"
       - "inbox/**.jsonl"
   schedule:
-    # Runs every 1 hour on the hour: audits previous run, self-tunes runtime-config.json, and harvests next batch
-    - cron: "0 * * * *"
+    # Dead-man's-switch watchdog every 5 minutes (GitHub's shortest allowed cron interval).
+    # Concurrency lock below ensures it never collides with an active self-relaying run!
+    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       source:
@@ -30,7 +31,7 @@ on:
         default: ""
         type: string
       max_pages:
-        description: "Optional override for max pages per adapter (leave blank to use hourly auto-tuned value)"
+        description: "Optional override for max pages per adapter (leave blank to use auto-tuned value)"
         required: false
         default: ""
         type: string
@@ -68,7 +69,7 @@ jobs:
           npm install
           npx playwright install --with-deps chromium
 
-      - name: Hourly Monitor & Auto-Tune (unblock cursors, rotate UA, tune rate/priority)
+      - name: Monitor & Auto-Tune (heal zero-harvest cursors, rotate UA, tune rate/priority)
         run: npx tsx scripts/hourly-autotune.ts
 
       - name: Harvest existing published questions, answers, explanations & diagrams (Zero AI)
@@ -86,13 +87,13 @@ jobs:
           git config user.email "actions@github.com"
           git add -A vault inbox docs/telemetry.json VAULT_REPORT.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore(vault): hourly auto-tune & harvest sync [skip ci]"
+            git commit -m "chore(vault): continuous auto-tune & harvest sync [skip ci]"
             git pull --rebase origin main || true
             git push origin HEAD:main
           else
             echo "No new question deltas to commit."
           fi
 
-      - name: Update Live Monitor GitHub Issue
+      - name: Update Live Monitor Issue & Self-Relay Next Run After 1-5 Min Break
         if: always()
         run: npx tsx scripts/monitor-watchdog.ts || true
