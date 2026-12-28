@@ -4,6 +4,7 @@ import crypto from "node:crypto";
 import { Browser, chromium, request as playwrightRequest } from "playwright";
 import {
   huntAndValidateFreeProxies,
+  isTrueWafInterstitial,
   loadCachedHuntedProxiesSync,
   ProxyTier,
 } from "./proxy-hunter.js";
@@ -81,8 +82,8 @@ const PROXY_HEALTH_PATH = path.resolve("vault/ledger/proxy-health.json");
 const DEFAULT_ADAPTER_ORDER = [
   "inbox",
   "github-datasets",
-  "myschoolgist",
   "passnownow",
+  "myschoolgist",
   "assure",
   "public-classroom",
 ];
@@ -173,10 +174,6 @@ export function parseSingleProxyToken(rawToken: string): ParsedProxyEndpoint | n
   }
 }
 
-/**
- * Merges any optional `CRAWL_PROXY_POOL` / `CRAWL_PROXY_URL` secret proxies with the
- * autonomously hunted & live-verified free proxy pool in `/tmp/exam-vault-hunted-proxies.json`.
- */
 export function getConfiguredProxyPool(): ParsedProxyEndpoint[] {
   const seen = new Set<string>();
   const endpoints: ParsedProxyEndpoint[] = [];
@@ -225,6 +222,11 @@ export function isUnproxiedAzureRunner(): boolean {
   return onGhHosted && !hasConfiguredProxyPool();
 }
 
+/**
+ * Only domains that actively block GitHub Actions Azure AS8075 IPs route through free proxies first.
+ * Open domains (`passnownow.com`, `myschoolgist.com`) go direct-first at full gigabit runner speed
+ * and only fall back to the proxy pool if direct is ever challenged!
+ */
 const STRICT_WAF_DOMAINS = /myschool\.ng|assure\.ng/i;
 
 class ProxyPoolManager {
@@ -278,7 +280,7 @@ class ProxyPoolManager {
         wafBlocks: prev?.wafBlocks ?? 0,
         authErrors: prev?.authErrors ?? 0,
         consecutiveFailures: prev?.consecutiveFailures ?? 0,
-        ewmaLatencyMs: prev?.ewmaLatencyMs ?? 1200,
+        ewmaLatencyMs: prev?.ewmaLatencyMs ?? 1500,
         status: prev?.status ?? "healthy",
         cooldownUntil: prev?.cooldownUntil ?? null,
         lastOutcome: prev?.lastOutcome ?? "verified-ready",
@@ -306,15 +308,12 @@ class ProxyPoolManager {
     return count;
   }
 
-  /**
-   * Automatically hunts fresh proxies if the pool is empty or if >=80% of hunted proxies burned out mid-run.
-   */
   async ensurePoolReplenished(): Promise<void> {
     this.reloadFromSources();
     const healthyCount = this.countAvailableHealthy();
     const nowMs = Date.now();
 
-    if (healthyCount >= 4) return;
+    if (healthyCount >= 3) return;
     if (nowMs - this.lastReplenishEpochMs < 8 * 60_000 && this.pool.length > 0) return;
 
     this.lastReplenishEpochMs = nowMs;
@@ -357,20 +356,19 @@ class ProxyPoolManager {
 
       const tierBonus =
         ep.tier === "secret_priority"
-          ? 0.55
+          ? 0.6
           : ep.tier === "waf_piercer"
             ? isStrictTarget
-              ? 0.45
-              : 0.2
+              ? 0.5
+              : 0.25
             : 0;
 
-      const socksBonus = ep.playwrightConfig.server.startsWith("socks5://") ? 0.08 : 0;
       const successRate = rec.totalRequests >= 2 ? rec.successes / rec.totalRequests : 0.8;
       const streakPenalty = rec.consecutiveFailures * 0.3;
-      const latencyPenalty = Math.min(0.25, rec.ewmaLatencyMs / 22_000);
+      const latencyPenalty = Math.min(0.25, rec.ewmaLatencyMs / 25_000);
       const rotationTieBreaker = (n - rotationRank) / (n * 12);
 
-      const score = successRate + tierBonus + socksBonus - streakPenalty - latencyPenalty + rotationTieBreaker;
+      const score = successRate + tierBonus - streakPenalty - latencyPenalty + rotationTieBreaker;
       available.push({ ep, score });
     });
 
@@ -421,7 +419,6 @@ class ProxyPoolManager {
     else if (kind === "proxy_auth") rec.authErrors++;
     else rec.networkFailures++;
 
-    // Fast quarantine on free relays so dead/burned IPs step aside immediately for the next healthy relay
     let cooldownMinutes = 0;
     if (kind === "proxy_auth" || detailStatus === 407) {
       cooldownMinutes = 60;
@@ -494,19 +491,13 @@ export function loadProxyHealthLedgerSync(): ProxyHealthLedger | null {
   }
 }
 
-const WAF_BLOCK_PATTERNS =
-  /Just a moment\.\.\.|cf-browser-verification|cf-turnstile|_cf_chl_opt|challenge-platform|Attention Required!|Verify you are human|Access denied|sucuri_cloudproxy_js|Checking your browser/i;
-
 export function isWafChallengeOrBlock(status: number, bodyText: string): boolean {
-  if (status === 401 || status === 403 || status === 429 || status === 503) return true;
-  if (WAF_BLOCK_PATTERNS.test(bodyText)) return true;
-  return false;
+  return isTrueWafInterstitial(status, bodyText);
 }
 
 const hostBlockStrikes = new Map<string, number>();
 
 function getHostThreshold(): number {
-  // Give multi-proxy rotation 4 full URL strikes before opening host circuit breaker
   return hasConfiguredProxyPool() ? 4 : 2;
 }
 
@@ -539,22 +530,45 @@ function recordHostOutcome(url: string, blocked: boolean) {
 }
 
 let sharedBrowser: Browser | null = null;
-let sharedBrowserPerContextProxyMode = false;
+let sharedBrowserKey = "";
 
-async function getStealthBrowser(usePerContextProxy: boolean): Promise<Browser> {
-  if (sharedBrowser && sharedBrowserPerContextProxyMode !== usePerContextProxy) {
+/**
+ * Chromium handles per-context switching cleanly for `http://` proxies, whereas `socks5://` relays
+ * require launch-level `--proxy-server=socks5://...` so Chromium tunnels DNS + TLS natively without leaking or dropping.
+ */
+async function getStealthBrowserForProxy(proxy?: ParsedProxyEndpoint): Promise<{
+  browser: Browser;
+  needsContextProxy: boolean;
+}> {
+  const isSocks = Boolean(proxy?.playwrightConfig.server.startsWith("socks"));
+  const desiredKey = !proxy
+    ? "direct"
+    : isSocks
+      ? `socks:${proxy.playwrightConfig.server}`
+      : "http-per-context";
+
+  if (sharedBrowser && sharedBrowserKey !== desiredKey) {
     await sharedBrowser.close().catch(() => {});
     sharedBrowser = null;
   }
+
   if (!sharedBrowser) {
-    sharedBrowserPerContextProxyMode = usePerContextProxy;
+    sharedBrowserKey = desiredKey;
     sharedBrowser = await chromium.launch({
       headless: true,
       args: ["--disable-blink-features=AutomationControlled", "--no-sandbox"],
-      ...(usePerContextProxy ? { proxy: { server: "http://per-context" } } : {}),
+      ...(desiredKey === "http-per-context"
+        ? { proxy: { server: "http://per-context" } }
+        : isSocks && proxy
+          ? { proxy: proxy.playwrightConfig }
+          : {}),
     });
   }
-  return sharedBrowser;
+
+  return {
+    browser: sharedBrowser,
+    needsContextProxy: Boolean(proxy) && !isSocks,
+  };
 }
 
 async function performFastHttpGet(
@@ -563,7 +577,6 @@ async function performFastHttpGet(
   timeoutMs: number,
   proxy?: ParsedProxyEndpoint
 ): Promise<{ status: number; text: string; headersMap: Record<string, string> }> {
-  // Refuse plaintext http:// target URLs over public relays so operators cannot inspect or alter traffic
   if (proxy?.isUntrustedPublicRelay && !url.toLowerCase().startsWith("https://")) {
     throw new Error("Refusing non-HTTPS target URL over public proxy relay");
   }
@@ -584,7 +597,6 @@ async function performFastHttpGet(
   const reqCtx = await playwrightRequest.newContext({
     proxy: proxy.playwrightConfig,
     extraHTTPHeaders: headers,
-    // Enforce strict TLS certificate verification on public relays to prevent MITM tampering
     ignoreHTTPSErrors: !proxy.isUntrustedPublicRelay,
     timeout: timeoutMs,
   });
@@ -605,30 +617,33 @@ export async function fetchHtmlWithFallback(
     return { html: null, blocked: true, status: 403, circuitOpen: true };
   }
 
-  await proxyPoolManager.ensurePoolReplenished();
+  const isStrictTarget = STRICT_WAF_DOMAINS.test(url);
+  if (isStrictTarget) {
+    await proxyPoolManager.ensurePoolReplenished();
+  }
 
   const cfg = loadRuntimeConfigSync();
   const ua = USER_AGENT_POOL[cfg.userAgentIndex % USER_AGENT_POOL.length];
   const allowPlaywright = options.allowPlaywrightFallback ?? true;
   const forcePlaywright =
     Boolean(options.adapterName) && cfg.forcePlaywrightAdapters.includes(options.adapterName!);
-  const isStrictTarget = STRICT_WAF_DOMAINS.test(url);
 
-  const candidates = proxyPoolManager.selectCandidateProxies(4, url);
-  // Append direct fallback (`undefined`) ONLY for non-strict hosts when public proxies drop with network errors
-  const slots: Array<ParsedProxyEndpoint | undefined> =
-    candidates.length > 0
-      ? isStrictTarget
-        ? candidates
-        : [...candidates, undefined]
-      : [undefined];
+  const candidates = isStrictTarget
+    ? proxyPoolManager.selectCandidateProxies(4, url)
+    : proxyPoolManager.selectCandidateProxies(2, url);
+
+  // Strict WAF domains (`myschool.ng`, `assure.ng`) route proxy-only; open domains go direct-first!
+  const slots: Array<ParsedProxyEndpoint | undefined> = isStrictTarget
+    ? candidates.length > 0
+      ? candidates
+      : [undefined]
+    : [undefined, ...candidates];
 
   let lastStatus = 0;
 
   if (!forcePlaywright) {
     for (const proxy of slots) {
-      // Snappy 9.5s timeout per proxy so dead relays fail over to the next proxy rapidly
-      const attemptTimeoutMs = proxy ? Math.min(options.timeoutMs ?? 9_500, 9_500) : (options.timeoutMs ?? 18_000);
+      const attemptTimeoutMs = proxy ? Math.max(options.timeoutMs ?? 17_000, 17_000) : (options.timeoutMs ?? 18_000);
       const t0 = Date.now();
       try {
         const res = await performFastHttpGet(
@@ -677,27 +692,30 @@ export async function fetchHtmlWithFallback(
     Math.min(3, Math.max(1, proxyPoolManager.size)),
     url
   );
-  const browserSlots: Array<ParsedProxyEndpoint | undefined> =
-    browserCandidates.length > 0 ? browserCandidates : [undefined];
+  const browserSlots: Array<ParsedProxyEndpoint | undefined> = isStrictTarget
+    ? browserCandidates.length > 0
+      ? browserCandidates
+      : [undefined]
+    : [undefined, ...browserCandidates.slice(0, 1)];
 
   for (const proxy of browserSlots) {
     const t0 = Date.now();
     let context: Awaited<ReturnType<Browser["newContext"]>> | null = null;
     try {
-      const browser = await getStealthBrowser(Boolean(proxy));
+      const { browser, needsContextProxy } = await getStealthBrowserForProxy(proxy);
       context = await browser.newContext({
         userAgent: ua,
         viewport: { width: 1366, height: 768 },
         locale: "en-NG",
         ignoreHTTPSErrors: proxy ? !proxy.isUntrustedPublicRelay : true,
-        ...(proxy ? { proxy: proxy.playwrightConfig } : {}),
+        ...(needsContextProxy && proxy ? { proxy: proxy.playwrightConfig } : {}),
       });
       await context.addInitScript(() => {
         Object.defineProperty(navigator, "webdriver", { get: () => false });
       });
 
       const page = await context.newPage();
-      const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: proxy ? 18_000 : 28_000 });
+      const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 24_000 });
       await page.waitForTimeout(Math.max(1500, cfg.requestDelayMs));
       const html = await page.content();
       const status = resp?.status() ?? 200;
@@ -741,21 +759,26 @@ export async function fetchJsonWithHeaders<T = any>(
     return { data: null, headers: null, status: 403, blocked: true, circuitOpen: true };
   }
 
-  await proxyPoolManager.ensurePoolReplenished();
+  const isStrictTarget = STRICT_WAF_DOMAINS.test(url);
+  if (isStrictTarget) {
+    await proxyPoolManager.ensurePoolReplenished();
+  }
 
   const cfg = loadRuntimeConfigSync();
   const ua = USER_AGENT_POOL[cfg.userAgentIndex % USER_AGENT_POOL.length];
   const forcePlaywright =
     Boolean(adapterName) && cfg.forcePlaywrightAdapters.includes(adapterName!);
-  const isStrictTarget = STRICT_WAF_DOMAINS.test(url);
 
-  const candidates = proxyPoolManager.selectCandidateProxies(4, url);
-  const slots: Array<ParsedProxyEndpoint | undefined> =
-    candidates.length > 0
-      ? isStrictTarget
-        ? candidates
-        : [...candidates, undefined]
-      : [undefined];
+  const candidates = isStrictTarget
+    ? proxyPoolManager.selectCandidateProxies(4, url)
+    : proxyPoolManager.selectCandidateProxies(2, url);
+
+  // Direct-first for open WP-JSON endpoints (`passnownow.com`, `myschoolgist.com`) so 300KB JSON loads in 200ms!
+  const slots: Array<ParsedProxyEndpoint | undefined> = isStrictTarget
+    ? candidates.length > 0
+      ? candidates
+      : [undefined]
+    : [undefined, ...candidates];
 
   let lastStatus = 0;
 
@@ -770,7 +793,7 @@ export async function fetchJsonWithHeaders<T = any>(
             Accept: "application/json,text/plain,*/*",
             ...extraHeaders,
           },
-          proxy ? 10_000 : 20_000,
+          18_000,
           proxy
         );
         lastStatus = res.status;
@@ -798,30 +821,33 @@ export async function fetchJsonWithHeaders<T = any>(
   }
 
   const browserCandidates = proxyPoolManager.selectCandidateProxies(
-    Math.min(3, Math.max(1, proxyPoolManager.size)),
+    Math.min(2, Math.max(1, proxyPoolManager.size)),
     url
   );
-  const browserSlots: Array<ParsedProxyEndpoint | undefined> =
-    browserCandidates.length > 0 ? browserCandidates : [undefined];
+  const browserSlots: Array<ParsedProxyEndpoint | undefined> = isStrictTarget
+    ? browserCandidates.length > 0
+      ? browserCandidates
+      : [undefined]
+    : [undefined, ...browserCandidates.slice(0, 1)];
 
   for (const proxy of browserSlots) {
     const t0 = Date.now();
     let context: Awaited<ReturnType<Browser["newContext"]>> | null = null;
     try {
-      const browser = await getStealthBrowser(Boolean(proxy));
+      const { browser, needsContextProxy } = await getStealthBrowserForProxy(proxy);
       context = await browser.newContext({
         userAgent: ua,
         viewport: { width: 1366, height: 768 },
         locale: "en-NG",
         ignoreHTTPSErrors: proxy ? !proxy.isUntrustedPublicRelay : true,
-        ...(proxy ? { proxy: proxy.playwrightConfig } : {}),
+        ...(needsContextProxy && proxy ? { proxy: proxy.playwrightConfig } : {}),
       });
       await context.addInitScript(() => {
         Object.defineProperty(navigator, "webdriver", { get: () => false });
       });
 
       const page = await context.newPage();
-      const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: proxy ? 18_000 : 28_000 });
+      const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 24_000 });
       await page.waitForTimeout(1500);
       const status = resp?.status() ?? 200;
       lastStatus = status;
@@ -863,12 +889,14 @@ export async function fetchJsonWithHeaders<T = any>(
   return { data: null, headers: null, status: lastStatus, blocked: true };
 }
 
-export async function fetchBinaryBuffer(url: string, timeoutMs = 12_000): Promise<Buffer | null> {
+export async function fetchBinaryBuffer(url: string, timeoutMs = 15_000): Promise<Buffer | null> {
   const cfg = loadRuntimeConfigSync();
   const ua = USER_AGENT_POOL[cfg.userAgentIndex % USER_AGENT_POOL.length];
-  const candidates = proxyPoolManager.selectCandidateProxies(3, url);
-  const slots: Array<ParsedProxyEndpoint | undefined> =
-    candidates.length > 0 ? [...candidates, undefined] : [undefined];
+  const isStrictTarget = STRICT_WAF_DOMAINS.test(url);
+  const candidates = proxyPoolManager.selectCandidateProxies(2, url);
+  const slots: Array<ParsedProxyEndpoint | undefined> = isStrictTarget
+    ? [...candidates, undefined]
+    : [undefined, ...candidates];
 
   for (const proxy of slots) {
     const t0 = Date.now();
@@ -881,7 +909,7 @@ export async function fetchBinaryBuffer(url: string, timeoutMs = 12_000): Promis
         if (!res.ok) return null;
         return Buffer.from(await res.arrayBuffer());
       } catch {
-        return null;
+        continue;
       }
     }
 

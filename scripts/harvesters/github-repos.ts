@@ -67,6 +67,24 @@ const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
 
 const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
   {
+    cursorKeyPrefix: "gh-tree:sam-oye-json",
+    owner: "sam-oye",
+    repo: "questions",
+    branch: "master",
+    pathPrefix: "subject/",
+    allowedFilenameRegex: /^(?!test_generate)[a-z0-9_-]+\.json$/i,
+    excludedPathRegex: /all question in python/i,
+  },
+  {
+    cursorKeyPrefix: "gh-tree:sam-oye-py",
+    owner: "sam-oye",
+    repo: "questions",
+    branch: "master",
+    pathPrefix: "subject/uploaded/",
+    allowedFilenameRegex: /^(?:j?ques|j?questions)[a-z0-9_-]*\.py$/i,
+    isPythonDictLiteral: true,
+  },
+  {
     cursorKeyPrefix: "gh-tree:mystudyos1",
     owner: "mystudyos",
     repo: "mystudyos1",
@@ -92,23 +110,6 @@ const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
     allowedFilenameRegex: /^(?:jamb|waec|neco)-[a-z-]+-p\d+\.json$/i,
   },
   {
-    cursorKeyPrefix: "gh-tree:sam-oye-json",
-    owner: "sam-oye",
-    repo: "questions",
-    branch: "main",
-    pathPrefix: "subject/",
-    allowedFilenameRegex: /\.(?:json)$/i,
-  },
-  {
-    cursorKeyPrefix: "gh-tree:sam-oye-py",
-    owner: "sam-oye",
-    repo: "questions",
-    branch: "main",
-    pathPrefix: "subject/uploaded/",
-    allowedFilenameRegex: /ques.*\.py$/i,
-    isPythonDictLiteral: true,
-  },
-  {
     cursorKeyPrefix: "gh-tree:CampusGuide-putme",
     owner: "VicThagOd",
     repo: "Campus-Guide",
@@ -126,6 +127,15 @@ const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
   },
 ];
 
+function sanitizeLatexOcrArtifacts(str: string): string {
+  return str
+    .replace(/\\?extbf\{([^{}]*)\}/g, "**$1**")
+    .replace(/\\?extit\{([^{}]*)\}/g, "*$1*")
+    .replace(/\$\\?o\s*\$/g, "→")
+    .replace(/\uFFFD/g, "")
+    .trim();
+}
+
 export function normalizeArbitraryJsonItem(
   item: any,
   sourcePrefix: string,
@@ -135,9 +145,11 @@ export function normalizeArbitraryJsonItem(
 ): RawHarvestedQuestion | null {
   if (!item || typeof item !== "object") return null;
 
-  const rawStem = String(
-    item.question ?? item.stem ?? item.q ?? item.questionText ?? item.prompt ?? item.body ?? item.text ?? ""
-  ).trim();
+  const rawStem = sanitizeLatexOcrArtifacts(
+    String(
+      item.question ?? item.stem ?? item.q ?? item.questionText ?? item.prompt ?? item.body ?? item.text ?? ""
+    ).trim()
+  );
   if (!rawStem || rawStem.length < 4) return null;
   const stemMd =
     /<[a-z][\s\S]*>|\\[\(\[]/i.test(rawStem) ? cleanHtmlFragmentToMd(rawStem) : rawStem;
@@ -157,14 +169,18 @@ export function normalizeArbitraryJsonItem(
         typeof opt === "string"
           ? opt
           : String(opt?.text ?? opt?.textMd ?? opt?.value ?? opt?.option ?? opt?.label ?? opt?.content ?? "");
-      const cleaned = cleanHtmlFragmentToMd(text.trim().replace(/^[A-Ea-e][.):]\s*/, ""));
+      const cleaned = sanitizeLatexOcrArtifacts(
+        cleanHtmlFragmentToMd(text.trim().replace(/^(?:[A-Ea-e][.):]\s*|\.\s*)/, ""))
+      );
       if (cleaned) options.push({ key: optKey, textMd: cleaned });
     });
   } else if (rawOpts && typeof rawOpts === "object") {
     for (const k of Object.keys(rawOpts)) {
       const cleanK = k.trim().toUpperCase().replace(/^OPTION_?/i, "");
       if (letters.includes(cleanK) && rawOpts[k] !== null && rawOpts[k] !== undefined) {
-        const val = cleanHtmlFragmentToMd(String(rawOpts[k]).trim());
+        const val = sanitizeLatexOcrArtifacts(
+          cleanHtmlFragmentToMd(String(rawOpts[k]).trim().replace(/^(?:[A-Ea-e][.):]\s*|\.\s*)/, ""))
+        );
         if (val) options.push({ key: cleanK, textMd: val });
       }
     }
@@ -174,7 +190,10 @@ export function normalizeArbitraryJsonItem(
       if (item[k]) {
         const keyLetter = k.slice(-1).toUpperCase();
         if (!options.some((o) => o.key === keyLetter)) {
-          options.push({ key: keyLetter, textMd: cleanHtmlFragmentToMd(String(item[k]).trim()) });
+          const val = sanitizeLatexOcrArtifacts(
+            cleanHtmlFragmentToMd(String(item[k]).trim().replace(/^\.\s*/, ""))
+          );
+          if (val) options.push({ key: keyLetter, textMd: val });
         }
       }
     }
@@ -232,9 +251,15 @@ export function normalizeArbitraryJsonItem(
 
   const examYear = Number.parseInt(String(item.year ?? item.exam_year ?? item.examYear ?? "0"), 10) || 0;
   const explanationRaw = item.explanation ?? item.solution ?? item.rationale ?? null;
-  const topicSlug = item.topic
-    ? `${subjectCode.toLowerCase()}/${String(item.topic).toLowerCase().replace(/[^a-z0-9]+/g, "-")}`
-    : null;
+  const cleanedTopic = item.topic
+    ? String(item.topic)
+        .replace(/[\[\]'"\\]+/g, "")
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-+|-+$/g, "")
+    : "";
+  const topicSlug = cleanedTopic ? `${subjectCode.toLowerCase()}/${cleanedTopic}` : null;
 
   const imageUrls: string[] = [];
   const candidateImg = item.image ?? item.imageUrl ?? item.diagram ?? null;
@@ -243,11 +268,11 @@ export function normalizeArbitraryJsonItem(
   }
 
   return {
-    sourceId: `${sourcePrefix}:${item.id ?? item.n ?? idx}`,
+    sourceId: `${sourcePrefix}:${item.id ?? item.num ?? item.n ?? idx}`,
     examBody,
     institutionCode,
     examYear,
-    questionNumber: Number(item.n ?? item.questionNumber ?? idx + 1) || idx + 1,
+    questionNumber: Number(item.num ?? item.n ?? item.questionNumber ?? idx + 1) || idx + 1,
     subjectCode,
     paperType: options.length >= 2 ? "OBJ" : "THEORY",
     passageText: item.passage ?? (item.hasPassage && item.section ? item.section : null),
@@ -255,7 +280,7 @@ export function normalizeArbitraryJsonItem(
     stemMd,
     options,
     answerKey,
-    explanationMd: explanationRaw ? cleanHtmlFragmentToMd(String(explanationRaw)) : null,
+    explanationMd: explanationRaw ? sanitizeLatexOcrArtifacts(cleanHtmlFragmentToMd(String(explanationRaw))) : null,
     topicSlug,
     imageUrls,
   };
@@ -300,30 +325,33 @@ function extractQuestionArrayFromJson(
 
 function parsePythonQuestionDicts(pySource: string): any[] {
   const out: any[] = [];
-  const dictBlocks = pySource.match(/\{[^{}]*'question'\s*:[^{}]*(?:\{[^{}]*\}[^{}]*)?\}/g) ?? [];
+  const dictBlocks = pySource.match(/\{[^{}]*['"]question['"]\s*:[^{}]*(?:\{[^{}]*\}[^{}]*)?\}/g) ?? [];
 
   for (const block of dictBlocks) {
-    const qMatch = block.match(/'question'\s*:\s*(['"])([\s\S]*?)\1\s*,/);
+    const qMatch = block.match(/['"]question['"]\s*:\s*(['"])((?:\\.|(?!\1)[\s\S])*?)\1\s*,/);
     if (!qMatch) continue;
 
-    const ansMatch = block.match(/'answers?'\s*:\s*['"]([A-Ea-e])['"]/);
-    const typeMatch = block.match(/'type'\s*:\s*['"]([a-zA-Z0-9_-]+)['"]/);
-    const optsBlockMatch = block.match(/'options'\s*:\s*\{([\s\S]*?)\}/);
+    const ansMatch = block.match(/['"]answers?['"]\s*:\s*['"]([A-Ea-e])['"]/);
+    const typeMatch = block.match(/['"]type['"]\s*:\s*['"]([a-zA-Z0-9_-]+)['"]/);
+    const yearMatch = block.match(/['"]year['"]\s*:\s*['"]?(\d{4})['"]?/);
+    const optsBlockMatch = block.match(/['"]options['"]\s*:\s*\{([\s\S]*?)\}/);
 
     const options: Record<string, string> = {};
     if (optsBlockMatch) {
-      const optRegex = /['"]([a-eA-E])['"]\s*:\s*(['"])([\s\S]*?)\2/g;
+      const optRegex = /['"]([a-eA-E])['"]\s*:\s*(['"])((?:\\.|(?!\2)[\s\S])*?)\2/g;
       let m: RegExpExecArray | null;
       while ((m = optRegex.exec(optsBlockMatch[1])) !== null) {
-        options[m[1].toUpperCase()] = m[3].replace(/\\'/g, "'").trim();
+        const val = m[3].replace(/\\(['"])/g, "$1").trim();
+        if (val) options[m[1].toUpperCase()] = val;
       }
     }
 
     out.push({
-      question: qMatch[2].replace(/\\'/g, "'").trim(),
+      question: qMatch[2].replace(/\\(['"])/g, "$1").trim(),
       options,
       answer: ansMatch ? ansMatch[1].toUpperCase() : null,
       type: typeMatch ? typeMatch[1] : undefined,
+      year: yearMatch ? Number(yearMatch[1]) : undefined,
     });
   }
   return out;
@@ -336,7 +364,7 @@ function inferMetaFromRepoPath(filePath: string): { subject: string; exam: strin
 
   let exam = "JAMB";
   if (lower.includes("neco")) exam = "NECO";
-  else if (lower.includes("waec") || /\/wques/.test(lower)) exam = "WAEC";
+  else if (lower.includes("waec") || /\/wques|\/questions[a-z]+\d{4}/i.test(lower)) exam = "WAEC";
   else if (lower.includes("faculty") || lower.includes("putme") || lower.includes("post")) exam = "POST_UTME";
 
   const baseName = (filePath.split("/").pop() ?? "")
@@ -366,6 +394,9 @@ function inferMetaFromRepoPath(filePath: string): { subject: string; exam: strin
     else if (/mth|math/.test(lower)) subject = "MTH";
     else if (/bio/.test(lower)) subject = "BIO";
     else if (/geo/.test(lower)) subject = "GEO";
+    else if (/econ/.test(lower)) subject = "ECO";
+    else if (/gov/.test(lower)) subject = "GOV";
+    else if (/crk|crs|christian/.test(lower)) subject = "CRS";
     else subject = "ENG";
   }
 
@@ -375,28 +406,34 @@ function inferMetaFromRepoPath(filePath: string): { subject: string; exam: strin
 async function fetchGithubRepoTreeFiles(target: GithubTreeRepoTarget): Promise<string[]> {
   const headers: Record<string, string> = {
     Accept: "application/vnd.github+json",
-    "User-Agent": "ExamVaultHarvester/3.4",
+    "User-Agent": "ExamVaultHarvester/3.7",
   };
   if (process.env.GH_TOKEN) {
     headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
   }
 
-  const treeUrl = `https://api.github.com/repos/${target.owner}/${target.repo}/git/trees/${target.branch}?recursive=1`;
-  const res = await fetch(treeUrl, { headers, signal: AbortSignal.timeout(25_000) });
-  if (!res.ok) {
-    console.warn(`[GitHubTree] Could not list ${target.owner}/${target.repo}: HTTP ${res.status}`);
-    return [];
+  // Try configured branch first, then auto-fallback between main/master so 404s never strand a repo
+  const branchesToTry = target.branch === "master" ? ["master", "main"] : ["main", "master"];
+  for (const br of branchesToTry) {
+    const treeUrl = `https://api.github.com/repos/${target.owner}/${target.repo}/git/trees/${br}?recursive=1`;
+    const res = await fetch(treeUrl, { headers, signal: AbortSignal.timeout(25_000) });
+    if (!res.ok) continue;
+
+    target.branch = br;
+    const data = (await res.json()) as { tree?: Array<{ path: string; type: string }> };
+    return (data.tree ?? [])
+      .filter((node) => {
+        if (node.type !== "blob") return false;
+        if (!node.path.startsWith(target.pathPrefix)) return false;
+        if (target.excludedPathRegex && target.excludedPathRegex.test(node.path)) return false;
+        const base = node.path.split("/").pop() ?? "";
+        return target.allowedFilenameRegex.test(base);
+      })
+      .map((n) => n.path);
   }
-  const data = (await res.json()) as { tree?: Array<{ path: string; type: string }> };
-  return (data.tree ?? [])
-    .filter((node) => {
-      if (node.type !== "blob") return false;
-      if (!node.path.startsWith(target.pathPrefix)) return false;
-      if (target.excludedPathRegex && target.excludedPathRegex.test(node.path)) return false;
-      const base = node.path.split("/").pop() ?? "";
-      return target.allowedFilenameRegex.test(base);
-    })
-    .map((n) => n.path);
+
+  console.warn(`[GitHubTree] Could not list ${target.owner}/${target.repo} on main or master.`);
+  return [];
 }
 
 export async function harvestGithubDatasets(

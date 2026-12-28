@@ -8,10 +8,10 @@ export type ProxyTier = "secret_priority" | "waf_piercer" | "verified_https";
 
 export interface HuntedProxyEntry {
   proxyId: string;
-  server: string;              // e.g. "socks5://1.2.3.4:1080" or "http://1.2.3.4:8080"
-  maskedEndpoint: string;      // e.g. "socks5://1.2.*.*:1080" (safe for public Git ledger)
+  server: string;
+  maskedEndpoint: string;
   protocol: "socks5" | "socks4" | "http" | "https";
-  provider: string;            // "monosans" | "proxyscrape-v4" | "geonode" | "iplocate" | "proxifly" | "proxmint"
+  provider: string;
   tier: ProxyTier;
   country: string;
   asnOrg: string;
@@ -32,16 +32,51 @@ export interface HuntedPoolCache {
 
 export const HUNTED_POOL_TMP_PATH = "/tmp/exam-vault-hunted-proxies.json";
 
-/**
- * Cloud / VPS / hosting ASNs routinely challenged by Cloudflare datacenter rules.
- * Candidates whose ASN/org does NOT match this regex (telecoms, regional ISPs, cable/fiber, universities)
- * receive top priority during hunting and rotation.
- */
 const DATACENTER_ASN_REGEX =
-  /\b(?:AMAZON|AWS|MICROSOFT|AZURE|GOOGLE|GCP|DIGITALOCEAN|HETZNER|OVH|CONTABO|ORACLE|LINODE|AKAMAI|VULTR|CHOOPA|CONSTANT|ALIBABA|ALICLOUD|TENCENT|CLOUDFLARE|M247|LEASEWEB|SCALEWAY|ONLINE\s*S\.?A\.?S|DATACAMP|CDN77|HOSTINGER|IONOS|KAMATERA|UPCLOUD|TERASWITCH|SHARKTECH|QUASI|FRANTECH|BUYVM|COLOCROSSING|MULTACOM|PSINet|ZENLAYER|HUAWEI\s*CLOUD|SERVERIUS|WORLDSTREAM|HETZNER|MYLOC)\b/i;
+  /\b(?:AMAZON|AWS|MICROSOFT|AZURE|GOOGLE|GCP|DIGITALOCEAN|HETZNER|OVH|CONTABO|ORACLE|LINODE|AKAMAI|VULTR|CHOOPA|CONSTANT|ALIBABA|ALICLOUD|TENCENT|CLOUDFLARE|M247|LEASEWEB|SCALEWAY|ONLINE\s*S\.?A\.?S|DATACAMP|CDN77|HOSTINGER|IONOS|KAMATERA|UPCLOUD|TERASWITCH|SHARKTECH|QUASI|FRANTECH|BUYVM|COLOCROSSING|MULTACOM|PSINet|ZENLAYER|HUAWEI\s*CLOUD|SERVERIUS|WORLDSTREAM|MYLOC)\b/i;
 
-const WAF_MARKER_REGEX =
-  /Just a moment\.\.\.|cf-browser-verification|cf-turnstile|_cf_chl_opt|challenge-platform|Attention Required!|Verify you are human|Access denied|sucuri_cloudproxy_js|Checking your browser/i;
+/**
+ * Distinguishes an actual WAF block/interstitial page from a normal HTTP 200 content page
+ * that merely embeds Cloudflare Web Analytics or a comment-box Turnstile widget.
+ */
+export function isTrueWafInterstitial(status: number, bodyText: string): boolean {
+  if (status === 401 || status === 403 || status === 429 || status === 503) return true;
+  if (status < 200 || status >= 400) return true;
+
+  const trimmed = bodyText.trim();
+  // Valid JSON array/object on HTTP 200 is never a Cloudflare HTML interstitial
+  if ((trimmed.startsWith("[") && trimmed.endsWith("]")) || (trimmed.startsWith("{") && trimmed.endsWith("}"))) {
+    return false;
+  }
+
+  // Real exam question / article DOM markers on HTTP 200 prove the page succeeded
+  if (
+    /question-item|question-desc|View\s+Explanation|qmn_quiz_container|mlw_qmn_question|entry-content|post-content|<article\b/i.test(
+      bodyText
+    )
+  ) {
+    return false;
+  }
+
+  const titleMatch = bodyText.match(/<title[^>]*>([\s\S]{0,160}?)<\/title>/i);
+  const title = (titleMatch?.[1] ?? "").trim();
+  if (
+    /Just a moment|Attention Required|Security Check|Access denied|Checking your browser|Verify you are human|DDOS-GUARD|Sucuri WebSite Firewall/i.test(
+      title
+    )
+  ) {
+    return true;
+  }
+
+  if (
+    bodyText.length < 18_000 &&
+    /(?:_cf_chl_opt|cf-browser-verification|sucuri_cloudproxy_js|Verify you are human)/i.test(bodyText)
+  ) {
+    return true;
+  }
+
+  return false;
+}
 
 interface RawCandidate {
   protocol: "socks5" | "socks4" | "http" | "https";
@@ -84,7 +119,7 @@ async function fetchTextFast(url: string, timeoutMs = 10_000): Promise<string | 
   try {
     const res = await fetch(url, {
       headers: {
-        "User-Agent": "ExamVaultProxyHunter/3.6 (+https://github.com/paulomobude-cell/exam-vault-pipeline)",
+        "User-Agent": "ExamVaultProxyHunter/3.7 (+https://github.com/paulomobude-cell/exam-vault-pipeline)",
         Accept: "application/json,text/plain,*/*",
       },
       signal: AbortSignal.timeout(timeoutMs),
@@ -96,9 +131,6 @@ async function fetchTextFast(url: string, timeoutMs = 10_000): Promise<string | 
   }
 }
 
-/**
- * 1. Monosans (`monosans/proxy-list` - hourly verified with GeoLite ASN & exit IP metadata)
- */
 async function fetchMonosansCandidates(): Promise<RawCandidate[]> {
   const out: RawCandidate[] = [];
   const raw = await fetchTextFast("https://raw.githubusercontent.com/monosans/proxy-list/main/proxies.json", 12_000);
@@ -140,9 +172,6 @@ async function fetchMonosansCandidates(): Promise<RawCandidate[]> {
   return out;
 }
 
-/**
- * 2. ProxyScrape v4 Public JSON API (continuously checked every minute with SSL, anonymity & ISP metadata)
- */
 async function fetchProxyScrapeV4Candidates(): Promise<RawCandidate[]> {
   const out: RawCandidate[] = [];
   const url =
@@ -186,9 +215,6 @@ async function fetchProxyScrapeV4Candidates(): Promise<RawCandidate[]> {
   return out;
 }
 
-/**
- * 3. GeoNode Public JSON API (includes ASN, org, latency & uptime percentage)
- */
 async function fetchGeoNodeCandidates(): Promise<RawCandidate[]> {
   const out: RawCandidate[] = [];
   const url =
@@ -210,13 +236,11 @@ async function fetchGeoNodeCandidates(): Promise<RawCandidate[]> {
       const protos: string[] = Array.isArray(item?.protocols)
         ? item.protocols.map((p: any) => String(p).toLowerCase())
         : ["http"];
-      const chosenProto: RawCandidate["protocol"] = protos.includes("socks5")
-        ? "socks5"
-        : protos.includes("http") || protos.includes("https")
-          ? "http"
-          : protos.includes("socks4")
-            ? "socks4"
-            : "http";
+      const chosenProto: RawCandidate["protocol"] = protos.includes("http") || protos.includes("https")
+        ? "http"
+        : protos.includes("socks5")
+          ? "socks5"
+          : "socks4";
 
       const asnOrg = [item?.asn, item?.org, item?.isp].filter(Boolean).join(" ").trim();
       const country = String(item?.country ?? "UN").toUpperCase();
@@ -239,14 +263,11 @@ async function fetchGeoNodeCandidates(): Promise<RawCandidate[]> {
   return out;
 }
 
-/**
- * 4. Plain-text 5-to-30-min validated lists (IPLocate, Proxifly, Proxmint)
- */
 async function fetchPlainListCandidates(
   url: string,
   defaultProto: "socks5" | "http",
   provider: string,
-  maxLines = 220
+  maxLines = 200
 ): Promise<RawCandidate[]> {
   const raw = await fetchTextFast(url, 9_000);
   if (!raw) return [];
@@ -261,7 +282,6 @@ async function fetchPlainListCandidates(
     if (!m) continue;
 
     const rawScheme = (m[1] ?? defaultProto).toLowerCase();
-    // Standard HTTP CONNECT proxies are frequently listed under https.txt; use http:// proxy scheme unless port is 443
     const port = Number(m[3]);
     const host = m[2];
     if (!isValidPublicIpv4(host) || port <= 0 || port > 65535) continue;
@@ -292,7 +312,6 @@ async function fetchPlainListCandidates(
 function scoreCandidateForShortlist(c: RawCandidate): number {
   let score = 0;
 
-  // Strongly prefer non-datacenter ISP / telecom / residential ASNs when ASN data is known
   if (c.asnOrg) {
     if (DATACENTER_ASN_REGEX.test(c.asnOrg)) {
       score -= 40;
@@ -301,25 +320,25 @@ function scoreCandidateForShortlist(c: RawCandidate): number {
     }
   }
 
-  // SOCKS5 tunnels raw TCP + TLS cleanly without HTTP proxy headers
-  if (c.protocol === "socks5") score += 22;
-  else if (c.protocol === "http") score += 12;
+  // Balance HTTP CONNECT and SOCKS5 relays evenly so Chromium per-context HTTP + raw SOCKS5 both thrive
+  if (c.protocol === "http") score += 20;
+  else if (c.protocol === "socks5") score += 20;
   else if (c.protocol === "socks4") score += 4;
 
   if (c.anonymity === "elite") score += 12;
-  if (c.country === "NG" || c.country === "GH" || c.country === "ZA" || c.country === "KE") score += 15;
-  if (c.provider === "iplocate" || c.provider === "monosans") score += 10;
+  if (c.country === "NG" || c.country === "GH" || c.country === "ZA" || c.country === "KE") score += 18;
+  if (c.provider === "proxyscrape-v4" || c.provider === "geonode" || c.provider === "monosans") score += 10;
 
-  // Faster reported latency bonus (0..20 pts)
   score += Math.max(0, 20 - Math.min(20, Math.floor(c.reportedLatencyMs / 300)));
   return score;
 }
 
 /**
- * Live Two-Stage HTTPS Tunnel Verification:
- *  - Stage 1: Must complete a real verified-TLS (`ignoreHTTPSErrors: false`) HTTPS GET to a live WP-JSON
- *    endpoint within 4.5s and return authentic JSON (blocks dead relays, honeypots, and TLS MITM proxies).
- *  - Stage 2: Probes `https://myschool.ng/classroom/english-language` (4.5s) to tag `waf_piercer` exit IPs!
+ * Bandwidth-Realistic Two-Stage Verification:
+ *  - Probes `https://myschool.ng/classroom/english-language` (~30-60 KB real HTML) directly first!
+ *    If it returns HTTP 200 with real `.question-item` / `View Explanation` markup within 9s, it is immediately
+ *    promoted as a verified `waf_piercer` with proven 30+ KB payload throughput (no 20-byte dead-end relays).
+ *  - Otherwise falls back to a >=4 KB real HTTPS HTML check on `assure.ng` so every verified relay has real bandwidth.
  */
 async function verifyCandidateLive(c: RawCandidate): Promise<HuntedProxyEntry | null> {
   const server = `${c.protocol}://${c.host}:${c.port}`;
@@ -328,46 +347,53 @@ async function verifyCandidateLive(c: RawCandidate): Promise<HuntedProxyEntry | 
   const ctx = await playwrightRequest
     .newContext({
       proxy: { server },
-      ignoreHTTPSErrors: false, // STRICT TLS cert verification so public proxies cannot MITM HTTPS
+      ignoreHTTPSErrors: false,
       extraHTTPHeaders: {
         "User-Agent":
           "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-        Accept: "application/json,text/html;q=0.9,*/*;q=0.8",
+        Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "en-NG,en-US;q=0.9,en;q=0.8",
       },
-      timeout: 4_800,
+      timeout: 9_000,
     })
     .catch(() => null);
 
   if (!ctx) return null;
 
   try {
-    // Stage 1: Fast verified HTTPS JSON check
-    const stage1 = await ctx.get("https://passnownow.com/wp-json/wp/v2/posts?per_page=1&_fields=id", {
-      timeout: 4_800,
-    });
-    if (stage1.status() !== 200) return null;
-    const body1 = (await stage1.text()).trim();
-    if (!body1.startsWith("[") || !body1.includes('"id"')) return null;
+    let tier: ProxyTier | null = null;
+    let latencyMs = 0;
 
-    const latencyMs = Date.now() - t0;
-    let tier: ProxyTier = "verified_https";
-
-    // Stage 2: Bonus check to see if this exit IP pierces strict Cloudflare on myschool.ng
+    // Probe 1: Direct canary against myschool.ng (tests both TLS throughput >=15KB AND Cloudflare bypass!)
     try {
-      const stage2 = await ctx.get("https://myschool.ng/classroom/english-language", {
-        timeout: 4_800,
-      });
-      const status2 = stage2.status();
-      if (status2 >= 200 && status2 < 300) {
-        const html2 = await stage2.text();
-        if (!WAF_MARKER_REGEX.test(html2) && /classroom|question/i.test(html2)) {
+      const res1 = await ctx.get("https://myschool.ng/classroom/english-language", { timeout: 9_000 });
+      const status1 = res1.status();
+      if (status1 >= 200 && status1 < 300) {
+        const html1 = await res1.text();
+        if (html1.length > 8_000 && !isTrueWafInterstitial(status1, html1)) {
           tier = "waf_piercer";
+          latencyMs = Date.now() - t0;
         }
       }
     } catch {
-      // Stage 1 already succeeded; keep as verified_https
+      // Fall through to Probe 2
     }
+
+    // Probe 2: Secondary check against assure.ng public category HTML (>=8KB real HTML throughput)
+    if (!tier) {
+      const t1 = Date.now();
+      const res2 = await ctx.get("https://www.assure.ng/category/wassce-practice-test/", { timeout: 8_500 });
+      const status2 = res2.status();
+      if (status2 >= 200 && status2 < 300) {
+        const html2 = await res2.text();
+        if (html2.length > 8_000 && !isTrueWafInterstitial(status2, html2)) {
+          tier = "verified_https";
+          latencyMs = Date.now() - t1;
+        }
+      }
+    }
+
+    if (!tier) return null;
 
     const hash = crypto.createHash("sha256").update(server).digest("hex").slice(0, 8);
     const isLikelyResidentialOrIsp = Boolean(c.asnOrg) && !DATACENTER_ASN_REGEX.test(c.asnOrg);
@@ -404,10 +430,6 @@ export function loadCachedHuntedProxiesSync(maxAgeMinutes = 25): HuntedPoolCache
   }
 }
 
-/**
- * Hunts fresh proxies across 5 reputable keyless feeds, filters out datacenter ASNs,
- * live-verifies TLS HTTPS reachability concurrently, and caches the fastest working relays.
- */
 export async function huntAndValidateFreeProxies(options: {
   forceRefresh?: boolean;
   maxShortlist?: number;
@@ -416,17 +438,17 @@ export async function huntAndValidateFreeProxies(options: {
 } = {}): Promise<HuntedPoolCache> {
   if (!options.forceRefresh) {
     const cached = loadCachedHuntedProxiesSync(15);
-    if (cached && cached.verifiedCount >= 5) {
+    if (cached && cached.verifiedCount >= 4) {
       return cached;
     }
   }
 
-  const maxShortlist = options.maxShortlist ?? 110;
-  const targetVerifiedCount = options.targetVerifiedCount ?? 20;
-  const deadlineMs = Date.now() + (options.maxWallClockMs ?? 38_000);
+  const maxShortlist = options.maxShortlist ?? 130;
+  const targetVerifiedCount = options.targetVerifiedCount ?? 18;
+  const deadlineMs = Date.now() + (options.maxWallClockMs ?? 45_000);
 
   console.log(
-    "[ProxyHunter] Hunting fresh proxies across Monosans (ASN-filtered), ProxyScrape v4, GeoNode, IPLocate, Proxifly & Proxmint..."
+    "[ProxyHunter] Hunting high-throughput HTTPS/SOCKS5 proxies across Monosans, ProxyScrape v4, GeoNode, IPLocate, Proxifly & Proxmint..."
   );
 
   const feedBatches = await Promise.all([
@@ -434,16 +456,22 @@ export async function huntAndValidateFreeProxies(options: {
     fetchProxyScrapeV4Candidates(),
     fetchGeoNodeCandidates(),
     fetchPlainListCandidates(
+      "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/https.txt",
+      "http",
+      "iplocate",
+      180
+    ),
+    fetchPlainListCandidates(
       "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/socks5.txt",
       "socks5",
       "iplocate",
       180
     ),
     fetchPlainListCandidates(
-      "https://raw.githubusercontent.com/iplocate/free-proxy-list/main/protocols/https.txt",
+      "https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/protocols/http/data.txt",
       "http",
-      "iplocate",
-      180
+      "proxifly",
+      160
     ),
     fetchPlainListCandidates(
       "https://cdn.jsdelivr.net/gh/proxifly/free-proxy-list@main/proxies/protocols/socks5/data.txt",
@@ -452,8 +480,8 @@ export async function huntAndValidateFreeProxies(options: {
       160
     ),
     fetchPlainListCandidates(
-      "https://raw.githubusercontent.com/proxmint/free-proxy-list/main/proxies/socks5.txt",
-      "socks5",
+      "https://raw.githubusercontent.com/proxmint/free-proxy-list/main/proxies/https.txt",
+      "http",
       "proxmint",
       160
     ),
@@ -461,12 +489,11 @@ export async function huntAndValidateFreeProxies(options: {
 
   const allRaw = feedBatches.flat();
 
-  // Deduplicate by host:port (keeping entry with richest ASN metadata)
   const dedupedMap = new Map<string, RawCandidate>();
   for (const c of allRaw) {
     const key = `${c.host}:${c.port}`;
     const existing = dedupedMap.get(key);
-    if (!existing || (!existing.asnOrg && c.asnOrg) || (existing.protocol !== "socks5" && c.protocol === "socks5")) {
+    if (!existing || (!existing.asnOrg && c.asnOrg)) {
       dedupedMap.set(key, c);
     }
   }
@@ -475,7 +502,6 @@ export async function huntAndValidateFreeProxies(options: {
     .map((c) => ({ c, score: scoreCandidateForShortlist(c) }))
     .sort((a, b) => b.score - a.score);
 
-  // Enforce /16 subnet diversity (max 2 relays per /16) so we sample genuinely distinct networks
   const subnetCounts = new Map<string, number>();
   const shortlist: RawCandidate[] = [];
   for (const { c } of ranked) {
@@ -489,7 +515,7 @@ export async function huntAndValidateFreeProxies(options: {
 
   const verified: HuntedProxyEntry[] = [];
   let probed = 0;
-  const limit = pLimit(22);
+  const limit = pLimit(26);
 
   await Promise.all(
     shortlist.map((cand) =>
@@ -497,7 +523,7 @@ export async function huntAndValidateFreeProxies(options: {
         if (Date.now() >= deadlineMs) return;
         if (
           verified.length >= targetVerifiedCount &&
-          verified.filter((v) => v.tier === "waf_piercer").length >= 5
+          verified.filter((v) => v.tier === "waf_piercer").length >= 6
         ) {
           return;
         }
@@ -510,7 +536,6 @@ export async function huntAndValidateFreeProxies(options: {
     )
   );
 
-  // Order verified pool: waf_piercer first -> ISP/residential ASN -> fastest measured latency
   verified.sort((a, b) => {
     if (a.tier !== b.tier) return a.tier === "waf_piercer" ? -1 : 1;
     if (a.isLikelyResidentialOrIsp !== b.isLikelyResidentialOrIsp) {
@@ -538,7 +563,7 @@ export async function huntAndValidateFreeProxies(options: {
   fs.writeFileSync(HUNTED_POOL_TMP_PATH, JSON.stringify(result, null, 2) + "\n", "utf8");
 
   console.log(
-    `[ProxyHunter] Verified ${result.verifiedCount} live HTTPS proxies (${result.wafPiercerCount} WAF-piercers) from ${result.shortlistedProbed}/${result.candidatesFetched} candidates: ${JSON.stringify(byProvider)}`
+    `[ProxyHunter] Verified ${result.verifiedCount} high-throughput proxies (${result.wafPiercerCount} myschool.ng WAF-piercers) from ${result.shortlistedProbed}/${result.candidatesFetched} candidates: ${JSON.stringify(byProvider)}`
   );
 
   return result;

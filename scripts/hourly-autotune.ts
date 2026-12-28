@@ -21,13 +21,11 @@ interface AutotuneEvent {
 
 const CONFIG_PATH = path.resolve("vault/ledger/runtime-config.json");
 const LOG_PATH = path.resolve("vault/ledger/autotune-log.json");
-const PROXY_HUNTER_BOOTSTRAP_REV = "3.6.0-auto-hunter";
+const PROXY_HUNTER_BOOTSTRAP_REV = "3.7.0-http200-waf-fix";
 
 async function main() {
-  // 0. Sanitize vault & rebuild clean SQL batches once if cleanRevision hasn't run yet
   const cleanStats = await ensureVaultSanitized({ force: false, updateTelemetry: false });
 
-  // 1. Autonomously hunt & live-verify free proxies from 5 reputable feeds (zero secrets needed)
   const hunted = await huntAndValidateFreeProxies();
   proxyPoolManager.reloadFromSources();
   proxyPoolManager.flushToDiskSync();
@@ -48,11 +46,10 @@ async function main() {
 
   if (hunted.verifiedCount > 0) {
     changes.push(
-      `Hunted ${hunted.verifiedCount} live HTTPS proxies (${hunted.wafPiercerCount} WAF-piercers across ${Object.keys(hunted.byProvider).join(",")}).`
+      `Hunted ${hunted.verifiedCount} high-throughput proxies (${hunted.wafPiercerCount} myschool.ng WAF-piercers across ${Object.keys(hunted.byProvider).join(",")}).`
     );
   }
 
-  // 2. Compact ledger: purge retired rows and collapse completed gh-tree:<repo>:<file> entries
   const completedTreePrefixes = new Set(
     rawCursors
       .filter((c) => c.cursorKey.startsWith("gh-tree:") && c.cursorKey.endsWith(":__ALL__") && c.status === "completed")
@@ -85,14 +82,13 @@ async function main() {
     changes.push(`Compacted cursor ledger (-${removedBloat} retired/sub-file entries).`);
   }
 
-  // 3. Smart WAF Unlock with Proxy Hunter Bootstrap:
-  const isFirstProxyHunterBoot = hasProxies && cfg.proxyHunterBootstrapRev !== PROXY_HUNTER_BOOTSTRAP_REV;
+  // Unlock all falsely HTTP-200-blocked cursors once on v3.7.0 boot
+  const isFirstHttp200FixBoot = cfg.proxyHunterBootstrapRev !== PROXY_HUNTER_BOOTSTRAP_REV;
   let unlockedReady = 0;
   let quarantinedCount = 0;
 
   for (const c of compacted) {
-    // First boot with live hunted proxies (or local run): immediately unlock all blocked/quarantined cursors!
-    if (isFirstProxyHunterBoot && (c.status === "blocked" || c.status === "asn_quarantined")) {
+    if (isFirstHttp200FixBoot && (c.status === "blocked" || c.status === "asn_quarantined")) {
       c.status = "active";
       c.consecutiveBlocks = 0;
       c.nextRetryAfter = null;
@@ -101,7 +97,6 @@ async function main() {
       continue;
     }
 
-    // If a proxy pool is active, convert any legacy 24h asn_quarantined cursors back to timed retry
     if (hasProxies && c.status === "asn_quarantined") {
       const retryEpoch = c.nextRetryAfter ? Date.parse(c.nextRetryAfter) : 0;
       if (!retryEpoch || nowMs >= retryEpoch) {
@@ -145,7 +140,7 @@ async function main() {
     }
   }
 
-  if (isFirstProxyHunterBoot) {
+  if (isFirstHttp200FixBoot) {
     cfg.proxyHunterBootstrapRev = PROXY_HUNTER_BOOTSTRAP_REV;
   }
 
@@ -154,13 +149,12 @@ async function main() {
   }
   if (unlockedReady > 0) {
     cfg.userAgentIndex = (cfg.userAgentIndex + 1) % USER_AGENT_POOL.length;
-    changes.push(`Unlocked ${unlockedReady} cursor(s) with rotated proxy pool & UA #${cfg.userAgentIndex}.`);
+    changes.push(`Unlocked ${unlockedReady} cursor(s) with v3.7 HTTP-200 WAF fix & UA #${cfg.userAgentIndex}.`);
   }
 
   await saveCursors(compacted);
 
-  // 4. Prioritize active web crawlers
-  const baseOrder = ["inbox", "github-datasets", "myschoolgist", "passnownow", "assure", "public-classroom"];
+  const baseOrder = ["inbox", "github-datasets", "passnownow", "myschoolgist", "assure", "public-classroom"];
   const activeSources = new Set(compacted.filter((c) => c.status === "active").map((c) => c.source));
   const prioritized = [
     ...baseOrder.filter((a) => a === "inbox" || a === "github-datasets" || activeSources.has(a as any)),

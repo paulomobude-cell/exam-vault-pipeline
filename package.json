@@ -1,7 +1,7 @@
 {
   "name": "exam-vault-pipeline",
-  "version": "3.6.0",
-  "description": "Zero-secret GitHub-Actions question harvester with autonomous free-proxy hunting, live TLS verification, instant next-proxy failover, and sharded GitHub vault.",
+  "version": "3.7.0",
+  "description": "Zero-secret GitHub-Actions question harvester with true-interstitial WAF detector, bandwidth-probed proxy hunter, sam-oye master branch papers, and sharded GitHub vault.",
   "private": false,
   "license": "MIT",
   "type": "module",
