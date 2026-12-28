@@ -5,7 +5,7 @@ import crypto from "node:crypto";
 import { pdf } from "pdf-to-img";
 import sharp from "sharp";
 import { GoogleGenAI, Type, Schema } from "@google/genai";
-import { BookManifest, BookletLedgerEntry, ExtractionResult } from "./types.js";
+import { BookManifest, BookletLedgerEntry, ExtractionResult } from "./lib/types.js";
 import { loadBookletLedger, upsertBookletLedger } from "./lib/git-vault.js";
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY! });

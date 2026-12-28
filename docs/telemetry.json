@@ -1,0 +1,25 @@
+{
+  "updatedAt": "2026-12-28T13:20:00.000Z",
+  "lastRunStatus": "idle",
+  "lastBookId": null,
+  "totals": {
+    "canonicalQuestions": 0,
+    "verifiedQuestions": 0,
+    "quarantinedConflicts": 0,
+    "unverifiedQuestions": 0,
+    "totalAppearances": 0,
+    "deduplicatedClonesSaved": 0,
+    "passages": 0,
+    "diagramAssets": 0,
+    "sqlBatchFiles": 0
+  },
+  "byExamBody": {
+    "JAMB": 0,
+    "WAEC": 0,
+    "NECO": 0,
+    "POST_UTME": 0
+  },
+  "bySubject": [],
+  "booklets": [],
+  "recentRuns": []
+}

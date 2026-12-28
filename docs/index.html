@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Exam Vault Live Ingestion Report (100% GitHub-Native)</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --panel: #111827;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #10b981;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+      --blue: #3b82f6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 1.25rem;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.5rem;
+    }
+    h1 { font-size: 1.35rem; font-weight: 700; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 0.85rem; }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      background: rgba(16, 185, 129, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+    .badge.continuing { background: rgba(59, 130, 246, 0.14); color: var(--blue); border-color: rgba(59, 130, 246, 0.3); }
+    .badge.degraded { background: rgba(239, 68, 68, 0.14); color: var(--danger); border-color: rgba(239, 68, 68, 0.3); }
+    .badge.idle { background: rgba(156, 163, 175, 0.14); color: var(--muted); border-color: rgba(156, 163, 175, 0.3); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1rem 1.1rem;
+    }
+    .card .label { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .card .val { font-size: 1.65rem; font-weight: 700; margin-top: 0.25rem; font-variant-numeric: tabular-nums; }
+    .card .hint { color: var(--muted); font-size: 0.76rem; margin-top: 0.2rem; }
+    h2 { font-size: 1rem; margin: 1.5rem 0 0.75rem; color: #e5e7eb; }
+    .table-wrap {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      overflow-x: auto;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { padding: 0.7rem 0.9rem; text-align: left; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; }
+    tr:last-child td { border-bottom: none; }
+    .bar {
+      width: 120px;
+      height: 7px;
+      background: #1f2937;
+      border-radius: 999px;
+      overflow: hidden;
+      display: inline-block;
+      vertical-align: middle;
+      margin-right: 0.5rem;
+    }
+    .bar > span { display: block; height: 100%; background: var(--accent); }
+    a { color: var(--blue); text-decoration: none; }
+    footer { margin-top: 2rem; color: var(--muted); font-size: 0.78rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Exam Vault Live Ingestion Report</h1>
+      <div class="sub" id="updatedAt">Loading live GitHub telemetry...</div>
+    </div>
+    <div id="statusBadge" class="badge idle">IDLE</div>
+  </header>
+
+  <section class="grid" id="topMetrics"></section>
+
+  <h2>Appearances by Exam Body</h2>
+  <section class="grid" id="examBreakdown"></section>
+
+  <h2>Booklet Queue &amp; Page Checkpoints</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Booklet ID</th>
+          <th>Exam</th>
+          <th>Subject</th>
+          <th>Audited Pages</th>
+          <th>Status</th>
+          <th>Updated</th>
+        </tr>
+      </thead>
+      <tbody id="bookletsBody"></tbody>
+    </table>
+  </div>
+
+  <h2>Subject Breakdown</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Subject</th>
+          <th>Unique Canonical Qs</th>
+          <th>Verified</th>
+          <th>Quarantined Keys</th>
+          <th>Total Appearances</th>
+        </tr>
+      </thead>
+      <tbody id="subjectsBody"></tbody>
+    </table>
+  </div>
+
+  <footer>
+    100% GitHub-Native Vault &bull; Sharded JSONL, Int8 vectors, WebP diagrams &amp; portable SQL batches committed directly in <a href="https://github.com/paulomobude-cell/exam-vault-pipeline">paulomobude-cell/exam-vault-pipeline</a>.
+  </footer>
+
+  <script>
+    async function load() {
+      const res = await fetch('./telemetry.json?t=' + Date.now());
+      const d = await res.json();
+      document.getElementById('updatedAt').textContent = 'Last synced: ' + new Date(d.updatedAt).toLocaleString();
+      const badge = document.getElementById('statusBadge');
+      badge.textContent = d.lastRunStatus.toUpperCase();
+      badge.className = 'badge ' + d.lastRunStatus;
+
+      const t = d.totals;
+      const metrics = [
+        ['Canonical Questions', t.canonicalQuestions, 'vault/questions/*.jsonl'],
+        ['Verified Keys', t.verifiedQuestions, 'Python + LLM audited'],
+        ['Exam Appearances', t.totalAppearances, t.deduplicatedClonesSaved.toLocaleString() + ' clones merged'],
+        ['Quarantined Keys', t.quarantinedConflicts, 'vault/quarantine/*.jsonl'],
+        ['Cropped Diagrams', t.diagramAssets, 'vault/assets/*/*.webp'],
+        ['SQL Batch Chunks', t.sqlBatchFiles, 'vault/sql-batches/*.sql']
+      ];
+      document.getElementById('topMetrics').innerHTML = metrics.map(([l, v, h]) => `
+        <div class="card">
+          <div class="label">${l}</div>
+          <div class="val">${Number(v).toLocaleString()}</div>
+          <div class="hint">${h}</div>
+        </div>
+      `).join('');
+
+      const exams = ['JAMB', 'WAEC', 'NECO', 'POST_UTME'];
+      document.getElementById('examBreakdown').innerHTML = exams.map(ex => `
+        <div class="card">
+          <div class="label">${ex.replace('_', '-')}</div>
+          <div class="val">${Number(d.byExamBody[ex] || 0).toLocaleString()}</div>
+          <div class="hint">Indexed exam sightings</div>
+        </div>
+      `).join('');
+
+      const bBody = document.getElementById('bookletsBody');
+      bBody.innerHTML = (d.booklets || []).length === 0
+        ? '<tr><td colspan="6" style="color:#9ca3af">No booklets ingested yet. Upload a PDF to inbox/ or attach >100MB PDFs to the raw-scans GitHub Release.</td></tr>'
+        : d.booklets.map(b => {
+            const done = b.pagesAudited ?? 0;
+            const pct = b.totalPages > 0 ? Math.min(100, Math.round((done / b.totalPages) * 100)) : 0;
+            return `<tr>
+              <td><code>${b.bookId}</code></td>
+              <td>${b.examBody}${b.institutionCode ? ' (' + b.institutionCode + ')' : ''}</td>
+              <td><strong>${b.subjectCode}</strong></td>
+              <td><div class="bar"><span style="width:${pct}%"></span></div>${done}/${b.totalPages} (${pct}%)</td>
+              <td>${b.status}</td>
+              <td>${b.updatedAt}</td>
+            </tr>`;
+          }).join('');
+
+      const sBody = document.getElementById('subjectsBody');
+      sBody.innerHTML = (d.bySubject || []).length === 0
+        ? '<tr><td colspan="5" style="color:#9ca3af">Awaiting first subject batch.</td></tr>'
+        : d.bySubject.map(s => `<tr>
+            <td><strong>${s.subjectCode}</strong></td>
+            <td>${Number(s.canonical).toLocaleString()}</td>
+            <td>${Number(s.verified).toLocaleString()}</td>
+            <td>${Number(s.quarantined).toLocaleString()}</td>
+            <td>${Number(s.appearances).toLocaleString()}</td>
+          </tr>`).join('');
+    }
+    load().catch(console.error);
+    setInterval(load, 60000);
+  </script>
+</body>
+</html>
