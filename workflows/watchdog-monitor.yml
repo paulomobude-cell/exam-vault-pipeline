@@ -1,0 +1,55 @@
+name: Watchdog & Public Pages Report
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+  workflow_run:
+    workflows: ["Exam Vault Ingestion"]
+    types: [completed]
+  schedule:
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  pages: write
+  id-token: write
+
+jobs:
+  deploy-report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22.14.0"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Refresh Live Monitor GitHub Issue
+        run: npx tsx scripts/monitor-watchdog.ts || true
+
+      - name: Configure GitHub Pages
+        id: pages
+        continue-on-error: true
+        uses: actions/configure-pages@v5
+
+      - name: Upload public dashboard artifact (docs/)
+        if: steps.pages.outcome == 'success'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "./docs"
+
+      - name: Deploy public report to GitHub Pages
+        if: steps.pages.outcome == 'success'
+        uses: actions/deploy-pages@v4

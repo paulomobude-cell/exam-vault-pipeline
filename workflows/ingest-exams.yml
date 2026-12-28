@@ -1,0 +1,115 @@
+name: Exam Vault Ingestion
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "inbox/**.pdf"
+      - "inbox/**.PDF"
+  release:
+    types: [published, edited]
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      pdf_url:
+        description: "Optional direct PDF URL (leave blank to auto-pick from inbox/ or raw-scans Release)"
+        required: false
+        default: ""
+        type: string
+      inbox_file:
+        description: "Optional filename in inbox/ (e.g. JAMB__PHY__MAIN__1978-2026.pdf)"
+        required: false
+        default: ""
+        type: string
+      book_id:
+        description: "Optional booklet ID (only needed if pdf_url lacks EXAM__SUBJECT__VARIANT__SLUG.pdf naming)"
+        required: false
+        default: ""
+        type: string
+      subject_code:
+        description: "Optional subject code (ENG, MTH, PHY, CHM, BIO, ECO, GOV...)"
+        required: false
+        default: ""
+        type: string
+      exam_body:
+        description: "Exam body (if manual pdf_url)"
+        required: false
+        default: "JAMB"
+        type: choice
+        options: [JAMB, WAEC, NECO, POST_UTME]
+      institution_code:
+        description: "Optional institution code for POST_UTME (UNILAG, UI, OAU...)"
+        required: false
+        default: ""
+        type: string
+
+concurrency:
+  group: exam-vault-git-singleton
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      MAX_RUNTIME_MINUTES: "285"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22.14.0"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run Vision-OCR, Diagram Crop, Int8 Vector Dedupe & Python Answer Audit
+        id: ingest
+        run: |
+          ARGS=()
+          [ -n "${{ inputs.pdf_url }}" ] && ARGS+=(--pdfUrl "${{ inputs.pdf_url }}")
+          [ -n "${{ inputs.inbox_file }}" ] && ARGS+=(--inboxFile "${{ inputs.inbox_file }}")
+          [ -n "${{ inputs.book_id }}" ] && ARGS+=(--bookId "${{ inputs.book_id }}")
+          [ -n "${{ inputs.subject_code }}" ] && ARGS+=(--subject "${{ inputs.subject_code }}")
+          [ -n "${{ inputs.exam_body }}" ] && ARGS+=(--examBody "${{ inputs.exam_body }}")
+          [ -n "${{ inputs.institution_code }}" ] && ARGS+=(--institution "${{ inputs.institution_code }}")
+          npx tsx scripts/ingest-cli.ts "${ARGS[@]}"
+
+      - name: Commit sharded vault, WebP diagrams, SQL batches & live telemetry to GitHub
+        if: always()
+        run: |
+          git config user.name "exam-vault-bot"
+          git config user.email "actions@github.com"
+          git add -A vault inbox docs/telemetry.json VAULT_REPORT.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(vault): sync ingested questions, vectors & telemetry [skip ci]"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          else
+            echo "No vault file changes to commit."
+          fi
+
+      - name: Update Live Monitor GitHub Issue
+        if: always()
+        run: npx tsx scripts/monitor-watchdog.ts || true
+
+      - name: Auto-chain next run if 900-page compendium hit 285-min checkpoint
+        if: steps.ingest.outputs.needs_continuation == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GH_CONTINUATION_PAT != '' && secrets.GH_CONTINUATION_PAT || github.token }}
+        run: |
+          echo "Compendium still in progress; dispatching continuation run..."
+          gh workflow run ingest-exams.yml --repo "${{ github.repository }}" || true
