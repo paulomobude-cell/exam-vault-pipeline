@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-28T16:39:46.476Z",
+    "changes": [
+      "Reset 16 zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection.",
+      "Rotated User-Agent pool index to #3 (79 blocked cursor(s)).",
+      "Updated adapter priority queue to [inbox -> github-datasets -> nigerian-scholars -> passnownow -> assure -> public-classroom]."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-28T16:39:46.476Z",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 3,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "nigerian-scholars",
+        "passnownow",
+        "assure",
+        "public-classroom"
+      ],
+      "lastTuningAction": "Reset 16 zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection. | Rotated User-Agent pool index to #3 (79 blocked cursor(s)). | Updated adapter priority queue to [inbox -> github-datasets -> nigerian-scholars -> passnownow -> assure -> public-classroom]."
+    }
+  },
+  {
     "timestamp": "2026-12-28T16:30:34.021Z",
     "changes": [
       "Reset 16 zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection.",
