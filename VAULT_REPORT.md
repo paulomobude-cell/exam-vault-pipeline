@@ -1,39 +1,39 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `STANDBY_COOLDOWN`
-* **Last Heartbeat:** `2026-12-28T20:14:21.706Z`
+* **Last Heartbeat:** `2026-12-28T22:20:21.080Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **96,048** |
-| **Questions with Published Answer Key** | **80,891** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **131,090** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **35,042** |
+| **Unique Canonical Questions (`vault/questions/`)** | **95,899** |
+| **Questions with Published Answer Key** | **80,742** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **130,865** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **34,966** |
 | **Shared Passages (`vault/passages/`)** | **481** |
-| **Downloaded WebP Diagrams (`vault/assets/`)** | **72** |
+| **Downloaded WebP Diagrams (`vault/assets/`)** | **463** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **21** |
 
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME |
 | ---: | ---: | ---: | ---: |
-| 61,817 | 49,230 | 20,018 | 25 |
+| 61,768 | 49,054 | 20,018 | 25 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
-| **ENG** | 13,814 | 9,407 | 16,429 |
-| **BIO** | 9,600 | 8,553 | 15,401 |
+| **ENG** | 13,809 | 9,402 | 16,424 |
+| **BIO** | 9,497 | 8,450 | 15,233 |
 | **GOV** | 7,773 | 6,617 | 14,068 |
 | **ECO** | 7,834 | 7,152 | 13,157 |
 | **CRS** | 6,814 | 6,466 | 11,835 |
-| **GEO** | 6,612 | 5,460 | 11,816 |
-| **MTH** | 6,753 | 5,662 | 7,003 |
-| **CHM** | 5,765 | 4,972 | 6,462 |
-| **PHY** | 5,609 | 4,723 | 5,953 |
+| **GEO** | 6,604 | 5,452 | 11,798 |
+| **MTH** | 6,748 | 5,657 | 6,998 |
+| **CHM** | 5,761 | 4,968 | 6,457 |
+| **PHY** | 5,586 | 4,700 | 5,930 |
 | **LIT** | 4,565 | 3,908 | 5,027 |
-| **COM** | 4,535 | 3,300 | 5,023 |
+| **COM** | 4,534 | 3,299 | 5,022 |
 | **AGR** | 4,045 | 3,206 | 4,227 |
 | **ACC** | 3,767 | 3,767 | 3,888 |
 | **CSC** | 1,971 | 1,838 | 2,095 |
