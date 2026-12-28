@@ -1,5 +1,34 @@
 [
   {
+    "timestamp": "2026-12-28T16:54:54.138Z",
+    "changes": [
+      "Compacted cursor ledger (removed 320 completed sub-file / retired entries).",
+      "Updated priority queue to [inbox -> github-datasets -> myschoolgist -> assure -> passnownow -> public-classroom]."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-28T16:54:54.138Z",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 0,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "myschoolgist",
+        "assure",
+        "passnownow",
+        "public-classroom"
+      ],
+      "lastTuningAction": "Compacted cursor ledger (removed 320 completed sub-file / retired entries). | Updated priority queue to [inbox -> github-datasets -> myschoolgist -> assure -> passnownow -> public-classroom]."
+    }
+  },
+  {
     "timestamp": "2026-12-28T16:48:52.326Z",
     "changes": [
       "Reset 16 zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection.",
