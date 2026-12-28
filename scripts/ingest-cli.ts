@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import crypto from "node:crypto";
 import { appendRunHistory, loadCursors, VaultIngestor } from "./lib/git-vault.js";
-import { closeSharedBrowser, loadRuntimeConfigSync } from "./lib/http.js";
+import { closeSharedBrowser, ensureProxyPoolReady, loadRuntimeConfigSync } from "./lib/http.js";
 import { harvestGithubDatasets } from "./harvesters/github-repos.js";
 import { harvestMySchoolGist } from "./harvesters/myschoolgist.js";
 import { harvestPublicClassroom } from "./harvesters/public-classroom.js";
@@ -37,6 +37,11 @@ async function main() {
   const runId = process.env.GITHUB_RUN_ID
     ? `gh_${process.env.GITHUB_RUN_ID}_${process.env.GITHUB_RUN_ATTEMPT ?? "1"}`
     : `local_${crypto.randomUUID().slice(0, 8)}`;
+
+  // Ensure live hunted proxy pool is warm (reuses /tmp cache if hourly-autotune just ran)
+  if (sourceMode !== "inbox" && sourceMode !== "github-datasets") {
+    await ensureProxyPoolReady();
+  }
 
   const ingestor = new VaultIngestor();
 

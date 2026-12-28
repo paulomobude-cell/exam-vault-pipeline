@@ -1,11 +1,12 @@
 {
   "name": "exam-vault-pipeline",
-  "version": "3.5.0",
-  "description": "100% GitHub-Actions-native question harvester with CRAWL_PROXY_POOL rotation, per-proxy health tracking, vault sanitizer, and sharded GitHub vault.",
+  "version": "3.6.0",
+  "description": "Zero-secret GitHub-Actions question harvester with autonomous free-proxy hunting, live TLS verification, instant next-proxy failover, and sharded GitHub vault.",
   "private": false,
   "license": "MIT",
   "type": "module",
   "scripts": {
+    "hunt-proxies": "tsx -e \"import('./scripts/lib/proxy-hunter.js').then(m => m.huntAndValidateFreeProxies({ forceRefresh: true }))\"",
     "clean": "tsx scripts/clean-vault.ts --force",
     "autotune": "tsx scripts/hourly-autotune.ts",
     "harvest": "tsx scripts/ingest-cli.ts",

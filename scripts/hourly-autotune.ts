@@ -1,7 +1,15 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { loadCursors, loadRunHistory, saveCursors } from "./lib/git-vault.js";
-import { isUnproxiedAzureRunner, loadRuntimeConfigSync, RuntimeConfig, USER_AGENT_POOL } from "./lib/http.js";
+import {
+  hasConfiguredProxyPool,
+  isUnproxiedAzureRunner,
+  loadRuntimeConfigSync,
+  proxyPoolManager,
+  RuntimeConfig,
+  USER_AGENT_POOL,
+} from "./lib/http.js";
+import { huntAndValidateFreeProxies } from "./lib/proxy-hunter.js";
 import { CrawlCursorEntry } from "./lib/types.js";
 import { ensureVaultSanitized } from "./clean-vault.js";
 
@@ -13,25 +21,38 @@ interface AutotuneEvent {
 
 const CONFIG_PATH = path.resolve("vault/ledger/runtime-config.json");
 const LOG_PATH = path.resolve("vault/ledger/autotune-log.json");
+const PROXY_HUNTER_BOOTSTRAP_REV = "3.6.0-auto-hunter";
 
 async function main() {
-  // 0. Run one-time vault sanitizer & SQL batch rebuilder if cleanRevision hasn't run yet
+  // 0. Sanitize vault & rebuild clean SQL batches once if cleanRevision hasn't run yet
   const cleanStats = await ensureVaultSanitized({ force: false, updateTelemetry: false });
+
+  // 1. Autonomously hunt & live-verify free proxies from 5 reputable feeds (zero secrets needed)
+  const hunted = await huntAndValidateFreeProxies();
+  proxyPoolManager.reloadFromSources();
+  proxyPoolManager.flushToDiskSync();
 
   const cfg = loadRuntimeConfigSync();
   const rawCursors = await loadCursors();
   const runs = await loadRunHistory();
   const changes: string[] = [];
   const nowMs = Date.now();
-  const onAzure = isUnproxiedAzureRunner();
+  const hasProxies = hasConfiguredProxyPool();
+  const onUnproxiedAzure = isUnproxiedAzureRunner();
 
   if (cleanStats.ran) {
     changes.push(
-      `Sanitized vault (-${cleanStats.purgedQuestions} synthetic Rila Qs, -${cleanStats.purgedAppearances} appearances, rebuilt ${cleanStats.sqlBatchesRebuilt} clean SQL batches).`
+      `Sanitized vault (-${cleanStats.purgedQuestions} synthetic Rila Qs, rebuilt ${cleanStats.sqlBatchesRebuilt} clean SQL batches).`
     );
   }
 
-  // 1. Compact ledger: purge retired rows and collapse completed gh-tree:<repo>:<file> entries
+  if (hunted.verifiedCount > 0) {
+    changes.push(
+      `Hunted ${hunted.verifiedCount} live HTTPS proxies (${hunted.wafPiercerCount} WAF-piercers across ${Object.keys(hunted.byProvider).join(",")}).`
+    );
+  }
+
+  // 2. Compact ledger: purge retired rows and collapse completed gh-tree:<repo>:<file> entries
   const completedTreePrefixes = new Set(
     rawCursors
       .filter((c) => c.cursorKey.startsWith("gh-tree:") && c.cursorKey.endsWith(":__ALL__") && c.status === "completed")
@@ -61,16 +82,17 @@ async function main() {
   }
 
   if (removedBloat > 0) {
-    changes.push(`Compacted cursor ledger (removed ${removedBloat} completed sub-file / retired entries).`);
+    changes.push(`Compacted cursor ledger (-${removedBloat} retired/sub-file entries).`);
   }
 
-  // 2. Smart WAF Backoff & Residential/Proxy Unlock:
+  // 3. Smart WAF Unlock with Proxy Hunter Bootstrap:
+  const isFirstProxyHunterBoot = hasProxies && cfg.proxyHunterBootstrapRev !== PROXY_HUNTER_BOOTSTRAP_REV;
   let unlockedReady = 0;
   let quarantinedCount = 0;
 
   for (const c of compacted) {
-    // Running locally on a residential ISP (or via CRAWL_PROXY_URL) unlocks all blocked & ASN-quarantined web cursors immediately
-    if (!onAzure && (c.status === "asn_quarantined" || c.status === "blocked")) {
+    // First boot with live hunted proxies (or local run): immediately unlock all blocked/quarantined cursors!
+    if (isFirstProxyHunterBoot && (c.status === "blocked" || c.status === "asn_quarantined")) {
       c.status = "active";
       c.consecutiveBlocks = 0;
       c.nextRetryAfter = null;
@@ -79,9 +101,24 @@ async function main() {
       continue;
     }
 
+    // If a proxy pool is active, convert any legacy 24h asn_quarantined cursors back to timed retry
+    if (hasProxies && c.status === "asn_quarantined") {
+      const retryEpoch = c.nextRetryAfter ? Date.parse(c.nextRetryAfter) : 0;
+      if (!retryEpoch || nowMs >= retryEpoch) {
+        c.status = "active";
+        c.consecutiveBlocks = 0;
+        c.nextRetryAfter = null;
+        c.updatedAt = new Date().toISOString();
+        unlockedReady++;
+      } else {
+        c.status = "blocked";
+      }
+      continue;
+    }
+
     if (c.status === "blocked") {
       const strikes = c.consecutiveBlocks ?? 1;
-      if (onAzure && strikes >= 3 && c.totalHarvested === 0) {
+      if (onUnproxiedAzure && strikes >= 3 && c.totalHarvested === 0) {
         c.status = "asn_quarantined";
         c.nextRetryAfter = new Date(nowMs + 24 * 60 * 60_000).toISOString();
         c.updatedAt = new Date().toISOString();
@@ -91,7 +128,7 @@ async function main() {
 
       const retryEpoch = c.nextRetryAfter
         ? Date.parse(c.nextRetryAfter)
-        : Date.parse(c.updatedAt) + 30 * 60_000;
+        : Date.parse(c.updatedAt) + 20 * 60_000;
 
       if (Number.isFinite(retryEpoch) && nowMs >= retryEpoch) {
         c.status = "active";
@@ -108,19 +145,21 @@ async function main() {
     }
   }
 
+  if (isFirstProxyHunterBoot) {
+    cfg.proxyHunterBootstrapRev = PROXY_HUNTER_BOOTSTRAP_REV;
+  }
+
   if (quarantinedCount > 0) {
-    changes.push(
-      `Moved ${quarantinedCount} datacenter-blocked cursor(s) to 'asn_quarantined' (24h Azure pause; unlocks immediately via local residential run or CRAWL_PROXY_URL).`
-    );
+    changes.push(`Quarantined ${quarantinedCount} unproxied datacenter cursor(s) for 24h.`);
   }
   if (unlockedReady > 0) {
     cfg.userAgentIndex = (cfg.userAgentIndex + 1) % USER_AGENT_POOL.length;
-    changes.push(`Unlocked ${unlockedReady} cursor(s) for active crawl & rotated UA to #${cfg.userAgentIndex}.`);
+    changes.push(`Unlocked ${unlockedReady} cursor(s) with rotated proxy pool & UA #${cfg.userAgentIndex}.`);
   }
 
   await saveCursors(compacted);
 
-  // 3. Prioritize active web crawlers
+  // 4. Prioritize active web crawlers
   const baseOrder = ["inbox", "github-datasets", "myschoolgist", "passnownow", "assure", "public-classroom"];
   const activeSources = new Set(compacted.filter((c) => c.status === "active").map((c) => c.source));
   const prioritized = [

@@ -43,6 +43,18 @@ const SUBJECT_ALIASES: Record<string, string> = {
   englishlanguage: "ENG",
   "general-paper": "ENG",
   "general paper": "ENG",
+  "lekki-headmaster": "ENG",
+  "lekki headmaster": "ENG",
+  "the-lekki-headmaster": "ENG",
+  "the lekki headmaster": "ENG",
+  "life-changer": "ENG",
+  "life changer": "ENG",
+  "the-life-changer": "ENG",
+  "the life changer": "ENG",
+  "sweet-sixteen": "ENG",
+  "sweet sixteen": "ENG",
+  "in-dependence": "ENG",
+  "in dependence": "ENG",
   math: "MTH",
   maths: "MTH",
   mathematics: "MTH",
@@ -171,10 +183,6 @@ export function normalizeExamBody(raw: string): { examBody: ExamBody; institutio
   return { examBody: "JAMB", institutionCode: "" };
 }
 
-/**
- * Matches real HTML tags (known HTML5 elements and custom hyphenated elements) while
- * leaving math inequalities like `0 < e < 1`, `x < y and z > w`, or `p < 0.05` untouched.
- */
 const REAL_HTML_TAG_REGEX =
   /<\/?(?:(?:abbr|address|article|aside|audio|base|bdi|bdo|blockquote|body|br|button|canvas|caption|center|cite|code|col|colgroup|data|datalist|dd|del|details|dfn|dialog|div|dl|dt|em|embed|fieldset|figcaption|figure|font|footer|form|h[1-6]|head|header|hgroup|hr|html|iframe|img|input|ins|kbd|label|legend|li|link|main|map|mark|math|menu|meta|meter|nav|noscript|object|ol|optgroup|option|output|param|picture|pre|progress|rp|rt|ruby|samp|script|search|section|select|small|source|span|strike|strong|style|sub|summary|sup|svg|table|tbody|td|template|textarea|tfoot|th|thead|time|title|tr|track|tt|ul|var|video|wbr|[a-z][a-z0-9]*-[a-z0-9-]+)(?:\s+[^<>]*?)?|(?:a|b|i|p|q|s|u)(?:\s+[a-zA-Z_:][\w:.-]*\s*=\s*(?:"[^"]*"|'[^']*'|[^\s"'=<>`]+)[^<>]*?)?\s*)\/?>/gi;
 

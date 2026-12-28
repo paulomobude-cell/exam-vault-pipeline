@@ -28,16 +28,16 @@ async function main() {
 
   const proxySummaryLine =
     proxyLedger && proxyLedger.poolSize > 0
-      ? `\`${proxyLedger.poolSize} proxies configured\` (\`${proxyLedger.proxies.filter((p) => p.status === "healthy").length} healthy\`, \`${proxyLedger.proxies.filter((p) => p.status === "degraded").length} degraded\`, \`${proxyLedger.proxies.filter((p) => p.status === "quarantined").length} quarantined\`)`
-      : "`0 proxies configured (add CRAWL_PROXY_POOL secret in GitHub Settings -> Secrets -> Actions to pierce ASN WAFs)`";
+      ? `\`${proxyLedger.poolSize} live verified proxies\` (\`${proxyLedger.wafPiercerCount ?? 0} WAF-piercers\`, \`${proxyLedger.proxies.filter((p) => p.status === "healthy").length} healthy\`, \`${proxyLedger.proxies.filter((p) => p.status === "degraded").length} degraded\`, \`${proxyLedger.proxies.filter((p) => p.status === "quarantined").length} quarantined\`) — Sources: \`${JSON.stringify(proxyLedger.byProvider ?? {})}\``
+      : "`Hunting automatically on next GitHub Actions tick (Monosans, ProxyScrape v4, GeoNode, IPLocate, Proxifly, Proxmint)`";
 
   const proxyTableBlock =
     proxyLedger && proxyLedger.proxies.length > 0
-      ? `\n### Rotating Proxy Pool Health (\`vault/ledger/proxy-health.json\`)\n| Proxy ID | Masked Endpoint | Status | Requests | OK | WAF / Err | Avg Latency | Last Outcome |\n| :--- | :--- | :--- | ---: | ---: | ---: | ---: | :--- |\n${proxyLedger.proxies
-          .slice(0, 15)
+      ? `\n### Autonomous Proxy Hunter & Rotator (\`vault/ledger/proxy-health.json\`)\n| Proxy ID | Provider | Tier | Masked Relay | ASN / Network | Status | OK / Reqs | Latency | Last Outcome |\n| :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :--- |\n${proxyLedger.proxies
+          .slice(0, 18)
           .map(
             (p) =>
-              `| \`${p.proxyId}\` | \`${p.maskedEndpoint}\` | **${p.status}** | ${p.totalRequests} | ${p.successes} | ${p.wafBlocks + p.networkFailures + p.authErrors} | ${p.ewmaLatencyMs}ms | \`${p.lastOutcome}\` |`
+              `| \`${p.proxyId}\` | ${p.provider ?? "auto"} | \`${p.tier ?? "https"}\` | \`${p.maskedEndpoint}\` | ${(p.asnOrg ?? "").slice(0, 26) || "-"} | **${p.status}** | ${p.successes}/${p.totalRequests} | ${p.ewmaLatencyMs}ms | \`${p.lastOutcome}\` |`
           )
           .join("\n")}\n`
       : "";
@@ -46,15 +46,15 @@ async function main() {
     telemetry.lastRunStatus === "continuing"
       ? "🔵 CONTINUOUS HARVEST LOOP ACTIVE"
       : telemetry.lastRunStatus === "standby_cooldown"
-        ? `🟡 SMART STANDBY (WAITING FOR WAF COOLDOWN -> ${nextWakeIso ?? "scheduled"})`
+        ? `🟡 SMART STANDBY (WAITING FOR NEXT PROXY ROTATION -> ${nextWakeIso ?? "scheduled"})`
         : telemetry.lastRunStatus === "degraded"
           ? "🔴 DEGRADED (AUTO-TUNER RECOVERING)"
           : "🟢 HEALTHY";
 
   const markdownBody = `## ${statusBadge}
 **Last Heartbeat:** \`${telemetry.updatedAt}\`
-**Rotating Proxy Pool (\`CRAWL_PROXY_POOL\`):** ${proxySummaryLine}
-**Smart WAF Engine:** \`2-Strike Host Circuit Breaker + Per-Proxy Health Failover + Azure ASN Quarantine\`
+**Autonomous Proxy Hunter:** ${proxySummaryLine}
+**Failover Engine:** \`4-Proxy Fast Failover -> Stealth Chromium Per-Context Proxy -> Mid-Run Auto-Replenish\`
 **Cursor States:** \`${activeCursors.length} active\` · \`${blockedCursors.length} cooling down\` · \`${quarantinedCursors.length} ASN-quarantined\`
 **Last Auto-Tune Action:** \`${runtimeCfg.lastTuningAction}\`
 
@@ -86,7 +86,7 @@ ${(telemetry.bySubject ?? [])
   .join("\n")}
 
 ---
-*100% GitHub-Actions-Native: Chains next run after \`${runtimeCfg.loopBreakSeconds}s\` ONLY while \`active\` cursors exist; enters quiet standby when remaining cursors are waiting on WAF backoff timers.*
+*Zero-Secret GitHub-Actions Harvester: Hunts & live-tests free proxies automatically, rotates on block/timeout, and chains next run after \`${runtimeCfg.loopBreakSeconds}s\` while \`active\` cursors remain.*
 `;
 
   if (process.env.GH_TOKEN) {
