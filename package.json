@@ -1,13 +1,14 @@
 {
   "name": "exam-vault-pipeline",
-  "version": "3.1.0",
-  "description": "Zero-AI, zero-API-key hourly self-tuning question harvester, deterministic SimHash deduplicator, and sharded GitHub vault for JAMB, WAEC, NECO, and Post-UTME.",
+  "version": "3.3.0",
+  "description": "Zero-AI, zero-API-key continuous question harvester with 2-strike WAF circuit breaker, exponential backoff, ASN quarantine, and sharded GitHub vault.",
   "private": false,
   "license": "MIT",
   "type": "module",
   "scripts": {
     "autotune": "tsx scripts/hourly-autotune.ts",
     "harvest": "tsx scripts/ingest-cli.ts",
+    "harvest:residential": "tsx scripts/hourly-autotune.ts && tsx scripts/ingest-cli.ts --source public-classroom --maxPages 150",
     "telemetry": "tsx scripts/3-build-telemetry.ts",
     "monitor": "tsx scripts/monitor-watchdog.ts",
     "typecheck": "tsc --noEmit"

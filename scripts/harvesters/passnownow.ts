@@ -1,8 +1,8 @@
 import * as cheerio from "cheerio";
 import { RawHarvestedQuestion } from "../lib/types.js";
-import { fetchHtmlWithFallback, fetchJsonWithHeaders } from "../lib/http.js";
+import { fetchHtmlWithFallback, fetchJsonWithHeaders, isHostCircuitOpen } from "../lib/http.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody, normalizeSubjectCode } from "../lib/normalize.js";
-import { loadCursors, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
+import { loadCursors, recordCursorBlock, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
 interface WpPostJson {
   id: number;
@@ -196,8 +196,16 @@ export async function harvestPassnownow(
   let hasMoreWork = false;
 
   outer: for (const stream of PASSNOWNOW_STREAMS) {
+    if (isHostCircuitOpen("https://passnownow.com")) break outer;
+
     const existing = cursorMap.get(stream.cursorKey);
-    if (existing?.status === "completed" || existing?.status === "blocked") continue;
+    if (
+      existing?.status === "completed" ||
+      existing?.status === "blocked" ||
+      existing?.status === "asn_quarantined"
+    ) {
+      continue;
+    }
 
     let pageNum = existing?.nextPage ?? 1;
     let cumulative = existing?.totalHarvested ?? 0;
@@ -221,6 +229,8 @@ export async function harvestPassnownow(
           nextPage: pageNum,
           totalHarvested: cumulative,
           status: "completed",
+          consecutiveBlocks: 0,
+          nextRetryAfter: null,
           updatedAt: new Date().toISOString(),
         });
         break;
@@ -232,16 +242,32 @@ export async function harvestPassnownow(
           { adapterName: "passnownow" }
         );
         if (!htmlRes.html) {
-          await upsertCursor({
-            cursorKey: stream.cursorKey,
-            source: "passnownow",
-            subjectCode: "MULTI",
-            examBody: stream.examHint,
-            nextPage: pageNum,
-            totalHarvested: cumulative,
-            status: htmlRes.status === 404 ? "completed" : "blocked",
-            updatedAt: new Date().toISOString(),
-          });
+          if (htmlRes.status === 404) {
+            await upsertCursor({
+              cursorKey: stream.cursorKey,
+              source: "passnownow",
+              subjectCode: "MULTI",
+              examBody: stream.examHint,
+              nextPage: pageNum,
+              totalHarvested: cumulative,
+              status: "completed",
+              consecutiveBlocks: 0,
+              nextRetryAfter: null,
+              updatedAt: new Date().toISOString(),
+            });
+          } else {
+            await recordCursorBlock(
+              {
+                cursorKey: stream.cursorKey,
+                source: "passnownow",
+                subjectCode: "MULTI",
+                examBody: stream.examHint,
+                nextPage: pageNum,
+                totalHarvested: cumulative,
+              },
+              existing
+            );
+          }
           break;
         }
         const $ = cheerio.load(htmlRes.html);
@@ -260,6 +286,8 @@ export async function harvestPassnownow(
             nextPage: pageNum,
             totalHarvested: cumulative,
             status: "completed",
+            consecutiveBlocks: 0,
+            nextRetryAfter: null,
             updatedAt: new Date().toISOString(),
           });
           break;
@@ -294,6 +322,8 @@ export async function harvestPassnownow(
           nextPage: pageNum,
           totalHarvested: cumulative,
           status: "active",
+          consecutiveBlocks: 0,
+          nextRetryAfter: null,
           updatedAt: new Date().toISOString(),
         });
         continue;
@@ -328,6 +358,8 @@ export async function harvestPassnownow(
         nextPage: pageNum,
         totalHarvested: cumulative,
         status: data.length < 25 ? "completed" : "active",
+        consecutiveBlocks: 0,
+        nextRetryAfter: null,
         updatedAt: new Date().toISOString(),
       });
 
