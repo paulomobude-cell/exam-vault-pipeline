@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-28T14:28:53.366Z",
+  "updatedAt": "2026-12-28T14:44:17.218Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 28857,
-    "withAnswerKey": 28481,
+    "canonicalQuestions": 28844,
+    "withAnswerKey": 28480,
     "keyConflicts": 131,
-    "missingKey": 376,
+    "missingKey": 364,
     "totalAppearances": 29556,
-    "deduplicatedClonesSaved": 699,
+    "deduplicatedClonesSaved": 712,
     "passages": 481,
     "diagramAssets": 72,
     "sqlBatchFiles": 7
@@ -152,27 +152,6 @@
       "withAnswerKey": 0,
       "keyConflicts": 0,
       "appearances": 35
-    },
-    {
-      "subjectCode": "CLA",
-      "canonical": 8,
-      "withAnswerKey": 0,
-      "keyConflicts": 0,
-      "appearances": 8
-    },
-    {
-      "subjectCode": "JSS",
-      "canonical": 4,
-      "withAnswerKey": 0,
-      "keyConflicts": 0,
-      "appearances": 4
-    },
-    {
-      "subjectCode": "CRO",
-      "canonical": 1,
-      "withAnswerKey": 1,
-      "keyConflicts": 0,
-      "appearances": 1
     }
   ],
   "cursors": [
@@ -2894,7 +2873,7 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "status": "blocked",
-      "updatedAt": "2026-12-28T14:26:46.563Z"
+      "updatedAt": "2026-12-28T14:43:10.274Z"
     },
     {
       "cursorKey": "assure:neco",
@@ -2904,7 +2883,7 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "status": "blocked",
-      "updatedAt": "2026-12-28T14:26:46.660Z"
+      "updatedAt": "2026-12-28T14:43:10.372Z"
     },
     {
       "cursorKey": "assure:jamb",
@@ -2914,17 +2893,17 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "status": "blocked",
-      "updatedAt": "2026-12-28T14:26:46.758Z"
+      "updatedAt": "2026-12-28T14:43:10.465Z"
     },
     {
       "cursorKey": "passnownow:wp-api:exercises",
       "source": "passnownow",
       "subjectCode": "MULTI",
       "examBody": "WAEC",
-      "nextPage": 31,
+      "nextPage": 61,
       "totalHarvested": 326,
       "status": "active",
-      "updatedAt": "2026-12-28T14:28:14.070Z"
+      "updatedAt": "2026-12-28T14:44:15.906Z"
     },
     {
       "cursorKey": "nigerianscholars:english-language",
@@ -3848,6 +3827,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52317843728_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-28T14:44:16.946Z"
+    },
     {
       "runId": "gh_52314635261_1",
       "source": "all",

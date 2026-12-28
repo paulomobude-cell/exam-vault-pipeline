@@ -1,16 +1,16 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-28T14:28:53.366Z`
+* **Last Heartbeat:** `2026-12-28T14:44:17.218Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **28,857** |
-| **Questions with Published Answer Key** | **28,481** |
+| **Unique Canonical Questions (`vault/questions/`)** | **28,844** |
+| **Questions with Published Answer Key** | **28,480** |
 | **Total Exam Appearances Linked (`vault/appearances/`)** | **29,556** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **699** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **712** |
 | **Shared Passages (`vault/passages/`)** | **481** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **72** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **7** |
@@ -42,6 +42,3 @@
 | **FUR_MTH** | 41 | 41 | 72 |
 | **FRE** | 29 | 29 | 58 |
 | **CIV** | 35 | 0 | 35 |
-| **CLA** | 8 | 0 | 8 |
-| **JSS** | 4 | 0 | 4 |
-| **CRO** | 1 | 1 | 1 |

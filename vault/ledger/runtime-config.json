@@ -1,16 +1,18 @@
 {
-  "updatedAt": "2026-12-28T14:25:03.742Z",
-  "userAgentIndex": 0,
-  "requestDelayMs": 450,
+  "updatedAt": "2026-12-28T14:43:08.327Z",
+  "userAgentIndex": 1,
+  "requestDelayMs": 800,
   "maxPagesPerAdapter": 60,
-  "forcePlaywrightAdapters": [],
+  "forcePlaywrightAdapters": [
+    "assure"
+  ],
   "adapterPriorityOrder": [
     "inbox",
-    "github-datasets",
     "assure",
     "passnownow",
+    "github-datasets",
     "nigerian-scholars",
     "public-classroom"
   ],
-  "lastTuningAction": "Hourly health audit passed — parameters optimal."
+  "lastTuningAction": "Rotated User-Agent pool index to #1 due to 3 blocked cursor(s). | Increased requestDelayMs backoff to 800ms. | Enabled direct Playwright Chromium bypass for adapter 'assure'. | Re-ordered adapter priority to [inbox -> assure -> passnownow -> github-datasets -> nigerian-scholars -> public-classroom] so unfinished sources drain first."
 }
