@@ -1,14 +1,10 @@
 import * as cheerio from "cheerio";
 import pLimit from "p-limit";
 import { ExamBody, RawHarvestedQuestion } from "../lib/types.js";
-import { fetchHtmlWithFallback } from "../lib/http.js";
+import { fetchHtmlWithFallback, loadRuntimeConfigSync } from "../lib/http.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody } from "../lib/normalize.js";
 import { loadCursors, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
-/**
- * Full subject matrix on public classroom archives (JAMB, WAEC, NECO, Post-UTME).
- * Crawls incrementally page-by-page using persistent Git cursors in vault/ledger/cursors.json.
- */
 export const CLASSROOM_SUBJECTS: Array<{ slug: string; code: string }> = [
   { slug: "english-language", code: "ENG" },
   { slug: "mathematics", code: "MTH" },
@@ -44,7 +40,7 @@ async function fetchQuestionDetail(detailUrl: string): Promise<{
   passageText: string | null;
   extraImages: string[];
 }> {
-  const { html } = await fetchHtmlWithFallback(detailUrl);
+  const { html } = await fetchHtmlWithFallback(detailUrl, { adapterName: "public-classroom" });
   if (!html) return { answerKey: null, explanationMd: null, passageText: null, extraImages: [] };
 
   const $ = cheerio.load(html);
@@ -103,10 +99,11 @@ async function scrapeClassroomListingPage(
   subjectCode: string,
   examParam: string,
   fallbackExamBody: ExamBody,
-  pageNum: number
+  pageNum: number,
+  requestDelayMs: number
 ): Promise<{ items: RawHarvestedQuestion[]; hasNextPage: boolean; blocked: boolean }> {
   const listUrl = `https://myschool.ng/classroom/${subjectSlug}?exam_type=${examParam}&page=${pageNum}`;
-  const { html, blocked } = await fetchHtmlWithFallback(listUrl);
+  const { html, blocked } = await fetchHtmlWithFallback(listUrl, { adapterName: "public-classroom" });
   if (blocked || !html) return { items: [], hasNextPage: false, blocked };
 
   const $ = cheerio.load(html);
@@ -185,7 +182,7 @@ async function scrapeClassroomListingPage(
   const items = await Promise.all(
     rawCards.map((c) =>
       limit(async () => {
-        await new Promise((r) => setTimeout(r, 350 + Math.floor(Math.random() * 350)));
+        await new Promise((r) => setTimeout(r, requestDelayMs + Math.floor(Math.random() * 250)));
         const detail = c.detailUrl
           ? await fetchQuestionDetail(c.detailUrl)
           : { answerKey: null, explanationMd: null, passageText: null, extraImages: [] };
@@ -223,6 +220,7 @@ export async function harvestPublicClassroom(
     deadlineEpochMs: number;
   }
 ) {
+  const cfg = loadRuntimeConfigSync();
   const cursors = await loadCursors();
   const cursorMap = new Map(cursors.map((c) => [c.cursorKey, c]));
 
@@ -255,7 +253,14 @@ export async function harvestPublicClassroom(
         }
 
         console.log(`[Classroom] Crawling ${subj.code} (${ex.body}) page ${pageNum}...`);
-        const res = await scrapeClassroomListingPage(subj.slug, subj.code, ex.param, ex.body, pageNum);
+        const res = await scrapeClassroomListingPage(
+          subj.slug,
+          subj.code,
+          ex.param,
+          ex.body,
+          pageNum,
+          cfg.requestDelayMs
+        );
 
         if (res.blocked) {
           console.warn(`[Classroom] Temporary WAF block on ${cursorKey} p.${pageNum}; saving cursor for next window.`);
@@ -308,7 +313,7 @@ export async function harvestPublicClassroom(
 
         if (!res.hasNextPage) break;
         pageNum++;
-        await new Promise((r) => setTimeout(r, 800 + Math.floor(Math.random() * 600)));
+        await new Promise((r) => setTimeout(r, cfg.requestDelayMs + Math.floor(Math.random() * 500)));
       }
     }
   }

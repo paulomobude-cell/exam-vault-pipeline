@@ -1,15 +1,10 @@
 import * as cheerio from "cheerio";
 import pLimit from "p-limit";
 import { RawHarvestedQuestion } from "../lib/types.js";
-import { fetchHtmlWithFallback } from "../lib/http.js";
+import { fetchHtmlWithFallback, loadRuntimeConfigSync } from "../lib/http.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody } from "../lib/normalize.js";
 import { loadCursors, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
-/**
- * Nigerian Scholars (`https://nigerianscholars.com/past-questions/{subject}/`)
- * Zero-key public HTML harvester for JAMB, WAEC, NECO, and Post-UTME (UNILAG, UI, OAU, UNILORIN, etc.)
- * Crawls subject pagination & individual `/past-questions/{subject}/question/{id}/` detail pages.
- */
 const NS_SUBJECTS: Array<{ slug: string; code: string }> = [
   { slug: "english-language", code: "ENG" },
   { slug: "use-of-english", code: "ENG" },
@@ -46,7 +41,6 @@ export function parseNigerianScholarsQuestionHtml(
   const yearMatch = combinedMeta.match(/\b(19[789]\d|20[012]\d)\b/);
   const examYear = yearMatch ? Number.parseInt(yearMatch[1], 10) : 0;
 
-  // Locate primary question stem across NigerianScholars / Ulearngo card templates
   let stemHtml =
     $(".question-text, .question-content, .question-stem, .q-text, .single-question .entry-content > p")
       .first()
@@ -60,7 +54,6 @@ export function parseNigerianScholarsQuestionHtml(
   const stemMd = cleanHtmlFragmentToMd(stemHtml).replace(/^(?:Question\s*\d*[:.)\s]*)/i, "").trim();
   if (stemMd.length < 5) return null;
 
-  // Extract options A-E from list items, radio labels, or option cards
   const options: Array<{ key: string; textMd: string }> = [];
   const letters = ["A", "B", "C", "D", "E"];
   let detectedCorrectKey: string | null = null;
@@ -89,7 +82,6 @@ export function parseNigerianScholarsQuestionHtml(
       if (textMd) options.push({ key, textMd });
     });
   } else {
-    // Fallback: scan list items across main content starting with A. / B. / C. / D.
     $("article li, .card-body li, .entry-content li").each((_, li) => {
       const txt = cleanHtmlFragmentToMd($(li).html() ?? "");
       const m = txt.match(/^([A-Ea-e])[.)\s]+([\s\S]+)$/);
@@ -153,6 +145,7 @@ export async function harvestNigerianScholars(
   ingestor: VaultIngestor,
   options: { subjectFilter?: string; maxPagesThisRun: number; deadlineEpochMs: number }
 ) {
+  const cfg = loadRuntimeConfigSync();
   const cursors = await loadCursors();
   const cursorMap = new Map(cursors.map((c) => [c.cursorKey, c]));
 
@@ -189,7 +182,9 @@ export async function harvestNigerianScholars(
           : `https://nigerianscholars.com/past-questions/${subj.slug}/page/${pageNum}/`;
 
       console.log(`[NigerianScholars] Crawling ${subj.slug} (${subj.code}) page ${pageNum}...`);
-      const { html, blocked, status } = await fetchHtmlWithFallback(listUrl);
+      const { html, blocked, status } = await fetchHtmlWithFallback(listUrl, {
+        adapterName: "nigerian-scholars",
+      });
 
       if (status === 404) {
         await upsertCursor({
@@ -231,14 +226,13 @@ export async function harvestNigerianScholars(
 
       const items: RawHarvestedQuestion[] = [];
 
-      // Case 1: Listing links out to individual `/question/{id}/` pages
       if (questionLinks.size > 0) {
         const limit = pLimit(2);
         const parsedResults = await Promise.all(
           Array.from(questionLinks).map((qUrl) =>
             limit(async () => {
-              await new Promise((r) => setTimeout(r, 350 + Math.floor(Math.random() * 300)));
-              const detail = await fetchHtmlWithFallback(qUrl);
+              await new Promise((r) => setTimeout(r, cfg.requestDelayMs + Math.floor(Math.random() * 250)));
+              const detail = await fetchHtmlWithFallback(qUrl, { adapterName: "nigerian-scholars" });
               if (!detail.html) return null;
               return parseNigerianScholarsQuestionHtml(detail.html, qUrl, subj.code);
             })
@@ -246,7 +240,6 @@ export async function harvestNigerianScholars(
         );
         for (const q of parsedResults) if (q) items.push(q);
       } else {
-        // Case 2: Questions rendered inline on the archive page
         const singleParsed = parseNigerianScholarsQuestionHtml(html, listUrl, subj.code);
         if (singleParsed) items.push(singleParsed);
       }
@@ -291,7 +284,7 @@ export async function harvestNigerianScholars(
 
       if (!hasNext) break;
       pageNum++;
-      await new Promise((r) => setTimeout(r, 700 + Math.floor(Math.random() * 500)));
+      await new Promise((r) => setTimeout(r, cfg.requestDelayMs + Math.floor(Math.random() * 400)));
     }
   }
 
