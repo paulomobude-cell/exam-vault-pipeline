@@ -1,25 +1,3862 @@
 {
-  "updatedAt": "2026-12-28T13:45:00.000Z",
-  "lastRunStatus": "idle",
-  "lastSource": null,
+  "updatedAt": "2026-12-28T14:28:53.366Z",
+  "lastRunStatus": "continuing",
+  "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 0,
-    "withAnswerKey": 0,
-    "keyConflicts": 0,
-    "missingKey": 0,
-    "totalAppearances": 0,
-    "deduplicatedClonesSaved": 0,
-    "passages": 0,
-    "diagramAssets": 0,
-    "sqlBatchFiles": 0
+    "canonicalQuestions": 28857,
+    "withAnswerKey": 28481,
+    "keyConflicts": 131,
+    "missingKey": 376,
+    "totalAppearances": 29556,
+    "deduplicatedClonesSaved": 699,
+    "passages": 481,
+    "diagramAssets": 72,
+    "sqlBatchFiles": 7
   },
   "byExamBody": {
-    "JAMB": 0,
-    "WAEC": 0,
-    "NECO": 0,
-    "POST_UTME": 0
+    "JAMB": 21749,
+    "WAEC": 3991,
+    "NECO": 3791,
+    "POST_UTME": 25
   },
-  "bySubject": [],
-  "cursors": [],
-  "recentRuns": []
+  "bySubject": [
+    {
+      "subjectCode": "ENG",
+      "canonical": 3913,
+      "withAnswerKey": 3910,
+      "keyConflicts": 0,
+      "appearances": 4083
+    },
+    {
+      "subjectCode": "BIO",
+      "canonical": 3005,
+      "withAnswerKey": 2933,
+      "keyConflicts": 0,
+      "appearances": 3069
+    },
+    {
+      "subjectCode": "MTH",
+      "canonical": 2795,
+      "withAnswerKey": 2722,
+      "keyConflicts": 0,
+      "appearances": 2875
+    },
+    {
+      "subjectCode": "CHM",
+      "canonical": 2592,
+      "withAnswerKey": 2530,
+      "keyConflicts": 0,
+      "appearances": 2667
+    },
+    {
+      "subjectCode": "ECO",
+      "canonical": 2355,
+      "withAnswerKey": 2318,
+      "keyConflicts": 0,
+      "appearances": 2395
+    },
+    {
+      "subjectCode": "PHY",
+      "canonical": 2296,
+      "withAnswerKey": 2254,
+      "keyConflicts": 0,
+      "appearances": 2384
+    },
+    {
+      "subjectCode": "GOV",
+      "canonical": 2294,
+      "withAnswerKey": 2293,
+      "keyConflicts": 0,
+      "appearances": 2338
+    },
+    {
+      "subjectCode": "COM",
+      "canonical": 2006,
+      "withAnswerKey": 1968,
+      "keyConflicts": 0,
+      "appearances": 2020
+    },
+    {
+      "subjectCode": "LIT",
+      "canonical": 1677,
+      "withAnswerKey": 1676,
+      "keyConflicts": 0,
+      "appearances": 1704
+    },
+    {
+      "subjectCode": "GEO",
+      "canonical": 1633,
+      "withAnswerKey": 1633,
+      "keyConflicts": 0,
+      "appearances": 1643
+    },
+    {
+      "subjectCode": "ACC",
+      "canonical": 1579,
+      "withAnswerKey": 1579,
+      "keyConflicts": 0,
+      "appearances": 1588
+    },
+    {
+      "subjectCode": "CRS",
+      "canonical": 1272,
+      "withAnswerKey": 1272,
+      "keyConflicts": 0,
+      "appearances": 1281
+    },
+    {
+      "subjectCode": "AGR",
+      "canonical": 370,
+      "withAnswerKey": 370,
+      "keyConflicts": 0,
+      "appearances": 377
+    },
+    {
+      "subjectCode": "HIS",
+      "canonical": 366,
+      "withAnswerKey": 366,
+      "keyConflicts": 0,
+      "appearances": 366
+    },
+    {
+      "subjectCode": "IRS",
+      "canonical": 324,
+      "withAnswerKey": 324,
+      "keyConflicts": 0,
+      "appearances": 326
+    },
+    {
+      "subjectCode": "CSC",
+      "canonical": 262,
+      "withAnswerKey": 262,
+      "keyConflicts": 0,
+      "appearances": 262
+    },
+    {
+      "subjectCode": "FUR_MTH",
+      "canonical": 41,
+      "withAnswerKey": 41,
+      "keyConflicts": 0,
+      "appearances": 72
+    },
+    {
+      "subjectCode": "FRE",
+      "canonical": 29,
+      "withAnswerKey": 29,
+      "keyConflicts": 0,
+      "appearances": 58
+    },
+    {
+      "subjectCode": "CIV",
+      "canonical": 35,
+      "withAnswerKey": 0,
+      "keyConflicts": 0,
+      "appearances": 35
+    },
+    {
+      "subjectCode": "CLA",
+      "canonical": 8,
+      "withAnswerKey": 0,
+      "keyConflicts": 0,
+      "appearances": 8
+    },
+    {
+      "subjectCode": "JSS",
+      "canonical": 4,
+      "withAnswerKey": 0,
+      "keyConflicts": 0,
+      "appearances": 4
+    },
+    {
+      "subjectCode": "CRO",
+      "canonical": 1,
+      "withAnswerKey": 1,
+      "keyConflicts": 0,
+      "appearances": 1
+    }
+  ],
+  "cursors": [
+    {
+      "cursorKey": "gh:ThinkRight:english",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 246,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:05.551Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:mathematics",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 246,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:05.952Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:physics",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 200,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:06.449Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:chemistry",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 374,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:07.065Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:biology",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 223,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:07.473Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:economics",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 157,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:07.774Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:government",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 175,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:08.094Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:literature",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 181,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:08.419Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:commerce",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 133,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:08.676Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:crs",
+      "source": "github-datasets",
+      "subjectCode": "CRS",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 261,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:09.101Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:irs",
+      "source": "github-datasets",
+      "subjectCode": "IRS",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 326,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:09.635Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:agriculture",
+      "source": "github-datasets",
+      "subjectCode": "AGR",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 329,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:10.170Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:geography",
+      "source": "github-datasets",
+      "subjectCode": "GEO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 270,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:10.643Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:history",
+      "source": "github-datasets",
+      "subjectCode": "HIS",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 366,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:11.209Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:computer",
+      "source": "github-datasets",
+      "subjectCode": "CSC",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 263,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:11.625Z"
+    },
+    {
+      "cursorKey": "gh:NaijaAcademy:cbt",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:11.720Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:english",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 2166,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:17.429Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:mathematics",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 1249,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:19.207Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:physics",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 1059,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:20.993Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:chemistry",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 1158,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:23.301Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:biology",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 1504,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:26.431Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:accounting",
+      "source": "github-datasets",
+      "subjectCode": "ACC",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 1563,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:41.717Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:government",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 1149,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:44.214Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:economics",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 1184,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:46.931Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:crk",
+      "source": "github-datasets",
+      "subjectCode": "CRS",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 975,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:48.747Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:commerce",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 895,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:50.571Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:literature",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 580,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:51.797Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:geography",
+      "source": "github-datasets",
+      "subjectCode": "GEO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 422,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:52.952Z"
+    },
+    {
+      "cursorKey": "gh:CampusGuide:wounds_to_wings",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 400,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:53.689Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:master:jamb",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 721,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:55.417Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:master:waec",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 373,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:56.199Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:master:neco",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 131,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:56.516Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:master:postutme",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 25,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:56.635Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:seed:01",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 49,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:56.765Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:seed:02",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:56.898Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:seed:03",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 45,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:57.019Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:seed:04",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:57.151Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:seed:05",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 37,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:57.246Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:seed:06",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 36,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:57.346Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:seed:07",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 36,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:57.490Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:seed:08",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 35,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:57.627Z"
+    },
+    {
+      "cursorKey": "gh:Exampadi:seed:09",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 8,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:25:57.717Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-biology-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:00.559Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-biology-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:00.771Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-biology-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:00.976Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-biology-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:01.160Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-biology-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:01.364Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-biology-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:01.584Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-chemistry-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:01.750Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-chemistry-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:01.892Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-chemistry-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:02.057Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-chemistry-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:02.206Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-chemistry-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:02.363Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-chemistry-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:02.535Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-commerce-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:02.748Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-commerce-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:02.936Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-commerce-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:03.114Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-commerce-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:03.282Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-commerce-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:03.468Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-commerce-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:03.632Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-economics-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:03.810Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-economics-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:03.969Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-economics-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:04.124Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-economics-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:04.277Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-economics-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:04.453Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-economics-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:04.619Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-english-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:04.930Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-english-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:05.261Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-english-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:05.589Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-english-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:05.917Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-english-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:06.245Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-english-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:06.563Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-geography-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:06.738Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-geography-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:06.897Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-geography-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:07.056Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-geography-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:07.215Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-geography-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:07.383Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-geography-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:07.552Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-government-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:07.735Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-government-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:07.908Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-government-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:08.085Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-government-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:08.276Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-government-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:08.446Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-government-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:08.621Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-literature-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:08.790Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-literature-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:08.975Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-literature-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:09.155Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-literature-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:09.340Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-literature-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:09.519Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-literature-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:09.690Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-mathematics-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:09.847Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-mathematics-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:09.998Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-mathematics-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:10.122Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-mathematics-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:10.237Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-mathematics-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:10.372Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-mathematics-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:10.485Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-physics-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:10.638Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-physics-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:10.768Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-physics-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:10.888Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-physics-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:11.003Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-physics-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:11.125Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/jamb-physics-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:11.258Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-biology-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:11.509Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-biology-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:11.757Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-biology-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:12.053Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-biology-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:12.350Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-biology-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:12.644Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-biology-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:12.946Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-chemistry-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:13.129Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-chemistry-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:13.349Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-chemistry-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:13.561Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-chemistry-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:13.764Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-chemistry-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:13.965Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-chemistry-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:14.169Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-commerce-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:14.405Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-commerce-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:14.613Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-commerce-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:14.851Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-commerce-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:15.098Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-commerce-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:15.386Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-commerce-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:15.626Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-economics-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:15.816Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-economics-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:16.035Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-economics-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:16.244Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-economics-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:16.466Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-economics-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:16.708Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-economics-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:16.966Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-english-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:17.303Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-english-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:17.640Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-english-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:17.964Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-english-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:18.308Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-english-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:19.365Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-english-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:19.724Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-geography-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:19.906Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-geography-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:20.122Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-geography-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:20.335Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-geography-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:20.581Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-geography-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:20.822Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-geography-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:21.028Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-government-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:21.270Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-government-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:21.524Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-government-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:21.785Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-government-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:22.045Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-government-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:22.314Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-government-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:22.579Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-literature-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:22.825Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-literature-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:23.071Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-literature-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:23.331Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-literature-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:23.574Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-literature-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:23.842Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-literature-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:24.117Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-mathematics-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:24.279Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-mathematics-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:24.447Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-mathematics-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:24.609Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-mathematics-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:24.770Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-mathematics-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:24.928Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-mathematics-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:25.080Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-physics-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:25.251Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-physics-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:25.452Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-physics-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:25.610Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-physics-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:25.776Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-physics-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:25.970Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/neco-physics-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:26.145Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-biology-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:26.372Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-biology-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:26.608Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-biology-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:26.857Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-biology-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:27.144Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-biology-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:27.427Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-biology-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:27.716Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-chemistry-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:27.873Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-chemistry-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:28.057Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-chemistry-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:28.245Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-chemistry-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:28.418Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-chemistry-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:28.582Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-chemistry-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:28.760Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-commerce-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:28.954Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-commerce-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:29.150Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-commerce-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:29.385Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-commerce-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:29.631Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-commerce-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:29.864Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-commerce-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:30.090Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-economics-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:30.274Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-economics-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:30.443Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-economics-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:30.649Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-economics-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:30.853Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-economics-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:31.072Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-economics-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:31.285Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-english-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:31.599Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-english-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:31.901Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-english-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:32.265Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-english-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:32.574Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-english-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:32.895Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-english-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:33.236Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-geography-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:33.426Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-geography-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:33.628Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-geography-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:33.805Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-geography-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:34.004Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-geography-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:34.201Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-geography-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:34.399Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-government-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:34.619Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-government-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:34.862Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-government-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:35.110Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-government-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:35.353Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-government-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:35.587Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-government-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:35.856Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-literature-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:36.093Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-literature-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:36.348Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-literature-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:36.608Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-literature-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:36.853Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-literature-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:37.098Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-literature-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:37.338Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-mathematics-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:37.472Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-mathematics-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:37.624Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-mathematics-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:37.780Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-mathematics-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:37.928Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-mathematics-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:38.081Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-mathematics-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:38.246Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-physics-p1.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:38.396Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-physics-p2.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:38.546Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-physics-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:38.711Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-physics-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:38.890Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-physics-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:39.035Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:apps/server/data/exams/waec-physics-p6.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:39.183Z"
+    },
+    {
+      "cursorKey": "gh-tree:Knowzoneai:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 9120,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:39.183Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/FACULTY OF ENGINEERING, COMPUTING, GEOLOGY, INDUSTRIAL CHEMISTRY/Group2-Batch1.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:40.252Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/FACULTY OF ENGINEERING, COMPUTING, GEOLOGY, INDUSTRIAL CHEMISTRY/Group2-Batch2.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:40.333Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/FACULTY OF ENGINEERING, COMPUTING, GEOLOGY, INDUSTRIAL CHEMISTRY/Group2-Batch3.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:40.428Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/FACULTY OF ENGINEERING, COMPUTING, GEOLOGY, INDUSTRIAL CHEMISTRY/Group2-Batch4.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:40.524Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/FACULTY OF MANAGEMENT AND SOCIAL SCIENCES/Group4-Batch1.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:40.626Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/FACULTY OF MANAGEMENT AND SOCIAL SCIENCES/Group4-Batch2.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:40.702Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/FACULTY OF MANAGEMENT AND SOCIAL SCIENCES/Group4-Batch3.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:40.820Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/LAW, HUMANITIES AND COMMUNICATION AND MEDIA STUDIES/Group3-Batch1.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:40.901Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/LAW, HUMANITIES AND COMMUNICATION AND MEDIA STUDIES/Group3-Batch2.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:40.988Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/LAW, HUMANITIES AND COMMUNICATION AND MEDIA STUDIES/Group3-Batch3.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:41.078Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/LAW, HUMANITIES AND COMMUNICATION AND MEDIA STUDIES/Group3-Batch4.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:41.168Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/MEDICINE, PHARMACY, ANATOMY PHYSIOLOGY NURSING, DENTISTRY AND SSLT/Group1-Batch1.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:41.264Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/MEDICINE, PHARMACY, ANATOMY PHYSIOLOGY NURSING, DENTISTRY AND SSLT/Group1-Batch2.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:41.356Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:src/data/MEDICINE, PHARMACY, ANATOMY PHYSIOLOGY NURSING, DENTISTRY AND SSLT/Group1-Batch3.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:41.447Z"
+    },
+    {
+      "cursorKey": "gh-tree:CampusGuide-putme:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:41.448Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-biology/JAMB-BIOL-01.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:41.915Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-biology/JAMB-BIOL-02.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:42.071Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-biology/JAMB-BIOL-03.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:42.214Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-biology/JAMB-BIOL-04.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:42.359Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-biology/JAMB-BIOL-05.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:42.476Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-biology/JAMB-BIOL-06.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:42.632Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-biology/JAMB-BIOL-07.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:42.755Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-biology/JAMB-BIOL-08.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:42.896Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-mathematics/JAMB-MATH-01.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:42.993Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-mathematics/JAMB-MATH-02.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:43.095Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-mathematics/JAMB-MATH-03.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:43.187Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-mathematics/JAMB-MATH-04.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:43.295Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-mathematics/JAMB-MATH-05.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:43.394Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-mathematics/JAMB-MATH-06.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:43.485Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-mathematics/JAMB-MATH-07.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:43.586Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/jamb-mathematics/JAMB-MATH-08.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:43.692Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-biology/WAEC-BIOL-01.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:43.838Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-biology/WAEC-BIOL-02.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:43.993Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-biology/WAEC-BIOL-03.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:44.145Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-biology/WAEC-BIOL-04.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:44.288Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-biology/WAEC-BIOL-05.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:44.429Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-biology/WAEC-BIOL-06.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:44.581Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-biology/WAEC-BIOL-07.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:44.740Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-biology/WAEC-BIOL-08.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:44.905Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-mathematics/WAEC-MATH-01.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:45.008Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-mathematics/WAEC-MATH-02.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:45.107Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-mathematics/WAEC-MATH-03.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:45.217Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-mathematics/WAEC-MATH-04.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:45.312Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-mathematics/WAEC-MATH-05.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:45.415Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-mathematics/WAEC-MATH-06.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:45.523Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-mathematics/WAEC-MATH-07.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:45.620Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:apps/seance/data/bank/waec-mathematics/WAEC-MATH-08.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:45.716Z"
+    },
+    {
+      "cursorKey": "gh-tree:Ossuary:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 480,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:26:45.717Z"
+    },
+    {
+      "cursorKey": "assure:wassce",
+      "source": "assure",
+      "subjectCode": "MULTI",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "blocked",
+      "updatedAt": "2026-12-28T14:26:46.563Z"
+    },
+    {
+      "cursorKey": "assure:neco",
+      "source": "assure",
+      "subjectCode": "MULTI",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "blocked",
+      "updatedAt": "2026-12-28T14:26:46.660Z"
+    },
+    {
+      "cursorKey": "assure:jamb",
+      "source": "assure",
+      "subjectCode": "MULTI",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "blocked",
+      "updatedAt": "2026-12-28T14:26:46.758Z"
+    },
+    {
+      "cursorKey": "passnownow:wp-api:exercises",
+      "source": "passnownow",
+      "subjectCode": "MULTI",
+      "examBody": "WAEC",
+      "nextPage": 31,
+      "totalHarvested": 326,
+      "status": "active",
+      "updatedAt": "2026-12-28T14:28:14.070Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:english-language",
+      "source": "nigerian-scholars",
+      "subjectCode": "ENG",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:15.247Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:use-of-english",
+      "source": "nigerian-scholars",
+      "subjectCode": "ENG",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:15.716Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:general-paper",
+      "source": "nigerian-scholars",
+      "subjectCode": "ENG",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:16.373Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:mathematics",
+      "source": "nigerian-scholars",
+      "subjectCode": "MTH",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:16.624Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:physics",
+      "source": "nigerian-scholars",
+      "subjectCode": "PHY",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:17.203Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:chemistry",
+      "source": "nigerian-scholars",
+      "subjectCode": "CHM",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:17.557Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:biology",
+      "source": "nigerian-scholars",
+      "subjectCode": "BIO",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:17.858Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:economics",
+      "source": "nigerian-scholars",
+      "subjectCode": "ECO",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:18.272Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:government",
+      "source": "nigerian-scholars",
+      "subjectCode": "GOV",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:18.554Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:literature-in-english",
+      "source": "nigerian-scholars",
+      "subjectCode": "LIT",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:18.881Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:commerce",
+      "source": "nigerian-scholars",
+      "subjectCode": "COM",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:19.178Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:accounting",
+      "source": "nigerian-scholars",
+      "subjectCode": "ACC",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:19.722Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:christian-religious-knowledge",
+      "source": "nigerian-scholars",
+      "subjectCode": "CRS",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:19.983Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:islamic-religious-knowledge",
+      "source": "nigerian-scholars",
+      "subjectCode": "IRS",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:20.579Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:agricultural-science",
+      "source": "nigerian-scholars",
+      "subjectCode": "AGR",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:20.981Z"
+    },
+    {
+      "cursorKey": "nigerianscholars:geography",
+      "source": "nigerian-scholars",
+      "subjectCode": "GEO",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:21.640Z"
+    },
+    {
+      "cursorKey": "classroom:ENG:jamb",
+      "source": "public-classroom",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:22.287Z"
+    },
+    {
+      "cursorKey": "classroom:ENG:waec",
+      "source": "public-classroom",
+      "subjectCode": "ENG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:22.718Z"
+    },
+    {
+      "cursorKey": "classroom:ENG:neco",
+      "source": "public-classroom",
+      "subjectCode": "ENG",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:23.119Z"
+    },
+    {
+      "cursorKey": "classroom:ENG:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "ENG",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:23.494Z"
+    },
+    {
+      "cursorKey": "classroom:MTH:jamb",
+      "source": "public-classroom",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:23.901Z"
+    },
+    {
+      "cursorKey": "classroom:MTH:waec",
+      "source": "public-classroom",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:24.309Z"
+    },
+    {
+      "cursorKey": "classroom:MTH:neco",
+      "source": "public-classroom",
+      "subjectCode": "MTH",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:24.693Z"
+    },
+    {
+      "cursorKey": "classroom:MTH:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "MTH",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:25.055Z"
+    },
+    {
+      "cursorKey": "classroom:PHY:jamb",
+      "source": "public-classroom",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:25.467Z"
+    },
+    {
+      "cursorKey": "classroom:PHY:waec",
+      "source": "public-classroom",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:25.884Z"
+    },
+    {
+      "cursorKey": "classroom:PHY:neco",
+      "source": "public-classroom",
+      "subjectCode": "PHY",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:26.244Z"
+    },
+    {
+      "cursorKey": "classroom:PHY:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "PHY",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:26.605Z"
+    },
+    {
+      "cursorKey": "classroom:CHM:jamb",
+      "source": "public-classroom",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:26.986Z"
+    },
+    {
+      "cursorKey": "classroom:CHM:waec",
+      "source": "public-classroom",
+      "subjectCode": "CHM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:27.416Z"
+    },
+    {
+      "cursorKey": "classroom:CHM:neco",
+      "source": "public-classroom",
+      "subjectCode": "CHM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:27.804Z"
+    },
+    {
+      "cursorKey": "classroom:CHM:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "CHM",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:28.175Z"
+    },
+    {
+      "cursorKey": "classroom:BIO:jamb",
+      "source": "public-classroom",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:28.590Z"
+    },
+    {
+      "cursorKey": "classroom:BIO:waec",
+      "source": "public-classroom",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:29.012Z"
+    },
+    {
+      "cursorKey": "classroom:BIO:neco",
+      "source": "public-classroom",
+      "subjectCode": "BIO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:29.423Z"
+    },
+    {
+      "cursorKey": "classroom:BIO:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "BIO",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:29.795Z"
+    },
+    {
+      "cursorKey": "classroom:ECO:jamb",
+      "source": "public-classroom",
+      "subjectCode": "ECO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:30.199Z"
+    },
+    {
+      "cursorKey": "classroom:ECO:waec",
+      "source": "public-classroom",
+      "subjectCode": "ECO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:30.595Z"
+    },
+    {
+      "cursorKey": "classroom:ECO:neco",
+      "source": "public-classroom",
+      "subjectCode": "ECO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:30.975Z"
+    },
+    {
+      "cursorKey": "classroom:ECO:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "ECO",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:31.335Z"
+    },
+    {
+      "cursorKey": "classroom:GOV:jamb",
+      "source": "public-classroom",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:31.726Z"
+    },
+    {
+      "cursorKey": "classroom:GOV:waec",
+      "source": "public-classroom",
+      "subjectCode": "GOV",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:32.181Z"
+    },
+    {
+      "cursorKey": "classroom:GOV:neco",
+      "source": "public-classroom",
+      "subjectCode": "GOV",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:32.559Z"
+    },
+    {
+      "cursorKey": "classroom:GOV:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "GOV",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:32.945Z"
+    },
+    {
+      "cursorKey": "classroom:LIT:jamb",
+      "source": "public-classroom",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:33.552Z"
+    },
+    {
+      "cursorKey": "classroom:LIT:waec",
+      "source": "public-classroom",
+      "subjectCode": "LIT",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:33.968Z"
+    },
+    {
+      "cursorKey": "classroom:LIT:neco",
+      "source": "public-classroom",
+      "subjectCode": "LIT",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:34.325Z"
+    },
+    {
+      "cursorKey": "classroom:LIT:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "LIT",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:34.681Z"
+    },
+    {
+      "cursorKey": "classroom:COM:jamb",
+      "source": "public-classroom",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:35.068Z"
+    },
+    {
+      "cursorKey": "classroom:COM:waec",
+      "source": "public-classroom",
+      "subjectCode": "COM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:35.455Z"
+    },
+    {
+      "cursorKey": "classroom:COM:neco",
+      "source": "public-classroom",
+      "subjectCode": "COM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:35.873Z"
+    },
+    {
+      "cursorKey": "classroom:COM:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "COM",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:36.277Z"
+    },
+    {
+      "cursorKey": "classroom:ACC:jamb",
+      "source": "public-classroom",
+      "subjectCode": "ACC",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:36.642Z"
+    },
+    {
+      "cursorKey": "classroom:ACC:waec",
+      "source": "public-classroom",
+      "subjectCode": "ACC",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:37.077Z"
+    },
+    {
+      "cursorKey": "classroom:ACC:neco",
+      "source": "public-classroom",
+      "subjectCode": "ACC",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:37.441Z"
+    },
+    {
+      "cursorKey": "classroom:ACC:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "ACC",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:37.831Z"
+    },
+    {
+      "cursorKey": "classroom:CRS:jamb",
+      "source": "public-classroom",
+      "subjectCode": "CRS",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:38.223Z"
+    },
+    {
+      "cursorKey": "classroom:CRS:waec",
+      "source": "public-classroom",
+      "subjectCode": "CRS",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:38.680Z"
+    },
+    {
+      "cursorKey": "classroom:CRS:neco",
+      "source": "public-classroom",
+      "subjectCode": "CRS",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:39.057Z"
+    },
+    {
+      "cursorKey": "classroom:CRS:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "CRS",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:39.480Z"
+    },
+    {
+      "cursorKey": "classroom:AGR:jamb",
+      "source": "public-classroom",
+      "subjectCode": "AGR",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:39.905Z"
+    },
+    {
+      "cursorKey": "classroom:AGR:waec",
+      "source": "public-classroom",
+      "subjectCode": "AGR",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:40.362Z"
+    },
+    {
+      "cursorKey": "classroom:AGR:neco",
+      "source": "public-classroom",
+      "subjectCode": "AGR",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:40.726Z"
+    },
+    {
+      "cursorKey": "classroom:AGR:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "AGR",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:41.121Z"
+    },
+    {
+      "cursorKey": "classroom:GEO:jamb",
+      "source": "public-classroom",
+      "subjectCode": "GEO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:41.515Z"
+    },
+    {
+      "cursorKey": "classroom:GEO:waec",
+      "source": "public-classroom",
+      "subjectCode": "GEO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:41.939Z"
+    },
+    {
+      "cursorKey": "classroom:GEO:neco",
+      "source": "public-classroom",
+      "subjectCode": "GEO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:42.325Z"
+    },
+    {
+      "cursorKey": "classroom:GEO:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "GEO",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:42.712Z"
+    },
+    {
+      "cursorKey": "classroom:CIV:jamb",
+      "source": "public-classroom",
+      "subjectCode": "CIV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:43.114Z"
+    },
+    {
+      "cursorKey": "classroom:CIV:waec",
+      "source": "public-classroom",
+      "subjectCode": "CIV",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:43.565Z"
+    },
+    {
+      "cursorKey": "classroom:CIV:neco",
+      "source": "public-classroom",
+      "subjectCode": "CIV",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:43.980Z"
+    },
+    {
+      "cursorKey": "classroom:CIV:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "CIV",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:44.431Z"
+    },
+    {
+      "cursorKey": "classroom:FUR_MTH:jamb",
+      "source": "public-classroom",
+      "subjectCode": "FUR_MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:44.828Z"
+    },
+    {
+      "cursorKey": "classroom:FUR_MTH:waec",
+      "source": "public-classroom",
+      "subjectCode": "FUR_MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:45.315Z"
+    },
+    {
+      "cursorKey": "classroom:FUR_MTH:neco",
+      "source": "public-classroom",
+      "subjectCode": "FUR_MTH",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:45.847Z"
+    },
+    {
+      "cursorKey": "classroom:FUR_MTH:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "FUR_MTH",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:46.235Z"
+    },
+    {
+      "cursorKey": "classroom:IRS:jamb",
+      "source": "public-classroom",
+      "subjectCode": "IRS",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:46.671Z"
+    },
+    {
+      "cursorKey": "classroom:IRS:waec",
+      "source": "public-classroom",
+      "subjectCode": "IRS",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:47.140Z"
+    },
+    {
+      "cursorKey": "classroom:IRS:neco",
+      "source": "public-classroom",
+      "subjectCode": "IRS",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:47.510Z"
+    },
+    {
+      "cursorKey": "classroom:IRS:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "IRS",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:47.912Z"
+    },
+    {
+      "cursorKey": "classroom:HIS:jamb",
+      "source": "public-classroom",
+      "subjectCode": "HIS",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:48.334Z"
+    },
+    {
+      "cursorKey": "classroom:HIS:waec",
+      "source": "public-classroom",
+      "subjectCode": "HIS",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:48.771Z"
+    },
+    {
+      "cursorKey": "classroom:HIS:neco",
+      "source": "public-classroom",
+      "subjectCode": "HIS",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:49.157Z"
+    },
+    {
+      "cursorKey": "classroom:HIS:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "HIS",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:49.796Z"
+    },
+    {
+      "cursorKey": "classroom:CSC:jamb",
+      "source": "public-classroom",
+      "subjectCode": "CSC",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:50.277Z"
+    },
+    {
+      "cursorKey": "classroom:CSC:waec",
+      "source": "public-classroom",
+      "subjectCode": "CSC",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:50.755Z"
+    },
+    {
+      "cursorKey": "classroom:CSC:neco",
+      "source": "public-classroom",
+      "subjectCode": "CSC",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:51.115Z"
+    },
+    {
+      "cursorKey": "classroom:CSC:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "CSC",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:51.489Z"
+    },
+    {
+      "cursorKey": "classroom:DPR:jamb",
+      "source": "public-classroom",
+      "subjectCode": "DPR",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:51.869Z"
+    },
+    {
+      "cursorKey": "classroom:DPR:waec",
+      "source": "public-classroom",
+      "subjectCode": "DPR",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:52.291Z"
+    },
+    {
+      "cursorKey": "classroom:DPR:neco",
+      "source": "public-classroom",
+      "subjectCode": "DPR",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:52.671Z"
+    },
+    {
+      "cursorKey": "classroom:DPR:post-utme",
+      "source": "public-classroom",
+      "subjectCode": "DPR",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-28T14:28:53.086Z"
+    }
+  ],
+  "recentRuns": [
+    {
+      "runId": "gh_52314635261_1",
+      "source": "all",
+      "itemsFetched": 29556,
+      "newCanonical": 28857,
+      "clonesLinked": 699,
+      "keyConflicts": 131,
+      "status": "continuing",
+      "timestamp": "2026-12-28T14:28:53.087Z"
+    }
+  ]
 }
