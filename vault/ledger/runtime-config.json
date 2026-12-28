@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T15:02:00.000Z",
+  "updatedAt": "2026-12-28T15:51:15.723Z",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 1,
+  "userAgentIndex": 2,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
@@ -17,5 +17,5 @@
     "nigerian-scholars",
     "public-classroom"
   ],
-  "lastTuningAction": "Armed continuous self-relay loop (60s active break / 300s idle break) + added 78 new WAEC/NECO/JAMB GitHub banks."
+  "lastTuningAction": "Reset 92 zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection. | Rotated User-Agent pool index to #2 (3 blocked cursor(s)). | Re-queued 3 cooled-down cursor(s) (>=15m) from 'blocked' -> 'active'."
 }
