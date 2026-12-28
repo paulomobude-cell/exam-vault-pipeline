@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-28T19:58:03.693Z",
+    "changes": [
+      "Hunted 18 high-throughput proxies (12 myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode).",
+      "Unlocked 82 cursor(s) with v3.7 HTTP-200 WAF fix & UA #2."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-28T19:58:03.693Z",
+      "cleanRevision": "3.4.0-rila-purged",
+      "proxyHunterBootstrapRev": "3.7.0-http200-waf-fix",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 2,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "myschoolgist",
+        "assure",
+        "public-classroom",
+        "passnownow"
+      ],
+      "lastTuningAction": "Hunted 18 high-throughput proxies (12 myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode). | Unlocked 82 cursor(s) with v3.7 HTTP-200 WAF fix & UA #2."
+    }
+  },
+  {
     "timestamp": "2026-12-28T18:26:41.478Z",
     "changes": [
       "Sanitized vault (-834 synthetic Rila Qs, rebuilt 15 clean SQL batches).",
