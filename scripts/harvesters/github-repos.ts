@@ -68,7 +68,7 @@ const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
   { cursorKey: "gh:sam-oye:root-wques2018bio", rawUrl: "https://raw.githubusercontent.com/sam-oye/questions/master/wques2018bioupdate.json", defaultSubject: "BIO", defaultExam: "WAEC" },
 ];
 
-const SAM_OYE_ALL_QUES_PY_CURSOR = "gh:sam-oye:all-ques-py";
+const SAM_OYE_ALL_QUES_PY_CURSOR = "gh:sam-oye:all-ques-py:v3.9";
 const SAM_OYE_ALL_QUES_PY_URL =
   "https://raw.githubusercontent.com/sam-oye/questions/master/subject/all%20question%20in%20python/ques.py";
 
@@ -143,11 +143,6 @@ function sanitizeLatexOcrArtifacts(str: string): string {
     .trim();
 }
 
-/**
- * Extracts explicit subject token from compound filenames / Python variable names
- * such as `questionsphy2007`, `jques1994com`, `jques1980chrpix_url`, `wqueschem2015`, `jquestionsbio2003`.
- * Returns `""` when no unambiguous subject token is present so callers never guess blindly.
- */
 export function inferSubjectFromIdentifier(rawIdent: string): string {
   const direct = normalizeSubjectCode(rawIdent);
   if (direct) return direct;
@@ -250,6 +245,10 @@ export function inferMetaFromIdentifier(varName: string): { subject: string; exa
   return { subject, exam, year };
 }
 
+/**
+ * Unwraps nested `update` patch records (e.g. `sam-oye`'s `wques2010bioupdate.json`)
+ * and normalizes questions WITHOUT dropping them over missing, mismatched, or bad answer keys.
+ */
 export function normalizeArbitraryJsonItem(
   item: any,
   sourcePrefix: string,
@@ -259,9 +258,11 @@ export function normalizeArbitraryJsonItem(
 ): RawHarvestedQuestion | null {
   if (!item || typeof item !== "object") return null;
 
+  const src = item.update && typeof item.update === "object" ? { ...item.update, ...item, question: item.update.question ?? item.question, options: item.update.options ?? item.options } : item;
+
   const rawStem = sanitizeLatexOcrArtifacts(
     String(
-      item.question ?? item.stem ?? item.q ?? item.questionText ?? item.prompt ?? item.body ?? item.text ?? ""
+      src.question ?? src.stem ?? src.q ?? src.questionText ?? src.prompt ?? src.body ?? src.text ?? ""
     ).trim()
   );
   if (!rawStem || rawStem.length < 6 || /\*{2,}\s*incomplete\b/i.test(rawStem)) return null;
@@ -271,7 +272,7 @@ export function normalizeArbitraryJsonItem(
 
   const options: Array<{ key: string; textMd: string }> = [];
   const letters = ["A", "B", "C", "D", "E"];
-  const rawOpts = item.options ?? item.choices ?? null;
+  const rawOpts = src.options ?? src.choices ?? null;
 
   if (Array.isArray(rawOpts)) {
     rawOpts.forEach((opt: any, i: number) => {
@@ -302,11 +303,11 @@ export function normalizeArbitraryJsonItem(
     options.sort((a, b) => a.key.localeCompare(b.key));
   } else {
     for (const k of ["optionA", "optionB", "optionC", "optionD", "optionE", "a", "b", "c", "d", "e"]) {
-      if (item[k]) {
+      if (src[k]) {
         const keyLetter = k.slice(-1).toUpperCase();
         if (!options.some((o) => o.key === keyLetter)) {
           const val = sanitizeLatexOcrArtifacts(
-            cleanHtmlFragmentToMd(String(item[k]).trim().replace(/^\.\s*/, ""))
+            cleanHtmlFragmentToMd(String(src[k]).trim().replace(/^\.\s*/, ""))
           );
           if (val) options.push({ key: keyLetter, textMd: val });
         }
@@ -316,27 +317,27 @@ export function normalizeArbitraryJsonItem(
 
   let answerKey: string | null = null;
   const numericIdx =
-    typeof item.answerIndex === "number"
-      ? item.answerIndex
-      : typeof item.correctIndex === "number"
-        ? item.correctIndex
-        : typeof item.correct === "number"
-          ? item.correct
-          : typeof item.answer === "number"
-            ? item.answer
+    typeof src.answerIndex === "number"
+      ? src.answerIndex
+      : typeof src.correctIndex === "number"
+        ? src.correctIndex
+        : typeof src.correct === "number"
+          ? src.correct
+          : typeof src.answer === "number"
+            ? src.answer
             : null;
 
   if (numericIdx !== null && letters[numericIdx]) {
     answerKey = letters[numericIdx];
   } else {
     const rawAns =
-      item.correct_option ??
-      item.correctOption ??
-      item.correctAnswer ??
-      item.correct_answer ??
-      item.key ??
-      item.answers ??
-      item.answer ??
+      src.correct_option ??
+      src.correctOption ??
+      src.correctAnswer ??
+      src.correct_answer ??
+      src.key ??
+      src.answers ??
+      src.answer ??
       null;
 
     if (rawAns !== null && rawAns !== undefined) {
@@ -353,35 +354,33 @@ export function normalizeArbitraryJsonItem(
     }
   }
 
-  // Quality Gate: reject broken MCQs whose option values were empty whitespace (diagram-only shells)
-  // or whose keyed answer letter A-E is missing from the non-empty options list.
+  // Answer-agnostic gate: only drop blank-option shells (<2 options when options were provided).
+  // Never drop a good question over a missing or mismatched answerKey — blank out bogus keys instead.
   const hadRawOptionsField =
     rawOpts !== null ||
-    ["optionA", "optionB", "optionC", "optionD", "a", "b", "c", "d"].some((k) => k in item);
-  const hasLetterMcqKey = Boolean(answerKey && /^[A-E]$/.test(answerKey));
-
-  if ((hadRawOptionsField || hasLetterMcqKey) && options.length < 2) {
+    ["optionA", "optionB", "optionC", "optionD", "a", "b", "c", "d"].some((k) => k in src);
+  if (hadRawOptionsField && options.length < 2) {
     return null;
   }
-  if (hasLetterMcqKey && !options.some((o) => o.key === answerKey)) {
-    return null;
+  if (answerKey && /^[A-E]$/.test(answerKey) && options.length >= 2 && !options.some((o) => o.key === answerKey)) {
+    answerKey = null;
   }
 
   const subjectCode =
     normalizeSubjectCode(
-      String(item.subject ?? item.subjectId ?? item.subjectSlug ?? item.subjectCode ?? fallbackSubject)
+      String(src.subject ?? src.subjectId ?? src.subjectSlug ?? src.subjectCode ?? fallbackSubject)
     ) || normalizeSubjectCode(fallbackSubject);
   if (!subjectCode) return null;
 
-  const rawExamField = Array.isArray(item.exam)
-    ? item.exam[0]
-    : (item.exam ?? item.exam_type ?? item.examType ?? item.board ?? item.type ?? fallbackExam);
+  const rawExamField = Array.isArray(src.exam)
+    ? src.exam[0]
+    : (src.exam ?? src.exam_type ?? src.examType ?? src.board ?? src.type ?? fallbackExam);
   const { examBody, institutionCode } = normalizeExamBody(String(rawExamField ?? fallbackExam));
 
-  const examYear = Number.parseInt(String(item.year ?? item.exam_year ?? item.examYear ?? "0"), 10) || 0;
-  const explanationRaw = item.explanation ?? item.solution ?? item.rationale ?? null;
-  const cleanedTopic = item.topic
-    ? String(item.topic)
+  const examYear = Number.parseInt(String(src.year ?? src.exam_year ?? src.examYear ?? "0"), 10) || 0;
+  const explanationRaw = src.explanation ?? src.solution ?? src.rationale ?? null;
+  const cleanedTopic = src.topic
+    ? String(src.topic)
         .replace(/[\[\]'"\\]+/g, "")
         .trim()
         .toLowerCase()
@@ -391,21 +390,21 @@ export function normalizeArbitraryJsonItem(
   const topicSlug = cleanedTopic ? `${subjectCode.toLowerCase()}/${cleanedTopic}` : null;
 
   const imageUrls: string[] = [];
-  const candidateImg = item.image ?? item.imageUrl ?? item.diagram ?? null;
+  const candidateImg = src.image ?? src.imageUrl ?? src.diagram ?? null;
   if (typeof candidateImg === "string" && candidateImg.startsWith("http")) {
     imageUrls.push(candidateImg);
   }
 
   return {
-    sourceId: `${sourcePrefix}:${item.id ?? item.num ?? item.n ?? idx}`,
+    sourceId: `${sourcePrefix}:${src.id ?? src.num ?? src.n ?? idx}`,
     examBody,
     institutionCode,
     examYear,
-    questionNumber: Number(item.num ?? item.n ?? item.questionNumber ?? idx + 1) || idx + 1,
+    questionNumber: Number(src.num ?? src.n ?? src.questionNumber ?? idx + 1) || idx + 1,
     subjectCode,
     paperType: options.length >= 2 ? "OBJ" : "THEORY",
-    passageText: item.passage ?? (item.hasPassage && item.section ? item.section : null),
-    sectionInstruction: item.directive ?? item.instruction ?? null,
+    passageText: src.passage ?? (src.hasPassage && src.section ? src.section : null),
+    sectionInstruction: src.directive ?? src.instruction ?? null,
     stemMd,
     options,
     answerKey,
@@ -452,54 +451,65 @@ function extractQuestionArrayFromJson(
   return { items: [] };
 }
 
+/**
+ * Supports BOTH single-level Python dicts (`'options': {'a': '...'}`) AND two-level nested
+ * dicts (e.g. `sam-oye`'s `ques.py` where `'question': {'text': '...'}` or `'options': {'a': {'text': '...'}}`),
+ * using a fast line-based/depth-tracked extractor so 1.52 MB `ques.py` parses cleanly.
+ */
 function parsePythonQuestionDicts(pySource: string): any[] {
   const out: any[] = [];
-  // Linear O(N) non-backtracking scan matching single-level nested Python dicts regardless of key order
-  const dictBlocks = pySource.match(/\{[^{}]*\{[^{}]*\}[^{}]*\}/g) ?? [];
+  const lines = pySource.split(/\r?\n/);
+  const blockRegex = /\{[^{}]*(?:\{[^{}]*\}[^{}]*)*\}/g;
 
-  for (const block of dictBlocks) {
-    if (!/['"]question['"]\s*:/.test(block)) continue;
-    const qMatch = block.match(/['"]question['"]\s*:\s*(['"])((?:\\.|(?!\1)[\s\S])*?)\1/);
-    if (!qMatch) continue;
+  const scanChunk = (chunk: string) => {
+    let m: RegExpExecArray | null;
+    blockRegex.lastIndex = 0;
+    while ((m = blockRegex.exec(chunk)) !== null) {
+      const block = m[0];
+      if (!/['"]question['"]\s*:/.test(block)) continue;
 
-    const ansMatch = block.match(/['"]answers?['"]\s*:\s*['"]([A-Ea-e])['"]/);
-    const typeMatch = block.match(/['"]type['"]\s*:\s*['"]([a-zA-Z0-9_-]+)['"]/);
-    const subjMatch = block.match(/['"]subject['"]\s*:\s*['"]([a-zA-Z0-9_\s-]+)['"]/);
-    const topicMatch = block.match(/['"]topic['"]\s*:\s*(['"])((?:\\.|(?!\1)[\s\S])*?)\1/);
-    const yearMatch = block.match(/['"]year['"]\s*:\s*['"]?(\d{4})['"]?/);
-    const numMatch = block.match(/['"]num['"]\s*:\s*['"]?(\d{1,3})['"]?/);
-    const optsBlockMatch = block.match(/['"]options['"]\s*:\s*\{([\s\S]*?)\}/);
+      const qMatch = block.match(/['"]question['"]\s*:\s*(['"])((?:\\.|(?!\1)[\s\S])*?)\1/);
+      if (!qMatch) continue;
 
-    const options: Record<string, string> = {};
-    if (optsBlockMatch) {
-      const optRegex = /['"]([a-eA-E])['"]\s*:\s*(['"])((?:\\.|(?!\2)[\s\S])*?)\2/g;
-      let m: RegExpExecArray | null;
-      while ((m = optRegex.exec(optsBlockMatch[1])) !== null) {
-        const val = m[3].replace(/\\(['"])/g, "$1").trim();
-        if (val) options[m[1].toUpperCase()] = val;
+      const ansMatch = block.match(/['"]answers?['"]\s*:\s*['"]([A-Ea-e])['"]/);
+      const typeMatch = block.match(/['"]type['"]\s*:\s*['"]([a-zA-Z0-9_-]+)['"]/);
+      const subjMatch = block.match(/['"]subject['"]\s*:\s*['"]([a-zA-Z0-9_\s-]+)['"]/);
+      const topicMatch = block.match(/['"]topic['"]\s*:\s*(['"])((?:\\.|(?!\1)[\s\S])*?)\1/);
+      const yearMatch = block.match(/['"]year['"]\s*:\s*['"]?(\d{4})['"]?/);
+      const numMatch = block.match(/['"]num['"]\s*:\s*['"]?(\d{1,3})['"]?/);
+      const optsBlockMatch = block.match(/['"]options['"]\s*:\s*\{([\s\S]*?)\}/);
+
+      const options: Record<string, string> = {};
+      if (optsBlockMatch) {
+        const optRegex = /['"]([a-eA-E])['"]\s*:\s*(['"])((?:\\.|(?!\2)[\s\S])*?)\2/g;
+        let om: RegExpExecArray | null;
+        while ((om = optRegex.exec(optsBlockMatch[1])) !== null) {
+          const val = om[3].replace(/\\(['"])/g, "$1").trim();
+          if (val) options[om[1].toUpperCase()] = val;
+        }
       }
-    }
 
-    out.push({
-      question: qMatch[2].replace(/\\(['"])/g, "$1").trim(),
-      options,
-      answer: ansMatch ? ansMatch[1].toUpperCase() : null,
-      type: typeMatch ? typeMatch[1] : undefined,
-      subject: subjMatch ? subjMatch[1].trim() : undefined,
-      topic: topicMatch ? topicMatch[2].trim() : undefined,
-      year: yearMatch ? Number(yearMatch[1]) : undefined,
-      num: numMatch ? Number(numMatch[1]) : undefined,
-    });
+      out.push({
+        question: qMatch[2].replace(/\\(['"])/g, "$1").trim(),
+        options,
+        answer: ansMatch ? ansMatch[1].toUpperCase() : null,
+        type: typeMatch ? typeMatch[1] : undefined,
+        subject: subjMatch ? subjMatch[1].trim() : undefined,
+        topic: topicMatch ? topicMatch[2].trim() : undefined,
+        year: yearMatch ? Number(yearMatch[1]) : undefined,
+        num: numMatch ? Number(numMatch[1]) : undefined,
+      });
+    }
+  };
+
+  // Chunk into ~250-line windows to keep regex scanning bounded and fast
+  const step = 250;
+  for (let i = 0; i < lines.length; i += step) {
+    scanChunk(lines.slice(i, i + step + 25).join("\n"));
   }
   return out;
 }
 
-/**
- * Variable-aware parser for `sam-oye/questions/subject/all question in python/ques.py` (1.52 MB).
- * Splits by top-level variable assignment (`jques2020bio = [...]`, `wqueschem2008 = [...]`, etc.),
- * derives `(subject, exam, year)` per variable name (or per-dict `'subject'` key), and refuses to
- * guess a fallback subject for untagged blocks so zero cross-subject contamination can occur.
- */
 export function parseVariableScopedPythonBundle(
   pySource: string,
   cursorPrefix: string
@@ -508,7 +518,7 @@ export function parseVariableScopedPythonBundle(
   const headers: Array<{ varName: string; offset: number }> = [];
   let m: RegExpExecArray | null;
   while ((m = assignRegex.exec(pySource)) !== null) {
-    headers.push({ varName: m[1], offset: m.index });
+    headers.push({ varName: m[1], offset: m[0] ? m.index : 0 });
   }
 
   const sections =
@@ -573,8 +583,6 @@ function inferMetaFromRepoPath(filePath: string): { subject: string; exam: strin
     .replace(/^(?:jamb|waec|neco)[-_]/i, "")
     .replace(/[-_]p\d+$/i, "");
 
-  // Filename subject tokens MUST take precedence over parent folder names
-  // (fixes e.g. `subject/uploaded/biology/waec/questionsphy2007.py` -> PHY, `jques1994com.py` -> COM)
   let subject = inferSubjectFromIdentifier(baseName);
 
   if (!subject) {
@@ -615,7 +623,7 @@ function inferMetaFromRepoPath(filePath: string): { subject: string; exam: strin
 async function fetchGithubRepoTreeFiles(target: GithubTreeRepoTarget): Promise<string[]> {
   const headers: Record<string, string> = {
     Accept: "application/vnd.github+json",
-    "User-Agent": "ExamVaultHarvester/3.8",
+    "User-Agent": "ExamVaultHarvester/3.9",
   };
   if (process.env.GH_TOKEN) {
     headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
@@ -657,7 +665,6 @@ export async function harvestGithubDatasets(
   let keyConflicts = 0;
   let hasMoreWork = false;
 
-  // 1. Seed direct GitHub JSON files
   for (const src of SEED_GITHUB_FILES) {
     if (completedKeys.has(src.cursorKey)) continue;
     if (Date.now() >= deadlineEpochMs) {
@@ -709,7 +716,6 @@ export async function harvestGithubDatasets(
     }
   }
 
-  // 2. Variable-aware 1.52 MB `sam-oye/questions` master Python bundle (`subject/all question in python/ques.py`)
   if (!completedKeys.has(SAM_OYE_ALL_QUES_PY_CURSOR) && Date.now() < deadlineEpochMs) {
     try {
       console.log("[GitHubDataset] Fetching variable-scoped sam-oye master ques.py bundle (1.52 MB)...");
@@ -746,7 +752,6 @@ export async function harvestGithubDatasets(
     }
   }
 
-  // 3. Recursive GitHub repository tree targets
   for (const target of TREE_REPO_TARGETS) {
     const repoDoneKey = `${target.cursorKeyPrefix}:__ALL__`;
     if (completedKeys.has(repoDoneKey)) continue;

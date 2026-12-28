@@ -3,12 +3,15 @@ import crypto from "node:crypto";
 import { appendRunHistory, loadCursors, VaultIngestor } from "./lib/git-vault.js";
 import { closeSharedBrowser, ensureProxyPoolReady, loadRuntimeConfigSync } from "./lib/http.js";
 import { harvestGithubDatasets } from "./harvesters/github-repos.js";
+import { harvestWaecElearning } from "./harvesters/waec-elearning.js";
+import { harvestWaybackArchive } from "./harvesters/wayback-archive.js";
 import { harvestMySchoolGist } from "./harvesters/myschoolgist.js";
 import { harvestPublicClassroom } from "./harvesters/public-classroom.js";
 import { harvestPassnownow } from "./harvesters/passnownow.js";
 import { harvestAssurePortal } from "./harvesters/assure-ng.js";
 import { harvestInboxJsonDumps } from "./harvesters/inbox-files.js";
 import { buildAndWritePublicTelemetry } from "./3-build-telemetry.js";
+import { runCaptureAudit } from "./audit-capture.js";
 
 const MAX_RUNTIME_MINUTES = Number(process.env.MAX_RUNTIME_MINUTES ?? "50");
 
@@ -38,7 +41,6 @@ async function main() {
     ? `gh_${process.env.GITHUB_RUN_ID}_${process.env.GITHUB_RUN_ATTEMPT ?? "1"}`
     : `local_${crypto.randomUUID().slice(0, 8)}`;
 
-  // Ensure live hunted proxy pool is warm (reuses /tmp cache if hourly-autotune just ran)
   if (sourceMode !== "inbox" && sourceMode !== "github-datasets") {
     await ensureProxyPoolReady();
   }
@@ -73,6 +75,20 @@ async function main() {
         clonesLinked += s.clonesLinked;
         keyConflicts += s.keyConflicts;
         if (s.hasMoreWork) needsContinuation = true;
+
+        const w = await harvestWaecElearning(ingestor, { maxPagesThisRun: 20, deadlineEpochMs });
+        itemsFetched += w.fetched;
+        newCanonical += w.newCanonical;
+        clonesLinked += w.clonesLinked;
+        keyConflicts += w.keyConflicts;
+        if (w.hasMoreWork) needsContinuation = true;
+
+        const wb = await harvestWaybackArchive(ingestor, { maxPagesThisRun: 40, deadlineEpochMs });
+        itemsFetched += wb.fetched;
+        newCanonical += wb.newCanonical;
+        clonesLinked += wb.clonesLinked;
+        keyConflicts += wb.keyConflicts;
+        if (wb.hasMoreWork) needsContinuation = true;
       } else if (adapter === "myschoolgist") {
         const s = await harvestMySchoolGist(ingestor, {
           maxPagesThisRun: Math.max(15, Math.floor(maxPages / 2)),
@@ -116,6 +132,8 @@ async function main() {
         if (s.hasMoreWork) needsContinuation = true;
       }
     }
+
+    await runCaptureAudit().catch(() => {});
 
     const updatedCursors = await loadCursors();
     const anyReadyActive = updatedCursors.some((c) => c.status === "active");
