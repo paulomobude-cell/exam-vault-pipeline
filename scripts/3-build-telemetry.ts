@@ -7,19 +7,16 @@ import {
   PassageRecord,
   PublicTelemetry,
 } from "./lib/types.js";
-import { loadBookletLedger, loadRunHistory, readAllJsonlInDir } from "./lib/git-vault.js";
+import { loadCursors, loadRunHistory, readAllJsonlInDir } from "./lib/git-vault.js";
 
 export async function buildAndWritePublicTelemetry(
   status: PublicTelemetry["lastRunStatus"] = "healthy",
-  lastBookId: string | null = null
+  lastSource: string | null = null
 ): Promise<PublicTelemetry> {
-  const verifiedOrUnverified = await readAllJsonlInDir<CanonicalQuestionRecord>("questions");
-  const quarantinedList = await readAllJsonlInDir<CanonicalQuestionRecord>("quarantine");
-  const allQuestions = [...verifiedOrUnverified, ...quarantinedList];
-
+  const allQuestions = await readAllJsonlInDir<CanonicalQuestionRecord>("questions");
   const passages = await readAllJsonlInDir<PassageRecord>("passages");
   const appearances = await readAllJsonlInDir<AppearanceRecord>("appearances");
-  const booklets = await loadBookletLedger();
+  const cursors = await loadCursors();
   const recentRuns = await loadRunHistory();
 
   const sqlDir = path.resolve("vault/sql-batches");
@@ -27,30 +24,30 @@ export async function buildAndWritePublicTelemetry(
     ? (await fs.readdir(sqlDir)).filter((f) => f.endsWith(".sql")).length
     : 0;
 
-  let verifiedCount = 0;
-  let unverifiedCount = 0;
+  let withAnswerKey = 0;
+  let missingKey = 0;
   let diagramAssets = 0;
 
   const subjectMap = new Map<
     string,
-    { subjectCode: string; canonical: number; verified: number; quarantined: number; appearances: number }
+    { subjectCode: string; canonical: number; withAnswerKey: number; keyConflicts: number; appearances: number }
   >();
 
   for (const q of allQuestions) {
-    if (q.keyStatus === "verified") verifiedCount++;
-    else if (q.keyStatus === "unverified") unverifiedCount++;
+    const hasKey = Boolean(q.verifiedAnswer && q.verifiedAnswer.trim().length > 0);
+    if (hasKey) withAnswerKey++;
+    else missingKey++;
     diagramAssets += q.assets?.length ?? 0;
 
     const cur = subjectMap.get(q.subjectCode) ?? {
       subjectCode: q.subjectCode,
       canonical: 0,
-      verified: 0,
-      quarantined: 0,
+      withAnswerKey: 0,
+      keyConflicts: 0,
       appearances: 0,
     };
     cur.canonical++;
-    if (q.keyStatus === "verified") cur.verified++;
-    if (q.keyStatus === "conflict_quarantined") cur.quarantined++;
+    if (hasKey) cur.withAnswerKey++;
     subjectMap.set(q.subjectCode, cur);
   }
 
@@ -61,17 +58,18 @@ export async function buildAndWritePublicTelemetry(
     if (cur) cur.appearances++;
   }
 
+  const totalKeyConflicts = recentRuns.reduce((acc, r) => acc + (r.keyConflicts ?? 0), 0);
   const bySubject = Array.from(subjectMap.values()).sort((a, b) => b.appearances - a.appearances);
 
   const telemetry: PublicTelemetry = {
     updatedAt: new Date().toISOString(),
     lastRunStatus: status,
-    lastBookId,
+    lastSource,
     totals: {
       canonicalQuestions: allQuestions.length,
-      verifiedQuestions: verifiedCount,
-      quarantinedConflicts: quarantinedList.length,
-      unverifiedQuestions: unverifiedCount,
+      withAnswerKey,
+      keyConflicts: totalKeyConflicts,
+      missingKey,
       totalAppearances: appearances.length,
       deduplicatedClonesSaved: Math.max(0, appearances.length - allQuestions.length),
       passages: passages.length,
@@ -80,30 +78,28 @@ export async function buildAndWritePublicTelemetry(
     },
     byExamBody,
     bySubject,
-    booklets,
+    cursors,
     recentRuns: recentRuns.slice(0, 25),
   };
 
   await fs.mkdir("docs", { recursive: true });
   await fs.writeFile("docs/telemetry.json", JSON.stringify(telemetry, null, 2) + "\n", "utf8");
 
-  // Also write a live root Markdown report readable right on the GitHub repo home screen
-  const reportMd = `# 📊 Live Exam Vault Ingestion Report
+  const reportMd = `# 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
-* **Pipeline Status:** \`${status.toUpperCase()}\`
+* **Harvester Status:** \`${status.toUpperCase()}\`
 * **Last Heartbeat:** \`${telemetry.updatedAt}\`
-* **Storage Backend:** 100% GitHub-Native (\`vault/\` sharded JSONL + Int8 vectors + WebP diagrams + \`.sql\` batches + GitHub Releases PDF archive)
+* **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions** | **${telemetry.totals.canonicalQuestions.toLocaleString()}** |
-| **Python + LLM Verified Keys** | **${telemetry.totals.verifiedQuestions.toLocaleString()}** |
-| **Total Exam Appearances Linked** | **${telemetry.totals.totalAppearances.toLocaleString()}** |
-| **Duplicate Clones Merged** | **${telemetry.totals.deduplicatedClonesSaved.toLocaleString()}** |
-| **Shared Passages** | **${telemetry.totals.passages.toLocaleString()}** |
-| **Cropped WebP Diagrams (\`vault/assets/\`)** | **${telemetry.totals.diagramAssets.toLocaleString()}** |
-| **Quarantined Key Conflicts (\`vault/quarantine/\`)** | **${telemetry.totals.quarantinedConflicts.toLocaleString()}** |
+| **Unique Canonical Questions (\`vault/questions/\`)** | **${telemetry.totals.canonicalQuestions.toLocaleString()}** |
+| **Questions with Published Answer Key** | **${telemetry.totals.withAnswerKey.toLocaleString()}** |
+| **Total Exam Appearances Linked (\`vault/appearances/\`)** | **${telemetry.totals.totalAppearances.toLocaleString()}** |
+| **Duplicate Clones Merged (\`vault/fingerprints/\`)** | **${telemetry.totals.deduplicatedClonesSaved.toLocaleString()}** |
+| **Shared Passages (\`vault/passages/\`)** | **${telemetry.totals.passages.toLocaleString()}** |
+| **Downloaded WebP Diagrams (\`vault/assets/\`)** | **${telemetry.totals.diagramAssets.toLocaleString()}** |
 | **Portable SQL Batch Files (\`vault/sql-batches/\`)** | **${telemetry.totals.sqlBatchFiles.toLocaleString()}** |
 
 ## Appearances by Exam Body
@@ -111,17 +107,16 @@ export async function buildAndWritePublicTelemetry(
 | ---: | ---: | ---: | ---: |
 | ${(byExamBody.JAMB ?? 0).toLocaleString()} | ${(byExamBody.WAEC ?? 0).toLocaleString()} | ${(byExamBody.NECO ?? 0).toLocaleString()} | ${(byExamBody.POST_UTME ?? 0).toLocaleString()} |
 
-## Active & Completed Booklets
-| Booklet ID | Exam | Subject | Audited Pages | Status | Updated |
-| :--- | :--- | :--- | :--- | :--- | :--- |
+## Subject Inventory
+| Subject | Canonical Qs | With Answer Key | Total Appearances |
+| :--- | ---: | ---: | ---: |
 ${
-  booklets.length === 0
-    ? "| _Awaiting first PDF in \`inbox/\`_ | - | - | 0/0 | idle | - |"
-    : booklets
-        .slice(0, 30)
+  bySubject.length === 0
+    ? "| _Pending first harvest run_ | 0 | 0 | 0 |"
+    : bySubject
         .map(
-          (b) =>
-            `| \`${b.bookId}\` | ${b.examBody}${b.institutionCode ? ` (${b.institutionCode})` : ""} | **${b.subjectCode}** | ${b.pagesAudited}/${b.totalPages} | **${b.status}** | ${b.updatedAt} |`
+          (s) =>
+            `| **${s.subjectCode}** | ${s.canonical.toLocaleString()} | ${s.withAnswerKey.toLocaleString()} | ${s.appearances.toLocaleString()} |`
         )
         .join("\n")
 }
@@ -129,11 +124,4 @@ ${
 
   await fs.writeFile("VAULT_REPORT.md", reportMd, "utf8");
   return telemetry;
-}
-
-if (import.meta.url === `file://${process.argv[1]}`) {
-  buildAndWritePublicTelemetry("idle", null).catch((err) => {
-    console.error(err);
-    process.exit(1);
-  });
 }

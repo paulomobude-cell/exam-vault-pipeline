@@ -9,37 +9,33 @@ async function main() {
   try {
     telemetry = JSON.parse(await fs.readFile("docs/telemetry.json", "utf8"));
   } catch {
-    console.log("No docs/telemetry.json found yet.");
     return;
   }
 
   const repo = process.env.GITHUB_REPOSITORY ?? "paulomobude-cell/exam-vault-pipeline";
-  const pagesUrl = `https://${repo.split("/")[0]}.github.io/${repo.split("/")[1]}/`;
-
   const statusBadge =
     telemetry.lastRunStatus === "healthy"
       ? "🟢 HEALTHY"
       : telemetry.lastRunStatus === "continuing"
-        ? "🔵 AUTO-CONTINUING MULTI-PART COMPENDIUM"
+        ? "🔵 HARVESTING IN PROGRESS (AUTO-CONTINUING)"
         : telemetry.lastRunStatus === "degraded"
           ? "🔴 DEGRADED (CHECK FAILED ACTION RUN)"
-          : "⚪ IDLE (WAITING FOR PDF IN `inbox/` OR `raw-scans` RELEASE)";
+          : "⚪ READY TO HARVEST (ZERO SECRETS REQUIRED)";
 
   const markdownBody = `## ${statusBadge}
 **Last Heartbeat:** \`${telemetry.updatedAt}\`
-**Live GitHub Pages Dashboard:** [${pagesUrl}](${pagesUrl})
-**Architecture:** 100% GitHub-Native (Zero R2 / Zero External Cloud Storage)
+**Live Root Report:** \`VAULT_REPORT.md\`
+**Architecture:** 100% GitHub-Native, Zero-AI, Zero-API-Key Harvester (Grabs existing published questions, answers, explanations & diagrams directly)
 
 ### Vault Totals (Committed in \`vault/\`)
 | Metric | Count |
 | :--- | ---: |
 | **Unique Canonical Questions (\`vault/questions/\`)** | **${telemetry.totals.canonicalQuestions.toLocaleString()}** |
-| **Python + LLM Verified Keys** | **${telemetry.totals.verifiedQuestions.toLocaleString()}** |
+| **With Published Answer Key** | **${telemetry.totals.withAnswerKey.toLocaleString()}** |
 | **Total Exam Appearances (\`vault/appearances/\`)** | **${telemetry.totals.totalAppearances.toLocaleString()}** |
-| **Duplicate Clones Merged (\`vault/vectors/\`)** | **${telemetry.totals.deduplicatedClonesSaved.toLocaleString()}** |
+| **Duplicate Clones Merged (64-bit SimHash)** | **${telemetry.totals.deduplicatedClonesSaved.toLocaleString()}** |
 | **Shared Passages (\`vault/passages/\`)** | **${telemetry.totals.passages.toLocaleString()}** |
-| **Cropped WebP Diagrams (\`vault/assets/\`)** | **${telemetry.totals.diagramAssets.toLocaleString()}** |
-| **Quarantined Key Conflicts (\`vault/quarantine/\`)** | **${telemetry.totals.quarantinedConflicts.toLocaleString()}** |
+| **Downloaded WebP Diagrams (\`vault/assets/\`)** | **${telemetry.totals.diagramAssets.toLocaleString()}** |
 | **Portable SQL Batch Files (\`vault/sql-batches/\`)** | **${telemetry.totals.sqlBatchFiles.toLocaleString()}** |
 
 ### Appearances by Exam Body
@@ -47,23 +43,23 @@ async function main() {
 | ---: | ---: | ---: | ---: |
 | ${(telemetry.byExamBody.JAMB ?? 0).toLocaleString()} | ${(telemetry.byExamBody.WAEC ?? 0).toLocaleString()} | ${(telemetry.byExamBody.NECO ?? 0).toLocaleString()} | ${(telemetry.byExamBody.POST_UTME ?? 0).toLocaleString()} |
 
-### Booklet Queue & Checkpoints
-| Booklet ID | Exam | Subject | Audited Pages | Status | Updated |
-| :--- | :--- | :--- | :--- | :--- | :--- |
+### Active Crawl Cursors (\`vault/ledger/cursors.json\`)
+| Cursor | Subject | Exam | Next Page | Harvested | Status |
+| :--- | :--- | :--- | ---: | ---: | :--- |
 ${
-  telemetry.booklets.length === 0
-    ? "| _Drop a PDF in \`inbox/\` to start_ | - | - | 0/0 | idle | - |"
-    : telemetry.booklets
-        .slice(0, 20)
+  (telemetry.cursors ?? []).length === 0
+    ? "| _Starts automatically on first workflow run_ | ALL | ALL | 1 | 0 | ready |"
+    : telemetry.cursors
+        .slice(0, 25)
         .map(
-          (b) =>
-            `| \`${b.bookId}\` | ${b.examBody}${b.institutionCode ? ` (${b.institutionCode})` : ""} | **${b.subjectCode}** | ${b.pagesAudited}/${b.totalPages} | **${b.status}** | ${b.updatedAt} |`
+          (c) =>
+            `| \`${c.cursorKey}\` | **${c.subjectCode}** | ${c.examBody} | ${c.nextPage} | ${c.totalHarvested.toLocaleString()} | **${c.status}** |`
         )
         .join("\n")
 }
 
 ---
-*Auto-updated after every ingestion run via GitHub Actions (\`GITHUB_TOKEN\`).*
+*Auto-updated after every harvest run using only GitHub's built-in \`GITHUB_TOKEN\`.*
 `;
 
   if (process.env.GH_TOKEN) {
@@ -82,12 +78,10 @@ ${
       execFileSync("gh", ["issue", "edit", String(match.number), "--repo", repo, "--body-file", bodyFile], {
         stdio: "inherit",
       });
-      console.log(`[Monitor] Updated live Issue #${match.number}`);
     } else {
       execFileSync("gh", ["issue", "create", "--repo", repo, "--title", ISSUE_TITLE, "--body-file", bodyFile], {
         stdio: "inherit",
       });
-      console.log(`[Monitor] Created live monitor Issue`);
     }
   }
 }

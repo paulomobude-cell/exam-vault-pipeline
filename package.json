@@ -1,21 +1,20 @@
 {
   "name": "exam-vault-pipeline",
-  "version": "2.0.0",
-  "description": "100% GitHub-native autonomous OCR, deduplication, Python-verified answer audit, sharded JSONL/SQL vault, and live Pages report for JAMB, WAEC, NECO, and Post-UTME.",
+  "version": "3.0.0",
+  "description": "Zero-AI, zero-API-key autonomous question harvester, deterministic SimHash deduplicator, and sharded GitHub vault for JAMB, WAEC, NECO, and Post-UTME.",
   "private": false,
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "ingest": "tsx scripts/ingest-cli.ts",
+    "harvest": "tsx scripts/ingest-cli.ts",
     "telemetry": "tsx scripts/3-build-telemetry.ts",
     "monitor": "tsx scripts/monitor-watchdog.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@google/genai": "^1.4.0",
-    "dotenv": "^16.4.7",
+    "cheerio": "^1.0.0",
     "p-limit": "^6.2.0",
-    "pdf-to-img": "^4.4.0",
+    "playwright": "^1.50.1",
     "sharp": "^0.33.5"
   },
   "devDependencies": {

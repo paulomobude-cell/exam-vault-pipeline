@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-28T13:20:00.000Z",
+  "updatedAt": "2026-12-28T13:45:00.000Z",
   "lastRunStatus": "idle",
-  "lastBookId": null,
+  "lastSource": null,
   "totals": {
     "canonicalQuestions": 0,
-    "verifiedQuestions": 0,
-    "quarantinedConflicts": 0,
-    "unverifiedQuestions": 0,
+    "withAnswerKey": 0,
+    "keyConflicts": 0,
+    "missingKey": 0,
     "totalAppearances": 0,
     "deduplicatedClonesSaved": 0,
     "passages": 0,
@@ -20,6 +20,6 @@
     "POST_UTME": 0
   },
   "bySubject": [],
-  "booklets": [],
+  "cursors": [],
   "recentRuns": []
 }

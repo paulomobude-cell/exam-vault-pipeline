@@ -1,51 +1,35 @@
-name: Exam Vault Ingestion
+name: Exam Vault Harvester (Zero API Keys)
 
 on:
   push:
     branches: [main]
     paths:
-      - "inbox/**.pdf"
-      - "inbox/**.PDF"
-  release:
-    types: [published, edited]
+      - "inbox/**.json"
+      - "inbox/**.jsonl"
   schedule:
-    - cron: "15 */6 * * *"
+    # Harvests next chunk of pages every 4 hours completely free on public ubuntu-latest
+    - cron: "10 */4 * * *"
   workflow_dispatch:
     inputs:
-      pdf_url:
-        description: "Optional direct PDF URL (leave blank to auto-pick from inbox/ or raw-scans Release)"
+      source:
+        description: "Harvester adapter to run"
         required: false
-        default: ""
-        type: string
-      inbox_file:
-        description: "Optional filename in inbox/ (e.g. JAMB__PHY__MAIN__1978-2026.pdf)"
-        required: false
-        default: ""
-        type: string
-      book_id:
-        description: "Optional booklet ID (only needed if pdf_url lacks EXAM__SUBJECT__VARIANT__SLUG.pdf naming)"
-        required: false
-        default: ""
-        type: string
-      subject_code:
-        description: "Optional subject code (ENG, MTH, PHY, CHM, BIO, ECO, GOV...)"
-        required: false
-        default: ""
-        type: string
-      exam_body:
-        description: "Exam body (if manual pdf_url)"
-        required: false
-        default: "JAMB"
+        default: "all"
         type: choice
-        options: [JAMB, WAEC, NECO, POST_UTME]
-      institution_code:
-        description: "Optional institution code for POST_UTME (UNILAG, UI, OAU...)"
+        options: [all, github-datasets, public-classroom, inbox]
+      subject:
+        description: "Optional subject filter (e.g. PHY, CHM, MTH, ENG, BIO — blank crawls all 19 subjects)"
         required: false
         default: ""
+        type: string
+      max_pages:
+        description: "Max listing pages to crawl per job leg before committing checkpoint"
+        required: false
+        default: "120"
         type: string
 
 concurrency:
-  group: exam-vault-git-singleton
+  group: exam-vault-harvester-singleton
   cancel-in-progress: false
 
 permissions:
@@ -54,13 +38,12 @@ permissions:
   actions: write
 
 jobs:
-  ingest:
+  harvest:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 340
     env:
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GH_TOKEN: ${{ github.token }}
-      MAX_RUNTIME_MINUTES: "285"
+      MAX_RUNTIME_MINUTES: "270"
 
     steps:
       - name: Checkout repository
@@ -73,43 +56,37 @@ jobs:
         with:
           node-version: "22.14.0"
 
-      - name: Install dependencies
-        run: npm install
-
-      - name: Run Vision-OCR, Diagram Crop, Int8 Vector Dedupe & Python Answer Audit
-        id: ingest
+      - name: Install dependencies & Playwright Chromium fallback
         run: |
-          ARGS=()
-          [ -n "${{ inputs.pdf_url }}" ] && ARGS+=(--pdfUrl "${{ inputs.pdf_url }}")
-          [ -n "${{ inputs.inbox_file }}" ] && ARGS+=(--inboxFile "${{ inputs.inbox_file }}")
-          [ -n "${{ inputs.book_id }}" ] && ARGS+=(--bookId "${{ inputs.book_id }}")
-          [ -n "${{ inputs.subject_code }}" ] && ARGS+=(--subject "${{ inputs.subject_code }}")
-          [ -n "${{ inputs.exam_body }}" ] && ARGS+=(--examBody "${{ inputs.exam_body }}")
-          [ -n "${{ inputs.institution_code }}" ] && ARGS+=(--institution "${{ inputs.institution_code }}")
+          npm install
+          npx playwright install --with-deps chromium
+
+      - name: Harvest existing published questions, answers, explanations & diagrams (Zero AI)
+        id: harvest
+        run: |
+          ARGS=(--source "${{ inputs.source || 'all' }}" --maxPages "${{ inputs.max_pages || '120' }}")
+          [ -n "${{ inputs.subject }}" ] && ARGS+=(--subject "${{ inputs.subject }}")
           npx tsx scripts/ingest-cli.ts "${ARGS[@]}"
 
-      - name: Commit sharded vault, WebP diagrams, SQL batches & live telemetry to GitHub
+      - name: Commit sharded JSONL vault, SimHash fingerprints, WebP diagrams & SQL batches
         if: always()
         run: |
           git config user.name "exam-vault-bot"
           git config user.email "actions@github.com"
           git add -A vault inbox docs/telemetry.json VAULT_REPORT.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore(vault): sync ingested questions, vectors & telemetry [skip ci]"
+            git commit -m "chore(vault): harvest published past questions & update telemetry [skip ci]"
             git pull --rebase origin main || true
             git push origin HEAD:main
           else
-            echo "No vault file changes to commit."
+            echo "No new question deltas to commit."
           fi
 
       - name: Update Live Monitor GitHub Issue
         if: always()
         run: npx tsx scripts/monitor-watchdog.ts || true
 
-      - name: Auto-chain next run if 900-page compendium hit 285-min checkpoint
-        if: steps.ingest.outputs.needs_continuation == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GH_CONTINUATION_PAT != '' && secrets.GH_CONTINUATION_PAT || github.token }}
+      - name: Auto-chain next crawl leg if active cursors remain
+        if: steps.harvest.outputs.needs_continuation == 'true'
         run: |
-          echo "Compendium still in progress; dispatching continuation run..."
           gh workflow run ingest-exams.yml --repo "${{ github.repository }}" || true

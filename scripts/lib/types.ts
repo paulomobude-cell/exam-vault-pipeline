@@ -1,14 +1,24 @@
 export type ExamBody = "JAMB" | "WAEC" | "NECO" | "POST_UTME";
 
-export interface BookManifest {
-  bookId: string;
-  pdfPath: string;
-  sourceRef: string; // e.g. 'inbox/JAMB__PHY__MAIN__1978-2026.pdf' or 'release:raw-scans/...' or URL
-  subjectCode: string;
-  defaultExamBody: ExamBody;
-  defaultVariant: string;
-  institutionCode?: string;
+export interface RawHarvestedQuestion {
+  sourceId: string;               // e.g. 'myschool:chemistry:44504' or 'gh:Fuhad912/ThinkRight:physics:12'
+  sourceUrl?: string;
+  examBody: ExamBody;
+  examVariant?: string;           // 'MAIN' | 'MAY_JUNE' | 'NOV_DEC_GCE' | 'INTERNAL'
+  institutionCode?: string;       // e.g. 'UNILAG', 'UI', 'OAU' for POST_UTME
   facultyCode?: string;
+  examYear: number;               // 0 if unspecified by source
+  questionNumber: number;
+  subjectCode: string;            // Normalized: 'ENG', 'MTH', 'PHY', 'CHM', 'BIO', 'ECO', 'GOV', etc.
+  paperType: "OBJ" | "THEORY" | "PRACTICAL";
+  passageText?: string | null;
+  sectionInstruction?: string | null;
+  stemMd: string;
+  options: Array<{ key: string; textMd: string }>;
+  answerKey: string | null;       // Published answer directly from source ('A'..'E' or theory scheme)
+  explanationMd: string | null;   // Published explanation directly from source (no AI generation)
+  topicSlug?: string | null;
+  imageUrls?: string[];           // Direct diagram URLs attached to question/options/explanation
 }
 
 export interface PassageRecord {
@@ -25,7 +35,8 @@ export interface AssetRecord {
   id: string;
   canonicalQuestionId: string;
   placement: string;
-  repoPath: string; // e.g. 'vault/assets/PHY/jamb-2014-q8-0-a1b2.webp'
+  repoPath: string;
+  sourceUrl: string;
   width: number;
   height: number;
   altText: string;
@@ -40,12 +51,11 @@ export interface CanonicalQuestionRecord {
   stemMd: string;
   options: Array<{ key: string; textMd: string }>;
   verifiedAnswer: string;
-  printedAnswer: string | null;
   explanationMd: string;
   syllabusTopicSlug: string;
   difficulty: number;
   keyStatus: "verified" | "conflict_quarantined" | "unverified";
-  sourceKind: "historical" | "reconstructed_cbt" | "synthetic";
+  sourceKind: "historical";
   assets: AssetRecord[];
   createdAt: string;
 }
@@ -61,52 +71,41 @@ export interface AppearanceRecord {
   examYear: number;
   questionNumber: number;
   printedAnswer: string | null;
+  sourceId: string;
 }
 
-export interface BookletLedgerEntry {
-  bookId: string;
-  sourceRef: string;
-  examBody: ExamBody;
+export interface CrawlCursorEntry {
+  cursorKey: string;              // e.g. 'myschool:chemistry:jamb' or 'gh:Fuhad912/ThinkRight'
+  source: "public-classroom" | "github-datasets" | "inbox";
   subjectCode: string;
-  variant: string;
-  institutionCode: string;
-  facultyCode: string;
-  pagesExtracted: number;
-  pagesAudited: number;
-  totalPages: number;
-  status: "extracting" | "completed" | "failed";
+  examBody: string;
+  nextPage: number;
+  totalHarvested: number;
+  status: "active" | "completed" | "blocked";
   updatedAt: string;
 }
 
 export interface RunHistoryEntry {
   runId: string;
-  bookId: string;
-  pagesProcessed: number;
+  source: string;
+  itemsFetched: number;
   newCanonical: number;
   clonesLinked: number;
-  quarantined: number;
+  keyConflicts: number;
   status: "completed" | "continuing" | "failed";
   errorMessage?: string;
   timestamp: string;
 }
 
-export interface ExtractionResult {
-  bookId: string;
-  totalPages: number;
-  processedThroughPage: number;
-  completed: boolean;
-  newlyExtractedPages: number;
-}
-
 export interface PublicTelemetry {
   updatedAt: string;
   lastRunStatus: "healthy" | "continuing" | "degraded" | "idle";
-  lastBookId: string | null;
+  lastSource: string | null;
   totals: {
     canonicalQuestions: number;
-    verifiedQuestions: number;
-    quarantinedConflicts: number;
-    unverifiedQuestions: number;
+    withAnswerKey: number;
+    keyConflicts: number;
+    missingKey: number;
     totalAppearances: number;
     deduplicatedClonesSaved: number;
     passages: number;
@@ -117,10 +116,10 @@ export interface PublicTelemetry {
   bySubject: Array<{
     subjectCode: string;
     canonical: number;
-    verified: number;
-    quarantined: number;
+    withAnswerKey: number;
+    keyConflicts: number;
     appearances: number;
   }>;
-  booklets: BookletLedgerEntry[];
+  cursors: CrawlCursorEntry[];
   recentRuns: RunHistoryEntry[];
 }

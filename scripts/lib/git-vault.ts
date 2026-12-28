@@ -1,27 +1,25 @@
 import fs from "node:fs/promises";
 import fsSync from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
+import sharp from "sharp";
 import {
   AppearanceRecord,
-  BookletLedgerEntry,
+  AssetRecord,
   CanonicalQuestionRecord,
+  CrawlCursorEntry,
   PassageRecord,
+  RawHarvestedQuestion,
   RunHistoryEntry,
 } from "./types.js";
+import { buildFingerprint, findMatchingClone, QuestionFingerprint } from "./dedupe.js";
 
-// Keep every Git file strictly under 45 MB (less than half of GitHub's 100 MB per-file hard limit)
-const MAX_JSONL_SHARD_BYTES = 45 * 1024 * 1024;
-const VECTOR_DIM = 768;
-const MAX_VECTORS_PER_SHARD = 45_000; // 45,000 * 768 bytes = 34.5 MB per .bin shard
+const MAX_JSONL_SHARD_BYTES = 45 * 1024 * 1024; // 45 MB (< half of GitHub's 100 MB limit)
 
 async function ensureDir(dir: string) {
   await fs.mkdir(dir, { recursive: true });
 }
 
-/**
- * Appends a JSON object as a single NDJSON line into sharded files:
- * e.g., vault/questions/PHY-001.jsonl -> rolls to PHY-002.jsonl at 45 MB.
- */
 export async function appendShardedJsonl(subDir: string, prefix: string, record: unknown): Promise<string> {
   const dir = path.resolve("vault", subDir);
   await ensureDir(dir);
@@ -30,7 +28,10 @@ export async function appendShardedJsonl(subDir: string, prefix: string, record:
     .filter((f) => f.startsWith(`${prefix}-`) && f.endsWith(".jsonl"))
     .sort();
 
-  let targetFile = existing.length > 0 ? path.join(dir, existing[existing.length - 1]) : path.join(dir, `${prefix}-001.jsonl`);
+  let targetFile =
+    existing.length > 0
+      ? path.join(dir, existing[existing.length - 1])
+      : path.join(dir, `${prefix}-001.jsonl`);
 
   if (fsSync.existsSync(targetFile)) {
     const stat = await fs.stat(targetFile);
@@ -63,116 +64,12 @@ export async function readAllJsonlInDir<T>(subDir: string, prefixFilter?: string
   return out;
 }
 
-/**
- * Quantizes L2-normalized float32 embeddings (-1..1) into signed Int8 (-127..127).
- * Shrinks storage 4x (768 bytes per question) with >0.999 cosine rank correlation,
- * allowing 350,000+ vectors to live directly inside Git shards under 270 MB total.
- */
-export function quantizeToInt8(vec: number[]): Int8Array {
-  let norm = 0;
-  for (let i = 0; i < vec.length; i++) norm += vec[i] * vec[i];
-  norm = Math.sqrt(norm) + 1e-12;
-
-  const out = new Int8Array(VECTOR_DIM);
-  for (let i = 0; i < VECTOR_DIM; i++) {
-    const v = (vec[i] ?? 0) / norm;
-    out[i] = Math.max(-127, Math.min(127, Math.round(v * 127)));
-  }
-  return out;
-}
-
-export function cosineSimInt8(a: Int8Array, b: Int8Array, bOffset = 0): number {
-  let dot = 0;
-  let normA = 0;
-  let normB = 0;
-  for (let i = 0; i < VECTOR_DIM; i++) {
-    const av = a[i];
-    const bv = b[bOffset + i];
-    dot += av * bv;
-    normA += av * av;
-    normB += bv * bv;
-  }
-  return dot / (Math.sqrt(normA) * Math.sqrt(normB) + 1e-12);
-}
-
-export interface VectorMetaRow {
-  id: string;
-  stemMd: string;
-  optionsJson: string;
-}
-
-export interface LoadedSubjectVectorShard {
-  shardName: string;
-  bytes: Int8Array;
-  metas: VectorMetaRow[];
-}
-
-export async function loadSubjectVectors(subjectCode: string): Promise<LoadedSubjectVectorShard[]> {
-  const dir = path.resolve("vault/vectors");
-  if (!fsSync.existsSync(dir)) return [];
-
-  const binFiles = (await fs.readdir(dir))
-    .filter((f) => f.startsWith(`${subjectCode}-`) && f.endsWith(".bin"))
-    .sort();
-
-  const shards: LoadedSubjectVectorShard[] = [];
-  for (const binFile of binFiles) {
-    const shardBase = binFile.replace(/\.bin$/, "");
-    const metaPath = path.join(dir, `${shardBase}.meta.jsonl`);
-    if (!fsSync.existsSync(metaPath)) continue;
-
-    const buf = await fs.readFile(path.join(dir, binFile));
-    const bytes = new Int8Array(buf.buffer, buf.byteOffset, buf.byteLength);
-    const metaRaw = await fs.readFile(metaPath, "utf8");
-    const metas = metaRaw
-      .split("\n")
-      .map((l) => l.trim())
-      .filter(Boolean)
-      .map((l) => JSON.parse(l) as VectorMetaRow);
-
-    shards.push({ shardName: shardBase, bytes, metas });
-  }
-  return shards;
-}
-
-export async function appendSubjectVector(
-  subjectCode: string,
-  quantized: Int8Array,
-  meta: VectorMetaRow
-): Promise<void> {
-  const dir = path.resolve("vault/vectors");
-  await ensureDir(dir);
-
-  const existing = (await fs.readdir(dir))
-    .filter((f) => f.startsWith(`${subjectCode}-`) && f.endsWith(".bin"))
-    .sort();
-
-  let shardBase = existing.length > 0 ? existing[existing.length - 1].replace(/\.bin$/, "") : `${subjectCode}-001`;
-  let binPath = path.join(dir, `${shardBase}.bin`);
-
-  if (fsSync.existsSync(binPath)) {
-    const stat = await fs.stat(binPath);
-    if (stat.size >= MAX_VECTORS_PER_SHARD * VECTOR_DIM) {
-      const nextIdx = existing.length + 1;
-      shardBase = `${subjectCode}-${String(nextIdx).padStart(3, "0")}`;
-      binPath = path.join(dir, `${shardBase}.bin`);
-    }
-  }
-
-  const metaPath = path.join(dir, `${shardBase}.meta.jsonl`);
-  await fs.appendFile(binPath, Buffer.from(quantized.buffer, quantized.byteOffset, quantized.byteLength));
-  await fs.appendFile(metaPath, JSON.stringify(meta) + "\n", "utf8");
-}
-
 function sqlLit(val: unknown): string {
   if (val === null || val === undefined) return "NULL";
   if (typeof val === "number") return Number.isFinite(val) ? String(val) : "NULL";
   return `'${String(val).replace(/'/g, "''")}'`;
 }
 
-/**
- * Appends portable idempotent SQL statements directly into sharded vault/sql-batches/batch-XXXX.sql files.
- */
 export async function appendSqlStatements(statements: string[]): Promise<void> {
   if (statements.length === 0) return;
   const dir = path.resolve("vault/sql-batches");
@@ -182,11 +79,11 @@ export async function appendSqlStatements(statements: string[]): Promise<void> {
     .filter((f) => f.startsWith("batch-") && f.endsWith(".sql"))
     .sort();
 
-  let target = existing.length > 0 ? path.join(dir, existing[existing.length - 1]) : path.join(dir, "batch-0001.sql");
+  let target =
+    existing.length > 0 ? path.join(dir, existing[existing.length - 1]) : path.join(dir, "batch-0001.sql");
 
   if (fsSync.existsSync(target)) {
     const stat = await fs.stat(target);
-    // Roll SQL batch files at 5 MB each so they can be executed anywhere without timeouts
     if (stat.size >= 5 * 1024 * 1024) {
       const nextNum = existing.length + 1;
       target = path.join(dir, `batch-${String(nextNum).padStart(4, "0")}.sql`);
@@ -196,67 +93,236 @@ export async function appendSqlStatements(statements: string[]): Promise<void> {
   await fs.appendFile(target, statements.join("\n") + "\n", "utf8");
 }
 
-export function buildQuestionSqlBundle(
-  q: CanonicalQuestionRecord,
-  passage?: PassageRecord,
-  appearance?: AppearanceRecord
-): string[] {
-  const stmts: string[] = [];
-  if (passage) {
-    stmts.push(
-      `INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, content_hash, created_at) VALUES (${sqlLit(passage.id)}, ${sqlLit(passage.subjectCode)}, ${sqlLit(passage.passageType)}, ${sqlLit(passage.title)}, ${sqlLit(passage.bodyMd)}, ${sqlLit(passage.contentHash)}, ${sqlLit(passage.createdAt)});`
-    );
-  }
-  if (q.keyStatus === "verified") {
-    stmts.push(
-      `INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES (${sqlLit(q.id)}, ${sqlLit(q.subjectCode)}, ${sqlLit(q.paperType)}, ${sqlLit(q.passageId)}, ${sqlLit(q.sectionInstruction)}, ${sqlLit(q.stemMd)}, ${sqlLit(JSON.stringify(q.options))}, ${sqlLit(q.verifiedAnswer)}, ${sqlLit(q.explanationMd)}, ${sqlLit(q.syllabusTopicSlug)}, ${sqlLit(q.difficulty)}, ${sqlLit(q.keyStatus)}, ${sqlLit(q.sourceKind)}, ${sqlLit(q.createdAt)});`
-    );
-    for (const a of q.assets) {
-      stmts.push(
-        `INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES (${sqlLit(a.id)}, ${sqlLit(a.canonicalQuestionId)}, ${sqlLit(a.placement)}, ${sqlLit(a.repoPath)}, ${sqlLit(a.width)}, ${sqlLit(a.height)}, ${sqlLit(a.altText)});`
-      );
+async function downloadDiagramToRepoWebp(
+  imageUrl: string,
+  subjectCode: string,
+  canonicalId: string,
+  idx: number
+): Promise<AssetRecord | null> {
+  try {
+    const res = await fetch(imageUrl, {
+      headers: { "User-Agent": "Mozilla/5.0 (compatible; ExamVaultArchiver/3.0)" },
+      signal: AbortSignal.timeout(15_000),
+    });
+    if (!res.ok) return null;
+    const rawBuf = Buffer.from(await res.arrayBuffer());
+
+    const assetDir = path.resolve("vault/assets", subjectCode);
+    await ensureDir(assetDir);
+    const fileName = `${canonicalId}-${idx}.webp`;
+    const fullPath = path.join(assetDir, fileName);
+
+    const info = await sharp(rawBuf).webp({ quality: 82, effort: 4 }).toFile(fullPath);
+    if ((info.width ?? 0) < 16 || (info.height ?? 0) < 16) {
+      await fs.unlink(fullPath).catch(() => {});
+      return null;
     }
+
+    return {
+      id: `ast_${crypto.randomUUID().slice(0, 12)}`,
+      canonicalQuestionId: canonicalId,
+      placement: "stem",
+      repoPath: `vault/assets/${subjectCode}/${fileName}`,
+      sourceUrl: imageUrl,
+      width: info.width,
+      height: info.height,
+      altText: `${subjectCode} exam diagram`,
+    };
+  } catch {
+    return null;
   }
-  if (appearance) {
-    stmts.push(
-      `INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES (${sqlLit(appearance.id)}, ${sqlLit(appearance.canonicalQuestionId)}, ${sqlLit(appearance.examBody)}, ${sqlLit(appearance.examVariant)}, ${sqlLit(appearance.institutionCode)}, ${sqlLit(appearance.facultyCode)}, ${sqlLit(appearance.examYear)}, ${sqlLit(appearance.questionNumber)}, ${sqlLit(appearance.printedAnswer)});`
-    );
-  }
-  return stmts;
 }
 
-const BOOKLETS_LEDGER = path.resolve("vault/ledger/booklets.json");
-const RUNS_LEDGER = path.resolve("vault/ledger/runs.json");
+export class VaultIngestor {
+  private fingerprintsBySubj = new Map<string, QuestionFingerprint[]>();
+  private exactMapBySubj = new Map<string, Map<string, QuestionFingerprint>>();
+  private knownSourceIds = new Set<string>();
+  private knownPassageHashes = new Set<string>();
+  private initializedSubjects = new Set<string>();
 
-export async function loadBookletLedger(): Promise<BookletLedgerEntry[]> {
+  async initSubject(subjectCode: string) {
+    if (this.initializedSubjects.has(subjectCode)) return;
+    this.initializedSubjects.add(subjectCode);
+
+    const fps = await readAllJsonlInDir<QuestionFingerprint>("fingerprints", subjectCode);
+    this.fingerprintsBySubj.set(subjectCode, fps);
+    const exactMap = new Map<string, QuestionFingerprint>();
+    for (const fp of fps) exactMap.set(fp.exactHash, fp);
+    this.exactMapBySubj.set(subjectCode, exactMap);
+
+    const apps = await readAllJsonlInDir<AppearanceRecord>("appearances", subjectCode);
+    for (const a of apps) {
+      if (a.sourceId) this.knownSourceIds.add(a.sourceId);
+    }
+
+    const passages = await readAllJsonlInDir<PassageRecord>("passages", subjectCode);
+    for (const p of passages) this.knownPassageHashes.add(p.contentHash);
+  }
+
+  async ingestBatch(items: RawHarvestedQuestion[]): Promise<{
+    newCanonical: number;
+    clonesLinked: number;
+    keyConflicts: number;
+    skippedExistingSource: number;
+  }> {
+    let newCanonical = 0;
+    let clonesLinked = 0;
+    let keyConflicts = 0;
+    let skippedExistingSource = 0;
+
+    for (const raw of items) {
+      if (!raw.stemMd || raw.stemMd.trim().length < 4) continue;
+      await this.initSubject(raw.subjectCode);
+
+      if (this.knownSourceIds.has(raw.sourceId)) {
+        skippedExistingSource++;
+        continue;
+      }
+      this.knownSourceIds.add(raw.sourceId);
+
+      const sqlStmts: string[] = [];
+      let passageId: string | null = null;
+
+      if (raw.passageText && raw.passageText.trim().length > 30) {
+        const hash = crypto.createHash("sha256").update(raw.passageText.trim()).digest("hex").slice(0, 24);
+        passageId = `pas_${hash}`;
+        if (!this.knownPassageHashes.has(hash)) {
+          this.knownPassageHashes.add(hash);
+          const pasRec: PassageRecord = {
+            id: passageId,
+            subjectCode: raw.subjectCode,
+            passageType: "comprehension",
+            title: null,
+            bodyMd: raw.passageText.trim(),
+            contentHash: hash,
+            createdAt: new Date().toISOString(),
+          };
+          await appendShardedJsonl("passages", raw.subjectCode, pasRec);
+          sqlStmts.push(
+            `INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, content_hash, created_at) VALUES (${sqlLit(pasRec.id)}, ${sqlLit(pasRec.subjectCode)}, ${sqlLit(pasRec.passageType)}, NULL, ${sqlLit(pasRec.bodyMd)}, ${sqlLit(pasRec.contentHash)}, ${sqlLit(pasRec.createdAt)});`
+          );
+        }
+      }
+
+      const fps = this.fingerprintsBySubj.get(raw.subjectCode)!;
+      const exactMap = this.exactMapBySubj.get(raw.subjectCode)!;
+      const cleanAnswer = (raw.answerKey ?? "").trim().toUpperCase();
+
+      const tempFp = buildFingerprint("tmp", raw.stemMd, raw.options, cleanAnswer);
+      const matched = findMatchingClone(tempFp, fps, exactMap);
+
+      let canonicalId: string;
+
+      if (matched) {
+        canonicalId = matched.canonicalId;
+        clonesLinked++;
+        if (cleanAnswer && matched.answerKey && cleanAnswer !== matched.answerKey) {
+          keyConflicts++;
+        }
+      } else {
+        canonicalId = `q_${raw.subjectCode.toLowerCase()}_${crypto.randomUUID().slice(0, 12)}`;
+        newCanonical++;
+
+        const assets: AssetRecord[] = [];
+        const uniqueUrls = Array.from(new Set(raw.imageUrls ?? [])).slice(0, 4);
+        for (let i = 0; i < uniqueUrls.length; i++) {
+          const ast = await downloadDiagramToRepoWebp(uniqueUrls[i], raw.subjectCode, canonicalId, i);
+          if (ast) assets.push(ast);
+        }
+
+        const keyStatus: CanonicalQuestionRecord["keyStatus"] = cleanAnswer ? "verified" : "unverified";
+        const qRec: CanonicalQuestionRecord = {
+          id: canonicalId,
+          subjectCode: raw.subjectCode,
+          paperType: raw.paperType,
+          passageId,
+          sectionInstruction: raw.sectionInstruction ?? null,
+          stemMd: raw.stemMd,
+          options: raw.options,
+          verifiedAnswer: cleanAnswer,
+          explanationMd: raw.explanationMd ?? "",
+          syllabusTopicSlug: raw.topicSlug ?? `${raw.subjectCode.toLowerCase()}/general`,
+          difficulty: 2,
+          keyStatus,
+          sourceKind: "historical",
+          assets,
+          createdAt: new Date().toISOString(),
+        };
+
+        await appendShardedJsonl("questions", raw.subjectCode, qRec);
+
+        const savedFp: QuestionFingerprint = { ...tempFp, canonicalId };
+        fps.push(savedFp);
+        exactMap.set(savedFp.exactHash, savedFp);
+        await appendShardedJsonl("fingerprints", raw.subjectCode, savedFp);
+
+        sqlStmts.push(
+          `INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES (${sqlLit(qRec.id)}, ${sqlLit(qRec.subjectCode)}, ${sqlLit(qRec.paperType)}, ${sqlLit(qRec.passageId)}, ${sqlLit(qRec.sectionInstruction)}, ${sqlLit(qRec.stemMd)}, ${sqlLit(JSON.stringify(qRec.options))}, ${sqlLit(qRec.verifiedAnswer)}, ${sqlLit(qRec.explanationMd)}, ${sqlLit(qRec.syllabusTopicSlug)}, 2, ${sqlLit(qRec.keyStatus)}, 'historical', ${sqlLit(qRec.createdAt)});`
+        );
+        for (const a of assets) {
+          sqlStmts.push(
+            `INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES (${sqlLit(a.id)}, ${sqlLit(a.canonicalQuestionId)}, ${sqlLit(a.placement)}, ${sqlLit(a.repoPath)}, ${sqlLit(a.width)}, ${sqlLit(a.height)}, ${sqlLit(a.altText)});`
+          );
+        }
+      }
+
+      const appRec: AppearanceRecord = {
+        id: `app_${crypto.randomUUID().slice(0, 12)}`,
+        canonicalQuestionId: canonicalId,
+        subjectCode: raw.subjectCode,
+        examBody: raw.examBody,
+        examVariant: raw.examVariant ?? "MAIN",
+        institutionCode: raw.institutionCode ?? "",
+        facultyCode: raw.facultyCode ?? "",
+        examYear: raw.examYear || 0,
+        questionNumber: raw.questionNumber || 0,
+        printedAnswer: cleanAnswer || null,
+        sourceId: raw.sourceId,
+      };
+
+      await appendShardedJsonl("appearances", raw.subjectCode, appRec);
+      sqlStmts.push(
+        `INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES (${sqlLit(appRec.id)}, ${sqlLit(appRec.canonicalQuestionId)}, ${sqlLit(appRec.examBody)}, ${sqlLit(appRec.examVariant)}, ${sqlLit(appRec.institutionCode)}, ${sqlLit(appRec.facultyCode)}, ${sqlLit(appRec.examYear)}, ${sqlLit(appRec.questionNumber)}, ${sqlLit(appRec.printedAnswer)});`
+      );
+
+      await appendSqlStatements(sqlStmts);
+    }
+
+    return { newCanonical, clonesLinked, keyConflicts, skippedExistingSource };
+  }
+}
+
+const CURSORS_PATH = path.resolve("vault/ledger/cursors.json");
+const RUNS_PATH = path.resolve("vault/ledger/runs.json");
+
+export async function loadCursors(): Promise<CrawlCursorEntry[]> {
   try {
-    return JSON.parse(await fs.readFile(BOOKLETS_LEDGER, "utf8"));
+    return JSON.parse(await fs.readFile(CURSORS_PATH, "utf8"));
   } catch {
     return [];
   }
 }
 
-export async function upsertBookletLedger(entry: BookletLedgerEntry): Promise<void> {
-  await ensureDir(path.dirname(BOOKLETS_LEDGER));
-  const list = await loadBookletLedger();
-  const idx = list.findIndex((b) => b.bookId === entry.bookId);
+export async function upsertCursor(entry: CrawlCursorEntry): Promise<void> {
+  await ensureDir(path.dirname(CURSORS_PATH));
+  const list = await loadCursors();
+  const idx = list.findIndex((c) => c.cursorKey === entry.cursorKey);
   if (idx >= 0) list[idx] = entry;
-  else list.unshift(entry);
-  await fs.writeFile(BOOKLETS_LEDGER, JSON.stringify(list, null, 2) + "\n", "utf8");
+  else list.push(entry);
+  await fs.writeFile(CURSORS_PATH, JSON.stringify(list, null, 2) + "\n", "utf8");
 }
 
 export async function loadRunHistory(): Promise<RunHistoryEntry[]> {
   try {
-    return JSON.parse(await fs.readFile(RUNS_LEDGER, "utf8"));
+    return JSON.parse(await fs.readFile(RUNS_PATH, "utf8"));
   } catch {
     return [];
   }
 }
 
 export async function appendRunHistory(run: RunHistoryEntry): Promise<void> {
-  await ensureDir(path.dirname(RUNS_LEDGER));
+  await ensureDir(path.dirname(RUNS_PATH));
   const list = await loadRunHistory();
-  const filtered = list.filter((r) => r.runId !== run.runId);
-  filtered.unshift(run);
-  await fs.writeFile(RUNS_LEDGER, JSON.stringify(filtered.slice(0, 100), null, 2) + "\n", "utf8");
+  list.unshift(run);
+  await fs.writeFile(RUNS_PATH, JSON.stringify(list.slice(0, 100), null, 2) + "\n", "utf8");
 }

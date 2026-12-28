@@ -1,27 +1,21 @@
-# 📊 Live Exam Vault Ingestion Report
+# 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
-* **Pipeline Status:** `IDLE`
-* **Last Heartbeat:** `2026-12-28T13:20:00.000Z`
-* **Storage Backend:** 100% GitHub-Native (`vault/` sharded JSONL + Int8 vectors + WebP diagrams + `.sql` batches + GitHub Releases PDF archive)
+* **Harvester Status:** `IDLE`
+* **Last Heartbeat:** `2026-12-28T13:45:00.000Z`
+* **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions** | **0** |
-| **Python + LLM Verified Keys** | **0** |
-| **Total Exam Appearances Linked** | **0** |
-| **Duplicate Clones Merged** | **0** |
-| **Shared Passages** | **0** |
-| **Cropped WebP Diagrams (`vault/assets/`)** | **0** |
-| **Quarantined Key Conflicts (`vault/quarantine/`)** | **0** |
+| **Unique Canonical Questions (`vault/questions/`)** | **0** |
+| **Questions with Published Answer Key** | **0** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **0** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **0** |
+| **Shared Passages (`vault/passages/`)** | **0** |
+| **Downloaded WebP Diagrams (`vault/assets/`)** | **0** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **0** |
 
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME |
 | ---: | ---: | ---: | ---: |
 | 0 | 0 | 0 | 0 |
-
-## Active & Completed Booklets
-| Booklet ID | Exam | Subject | Audited Pages | Status | Updated |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| _Awaiting first PDF in `inbox/`_ | - | - | 0/0 | idle | - |
