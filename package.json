@@ -1,7 +1,7 @@
 {
   "name": "exam-vault-pipeline",
-  "version": "3.4.0",
-  "description": "Zero-AI, zero-API-key continuous question harvester with vault sanitizer, math-safe HTML parser, 2-strike WAF circuit breaker, and sharded GitHub vault.",
+  "version": "3.5.0",
+  "description": "100% GitHub-Actions-native question harvester with CRAWL_PROXY_POOL rotation, per-proxy health tracking, vault sanitizer, and sharded GitHub vault.",
   "private": false,
   "license": "MIT",
   "type": "module",
@@ -9,7 +9,6 @@
     "clean": "tsx scripts/clean-vault.ts --force",
     "autotune": "tsx scripts/hourly-autotune.ts",
     "harvest": "tsx scripts/ingest-cli.ts",
-    "harvest:residential": "tsx scripts/clean-vault.ts && tsx scripts/hourly-autotune.ts && tsx scripts/ingest-cli.ts --source all --maxPages 150",
     "telemetry": "tsx scripts/3-build-telemetry.ts",
     "monitor": "tsx scripts/monitor-watchdog.ts",
     "typecheck": "tsc --noEmit"

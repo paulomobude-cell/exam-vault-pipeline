@@ -13,7 +13,7 @@ import {
   RunHistoryEntry,
 } from "./types.js";
 import { buildFingerprint, findMatchingClone, QuestionFingerprint } from "./dedupe.js";
-import { isUnproxiedAzureRunner } from "./http.js";
+import { fetchBinaryBuffer, isUnproxiedAzureRunner } from "./http.js";
 
 const MAX_JSONL_SHARD_BYTES = 45 * 1024 * 1024;
 
@@ -101,12 +101,8 @@ async function downloadDiagramToRepoWebp(
   idx: number
 ): Promise<AssetRecord | null> {
   try {
-    const res = await fetch(imageUrl, {
-      headers: { "User-Agent": "Mozilla/5.0 (compatible; ExamVaultArchiver/3.3)" },
-      signal: AbortSignal.timeout(15_000),
-    });
-    if (!res.ok) return null;
-    const rawBuf = Buffer.from(await res.arrayBuffer());
+    const rawBuf = await fetchBinaryBuffer(imageUrl, 15_000);
+    if (!rawBuf) return null;
 
     const assetDir = path.resolve("vault/assets", subjectCode);
     await ensureDir(assetDir);
@@ -317,26 +313,19 @@ export async function upsertCursor(entry: CrawlCursorEntry): Promise<void> {
   await saveCursors(list);
 }
 
-/**
- * Exponential WAF Backoff & ASN Quarantine:
- * - Strike 1: wait 30m
- * - Strike 2: wait 2h (120m)
- * - Strike 3+: if 0 items ever harvested on an unproxied Azure runner, mark `asn_quarantined`
- *   (24h Azure check, or instant unlock when run locally / via CRAWL_PROXY_URL). Otherwise wait 8h.
- */
 export async function recordCursorBlock(
   base: Omit<CrawlCursorEntry, "status" | "updatedAt" | "consecutiveBlocks" | "nextRetryAfter">,
   prev?: CrawlCursorEntry
 ): Promise<void> {
   const strikes = (prev?.consecutiveBlocks ?? 0) + 1;
-  const onAzure = isUnproxiedAzureRunner();
+  const onUnproxiedAzure = isUnproxiedAzureRunner();
 
   let status: CrawlCursorEntry["status"] = "blocked";
   let waitMinutes = 30;
 
   if (strikes === 1) waitMinutes = 30;
   else if (strikes === 2) waitMinutes = 120;
-  else if (strikes >= 3 && base.totalHarvested === 0 && onAzure) {
+  else if (strikes >= 3 && base.totalHarvested === 0 && onUnproxiedAzure) {
     status = "asn_quarantined";
     waitMinutes = 24 * 60;
   } else {
