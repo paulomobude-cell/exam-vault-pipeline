@@ -1,5 +1,33 @@
 [
   {
+    "timestamp": "2026-12-28T16:57:28.119Z",
+    "changes": [
+      "Compacted cursor ledger (removed 14 completed sub-file / retired entries)."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-28T16:57:28.119Z",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 0,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "myschoolgist",
+        "assure",
+        "passnownow",
+        "public-classroom"
+      ],
+      "lastTuningAction": "Compacted cursor ledger (removed 14 completed sub-file / retired entries)."
+    }
+  },
+  {
     "timestamp": "2026-12-28T16:54:54.138Z",
     "changes": [
       "Compacted cursor ledger (removed 320 completed sub-file / retired entries).",

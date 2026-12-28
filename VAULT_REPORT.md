@@ -1,7 +1,7 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
-* **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-28T16:55:29.944Z`
+* **Harvester Status:** `STANDBY_COOLDOWN`
+* **Last Heartbeat:** `2026-12-28T16:57:32.466Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals

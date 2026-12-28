@@ -480,8 +480,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
-    "updatedAt": "2026-12-28T16:48:52.324Z"
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T17:27:32.020Z",
+    "updatedAt": "2026-12-28T16:57:32.020Z"
   },
   {
     "cursorKey": "passnownow:wp-api:exercises",
@@ -1302,146 +1304,6 @@
     "totalHarvested": 155,
     "status": "completed",
     "updatedAt": "2026-12-28T15:55:25.561Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/agriculture.ts",
-    "source": "github-datasets",
-    "subjectCode": "AGR",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 47,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:54:56.099Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/commerce.ts",
-    "source": "github-datasets",
-    "subjectCode": "COM",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 45,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:54:56.493Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/computer.ts",
-    "source": "github-datasets",
-    "subjectCode": "CSC",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 47,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:54:57.776Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/crs.ts",
-    "source": "github-datasets",
-    "subjectCode": "CRS",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 46,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:54:58.224Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/economics.ts",
-    "source": "github-datasets",
-    "subjectCode": "ECO",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 47,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:54:58.751Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/english.ts",
-    "source": "github-datasets",
-    "subjectCode": "ENG",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 84,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:54:59.584Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/geography.ts",
-    "source": "github-datasets",
-    "subjectCode": "GEO",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 47,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:55:00.119Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/government.ts",
-    "source": "github-datasets",
-    "subjectCode": "GOV",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 45,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:55:00.685Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/literature.ts",
-    "source": "github-datasets",
-    "subjectCode": "LIT",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 46,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:55:01.261Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/mathematics.ts",
-    "source": "github-datasets",
-    "subjectCode": "MTH",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 46,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:55:01.663Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/physics.ts",
-    "source": "github-datasets",
-    "subjectCode": "PHY",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:55:01.781Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/physics_ss1.ts",
-    "source": "github-datasets",
-    "subjectCode": "PHY",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 172,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:55:02.418Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/physics_ss2.ts",
-    "source": "github-datasets",
-    "subjectCode": "PHY",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 180,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:55:03.053Z"
-  },
-  {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:src/data/questions/technical_drawing.ts",
-    "source": "github-datasets",
-    "subjectCode": "TDR",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 47,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:55:03.276Z"
   },
   {
     "cursorKey": "gh-tree:Rila-JAMB-CBT:__ALL__",
