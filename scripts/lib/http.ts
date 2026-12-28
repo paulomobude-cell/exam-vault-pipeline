@@ -11,6 +11,7 @@ export const USER_AGENT_POOL = [
 
 export interface RuntimeConfig {
   updatedAt: string;
+  cleanRevision?: string;
   continuousLoopEnabled: boolean;
   loopBreakSeconds: number;
   idleBreakSeconds: number;
@@ -37,6 +38,7 @@ export function loadRuntimeConfigSync(): RuntimeConfig {
     const parsed = JSON.parse(raw) as Partial<RuntimeConfig>;
     return {
       updatedAt: parsed.updatedAt ?? new Date().toISOString(),
+      cleanRevision: parsed.cleanRevision,
       continuousLoopEnabled: parsed.continuousLoopEnabled ?? true,
       loopBreakSeconds: parsed.loopBreakSeconds ?? 60,
       idleBreakSeconds: parsed.idleBreakSeconds ?? 300,
@@ -65,9 +67,6 @@ export function loadRuntimeConfigSync(): RuntimeConfig {
   }
 }
 
-/**
- * Returns true when running on GitHub's standard Azure datacenter VM without a custom residential proxy.
- */
 export function isUnproxiedAzureRunner(): boolean {
   const onGhHosted =
     process.env.GITHUB_ACTIONS === "true" &&
@@ -85,11 +84,6 @@ export function isWafChallengeOrBlock(status: number, bodyText: string): boolean
   return false;
 }
 
-/**
- * 2-Strike Per-Host WAF Circuit Breaker:
- * As soon as a host (e.g. myschool.ng or www.assure.ng) blocks 2 requests in the same run,
- * we trip its circuit immediately instead of hammering 75 more URLs against Cloudflare.
- */
 const hostBlockStrikes = new Map<string, number>();
 const CIRCUIT_BREAKER_THRESHOLD = 2;
 

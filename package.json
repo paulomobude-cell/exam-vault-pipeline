@@ -1,14 +1,15 @@
 {
   "name": "exam-vault-pipeline",
-  "version": "3.3.0",
-  "description": "Zero-AI, zero-API-key continuous question harvester with 2-strike WAF circuit breaker, exponential backoff, ASN quarantine, and sharded GitHub vault.",
+  "version": "3.4.0",
+  "description": "Zero-AI, zero-API-key continuous question harvester with vault sanitizer, math-safe HTML parser, 2-strike WAF circuit breaker, and sharded GitHub vault.",
   "private": false,
   "license": "MIT",
   "type": "module",
   "scripts": {
+    "clean": "tsx scripts/clean-vault.ts --force",
     "autotune": "tsx scripts/hourly-autotune.ts",
     "harvest": "tsx scripts/ingest-cli.ts",
-    "harvest:residential": "tsx scripts/hourly-autotune.ts && tsx scripts/ingest-cli.ts --source public-classroom --maxPages 150",
+    "harvest:residential": "tsx scripts/clean-vault.ts && tsx scripts/hourly-autotune.ts && tsx scripts/ingest-cli.ts --source all --maxPages 150",
     "telemetry": "tsx scripts/3-build-telemetry.ts",
     "monitor": "tsx scripts/monitor-watchdog.ts",
     "typecheck": "tsc --noEmit"

@@ -18,7 +18,6 @@ interface GithubTreeRepoTarget {
   allowedFilenameRegex: RegExp;
   excludedPathRegex?: RegExp;
   isPythonDictLiteral?: boolean;
-  isTypeScriptArrayLiteral?: boolean;
 }
 
 const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
@@ -67,15 +66,6 @@ const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
 ];
 
 const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
-  {
-    cursorKeyPrefix: "gh-tree:Rila-JAMB-CBT",
-    owner: "ozokoloelijah",
-    repo: "Rila-JAMB-CBT-",
-    branch: "main",
-    pathPrefix: "src/data/questions/",
-    allowedFilenameRegex: /^(?!index\.ts$)[a-z0-9_]+\.ts$/i,
-    isTypeScriptArrayLiteral: true,
-  },
   {
     cursorKeyPrefix: "gh-tree:mystudyos1",
     owner: "mystudyos",
@@ -339,58 +329,6 @@ function parsePythonQuestionDicts(pySource: string): any[] {
   return out;
 }
 
-/**
- * Safely parses TypeScript exported question arrays (e.g. Rila-JAMB-CBT- src/data/questions/*.ts)
- * without executing arbitrary JS/eval.
- */
-function parseTypeScriptQuestionArray(tsSource: string): any[] {
-  const out: any[] = [];
-  const startIdx = tsSource.indexOf("[");
-  if (startIdx === -1) return out;
-  const body = tsSource.slice(startIdx);
-
-  // Match top-level question object blocks `{ id: ..., question: ..., options: [...], correctAnswer: ... }`
-  const blockRegex = /\{\s*id\s*:\s*(['"`])([\s\S]*?)\1[\s\S]*?correctAnswer\s*:\s*(['"`])([A-Ea-e])\3[\s\S]*?\}/g;
-  let bm: RegExpExecArray | null;
-
-  while ((bm = blockRegex.exec(body)) !== null) {
-    const blk = bm[0];
-    const id = bm[2];
-    const correctAnswer = bm[4].toUpperCase();
-
-    const yearMatch = blk.match(/\byear\s*:\s*(\d{4})/);
-    const topicMatch = blk.match(/\btopic\s*:\s*(['"`])((?:\\.|(?!\1)[\s\S])*?)\1/);
-    const qMatch = blk.match(/\bquestion\s*:\s*(['"`])((?:\\.|(?!\1)[\s\S])*?)\1/);
-    const expMatch = blk.match(/\bexplanation\s*:\s*(['"`])((?:\\.|(?!\1)[\s\S])*?)\1/);
-    const optsMatch = blk.match(/\boptions\s*:\s*\[([\s\S]*?)\]/);
-
-    if (!qMatch || !optsMatch) continue;
-
-    const options: Array<{ key: string; text: string }> = [];
-    const optItemRegex = /\{\s*key\s*:\s*(['"`])([A-Ea-e])\1\s*,\s*text\s*:\s*(['"`])((?:\\.|(?!\3)[\s\S])*?)\3\s*\}/g;
-    let om: RegExpExecArray | null;
-    while ((om = optItemRegex.exec(optsMatch[1])) !== null) {
-      options.push({
-        key: om[2].toUpperCase(),
-        text: om[4].replace(/\\u20a6/gi, "₦").replace(/\\(['"`])/g, "$1"),
-      });
-    }
-
-    if (options.length >= 2) {
-      out.push({
-        id,
-        year: yearMatch ? Number(yearMatch[1]) : 0,
-        topic: topicMatch ? topicMatch[2] : undefined,
-        question: qMatch[2].replace(/\\u20a6/gi, "₦").replace(/\\(['"`])/g, "$1"),
-        options,
-        correctAnswer,
-        explanation: expMatch ? expMatch[2].replace(/\\u20a6/gi, "₦").replace(/\\(['"`])/g, "$1") : null,
-      });
-    }
-  }
-  return out;
-}
-
 function inferMetaFromRepoPath(filePath: string): { subject: string; exam: string; year: number } {
   const lower = filePath.toLowerCase();
   const yearMatch = lower.match(/(19[789]\d|20[012]\d)/);
@@ -402,23 +340,16 @@ function inferMetaFromRepoPath(filePath: string): { subject: string; exam: strin
   else if (lower.includes("faculty") || lower.includes("putme") || lower.includes("post")) exam = "POST_UTME";
 
   const baseName = (filePath.split("/").pop() ?? "")
-    .replace(/\.(?:json|py|ts)$/i, "")
+    .replace(/\.(?:json|py)$/i, "")
     .replace(/^(?:jamb|waec|neco)[-_]/i, "")
-    .replace(/[-_](?:p\d+|ss[123])$/i, "");
+    .replace(/[-_]p\d+$/i, "");
 
-  let subject =
-    baseName === "accounts"
-      ? "ACC"
-      : baseName === "further_math"
-        ? "FUR_MTH"
-        : baseName === "technical_drawing"
-          ? "TDR"
-          : normalizeSubjectCode(baseName);
+  let subject = normalizeSubjectCode(baseName);
 
   if (!subject) {
     const segments = lower.split(/[\/\-_.]+/);
     for (const seg of segments) {
-      if (["jamb", "waec", "neco", "json", "public", "data", "banks", "subject", "uploaded", "apps", "server", "exams", "py", "ts", "src", "questions"].includes(seg)) {
+      if (["jamb", "waec", "neco", "json", "public", "data", "banks", "subject", "uploaded", "apps", "server", "exams", "py", "src", "questions"].includes(seg)) {
         continue;
       }
       const mapped = normalizeSubjectCode(seg);
@@ -444,7 +375,7 @@ function inferMetaFromRepoPath(filePath: string): { subject: string; exam: strin
 async function fetchGithubRepoTreeFiles(target: GithubTreeRepoTarget): Promise<string[]> {
   const headers: Record<string, string> = {
     Accept: "application/vnd.github+json",
-    "User-Agent": "ExamVaultHarvester/3.3",
+    "User-Agent": "ExamVaultHarvester/3.4",
   };
   if (process.env.GH_TOKEN) {
     headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
@@ -568,8 +499,6 @@ export async function harvestGithubDatasets(
 
         if (target.isPythonDictLiteral) {
           rawItems = parsePythonQuestionDicts(text);
-        } else if (target.isTypeScriptArrayLiteral) {
-          rawItems = parseTypeScriptQuestionArray(text);
         } else {
           const parsed = JSON.parse(text);
           const ext = extractQuestionArrayFromJson(parsed);

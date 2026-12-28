@@ -3,6 +3,7 @@ import path from "node:path";
 import { loadCursors, loadRunHistory, saveCursors } from "./lib/git-vault.js";
 import { isUnproxiedAzureRunner, loadRuntimeConfigSync, RuntimeConfig, USER_AGENT_POOL } from "./lib/http.js";
 import { CrawlCursorEntry } from "./lib/types.js";
+import { ensureVaultSanitized } from "./clean-vault.js";
 
 interface AutotuneEvent {
   timestamp: string;
@@ -14,6 +15,9 @@ const CONFIG_PATH = path.resolve("vault/ledger/runtime-config.json");
 const LOG_PATH = path.resolve("vault/ledger/autotune-log.json");
 
 async function main() {
+  // 0. Run one-time vault sanitizer & SQL batch rebuilder if cleanRevision hasn't run yet
+  const cleanStats = await ensureVaultSanitized({ force: false, updateTelemetry: false });
+
   const cfg = loadRuntimeConfigSync();
   const rawCursors = await loadCursors();
   const runs = await loadRunHistory();
@@ -21,7 +25,13 @@ async function main() {
   const nowMs = Date.now();
   const onAzure = isUnproxiedAzureRunner();
 
-  // 1. Compact ledger: purge retired nigerianscholars:* rows and collapse completed gh-tree:<repo>:<file> entries
+  if (cleanStats.ran) {
+    changes.push(
+      `Sanitized vault (-${cleanStats.purgedQuestions} synthetic Rila Qs, -${cleanStats.purgedAppearances} appearances, rebuilt ${cleanStats.sqlBatchesRebuilt} clean SQL batches).`
+    );
+  }
+
+  // 1. Compact ledger: purge retired rows and collapse completed gh-tree:<repo>:<file> entries
   const completedTreePrefixes = new Set(
     rawCursors
       .filter((c) => c.cursorKey.startsWith("gh-tree:") && c.cursorKey.endsWith(":__ALL__") && c.status === "completed")
@@ -32,7 +42,11 @@ async function main() {
   let removedBloat = 0;
 
   for (const c of rawCursors) {
-    if ((c.source as string) === "nigerian-scholars" || c.cursorKey.startsWith("nigerianscholars:")) {
+    if (
+      (c.source as string) === "nigerian-scholars" ||
+      c.cursorKey.startsWith("nigerianscholars:") ||
+      c.cursorKey.startsWith("gh-tree:Rila-JAMB-CBT")
+    ) {
       removedBloat++;
       continue;
     }
@@ -55,7 +69,7 @@ async function main() {
   let quarantinedCount = 0;
 
   for (const c of compacted) {
-    // If running locally on a residential ISP or with CRAWL_PROXY_URL, unlock ASN-quarantined & blocked cursors immediately
+    // Running locally on a residential ISP (or via CRAWL_PROXY_URL) unlocks all blocked & ASN-quarantined web cursors immediately
     if (!onAzure && (c.status === "asn_quarantined" || c.status === "blocked")) {
       c.status = "active";
       c.consecutiveBlocks = 0;
@@ -67,7 +81,6 @@ async function main() {
 
     if (c.status === "blocked") {
       const strikes = c.consecutiveBlocks ?? 1;
-      // Upgrade persistent zero-yield Azure blocks straight to asn_quarantined so we stop hammering Cloudflare
       if (onAzure && strikes >= 3 && c.totalHarvested === 0) {
         c.status = "asn_quarantined";
         c.nextRetryAfter = new Date(nowMs + 24 * 60 * 60_000).toISOString();
@@ -102,17 +115,17 @@ async function main() {
   }
   if (unlockedReady > 0) {
     cfg.userAgentIndex = (cfg.userAgentIndex + 1) % USER_AGENT_POOL.length;
-    changes.push(`Unlocked ${unlockedReady} cursor(s) whose backoff window expired & rotated UA to #${cfg.userAgentIndex}.`);
+    changes.push(`Unlocked ${unlockedReady} cursor(s) for active crawl & rotated UA to #${cfg.userAgentIndex}.`);
   }
 
   await saveCursors(compacted);
 
-  // 3. Ensure newly added adapters (myschoolgist) and active adapters sit at the front of the queue
+  // 3. Prioritize active web crawlers
   const baseOrder = ["inbox", "github-datasets", "myschoolgist", "passnownow", "assure", "public-classroom"];
   const activeSources = new Set(compacted.filter((c) => c.status === "active").map((c) => c.source));
   const prioritized = [
-    ...baseOrder.filter((a) => a === "inbox" || a === "github-datasets" || a === "myschoolgist" || activeSources.has(a as any)),
-    ...baseOrder.filter((a) => a !== "inbox" && a !== "github-datasets" && a !== "myschoolgist" && !activeSources.has(a as any)),
+    ...baseOrder.filter((a) => a === "inbox" || a === "github-datasets" || activeSources.has(a as any)),
+    ...baseOrder.filter((a) => a !== "inbox" && a !== "github-datasets" && !activeSources.has(a as any)),
   ];
 
   if (JSON.stringify(prioritized) !== JSON.stringify(cfg.adapterPriorityOrder)) {
@@ -122,8 +135,9 @@ async function main() {
 
   void runs;
   cfg.updatedAt = new Date().toISOString();
-  cfg.lastTuningAction =
-    changes.length > 0 ? changes.join(" | ") : "Smart WAF & cursor audit passed — no noisy retries.";
+  if (changes.length > 0) {
+    cfg.lastTuningAction = changes.join(" | ");
+  }
 
   await fs.mkdir(path.dirname(CONFIG_PATH), { recursive: true });
   await fs.writeFile(CONFIG_PATH, JSON.stringify(cfg, null, 2) + "\n", "utf8");

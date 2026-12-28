@@ -171,8 +171,17 @@ export function normalizeExamBody(raw: string): { examBody: ExamBody; institutio
   return { examBody: "JAMB", institutionCode: "" };
 }
 
+/**
+ * Matches real HTML tags (known HTML5 elements and custom hyphenated elements) while
+ * leaving math inequalities like `0 < e < 1`, `x < y and z > w`, or `p < 0.05` untouched.
+ */
+const REAL_HTML_TAG_REGEX =
+  /<\/?(?:(?:abbr|address|article|aside|audio|base|bdi|bdo|blockquote|body|br|button|canvas|caption|center|cite|code|col|colgroup|data|datalist|dd|del|details|dfn|dialog|div|dl|dt|em|embed|fieldset|figcaption|figure|font|footer|form|h[1-6]|head|header|hgroup|hr|html|iframe|img|input|ins|kbd|label|legend|li|link|main|map|mark|math|menu|meta|meter|nav|noscript|object|ol|optgroup|option|output|param|picture|pre|progress|rp|rt|ruby|samp|script|search|section|select|small|source|span|strike|strong|style|sub|summary|sup|svg|table|tbody|td|template|textarea|tfoot|th|thead|time|title|tr|track|tt|ul|var|video|wbr|[a-z][a-z0-9]*-[a-z0-9-]+)(?:\s+[^<>]*?)?|(?:a|b|i|p|q|s|u)(?:\s+[a-zA-Z_:][\w:.-]*\s*=\s*(?:"[^"]*"|'[^']*'|[^\s"'=<>`]+)[^<>]*?)?\s*)\/?>/gi;
+
 export function cleanHtmlFragmentToMd(html: string): string {
   return html
+    .replace(/<!--[\s\S]*?-->/g, " ")
+    .replace(/<(?:script|style)\b[^<>]*>[\s\S]*?<\/(?:script|style)>/gi, " ")
     .replace(/\[Math Processing Error\]/gi, "")
     .replace(/\\\(([\s\S]*?)\\\)/g, "$$$1$$")
     .replace(/\\\[([\s\S]*?)\\\]/g, "$$$$$1$$$$")
@@ -183,13 +192,20 @@ export function cleanHtmlFragmentToMd(html: string): string {
     .replace(/<u>([\s\S]*?)<\/u>/gi, "__$1__")
     .replace(/<(?:b|strong)>([\s\S]*?)<\/(?:b|strong)>/gi, "**$1**")
     .replace(/<(?:i|em)>([\s\S]*?)<\/(?:i|em)>/gi, "*$1*")
-    .replace(/<[^>]+>/g, " ")
+    .replace(REAL_HTML_TAG_REGEX, " ")
     .replace(/&nbsp;/gi, " ")
     .replace(/&amp;/gi, "&")
     .replace(/&lt;/gi, "<")
     .replace(/&gt;/gi, ">")
+    .replace(/&le;|&#8804;/gi, "≤")
+    .replace(/&ge;|&#8805;/gi, "≥")
+    .replace(/&times;|&#215;/gi, "×")
+    .replace(/&divide;|&#247;/gi, "÷")
+    .replace(/&deg;|&#176;/gi, "°")
+    .replace(/&plusmn;|&#177;/gi, "±")
+    .replace(/&#8358;/gi, "₦")
     .replace(/&quot;/gi, '"')
-    .replace(/&#039;/gi, "'")
+    .replace(/&#039;|&apos;/gi, "'")
     .replace(/&#8211;|&#8212;/g, "-")
     .replace(/&#8216;|&#8217;/g, "'")
     .replace(/&#8220;|&#8221;/g, '"')
