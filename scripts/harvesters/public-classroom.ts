@@ -1,7 +1,7 @@
 import * as cheerio from "cheerio";
 import pLimit from "p-limit";
-import { Browser, chromium } from "playwright";
 import { ExamBody, RawHarvestedQuestion } from "../lib/types.js";
+import { fetchHtmlWithFallback } from "../lib/http.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody } from "../lib/normalize.js";
 import { loadCursors, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
@@ -38,66 +38,6 @@ const EXAM_FILTERS: Array<{ param: string; body: ExamBody }> = [
   { param: "post-utme", body: "POST_UTME" },
 ];
 
-const BROWSER_UA =
-  "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
-
-let sharedBrowser: Browser | null = null;
-
-async function fetchHtmlWithFallback(url: string): Promise<{ html: string | null; blocked: boolean }> {
-  try {
-    const res = await fetch(url, {
-      headers: {
-        "User-Agent": BROWSER_UA,
-        Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        "Accept-Language": "en-NG,en-US;q=0.9,en;q=0.8",
-      },
-      signal: AbortSignal.timeout(20_000),
-    });
-
-    if (res.status === 404) return { html: null, blocked: false };
-    if (res.ok) {
-      const text = await res.text();
-      if (!text.includes("Just a moment...") && !text.includes("cf-browser-verification")) {
-        return { html: text, blocked: false };
-      }
-    }
-  } catch {
-    // Fall through to headless Chromium
-  }
-
-  // Fallback to Playwright Chromium if plain HTTP hit a JS challenge
-  try {
-    if (!sharedBrowser) {
-      sharedBrowser = await chromium.launch({ headless: true });
-    }
-    const context = await sharedBrowser.newContext({ userAgent: BROWSER_UA });
-    const page = await context.newPage();
-    const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: 30_000 });
-    await page.waitForTimeout(1500);
-    const html = await page.content();
-    await context.close();
-
-    if (resp && resp.status() === 404) return { html: null, blocked: false };
-    if (html.includes("Just a moment...") || html.includes("Access denied")) {
-      return { html: null, blocked: true };
-    }
-    return { html, blocked: false };
-  } catch {
-    return { html: null, blocked: true };
-  }
-}
-
-export async function closeSharedBrowser() {
-  if (sharedBrowser) {
-    await sharedBrowser.close().catch(() => {});
-    sharedBrowser = null;
-  }
-}
-
-/**
- * Fetches the individual question detail page to grab the existing published Answer Key,
- * published Explanation, shared Comprehension Passage, and any full-size diagram URLs.
- */
 async function fetchQuestionDetail(detailUrl: string): Promise<{
   answerKey: string | null;
   explanationMd: string | null;
@@ -110,7 +50,6 @@ async function fetchQuestionDetail(detailUrl: string): Promise<{
   const $ = cheerio.load(html);
   const bodyText = $.root().text();
 
-  // Extract "Correct Option: d" or "Correct Answer: B"
   let answerKey: string | null = null;
   const ansMatch =
     bodyText.match(/Correct\s+(?:Option|Answer)\s*[:.\-\s]*\n*\s*([A-Ea-e])\b/i) ??
@@ -119,7 +58,6 @@ async function fetchQuestionDetail(detailUrl: string): Promise<{
     answerKey = ansMatch[1].toUpperCase();
   }
 
-  // Extract published explanation block (excluding site promo banners)
   let explanationMd: string | null = null;
   $("h4, h5, strong, .text-success").each((_, el) => {
     const heading = $(el).text().trim();
@@ -137,7 +75,6 @@ async function fetchQuestionDetail(detailUrl: string): Promise<{
     }
   });
 
-  // Extract reading passage if present above the question stem
   let passageText: string | null = null;
   $(".card-body, .well, blockquote").each((_, el) => {
     const txt = $(el).text().trim();
@@ -161,9 +98,6 @@ async function fetchQuestionDetail(detailUrl: string): Promise<{
   return { answerKey, explanationMd, passageText, extraImages };
 }
 
-/**
- * Parses a paginated classroom listing page (`?exam_type=...&page=N`)
- */
 async function scrapeClassroomListingPage(
   subjectSlug: string,
   subjectCode: string,
@@ -187,7 +121,6 @@ async function scrapeClassroomListingPage(
     images: string[];
   }> = [];
 
-  // Match question containers across Bootstrap / media-item layouts
   const cardEls = $(".question-item, .media").filter((_, el) => {
     const t = $(el).text();
     return /View Explanation/i.test(t) || /Question\s+\d+/i.test(t);
@@ -196,8 +129,11 @@ async function scrapeClassroomListingPage(
   cardEls.each((idx, card) => {
     const $card = $(card);
     const detailHref =
-      $card.find('a[href*="/classroom/"]').filter((_, a) => /\/\d+/.test($(a).attr("href") ?? "")).first().attr("href") ??
-      null;
+      $card
+        .find('a[href*="/classroom/"]')
+        .filter((_, a) => /\/\d+/.test($(a).attr("href") ?? ""))
+        .first()
+        .attr("href") ?? null;
     const detailUrl = detailHref
       ? detailHref.startsWith("http")
         ? detailHref
@@ -245,7 +181,6 @@ async function scrapeClassroomListingPage(
     return { items: [], hasNextPage: false, blocked: false };
   }
 
-  // Politely fetch detail pages (concurrency = 2 with jitter) to get the published answer key & explanation
   const limit = pLimit(2);
   const items = await Promise.all(
     rawCards.map((c) =>
@@ -304,82 +239,78 @@ export async function harvestPublicClassroom(
       )
     : CLASSROOM_SUBJECTS;
 
-  try {
-    outer: for (const subj of subjects) {
-      for (const ex of EXAM_FILTERS) {
-        const cursorKey = `classroom:${subj.code}:${ex.param}`;
-        const existing = cursorMap.get(cursorKey);
-        if (existing?.status === "completed") continue;
+  outer: for (const subj of subjects) {
+    for (const ex of EXAM_FILTERS) {
+      const cursorKey = `classroom:${subj.code}:${ex.param}`;
+      const existing = cursorMap.get(cursorKey);
+      if (existing?.status === "completed") continue;
 
-        let pageNum = existing?.nextPage ?? 1;
-        let cumulative = existing?.totalHarvested ?? 0;
+      let pageNum = existing?.nextPage ?? 1;
+      let cumulative = existing?.totalHarvested ?? 0;
 
-        while (true) {
-          if (pagesCrawled >= options.maxPagesThisRun || Date.now() >= options.deadlineEpochMs) {
-            hasMoreWork = true;
-            break outer;
-          }
+      while (true) {
+        if (pagesCrawled >= options.maxPagesThisRun || Date.now() >= options.deadlineEpochMs) {
+          hasMoreWork = true;
+          break outer;
+        }
 
-          console.log(`[Classroom] Crawling ${subj.code} (${ex.body}) page ${pageNum}...`);
-          const res = await scrapeClassroomListingPage(subj.slug, subj.code, ex.param, ex.body, pageNum);
+        console.log(`[Classroom] Crawling ${subj.code} (${ex.body}) page ${pageNum}...`);
+        const res = await scrapeClassroomListingPage(subj.slug, subj.code, ex.param, ex.body, pageNum);
 
-          if (res.blocked) {
-            console.warn(`[Classroom] Temporary WAF block on ${cursorKey} p.${pageNum}; saving cursor for next window.`);
-            await upsertCursor({
-              cursorKey,
-              source: "public-classroom",
-              subjectCode: subj.code,
-              examBody: ex.body,
-              nextPage: pageNum,
-              totalHarvested: cumulative,
-              status: "blocked",
-              updatedAt: new Date().toISOString(),
-            });
-            continue;
-          }
-
-          if (res.items.length === 0) {
-            await upsertCursor({
-              cursorKey,
-              source: "public-classroom",
-              subjectCode: subj.code,
-              examBody: ex.body,
-              nextPage: pageNum,
-              totalHarvested: cumulative,
-              status: "completed",
-              updatedAt: new Date().toISOString(),
-            });
-            break;
-          }
-
-          const stats = await ingestor.ingestBatch(res.items);
-          pagesCrawled++;
-          fetched += res.items.length;
-          cumulative += res.items.length;
-          newCanonical += stats.newCanonical;
-          clonesLinked += stats.clonesLinked;
-          keyConflicts += stats.keyConflicts;
-
-          const nextStatus = res.hasNextPage ? "active" : "completed";
+        if (res.blocked) {
+          console.warn(`[Classroom] Temporary WAF block on ${cursorKey} p.${pageNum}; saving cursor for next window.`);
           await upsertCursor({
             cursorKey,
             source: "public-classroom",
             subjectCode: subj.code,
             examBody: ex.body,
-            nextPage: pageNum + 1,
+            nextPage: pageNum,
             totalHarvested: cumulative,
-            status: nextStatus,
+            status: "blocked",
             updatedAt: new Date().toISOString(),
           });
-
-          if (!res.hasNextPage) break;
-          pageNum++;
-          await new Promise((r) => setTimeout(r, 800 + Math.floor(Math.random() * 600)));
+          break;
         }
+
+        if (res.items.length === 0) {
+          await upsertCursor({
+            cursorKey,
+            source: "public-classroom",
+            subjectCode: subj.code,
+            examBody: ex.body,
+            nextPage: pageNum,
+            totalHarvested: cumulative,
+            status: "completed",
+            updatedAt: new Date().toISOString(),
+          });
+          break;
+        }
+
+        const stats = await ingestor.ingestBatch(res.items);
+        pagesCrawled++;
+        fetched += res.items.length;
+        cumulative += res.items.length;
+        newCanonical += stats.newCanonical;
+        clonesLinked += res.items.length > 0 ? stats.clonesLinked : 0;
+        keyConflicts += stats.keyConflicts;
+
+        const nextStatus = res.hasNextPage ? "active" : "completed";
+        await upsertCursor({
+          cursorKey,
+          source: "public-classroom",
+          subjectCode: subj.code,
+          examBody: ex.body,
+          nextPage: pageNum + 1,
+          totalHarvested: cumulative,
+          status: nextStatus,
+          updatedAt: new Date().toISOString(),
+        });
+
+        if (!res.hasNextPage) break;
+        pageNum++;
+        await new Promise((r) => setTimeout(r, 800 + Math.floor(Math.random() * 600)));
       }
     }
-  } finally {
-    await closeSharedBrowser();
   }
 
   return { pagesCrawled, fetched, newCanonical, clonesLinked, keyConflicts, hasMoreWork };

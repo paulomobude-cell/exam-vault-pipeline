@@ -3,11 +3,16 @@ import { ExamBody } from "./types.js";
 const SUBJECT_ALIASES: Record<string, string> = {
   english: "ENG",
   "english-language": "ENG",
+  "use-of-english": "ENG",
   "use of english": "ENG",
+  "use of english language": "ENG",
   englishlanguage: "ENG",
+  "general-paper": "ENG",
+  "general paper": "ENG",
   math: "MTH",
   maths: "MTH",
   mathematics: "MTH",
+  "general-mathematics": "MTH",
   "further-mathematics": "FUR_MTH",
   "further mathematics": "FUR_MTH",
   physics: "PHY",
@@ -18,18 +23,25 @@ const SUBJECT_ALIASES: Record<string, string> = {
   goverment: "GOV",
   commerce: "COM",
   accounting: "ACC",
+  "financial-accounting": "ACC",
   "financial accounting": "ACC",
   "accounts-principles-of-accounts": "ACC",
   "principles of accounts": "ACC",
   literature: "LIT",
+  englishlit: "LIT",
   "literature-in-english": "LIT",
   "literature in english": "LIT",
   crs: "CRS",
   crk: "CRS",
+  "christian-religious-studies": "CRS",
+  "christian-religious-knowledge": "CRS",
   "christian-religious-knowledge-crk": "CRS",
   "christian religious studies": "CRS",
+  "christian religious knowledge": "CRS",
   irs: "IRS",
   irk: "IRS",
+  "islamic-religious-studies": "IRS",
+  "islamic-religious-knowledge": "IRS",
   "islamic-religious-knowledge-irk": "IRS",
   "islamic religious studies": "IRS",
   agriculture: "AGR",
@@ -37,31 +49,62 @@ const SUBJECT_ALIASES: Record<string, string> = {
   "agricultural science": "AGR",
   geography: "GEO",
   history: "HIS",
+  "nigerian-history": "HIS",
   "civic-education": "CIV",
   "civic education": "CIV",
+  "social-studies": "CIV",
+  "social studies": "CIV",
   computer: "CSC",
+  "computer-science": "CSC",
+  "computer science": "CSC",
   "computer-studies": "CSC",
   "computer studies": "CSC",
+  "digital-technologies": "CSC",
   "data-processing": "DPR",
+  "food-and-nutrition": "FDN",
+  "foods-and-nutrition": "FDN",
+  "food and nutrition": "FDN",
+  "home-management": "HMG",
+  "home management": "HMG",
+  "technical-drawing": "TDR",
+  "technical drawing": "TDR",
+  marketing: "MKT",
 };
 
 export function normalizeSubjectCode(raw: string): string {
-  const cleaned = raw.trim().toLowerCase();
+  const cleaned = raw
+    .trim()
+    .toLowerCase()
+    .replace(/[_\s]+/g, " ")
+    .trim();
+  const hyphenated = cleaned.replace(/\s+/g, "-");
   if (SUBJECT_ALIASES[cleaned]) return SUBJECT_ALIASES[cleaned];
-  if (cleaned.length <= 4) return cleaned.toUpperCase();
-  return cleaned.slice(0, 3).toUpperCase();
+  if (SUBJECT_ALIASES[hyphenated]) return SUBJECT_ALIASES[hyphenated];
+
+  for (const [alias, code] of Object.entries(SUBJECT_ALIASES)) {
+    if (cleaned.includes(alias) && alias.length >= 5) return code;
+  }
+
+  if (cleaned.length <= 4 && cleaned.length >= 2) return cleaned.toUpperCase();
+  return cleaned.replace(/[^a-z]/g, "").slice(0, 3).toUpperCase() || "ENG";
 }
 
 export function normalizeExamBody(raw: string): { examBody: ExamBody; institutionCode: string } {
   const s = raw.trim().toUpperCase();
-  if (s.includes("WAEC") || s.includes("WASSCE") || s.includes("GCE")) {
-    return { examBody: "WAEC", institutionCode: "" };
-  }
   if (s.includes("NECO")) {
     return { examBody: "NECO", institutionCode: "" };
   }
-  if (s.includes("POST") || s.includes("PUTME") || s.includes("UNILAG") || s.includes("OAU") || s.includes("UNIBEN") || s.includes("UI") || s.includes("UNN") || s.includes("FUTA") || s.includes("ABU") || s.includes("UNILORIN") || s.includes("LASU")) {
-    const instMatch = s.match(/\b(UNILAG|UI|OAU|UNIBEN|UNN|ABU|UNILORIN|FUTA|LASU|OOU|UNIZIK|UNIPORT|BUK|NDA|DELSU|RSU|FUTO|FUNAAB)\b/);
+  if (s.includes("WAEC") || s.includes("WASSCE") || s.includes("SSCE") || s.includes("GCE")) {
+    return { examBody: "WAEC", institutionCode: "" };
+  }
+  if (
+    s.includes("POST") ||
+    s.includes("PUTME") ||
+    /\b(UNILAG|UI|OAU|UNIBEN|UNN|FUTA|ABU|UNILORIN|LASU|OOU|UNIZIK|UNIPORT|BUK|NDA|DELSU|RSU|FUTO|FUNAAB|FACULTY)\b/.test(s)
+  ) {
+    const instMatch = s.match(
+      /\b(UNILAG|UI|OAU|UNIBEN|UNN|ABU|UNILORIN|FUTA|LASU|OOU|UNIZIK|UNIPORT|BUK|NDA|DELSU|RSU|FUTO|FUNAAB)\b/
+    );
     return { examBody: "POST_UTME", institutionCode: instMatch ? instMatch[1] : "" };
   }
   return { examBody: "JAMB", institutionCode: "" };
@@ -90,6 +133,9 @@ export function cleanHtmlFragmentToMd(html: string): string {
     .replace(/&gt;/gi, ">")
     .replace(/&quot;/gi, '"')
     .replace(/&#039;/gi, "'")
+    .replace(/&#8211;|&#8212;/g, "-")
+    .replace(/&#8216;|&#8217;/g, "'")
+    .replace(/&#8220;|&#8221;/g, '"')
     .replace(/[ \t]+/g, " ")
     .replace(/\n{3,}/g, "\n\n")
     .trim();

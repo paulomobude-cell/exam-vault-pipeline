@@ -1,8 +1,12 @@
 import fs from "node:fs/promises";
 import crypto from "node:crypto";
 import { appendRunHistory, VaultIngestor } from "./lib/git-vault.js";
+import { closeSharedBrowser } from "./lib/http.js";
 import { harvestGithubDatasets } from "./harvesters/github-repos.js";
 import { harvestPublicClassroom } from "./harvesters/public-classroom.js";
+import { harvestNigerianScholars } from "./harvesters/nigerian-scholars.js";
+import { harvestPassnownow } from "./harvesters/passnownow.js";
+import { harvestAssurePortal } from "./harvesters/assure-ng.js";
 import { harvestInboxJsonDumps } from "./harvesters/inbox-files.js";
 import { buildAndWritePublicTelemetry } from "./3-build-telemetry.js";
 
@@ -22,9 +26,10 @@ async function setGithubOutput(key: string, value: string) {
 
 async function main() {
   const deadlineEpochMs = Date.now() + MAX_RUNTIME_MINUTES * 60 * 1000;
-  const sourceMode = getArg("--source", "all"); // 'all' | 'github-datasets' | 'public-classroom' | 'inbox'
+  // 'all' | 'github-datasets' | 'public-classroom' | 'nigerian-scholars' | 'passnownow' | 'assure' | 'inbox'
+  const sourceMode = getArg("--source", "all");
   const subjectFilter = getArg("--subject", "");
-  const maxPages = Number(getArg("--maxPages", "120")) || 120;
+  const maxPages = Number(getArg("--maxPages", "80")) || 80;
 
   const runId = process.env.GITHUB_RUN_ID
     ? `gh_${process.env.GITHUB_RUN_ID}_${process.env.GITHUB_RUN_ATTEMPT ?? "1"}`
@@ -48,14 +53,52 @@ async function main() {
     }
 
     if (sourceMode === "all" || sourceMode === "github-datasets") {
-      const s = await harvestGithubDatasets(ingestor);
+      const s = await harvestGithubDatasets(ingestor, deadlineEpochMs);
       itemsFetched += s.fetched;
       newCanonical += s.newCanonical;
       clonesLinked += s.clonesLinked;
       keyConflicts += s.keyConflicts;
+      if (s.hasMoreWork) needsContinuation = true;
     }
 
-    if (sourceMode === "all" || sourceMode === "public-classroom") {
+    if (Date.now() < deadlineEpochMs && (sourceMode === "all" || sourceMode === "assure")) {
+      const s = await harvestAssurePortal(ingestor, {
+        maxPagesThisRun: Math.max(15, Math.floor(maxPages / 2)),
+        deadlineEpochMs,
+      });
+      itemsFetched += s.fetched;
+      newCanonical += s.newCanonical;
+      clonesLinked += s.clonesLinked;
+      keyConflicts += s.keyConflicts;
+      if (s.hasMoreWork) needsContinuation = true;
+    }
+
+    if (Date.now() < deadlineEpochMs && (sourceMode === "all" || sourceMode === "passnownow")) {
+      const s = await harvestPassnownow(ingestor, {
+        maxPagesThisRun: Math.max(15, Math.floor(maxPages / 2)),
+        deadlineEpochMs,
+      });
+      itemsFetched += s.fetched;
+      newCanonical += s.newCanonical;
+      clonesLinked += s.clonesLinked;
+      keyConflicts += s.keyConflicts;
+      if (s.hasMoreWork) needsContinuation = true;
+    }
+
+    if (Date.now() < deadlineEpochMs && (sourceMode === "all" || sourceMode === "nigerian-scholars")) {
+      const s = await harvestNigerianScholars(ingestor, {
+        subjectFilter: subjectFilter || undefined,
+        maxPagesThisRun: maxPages,
+        deadlineEpochMs,
+      });
+      itemsFetched += s.fetched;
+      newCanonical += s.newCanonical;
+      clonesLinked += s.clonesLinked;
+      keyConflicts += s.keyConflicts;
+      if (s.hasMoreWork) needsContinuation = true;
+    }
+
+    if (Date.now() < deadlineEpochMs && (sourceMode === "all" || sourceMode === "public-classroom")) {
       const s = await harvestPublicClassroom(ingestor, {
         subjectFilter: subjectFilter || undefined,
         maxPagesThisRun: maxPages,
@@ -65,7 +108,7 @@ async function main() {
       newCanonical += s.newCanonical;
       clonesLinked += s.clonesLinked;
       keyConflicts += s.keyConflicts;
-      needsContinuation = s.hasMoreWork;
+      if (s.hasMoreWork) needsContinuation = true;
     }
 
     await appendRunHistory({
@@ -102,6 +145,8 @@ async function main() {
     });
     await buildAndWritePublicTelemetry("degraded", sourceMode);
     throw err;
+  } finally {
+    await closeSharedBrowser();
   }
 }
 

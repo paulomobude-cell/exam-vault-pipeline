@@ -7,7 +7,7 @@ on:
       - "inbox/**.json"
       - "inbox/**.jsonl"
   schedule:
-    # Harvests next chunk of pages every 4 hours completely free on public ubuntu-latest
+    # Harvests next chunk of pages every 4 hours on public ubuntu-latest
     - cron: "10 */4 * * *"
   workflow_dispatch:
     inputs:
@@ -16,16 +16,23 @@ on:
         required: false
         default: "all"
         type: choice
-        options: [all, github-datasets, public-classroom, inbox]
+        options:
+          - all
+          - github-datasets
+          - nigerian-scholars
+          - passnownow
+          - assure
+          - public-classroom
+          - inbox
       subject:
-        description: "Optional subject filter (e.g. PHY, CHM, MTH, ENG, BIO — blank crawls all 19 subjects)"
+        description: "Optional subject filter (e.g. PHY, CHM, MTH, ENG, BIO — blank crawls all subjects)"
         required: false
         default: ""
         type: string
       max_pages:
-        description: "Max listing pages to crawl per job leg before committing checkpoint"
+        description: "Max listing pages per web adapter leg before committing checkpoint"
         required: false
-        default: "120"
+        default: "80"
         type: string
 
 concurrency:
@@ -64,7 +71,7 @@ jobs:
       - name: Harvest existing published questions, answers, explanations & diagrams (Zero AI)
         id: harvest
         run: |
-          ARGS=(--source "${{ inputs.source || 'all' }}" --maxPages "${{ inputs.max_pages || '120' }}")
+          ARGS=(--source "${{ inputs.source || 'all' }}" --maxPages "${{ inputs.max_pages || '80' }}")
           [ -n "${{ inputs.subject }}" ] && ARGS+=(--subject "${{ inputs.subject }}")
           npx tsx scripts/ingest-cli.ts "${ARGS[@]}"
 

@@ -1,7 +1,15 @@
 export type ExamBody = "JAMB" | "WAEC" | "NECO" | "POST_UTME";
 
+export type HarvesterSource =
+  | "public-classroom"
+  | "github-datasets"
+  | "nigerian-scholars"
+  | "passnownow"
+  | "assure"
+  | "inbox";
+
 export interface RawHarvestedQuestion {
-  sourceId: string;               // e.g. 'myschool:chemistry:44504' or 'gh:Fuhad912/ThinkRight:physics:12'
+  sourceId: string;               // e.g. 'myschool:CHM:44504', 'nigerianscholars:ECO:247704', 'gh:VicThagOd/Campus-Guide:...'
   sourceUrl?: string;
   examBody: ExamBody;
   examVariant?: string;           // 'MAIN' | 'MAY_JUNE' | 'NOV_DEC_GCE' | 'INTERNAL'
@@ -75,8 +83,8 @@ export interface AppearanceRecord {
 }
 
 export interface CrawlCursorEntry {
-  cursorKey: string;              // e.g. 'myschool:chemistry:jamb' or 'gh:Fuhad912/ThinkRight'
-  source: "public-classroom" | "github-datasets" | "inbox";
+  cursorKey: string;              // e.g. 'nigerianscholars:PHY', 'passnownow:wp-api:posts', 'gh:VicThagOd/Campus-Guide'
+  source: HarvesterSource;
   subjectCode: string;
   examBody: string;
   nextPage: number;
