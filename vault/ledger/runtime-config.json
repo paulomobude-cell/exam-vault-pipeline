@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T16:01:36.277Z",
+  "updatedAt": "2026-12-28T16:11:01.769Z",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 3,
+  "userAgentIndex": 0,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
@@ -13,10 +13,10 @@
   "adapterPriorityOrder": [
     "inbox",
     "github-datasets",
+    "assure",
     "nigerian-scholars",
     "passnownow",
-    "assure",
     "public-classroom"
   ],
-  "lastTuningAction": "Reset 16 zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection. | Rotated User-Agent pool index to #3 (79 blocked cursor(s)). | Enabled direct Playwright Chromium bypass for adapter 'public-classroom'. | Updated adapter priority queue to [inbox -> github-datasets -> nigerian-scholars -> passnownow -> assure -> public-classroom]."
+  "lastTuningAction": "Reset 16 zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection. | Rotated User-Agent pool index to #0 (79 blocked cursor(s)). | Re-queued 3 cooled-down cursor(s) (>=15m) from 'blocked' -> 'active'. | Updated adapter priority queue to [inbox -> github-datasets -> assure -> nigerian-scholars -> passnownow -> public-classroom]."
 }
