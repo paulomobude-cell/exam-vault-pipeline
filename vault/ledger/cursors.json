@@ -2716,8 +2716,8 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "blocked",
-    "updatedAt": "2026-12-28T16:30:37.647Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.321Z"
   },
   {
     "cursorKey": "assure:neco",
@@ -2726,8 +2726,8 @@
     "examBody": "NECO",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "blocked",
-    "updatedAt": "2026-12-28T16:30:39.385Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.323Z"
   },
   {
     "cursorKey": "assure:jamb",
@@ -2736,8 +2736,8 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "blocked",
-    "updatedAt": "2026-12-28T16:30:41.142Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.324Z"
   },
   {
     "cursorKey": "passnownow:wp-api:exercises",
@@ -2756,8 +2756,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:48.344Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.287Z"
   },
   {
     "cursorKey": "nigerianscholars:use-of-english",
@@ -2766,8 +2766,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:48.517Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.301Z"
   },
   {
     "cursorKey": "nigerianscholars:general-paper",
@@ -2776,8 +2776,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:48.775Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.302Z"
   },
   {
     "cursorKey": "nigerianscholars:mathematics",
@@ -2786,8 +2786,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:49.036Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.303Z"
   },
   {
     "cursorKey": "nigerianscholars:physics",
@@ -2796,8 +2796,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:49.285Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.305Z"
   },
   {
     "cursorKey": "nigerianscholars:chemistry",
@@ -2806,8 +2806,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:49.612Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.306Z"
   },
   {
     "cursorKey": "nigerianscholars:biology",
@@ -2816,8 +2816,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:49.833Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.307Z"
   },
   {
     "cursorKey": "nigerianscholars:economics",
@@ -2826,8 +2826,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:50.130Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.309Z"
   },
   {
     "cursorKey": "nigerianscholars:government",
@@ -2836,8 +2836,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:50.373Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.310Z"
   },
   {
     "cursorKey": "nigerianscholars:literature-in-english",
@@ -2846,8 +2846,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:50.656Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.311Z"
   },
   {
     "cursorKey": "nigerianscholars:commerce",
@@ -2856,8 +2856,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:50.902Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.313Z"
   },
   {
     "cursorKey": "nigerianscholars:accounting",
@@ -2866,8 +2866,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:51.095Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.315Z"
   },
   {
     "cursorKey": "nigerianscholars:christian-religious-knowledge",
@@ -2876,8 +2876,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:51.313Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.316Z"
   },
   {
     "cursorKey": "nigerianscholars:islamic-religious-knowledge",
@@ -2886,8 +2886,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:51.550Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.317Z"
   },
   {
     "cursorKey": "nigerianscholars:agricultural-science",
@@ -2896,8 +2896,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:51.832Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.319Z"
   },
   {
     "cursorKey": "nigerianscholars:geography",
@@ -2906,8 +2906,8 @@
     "examBody": "MULTI",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:39:52.140Z"
+    "status": "active",
+    "updatedAt": "2026-12-28T16:48:52.320Z"
   },
   {
     "cursorKey": "classroom:ENG:jamb",
