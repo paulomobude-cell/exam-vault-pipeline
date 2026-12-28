@@ -1,7 +1,7 @@
 import fs from "node:fs/promises";
 import crypto from "node:crypto";
 import { appendRunHistory, VaultIngestor } from "./lib/git-vault.js";
-import { closeSharedBrowser } from "./lib/http.js";
+import { closeSharedBrowser, loadRuntimeConfigSync } from "./lib/http.js";
 import { harvestGithubDatasets } from "./harvesters/github-repos.js";
 import { harvestPublicClassroom } from "./harvesters/public-classroom.js";
 import { harvestNigerianScholars } from "./harvesters/nigerian-scholars.js";
@@ -10,7 +10,8 @@ import { harvestAssurePortal } from "./harvesters/assure-ng.js";
 import { harvestInboxJsonDumps } from "./harvesters/inbox-files.js";
 import { buildAndWritePublicTelemetry } from "./3-build-telemetry.js";
 
-const MAX_RUNTIME_MINUTES = Number(process.env.MAX_RUNTIME_MINUTES ?? "270");
+// Keep each hourly cron leg under 50 minutes so hourly schedules never pile up
+const MAX_RUNTIME_MINUTES = Number(process.env.MAX_RUNTIME_MINUTES ?? "50");
 
 function getArg(flag: string, fallback = ""): string {
   const idx = process.argv.indexOf(flag);
@@ -25,11 +26,14 @@ async function setGithubOutput(key: string, value: string) {
 }
 
 async function main() {
+  const runtimeCfg = loadRuntimeConfigSync();
   const deadlineEpochMs = Date.now() + MAX_RUNTIME_MINUTES * 60 * 1000;
-  // 'all' | 'github-datasets' | 'public-classroom' | 'nigerian-scholars' | 'passnownow' | 'assure' | 'inbox'
   const sourceMode = getArg("--source", "all");
   const subjectFilter = getArg("--subject", "");
-  const maxPages = Number(getArg("--maxPages", "80")) || 80;
+  const explicitMaxPages = getArg("--maxPages", "");
+  const maxPages = explicitMaxPages
+    ? Number(explicitMaxPages) || runtimeCfg.maxPagesPerAdapter
+    : runtimeCfg.maxPagesPerAdapter;
 
   const runId = process.env.GITHUB_RUN_ID
     ? `gh_${process.env.GITHUB_RUN_ID}_${process.env.GITHUB_RUN_ATTEMPT ?? "1"}`
@@ -43,72 +47,72 @@ async function main() {
   let keyConflicts = 0;
   let needsContinuation = false;
 
+  const adaptersToRun =
+    sourceMode === "all" ? runtimeCfg.adapterPriorityOrder : [sourceMode];
+
   try {
-    if (sourceMode === "all" || sourceMode === "inbox") {
-      const s = await harvestInboxJsonDumps(ingestor);
-      itemsFetched += s.fetched;
-      newCanonical += s.newCanonical;
-      clonesLinked += s.clonesLinked;
-      keyConflicts += s.keyConflicts;
-    }
+    for (const adapter of adaptersToRun) {
+      if (Date.now() >= deadlineEpochMs) {
+        needsContinuation = true;
+        break;
+      }
 
-    if (sourceMode === "all" || sourceMode === "github-datasets") {
-      const s = await harvestGithubDatasets(ingestor, deadlineEpochMs);
-      itemsFetched += s.fetched;
-      newCanonical += s.newCanonical;
-      clonesLinked += s.clonesLinked;
-      keyConflicts += s.keyConflicts;
-      if (s.hasMoreWork) needsContinuation = true;
-    }
-
-    if (Date.now() < deadlineEpochMs && (sourceMode === "all" || sourceMode === "assure")) {
-      const s = await harvestAssurePortal(ingestor, {
-        maxPagesThisRun: Math.max(15, Math.floor(maxPages / 2)),
-        deadlineEpochMs,
-      });
-      itemsFetched += s.fetched;
-      newCanonical += s.newCanonical;
-      clonesLinked += s.clonesLinked;
-      keyConflicts += s.keyConflicts;
-      if (s.hasMoreWork) needsContinuation = true;
-    }
-
-    if (Date.now() < deadlineEpochMs && (sourceMode === "all" || sourceMode === "passnownow")) {
-      const s = await harvestPassnownow(ingestor, {
-        maxPagesThisRun: Math.max(15, Math.floor(maxPages / 2)),
-        deadlineEpochMs,
-      });
-      itemsFetched += s.fetched;
-      newCanonical += s.newCanonical;
-      clonesLinked += s.clonesLinked;
-      keyConflicts += s.keyConflicts;
-      if (s.hasMoreWork) needsContinuation = true;
-    }
-
-    if (Date.now() < deadlineEpochMs && (sourceMode === "all" || sourceMode === "nigerian-scholars")) {
-      const s = await harvestNigerianScholars(ingestor, {
-        subjectFilter: subjectFilter || undefined,
-        maxPagesThisRun: maxPages,
-        deadlineEpochMs,
-      });
-      itemsFetched += s.fetched;
-      newCanonical += s.newCanonical;
-      clonesLinked += s.clonesLinked;
-      keyConflicts += s.keyConflicts;
-      if (s.hasMoreWork) needsContinuation = true;
-    }
-
-    if (Date.now() < deadlineEpochMs && (sourceMode === "all" || sourceMode === "public-classroom")) {
-      const s = await harvestPublicClassroom(ingestor, {
-        subjectFilter: subjectFilter || undefined,
-        maxPagesThisRun: maxPages,
-        deadlineEpochMs,
-      });
-      itemsFetched += s.fetched;
-      newCanonical += s.newCanonical;
-      clonesLinked += s.clonesLinked;
-      keyConflicts += s.keyConflicts;
-      if (s.hasMoreWork) needsContinuation = true;
+      if (adapter === "inbox") {
+        const s = await harvestInboxJsonDumps(ingestor);
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+      } else if (adapter === "github-datasets") {
+        const s = await harvestGithubDatasets(ingestor, deadlineEpochMs);
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "assure") {
+        const s = await harvestAssurePortal(ingestor, {
+          maxPagesThisRun: Math.max(15, Math.floor(maxPages / 2)),
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "passnownow") {
+        const s = await harvestPassnownow(ingestor, {
+          maxPagesThisRun: Math.max(15, Math.floor(maxPages / 2)),
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "nigerian-scholars") {
+        const s = await harvestNigerianScholars(ingestor, {
+          subjectFilter: subjectFilter || undefined,
+          maxPagesThisRun: maxPages,
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "public-classroom") {
+        const s = await harvestPublicClassroom(ingestor, {
+          subjectFilter: subjectFilter || undefined,
+          maxPagesThisRun: maxPages,
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
+      }
     }
 
     await appendRunHistory({

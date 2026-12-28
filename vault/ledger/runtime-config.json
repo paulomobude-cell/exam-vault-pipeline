@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2026-12-28T14:15:00.000Z",
+  "userAgentIndex": 0,
+  "requestDelayMs": 450,
+  "maxPagesPerAdapter": 60,
+  "forcePlaywrightAdapters": [],
+  "adapterPriorityOrder": [
+    "inbox",
+    "github-datasets",
+    "assure",
+    "passnownow",
+    "nigerian-scholars",
+    "public-classroom"
+  ],
+  "lastTuningAction": "Initialized hourly autonomous self-tuner configuration."
+}

@@ -1,4 +1,4 @@
-name: Exam Vault Harvester (Zero API Keys)
+name: Exam Vault Harvester (Hourly Self-Tuning)
 
 on:
   push:
@@ -7,8 +7,8 @@ on:
       - "inbox/**.json"
       - "inbox/**.jsonl"
   schedule:
-    # Harvests next chunk of pages every 4 hours on public ubuntu-latest
-    - cron: "10 */4 * * *"
+    # Runs every 1 hour on the hour: audits previous run, self-tunes runtime-config.json, and harvests next batch
+    - cron: "0 * * * *"
   workflow_dispatch:
     inputs:
       source:
@@ -30,9 +30,9 @@ on:
         default: ""
         type: string
       max_pages:
-        description: "Max listing pages per web adapter leg before committing checkpoint"
+        description: "Optional override for max pages per adapter (leave blank to use hourly auto-tuned value)"
         required: false
-        default: "80"
+        default: ""
         type: string
 
 concurrency:
@@ -47,10 +47,10 @@ permissions:
 jobs:
   harvest:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 65
     env:
       GH_TOKEN: ${{ github.token }}
-      MAX_RUNTIME_MINUTES: "270"
+      MAX_RUNTIME_MINUTES: "50"
 
     steps:
       - name: Checkout repository
@@ -68,21 +68,25 @@ jobs:
           npm install
           npx playwright install --with-deps chromium
 
+      - name: Hourly Monitor & Auto-Tune (unblock cursors, rotate UA, tune rate/priority)
+        run: npx tsx scripts/hourly-autotune.ts
+
       - name: Harvest existing published questions, answers, explanations & diagrams (Zero AI)
         id: harvest
         run: |
-          ARGS=(--source "${{ inputs.source || 'all' }}" --maxPages "${{ inputs.max_pages || '80' }}")
+          ARGS=(--source "${{ inputs.source || 'all' }}")
+          [ -n "${{ inputs.max_pages }}" ] && ARGS+=(--maxPages "${{ inputs.max_pages }}")
           [ -n "${{ inputs.subject }}" ] && ARGS+=(--subject "${{ inputs.subject }}")
           npx tsx scripts/ingest-cli.ts "${ARGS[@]}"
 
-      - name: Commit sharded JSONL vault, SimHash fingerprints, WebP diagrams & SQL batches
+      - name: Commit sharded JSONL vault, auto-tuned config, WebP diagrams & SQL batches
         if: always()
         run: |
           git config user.name "exam-vault-bot"
           git config user.email "actions@github.com"
           git add -A vault inbox docs/telemetry.json VAULT_REPORT.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore(vault): harvest published past questions & update telemetry [skip ci]"
+            git commit -m "chore(vault): hourly auto-tune & harvest sync [skip ci]"
             git pull --rebase origin main || true
             git push origin HEAD:main
           else
@@ -92,8 +96,3 @@ jobs:
       - name: Update Live Monitor GitHub Issue
         if: always()
         run: npx tsx scripts/monitor-watchdog.ts || true
-
-      - name: Auto-chain next crawl leg if active cursors remain
-        if: steps.harvest.outputs.needs_continuation == 'true'
-        run: |
-          gh workflow run ingest-exams.yml --repo "${{ github.repository }}" || true

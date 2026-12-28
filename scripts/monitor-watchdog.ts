@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import { execFileSync } from "node:child_process";
 import { PublicTelemetry } from "./lib/types.js";
+import { loadRuntimeConfigSync } from "./lib/http.js";
 
 const ISSUE_TITLE = "📊 Exam Vault Autonomous Ingestion Monitor";
 
@@ -12,20 +13,22 @@ async function main() {
     return;
   }
 
+  const runtimeCfg = loadRuntimeConfigSync();
   const repo = process.env.GITHUB_REPOSITORY ?? "paulomobude-cell/exam-vault-pipeline";
   const statusBadge =
     telemetry.lastRunStatus === "healthy"
       ? "🟢 HEALTHY"
       : telemetry.lastRunStatus === "continuing"
-        ? "🔵 HARVESTING IN PROGRESS (AUTO-CONTINUING)"
+        ? "🔵 HARVESTING IN PROGRESS (HOURLY AUTO-LOOP)"
         : telemetry.lastRunStatus === "degraded"
-          ? "🔴 DEGRADED (CHECK FAILED ACTION RUN)"
-          : "⚪ READY TO HARVEST (ZERO SECRETS REQUIRED)";
+          ? "🔴 DEGRADED (SELF-TUNER ADJUSTING NEXT TICK)"
+          : "⚪ READY TO HARVEST (HOURLY LOOP ARMED)";
 
   const markdownBody = `## ${statusBadge}
 **Last Heartbeat:** \`${telemetry.updatedAt}\`
-**Live Root Report:** \`VAULT_REPORT.md\`
-**Architecture:** 100% GitHub-Native, Zero-AI, Zero-API-Key Harvester (Grabs existing published questions, answers, explanations & diagrams directly)
+**Schedule:** Every 1 Hour (\`0 * * * *\`) + Auto-Tuner (\`scripts/hourly-autotune.ts\`)
+**Last Auto-Tune Action:** \`${runtimeCfg.lastTuningAction}\`
+**Active Priority Queue:** \`${runtimeCfg.adapterPriorityOrder.join(" -> ")}\` (Delay: \`${runtimeCfg.requestDelayMs}ms\`, Batch: \`${runtimeCfg.maxPagesPerAdapter}p\`, Forced Chromium: \`${runtimeCfg.forcePlaywrightAdapters.join(",") || "none"}\`)
 
 ### Vault Totals (Committed in \`vault/\`)
 | Metric | Count |
@@ -59,7 +62,7 @@ ${
 }
 
 ---
-*Auto-updated after every harvest run using only GitHub's built-in \`GITHUB_TOKEN\`.*
+*Auto-updated every hour using GitHub's built-in \`GITHUB_TOKEN\`.*
 `;
 
   if (process.env.GH_TOKEN) {
