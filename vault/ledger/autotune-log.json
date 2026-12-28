@@ -1,5 +1,38 @@
 [
   {
+    "timestamp": "2026-12-28T18:26:41.478Z",
+    "changes": [
+      "Sanitized vault (-834 synthetic Rila Qs, rebuilt 15 clean SQL batches).",
+      "Hunted 12 live HTTPS proxies (0 WAF-piercers across monosans,proxyscrape-v4).",
+      "Unlocked 82 cursor(s) with rotated proxy pool & UA #1.",
+      "Updated priority queue to [inbox -> github-datasets -> myschoolgist -> assure -> public-classroom -> passnownow]."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-28T18:26:41.478Z",
+      "cleanRevision": "3.4.0-rila-purged",
+      "proxyHunterBootstrapRev": "3.6.0-auto-hunter",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 1,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "myschoolgist",
+        "assure",
+        "public-classroom",
+        "passnownow"
+      ],
+      "lastTuningAction": "Sanitized vault (-834 synthetic Rila Qs, rebuilt 15 clean SQL batches). | Hunted 12 live HTTPS proxies (0 WAF-piercers across monosans,proxyscrape-v4). | Unlocked 82 cursor(s) with rotated proxy pool & UA #1. | Updated priority queue to [inbox -> github-datasets -> myschoolgist -> assure -> public-classroom -> passnownow]."
+    }
+  },
+  {
     "timestamp": "2026-12-28T16:57:28.119Z",
     "changes": [
       "Compacted cursor ledger (removed 14 completed sub-file / retired entries)."

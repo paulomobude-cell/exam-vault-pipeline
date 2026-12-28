@@ -458,8 +458,8 @@
     "totalHarvested": 0,
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-28T17:25:27.118Z",
-    "updatedAt": "2026-12-28T16:55:27.118Z"
+    "nextRetryAfter": "2026-12-28T19:02:18.537Z",
+    "updatedAt": "2026-12-28T18:32:18.537Z"
   },
   {
     "cursorKey": "assure:neco",
@@ -470,8 +470,8 @@
     "totalHarvested": 0,
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-28T17:25:29.332Z",
-    "updatedAt": "2026-12-28T16:55:29.332Z"
+    "nextRetryAfter": "2026-12-28T19:02:54.960Z",
+    "updatedAt": "2026-12-28T18:32:54.960Z"
   },
   {
     "cursorKey": "assure:jamb",
@@ -482,8 +482,8 @@
     "totalHarvested": 0,
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-28T17:27:32.020Z",
-    "updatedAt": "2026-12-28T16:57:32.020Z"
+    "nextRetryAfter": "2026-12-28T19:03:03.351Z",
+    "updatedAt": "2026-12-28T18:33:03.351Z"
   },
   {
     "cursorKey": "passnownow:wp-api:exercises",
@@ -503,7 +503,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:39:54.966Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.462Z",
+    "updatedAt": "2026-12-28T18:34:29.462Z"
   },
   {
     "cursorKey": "classroom:ENG:waec",
@@ -513,7 +515,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:39:57.430Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.463Z",
+    "updatedAt": "2026-12-28T18:34:29.463Z"
   },
   {
     "cursorKey": "classroom:ENG:neco",
@@ -523,7 +527,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:39:59.895Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.464Z",
+    "updatedAt": "2026-12-28T18:34:29.464Z"
   },
   {
     "cursorKey": "classroom:ENG:post-utme",
@@ -533,7 +539,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:02.618Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.466Z",
+    "updatedAt": "2026-12-28T18:34:29.466Z"
   },
   {
     "cursorKey": "classroom:MTH:jamb",
@@ -543,7 +551,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:05.140Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.466Z",
+    "updatedAt": "2026-12-28T18:34:29.466Z"
   },
   {
     "cursorKey": "classroom:MTH:waec",
@@ -553,7 +563,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:07.646Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.467Z",
+    "updatedAt": "2026-12-28T18:34:29.467Z"
   },
   {
     "cursorKey": "classroom:MTH:neco",
@@ -563,7 +575,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:10.189Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.468Z",
+    "updatedAt": "2026-12-28T18:34:29.468Z"
   },
   {
     "cursorKey": "classroom:MTH:post-utme",
@@ -573,7 +587,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:12.655Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.469Z",
+    "updatedAt": "2026-12-28T18:34:29.469Z"
   },
   {
     "cursorKey": "classroom:PHY:jamb",
@@ -583,7 +599,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:15.214Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.524Z",
+    "updatedAt": "2026-12-28T18:34:29.524Z"
   },
   {
     "cursorKey": "classroom:PHY:waec",
@@ -593,7 +611,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:17.744Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.525Z",
+    "updatedAt": "2026-12-28T18:34:29.525Z"
   },
   {
     "cursorKey": "classroom:PHY:neco",
@@ -603,7 +623,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:20.259Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.526Z",
+    "updatedAt": "2026-12-28T18:34:29.526Z"
   },
   {
     "cursorKey": "classroom:PHY:post-utme",
@@ -613,7 +635,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:22.776Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.527Z",
+    "updatedAt": "2026-12-28T18:34:29.527Z"
   },
   {
     "cursorKey": "classroom:CHM:jamb",
@@ -623,7 +647,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:25.372Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.527Z",
+    "updatedAt": "2026-12-28T18:34:29.527Z"
   },
   {
     "cursorKey": "classroom:CHM:waec",
@@ -633,7 +659,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:27.948Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.528Z",
+    "updatedAt": "2026-12-28T18:34:29.528Z"
   },
   {
     "cursorKey": "classroom:CHM:neco",
@@ -643,7 +671,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:30.522Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.529Z",
+    "updatedAt": "2026-12-28T18:34:29.529Z"
   },
   {
     "cursorKey": "classroom:CHM:post-utme",
@@ -653,7 +683,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:33.009Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.530Z",
+    "updatedAt": "2026-12-28T18:34:29.530Z"
   },
   {
     "cursorKey": "classroom:BIO:jamb",
@@ -663,7 +695,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:35.483Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.530Z",
+    "updatedAt": "2026-12-28T18:34:29.530Z"
   },
   {
     "cursorKey": "classroom:BIO:waec",
@@ -673,7 +707,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:37.913Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.531Z",
+    "updatedAt": "2026-12-28T18:34:29.531Z"
   },
   {
     "cursorKey": "classroom:BIO:neco",
@@ -683,7 +719,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:40.525Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.532Z",
+    "updatedAt": "2026-12-28T18:34:29.532Z"
   },
   {
     "cursorKey": "classroom:BIO:post-utme",
@@ -693,7 +731,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:42.957Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.533Z",
+    "updatedAt": "2026-12-28T18:34:29.533Z"
   },
   {
     "cursorKey": "classroom:ECO:jamb",
@@ -703,7 +743,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:45.550Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.533Z",
+    "updatedAt": "2026-12-28T18:34:29.533Z"
   },
   {
     "cursorKey": "classroom:ECO:waec",
@@ -713,7 +755,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:48.296Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.534Z",
+    "updatedAt": "2026-12-28T18:34:29.534Z"
   },
   {
     "cursorKey": "classroom:ECO:neco",
@@ -723,7 +767,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:50.751Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.535Z",
+    "updatedAt": "2026-12-28T18:34:29.535Z"
   },
   {
     "cursorKey": "classroom:ECO:post-utme",
@@ -733,7 +779,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:53.496Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.535Z",
+    "updatedAt": "2026-12-28T18:34:29.535Z"
   },
   {
     "cursorKey": "classroom:GOV:jamb",
@@ -743,7 +791,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:56.644Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.536Z",
+    "updatedAt": "2026-12-28T18:34:29.536Z"
   },
   {
     "cursorKey": "classroom:GOV:waec",
@@ -753,7 +803,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:40:59.074Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.537Z",
+    "updatedAt": "2026-12-28T18:34:29.537Z"
   },
   {
     "cursorKey": "classroom:GOV:neco",
@@ -763,7 +815,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:01.520Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.538Z",
+    "updatedAt": "2026-12-28T18:34:29.538Z"
   },
   {
     "cursorKey": "classroom:GOV:post-utme",
@@ -773,7 +827,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:04.068Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.538Z",
+    "updatedAt": "2026-12-28T18:34:29.538Z"
   },
   {
     "cursorKey": "classroom:LIT:jamb",
@@ -783,7 +839,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:06.711Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.539Z",
+    "updatedAt": "2026-12-28T18:34:29.539Z"
   },
   {
     "cursorKey": "classroom:LIT:waec",
@@ -793,7 +851,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:09.306Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.540Z",
+    "updatedAt": "2026-12-28T18:34:29.540Z"
   },
   {
     "cursorKey": "classroom:LIT:neco",
@@ -803,7 +863,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:11.797Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.540Z",
+    "updatedAt": "2026-12-28T18:34:29.540Z"
   },
   {
     "cursorKey": "classroom:LIT:post-utme",
@@ -813,7 +875,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:14.225Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.541Z",
+    "updatedAt": "2026-12-28T18:34:29.541Z"
   },
   {
     "cursorKey": "classroom:COM:jamb",
@@ -823,7 +887,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:16.863Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.542Z",
+    "updatedAt": "2026-12-28T18:34:29.542Z"
   },
   {
     "cursorKey": "classroom:COM:waec",
@@ -833,7 +899,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:19.343Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.543Z",
+    "updatedAt": "2026-12-28T18:34:29.543Z"
   },
   {
     "cursorKey": "classroom:COM:neco",
@@ -843,7 +911,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:21.763Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.543Z",
+    "updatedAt": "2026-12-28T18:34:29.543Z"
   },
   {
     "cursorKey": "classroom:COM:post-utme",
@@ -853,7 +923,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:24.324Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.544Z",
+    "updatedAt": "2026-12-28T18:34:29.544Z"
   },
   {
     "cursorKey": "classroom:ACC:jamb",
@@ -863,7 +935,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:26.926Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.545Z",
+    "updatedAt": "2026-12-28T18:34:29.545Z"
   },
   {
     "cursorKey": "classroom:ACC:waec",
@@ -873,7 +947,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:29.428Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.545Z",
+    "updatedAt": "2026-12-28T18:34:29.545Z"
   },
   {
     "cursorKey": "classroom:ACC:neco",
@@ -883,7 +959,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:31.895Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.546Z",
+    "updatedAt": "2026-12-28T18:34:29.546Z"
   },
   {
     "cursorKey": "classroom:ACC:post-utme",
@@ -893,7 +971,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:34.303Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.547Z",
+    "updatedAt": "2026-12-28T18:34:29.547Z"
   },
   {
     "cursorKey": "classroom:CRS:jamb",
@@ -903,7 +983,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:36.916Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.547Z",
+    "updatedAt": "2026-12-28T18:34:29.547Z"
   },
   {
     "cursorKey": "classroom:CRS:waec",
@@ -913,7 +995,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:39.437Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.548Z",
+    "updatedAt": "2026-12-28T18:34:29.548Z"
   },
   {
     "cursorKey": "classroom:CRS:neco",
@@ -923,7 +1007,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:41.903Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.549Z",
+    "updatedAt": "2026-12-28T18:34:29.549Z"
   },
   {
     "cursorKey": "classroom:CRS:post-utme",
@@ -933,7 +1019,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:44.399Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.550Z",
+    "updatedAt": "2026-12-28T18:34:29.550Z"
   },
   {
     "cursorKey": "classroom:AGR:jamb",
@@ -943,7 +1031,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:46.954Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.550Z",
+    "updatedAt": "2026-12-28T18:34:29.550Z"
   },
   {
     "cursorKey": "classroom:AGR:waec",
@@ -953,7 +1043,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:49.518Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.551Z",
+    "updatedAt": "2026-12-28T18:34:29.551Z"
   },
   {
     "cursorKey": "classroom:AGR:neco",
@@ -963,7 +1055,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:51.930Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.552Z",
+    "updatedAt": "2026-12-28T18:34:29.552Z"
   },
   {
     "cursorKey": "classroom:AGR:post-utme",
@@ -973,7 +1067,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:54.391Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.552Z",
+    "updatedAt": "2026-12-28T18:34:29.552Z"
   },
   {
     "cursorKey": "classroom:GEO:jamb",
@@ -983,7 +1079,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:56.903Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.553Z",
+    "updatedAt": "2026-12-28T18:34:29.553Z"
   },
   {
     "cursorKey": "classroom:GEO:waec",
@@ -993,7 +1091,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:41:59.471Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.554Z",
+    "updatedAt": "2026-12-28T18:34:29.554Z"
   },
   {
     "cursorKey": "classroom:GEO:neco",
@@ -1003,7 +1103,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:01.912Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.554Z",
+    "updatedAt": "2026-12-28T18:34:29.554Z"
   },
   {
     "cursorKey": "classroom:GEO:post-utme",
@@ -1013,7 +1115,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:04.448Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.555Z",
+    "updatedAt": "2026-12-28T18:34:29.555Z"
   },
   {
     "cursorKey": "classroom:CIV:jamb",
@@ -1023,7 +1127,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:06.988Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.556Z",
+    "updatedAt": "2026-12-28T18:34:29.556Z"
   },
   {
     "cursorKey": "classroom:CIV:waec",
@@ -1033,7 +1139,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:09.574Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.556Z",
+    "updatedAt": "2026-12-28T18:34:29.556Z"
   },
   {
     "cursorKey": "classroom:CIV:neco",
@@ -1043,7 +1151,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:12.074Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.557Z",
+    "updatedAt": "2026-12-28T18:34:29.557Z"
   },
   {
     "cursorKey": "classroom:CIV:post-utme",
@@ -1053,7 +1163,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:14.586Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.558Z",
+    "updatedAt": "2026-12-28T18:34:29.558Z"
   },
   {
     "cursorKey": "classroom:FUR_MTH:jamb",
@@ -1063,7 +1175,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:17.046Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.559Z",
+    "updatedAt": "2026-12-28T18:34:29.559Z"
   },
   {
     "cursorKey": "classroom:FUR_MTH:waec",
@@ -1073,7 +1187,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:19.557Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.559Z",
+    "updatedAt": "2026-12-28T18:34:29.559Z"
   },
   {
     "cursorKey": "classroom:FUR_MTH:neco",
@@ -1083,7 +1199,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:22.032Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.560Z",
+    "updatedAt": "2026-12-28T18:34:29.560Z"
   },
   {
     "cursorKey": "classroom:FUR_MTH:post-utme",
@@ -1093,7 +1211,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:24.456Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.561Z",
+    "updatedAt": "2026-12-28T18:34:29.561Z"
   },
   {
     "cursorKey": "classroom:IRS:jamb",
@@ -1103,7 +1223,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:26.938Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.561Z",
+    "updatedAt": "2026-12-28T18:34:29.561Z"
   },
   {
     "cursorKey": "classroom:IRS:waec",
@@ -1113,7 +1235,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:29.573Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.562Z",
+    "updatedAt": "2026-12-28T18:34:29.562Z"
   },
   {
     "cursorKey": "classroom:IRS:neco",
@@ -1123,7 +1247,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:32.069Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.563Z",
+    "updatedAt": "2026-12-28T18:34:29.563Z"
   },
   {
     "cursorKey": "classroom:IRS:post-utme",
@@ -1133,7 +1259,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:34.598Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.564Z",
+    "updatedAt": "2026-12-28T18:34:29.564Z"
   },
   {
     "cursorKey": "classroom:HIS:jamb",
@@ -1143,7 +1271,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:37.105Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.564Z",
+    "updatedAt": "2026-12-28T18:34:29.564Z"
   },
   {
     "cursorKey": "classroom:HIS:waec",
@@ -1153,7 +1283,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:39.612Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.565Z",
+    "updatedAt": "2026-12-28T18:34:29.565Z"
   },
   {
     "cursorKey": "classroom:HIS:neco",
@@ -1163,7 +1295,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:42.082Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.566Z",
+    "updatedAt": "2026-12-28T18:34:29.566Z"
   },
   {
     "cursorKey": "classroom:HIS:post-utme",
@@ -1173,7 +1307,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:44.479Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.567Z",
+    "updatedAt": "2026-12-28T18:34:29.567Z"
   },
   {
     "cursorKey": "classroom:CSC:jamb",
@@ -1183,7 +1319,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:47.071Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.567Z",
+    "updatedAt": "2026-12-28T18:34:29.567Z"
   },
   {
     "cursorKey": "classroom:CSC:waec",
@@ -1193,7 +1331,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:49.613Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.568Z",
+    "updatedAt": "2026-12-28T18:34:29.568Z"
   },
   {
     "cursorKey": "classroom:CSC:neco",
@@ -1203,7 +1343,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:52.090Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.569Z",
+    "updatedAt": "2026-12-28T18:34:29.569Z"
   },
   {
     "cursorKey": "classroom:CSC:post-utme",
@@ -1213,7 +1355,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:54.557Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.569Z",
+    "updatedAt": "2026-12-28T18:34:29.569Z"
   },
   {
     "cursorKey": "classroom:DPR:jamb",
@@ -1223,7 +1367,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:57.000Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.570Z",
+    "updatedAt": "2026-12-28T18:34:29.570Z"
   },
   {
     "cursorKey": "classroom:DPR:waec",
@@ -1233,7 +1379,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:42:59.564Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.571Z",
+    "updatedAt": "2026-12-28T18:34:29.571Z"
   },
   {
     "cursorKey": "classroom:DPR:neco",
@@ -1243,7 +1391,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:43:02.092Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.571Z",
+    "updatedAt": "2026-12-28T18:34:29.571Z"
   },
   {
     "cursorKey": "classroom:DPR:post-utme",
@@ -1253,7 +1403,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-28T16:43:04.610Z"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-28T19:04:29.572Z",
+    "updatedAt": "2026-12-28T18:34:29.572Z"
   },
   {
     "cursorKey": "gh-tree:mystudyos1:__ALL__",
@@ -1306,16 +1458,6 @@
     "updatedAt": "2026-12-28T15:55:25.561Z"
   },
   {
-    "cursorKey": "gh-tree:Rila-JAMB-CBT:__ALL__",
-    "source": "github-datasets",
-    "subjectCode": "MULTI",
-    "examBody": "MULTI",
-    "nextPage": 1,
-    "totalHarvested": 899,
-    "status": "completed",
-    "updatedAt": "2026-12-28T16:55:03.276Z"
-  },
-  {
     "cursorKey": "myschoolgist:post-utme",
     "source": "myschoolgist",
     "subjectCode": "MULTI",
@@ -1324,8 +1466,8 @@
     "totalHarvested": 0,
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-28T17:25:12.923Z",
-    "updatedAt": "2026-12-28T16:55:12.923Z"
+    "nextRetryAfter": "2026-12-28T19:00:01.071Z",
+    "updatedAt": "2026-12-28T18:30:01.071Z"
   },
   {
     "cursorKey": "myschoolgist:jamb-questions",
@@ -1336,8 +1478,8 @@
     "totalHarvested": 0,
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-28T17:25:20.147Z",
-    "updatedAt": "2026-12-28T16:55:20.147Z"
+    "nextRetryAfter": "2026-12-28T19:00:30.582Z",
+    "updatedAt": "2026-12-28T18:30:30.582Z"
   },
   {
     "cursorKey": "myschoolgist:waec-questions",
@@ -1348,7 +1490,7 @@
     "totalHarvested": 0,
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-28T17:25:24.512Z",
-    "updatedAt": "2026-12-28T16:55:24.512Z"
+    "nextRetryAfter": "2026-12-28T19:01:44.399Z",
+    "updatedAt": "2026-12-28T18:31:44.399Z"
   }
 ]
