@@ -4,14 +4,6 @@ import { fetchHtmlWithFallback, fetchJsonWithHeaders } from "../lib/http.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody, normalizeSubjectCode } from "../lib/normalize.js";
 import { loadCursors, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
-/**
- * Passnownow (`https://passnownow.com`) Zero-Key Harvester:
- * Uses WordPress's public `/wp-json/wp/v2/posts` REST API (with HTML fallback) to harvest free
- * senior-secondary (SS1–SS3 / WAEC / JAMB) "Classwork Series and Exercises" assessment blocks
- * containing multiple-choice questions and answer keys at the bottom of posts.
- * (Paywalled member-only CBT endpoints are gracefully skipped without credentials.)
- */
-
 interface WpPostJson {
   id: number;
   link: string;
@@ -19,10 +11,9 @@ interface WpPostJson {
   content?: { rendered?: string };
 }
 
-/**
- * Parses both multi-line MCQ blocks (`1. Stem ... A. opt ... B. opt ... Answer: B`)
- * and Passnownow's inline parenthetical MCQs (`1. Stem (a) opt1 (b) opt2 (c) opt3 (d) opt4`).
- */
+const JSS_EXCLUSION_REGEX =
+  /\b(?:JSS|JS\s*[123]|JSCE|BECE|Junior\s+Secondary|Basic\s+[1-9]|Basic\s+Science|Basic\s+Technology|Business\s+Studies|Home\s+Economics|Social\s+Studies|Primary\s+[1-6])\b/i;
+
 export function extractMcqsFromHtmlArticle(
   titleHtml: string,
   contentHtml: string,
@@ -32,23 +23,26 @@ export function extractMcqsFromHtmlArticle(
 ): RawHarvestedQuestion[] {
   const cleanTitle = cleanHtmlFragmentToMd(titleHtml);
 
-  // Skip Junior Secondary (JSS1/JSS2/JSS3) notes so vault stays strictly JAMB / WAEC / NECO / Post-UTME
-  if (/\bJSS\s*[123]\b|\bJSCE\b|\bBasic\s+[1-9]\b/i.test(cleanTitle)) {
+  // Strictly block Junior Secondary / Basic Education subjects from entering the senior vault
+  if (JSS_EXCLUSION_REGEX.test(cleanTitle) || JSS_EXCLUSION_REGEX.test(postUrl)) {
     return [];
   }
 
-  // Detect subject from title e.g. "Classwork Series and Exercises {Financial Accounting - SS2}: ..."
   const braceMatch = cleanTitle.match(/\{\s*([^}:–\-]+)/);
-  const dashMatch = cleanTitle.match(/(?:Assessment|Practice\s+Test)\s*[–\-:]\s*([^(–\-]+)/i);
+  const dashMatch = cleanTitle.match(/(?:Assessment|Practice\s+Test|Questions)\s*[–\-:]\s*([^(–\-]+)/i);
   const rawSubj = braceMatch ? braceMatch[1] : dashMatch ? dashMatch[1] : cleanTitle;
   const subjectCode = normalizeSubjectCode(rawSubj);
+  // Skip article if it does not map cleanly to a recognized JAMB/WAEC/NECO/Post-UTME subject
+  if (!subjectCode) return [];
+
   const { examBody, institutionCode } = normalizeExamBody(`${cleanTitle} ${defaultExamHint}`);
 
   const $ = cheerio.load(contentHtml);
-  const results: RawHarvestedQuestion[] = [];
+  // Remove inline promo links before extracting options
+  $("a[href*='classwork-support'], .sharedaddy, .jp-relatedposts").remove();
 
-  // Collect trailing answer key table if post lists answers at the bottom (e.g. "Answers: 1. B  2. C  3. A")
-  const fullPlainText = cleanHtmlFragmentToMd(contentHtml);
+  const results: RawHarvestedQuestion[] = [];
+  const fullPlainText = cleanHtmlFragmentToMd($.html());
   const answerMap = new Map<number, string>();
   const trailingAnsSection = fullPlainText.split(/\b(?:Answers?|Solutions?|Marking\s+Scheme)\s*[:\n]/i).pop() ?? "";
   if (trailingAnsSection.length < fullPlainText.length) {
@@ -59,13 +53,11 @@ export function extractMcqsFromHtmlArticle(
     }
   }
 
-  // Strategy A: Structured `<ol><li>` items inside Test/Exercise/Assessment sections
   let qCounter = 0;
   $("ol li").each((_, li) => {
     const rawLi = cleanHtmlFragmentToMd($(li).html() ?? "");
     if (rawLi.length < 15) return;
 
-    // Pattern A1: Inline `(a) ... (b) ... (c) ... (d) ...`
     const inlineSplit = rawLi.split(/\s*\(([a-eA-E])\)\s+/);
     if (inlineSplit.length >= 7) {
       qCounter++;
@@ -100,7 +92,6 @@ export function extractMcqsFromHtmlArticle(
       }
     }
 
-    // Pattern A2: Multiline `A. ... B. ... C. ... D. ...` inside list item
     const multiSplit = rawLi.split(/(?:^|\n|\s)(?:([A-E]))[.)]\s+/);
     if (multiSplit.length >= 9) {
       qCounter++;
@@ -138,7 +129,6 @@ export function extractMcqsFromHtmlArticle(
     }
   });
 
-  // Strategy B: Numbered paragraphs (`1. ...` followed by `A. ... B. ... C. ... D. ...`) if `<ol>` wasn't used
   if (results.length === 0) {
     const blocks = fullPlainText.split(/\n(?=\d{1,3}[.)]\s+)/);
     for (const blk of blocks) {
@@ -213,7 +203,7 @@ export async function harvestPassnownow(
       break;
     }
 
-    const apiUrl = `https://passnownow.com/wp-json/wp/v2/posts?search=Exercises&per_page=25&page=${pageNum}&_fields=id,link,title,content`;
+    const apiUrl = `https://passnownow.com/wp-json/wp/v2/posts?search=SS&per_page=25&page=${pageNum}&_fields=id,link,title,content`;
     console.log(`[Passnownow] Querying WP REST API page ${pageNum}...`);
     const { data, status } = await fetchJsonWithHeaders<WpPostJson[]>(apiUrl);
 
@@ -232,8 +222,9 @@ export async function harvestPassnownow(
     }
 
     if (!data) {
-      // Fallback: try direct HTML search archive if WP-JSON endpoint is rate-limited/disabled
-      const htmlRes = await fetchHtmlWithFallback(`https://passnownow.com/page/${pageNum}/?s=Classwork+Series+SS`);
+      const htmlRes = await fetchHtmlWithFallback(`https://passnownow.com/page/${pageNum}/?s=Classwork+Series+SS`, {
+        adapterName: "passnownow",
+      });
       if (!htmlRes.html) {
         await upsertCursor({
           cursorKey,
@@ -270,7 +261,7 @@ export async function harvestPassnownow(
 
       const pageBatch: RawHarvestedQuestion[] = [];
       for (const link of links) {
-        const postHtml = await fetchHtmlWithFallback(link);
+        const postHtml = await fetchHtmlWithFallback(link, { adapterName: "passnownow" });
         if (!postHtml.html) continue;
         const $p = cheerio.load(postHtml.html);
         const title = $p("h1").first().html() ?? $p("title").text();

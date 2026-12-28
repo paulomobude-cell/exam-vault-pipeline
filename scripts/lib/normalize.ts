@@ -1,5 +1,39 @@
 import { ExamBody } from "./types.js";
 
+export const VALID_SENIOR_SUBJECT_CODES = new Set([
+  "ENG",
+  "MTH",
+  "FUR_MTH",
+  "PHY",
+  "CHM",
+  "BIO",
+  "ECO",
+  "GOV",
+  "COM",
+  "ACC",
+  "LIT",
+  "CRS",
+  "IRS",
+  "AGR",
+  "GEO",
+  "HIS",
+  "CIV",
+  "CSC",
+  "DPR",
+  "FDN",
+  "HMG",
+  "TDR",
+  "MKT",
+  "FRE",
+  "YOR",
+  "IGB",
+  "HAU",
+  "ARB",
+  "MUS",
+  "ART",
+  "PHE",
+]);
+
 const SUBJECT_ALIASES: Record<string, string> = {
   english: "ENG",
   "english-language": "ENG",
@@ -52,8 +86,6 @@ const SUBJECT_ALIASES: Record<string, string> = {
   "nigerian-history": "HIS",
   "civic-education": "CIV",
   "civic education": "CIV",
-  "social-studies": "CIV",
-  "social studies": "CIV",
   computer: "CSC",
   "computer-science": "CSC",
   "computer science": "CSC",
@@ -69,6 +101,16 @@ const SUBJECT_ALIASES: Record<string, string> = {
   "technical-drawing": "TDR",
   "technical drawing": "TDR",
   marketing: "MKT",
+  french: "FRE",
+  yoruba: "YOR",
+  igbo: "IGB",
+  hausa: "HAU",
+  arabic: "ARB",
+  music: "MUS",
+  "fine-art": "ART",
+  "fine-arts": "ART",
+  "visual-art": "ART",
+  "physical-and-health-education": "PHE",
 };
 
 export function normalizeSubjectCode(raw: string): string {
@@ -85,8 +127,9 @@ export function normalizeSubjectCode(raw: string): string {
     if (cleaned.includes(alias) && alias.length >= 5) return code;
   }
 
-  if (cleaned.length <= 4 && cleaned.length >= 2) return cleaned.toUpperCase();
-  return cleaned.replace(/[^a-z]/g, "").slice(0, 3).toUpperCase() || "ENG";
+  const upper = cleaned.toUpperCase();
+  if (VALID_SENIOR_SUBJECT_CODES.has(upper)) return upper;
+  return "";
 }
 
 export function normalizeExamBody(raw: string): { examBody: ExamBody; institutionCode: string } {
@@ -110,10 +153,6 @@ export function normalizeExamBody(raw: string): { examBody: ExamBody; institutio
   return { examBody: "JAMB", institutionCode: "" };
 }
 
-/**
- * Converts raw HTML math fragments (<sub>, <sup>, \(...\), \[...\], &nbsp;) into clean Markdown + KaTeX
- * without calling any LLM.
- */
 export function cleanHtmlFragmentToMd(html: string): string {
   return html
     .replace(/\[Math Processing Error\]/gi, "")
@@ -136,6 +175,7 @@ export function cleanHtmlFragmentToMd(html: string): string {
     .replace(/&#8211;|&#8212;/g, "-")
     .replace(/&#8216;|&#8217;/g, "'")
     .replace(/&#8220;|&#8221;/g, '"')
+    .replace(/\*\s*https?:\/\/passnownow\.com[^\s*]*\s*\*?/gi, "")
     .replace(/[ \t]+/g, " ")
     .replace(/\n{3,}/g, "\n\n")
     .trim();
