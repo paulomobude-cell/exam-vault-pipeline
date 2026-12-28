@@ -1,7 +1,12 @@
 import * as cheerio from "cheerio";
 import pLimit from "p-limit";
 import { ExamBody, RawHarvestedQuestion } from "../lib/types.js";
-import { fetchHtmlWithFallback, isHostCircuitOpen, loadRuntimeConfigSync } from "../lib/http.js";
+import {
+  fetchHtmlWithFallback,
+  isHostCircuitOpen,
+  loadRuntimeConfigSync,
+  recordHostOutcome,
+} from "../lib/http.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody } from "../lib/normalize.js";
 import { loadCursors, recordCursorBlock, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
@@ -26,6 +31,24 @@ export const CLASSROOM_SUBJECTS: Array<{ slug: string; code: string }> = [
   { slug: "computer-studies", code: "CSC" },
   { slug: "data-processing", code: "DPR" },
 ];
+
+const NON_EMPTY_CORE_SUBJECTS = new Set([
+  "ENG",
+  "MTH",
+  "PHY",
+  "CHM",
+  "BIO",
+  "ECO",
+  "GOV",
+  "LIT",
+  "COM",
+  "ACC",
+  "CRS",
+  "AGR",
+  "GEO",
+  "CIV",
+  "IRS",
+]);
 
 const EXAM_FILTERS: Array<{ param: string; body: ExamBody }> = [
   { param: "jamb", body: "JAMB" },
@@ -103,8 +126,9 @@ async function scrapeClassroomListingPage(
   requestDelayMs: number
 ): Promise<{ items: RawHarvestedQuestion[]; hasNextPage: boolean; blocked: boolean }> {
   const listUrl = `https://myschool.ng/classroom/${subjectSlug}?exam_type=${examParam}&page=${pageNum}`;
-  const { html, blocked } = await fetchHtmlWithFallback(listUrl, { adapterName: "public-classroom" });
-  if (blocked || !html) return { items: [], hasNextPage: false, blocked };
+  const { html, blocked, status } = await fetchHtmlWithFallback(listUrl, { adapterName: "public-classroom" });
+  if (blocked) return { items: [], hasNextPage: false, blocked: true };
+  if (status === 404 || !html) return { items: [], hasNextPage: false, blocked: false };
 
   const $ = cheerio.load(html);
   const rawCards: Array<{
@@ -156,7 +180,7 @@ async function scrapeClassroomListingPage(
     $card.find("ul li").each((_, li) => {
       const liMd = cleanHtmlFragmentToMd($(li).html() ?? "");
       const m = liMd.match(/^([A-Ea-e])[.)\s]+([\s\S]+)$/);
-      if (m) {
+      if (m && m[2].trim()) {
         options.push({ key: m[1].toUpperCase(), textMd: m[2].trim() });
       }
     });
@@ -169,44 +193,60 @@ async function scrapeClassroomListingPage(
       }
     });
 
-    if (stemMd.length >= 4) {
+    if (stemMd.length >= 6 && !/\*{2,}\s*incomplete\b/i.test(stemMd)) {
       rawCards.push({ qId, detailUrl, examTag, year, qNum, stemMd, options, images });
     }
   });
 
   if (rawCards.length === 0) {
+    // Guard against captive/challenge HTTP-200 pages that slipped past transport checks on page 1:
+    // Core JAMB/WAEC/NECO subjects on myschool.ng ALWAYS have page-1 cards; 0 cards on page 1 = soft block.
+    const isCoreExam = examParam === "jamb" || examParam === "waec" || examParam === "neco";
+    if (pageNum === 1 && isCoreExam && NON_EMPTY_CORE_SUBJECTS.has(subjectCode)) {
+      console.warn(
+        `[Classroom] Suspicious 0-card HTTP-200 on ${subjectCode} (${examParam}) page 1 — treating as soft block instead of marking completed.`
+      );
+      recordHostOutcome(listUrl, true);
+      return { items: [], hasNextPage: false, blocked: true };
+    }
     return { items: [], hasNextPage: false, blocked: false };
   }
 
   const limit = pLimit(2);
-  const items = await Promise.all(
-    rawCards.map((c) =>
-      limit(async () => {
-        await new Promise((r) => setTimeout(r, requestDelayMs + Math.floor(Math.random() * 250)));
-        const detail = c.detailUrl
-          ? await fetchQuestionDetail(c.detailUrl)
-          : { answerKey: null, explanationMd: null, passageText: null, extraImages: [] };
+  const items = (
+    await Promise.all(
+      rawCards.map((c) =>
+        limit(async () => {
+          await new Promise((r) => setTimeout(r, requestDelayMs + Math.floor(Math.random() * 250)));
+          const detail = c.detailUrl
+            ? await fetchQuestionDetail(c.detailUrl)
+            : { answerKey: null, explanationMd: null, passageText: null, extraImages: [] };
 
-        const { examBody, institutionCode } = normalizeExamBody(c.examTag || fallbackExamBody);
-        return {
-          sourceId: `classroom:${subjectCode}:${c.qId}`,
-          sourceUrl: c.detailUrl ?? listUrl,
-          examBody,
-          institutionCode,
-          examYear: c.year,
-          questionNumber: c.qNum,
-          subjectCode,
-          paperType: c.options.length >= 2 ? "OBJ" : "THEORY",
-          passageText: detail.passageText,
-          stemMd: c.stemMd,
-          options: c.options,
-          answerKey: detail.answerKey,
-          explanationMd: detail.explanationMd,
-          imageUrls: [...c.images, ...detail.extraImages],
-        } satisfies RawHarvestedQuestion;
-      })
+          if (detail.answerKey && /^[A-E]$/.test(detail.answerKey) && c.options.length < 2) {
+            return null;
+          }
+
+          const { examBody, institutionCode } = normalizeExamBody(c.examTag || fallbackExamBody);
+          return {
+            sourceId: `classroom:${subjectCode}:${c.qId}`,
+            sourceUrl: c.detailUrl ?? listUrl,
+            examBody,
+            institutionCode,
+            examYear: c.year,
+            questionNumber: c.qNum,
+            subjectCode,
+            paperType: c.options.length >= 2 ? "OBJ" : "THEORY",
+            passageText: detail.passageText,
+            stemMd: c.stemMd,
+            options: c.options,
+            answerKey: detail.answerKey,
+            explanationMd: detail.explanationMd,
+            imageUrls: [...c.images, ...detail.extraImages],
+          } as RawHarvestedQuestion;
+        })
+      )
     )
-  );
+  ).filter((x): x is RawHarvestedQuestion => x !== null);
 
   const hasNextPage = $(`a[href*="page=${pageNum + 1}"]`).length > 0 || $('a[rel="next"]').length > 0;
   return { items, hasNextPage, blocked: false };
@@ -285,7 +325,6 @@ export async function harvestPublicClassroom(
             existing
           );
           if (isHostCircuitOpen("https://myschool.ng")) {
-            // Apply exponential backoff to remaining active classroom cursors without hammering the host
             for (const s2 of subjects) {
               for (const e2 of EXAM_FILTERS) {
                 const k2 = `classroom:${s2.code}:${e2.param}`;
@@ -331,7 +370,7 @@ export async function harvestPublicClassroom(
         fetched += res.items.length;
         cumulative += res.items.length;
         newCanonical += stats.newCanonical;
-        clonesLinked += res.items.length > 0 ? stats.clonesLinked : 0;
+        clonesLinked += stats.clonesLinked;
         keyConflicts += stats.keyConflicts;
 
         const nextStatus = res.hasNextPage ? "active" : "completed";

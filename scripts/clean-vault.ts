@@ -1,18 +1,20 @@
 import fs from "node:fs/promises";
 import fsSync from "node:fs";
 import path from "node:path";
+import crypto from "node:crypto";
 import {
   AppearanceRecord,
   CanonicalQuestionRecord,
   PassageRecord,
 } from "./lib/types.js";
-import { QuestionFingerprint } from "./lib/dedupe.js";
+import { buildFingerprint, findMatchingClone, QuestionFingerprint } from "./lib/dedupe.js";
 import { VALID_SENIOR_SUBJECT_CODES } from "./lib/normalize.js";
 import { loadCursors, saveCursors } from "./lib/git-vault.js";
 import { loadRuntimeConfigSync } from "./lib/http.js";
 import { buildAndWritePublicTelemetry } from "./3-build-telemetry.js";
+import { linkSamOyeDiagrams } from "./link-sam-oye-diagrams.js";
 
-export const TARGET_CLEAN_REVISION = "3.4.0-rila-purged";
+export const TARGET_CLEAN_REVISION = "3.8.0-clean-diagrams-phy";
 
 const BANNED_SOURCE_PREFIXES = ["gh-tree:Rila-JAMB-CBT:", "nigerianscholars:"];
 const MAX_SQL_BATCH_BYTES = 5 * 1024 * 1024;
@@ -29,6 +31,7 @@ function extractShardSubject(filename: string): string {
 }
 
 async function readJsonlFile<T>(filePath: string): Promise<T[]> {
+  if (!fsSync.existsSync(filePath)) return [];
   const raw = await fs.readFile(filePath, "utf8");
   const out: T[] = [];
   for (const line of raw.split("\n")) {
@@ -46,6 +49,134 @@ async function writeJsonlOrDeleteIfEmpty<T>(filePath: string, rows: T[]): Promis
   }
   const content = rows.map((r) => JSON.stringify(r)).join("\n") + "\n";
   await fs.writeFile(filePath, content, "utf8");
+}
+
+/**
+ * Validates canonical question quality:
+ *  - Drops explicit OCR incomplete placeholders (`*****incomplete question...`) and tiny `<6` char stems.
+ *  - Drops broken blank-option MCQs (e.g. diagram-option questions whose choices trimmed to 0-1 options)
+ *    even if earlier ingestion mislabeled them `THEORY` while carrying a single-letter `A-E` answer key.
+ *  - Drops MCQs whose verified single-letter key `A-E` does not match any non-empty option key.
+ */
+export function isQuestionQualityValid(q: CanonicalQuestionRecord): boolean {
+  const stem = (q.stemMd ?? "").trim();
+  if (stem.length < 6) return false;
+  if (/\*{2,}\s*incomplete\b/i.test(stem)) return false;
+
+  const nonEmptyOpts = (q.options ?? []).filter((o) => (o.textMd ?? "").trim().length > 0);
+  const ans = (q.verifiedAnswer ?? "").trim().toUpperCase();
+  const hasMcqLetterKey = /^[A-E]$/.test(ans);
+
+  if (q.paperType === "OBJ" && nonEmptyOpts.length < 2) return false;
+  if (hasMcqLetterKey && nonEmptyOpts.length < 2) return false;
+  if (hasMcqLetterKey && !nonEmptyOpts.some((o) => o.key.trim().toUpperCase() === ans)) return false;
+
+  q.options = nonEmptyOpts;
+  return true;
+}
+
+/**
+ * Moves the 47 misplaced `questionsphy2007.py` items out of `BIO-001.jsonl` into `PHY-001.jsonl`,
+ * deduplicating via 64-bit SimHash against existing `PHY` questions (such as `questionsphy2007.json`).
+ */
+async function rerouteMisplacedPhysicsFromBiology(): Promise<{
+  movedAppearances: number;
+  migratedNewPhyQuestions: number;
+  mergedIntoExistingPhy: number;
+}> {
+  const bioAppPath = path.resolve("vault/appearances/BIO-001.jsonl");
+  const bioQPath = path.resolve("vault/questions/BIO-001.jsonl");
+  const bioFpPath = path.resolve("vault/fingerprints/BIO-001.jsonl");
+
+  const phyAppPath = path.resolve("vault/appearances/PHY-001.jsonl");
+  const phyQPath = path.resolve("vault/questions/PHY-001.jsonl");
+  const phyFpPath = path.resolve("vault/fingerprints/PHY-001.jsonl");
+
+  if (!fsSync.existsSync(bioAppPath) || !fsSync.existsSync(phyQPath)) {
+    return { movedAppearances: 0, migratedNewPhyQuestions: 0, mergedIntoExistingPhy: 0 };
+  }
+
+  const bioApps = await readJsonlFile<AppearanceRecord>(bioAppPath);
+  const misplacedApps = bioApps.filter((a) => (a.sourceId ?? "").includes("questionsphy2007.py"));
+  if (misplacedApps.length === 0) {
+    return { movedAppearances: 0, migratedNewPhyQuestions: 0, mergedIntoExistingPhy: 0 };
+  }
+
+  const keptBioApps = bioApps.filter((a) => !(a.sourceId ?? "").includes("questionsphy2007.py"));
+  const stillReferencedInBio = new Set(keptBioApps.map((a) => a.canonicalQuestionId));
+
+  const bioQuestions = await readJsonlFile<CanonicalQuestionRecord>(bioQPath);
+  const bioFps = await readJsonlFile<QuestionFingerprint>(bioFpPath);
+  const bioQMap = new Map(bioQuestions.map((q) => [q.id, q]));
+
+  const phyApps = await readJsonlFile<AppearanceRecord>(phyAppPath);
+  const phyQuestions = await readJsonlFile<CanonicalQuestionRecord>(phyQPath);
+  const phyFps = await readJsonlFile<QuestionFingerprint>(phyFpPath);
+
+  const phyExactMap = new Map<string, QuestionFingerprint>();
+  for (const fp of phyFps) phyExactMap.set(fp.exactHash, fp);
+  const knownPhySourceIds = new Set(phyApps.map((a) => a.sourceId));
+
+  let movedAppearances = 0;
+  let migratedNewPhyQuestions = 0;
+  let mergedIntoExistingPhy = 0;
+
+  for (const app of misplacedApps) {
+    const bioQ = bioQMap.get(app.canonicalQuestionId);
+    if (!bioQ || !isQuestionQualityValid(bioQ)) continue;
+
+    const candFp = buildFingerprint("tmp", bioQ.stemMd, bioQ.options, bioQ.verifiedAnswer ?? "");
+    const matchedPhy = findMatchingClone(candFp, phyFps, phyExactMap);
+
+    let targetPhyId: string;
+    if (matchedPhy) {
+      targetPhyId = matchedPhy.canonicalId;
+      mergedIntoExistingPhy++;
+    } else {
+      targetPhyId = bioQ.id.startsWith("q_bio_")
+        ? bioQ.id.replace(/^q_bio_/, "q_phy_")
+        : `q_phy_${crypto.randomUUID().slice(0, 12)}`;
+      const migratedQ: CanonicalQuestionRecord = {
+        ...bioQ,
+        id: targetPhyId,
+        subjectCode: "PHY",
+        syllabusTopicSlug: (bioQ.syllabusTopicSlug || "phy/general").replace(/^bio\//i, "phy/"),
+      };
+      phyQuestions.push(migratedQ);
+
+      const savedFp: QuestionFingerprint = { ...candFp, canonicalId: targetPhyId };
+      phyFps.push(savedFp);
+      phyExactMap.set(savedFp.exactHash, savedFp);
+      migratedNewPhyQuestions++;
+    }
+
+    if (!knownPhySourceIds.has(app.sourceId)) {
+      knownPhySourceIds.add(app.sourceId);
+      phyApps.push({
+        ...app,
+        canonicalQuestionId: targetPhyId,
+        subjectCode: "PHY",
+      });
+      movedAppearances++;
+    }
+  }
+
+  const keptBioQuestions = bioQuestions.filter((q) => stillReferencedInBio.has(q.id));
+  const keptBioFps = bioFps.filter((fp) => stillReferencedInBio.has(fp.canonicalId));
+
+  await writeJsonlOrDeleteIfEmpty(bioAppPath, keptBioApps);
+  await writeJsonlOrDeleteIfEmpty(bioQPath, keptBioQuestions);
+  await writeJsonlOrDeleteIfEmpty(bioFpPath, keptBioFps);
+
+  await writeJsonlOrDeleteIfEmpty(phyAppPath, phyApps);
+  await writeJsonlOrDeleteIfEmpty(phyQPath, phyQuestions);
+  await writeJsonlOrDeleteIfEmpty(phyFpPath, phyFps);
+
+  console.log(
+    `[CleanVault] Re-routed ${movedAppearances} misplaced questionsphy2007.py items from BIO -> PHY (+${migratedNewPhyQuestions} migrated PHY canonicals, ${mergedIntoExistingPhy} merged as PHY clones).`
+  );
+
+  return { movedAppearances, migratedNewPhyQuestions, mergedIntoExistingPhy };
 }
 
 async function rebuildSqlBatchesFromSanitizedVault(): Promise<number> {
@@ -80,7 +211,6 @@ async function rebuildSqlBatchesFromSanitizedVault(): Promise<number> {
     currentBytes += byteLen;
   };
 
-  // 1. Passages
   const pasDir = path.resolve("vault/passages");
   if (fsSync.existsSync(pasDir)) {
     for (const file of (await fs.readdir(pasDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
@@ -92,7 +222,6 @@ async function rebuildSqlBatchesFromSanitizedVault(): Promise<number> {
     }
   }
 
-  // 2. Canonical Questions & Assets
   const qDir = path.resolve("vault/questions");
   if (fsSync.existsSync(qDir)) {
     for (const file of (await fs.readdir(qDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
@@ -109,7 +238,6 @@ async function rebuildSqlBatchesFromSanitizedVault(): Promise<number> {
     }
   }
 
-  // 3. Appearances
   const appDir = path.resolve("vault/appearances");
   if (fsSync.existsSync(appDir)) {
     for (const file of (await fs.readdir(appDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
@@ -127,34 +255,52 @@ async function rebuildSqlBatchesFromSanitizedVault(): Promise<number> {
 
 export async function ensureVaultSanitized(options: { force?: boolean; updateTelemetry?: boolean } = {}): Promise<{
   ran: boolean;
+  reroutedBioToPhy: number;
   purgedAppearances: number;
   purgedQuestions: number;
   purgedFingerprints: number;
-  purgedCursors: number;
+  diagramsLinked: number;
   sqlBatchesRebuilt: number;
 }> {
   const cfg = loadRuntimeConfigSync();
   if (!options.force && cfg.cleanRevision === TARGET_CLEAN_REVISION) {
     return {
       ran: false,
+      reroutedBioToPhy: 0,
       purgedAppearances: 0,
       purgedQuestions: 0,
       purgedFingerprints: 0,
-      purgedCursors: 0,
+      diagramsLinked: 0,
       sqlBatchesRebuilt: 0,
     };
   }
 
-  // Remove leftover v1 booklets.json if present locally
   await fs.unlink(path.resolve("vault/ledger/booklets.json")).catch(() => {});
+
+  // 1. Re-route misplaced WAEC 2007 Physics questions out of BIO into PHY
+  const rerouteStats = await rerouteMisplacedPhysicsFromBiology();
 
   let purgedAppearances = 0;
   let purgedQuestions = 0;
   let purgedFingerprints = 0;
 
-  const validCanonicalIds = new Set<string>();
+  // 2. Evaluate question quality across all shards first (catches blank-option & incomplete OCR questions)
+  const qualityPassingIds = new Set<string>();
+  const qDir = path.resolve("vault/questions");
+  if (fsSync.existsSync(qDir)) {
+    for (const file of (await fs.readdir(qDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
+      const subj = extractShardSubject(file);
+      if (!VALID_SENIOR_SUBJECT_CODES.has(subj)) continue;
+      for (const q of await readJsonlFile<CanonicalQuestionRecord>(path.join(qDir, file))) {
+        if (isQuestionQualityValid(q)) {
+          qualityPassingIds.add(q.id);
+        }
+      }
+    }
+  }
 
-  // 1. Sanitize appearances & collect referenced canonical question IDs
+  // 3. Filter appearances against banned prefixes AND qualityPassingIds
+  const validCanonicalIds = new Set<string>();
   const appDir = path.resolve("vault/appearances");
   if (fsSync.existsSync(appDir)) {
     for (const file of (await fs.readdir(appDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
@@ -171,7 +317,8 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
       const kept = rows.filter((a) => {
         const banned = BANNED_SOURCE_PREFIXES.some((pref) => (a.sourceId ?? "").startsWith(pref));
         const validSubj = VALID_SENIOR_SUBJECT_CODES.has(a.subjectCode);
-        if (banned || !validSubj) return false;
+        const validQuality = qualityPassingIds.has(a.canonicalQuestionId);
+        if (banned || !validSubj || !validQuality) return false;
         validCanonicalIds.add(a.canonicalQuestionId);
         return true;
       });
@@ -183,8 +330,7 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
     }
   }
 
-  // 2. Sanitize canonical questions (drops all 881 synthetic Rila-only questions & invalid subject shards)
-  const qDir = path.resolve("vault/questions");
+  // 4. Write sanitized canonical questions
   if (fsSync.existsSync(qDir)) {
     for (const file of (await fs.readdir(qDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
       const full = path.join(qDir, file);
@@ -197,7 +343,7 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
         continue;
       }
 
-      const kept = rows.filter((q) => validCanonicalIds.has(q.id));
+      const kept = rows.filter((q) => isQuestionQualityValid(q) && validCanonicalIds.has(q.id));
       if (kept.length !== rows.length) {
         purgedQuestions += rows.length - kept.length;
         await writeJsonlOrDeleteIfEmpty(full, kept);
@@ -205,7 +351,7 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
     }
   }
 
-  // 3. Sanitize SimHash fingerprints to match surviving canonical questions 1-to-1
+  // 5. Sync SimHash fingerprints 1-to-1 with surviving canonical questions
   const fpDir = path.resolve("vault/fingerprints");
   if (fsSync.existsSync(fpDir)) {
     for (const file of (await fs.readdir(fpDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
@@ -227,7 +373,7 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
     }
   }
 
-  // 4. Remove retired Rila / NigerianScholars cursor entries
+  // 6. Clean retired cursors
   const cursors = await loadCursors();
   const keptCursors = cursors.filter(
     (c) =>
@@ -235,18 +381,19 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
       !c.cursorKey.startsWith("nigerianscholars:") &&
       (c.source as string) !== "nigerian-scholars"
   );
-  const purgedCursors = cursors.length - keptCursors.length;
-  if (purgedCursors > 0) {
+  if (keptCursors.length !== cursors.length) {
     await saveCursors(keptCursors);
   }
 
-  // 5. Rebuild clean SQL batches from scratch so zero deleted JSS/CLA/CRO/Rila rows remain
+  // 7. Deterministically link sam-oye Biology & Geography diagrams as WebP assets before rebuilding SQL batches
+  const diagStats = await linkSamOyeDiagrams({ maxWallClockMs: 110_000 });
+
+  // 8. Rebuild clean 5 MB SQL batch files with updated PHY/BIO shards, purged blank-option Qs, and new question_assets
   const sqlBatchesRebuilt = await rebuildSqlBatchesFromSanitizedVault();
 
-  // 6. Stamp runtime-config.json so subsequent routine ticks skip full SQL rebuilds
   cfg.cleanRevision = TARGET_CLEAN_REVISION;
   cfg.updatedAt = new Date().toISOString();
-  cfg.lastTuningAction = `Sanitized vault (${TARGET_CLEAN_REVISION}): -${purgedQuestions} synthetic Rila Qs, -${purgedAppearances} appearances, rebuilt ${sqlBatchesRebuilt} clean SQL batches.`;
+  cfg.lastTuningAction = `Sanitized v3.8 (${rerouteStats.movedAppearances} BIO->PHY rerouted, -${purgedQuestions} blank-option/incomplete Qs, +${diagStats.questionsLinked} WebP diagrams linked, ${sqlBatchesRebuilt} SQL batches rebuilt).`;
   const cfgPath = path.resolve("vault/ledger/runtime-config.json");
   await fs.mkdir(path.dirname(cfgPath), { recursive: true });
   await fs.writeFile(cfgPath, JSON.stringify(cfg, null, 2) + "\n", "utf8");
@@ -256,15 +403,16 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
   }
 
   console.log(
-    `[CleanVault] Complete (${TARGET_CLEAN_REVISION}): purged ${purgedQuestions} canonical Qs, ${purgedAppearances} appearances, ${purgedFingerprints} fingerprints, ${purgedCursors} cursors; rebuilt ${sqlBatchesRebuilt} clean SQL batch files.`
+    `[CleanVault] Complete (${TARGET_CLEAN_REVISION}): rerouted ${rerouteStats.movedAppearances} BIO->PHY, purged ${purgedQuestions} broken Qs / ${purgedAppearances} appearances, linked ${diagStats.questionsLinked} WebP diagrams, rebuilt ${sqlBatchesRebuilt} SQL batches.`
   );
 
   return {
     ran: true,
+    reroutedBioToPhy: rerouteStats.movedAppearances,
     purgedAppearances,
     purgedQuestions,
     purgedFingerprints,
-    purgedCursors,
+    diagramsLinked: diagStats.questionsLinked,
     sqlBatchesRebuilt,
   };
 }

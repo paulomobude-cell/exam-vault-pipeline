@@ -3,6 +3,8 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { Browser, chromium, request as playwrightRequest } from "playwright";
 import {
+  hasExpectedTargetDom,
+  HUNTED_POOL_TMP_PATH,
   huntAndValidateFreeProxies,
   isTrueWafInterstitial,
   loadCachedHuntedProxiesSync,
@@ -222,11 +224,6 @@ export function isUnproxiedAzureRunner(): boolean {
   return onGhHosted && !hasConfiguredProxyPool();
 }
 
-/**
- * Only domains that actively block GitHub Actions Azure AS8075 IPs route through free proxies first.
- * Open domains (`passnownow.com`, `myschoolgist.com`) go direct-first at full gigabit runner speed
- * and only fall back to the proxy pool if direct is ever challenged!
- */
 const STRICT_WAF_DOMAINS = /myschool\.ng|assure\.ng/i;
 
 class ProxyPoolManager {
@@ -236,6 +233,22 @@ class ProxyPoolManager {
   private roundRobinCursor = 0;
   private dirty = false;
   private lastReplenishEpochMs = 0;
+
+  resetPoisonedHistorySync() {
+    this.pool = [];
+    this.poolSignature = "";
+    this.healthById.clear();
+    try {
+      fs.unlinkSync(PROXY_HEALTH_PATH);
+    } catch {
+      // Ignore if absent
+    }
+    try {
+      fs.unlinkSync(HUNTED_POOL_TMP_PATH);
+    } catch {
+      // Ignore if absent
+    }
+  }
 
   reloadFromSources() {
     const currentPool = getConfiguredProxyPool();
@@ -404,7 +417,7 @@ class ProxyPoolManager {
 
   recordFailure(
     proxyId: string,
-    kind: "waf_block" | "network_error" | "proxy_auth",
+    kind: "waf_block" | "captive_200" | "network_error" | "proxy_auth",
     detailStatus?: number
   ) {
     this.reloadFromSources();
@@ -415,7 +428,7 @@ class ProxyPoolManager {
     rec.consecutiveFailures++;
     rec.lastUsedAt = new Date().toISOString();
 
-    if (kind === "waf_block") rec.wafBlocks++;
+    if (kind === "waf_block" || kind === "captive_200") rec.wafBlocks++;
     else if (kind === "proxy_auth") rec.authErrors++;
     else rec.networkFailures++;
 
@@ -423,6 +436,11 @@ class ProxyPoolManager {
     if (kind === "proxy_auth" || detailStatus === 407) {
       cooldownMinutes = 60;
       rec.status = "quarantined";
+    } else if (kind === "captive_200") {
+      // Immediately quarantine captive/challenge HTTP-200 relays so they cannot poison cursors
+      cooldownMinutes = 35;
+      rec.status = "quarantined";
+      if (rec.tier === "waf_piercer") rec.tier = "verified_https";
     } else if (rec.consecutiveFailures === 1) {
       cooldownMinutes = kind === "network_error" ? 2 : 1;
       rec.status = "degraded";
@@ -491,8 +509,12 @@ export function loadProxyHealthLedgerSync(): ProxyHealthLedger | null {
   }
 }
 
-export function isWafChallengeOrBlock(status: number, bodyText: string): boolean {
-  return isTrueWafInterstitial(status, bodyText);
+export function isWafChallengeOrBlock(status: number, bodyText: string, targetUrl?: string): boolean {
+  if (isTrueWafInterstitial(status, bodyText)) return true;
+  if (targetUrl && status >= 200 && status < 300 && !hasExpectedTargetDom(targetUrl, status, bodyText)) {
+    return true;
+  }
+  return false;
 }
 
 const hostBlockStrikes = new Map<string, number>();
@@ -513,7 +535,7 @@ export function isHostCircuitOpen(url: string): boolean {
   return (hostBlockStrikes.get(getHost(url)) ?? 0) >= getHostThreshold();
 }
 
-function recordHostOutcome(url: string, blocked: boolean) {
+export function recordHostOutcome(url: string, blocked: boolean) {
   const host = getHost(url);
   const threshold = getHostThreshold();
   if (blocked) {
@@ -532,10 +554,6 @@ function recordHostOutcome(url: string, blocked: boolean) {
 let sharedBrowser: Browser | null = null;
 let sharedBrowserKey = "";
 
-/**
- * Chromium handles per-context switching cleanly for `http://` proxies, whereas `socks5://` relays
- * require launch-level `--proxy-server=socks5://...` so Chromium tunnels DNS + TLS natively without leaking or dropping.
- */
 async function getStealthBrowserForProxy(proxy?: ParsedProxyEndpoint): Promise<{
   browser: Browser;
   needsContextProxy: boolean;
@@ -632,7 +650,6 @@ export async function fetchHtmlWithFallback(
     ? proxyPoolManager.selectCandidateProxies(4, url)
     : proxyPoolManager.selectCandidateProxies(2, url);
 
-  // Strict WAF domains (`myschool.ng`, `assure.ng`) route proxy-only; open domains go direct-first!
   const slots: Array<ParsedProxyEndpoint | undefined> = isStrictTarget
     ? candidates.length > 0
       ? candidates
@@ -667,10 +684,22 @@ export async function fetchHtmlWithFallback(
           recordHostOutcome(url, false);
           return { html: null, blocked: false, status: 404 };
         }
-        if (res.status >= 200 && res.status < 300 && !isWafChallengeOrBlock(res.status, res.text)) {
-          if (proxy) proxyPoolManager.recordSuccess(proxy.proxyId, Date.now() - t0, isStrictTarget);
-          recordHostOutcome(url, false);
-          return { html: res.text, blocked: false, status: res.status };
+        if (res.status >= 200 && res.status < 300) {
+          const trueInterstitial = isTrueWafInterstitial(res.status, res.text);
+          const validDom = !trueInterstitial && hasExpectedTargetDom(url, res.status, res.text);
+          if (validDom) {
+            if (proxy) proxyPoolManager.recordSuccess(proxy.proxyId, Date.now() - t0, isStrictTarget);
+            recordHostOutcome(url, false);
+            return { html: res.text, blocked: false, status: res.status };
+          }
+          if (proxy) {
+            proxyPoolManager.recordFailure(
+              proxy.proxyId,
+              trueInterstitial ? "waf_block" : "captive_200",
+              res.status
+            );
+          }
+          continue;
         }
         if (proxy) {
           proxyPoolManager.recordFailure(proxy.proxyId, "waf_block", res.status);
@@ -732,8 +761,17 @@ export async function fetchHtmlWithFallback(
         recordHostOutcome(url, false);
         return { html: null, blocked: false, status: 404 };
       }
-      if (isWafChallengeOrBlock(status, html)) {
-        if (proxy) proxyPoolManager.recordFailure(proxy.proxyId, "waf_block", status);
+
+      const trueInterstitial = isTrueWafInterstitial(status, html);
+      const validDom = status >= 200 && status < 300 && !trueInterstitial && hasExpectedTargetDom(url, status, html);
+      if (!validDom) {
+        if (proxy) {
+          proxyPoolManager.recordFailure(
+            proxy.proxyId,
+            status >= 200 && status < 300 && !trueInterstitial ? "captive_200" : "waf_block",
+            status
+          );
+        }
         continue;
       }
 
@@ -773,7 +811,6 @@ export async function fetchJsonWithHeaders<T = any>(
     ? proxyPoolManager.selectCandidateProxies(4, url)
     : proxyPoolManager.selectCandidateProxies(2, url);
 
-  // Direct-first for open WP-JSON endpoints (`passnownow.com`, `myschoolgist.com`) so 300KB JSON loads in 200ms!
   const slots: Array<ParsedProxyEndpoint | undefined> = isStrictTarget
     ? candidates.length > 0
       ? candidates
@@ -807,13 +844,19 @@ export async function fetchJsonWithHeaders<T = any>(
           recordHostOutcome(url, false);
           return { data: null, headers: new Headers(res.headersMap), status: res.status, blocked: false };
         }
-        if (res.status >= 200 && res.status < 300 && !isWafChallengeOrBlock(res.status, res.text)) {
+        if (res.status >= 200 && res.status < 300 && !isWafChallengeOrBlock(res.status, res.text, url)) {
           const parsed = JSON.parse(res.text) as T;
           if (proxy) proxyPoolManager.recordSuccess(proxy.proxyId, Date.now() - t0, isStrictTarget);
           recordHostOutcome(url, false);
           return { data: parsed, headers: new Headers(res.headersMap), status: res.status, blocked: false };
         }
-        if (proxy) proxyPoolManager.recordFailure(proxy.proxyId, "waf_block", res.status);
+        if (proxy) {
+          proxyPoolManager.recordFailure(
+            proxy.proxyId,
+            res.status >= 200 && res.status < 300 ? "captive_200" : "waf_block",
+            res.status
+          );
+        }
       } catch {
         if (proxy) proxyPoolManager.recordFailure(proxy.proxyId, "network_error");
       }
@@ -870,8 +913,14 @@ export async function fetchJsonWithHeaders<T = any>(
       await context.close();
       context = null;
 
-      if (isWafChallengeOrBlock(status, bodyText)) {
-        if (proxy) proxyPoolManager.recordFailure(proxy.proxyId, "waf_block", status);
+      if (isWafChallengeOrBlock(status, bodyText, url)) {
+        if (proxy) {
+          proxyPoolManager.recordFailure(
+            proxy.proxyId,
+            status >= 200 && status < 300 ? "captive_200" : "waf_block",
+            status
+          );
+        }
         continue;
       }
 

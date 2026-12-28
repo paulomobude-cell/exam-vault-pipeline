@@ -33,49 +33,97 @@ export interface HuntedPoolCache {
 export const HUNTED_POOL_TMP_PATH = "/tmp/exam-vault-hunted-proxies.json";
 
 const DATACENTER_ASN_REGEX =
-  /\b(?:AMAZON|AWS|MICROSOFT|AZURE|GOOGLE|GCP|DIGITALOCEAN|HETZNER|OVH|CONTABO|ORACLE|LINODE|AKAMAI|VULTR|CHOOPA|CONSTANT|ALIBABA|ALICLOUD|TENCENT|CLOUDFLARE|M247|LEASEWEB|SCALEWAY|ONLINE\s*S\.?A\.?S|DATACAMP|CDN77|HOSTINGER|IONOS|KAMATERA|UPCLOUD|TERASWITCH|SHARKTECH|QUASI|FRANTECH|BUYVM|COLOCROSSING|MULTACOM|PSINet|ZENLAYER|HUAWEI\s*CLOUD|SERVERIUS|WORLDSTREAM|MYLOC)\b/i;
+  /\b(?:AMAZON|AWS|MICROSOFT|AZURE|GOOGLE|GCP|DIGITALOCEAN|HETZNER|OVH|CONTABO|ORACLE|LINODE|AKAMAI|VULTR|CHOOPA|CONSTANT|ALIBABA|ALICLOUD|TENCENT|CLOUDFLARE|M247|LEASEWEB|SCALEWAY|ONLINE\s*S\.?A\.?S|DATACAMP|CDN77|HOSTINGER|IONOS|KAMATERA|UPCLOUD|TERASWITCH|SHARKTECH|QUASI|FRANTECH|BUYVM|COLOCROSSING|MULTACOM|PSINet|ZENLAYER|HUAWEI\s*CLOUD|SERVERIUS|WORLDSTREAM|MYLOC|COGENTO)\b/i;
 
 /**
- * Distinguishes an actual WAF block/interstitial page from a normal HTTP 200 content page
- * that merely embeds Cloudflare Web Analytics or a comment-box Turnstile widget.
+ * Detects WAF / Turnstile / captive interstitials regardless of HTML payload size.
+ * Previously `bodyText.length < 18_000` let 25+ KB Cloudflare `window._cf_chl_opt` challenge pages
+ * masquerade as valid HTTP 200 content.
  */
 export function isTrueWafInterstitial(status: number, bodyText: string): boolean {
   if (status === 401 || status === 403 || status === 429 || status === 503) return true;
   if (status < 200 || status >= 400) return true;
 
   const trimmed = bodyText.trim();
-  // Valid JSON array/object on HTTP 200 is never a Cloudflare HTML interstitial
   if ((trimmed.startsWith("[") && trimmed.endsWith("]")) || (trimmed.startsWith("{") && trimmed.endsWith("}"))) {
     return false;
   }
 
-  // Real exam question / article DOM markers on HTTP 200 prove the page succeeded
+  // Hard interstitial signatures that never appear on normal rendered articles/questions
   if (
-    /question-item|question-desc|View\s+Explanation|qmn_quiz_container|mlw_qmn_question|entry-content|post-content|<article\b/i.test(
+    /window\._cf_chl_opt|<form[^>]+id=["']challenge-form["']|cdn-cgi\/challenge-platform\/h\/|cf-browser-verification|sucuri_cloudproxy_js|__ddg_mark_/i.test(
       bodyText
     )
   ) {
-    return false;
+    return true;
   }
 
-  const titleMatch = bodyText.match(/<title[^>]*>([\s\S]{0,160}?)<\/title>/i);
+  const titleMatch = bodyText.match(/<title[^>]*>([\s\S]{0,180}?)<\/title>/i);
   const title = (titleMatch?.[1] ?? "").trim();
   if (
-    /Just a moment|Attention Required|Security Check|Access denied|Checking your browser|Verify you are human|DDOS-GUARD|Sucuri WebSite Firewall/i.test(
+    /Just a moment|Attention Required|Security Check|Access denied|Checking your browser|Verify you are human|One more step|Please Wait\.\.\.|DDOS-GUARD|Sucuri WebSite Firewall/i.test(
       title
     )
   ) {
     return true;
   }
 
-  if (
-    bodyText.length < 18_000 &&
-    /(?:_cf_chl_opt|cf-browser-verification|sucuri_cloudproxy_js|Verify you are human)/i.test(bodyText)
-  ) {
-    return true;
+  return false;
+}
+
+/**
+ * Positive Target-DOM Proof:
+ * Rejects captive/poison HTTP-200 proxy responses (blank shells, router pages, custom bot challenges)
+ * that lack the target website's authentic application markup.
+ */
+export function hasExpectedTargetDom(url: string, status: number, bodyText: string): boolean {
+  if (status === 404 || status === 400) return true;
+  if (status < 200 || status >= 300) return false;
+  if (isTrueWafInterstitial(status, bodyText)) return false;
+
+  const trimmed = bodyText.trim();
+  if (/\/wp-json\//i.test(url)) {
+    return trimmed.startsWith("[") || trimmed.startsWith("{");
   }
 
-  return false;
+  let host = "";
+  try {
+    host = new URL(url).hostname.toLowerCase();
+  } catch {
+    return trimmed.length > 200;
+  }
+
+  if (host.includes("myschool.ng")) {
+    // Must contain authentic Myschool classroom question cards OR the real Myschool classroom filter UI + navbar
+    const hasQuestionCards =
+      /class=["'][^"']*question-item|class=["'][^"']*question-desc|View\s+Explanation|Correct\s+(?:Option|Answer)/i.test(
+        bodyText
+      );
+    const hasAuthenticClassroomChrome =
+      /myschool\.ng\/classroom/i.test(bodyText) &&
+      /<nav\b/i.test(bodyText) &&
+      /exam_type|Filter\s+Questions|Select\s+Subject/i.test(bodyText);
+    return hasQuestionCards || hasAuthenticClassroomChrome;
+  }
+
+  if (host.includes("assure.ng")) {
+    return (
+      /assure\.ng/i.test(bodyText) &&
+      /(?:<article\b|entry-title|entry-content|qmn_quiz_container|mlw_qmn_question|wp-content\/themes\/)/i.test(
+        bodyText
+      )
+    );
+  }
+
+  if (host.includes("passnownow.com")) {
+    return /passnownow\.com/i.test(bodyText) && /(?:<article\b|entry-content|post-content|wp-content)/i.test(bodyText);
+  }
+
+  if (host.includes("myschoolgist.com")) {
+    return /myschoolgist\.com/i.test(bodyText) && /(?:<article\b|entry-content|wp-content)/i.test(bodyText);
+  }
+
+  return trimmed.length > 200;
 }
 
 interface RawCandidate {
@@ -119,7 +167,7 @@ async function fetchTextFast(url: string, timeoutMs = 10_000): Promise<string | 
   try {
     const res = await fetch(url, {
       headers: {
-        "User-Agent": "ExamVaultProxyHunter/3.7 (+https://github.com/paulomobude-cell/exam-vault-pipeline)",
+        "User-Agent": "ExamVaultProxyHunter/3.8 (+https://github.com/paulomobude-cell/exam-vault-pipeline)",
         Accept: "application/json,text/plain,*/*",
       },
       signal: AbortSignal.timeout(timeoutMs),
@@ -320,7 +368,6 @@ function scoreCandidateForShortlist(c: RawCandidate): number {
     }
   }
 
-  // Balance HTTP CONNECT and SOCKS5 relays evenly so Chromium per-context HTTP + raw SOCKS5 both thrive
   if (c.protocol === "http") score += 20;
   else if (c.protocol === "socks5") score += 20;
   else if (c.protocol === "socks4") score += 4;
@@ -334,11 +381,11 @@ function scoreCandidateForShortlist(c: RawCandidate): number {
 }
 
 /**
- * Bandwidth-Realistic Two-Stage Verification:
- *  - Probes `https://myschool.ng/classroom/english-language` (~30-60 KB real HTML) directly first!
- *    If it returns HTTP 200 with real `.question-item` / `View Explanation` markup within 9s, it is immediately
- *    promoted as a verified `waf_piercer` with proven 30+ KB payload throughput (no 20-byte dead-end relays).
- *  - Otherwise falls back to a >=4 KB real HTTPS HTML check on `assure.ng` so every verified relay has real bandwidth.
+ * Strict Positive-DOM Live Verification:
+ *  - Probe 1 (`myschool.ng/classroom/english-language`): ONLY tags `waf_piercer` if the proxy
+ *    delivers real `.question-item` / `.question-desc` AND `View Explanation` question cards!
+ *  - Probe 2 (`assure.ng/category/wassce-practice-test/`): ONLY tags `verified_https` if the proxy
+ *    delivers real `<article>` / `.entry-title` assessment links from `assure.ng`.
  */
 async function verifyCandidateLive(c: RawCandidate): Promise<HuntedProxyEntry | null> {
   const server = `${c.protocol}://${c.host}:${c.port}`;
@@ -354,7 +401,7 @@ async function verifyCandidateLive(c: RawCandidate): Promise<HuntedProxyEntry | 
         Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
         "Accept-Language": "en-NG,en-US;q=0.9,en;q=0.8",
       },
-      timeout: 9_000,
+      timeout: 9_500,
     })
     .catch(() => null);
 
@@ -364,13 +411,18 @@ async function verifyCandidateLive(c: RawCandidate): Promise<HuntedProxyEntry | 
     let tier: ProxyTier | null = null;
     let latencyMs = 0;
 
-    // Probe 1: Direct canary against myschool.ng (tests both TLS throughput >=15KB AND Cloudflare bypass!)
+    // Probe 1: Must return genuine Myschool English classroom question cards
     try {
-      const res1 = await ctx.get("https://myschool.ng/classroom/english-language", { timeout: 9_000 });
+      const probeUrl1 = "https://myschool.ng/classroom/english-language";
+      const res1 = await ctx.get(probeUrl1, { timeout: 9_500 });
       const status1 = res1.status();
       if (status1 >= 200 && status1 < 300) {
         const html1 = await res1.text();
-        if (html1.length > 8_000 && !isTrueWafInterstitial(status1, html1)) {
+        const hasRealClassroomCards =
+          !isTrueWafInterstitial(status1, html1) &&
+          /class=["'][^"']*(?:question-item|question-desc)/i.test(html1) &&
+          /View\s+Explanation/i.test(html1);
+        if (hasRealClassroomCards) {
           tier = "waf_piercer";
           latencyMs = Date.now() - t0;
         }
@@ -379,14 +431,18 @@ async function verifyCandidateLive(c: RawCandidate): Promise<HuntedProxyEntry | 
       // Fall through to Probe 2
     }
 
-    // Probe 2: Secondary check against assure.ng public category HTML (>=8KB real HTML throughput)
+    // Probe 2: Secondary check against assure.ng public category HTML with positive DOM verification
     if (!tier) {
       const t1 = Date.now();
-      const res2 = await ctx.get("https://www.assure.ng/category/wassce-practice-test/", { timeout: 8_500 });
+      const probeUrl2 = "https://www.assure.ng/category/wassce-practice-test/";
+      const res2 = await ctx.get(probeUrl2, { timeout: 9_000 });
       const status2 = res2.status();
       if (status2 >= 200 && status2 < 300) {
         const html2 = await res2.text();
-        if (html2.length > 8_000 && !isTrueWafInterstitial(status2, html2)) {
+        if (
+          hasExpectedTargetDom(probeUrl2, status2, html2) &&
+          /(?:practice-test|assessment|questions)/i.test(html2)
+        ) {
           tier = "verified_https";
           latencyMs = Date.now() - t1;
         }
@@ -443,12 +499,12 @@ export async function huntAndValidateFreeProxies(options: {
     }
   }
 
-  const maxShortlist = options.maxShortlist ?? 130;
+  const maxShortlist = options.maxShortlist ?? 150;
   const targetVerifiedCount = options.targetVerifiedCount ?? 18;
-  const deadlineMs = Date.now() + (options.maxWallClockMs ?? 45_000);
+  const deadlineMs = Date.now() + (options.maxWallClockMs ?? 48_000);
 
   console.log(
-    "[ProxyHunter] Hunting high-throughput HTTPS/SOCKS5 proxies across Monosans, ProxyScrape v4, GeoNode, IPLocate, Proxifly & Proxmint..."
+    "[ProxyHunter] Hunting positive-DOM verified proxies across Monosans, ProxyScrape v4, GeoNode, IPLocate, Proxifly & Proxmint..."
   );
 
   const feedBatches = await Promise.all([
@@ -515,7 +571,7 @@ export async function huntAndValidateFreeProxies(options: {
 
   const verified: HuntedProxyEntry[] = [];
   let probed = 0;
-  const limit = pLimit(26);
+  const limit = pLimit(28);
 
   await Promise.all(
     shortlist.map((cand) =>
@@ -563,7 +619,7 @@ export async function huntAndValidateFreeProxies(options: {
   fs.writeFileSync(HUNTED_POOL_TMP_PATH, JSON.stringify(result, null, 2) + "\n", "utf8");
 
   console.log(
-    `[ProxyHunter] Verified ${result.verifiedCount} high-throughput proxies (${result.wafPiercerCount} myschool.ng WAF-piercers) from ${result.shortlistedProbed}/${result.candidatesFetched} candidates: ${JSON.stringify(byProvider)}`
+    `[ProxyHunter] Verified ${result.verifiedCount} positive-DOM proxies (${result.wafPiercerCount} true myschool.ng card-verified WAF-piercers) from ${result.shortlistedProbed}/${result.candidatesFetched} candidates: ${JSON.stringify(byProvider)}`
   );
 
   return result;

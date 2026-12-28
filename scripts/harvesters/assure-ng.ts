@@ -1,16 +1,10 @@
 import * as cheerio from "cheerio";
 import { RawHarvestedQuestion } from "../lib/types.js";
-import { fetchHtmlWithFallback, isHostCircuitOpen } from "../lib/http.js";
+import { fetchHtmlWithFallback, isHostCircuitOpen, recordHostOutcome } from "../lib/http.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody, normalizeSubjectCode } from "../lib/normalize.js";
 import { extractMcqsFromHtmlArticle } from "./passnownow.js";
 import { loadCursors, recordCursorBlock, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
-/**
- * ASSURE Preparatory Portal (`www.assure.ng`) Public HTML Category Harvester:
- * Replaces `/wp-json/wp/v2/posts` (which returns HTTP 401 on assure.ng) with direct public
- * HTML category archive scraping (`/category/wassce-practice-test/page/{N}/`, etc.) +
- * Quiz And Survey Master (`.mlw_qmn_question` / `.qmn_quiz_container`) DOM extraction.
- */
 const ASSURE_CATEGORY_STREAMS = [
   {
     key: "assure:wassce",
@@ -45,13 +39,12 @@ function extractQsmQuestionsFromAssureHtml(
   const out: RawHarvestedQuestion[] = [];
   const slugId = postUrl.replace(/\/+$/, "").split("/").pop() ?? "post";
 
-  // 1. Quiz And Survey Master (QSM) blocks (`.quiz_section`, `.qmn_question_wrapper`)
   $(".quiz_section, .qmn_question_wrapper").each((idx, sec) => {
     const $sec = $(sec);
     const stemEl = $sec.find(".mlw_qmn_question, .qmn_question_text").first();
     const rawStem = cleanHtmlFragmentToMd(stemEl.length > 0 ? stemEl.html() ?? "" : "");
     const stemMd = rawStem.replace(/^\d{1,3}[.)]\s*/, "").trim();
-    if (stemMd.length < 5) return;
+    if (stemMd.length < 6 || /\*{2,}\s*incomplete\b/i.test(stemMd)) return;
 
     const options: Array<{ key: string; textMd: string }> = [];
     const letters = ["A", "B", "C", "D", "E"];
@@ -92,7 +85,6 @@ function extractQsmQuestionsFromAssureHtml(
 
   if (out.length > 0) return out;
 
-  // 2. Fallback to standard `<ol><li>` or numbered plain-text article parser
   const articleHtml = $(".entry-content, .post-content, article").first().html() ?? html;
   return extractMcqsFromHtmlArticle(titleText, articleHtml, postUrl, `assure:${slugId}`, examHint);
 }
@@ -173,7 +165,7 @@ export async function harvestAssurePortal(
       $("article a, h2 a, h3 a, .entry-title a").each((_, a) => {
         const href = ($(a).attr("href") ?? "").trim();
         if (
-          href.startsWith("https://www.assure.ng/") &&
+          /^https:\/\/(?:www\.)?assure\.ng\//i.test(href) &&
           !/\/category\/|\/tag\/|\/page\/|\/author\/|#/i.test(href) &&
           /questions|assessment|practice-test/i.test(href) &&
           !postLinks.includes(href)
@@ -183,6 +175,25 @@ export async function harvestAssurePortal(
       });
 
       if (postLinks.length === 0) {
+        if (pageNum === 1 && cumulative === 0) {
+          console.warn(
+            `[Assure.ng] 0 assessment links found on page 1 of ${stream.key} — treating as soft block instead of completed.`
+          );
+          recordHostOutcome(catUrl, true);
+          await recordCursorBlock(
+            {
+              cursorKey: stream.key,
+              source: "assure",
+              subjectCode: "MULTI",
+              examBody: stream.examHint,
+              nextPage: pageNum,
+              totalHarvested: cumulative,
+            },
+            existing
+          );
+          break;
+        }
+
         await upsertCursor({
           cursorKey: stream.key,
           source: "assure",

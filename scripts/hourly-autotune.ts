@@ -21,12 +21,20 @@ interface AutotuneEvent {
 
 const CONFIG_PATH = path.resolve("vault/ledger/runtime-config.json");
 const LOG_PATH = path.resolve("vault/ledger/autotune-log.json");
-const PROXY_HUNTER_BOOTSTRAP_REV = "3.7.0-http200-waf-fix";
+const PROXY_HUNTER_BOOTSTRAP_REV = "3.8.0-positive-dom-proof";
 
 async function main() {
+  // 0. Sanitize blank-option/incomplete Qs, reroute BIO->PHY, link sam-oye WebP diagrams & rebuild SQL batches
   const cleanStats = await ensureVaultSanitized({ force: false, updateTelemetry: false });
 
-  const hunted = await huntAndValidateFreeProxies();
+  const preCfg = loadRuntimeConfigSync();
+  const isFirstV38Boot = preCfg.proxyHunterBootstrapRev !== PROXY_HUNTER_BOOTSTRAP_REV;
+  if (isFirstV38Boot) {
+    // Wipe previous proxy-health ledger containing captive HTTP-200 relays (e.g. hunt_13e924d8)
+    proxyPoolManager.resetPoisonedHistorySync();
+  }
+
+  const hunted = await huntAndValidateFreeProxies({ forceRefresh: isFirstV38Boot });
   proxyPoolManager.reloadFromSources();
   proxyPoolManager.flushToDiskSync();
 
@@ -40,16 +48,17 @@ async function main() {
 
   if (cleanStats.ran) {
     changes.push(
-      `Sanitized vault (-${cleanStats.purgedQuestions} synthetic Rila Qs, rebuilt ${cleanStats.sqlBatchesRebuilt} clean SQL batches).`
+      `Sanitized v3.8 (${cleanStats.reroutedBioToPhy} BIO->PHY rerouted, -${cleanStats.purgedQuestions} blank-option/incomplete Qs, +${cleanStats.diagramsLinked} WebP diagrams, ${cleanStats.sqlBatchesRebuilt} SQL batches).`
     );
   }
 
   if (hunted.verifiedCount > 0) {
     changes.push(
-      `Hunted ${hunted.verifiedCount} high-throughput proxies (${hunted.wafPiercerCount} myschool.ng WAF-piercers across ${Object.keys(hunted.byProvider).join(",")}).`
+      `Hunted ${hunted.verifiedCount} positive-DOM proxies (${hunted.wafPiercerCount} card-verified myschool.ng WAF-piercers across ${Object.keys(hunted.byProvider).join(",")}).`
     );
   }
 
+  // 1. Compact completed gh-tree:<repo>:<subfile> cursors into their repo-level :__ALL__ summaries
   const completedTreePrefixes = new Set(
     rawCursors
       .filter((c) => c.cursorKey.startsWith("gh-tree:") && c.cursorKey.endsWith(":__ALL__") && c.status === "completed")
@@ -79,16 +88,34 @@ async function main() {
   }
 
   if (removedBloat > 0) {
-    changes.push(`Compacted cursor ledger (-${removedBloat} retired/sub-file entries).`);
+    changes.push(`Compacted cursor ledger (-${removedBloat} completed sub-file entries).`);
   }
 
-  // Unlock all falsely HTTP-200-blocked cursors once on v3.7.0 boot
-  const isFirstHttp200FixBoot = cfg.proxyHunterBootstrapRev !== PROXY_HUNTER_BOOTSTRAP_REV;
+  // 2. Heal zero-harvest captive-200 web cursors & unlock ready backoff cursors
+  let healedZeroHarvestWeb = 0;
   let unlockedReady = 0;
   let quarantinedCount = 0;
 
   for (const c of compacted) {
-    if (isFirstHttp200FixBoot && (c.status === "blocked" || c.status === "asn_quarantined")) {
+    const isWebSource = c.source !== "github-datasets" && c.source !== "inbox";
+    const isCoreClassroomZero =
+      c.source === "public-classroom" &&
+      c.status === "completed" &&
+      c.totalHarvested === 0 &&
+      (c.examBody === "JAMB" || c.examBody === "WAEC" || c.examBody === "NECO");
+
+    // Heal web cursors poisoned by captive HTTP-200 proxy responses (completed with 0 harvested)
+    if (isWebSource && c.status === "completed" && c.totalHarvested === 0 && (isFirstV38Boot || isCoreClassroomZero)) {
+      c.status = "active";
+      c.nextPage = 1;
+      c.consecutiveBlocks = 0;
+      c.nextRetryAfter = null;
+      c.updatedAt = new Date().toISOString();
+      healedZeroHarvestWeb++;
+      continue;
+    }
+
+    if (isFirstV38Boot && (c.status === "blocked" || c.status === "asn_quarantined")) {
       c.status = "active";
       c.consecutiveBlocks = 0;
       c.nextRetryAfter = null;
@@ -140,16 +167,21 @@ async function main() {
     }
   }
 
-  if (isFirstHttp200FixBoot) {
+  if (isFirstV38Boot) {
     cfg.proxyHunterBootstrapRev = PROXY_HUNTER_BOOTSTRAP_REV;
   }
 
+  if (healedZeroHarvestWeb > 0) {
+    changes.push(`Healed ${healedZeroHarvestWeb} zero-harvest captive-200 web cursor(s) back to 'active' p.1.`);
+  }
   if (quarantinedCount > 0) {
     changes.push(`Quarantined ${quarantinedCount} unproxied datacenter cursor(s) for 24h.`);
   }
-  if (unlockedReady > 0) {
+  if (unlockedReady > 0 || healedZeroHarvestWeb > 0) {
     cfg.userAgentIndex = (cfg.userAgentIndex + 1) % USER_AGENT_POOL.length;
-    changes.push(`Unlocked ${unlockedReady} cursor(s) with v3.7 HTTP-200 WAF fix & UA #${cfg.userAgentIndex}.`);
+    if (unlockedReady > 0) {
+      changes.push(`Unlocked ${unlockedReady} cooled-down cursor(s) & rotated UA to #${cfg.userAgentIndex}.`);
+    }
   }
 
   await saveCursors(compacted);

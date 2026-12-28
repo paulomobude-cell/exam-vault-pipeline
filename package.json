@@ -1,12 +1,13 @@
 {
   "name": "exam-vault-pipeline",
-  "version": "3.7.0",
-  "description": "Zero-secret GitHub-Actions question harvester with true-interstitial WAF detector, bandwidth-probed proxy hunter, sam-oye master branch papers, and sharded GitHub vault.",
+  "version": "3.8.0",
+  "description": "Zero-secret GitHub-Actions question harvester with positive-DOM proxy verification, variable-scoped ques.py parser, blank-option sanitizer, and historical WebP diagram linker.",
   "private": false,
   "license": "MIT",
   "type": "module",
   "scripts": {
     "hunt-proxies": "tsx -e \"import('./scripts/lib/proxy-hunter.js').then(m => m.huntAndValidateFreeProxies({ forceRefresh: true }))\"",
+    "link-diagrams": "tsx scripts/link-sam-oye-diagrams.ts",
     "clean": "tsx scripts/clean-vault.ts --force",
     "autotune": "tsx scripts/hourly-autotune.ts",
     "harvest": "tsx scripts/ingest-cli.ts",

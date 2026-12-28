@@ -63,7 +63,14 @@ const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
   { cursorKey: "gh:Exampadi:seed:07", rawUrl: "https://raw.githubusercontent.com/zero7065/Exampadi/main/scripts/seed-data/batch-07-waec-neco.json", defaultExam: "WAEC" },
   { cursorKey: "gh:Exampadi:seed:08", rawUrl: "https://raw.githubusercontent.com/zero7065/Exampadi/main/scripts/seed-data/batch-08-neco.json", defaultExam: "NECO" },
   { cursorKey: "gh:Exampadi:seed:09", rawUrl: "https://raw.githubusercontent.com/zero7065/Exampadi/main/scripts/seed-data/batch-09-theory.json", defaultExam: "WAEC" },
+  { cursorKey: "gh:sam-oye:root-biology", rawUrl: "https://raw.githubusercontent.com/sam-oye/questions/master/biology.json", defaultSubject: "BIO", defaultExam: "JAMB" },
+  { cursorKey: "gh:sam-oye:root-wques2010bio", rawUrl: "https://raw.githubusercontent.com/sam-oye/questions/master/wques2010bioupdate.json", defaultSubject: "BIO", defaultExam: "WAEC" },
+  { cursorKey: "gh:sam-oye:root-wques2018bio", rawUrl: "https://raw.githubusercontent.com/sam-oye/questions/master/wques2018bioupdate.json", defaultSubject: "BIO", defaultExam: "WAEC" },
 ];
+
+const SAM_OYE_ALL_QUES_PY_CURSOR = "gh:sam-oye:all-ques-py";
+const SAM_OYE_ALL_QUES_PY_URL =
+  "https://raw.githubusercontent.com/sam-oye/questions/master/subject/all%20question%20in%20python/ques.py";
 
 const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
   {
@@ -136,6 +143,113 @@ function sanitizeLatexOcrArtifacts(str: string): string {
     .trim();
 }
 
+/**
+ * Extracts explicit subject token from compound filenames / Python variable names
+ * such as `questionsphy2007`, `jques1994com`, `jques1980chrpix_url`, `wqueschem2015`, `jquestionsbio2003`.
+ * Returns `""` when no unambiguous subject token is present so callers never guess blindly.
+ */
+export function inferSubjectFromIdentifier(rawIdent: string): string {
+  const direct = normalizeSubjectCode(rawIdent);
+  if (direct) return direct;
+
+  const stripped = rawIdent
+    .toLowerCase()
+    .replace(/\.(?:json|py|ts|txt)$/i, "")
+    .replace(/\(\d+\)/g, "")
+    .replace(/^(?:jquestions|wquestions|nquestions|questions|jques|wques|nques|ques)/i, "")
+    .replace(/(?:pix_url|pix|url|update|duplicate)/gi, "")
+    .replace(/\d+/g, "")
+    .replace(/[^a-z]+/g, "");
+
+  if (!stripped) return "";
+
+  const TOKEN_MAP: Record<string, string> = {
+    phy: "PHY",
+    phys: "PHY",
+    physics: "PHY",
+    chem: "CHM",
+    chm: "CHM",
+    chemistry: "CHM",
+    mth: "MTH",
+    math: "MTH",
+    maths: "MTH",
+    mathematics: "MTH",
+    furmth: "FUR_MTH",
+    furthermath: "FUR_MTH",
+    bio: "BIO",
+    biol: "BIO",
+    biology: "BIO",
+    biologies: "BIO",
+    geo: "GEO",
+    geog: "GEO",
+    geography: "GEO",
+    eco: "ECO",
+    econ: "ECO",
+    economics: "ECO",
+    gov: "GOV",
+    govt: "GOV",
+    government: "GOV",
+    chr: "CRS",
+    crk: "CRS",
+    crs: "CRS",
+    irk: "IRS",
+    irs: "IRS",
+    com: "COM",
+    comm: "COM",
+    commerce: "COM",
+    lit: "LIT",
+    literature: "LIT",
+    englishlit: "LIT",
+    acc: "ACC",
+    acct: "ACC",
+    accounts: "ACC",
+    accounting: "ACC",
+    agr: "AGR",
+    agric: "AGR",
+    agriculture: "AGR",
+    eng: "ENG",
+    engli: "ENG",
+    english: "ENG",
+    civ: "CIV",
+    civic: "CIV",
+    his: "HIS",
+    hist: "HIS",
+    history: "HIS",
+    csc: "CSC",
+    comp: "CSC",
+    computer: "CSC",
+    dpr: "DPR",
+    fre: "FRE",
+    french: "FRE",
+    yor: "YOR",
+    yoruba: "YOR",
+    igb: "IGB",
+    igbo: "IGB",
+    hau: "HAU",
+    hausa: "HAU",
+  };
+
+  if (TOKEN_MAP[stripped]) return TOKEN_MAP[stripped];
+  return normalizeSubjectCode(stripped);
+}
+
+export function inferMetaFromIdentifier(varName: string): { subject: string; exam: string; year: number } {
+  const lower = varName.toLowerCase();
+  const yearMatch = lower.match(/(19[789]\d|20[012]\d)/);
+  const year = yearMatch ? Number.parseInt(yearMatch[1], 10) : 0;
+
+  let exam = "JAMB";
+  if (/^(?:nques|nquestions)|neco/i.test(lower)) exam = "NECO";
+  else if (/^(?:wques|wquestions)|waec|^questions(?:bio|phy|chem|chm|mth|math|geo|gov|eco|chr|eng)/i.test(lower)) {
+    exam = "WAEC";
+  } else if (/putme|post/i.test(lower)) {
+    exam = "POST_UTME";
+  }
+
+  const subject = inferSubjectFromIdentifier(varName);
+  return { subject, exam, year };
+}
+
 export function normalizeArbitraryJsonItem(
   item: any,
   sourcePrefix: string,
@@ -150,9 +264,10 @@ export function normalizeArbitraryJsonItem(
       item.question ?? item.stem ?? item.q ?? item.questionText ?? item.prompt ?? item.body ?? item.text ?? ""
     ).trim()
   );
-  if (!rawStem || rawStem.length < 4) return null;
+  if (!rawStem || rawStem.length < 6 || /\*{2,}\s*incomplete\b/i.test(rawStem)) return null;
   const stemMd =
     /<[a-z][\s\S]*>|\\[\(\[]/i.test(rawStem) ? cleanHtmlFragmentToMd(rawStem) : rawStem;
+  if (stemMd.trim().length < 6 || /\*{2,}\s*incomplete\b/i.test(stemMd)) return null;
 
   const options: Array<{ key: string; textMd: string }> = [];
   const letters = ["A", "B", "C", "D", "E"];
@@ -236,6 +351,20 @@ export function normalizeArbitraryJsonItem(
         if (matchedOpt) answerKey = matchedOpt.key;
       }
     }
+  }
+
+  // Quality Gate: reject broken MCQs whose option values were empty whitespace (diagram-only shells)
+  // or whose keyed answer letter A-E is missing from the non-empty options list.
+  const hadRawOptionsField =
+    rawOpts !== null ||
+    ["optionA", "optionB", "optionC", "optionD", "a", "b", "c", "d"].some((k) => k in item);
+  const hasLetterMcqKey = Boolean(answerKey && /^[A-E]$/.test(answerKey));
+
+  if ((hadRawOptionsField || hasLetterMcqKey) && options.length < 2) {
+    return null;
+  }
+  if (hasLetterMcqKey && !options.some((o) => o.key === answerKey)) {
+    return null;
   }
 
   const subjectCode =
@@ -325,15 +454,20 @@ function extractQuestionArrayFromJson(
 
 function parsePythonQuestionDicts(pySource: string): any[] {
   const out: any[] = [];
-  const dictBlocks = pySource.match(/\{[^{}]*['"]question['"]\s*:[^{}]*(?:\{[^{}]*\}[^{}]*)?\}/g) ?? [];
+  // Linear O(N) non-backtracking scan matching single-level nested Python dicts regardless of key order
+  const dictBlocks = pySource.match(/\{[^{}]*\{[^{}]*\}[^{}]*\}/g) ?? [];
 
   for (const block of dictBlocks) {
-    const qMatch = block.match(/['"]question['"]\s*:\s*(['"])((?:\\.|(?!\1)[\s\S])*?)\1\s*,/);
+    if (!/['"]question['"]\s*:/.test(block)) continue;
+    const qMatch = block.match(/['"]question['"]\s*:\s*(['"])((?:\\.|(?!\1)[\s\S])*?)\1/);
     if (!qMatch) continue;
 
     const ansMatch = block.match(/['"]answers?['"]\s*:\s*['"]([A-Ea-e])['"]/);
     const typeMatch = block.match(/['"]type['"]\s*:\s*['"]([a-zA-Z0-9_-]+)['"]/);
+    const subjMatch = block.match(/['"]subject['"]\s*:\s*['"]([a-zA-Z0-9_\s-]+)['"]/);
+    const topicMatch = block.match(/['"]topic['"]\s*:\s*(['"])((?:\\.|(?!\1)[\s\S])*?)\1/);
     const yearMatch = block.match(/['"]year['"]\s*:\s*['"]?(\d{4})['"]?/);
+    const numMatch = block.match(/['"]num['"]\s*:\s*['"]?(\d{1,3})['"]?/);
     const optsBlockMatch = block.match(/['"]options['"]\s*:\s*\{([\s\S]*?)\}/);
 
     const options: Record<string, string> = {};
@@ -351,36 +485,123 @@ function parsePythonQuestionDicts(pySource: string): any[] {
       options,
       answer: ansMatch ? ansMatch[1].toUpperCase() : null,
       type: typeMatch ? typeMatch[1] : undefined,
+      subject: subjMatch ? subjMatch[1].trim() : undefined,
+      topic: topicMatch ? topicMatch[2].trim() : undefined,
       year: yearMatch ? Number(yearMatch[1]) : undefined,
+      num: numMatch ? Number(numMatch[1]) : undefined,
     });
   }
   return out;
 }
 
+/**
+ * Variable-aware parser for `sam-oye/questions/subject/all question in python/ques.py` (1.52 MB).
+ * Splits by top-level variable assignment (`jques2020bio = [...]`, `wqueschem2008 = [...]`, etc.),
+ * derives `(subject, exam, year)` per variable name (or per-dict `'subject'` key), and refuses to
+ * guess a fallback subject for untagged blocks so zero cross-subject contamination can occur.
+ */
+export function parseVariableScopedPythonBundle(
+  pySource: string,
+  cursorPrefix: string
+): { questions: RawHarvestedQuestion[]; variablesParsed: number; skippedUntagged: number } {
+  const assignRegex = /^[ \t]*([A-Za-z_][A-Za-z0-9_]*)[ \t]*=[ \t]*\[/gm;
+  const headers: Array<{ varName: string; offset: number }> = [];
+  let m: RegExpExecArray | null;
+  while ((m = assignRegex.exec(pySource)) !== null) {
+    headers.push({ varName: m[1], offset: m.index });
+  }
+
+  const sections =
+    headers.length > 0
+      ? headers.map((h, i) => ({
+          varName: h.varName,
+          slice: pySource.slice(h.offset, i + 1 < headers.length ? headers[i + 1].offset : pySource.length),
+        }))
+      : [{ varName: "bundle", slice: pySource }];
+
+  const questions: RawHarvestedQuestion[] = [];
+  let variablesParsed = 0;
+  let skippedUntagged = 0;
+
+  for (const sec of sections) {
+    const varMeta = inferMetaFromIdentifier(sec.varName);
+    const rawItems = parsePythonQuestionDicts(sec.slice);
+    if (rawItems.length === 0) continue;
+    variablesParsed++;
+
+    rawItems.forEach((item, idx) => {
+      const explicitSubj = item.subject ? inferSubjectFromIdentifier(String(item.subject)) : "";
+      const resolvedSubj = explicitSubj || varMeta.subject;
+      if (!resolvedSubj) {
+        skippedUntagged++;
+        return;
+      }
+
+      const enriched = {
+        ...item,
+        subject: resolvedSubj,
+        year: item.year || varMeta.year || 0,
+        type: item.type || varMeta.exam || "JAMB",
+      };
+      const q = normalizeArbitraryJsonItem(
+        enriched,
+        `${cursorPrefix}:${sec.varName}`,
+        idx,
+        resolvedSubj,
+        enriched.type
+      );
+      if (q) questions.push(q);
+    });
+  }
+
+  return { questions, variablesParsed, skippedUntagged };
+}
+
 function inferMetaFromRepoPath(filePath: string): { subject: string; exam: string; year: number } {
   const lower = filePath.toLowerCase();
-  const yearMatch = lower.match(/(19[789]\d|20[012]\d)/);
+  const baseFile = filePath.split("/").pop() ?? "";
+  const yearMatch = baseFile.match(/(19[789]\d|20[012]\d)/) ?? lower.match(/(19[789]\d|20[012]\d)/);
   const year = yearMatch ? Number.parseInt(yearMatch[1], 10) : 0;
 
   let exam = "JAMB";
-  if (lower.includes("neco")) exam = "NECO";
-  else if (lower.includes("waec") || /\/wques|\/questions[a-z]+\d{4}/i.test(lower)) exam = "WAEC";
+  if (lower.includes("neco") || /^nques/i.test(baseFile)) exam = "NECO";
+  else if (lower.includes("waec") || /^(?:wques|questions[a-z]+\d{4})/i.test(baseFile)) exam = "WAEC";
   else if (lower.includes("faculty") || lower.includes("putme") || lower.includes("post")) exam = "POST_UTME";
 
-  const baseName = (filePath.split("/").pop() ?? "")
+  const baseName = baseFile
     .replace(/\.(?:json|py)$/i, "")
     .replace(/^(?:jamb|waec|neco)[-_]/i, "")
     .replace(/[-_]p\d+$/i, "");
 
-  let subject = normalizeSubjectCode(baseName);
+  // Filename subject tokens MUST take precedence over parent folder names
+  // (fixes e.g. `subject/uploaded/biology/waec/questionsphy2007.py` -> PHY, `jques1994com.py` -> COM)
+  let subject = inferSubjectFromIdentifier(baseName);
 
   if (!subject) {
     const segments = lower.split(/[\/\-_.]+/);
     for (const seg of segments) {
-      if (["jamb", "waec", "neco", "json", "public", "data", "banks", "subject", "uploaded", "apps", "server", "exams", "py", "src", "questions"].includes(seg)) {
+      if (
+        [
+          "jamb",
+          "waec",
+          "neco",
+          "json",
+          "public",
+          "data",
+          "banks",
+          "subject",
+          "uploaded",
+          "apps",
+          "server",
+          "exams",
+          "py",
+          "src",
+          "questions",
+        ].includes(seg)
+      ) {
         continue;
       }
-      const mapped = normalizeSubjectCode(seg);
+      const mapped = inferSubjectFromIdentifier(seg);
       if (mapped) {
         subject = mapped;
         break;
@@ -388,31 +609,18 @@ function inferMetaFromRepoPath(filePath: string): { subject: string; exam: strin
     }
   }
 
-  if (!subject) {
-    if (/chem/.test(lower)) subject = "CHM";
-    else if (/phy/.test(lower)) subject = "PHY";
-    else if (/mth|math/.test(lower)) subject = "MTH";
-    else if (/bio/.test(lower)) subject = "BIO";
-    else if (/geo/.test(lower)) subject = "GEO";
-    else if (/econ/.test(lower)) subject = "ECO";
-    else if (/gov/.test(lower)) subject = "GOV";
-    else if (/crk|crs|christian/.test(lower)) subject = "CRS";
-    else subject = "ENG";
-  }
-
-  return { subject, exam, year };
+  return { subject: subject || "ENG", exam, year };
 }
 
 async function fetchGithubRepoTreeFiles(target: GithubTreeRepoTarget): Promise<string[]> {
   const headers: Record<string, string> = {
     Accept: "application/vnd.github+json",
-    "User-Agent": "ExamVaultHarvester/3.7",
+    "User-Agent": "ExamVaultHarvester/3.8",
   };
   if (process.env.GH_TOKEN) {
     headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
   }
 
-  // Try configured branch first, then auto-fallback between main/master so 404s never strand a repo
   const branchesToTry = target.branch === "master" ? ["master", "main"] : ["main", "master"];
   for (const br of branchesToTry) {
     const treeUrl = `https://api.github.com/repos/${target.owner}/${target.repo}/git/trees/${br}?recursive=1`;
@@ -449,6 +657,7 @@ export async function harvestGithubDatasets(
   let keyConflicts = 0;
   let hasMoreWork = false;
 
+  // 1. Seed direct GitHub JSON files
   for (const src of SEED_GITHUB_FILES) {
     if (completedKeys.has(src.cursorKey)) continue;
     if (Date.now() >= deadlineEpochMs) {
@@ -481,6 +690,7 @@ export async function harvestGithubDatasets(
       clonesLinked += stats.clonesLinked;
       keyConflicts += stats.keyConflicts;
 
+      completedKeys.add(src.cursorKey);
       await upsertCursor({
         cursorKey: src.cursorKey,
         source: "github-datasets",
@@ -491,12 +701,52 @@ export async function harvestGithubDatasets(
         status: "completed",
         updatedAt: new Date().toISOString(),
       });
-      console.log(`[GitHubDataset] ${src.cursorKey}: ${normalized.length} parsed (+${stats.newCanonical} new)`);
+      console.log(
+        `[GitHubDataset] ${src.cursorKey}: ${normalized.length} parsed (+${stats.newCanonical} new, ${stats.clonesLinked} clones)`
+      );
     } catch (err) {
       console.warn(`[GitHubDataset] Failed ${src.cursorKey}:`, err);
     }
   }
 
+  // 2. Variable-aware 1.52 MB `sam-oye/questions` master Python bundle (`subject/all question in python/ques.py`)
+  if (!completedKeys.has(SAM_OYE_ALL_QUES_PY_CURSOR) && Date.now() < deadlineEpochMs) {
+    try {
+      console.log("[GitHubDataset] Fetching variable-scoped sam-oye master ques.py bundle (1.52 MB)...");
+      const res = await fetch(SAM_OYE_ALL_QUES_PY_URL, { signal: AbortSignal.timeout(35_000) });
+      if (res.ok) {
+        const pyText = await res.text();
+        const { questions, variablesParsed, skippedUntagged } = parseVariableScopedPythonBundle(
+          pyText,
+          SAM_OYE_ALL_QUES_PY_CURSOR
+        );
+        const stats = await ingestor.ingestBatch(questions);
+        fetched += questions.length;
+        newCanonical += stats.newCanonical;
+        clonesLinked += stats.clonesLinked;
+        keyConflicts += stats.keyConflicts;
+
+        completedKeys.add(SAM_OYE_ALL_QUES_PY_CURSOR);
+        await upsertCursor({
+          cursorKey: SAM_OYE_ALL_QUES_PY_CURSOR,
+          source: "github-datasets",
+          subjectCode: "MULTI",
+          examBody: "MULTI",
+          nextPage: 1,
+          totalHarvested: questions.length,
+          status: "completed",
+          updatedAt: new Date().toISOString(),
+        });
+        console.log(
+          `[GitHubDataset] ${SAM_OYE_ALL_QUES_PY_CURSOR}: ${questions.length} valid Qs across ${variablesParsed} paper var(s) (+${stats.newCanonical} new, ${stats.clonesLinked} clones, ${skippedUntagged} untagged skipped)`
+        );
+      }
+    } catch (err) {
+      console.warn(`[GitHubDataset] Failed ${SAM_OYE_ALL_QUES_PY_CURSOR}:`, err);
+    }
+  }
+
+  // 3. Recursive GitHub repository tree targets
   for (const target of TREE_REPO_TARGETS) {
     const repoDoneKey = `${target.cursorKeyPrefix}:__ALL__`;
     if (completedKeys.has(repoDoneKey)) continue;
@@ -529,35 +779,44 @@ export async function harvestGithubDatasets(
         const text = await res.text();
         const inferred = inferMetaFromRepoPath(relPath);
 
-        let rawItems: any[] = [];
-        let topExam: string | undefined;
-        let topSubject: string | undefined;
-        let topYear: number | undefined;
+        const normalized: RawHarvestedQuestion[] = [];
 
         if (target.isPythonDictLiteral) {
-          rawItems = parsePythonQuestionDicts(text);
+          const parsedPy = parseVariableScopedPythonBundle(text, fileCursorKey);
+          if (parsedPy.questions.length > 0) {
+            normalized.push(...parsedPy.questions);
+          } else {
+            const fallbackDicts = parsePythonQuestionDicts(text);
+            fallbackDicts.forEach((item, idx) => {
+              const enriched = inferred.year && !item.year ? { ...item, year: inferred.year } : item;
+              const q = normalizeArbitraryJsonItem(
+                enriched,
+                fileCursorKey,
+                idx,
+                inferred.subject,
+                item.type ?? inferred.exam
+              );
+              if (q) normalized.push(q);
+            });
+          }
         } else {
           const parsed = JSON.parse(text);
           const ext = extractQuestionArrayFromJson(parsed);
-          rawItems = ext.items;
-          topExam = ext.topExam;
-          topSubject = ext.topSubject;
-          topYear = ext.topYear;
+          ext.items.forEach((item, idx) => {
+            const enriched =
+              (ext.topYear || inferred.year) && !item.year
+                ? { ...item, year: ext.topYear || inferred.year }
+                : item;
+            const q = normalizeArbitraryJsonItem(
+              enriched,
+              fileCursorKey,
+              idx,
+              ext.topSubject ?? inferred.subject,
+              ext.topExam ?? inferred.exam
+            );
+            if (q) normalized.push(q);
+          });
         }
-
-        const normalized: RawHarvestedQuestion[] = [];
-        rawItems.forEach((item, idx) => {
-          const enriched =
-            (topYear || inferred.year) && !item.year ? { ...item, year: topYear || inferred.year } : item;
-          const q = normalizeArbitraryJsonItem(
-            enriched,
-            fileCursorKey,
-            idx,
-            topSubject ?? inferred.subject,
-            topExam ?? inferred.exam
-          );
-          if (q) normalized.push(q);
-        });
 
         const stats = await ingestor.ingestBatch(normalized);
         fetched += normalized.length;
