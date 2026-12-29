@@ -1,0 +1,24 @@
+{
+  "tag": "pool:needs-answer",
+  "shippedIds": [],
+  "batches": [
+    {
+      "label": "batch-001-5k",
+      "sent": 5000,
+      "insertedQuestions": 5000,
+      "insertedOptions": 20000,
+      "insertedTags": 5000,
+      "skippedCollisions": 0,
+      "subjects": {
+        "ACC": 2757,
+        "AGR": 2243
+      }
+    },
+    {
+      "label": "batch-001-5k-REVERTED",
+      "deletedQuestions": 5000,
+      "deletedOptions": 20000,
+      "deletedTags": 5000
+    }
+  ]
+}

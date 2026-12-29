@@ -1,0 +1,381 @@
+{
+  "schemaVersion": "2.2.0-split-obj-theory",
+  "exportedAt": "2026-12-29T09:40:33.089363+00:00",
+  "isolatedFromHarvester": true,
+  "eduprepDbReadOnlyDedupe": true,
+  "totals": {
+    "cleanVaultQuestions": 94706,
+    "deduplicatedAgainstEduprepDb": 21040,
+    "netNewQuestions": 72522,
+    "objQuestions": 70666,
+    "theoryQuestions": 1856,
+    "appearances": 88728,
+    "passages": 673,
+    "manuallyLabeled": 72522,
+    "remainingToLabel": 0,
+    "batchFiles": 52,
+    "wrongSubjectFlags": 234,
+    "brokenQuarantined": 1144,
+    "totalNetNewBeforeQuarantine": 73666,
+    "crossSubjectRehomed": 234
+  },
+  "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
+  "passagesFile": "passages.json",
+  "subjects": [
+    {
+      "subjectCode": "ENG",
+      "netNewQuestions": 10452,
+      "skippedAlreadyInEduprep": 2825,
+      "manuallyLabeled": 10452,
+      "batchFiles": [
+        "batches/ENG-batch-001.json",
+        "batches/ENG-batch-002.json",
+        "batches/ENG-batch-003.json",
+        "batches/ENG-batch-004.json",
+        "batches/ENG-batch-005.json",
+        "batches/ENG-batch-006.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 124,
+      "objQuestions": 10191,
+      "theoryQuestions": 261
+    },
+    {
+      "subjectCode": "BIO",
+      "netNewQuestions": 6371,
+      "skippedAlreadyInEduprep": 2829,
+      "manuallyLabeled": 6371,
+      "batchFiles": [
+        "batches/BIO-batch-001.json",
+        "batches/BIO-batch-002.json",
+        "batches/BIO-batch-003.json",
+        "batches/BIO-batch-004.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 128,
+      "objQuestions": 6273,
+      "theoryQuestions": 98
+    },
+    {
+      "subjectCode": "MTH",
+      "netNewQuestions": 5249,
+      "skippedAlreadyInEduprep": 1267,
+      "manuallyLabeled": 5249,
+      "batchFiles": [
+        "batches/MTH-batch-001.json",
+        "batches/MTH-batch-002.json",
+        "batches/MTH-batch-003.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 171,
+      "objQuestions": 5210,
+      "theoryQuestions": 39
+    },
+    {
+      "subjectCode": "CHM",
+      "netNewQuestions": 4922,
+      "skippedAlreadyInEduprep": 740,
+      "manuallyLabeled": 4922,
+      "batchFiles": [
+        "batches/CHM-batch-001.json",
+        "batches/CHM-batch-002.json",
+        "batches/CHM-batch-003.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 44,
+      "objQuestions": 4921,
+      "theoryQuestions": 1
+    },
+    {
+      "subjectCode": "ECO",
+      "netNewQuestions": 4826,
+      "skippedAlreadyInEduprep": 2830,
+      "manuallyLabeled": 4826,
+      "batchFiles": [
+        "batches/ECO-batch-001.json",
+        "batches/ECO-batch-002.json",
+        "batches/ECO-batch-003.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 59,
+      "objQuestions": 4490,
+      "theoryQuestions": 336
+    },
+    {
+      "subjectCode": "GEO",
+      "netNewQuestions": 4476,
+      "skippedAlreadyInEduprep": 1545,
+      "manuallyLabeled": 4476,
+      "batchFiles": [
+        "batches/GEO-batch-001.json",
+        "batches/GEO-batch-002.json",
+        "batches/GEO-batch-003.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 399,
+      "objQuestions": 4046,
+      "theoryQuestions": 430
+    },
+    {
+      "subjectCode": "CRS",
+      "netNewQuestions": 4700,
+      "skippedAlreadyInEduprep": 2083,
+      "manuallyLabeled": 4700,
+      "batchFiles": [
+        "batches/CRS-batch-001.json",
+        "batches/CRS-batch-002.json",
+        "batches/CRS-batch-003.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 8,
+      "objQuestions": 4352,
+      "theoryQuestions": 348
+    },
+    {
+      "subjectCode": "GOV",
+      "netNewQuestions": 4613,
+      "skippedAlreadyInEduprep": 3079,
+      "manuallyLabeled": 4613,
+      "batchFiles": [
+        "batches/GOV-batch-001.json",
+        "batches/GOV-batch-002.json",
+        "batches/GOV-batch-003.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 4,
+      "objQuestions": 4272,
+      "theoryQuestions": 341
+    },
+    {
+      "subjectCode": "PHY",
+      "netNewQuestions": 4431,
+      "skippedAlreadyInEduprep": 1049,
+      "manuallyLabeled": 4431,
+      "batchFiles": [
+        "batches/PHY-batch-001.json",
+        "batches/PHY-batch-002.json",
+        "batches/PHY-batch-003.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 36,
+      "objQuestions": 4430,
+      "theoryQuestions": 1
+    },
+    {
+      "subjectCode": "LIT",
+      "netNewQuestions": 3928,
+      "skippedAlreadyInEduprep": 544,
+      "manuallyLabeled": 3928,
+      "batchFiles": [
+        "batches/LIT-batch-001.json",
+        "batches/LIT-batch-002.json",
+        "batches/LIT-batch-003.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 87,
+      "objQuestions": 3927,
+      "theoryQuestions": 1
+    },
+    {
+      "subjectCode": "COM",
+      "netNewQuestions": 3820,
+      "skippedAlreadyInEduprep": 701,
+      "manuallyLabeled": 3820,
+      "batchFiles": [
+        "batches/COM-batch-001.json",
+        "batches/COM-batch-002.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 9,
+      "objQuestions": 3820,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "AGR",
+      "netNewQuestions": 3435,
+      "skippedAlreadyInEduprep": 610,
+      "manuallyLabeled": 3435,
+      "batchFiles": [
+        "batches/AGR-batch-001.json",
+        "batches/AGR-batch-002.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 0,
+      "objQuestions": 3435,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "ACC",
+      "netNewQuestions": 2816,
+      "skippedAlreadyInEduprep": 915,
+      "manuallyLabeled": 2816,
+      "batchFiles": [
+        "batches/ACC-batch-001.json",
+        "batches/ACC-batch-002.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 36,
+      "objQuestions": 2816,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "CSC",
+      "netNewQuestions": 1955,
+      "skippedAlreadyInEduprep": 6,
+      "manuallyLabeled": 1955,
+      "batchFiles": [
+        "batches/CSC-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 6,
+      "objQuestions": 1955,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "CIV",
+      "netNewQuestions": 1561,
+      "skippedAlreadyInEduprep": 1,
+      "manuallyLabeled": 1561,
+      "batchFiles": [
+        "batches/CIV-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 28,
+      "objQuestions": 1561,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "IRS",
+      "netNewQuestions": 843,
+      "skippedAlreadyInEduprep": 2,
+      "manuallyLabeled": 843,
+      "batchFiles": [
+        "batches/IRS-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 0,
+      "objQuestions": 843,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "ART",
+      "netNewQuestions": 798,
+      "skippedAlreadyInEduprep": 0,
+      "manuallyLabeled": 798,
+      "batchFiles": [
+        "batches/ART-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 0,
+      "objQuestions": 798,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "FDN",
+      "netNewQuestions": 770,
+      "skippedAlreadyInEduprep": 0,
+      "manuallyLabeled": 770,
+      "batchFiles": [
+        "batches/FDN-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 1,
+      "objQuestions": 770,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "PHE",
+      "netNewQuestions": 739,
+      "skippedAlreadyInEduprep": 1,
+      "manuallyLabeled": 739,
+      "batchFiles": [
+        "batches/PHE-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 2,
+      "objQuestions": 739,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "MKT",
+      "netNewQuestions": 669,
+      "skippedAlreadyInEduprep": 4,
+      "manuallyLabeled": 669,
+      "batchFiles": [
+        "batches/MKT-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 1,
+      "objQuestions": 669,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "HIS",
+      "netNewQuestions": 573,
+      "skippedAlreadyInEduprep": 5,
+      "manuallyLabeled": 573,
+      "batchFiles": [
+        "batches/HIS-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 0,
+      "objQuestions": 573,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "DPR",
+      "netNewQuestions": 281,
+      "skippedAlreadyInEduprep": 2,
+      "manuallyLabeled": 281,
+      "batchFiles": [
+        "batches/DPR-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 0,
+      "objQuestions": 281,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "FRE",
+      "netNewQuestions": 205,
+      "skippedAlreadyInEduprep": 2,
+      "manuallyLabeled": 205,
+      "batchFiles": [
+        "batches/FRE-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 1,
+      "objQuestions": 205,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "YOR",
+      "netNewQuestions": 48,
+      "skippedAlreadyInEduprep": 0,
+      "manuallyLabeled": 48,
+      "batchFiles": [
+        "batches/YOR-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 0,
+      "objQuestions": 48,
+      "theoryQuestions": 0
+    },
+    {
+      "subjectCode": "FUR_MTH",
+      "netNewQuestions": 41,
+      "skippedAlreadyInEduprep": 0,
+      "manuallyLabeled": 41,
+      "batchFiles": [
+        "batches/FUR_MTH-batch-001.json"
+      ],
+      "remainingToLabel": 0,
+      "brokenQuarantined": 0,
+      "objQuestions": 41,
+      "theoryQuestions": 0
+    }
+  ],
+  "updatedAt": "2026-12-29T14:49:37.629610+00:00",
+  "objBatchesDir": "batches/",
+  "theoryFile": "theory/theory-questions.json"
+}
