@@ -1011,10 +1011,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 10,
+    "nextPage": 11,
     "totalHarvested": 20,
-    "status": "active",
-    "updatedAt": "2026-12-29T19:13:02.612Z"
+    "status": "completed",
+    "updatedAt": "2026-12-29T19:19:33.987Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -8331,10 +8331,10 @@
     "source": "global-exams",
     "subjectCode": "MULTI",
     "examBody": "RACE",
-    "nextPage": 10,
-    "totalHarvested": 44996,
-    "status": "active",
-    "updatedAt": "2026-12-29T19:13:01.505Z"
+    "nextPage": 19,
+    "totalHarvested": 87838,
+    "status": "completed",
+    "updatedAt": "2026-12-29T19:19:26.820Z"
   },
   {
     "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/government/topics/nigeria-and-the-world/nigerian-foreign-policy.questions.json",
@@ -8367,5 +8367,35 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-29T19:43:42.997Z",
     "updatedAt": "2026-12-29T19:13:42.997Z"
+  },
+  {
+    "cursorKey": "global:race:all:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 2,
+    "totalHarvested": 4887,
+    "status": "completed",
+    "updatedAt": "2026-12-29T19:19:28.963Z"
+  },
+  {
+    "cursorKey": "global-ds:race:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T19:19:28.965Z"
+  },
+  {
+    "cursorKey": "global:neetjee:default:train:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "NEET",
+    "nextPage": 3,
+    "totalHarvested": 4836,
+    "status": "active",
+    "updatedAt": "2026-12-29T19:19:33.704Z"
   }
 ]

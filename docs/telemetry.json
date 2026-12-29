@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T19:14:01.081Z",
+  "updatedAt": "2026-12-29T19:20:34.130Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 594861,
-    "withAnswerKey": 548393,
-    "keyConflicts": 72726,
-    "missingKey": 46468,
-    "totalAppearances": 941877,
-    "deduplicatedClonesSaved": 347016,
-    "passages": 16182,
+    "canonicalQuestions": 637687,
+    "withAnswerKey": 586413,
+    "keyConflicts": 79097,
+    "missingKey": 51274,
+    "totalAppearances": 994442,
+    "deduplicatedClonesSaved": 356755,
+    "passages": 29241,
     "diagramAssets": 5333,
-    "sqlBatchFiles": 163
+    "sqlBatchFiles": 175
   },
   "byExamBody": {
     "JAMB": 422804,
@@ -23,24 +23,26 @@
     "SCIQ": 13679,
     "ARC": 23708,
     "USMLE": 11451,
+    "NEET": 4149,
     "SAT": 13843,
-    "RACE": 49929,
-    "GMAT_GRE": 97958
+    "RACE": 97658,
+    "GMAT_GRE": 97958,
+    "JEE": 687
   },
   "bySubject": [
     {
-      "subjectCode": "MTH",
-      "canonical": 126921,
-      "withAnswerKey": 122261,
+      "subjectCode": "ENG",
+      "canonical": 139627,
+      "withAnswerKey": 128200,
       "keyConflicts": 0,
-      "appearances": 149067
+      "appearances": 185818
     },
     {
-      "subjectCode": "ENG",
-      "canonical": 101607,
-      "withAnswerKey": 90180,
+      "subjectCode": "MTH",
+      "canonical": 127608,
+      "withAnswerKey": 122261,
       "keyConflicts": 0,
-      "appearances": 138089
+      "appearances": 149754
     },
     {
       "subjectCode": "ISC",
@@ -51,10 +53,10 @@
     },
     {
       "subjectCode": "BIO",
-      "canonical": 43898,
+      "canonical": 44754,
       "withAnswerKey": 41493,
       "keyConflicts": 0,
-      "appearances": 72488
+      "appearances": 73348
     },
     {
       "subjectCode": "GOV",
@@ -65,17 +67,17 @@
     },
     {
       "subjectCode": "PHY",
-      "canonical": 30771,
+      "canonical": 32313,
       "withAnswerKey": 27808,
       "keyConflicts": 0,
-      "appearances": 48387
+      "appearances": 49936
     },
     {
       "subjectCode": "CHM",
-      "canonical": 27946,
+      "canonical": 29667,
       "withAnswerKey": 25019,
       "keyConflicts": 0,
-      "appearances": 47172
+      "appearances": 48912
     },
     {
       "subjectCode": "CRS",
@@ -1273,10 +1275,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 10,
+      "nextPage": 11,
       "totalHarvested": 20,
-      "status": "active",
-      "updatedAt": "2026-12-29T19:13:02.612Z"
+      "status": "completed",
+      "updatedAt": "2026-12-29T19:19:33.987Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -8593,10 +8595,10 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "RACE",
-      "nextPage": 10,
-      "totalHarvested": 44996,
-      "status": "active",
-      "updatedAt": "2026-12-29T19:13:01.505Z"
+      "nextPage": 19,
+      "totalHarvested": 87838,
+      "status": "completed",
+      "updatedAt": "2026-12-29T19:19:26.820Z"
     },
     {
       "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/government/topics/nigeria-and-the-world/nigerian-foreign-policy.questions.json",
@@ -8629,9 +8631,49 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-29T19:43:42.997Z",
       "updatedAt": "2026-12-29T19:13:42.997Z"
+    },
+    {
+      "cursorKey": "global:race:all:validation:2",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "RACE",
+      "nextPage": 2,
+      "totalHarvested": 4887,
+      "status": "completed",
+      "updatedAt": "2026-12-29T19:19:28.963Z"
+    },
+    {
+      "cursorKey": "global-ds:race:__ALL__",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "RACE",
+      "nextPage": 1,
+      "totalHarvested": 3,
+      "status": "completed",
+      "updatedAt": "2026-12-29T19:19:28.965Z"
+    },
+    {
+      "cursorKey": "global:neetjee:default:train:0",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "NEET",
+      "nextPage": 3,
+      "totalHarvested": 4836,
+      "status": "active",
+      "updatedAt": "2026-12-29T19:19:33.704Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52594359407_1",
+      "source": "all",
+      "itemsFetched": 52565,
+      "newCanonical": 42826,
+      "clonesLinked": 9739,
+      "keyConflicts": 6371,
+      "status": "continuing",
+      "timestamp": "2026-12-29T19:20:27.821Z"
+    },
     {
       "runId": "gh_52592518510_1",
       "source": "all",
@@ -8871,16 +8913,6 @@
       "keyConflicts": 1236,
       "status": "continuing",
       "timestamp": "2026-12-29T13:50:14.984Z"
-    },
-    {
-      "runId": "gh_52515970570_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T12:06:05.928Z"
     }
   ]
 }

@@ -1,29 +1,29 @@
 {
-  "auditedAt": "2026-12-29T19:13:56.196Z",
-  "totalCanonicalQuestions": 594861,
-  "captureVerified": 585406,
-  "missingDiagram": 1720,
+  "auditedAt": "2026-12-29T19:20:27.813Z",
+  "totalCanonicalQuestions": 637687,
+  "captureVerified": 628054,
+  "missingDiagram": 1746,
   "missingPassage": 252,
-  "ocrCorrupted": 7077,
-  "incompleteOptions": 406,
+  "ocrCorrupted": 7208,
+  "incompleteOptions": 427,
   "bySubject": [
     {
+      "subjectCode": "ENG",
+      "total": 139627,
+      "captureVerified": 138739,
+      "missingDiagram": 34,
+      "missingPassage": 199,
+      "ocrCorrupted": 360,
+      "incompleteOptions": 295
+    },
+    {
       "subjectCode": "MTH",
-      "total": 126921,
-      "captureVerified": 123911,
-      "missingDiagram": 403,
+      "total": 127608,
+      "captureVerified": 124594,
+      "missingDiagram": 407,
       "missingPassage": 1,
       "ocrCorrupted": 2537,
       "incompleteOptions": 69
-    },
-    {
-      "subjectCode": "ENG",
-      "total": 101607,
-      "captureVerified": 100872,
-      "missingDiagram": 33,
-      "missingPassage": 199,
-      "ocrCorrupted": 229,
-      "incompleteOptions": 274
     },
     {
       "subjectCode": "ISC",
@@ -36,27 +36,27 @@
     },
     {
       "subjectCode": "BIO",
-      "total": 43898,
-      "captureVerified": 43634,
-      "missingDiagram": 226,
+      "total": 44754,
+      "captureVerified": 44487,
+      "missingDiagram": 229,
       "missingPassage": 0,
       "ocrCorrupted": 7,
       "incompleteOptions": 31
     },
     {
       "subjectCode": "PHY",
-      "total": 30771,
-      "captureVerified": 30492,
-      "missingDiagram": 263,
+      "total": 32313,
+      "captureVerified": 32018,
+      "missingDiagram": 279,
       "missingPassage": 0,
       "ocrCorrupted": 12,
       "incompleteOptions": 4
     },
     {
       "subjectCode": "CHM",
-      "total": 27946,
-      "captureVerified": 27730,
-      "missingDiagram": 107,
+      "total": 29667,
+      "captureVerified": 29449,
+      "missingDiagram": 109,
       "missingPassage": 0,
       "ocrCorrupted": 109,
       "incompleteOptions": 0
