@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:26:33.898Z",
+  "updatedAt": "2026-12-29T06:17:29.462Z",
   "cleanRevision": "3.8.0-clean-diagrams-phy",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
@@ -15,10 +15,10 @@
   "adapterPriorityOrder": [
     "inbox",
     "github-datasets",
+    "passnownow",
     "myschoolgist",
     "assure",
-    "public-classroom",
-    "passnownow"
+    "public-classroom"
   ],
-  "lastTuningAction": "Hunted 11 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode). | Unlocked 81 cooled-down cursor(s) & rotated UA to #1."
+  "lastTuningAction": "Hunted 13 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4,geonode). | Updated priority queue to [inbox -> github-datasets -> passnownow -> myschoolgist -> assure -> public-classroom]."
 }

@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T05:41:53.643Z",
+  "updatedAt": "2026-12-29T06:20:39.807Z",
   "lastRunStatus": "standby_cooldown",
-  "lastSource": "all",
+  "lastSource": "github-datasets",
   "totals": {
     "canonicalQuestions": 95899,
     "withAnswerKey": 80742,
@@ -1810,9 +1810,29 @@
       "totalHarvested": 0,
       "status": "completed",
       "updatedAt": "2026-12-29T05:31:01.115Z"
+    },
+    {
+      "cursorKey": "wayback:myschool-geo",
+      "source": "github-datasets",
+      "subjectCode": "GEO",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T06:20:38.274Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52462801600_1",
+      "source": "github-datasets",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "standby_cooldown",
+      "timestamp": "2026-12-29T06:20:39.186Z"
+    },
     {
       "runId": "gh_52456192294_1",
       "source": "all",
