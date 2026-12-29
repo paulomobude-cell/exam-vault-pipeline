@@ -133,7 +133,11 @@ async function main() {
       }
     }
 
-    await runCaptureAudit().catch(() => {});
+    try {
+      await runCaptureAudit();
+    } catch (err) {
+      console.error("[CaptureAudit] Audit failed:", err);
+    }
 
     const updatedCursors = await loadCursors();
     const anyReadyActive = updatedCursors.some((c) => c.status === "active");
