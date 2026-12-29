@@ -225,7 +225,7 @@ async function main() {
       } else if (adapter === "public-classroom") {
         const s = await harvestPublicClassroom(ingestor, {
           subjectFilter: subjectFilter || undefined,
-          maxPagesThisRun: explicitMaxPages ? maxPages : 400,
+          maxPagesThisRun: explicitMaxPages ? maxPages : 1800,
           deadlineEpochMs,
         });
         itemsFetched += s.fetched;
