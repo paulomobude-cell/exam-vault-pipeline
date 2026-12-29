@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:21:44.369Z",
+  "updatedAt": "2026-12-29T08:42:01.563Z",
   "cleanRevision": "3.8.0-clean-diagrams-phy",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
@@ -20,5 +20,5 @@
     "assure",
     "public-classroom"
   ],
-  "lastTuningAction": "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode)."
+  "lastTuningAction": "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across geonode,monosans,proxyscrape-v4)."
 }
