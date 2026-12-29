@@ -14,6 +14,7 @@ import { harvestAssurePortal } from "./harvesters/assure-ng.js";
 import { harvestInboxJsonDumps } from "./harvesters/inbox-files.js";
 import { buildAndWritePublicTelemetry } from "./3-build-telemetry.js";
 import { runCaptureAudit } from "./audit-capture.js";
+import { backfillMissingSchoolNgrDiagrams } from "./backfill-diagrams.js";
 import { isHostCircuitOpenSync } from "./lib/waf-circuit.js";
 
 const MAX_RUNTIME_MINUTES = Number(process.env.MAX_RUNTIME_MINUTES ?? "50");
@@ -166,6 +167,19 @@ async function main() {
         clonesLinked += s.clonesLinked;
         keyConflicts += s.keyConflicts;
         if (s.hasMoreWork) needsContinuation = true;
+      }
+    }
+
+    if (sourceMode === "all" || sourceMode === "schoolngr") {
+      try {
+        const bf = await backfillMissingSchoolNgrDiagrams({
+          maxQuestions: 350,
+          concurrency: 6,
+          deadlineEpochMs,
+        });
+        if (bf.hasMoreWork) needsContinuation = true;
+      } catch (err) {
+        console.error("[DiagramBackfill] Backfill warning:", err);
       }
     }
 

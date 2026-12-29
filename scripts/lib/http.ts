@@ -965,22 +965,37 @@ export async function fetchJsonWithHeaders<T = any>(
 export async function fetchBinaryBuffer(url: string, timeoutMs = 15_000): Promise<Buffer | null> {
   const cfg = loadRuntimeConfigSync();
   const ua = USER_AGENT_POOL[cfg.userAgentIndex % USER_AGENT_POOL.length];
+  let referer = "";
+  try {
+    referer = `${new URL(url).origin}/`;
+  } catch {
+    return null;
+  }
+  const imgHeaders: Record<string, string> = {
+    "User-Agent": ua,
+    Accept: "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
+    Referer: referer,
+  };
   const isStrictTarget = STRICT_WAF_DOMAINS.test(url);
-  const candidates = proxyPoolManager.selectCandidateProxies(2, url);
+  const candidates = isStrictTarget ? proxyPoolManager.selectCandidateProxies(2, url) : [];
   const slots: Array<ParsedProxyEndpoint | undefined> = isStrictTarget
     ? [...candidates, undefined]
-    : [undefined, ...candidates];
+    : [undefined];
 
   for (const proxy of slots) {
     const t0 = Date.now();
     if (!proxy) {
       try {
         const res = await fetch(url, {
-          headers: { "User-Agent": ua },
+          headers: imgHeaders,
           signal: AbortSignal.timeout(timeoutMs),
         });
         if (!res.ok) return null;
-        return Buffer.from(await res.arrayBuffer());
+        const ct = (res.headers.get("content-type") ?? "").toLowerCase();
+        if (ct.includes("text/html") || ct.includes("application/json")) return null;
+        const buf = Buffer.from(await res.arrayBuffer());
+        if (buf.length < 150) return null;
+        return buf;
       } catch {
         continue;
       }
@@ -992,7 +1007,7 @@ export async function fetchBinaryBuffer(url: string, timeoutMs = 15_000): Promis
 
     const reqCtx = await playwrightRequest.newContext({
       proxy: proxy.playwrightConfig,
-      extraHTTPHeaders: { "User-Agent": ua },
+      extraHTTPHeaders: imgHeaders,
       ignoreHTTPSErrors: !proxy.isUntrustedPublicRelay,
       timeout: timeoutMs,
     });
@@ -1004,7 +1019,10 @@ export async function fetchBinaryBuffer(url: string, timeoutMs = 15_000): Promis
         continue;
       }
       if (status >= 200 && status < 300) {
+        const ct = (res.headers()["content-type"] ?? "").toLowerCase();
+        if (ct.includes("text/html") || ct.includes("application/json")) return null;
         const buf = await res.body();
+        if (buf.length < 150) return null;
         proxyPoolManager.recordSuccess(proxy.proxyId, Date.now() - t0);
         return buf;
       }
