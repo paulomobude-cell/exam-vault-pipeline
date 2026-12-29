@@ -18,7 +18,10 @@
     "withAssets": 2604,
     "yearZero": 103518,
     "brokenQuarantined": 807,
-    "fixedDuplicateExtraOptions": 73
+    "fixedDuplicateExtraOptions": 73,
+    "manuallyLabeledObj": 3463,
+    "remainingToLabelObj": 157983,
+    "wrongSubjectFlags": 407
   },
   "subjects": [
     {
@@ -39,7 +42,9 @@
         "batches/ENG-batch-010.json",
         "batches/ENG-batch-011.json"
       ],
-      "brokenQuarantined": 39
+      "brokenQuarantined": 39,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 20303
     },
     {
       "subjectCode": "PHY",
@@ -57,7 +62,9 @@
         "batches/PHY-batch-008.json",
         "batches/PHY-batch-009.json"
       ],
-      "brokenQuarantined": 134
+      "brokenQuarantined": 134,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 16666
     },
     {
       "subjectCode": "MTH",
@@ -75,7 +82,9 @@
         "batches/MTH-batch-008.json",
         "batches/MTH-batch-009.json"
       ],
-      "brokenQuarantined": 367
+      "brokenQuarantined": 367,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 16244
     },
     {
       "subjectCode": "CHM",
@@ -91,7 +100,9 @@
         "batches/CHM-batch-006.json",
         "batches/CHM-batch-007.json"
       ],
-      "brokenQuarantined": 40
+      "brokenQuarantined": 40,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 12966
     },
     {
       "subjectCode": "BIO",
@@ -107,7 +118,9 @@
         "batches/BIO-batch-006.json",
         "batches/BIO-batch-007.json"
       ],
-      "brokenQuarantined": 43
+      "brokenQuarantined": 43,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 12200
     },
     {
       "subjectCode": "CRS",
@@ -122,7 +135,9 @@
         "batches/CRS-batch-005.json",
         "batches/CRS-batch-006.json"
       ],
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 10645
     },
     {
       "subjectCode": "GOV",
@@ -136,7 +151,9 @@
         "batches/GOV-batch-004.json",
         "batches/GOV-batch-005.json"
       ],
-      "brokenQuarantined": 1
+      "brokenQuarantined": 1,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 9870
     },
     {
       "subjectCode": "LIT",
@@ -150,7 +167,9 @@
         "batches/LIT-batch-004.json",
         "batches/LIT-batch-005.json"
       ],
-      "brokenQuarantined": 7
+      "brokenQuarantined": 7,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 8196
     },
     {
       "subjectCode": "COM",
@@ -163,7 +182,9 @@
         "batches/COM-batch-003.json",
         "batches/COM-batch-004.json"
       ],
-      "brokenQuarantined": 9
+      "brokenQuarantined": 9,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 7750
     },
     {
       "subjectCode": "ECO",
@@ -176,7 +197,9 @@
         "batches/ECO-batch-003.json",
         "batches/ECO-batch-004.json"
       ],
-      "brokenQuarantined": 51
+      "brokenQuarantined": 51,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 7867
     },
     {
       "subjectCode": "ACC",
@@ -189,7 +212,9 @@
         "batches/ACC-batch-003.json",
         "batches/ACC-batch-004.json"
       ],
-      "brokenQuarantined": 3
+      "brokenQuarantined": 3,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 7670
     },
     {
       "subjectCode": "GEO",
@@ -202,7 +227,9 @@
         "batches/GEO-batch-003.json",
         "batches/GEO-batch-004.json"
       ],
-      "brokenQuarantined": 41
+      "brokenQuarantined": 41,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 6592
     },
     {
       "subjectCode": "IRS",
@@ -214,7 +241,9 @@
         "batches/IRS-batch-002.json",
         "batches/IRS-batch-003.json"
       ],
-      "brokenQuarantined": 6
+      "brokenQuarantined": 6,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 5436
     },
     {
       "subjectCode": "AGR",
@@ -226,7 +255,9 @@
         "batches/AGR-batch-002.json",
         "batches/AGR-batch-003.json"
       ],
-      "brokenQuarantined": 28
+      "brokenQuarantined": 28,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 4935
     },
     {
       "subjectCode": "CIV",
@@ -237,7 +268,9 @@
         "batches/CIV-batch-001.json",
         "batches/CIV-batch-002.json"
       ],
-      "brokenQuarantined": 3
+      "brokenQuarantined": 3,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 2124
     },
     {
       "subjectCode": "CSC",
@@ -248,7 +281,9 @@
         "batches/CSC-batch-001.json",
         "batches/CSC-batch-002.json"
       ],
-      "brokenQuarantined": 5
+      "brokenQuarantined": 5,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 2150
     },
     {
       "subjectCode": "HIS",
@@ -259,7 +294,9 @@
         "batches/HIS-batch-001.json",
         "batches/HIS-batch-002.json"
       ],
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 2027
     },
     {
       "subjectCode": "FUR_MTH",
@@ -269,7 +306,9 @@
       "batchFiles": [
         "batches/FUR_MTH-batch-001.json"
       ],
-      "brokenQuarantined": 8
+      "brokenQuarantined": 8,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 896
     },
     {
       "subjectCode": "YOR",
@@ -279,7 +318,9 @@
       "batchFiles": [
         "batches/YOR-batch-001.json"
       ],
-      "brokenQuarantined": 4
+      "brokenQuarantined": 4,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 1159
     },
     {
       "subjectCode": "ART",
@@ -289,7 +330,9 @@
       "batchFiles": [
         "batches/ART-batch-001.json"
       ],
-      "brokenQuarantined": 2
+      "brokenQuarantined": 2,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 1135
     },
     {
       "subjectCode": "FDN",
@@ -299,7 +342,9 @@
       "batchFiles": [
         "batches/FDN-batch-001.json"
       ],
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "manuallyLabeledObj": 502,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "SOC",
@@ -309,7 +354,9 @@
       "batchFiles": [
         "batches/SOC-batch-001.json"
       ],
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 589
     },
     {
       "subjectCode": "FRE",
@@ -319,7 +366,9 @@
       "batchFiles": [
         "batches/FRE-batch-001.json"
       ],
-      "brokenQuarantined": 3
+      "brokenQuarantined": 3,
+      "manuallyLabeledObj": 0,
+      "remainingToLabelObj": 563
     },
     {
       "subjectCode": "DPR",
@@ -329,7 +378,9 @@
       "batchFiles": [
         "batches/DPR-batch-001.json"
       ],
-      "brokenQuarantined": 2
+      "brokenQuarantined": 2,
+      "manuallyLabeledObj": 459,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "ARB",
@@ -339,7 +390,9 @@
       "batchFiles": [
         "batches/ARB-batch-001.json"
       ],
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "manuallyLabeledObj": 505,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "ISC",
@@ -349,7 +402,9 @@
       "batchFiles": [
         "batches/ISC-batch-001.json"
       ],
-      "brokenQuarantined": 6
+      "brokenQuarantined": 6,
+      "manuallyLabeledObj": 442,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "IGB",
@@ -359,7 +414,9 @@
       "batchFiles": [
         "batches/IGB-batch-001.json"
       ],
-      "brokenQuarantined": 2
+      "brokenQuarantined": 2,
+      "manuallyLabeledObj": 362,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "PHE",
@@ -369,7 +426,9 @@
       "batchFiles": [
         "batches/PHE-batch-001.json"
       ],
-      "brokenQuarantined": 1
+      "brokenQuarantined": 1,
+      "manuallyLabeledObj": 344,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "HAU",
@@ -379,7 +438,9 @@
       "batchFiles": [
         "batches/HAU-batch-001.json"
       ],
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "manuallyLabeledObj": 288,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "MKT",
@@ -389,7 +450,9 @@
       "batchFiles": [
         "batches/MKT-batch-001.json"
       ],
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "manuallyLabeledObj": 167,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "HMG",
@@ -399,7 +462,9 @@
       "batchFiles": [
         "batches/HMG-batch-001.json"
       ],
-      "brokenQuarantined": 1
+      "brokenQuarantined": 1,
+      "manuallyLabeledObj": 203,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "MUS",
@@ -409,7 +474,10 @@
       "batchFiles": [
         "batches/MUS-batch-001.json"
       ],
-      "brokenQuarantined": 1
+      "brokenQuarantined": 1,
+      "manuallyLabeledObj": 191,
+      "remainingToLabelObj": 0
     }
-  ]
+  ],
+  "updatedAt": "2026-12-29T23:40:54.765262+00:00"
 }
