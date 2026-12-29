@@ -6,7 +6,7 @@ on:
     paths:
       - "docs/**"
   workflow_run:
-    workflows: ["Exam Vault Ingestion"]
+    workflows: ["Exam Vault Harvester (Continuous Self-Relay)"]
     types: [completed]
   schedule:
     - cron: "0 8 * * *"

@@ -7,9 +7,8 @@ on:
       - "inbox/**.json"
       - "inbox/**.jsonl"
   schedule:
-    # Dead-man's-switch watchdog every 5 minutes (GitHub's shortest allowed cron interval).
-    # Concurrency lock below ensures it never collides with an active self-relaying run!
-    - cron: "*/5 * * * *"
+    # Dead-man's-switch watchdog every 30 minutes (active work chains via 60s self-relay; standby stays quiet).
+    - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       source:
@@ -20,8 +19,9 @@ on:
         options:
           - all
           - github-datasets
-          - nigerian-scholars
+          - wp-portals
           - passnownow
+          - myschoolgist
           - assure
           - public-classroom
           - inbox

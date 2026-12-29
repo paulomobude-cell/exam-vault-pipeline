@@ -1663,15 +1663,5 @@
     "totalHarvested": 0,
     "status": "active",
     "updatedAt": "2026-12-29T08:08:28.867Z"
-  },
-  {
-    "cursorKey": "gh-search:hanzif1/HM-RAG:src/outputs_web/videomme/web_agent_output_batch_17.json",
-    "source": "github-datasets",
-    "subjectCode": "ENG",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 50,
-    "status": "completed",
-    "updatedAt": "2026-12-29T08:38:14.523Z"
   }
 ]

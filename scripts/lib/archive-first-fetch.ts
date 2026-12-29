@@ -6,25 +6,56 @@ export interface ArchiveFirstResult {
   status?: number;
 }
 
-export async function fetchWaybackRawHtml(targetUrl: string): Promise<string | null> {
+const WAYBACK_HOST_PROBE = "https://web.archive.org/cdx/search/cdx";
+
+export async function fetchWaybackRawHtml(
+  targetUrl: string,
+  breaker?: HostCircuitBreaker
+): Promise<string | null> {
+  if (breaker?.isOpen(WAYBACK_HOST_PROBE)) return null;
+
   const cdxUrl =
     `https://web.archive.org/cdx/search/cdx?url=${encodeURIComponent(targetUrl)}` +
     `&output=json&fl=timestamp&filter=statuscode:200&limit=1&sort=timestamp:desc`;
   try {
-    const cdxRes = await fetch(cdxUrl, { signal: AbortSignal.timeout(12_000) });
-    if (!cdxRes.ok) return null;
-    const rows = (await cdxRes.json()) as string[][];
+    const cdxRes = await fetch(cdxUrl, {
+      headers: { "User-Agent": "ExamVaultArchiveFallback/4.0" },
+      signal: AbortSignal.timeout(12_000),
+    });
+    const cdxText = await cdxRes.text();
+    const cdxKind = classifyHttpResponse(cdxRes.status, cdxText.slice(0, 4096));
+    if (cdxKind !== "ok") {
+      breaker?.recordOutcome(
+        WAYBACK_HOST_PROBE,
+        cdxRes.status === 503 ? "rate_limited" : cdxKind,
+        cdxRes.status,
+        `fallback_cdx_${cdxRes.status}`
+      );
+      return null;
+    }
+    const rows = JSON.parse(cdxText) as string[][];
     const ts = rows?.[1]?.[0];
     if (!ts) return null;
 
     const replayRes = await fetch(`https://web.archive.org/web/${ts}id_/${targetUrl}`, {
-      headers: { "User-Agent": "ExamVaultArchiveFallback/3.10" },
+      headers: { "User-Agent": "ExamVaultArchiveFallback/4.0" },
       signal: AbortSignal.timeout(15_000),
     });
-    if (!replayRes.ok) return null;
     const html = await replayRes.text();
-    return classifyHttpResponse(replayRes.status, html.slice(0, 4096)) === "ok" ? html : null;
-  } catch {
+    const replayKind = classifyHttpResponse(replayRes.status, html.slice(0, 4096));
+    if (replayKind !== "ok") {
+      breaker?.recordOutcome(
+        WAYBACK_HOST_PROBE,
+        replayRes.status === 503 ? "rate_limited" : replayKind,
+        replayRes.status,
+        `fallback_replay_${replayRes.status}`
+      );
+      return null;
+    }
+    breaker?.recordOutcome(WAYBACK_HOST_PROBE, "ok", replayRes.status);
+    return html;
+  } catch (err) {
+    breaker?.recordOutcome(WAYBACK_HOST_PROBE, "transient_error", undefined, String(err));
     return null;
   }
 }
@@ -34,7 +65,7 @@ export async function fetchWithArchiveFallback(
   breaker: HostCircuitBreaker
 ): Promise<ArchiveFirstResult> {
   if (breaker.isOpen(targetUrl)) {
-    const archived = await fetchWaybackRawHtml(targetUrl);
+    const archived = await fetchWaybackRawHtml(targetUrl, breaker);
     return { html: archived, route: archived ? "circuit_open_wayback" : "blocked" };
   }
 
@@ -56,13 +87,13 @@ export async function fetchWithArchiveFallback(
 
     breaker.recordOutcome(targetUrl, kind, res.status, `http_${res.status}`);
     if (kind === "waf_block" || kind === "rate_limited") {
-      const archived = await fetchWaybackRawHtml(targetUrl);
+      const archived = await fetchWaybackRawHtml(targetUrl, breaker);
       return { html: archived, route: archived ? "wayback_id" : "blocked", status: res.status };
     }
     return { html: null, route: "blocked", status: res.status };
   } catch (err) {
     breaker.recordOutcome(targetUrl, "transient_error", undefined, String(err));
-    const archived = await fetchWaybackRawHtml(targetUrl);
+    const archived = await fetchWaybackRawHtml(targetUrl, breaker);
     return { html: archived, route: archived ? "wayback_id" : "blocked" };
   }
 }

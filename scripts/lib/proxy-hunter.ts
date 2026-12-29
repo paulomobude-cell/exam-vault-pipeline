@@ -573,10 +573,22 @@ export async function huntAndValidateFreeProxies(options: {
   let probed = 0;
   const limit = pLimit(28);
 
+  const probeWithHardCap = (cand: RawCandidate, capMs: number): Promise<HuntedProxyEntry | null> => {
+    let timer: NodeJS.Timeout | null = null;
+    const timeoutPromise = new Promise<null>((resolve) => {
+      timer = setTimeout(() => resolve(null), capMs);
+      timer.unref?.();
+    });
+    return Promise.race([verifyCandidateLive(cand).catch(() => null), timeoutPromise]).finally(() => {
+      if (timer) clearTimeout(timer);
+    });
+  };
+
   await Promise.all(
     shortlist.map((cand) =>
       limit(async () => {
-        if (Date.now() >= deadlineMs) return;
+        const remainingMs = deadlineMs - Date.now();
+        if (remainingMs <= 1_500) return;
         if (
           verified.length >= targetVerifiedCount &&
           verified.filter((v) => v.tier === "waf_piercer").length >= 6
@@ -584,7 +596,7 @@ export async function huntAndValidateFreeProxies(options: {
           return;
         }
         probed++;
-        const ok = await verifyCandidateLive(cand);
+        const ok = await probeWithHardCap(cand, Math.min(14_000, remainingMs));
         if (ok) {
           verified.push(ok);
         }

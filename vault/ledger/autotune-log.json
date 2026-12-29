@@ -1,11 +1,11 @@
 [
   {
-    "timestamp": "2026-12-29T08:47:22.901Z",
+    "timestamp": "2026-12-29T08:55:19.395Z",
     "changes": [
-      "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4,geonode)."
+      "Updated priority queue to [inbox -> github-datasets -> wp-portals -> passnownow -> myschoolgist -> assure -> public-classroom]."
     ],
     "resultingConfig": {
-      "updatedAt": "2026-12-29T08:47:22.901Z",
+      "updatedAt": "2026-12-29T08:55:19.395Z",
       "cleanRevision": "3.8.0-clean-diagrams-phy",
       "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
       "continuousLoopEnabled": true,
@@ -21,42 +21,13 @@
       "adapterPriorityOrder": [
         "inbox",
         "github-datasets",
+        "wp-portals",
         "passnownow",
         "myschoolgist",
         "assure",
         "public-classroom"
       ],
-      "lastTuningAction": "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4,geonode)."
-    }
-  },
-  {
-    "timestamp": "2026-12-29T08:42:01.563Z",
-    "changes": [
-      "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across geonode,monosans,proxyscrape-v4)."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-29T08:42:01.563Z",
-      "cleanRevision": "3.8.0-clean-diagrams-phy",
-      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 1,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "github-datasets",
-        "passnownow",
-        "myschoolgist",
-        "assure",
-        "public-classroom"
-      ],
-      "lastTuningAction": "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across geonode,monosans,proxyscrape-v4)."
+      "lastTuningAction": "Updated priority queue to [inbox -> github-datasets -> wp-portals -> passnownow -> myschoolgist -> assure -> public-classroom]."
     }
   },
   {

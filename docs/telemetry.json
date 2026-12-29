@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T08:38:33.645Z",
-  "lastRunStatus": "continuing",
-  "lastSource": "all",
+  "updatedAt": "2026-12-29T08:55:27.410Z",
+  "lastRunStatus": "healthy",
+  "lastSource": "audit-capture",
   "totals": {
-    "canonicalQuestions": 95949,
+    "canonicalQuestions": 95899,
     "withAnswerKey": 80742,
     "keyConflicts": 4992,
-    "missingKey": 15207,
-    "totalAppearances": 130915,
+    "missingKey": 15157,
+    "totalAppearances": 130865,
     "deduplicatedClonesSaved": 34966,
     "passages": 481,
     "diagramAssets": 463,
     "sqlBatchFiles": 21
   },
   "byExamBody": {
-    "JAMB": 61818,
+    "JAMB": 61768,
     "WAEC": 49054,
     "NECO": 20018,
     "POST_UTME": 25
@@ -22,10 +22,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 13859,
+      "canonical": 13809,
       "withAnswerKey": 9402,
       "keyConflicts": 0,
-      "appearances": 16474
+      "appearances": 16424
     },
     {
       "subjectCode": "BIO",
@@ -1861,16 +1861,6 @@
       "totalHarvested": 0,
       "status": "active",
       "updatedAt": "2026-12-29T08:08:28.867Z"
-    },
-    {
-      "cursorKey": "gh-search:hanzif1/HM-RAG:src/outputs_web/videomme/web_agent_output_batch_17.json",
-      "source": "github-datasets",
-      "subjectCode": "ENG",
-      "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 50,
-      "status": "completed",
-      "updatedAt": "2026-12-29T08:38:14.523Z"
     }
   ],
   "recentRuns": [
