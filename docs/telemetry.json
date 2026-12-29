@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:15:16.942Z",
+  "updatedAt": "2026-12-29T17:18:51.540Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -6656,10 +6656,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 9,
-      "totalHarvested": 17,
+      "nextPage": 10,
+      "totalHarvested": 25,
       "status": "active",
-      "updatedAt": "2026-12-29T17:14:14.720Z"
+      "updatedAt": "2026-12-29T17:18:18.949Z"
     },
     {
       "cursorKey": "gh-repo-search:waec-physics",
@@ -7716,9 +7716,99 @@
       "totalHarvested": 0,
       "status": "completed",
       "updatedAt": "2026-12-29T17:14:17.781Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:samuelatuma1/quiz:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:18:22.163Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:devcu/IPS-JAMB:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:18:22.506Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:webtrovert0x/JAMB-CBT-Simulator:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:18:23.001Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Tajojnr/jamb-app:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:18:23.517Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:leairt/Jamb-Game:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:18:23.852Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:JesusMVA/Jamb:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:18:24.122Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:JasminDudic1/jamb:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:18:24.438Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:KKaplo/Jamb:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:18:24.765Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52572799296_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-29T17:18:49.389Z"
+    },
     {
       "runId": "gh_52572082155_1",
       "source": "all",
@@ -7958,16 +8048,6 @@
       "keyConflicts": 10,
       "status": "continuing",
       "timestamp": "2026-12-29T11:33:39.293Z"
-    },
-    {
-      "runId": "gh_52510770604_1",
-      "source": "all",
-      "itemsFetched": 603,
-      "newCanonical": 270,
-      "clonesLinked": 333,
-      "keyConflicts": 85,
-      "status": "continuing",
-      "timestamp": "2026-12-29T11:30:15.998Z"
     }
   ]
 }

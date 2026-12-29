@@ -6409,10 +6409,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 9,
-    "totalHarvested": 17,
+    "nextPage": 10,
+    "totalHarvested": 25,
     "status": "active",
-    "updatedAt": "2026-12-29T17:14:14.720Z"
+    "updatedAt": "2026-12-29T17:18:18.949Z"
   },
   {
     "cursorKey": "gh-repo-search:waec-physics",
@@ -7469,5 +7469,85 @@
     "totalHarvested": 0,
     "status": "completed",
     "updatedAt": "2026-12-29T17:14:17.781Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:samuelatuma1/quiz:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:18:22.163Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:devcu/IPS-JAMB:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:18:22.506Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:webtrovert0x/JAMB-CBT-Simulator:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:18:23.001Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Tajojnr/jamb-app:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:18:23.517Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:leairt/Jamb-Game:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:18:23.852Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:JesusMVA/Jamb:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:18:24.122Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:JasminDudic1/jamb:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:18:24.438Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:KKaplo/Jamb:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:18:24.765Z"
   }
 ]
