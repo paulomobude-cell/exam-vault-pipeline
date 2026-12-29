@@ -1,129 +1,129 @@
 {
-  "updatedAt": "2026-12-29T10:11:20.701Z",
+  "updatedAt": "2026-12-29T10:16:13.078Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 213466,
-    "withAnswerKey": 185004,
-    "keyConflicts": 17429,
+    "canonicalQuestions": 216155,
+    "withAnswerKey": 187693,
+    "keyConflicts": 17957,
     "missingKey": 28462,
-    "totalAppearances": 361704,
-    "deduplicatedClonesSaved": 148238,
+    "totalAppearances": 367935,
+    "deduplicatedClonesSaved": 151780,
     "passages": 939,
     "diagramAssets": 465,
     "sqlBatchFiles": 51
   },
   "byExamBody": {
-    "JAMB": 272392,
-    "WAEC": 62514,
+    "JAMB": 278221,
+    "WAEC": 62913,
     "NECO": 25395,
-    "POST_UTME": 1403
+    "POST_UTME": 1406
   },
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 26984,
-      "withAnswerKey": 19102,
+      "canonical": 27484,
+      "withAnswerKey": 19602,
       "keyConflicts": 0,
-      "appearances": 39980
+      "appearances": 40502
     },
     {
       "subjectCode": "BIO",
-      "canonical": 16932,
-      "withAnswerKey": 15046,
+      "canonical": 16977,
+      "withAnswerKey": 15091,
       "keyConflicts": 0,
-      "appearances": 33118
+      "appearances": 33629
     },
     {
       "subjectCode": "CRS",
-      "canonical": 16108,
-      "withAnswerKey": 15298,
+      "canonical": 16144,
+      "withAnswerKey": 15334,
       "keyConflicts": 0,
-      "appearances": 31948
+      "appearances": 32453
     },
     {
       "subjectCode": "GOV",
-      "canonical": 16096,
-      "withAnswerKey": 14127,
+      "canonical": 16141,
+      "withAnswerKey": 14172,
       "keyConflicts": 0,
-      "appearances": 30160
+      "appearances": 30661
     },
     {
       "subjectCode": "ECO",
-      "canonical": 13848,
-      "withAnswerKey": 12582,
+      "canonical": 13969,
+      "withAnswerKey": 12703,
       "keyConflicts": 0,
-      "appearances": 26892
+      "appearances": 27393
     },
     {
       "subjectCode": "CHM",
-      "canonical": 16072,
-      "withAnswerKey": 13828,
+      "canonical": 16383,
+      "withAnswerKey": 14139,
       "keyConflicts": 0,
-      "appearances": 25696
+      "appearances": 26226
     },
     {
       "subjectCode": "PHY",
-      "canonical": 17553,
-      "withAnswerKey": 15293,
+      "canonical": 17831,
+      "withAnswerKey": 15571,
       "keyConflicts": 0,
-      "appearances": 25692
+      "appearances": 26212
     },
     {
       "subjectCode": "MTH",
-      "canonical": 18675,
-      "withAnswerKey": 15778,
+      "canonical": 19034,
+      "withAnswerKey": 16137,
       "keyConflicts": 0,
-      "appearances": 25513
+      "appearances": 26031
     },
     {
       "subjectCode": "GEO",
-      "canonical": 11495,
-      "withAnswerKey": 10324,
+      "canonical": 11675,
+      "withAnswerKey": 10504,
       "keyConflicts": 0,
-      "appearances": 21778
+      "appearances": 21978
     },
     {
       "subjectCode": "LIT",
-      "canonical": 11958,
-      "withAnswerKey": 10757,
+      "canonical": 12146,
+      "withAnswerKey": 10945,
       "keyConflicts": 0,
-      "appearances": 19352
+      "appearances": 19852
     },
     {
       "subjectCode": "COM",
-      "canonical": 11075,
-      "withAnswerKey": 9145,
+      "canonical": 11087,
+      "withAnswerKey": 9157,
       "keyConflicts": 0,
-      "appearances": 18400
+      "appearances": 18864
     },
     {
       "subjectCode": "ACC",
-      "canonical": 9985,
-      "withAnswerKey": 9461,
+      "canonical": 10012,
+      "withAnswerKey": 9488,
       "keyConflicts": 0,
-      "appearances": 16663
+      "appearances": 16983
     },
     {
       "subjectCode": "AGR",
-      "canonical": 7188,
-      "withAnswerKey": 5999,
+      "canonical": 7207,
+      "withAnswerKey": 6018,
       "keyConflicts": 0,
-      "appearances": 9042
+      "appearances": 9062
     },
     {
       "subjectCode": "HIS",
-      "canonical": 1982,
-      "withAnswerKey": 1981,
+      "canonical": 2181,
+      "withAnswerKey": 2180,
       "keyConflicts": 0,
-      "appearances": 7802
+      "appearances": 8001
     },
     {
       "subjectCode": "IRS",
-      "canonical": 4551,
-      "withAnswerKey": 4551,
+      "canonical": 4705,
+      "withAnswerKey": 4705,
       "keyConflicts": 0,
-      "appearances": 4905
+      "appearances": 5105
     },
     {
       "subjectCode": "CIV",
@@ -133,18 +133,18 @@
       "appearances": 4827
     },
     {
+      "subjectCode": "CSC",
+      "canonical": 2940,
+      "withAnswerKey": 2799,
+      "keyConflicts": 0,
+      "appearances": 3251
+    },
+    {
       "subjectCode": "FRE",
       "canonical": 467,
       "withAnswerKey": 466,
       "keyConflicts": 0,
       "appearances": 3099
-    },
-    {
-      "subjectCode": "CSC",
-      "canonical": 2745,
-      "withAnswerKey": 2604,
-      "keyConflicts": 0,
-      "appearances": 3051
     },
     {
       "subjectCode": "HAU",
@@ -218,10 +218,10 @@
     },
     {
       "subjectCode": "FUR_MTH",
-      "canonical": 326,
-      "withAnswerKey": 324,
+      "canonical": 346,
+      "withAnswerKey": 344,
       "keyConflicts": 0,
-      "appearances": 385
+      "appearances": 405
     }
   ],
   "cursors": [
@@ -2293,10 +2293,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-29T10:07:58.453Z",
-      "updatedAt": "2026-12-29T10:09:52.081Z"
+      "status": "blocked",
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-29T12:16:09.785Z",
+      "updatedAt": "2026-12-29T10:16:09.785Z"
     },
     {
       "cursorKey": "gh-repo-search:waec-past-questions",
@@ -2365,10 +2365,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-29T10:10:31.040Z",
-      "updatedAt": "2026-12-29T09:40:31.040Z"
+      "updatedAt": "2026-12-29T10:13:56.756Z"
     },
     {
       "cursorKey": "gh-disc-repo:nasiru4177/My_project:__ALL__",
@@ -3345,90 +3345,90 @@
       "source": "schoolngr",
       "subjectCode": "MTH",
       "examBody": "MULTI",
-      "nextPage": 61,
-      "totalHarvested": 300,
+      "nextPage": 121,
+      "totalHarvested": 600,
       "status": "active",
-      "updatedAt": "2026-12-29T09:58:03.732Z"
+      "updatedAt": "2026-12-29T10:15:24.121Z"
     },
     {
       "cursorKey": "schoolngr:physics",
       "source": "schoolngr",
       "subjectCode": "PHY",
       "examBody": "MULTI",
-      "nextPage": 61,
-      "totalHarvested": 300,
+      "nextPage": 121,
+      "totalHarvested": 600,
       "status": "active",
-      "updatedAt": "2026-12-29T09:58:08.662Z"
+      "updatedAt": "2026-12-29T10:15:29.219Z"
     },
     {
       "cursorKey": "schoolngr:chemistry",
       "source": "schoolngr",
       "subjectCode": "CHM",
       "examBody": "MULTI",
-      "nextPage": 61,
-      "totalHarvested": 300,
+      "nextPage": 121,
+      "totalHarvested": 600,
       "status": "active",
-      "updatedAt": "2026-12-29T09:58:13.533Z"
+      "updatedAt": "2026-12-29T10:15:34.398Z"
     },
     {
       "cursorKey": "schoolngr:biology",
       "source": "schoolngr",
       "subjectCode": "BIO",
       "examBody": "MULTI",
-      "nextPage": 61,
-      "totalHarvested": 300,
+      "nextPage": 121,
+      "totalHarvested": 600,
       "status": "active",
-      "updatedAt": "2026-12-29T09:58:18.776Z"
+      "updatedAt": "2026-12-29T10:15:39.575Z"
     },
     {
       "cursorKey": "schoolngr:economics",
       "source": "schoolngr",
       "subjectCode": "ECO",
       "examBody": "MULTI",
-      "nextPage": 61,
-      "totalHarvested": 300,
+      "nextPage": 121,
+      "totalHarvested": 600,
       "status": "active",
-      "updatedAt": "2026-12-29T09:58:23.736Z"
+      "updatedAt": "2026-12-29T10:15:44.719Z"
     },
     {
       "cursorKey": "schoolngr:government",
       "source": "schoolngr",
       "subjectCode": "GOV",
       "examBody": "MULTI",
-      "nextPage": 61,
-      "totalHarvested": 300,
+      "nextPage": 121,
+      "totalHarvested": 600,
       "status": "active",
-      "updatedAt": "2026-12-29T09:58:29.658Z"
+      "updatedAt": "2026-12-29T10:15:49.886Z"
     },
     {
       "cursorKey": "schoolngr:commerce",
       "source": "schoolngr",
       "subjectCode": "COM",
       "examBody": "MULTI",
-      "nextPage": 61,
-      "totalHarvested": 282,
+      "nextPage": 121,
+      "totalHarvested": 546,
       "status": "active",
-      "updatedAt": "2026-12-29T09:58:34.460Z"
+      "updatedAt": "2026-12-29T10:15:54.930Z"
     },
     {
       "cursorKey": "schoolngr:accounts-principles-of-accounts",
       "source": "schoolngr",
       "subjectCode": "ACC",
       "examBody": "MULTI",
-      "nextPage": 61,
-      "totalHarvested": 300,
+      "nextPage": 121,
+      "totalHarvested": 600,
       "status": "active",
-      "updatedAt": "2026-12-29T09:58:39.385Z"
+      "updatedAt": "2026-12-29T10:15:59.722Z"
     },
     {
       "cursorKey": "schoolngr:literature-in-english",
       "source": "schoolngr",
       "subjectCode": "LIT",
       "examBody": "MULTI",
-      "nextPage": 61,
-      "totalHarvested": 300,
+      "nextPage": 121,
+      "totalHarvested": 600,
       "status": "active",
-      "updatedAt": "2026-12-29T09:58:44.486Z"
+      "updatedAt": "2026-12-29T10:16:04.820Z"
     },
     {
       "cursorKey": "gh-tree:aloc-official-sql-v2:__ALL__",
@@ -3665,10 +3665,10 @@
       "source": "schoolngr",
       "subjectCode": "CRS",
       "examBody": "MULTI",
-      "nextPage": 61,
-      "totalHarvested": 300,
+      "nextPage": 121,
+      "totalHarvested": 600,
       "status": "active",
-      "updatedAt": "2026-12-29T10:02:28.432Z"
+      "updatedAt": "2026-12-29T10:16:09.704Z"
     },
     {
       "cursorKey": "schoolngr:islamic-religious-studies",
@@ -3795,10 +3795,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 2,
-      "totalHarvested": 3,
-      "status": "active",
-      "updatedAt": "2026-12-29T10:09:56.304Z"
+      "nextPage": 3,
+      "totalHarvested": 6,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:13:58.082Z"
     },
     {
       "cursorKey": "gh-repo-search:neco-past-questions-big",
@@ -4289,9 +4289,339 @@
       "totalHarvested": 300,
       "status": "active",
       "updatedAt": "2026-12-29T10:11:13.460Z"
+    },
+    {
+      "cursorKey": "gh-repo-search:aloc-questions-big",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 2,
+      "totalHarvested": 1,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:13:59.672Z"
+    },
+    {
+      "cursorKey": "gh-repo-search:wassce-questions-big",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 2,
+      "totalHarvested": 8,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:01.498Z"
+    },
+    {
+      "cursorKey": "gh-repo-search:post-utme-big",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 2,
+      "totalHarvested": 17,
+      "status": "active",
+      "updatedAt": "2026-12-29T10:14:03.613Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:DevJipson/WAEC-CBT:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:05.370Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Alphcast/Computer-based-Test:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:05.636Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:dammycute/waec-cbt:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 34,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:06.360Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:MaSSTeck/pqm:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:07.844Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:jnrconnor56-source/Wassce-prep-app:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:08.086Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:oseitutujunior75-dot/focusmodee:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:09.078Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Tristan90-me/eduprepai:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:10.277Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:richmond753/PhorLearn-App:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:10.828Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:remisambou1/WAEC-quize:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:11.294Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:SonsoriIssah/student-question-app:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:11.526Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:theclubfoot/Project-KB:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:11.843Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:dreck0001/Pasco:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:12.248Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:StudyBond/studybond-web:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:12.975Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Ernieblaze/rsu-post-utme-practice:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 2960,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:16.971Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Kirchhoff-dev/cbt-app-updates:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:17.306Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Prosper099/studyos:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:17.525Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:ogbusamuel346-svg/post-utme:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:17.825Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Emmanuelkorede/wishly:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:18.061Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:menmex/Acadetcbt:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:19.104Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:muhammadsala597/OAU-post-utme:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:19.278Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:blqckmide/Post-UTME-CBT:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:19.482Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:solomonolamilekan271-arch/JOAS-Post-Utme-:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:19.786Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:OSAIGB/Post_UTME_English-1:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 273,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:21.640Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:iamanexcellentchild-web/Merit360UnilagPostUtme-past-question:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:22.382Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Josetic224/SchoolMattazz:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:22.681Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:olamgeorg/POST-UTME:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:22.989Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:zigiforex01-beep/Zigis-post-utme-:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:23.254Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:iamanexcellentchild-web/post-utme-cbtapp:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:23.709Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:celenwa131-glitch/successacademytech.com:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T10:14:23.914Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52498555365_1",
+      "source": "all",
+      "itemsFetched": 6231,
+      "newCanonical": 2689,
+      "clonesLinked": 3542,
+      "keyConflicts": 528,
+      "status": "continuing",
+      "timestamp": "2026-12-29T10:16:11.557Z"
+    },
     {
       "runId": "gh_52497858660_1",
       "source": "all",
@@ -4531,16 +4861,6 @@
       "keyConflicts": 2652,
       "status": "standby_cooldown",
       "timestamp": "2026-12-28T20:14:20.979Z"
-    },
-    {
-      "runId": "gh_52357722099_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "standby_cooldown",
-      "timestamp": "2026-12-28T18:34:29.574Z"
     }
   ]
 }
