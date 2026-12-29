@@ -5847,10 +5847,10 @@
     "source": "acadmate-ng",
     "subjectCode": "MULTI",
     "examBody": "JAMB",
-    "nextPage": 401,
-    "totalHarvested": 6397,
-    "status": "active",
-    "updatedAt": "2026-12-29T16:36:30.109Z"
+    "nextPage": 576,
+    "totalHarvested": 9492,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:02.050Z"
   },
   {
     "cursorKey": "gh-repo-search:jamb-physics",
@@ -6339,10 +6339,10 @@
     "source": "huggingface-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 13,
-    "totalHarvested": 36000,
-    "status": "active",
-    "updatedAt": "2026-12-29T16:33:54.882Z"
+    "nextPage": 25,
+    "totalHarvested": 70239,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:49:21.135Z"
   },
   {
     "cursorKey": "gh-repo-search:jamb-economics",
@@ -6409,10 +6409,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 2,
+    "nextPage": 3,
     "totalHarvested": 0,
     "status": "active",
-    "updatedAt": "2026-12-29T16:36:47.912Z"
+    "updatedAt": "2026-12-29T16:50:03.351Z"
   },
   {
     "cursorKey": "gh-repo-search:waec-physics",
@@ -6893,5 +6893,205 @@
     "totalHarvested": 80,
     "status": "completed",
     "updatedAt": "2026-12-29T16:37:52.741Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:uniben-post-utme",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 1,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:04.912Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:ui-post-utme",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:06.334Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:unn-post-utme",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:07.814Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:abu-post-utme",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:09.292Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:futa-post-utme",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 1,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:10.880Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:lasu-post-utme",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:12.330Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:jupeb-past-questions",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:13.923Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:ijmb-past-questions",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:15.344Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:myschool-scraper-pq",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:16.840Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:neco-ssce-questions",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:18.287Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:nigeria-cbt-questions",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 7,
+    "status": "active",
+    "updatedAt": "2026-12-29T16:50:20.465Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:OSAIGB/uniben-post-utme-score-calculator:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:22.005Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Oluwapeace001/FUTA-Aggregate-Calculator-:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:22.335Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:edunelsonit/JAMBCbt:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:22.572Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Horlah-dev/Gst112-CBT-Quiz:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:22.900Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:RUTH-BOT-TECH/acquired-prep:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:23.132Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:merebari/study-pro:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:24.121Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Xavier235/exam-hall-wahala:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:24.388Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Chattola/ijmb-student-:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:24.683Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Chattola/ijmb-student-hub:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:50:25.052Z"
   }
 ]
