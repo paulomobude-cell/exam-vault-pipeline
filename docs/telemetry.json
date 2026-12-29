@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T11:53:20.552Z",
+  "updatedAt": "2026-12-29T11:56:24.170Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 249597,
-    "withAnswerKey": 221030,
+    "canonicalQuestions": 249657,
+    "withAnswerKey": 221090,
     "keyConflicts": 26327,
     "missingKey": 28567,
-    "totalAppearances": 442891,
+    "totalAppearances": 442951,
     "deduplicatedClonesSaved": 193294,
     "passages": 939,
     "diagramAssets": 465,
     "sqlBatchFiles": 60
   },
   "byExamBody": {
-    "JAMB": 328816,
+    "JAMB": 328876,
     "WAEC": 85031,
     "NECO": 27635,
     "POST_UTME": 1409
@@ -64,10 +64,10 @@
     },
     {
       "subjectCode": "PHY",
-      "canonical": 20467,
-      "withAnswerKey": 18201,
+      "canonical": 20527,
+      "withAnswerKey": 18261,
       "keyConflicts": 0,
-      "appearances": 30931
+      "appearances": 30991
     },
     {
       "subjectCode": "CHM",
@@ -2149,10 +2149,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 2,
-      "totalHarvested": 11,
+      "nextPage": 3,
+      "totalHarvested": 14,
       "status": "active",
-      "updatedAt": "2026-12-29T09:32:04.634Z"
+      "updatedAt": "2026-12-29T11:56:09.763Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -6009,9 +6009,29 @@
       "totalHarvested": 0,
       "status": "completed",
       "updatedAt": "2026-12-29T10:56:41.391Z"
+    },
+    {
+      "cursorKey": "gh-search:naijaprizegate/naijaprizegate-bot:data/jamb/physics/questions/phy_08.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 60,
+      "status": "completed",
+      "updatedAt": "2026-12-29T11:56:12.797Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52515053521_1",
+      "source": "all",
+      "itemsFetched": 60,
+      "newCanonical": 60,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-29T11:56:22.188Z"
+    },
     {
       "runId": "gh_52514578245_1",
       "source": "all",
@@ -6251,16 +6271,6 @@
       "keyConflicts": 5183,
       "status": "continuing",
       "timestamp": "2026-12-29T09:50:35.323Z"
-    },
-    {
-      "runId": "gh_52493477661_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T09:43:05.871Z"
     }
   ]
 }

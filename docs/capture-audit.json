@@ -1,8 +1,8 @@
 {
-  "auditedAt": "2026-12-29T11:53:18.379Z",
-  "totalCanonicalQuestions": 249597,
-  "captureVerified": 246540,
-  "missingDiagram": 2230,
+  "auditedAt": "2026-12-29T11:56:22.182Z",
+  "totalCanonicalQuestions": 249657,
+  "captureVerified": 246598,
+  "missingDiagram": 2232,
   "missingPassage": 205,
   "ocrCorrupted": 373,
   "incompleteOptions": 249,
@@ -27,9 +27,9 @@
     },
     {
       "subjectCode": "PHY",
-      "total": 20467,
-      "captureVerified": 19876,
-      "missingDiagram": 582,
+      "total": 20527,
+      "captureVerified": 19934,
+      "missingDiagram": 584,
       "missingPassage": 0,
       "ocrCorrupted": 5,
       "incompleteOptions": 4
