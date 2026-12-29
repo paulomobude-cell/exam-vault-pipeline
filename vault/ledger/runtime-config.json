@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:05:20.861Z",
+  "updatedAt": "2026-12-29T16:17:51.040Z",
   "cleanRevision": "3.8.0-clean-diagrams-phy",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
@@ -14,12 +14,18 @@
   ],
   "adapterPriorityOrder": [
     "inbox",
+    "huggingface-datasets",
+    "smartest-ng",
+    "kuulchat-wassce",
+    "ghlearner-wassce",
+    "acadmate-ng",
     "github-datasets",
+    "schoolngr",
+    "public-classroom",
     "wp-portals",
     "passnownow",
     "myschoolgist",
-    "assure",
-    "public-classroom"
+    "assure"
   ],
-  "lastTuningAction": "Updated priority queue to [inbox -> github-datasets -> wp-portals -> passnownow -> myschoolgist -> assure -> public-classroom]."
+  "lastTuningAction": "Compacted cursor ledger (-76 completed/banned entries). | Updated priority queue to [inbox -> huggingface-datasets -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> github-datasets -> schoolngr -> public-classroom -> wp-portals -> passnownow -> myschoolgist -> assure]."
 }
