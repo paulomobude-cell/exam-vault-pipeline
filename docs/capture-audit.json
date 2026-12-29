@@ -1,8 +1,8 @@
 {
-  "auditedAt": "2026-12-29T17:18:49.190Z",
-  "totalCanonicalQuestions": 311982,
-  "captureVerified": 309542,
-  "missingDiagram": 1403,
+  "auditedAt": "2026-12-29T17:31:01.519Z",
+  "totalCanonicalQuestions": 312070,
+  "captureVerified": 309631,
+  "missingDiagram": 1402,
   "missingPassage": 248,
   "ocrCorrupted": 476,
   "incompleteOptions": 313,
@@ -18,8 +18,8 @@
     },
     {
       "subjectCode": "MTH",
-      "total": 30291,
-      "captureVerified": 29756,
+      "total": 30325,
+      "captureVerified": 29790,
       "missingDiagram": 320,
       "missingPassage": 0,
       "ocrCorrupted": 212,
@@ -27,9 +27,9 @@
     },
     {
       "subjectCode": "PHY",
-      "total": 26926,
-      "captureVerified": 26651,
-      "missingDiagram": 263,
+      "total": 26980,
+      "captureVerified": 26706,
+      "missingDiagram": 262,
       "missingPassage": 0,
       "ocrCorrupted": 8,
       "incompleteOptions": 4

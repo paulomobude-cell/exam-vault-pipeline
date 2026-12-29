@@ -1,24 +1,24 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-29T17:18:51.540Z`
+* **Last Heartbeat:** `2026-12-29T17:31:04.799Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **311,982** |
-| **Questions with Published Answer Key** | **269,098** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **600,479** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **288,497** |
+| **Unique Canonical Questions (`vault/questions/`)** | **312,070** |
+| **Questions with Published Answer Key** | **269,186** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **600,675** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **288,605** |
 | **Shared Passages (`vault/passages/`)** | **1,315** |
-| **Downloaded WebP Diagrams (`vault/assets/`)** | **5,331** |
+| **Downloaded WebP Diagrams (`vault/assets/`)** | **5,333** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **78** |
 
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME |
 | ---: | ---: | ---: | ---: |
-| 421,830 | 145,226 | 31,697 | 1,726 |
+| 422,026 | 145,226 | 31,697 | 1,726 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
@@ -26,9 +26,9 @@
 | **ENG** | 46,728 | 36,651 | 74,327 |
 | **BIO** | 23,820 | 21,470 | 51,965 |
 | **GOV** | 19,655 | 17,014 | 48,399 |
-| **MTH** | 30,291 | 25,830 | 48,172 |
+| **MTH** | 30,325 | 25,864 | 48,230 |
 | **CRS** | 19,143 | 17,805 | 46,646 |
-| **PHY** | 26,926 | 23,967 | 44,154 |
+| **PHY** | 26,980 | 24,021 | 44,292 |
 | **CHM** | 24,028 | 21,105 | 43,078 |
 | **ECO** | 17,054 | 15,213 | 40,892 |
 | **GEO** | 14,286 | 12,276 | 33,276 |
