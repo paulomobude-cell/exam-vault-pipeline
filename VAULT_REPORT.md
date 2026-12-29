@@ -1,35 +1,35 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-29T19:20:34.130Z`
+* **Last Heartbeat:** `2026-12-29T19:26:52.464Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **637,687** |
+| **Unique Canonical Questions (`vault/questions/`)** | **663,451** |
 | **Questions with Published Answer Key** | **586,413** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **994,442** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **356,755** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,020,650** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **357,199** |
 | **Shared Passages (`vault/passages/`)** | **29,241** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **5,333** |
-| **Portable SQL Batch Files (`vault/sql-batches/`)** | **175** |
+| **Portable SQL Batch Files (`vault/sql-batches/`)** | **179** |
 
 ## Appearances by Exam Body
-| JAMB | WAEC | NECO | POST-UTME | BECE | MMLU | GMAT-GRE | RACE | ARC | SAT | SCIQ | USMLE | NEET | JEE |
+| JAMB | WAEC | NECO | POST-UTME | BECE | MMLU | GMAT-GRE | RACE | NEET | ARC | SAT | SCIQ | USMLE | JEE |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 422,804 | 145,726 | 31,697 | 1,726 | 1,570 | 127,786 | 97,958 | 97,658 | 23,708 | 13,843 | 13,679 | 11,451 | 4,149 | 687 |
+| 422,804 | 145,726 | 31,697 | 1,726 | 1,570 | 127,786 | 97,958 | 97,658 | 26,960 | 23,708 | 13,843 | 13,679 | 11,451 | 4,084 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
 | **ENG** | 139,627 | 128,200 | 185,818 |
-| **MTH** | 127,608 | 122,261 | 149,754 |
+| **MTH** | 130,977 | 122,261 | 153,151 |
 | **ISC** | 90,288 | 88,473 | 131,496 |
-| **BIO** | 44,754 | 41,493 | 73,348 |
+| **BIO** | 49,314 | 41,493 | 77,976 |
+| **CHM** | 39,113 | 25,019 | 58,535 |
+| **PHY** | 40,702 | 27,808 | 58,496 |
 | **GOV** | 22,918 | 20,277 | 52,263 |
-| **PHY** | 32,313 | 27,808 | 49,936 |
-| **CHM** | 29,667 | 25,019 | 48,912 |
 | **CRS** | 19,578 | 18,000 | 47,081 |
 | **ECO** | 18,296 | 16,455 | 42,497 |
 | **GEO** | 14,511 | 12,501 | 33,601 |

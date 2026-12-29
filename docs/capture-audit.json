@@ -1,10 +1,10 @@
 {
-  "auditedAt": "2026-12-29T19:20:27.813Z",
-  "totalCanonicalQuestions": 637687,
-  "captureVerified": 628054,
-  "missingDiagram": 1746,
+  "auditedAt": "2026-12-29T19:26:47.586Z",
+  "totalCanonicalQuestions": 663451,
+  "captureVerified": 653686,
+  "missingDiagram": 1874,
   "missingPassage": 252,
-  "ocrCorrupted": 7208,
+  "ocrCorrupted": 7212,
   "incompleteOptions": 427,
   "bySubject": [
     {
@@ -18,9 +18,9 @@
     },
     {
       "subjectCode": "MTH",
-      "total": 127608,
-      "captureVerified": 124594,
-      "missingDiagram": 407,
+      "total": 130977,
+      "captureVerified": 127947,
+      "missingDiagram": 423,
       "missingPassage": 1,
       "ocrCorrupted": 2537,
       "incompleteOptions": 69
@@ -36,29 +36,29 @@
     },
     {
       "subjectCode": "BIO",
-      "total": 44754,
-      "captureVerified": 44487,
-      "missingDiagram": 229,
+      "total": 49314,
+      "captureVerified": 49039,
+      "missingDiagram": 237,
       "missingPassage": 0,
       "ocrCorrupted": 7,
       "incompleteOptions": 31
     },
     {
       "subjectCode": "PHY",
-      "total": 32313,
-      "captureVerified": 32018,
-      "missingDiagram": 279,
+      "total": 40702,
+      "captureVerified": 40313,
+      "missingDiagram": 372,
       "missingPassage": 0,
-      "ocrCorrupted": 12,
+      "ocrCorrupted": 13,
       "incompleteOptions": 4
     },
     {
       "subjectCode": "CHM",
-      "total": 29667,
-      "captureVerified": 29449,
-      "missingDiagram": 109,
+      "total": 39113,
+      "captureVerified": 38881,
+      "missingDiagram": 120,
       "missingPassage": 0,
-      "ocrCorrupted": 109,
+      "ocrCorrupted": 112,
       "incompleteOptions": 0
     },
     {
