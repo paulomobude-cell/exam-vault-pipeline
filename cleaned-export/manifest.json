@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "2.1.0-net-new-clean",
+  "schemaVersion": "2.2.0-split-obj-theory",
   "exportedAt": "2026-12-29T09:40:33.089363+00:00",
   "isolatedFromHarvester": true,
   "eduprepDbReadOnlyDedupe": true,
@@ -36,7 +36,9 @@
         "batches/ENG-batch-006.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 124
+      "brokenQuarantined": 124,
+      "objQuestions": 10191,
+      "theoryQuestions": 261
     },
     {
       "subjectCode": "BIO",
@@ -50,7 +52,9 @@
         "batches/BIO-batch-004.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 128
+      "brokenQuarantined": 128,
+      "objQuestions": 6273,
+      "theoryQuestions": 98
     },
     {
       "subjectCode": "MTH",
@@ -63,7 +67,9 @@
         "batches/MTH-batch-003.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 171
+      "brokenQuarantined": 171,
+      "objQuestions": 5210,
+      "theoryQuestions": 39
     },
     {
       "subjectCode": "CHM",
@@ -76,7 +82,9 @@
         "batches/CHM-batch-003.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 44
+      "brokenQuarantined": 44,
+      "objQuestions": 4921,
+      "theoryQuestions": 1
     },
     {
       "subjectCode": "ECO",
@@ -89,7 +97,9 @@
         "batches/ECO-batch-003.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 59
+      "brokenQuarantined": 59,
+      "objQuestions": 4490,
+      "theoryQuestions": 336
     },
     {
       "subjectCode": "GEO",
@@ -102,7 +112,9 @@
         "batches/GEO-batch-003.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 399
+      "brokenQuarantined": 399,
+      "objQuestions": 4046,
+      "theoryQuestions": 430
     },
     {
       "subjectCode": "CRS",
@@ -115,7 +127,9 @@
         "batches/CRS-batch-003.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 8
+      "brokenQuarantined": 8,
+      "objQuestions": 4352,
+      "theoryQuestions": 348
     },
     {
       "subjectCode": "GOV",
@@ -128,7 +142,9 @@
         "batches/GOV-batch-003.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 4
+      "brokenQuarantined": 4,
+      "objQuestions": 4272,
+      "theoryQuestions": 341
     },
     {
       "subjectCode": "PHY",
@@ -141,7 +157,9 @@
         "batches/PHY-batch-003.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 36
+      "brokenQuarantined": 36,
+      "objQuestions": 4430,
+      "theoryQuestions": 1
     },
     {
       "subjectCode": "LIT",
@@ -154,7 +172,9 @@
         "batches/LIT-batch-003.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 87
+      "brokenQuarantined": 87,
+      "objQuestions": 3927,
+      "theoryQuestions": 1
     },
     {
       "subjectCode": "COM",
@@ -166,7 +186,9 @@
         "batches/COM-batch-002.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 9
+      "brokenQuarantined": 9,
+      "objQuestions": 3820,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "AGR",
@@ -178,7 +200,9 @@
         "batches/AGR-batch-002.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "objQuestions": 3435,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "ACC",
@@ -190,7 +214,9 @@
         "batches/ACC-batch-002.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 36
+      "brokenQuarantined": 36,
+      "objQuestions": 2816,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "CSC",
@@ -201,7 +227,9 @@
         "batches/CSC-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 6
+      "brokenQuarantined": 6,
+      "objQuestions": 1955,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "CIV",
@@ -212,7 +240,9 @@
         "batches/CIV-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 28
+      "brokenQuarantined": 28,
+      "objQuestions": 1561,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "IRS",
@@ -223,7 +253,9 @@
         "batches/IRS-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "objQuestions": 843,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "ART",
@@ -234,7 +266,9 @@
         "batches/ART-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "objQuestions": 798,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "FDN",
@@ -245,7 +279,9 @@
         "batches/FDN-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 1
+      "brokenQuarantined": 1,
+      "objQuestions": 770,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "PHE",
@@ -256,7 +292,9 @@
         "batches/PHE-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 2
+      "brokenQuarantined": 2,
+      "objQuestions": 739,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "MKT",
@@ -267,7 +305,9 @@
         "batches/MKT-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 1
+      "brokenQuarantined": 1,
+      "objQuestions": 669,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "HIS",
@@ -278,7 +318,9 @@
         "batches/HIS-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "objQuestions": 573,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "DPR",
@@ -289,7 +331,9 @@
         "batches/DPR-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "objQuestions": 281,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "FRE",
@@ -300,7 +344,9 @@
         "batches/FRE-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 1
+      "brokenQuarantined": 1,
+      "objQuestions": 205,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "YOR",
@@ -311,7 +357,9 @@
         "batches/YOR-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "objQuestions": 48,
+      "theoryQuestions": 0
     },
     {
       "subjectCode": "FUR_MTH",
@@ -322,8 +370,12 @@
         "batches/FUR_MTH-batch-001.json"
       ],
       "remainingToLabel": 0,
-      "brokenQuarantined": 0
+      "brokenQuarantined": 0,
+      "objQuestions": 41,
+      "theoryQuestions": 0
     }
   ],
-  "updatedAt": "2026-12-29T14:49:37.629610+00:00"
+  "updatedAt": "2026-12-29T14:49:37.629610+00:00",
+  "objBatchesDir": "batches/",
+  "theoryFile": "theory/theory-questions.json"
 }
