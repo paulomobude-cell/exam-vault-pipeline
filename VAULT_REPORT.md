@@ -1,30 +1,31 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-29T18:39:09.636Z`
+* **Last Heartbeat:** `2026-12-29T18:44:40.119Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **369,753** |
-| **Questions with Published Answer Key** | **324,428** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **660,463** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **290,710** |
+| **Unique Canonical Questions (`vault/questions/`)** | **412,106** |
+| **Questions with Published Answer Key** | **365,641** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **717,743** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **305,637** |
 | **Shared Passages (`vault/passages/`)** | **1,315** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **5,333** |
-| **Portable SQL Batch Files (`vault/sql-batches/`)** | **92** |
+| **Portable SQL Batch Files (`vault/sql-batches/`)** | **109** |
 
 ## Appearances by Exam Body
-| JAMB | WAEC | NECO | POST-UTME | BECE | ARC | SCIQ | MMLU | USMLE | SAT |
+| JAMB | WAEC | NECO | POST-UTME | BECE | MMLU | ARC | SAT | SCIQ | USMLE |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 422,391 | 145,576 | 31,697 | 1,726 | 1,570 | 23,708 | 13,679 | 12,102 | 6,273 | 1,741 |
+| 422,391 | 145,576 | 31,697 | 1,726 | 1,570 | 52,102 | 23,708 | 13,843 | 13,679 | 11,451 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
-| **ENG** | 48,192 | 37,905 | 76,058 |
-| **BIO** | 36,893 | 34,488 | 65,191 |
+| **ENG** | 60,293 | 48,866 | 88,160 |
+| **ISC** | 54,722 | 52,907 | 70,561 |
+| **BIO** | 42,068 | 39,663 | 70,369 |
 | **MTH** | 32,100 | 27,440 | 50,006 |
 | **GOV** | 20,666 | 18,025 | 49,555 |
 | **PHY** | 30,112 | 27,149 | 47,491 |
@@ -34,7 +35,6 @@
 | **GEO** | 14,286 | 12,276 | 33,326 |
 | **LIT** | 17,582 | 15,713 | 32,726 |
 | **COM** | 15,020 | 12,503 | 32,326 |
-| **ISC** | 29,645 | 27,830 | 30,561 |
 | **ACC** | 13,570 | 12,766 | 26,456 |
 | **AGR** | 10,797 | 8,805 | 17,672 |
 | **HIS** | 3,998 | 3,947 | 11,283 |

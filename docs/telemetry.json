@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T18:39:09.636Z",
+  "updatedAt": "2026-12-29T18:44:40.119Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 369753,
-    "withAnswerKey": 324428,
-    "keyConflicts": 37389,
-    "missingKey": 45325,
-    "totalAppearances": 660463,
-    "deduplicatedClonesSaved": 290710,
+    "canonicalQuestions": 412106,
+    "withAnswerKey": 365641,
+    "keyConflicts": 48243,
+    "missingKey": 46465,
+    "totalAppearances": 717743,
+    "deduplicatedClonesSaved": 305637,
     "passages": 1315,
     "diagramAssets": 5333,
-    "sqlBatchFiles": 92
+    "sqlBatchFiles": 109
   },
   "byExamBody": {
     "JAMB": 422391,
@@ -21,24 +21,31 @@
     "BECE": 1570,
     "SCIQ": 13679,
     "ARC": 23708,
-    "MMLU": 12102,
-    "USMLE": 6273,
-    "SAT": 1741
+    "MMLU": 52102,
+    "USMLE": 11451,
+    "SAT": 13843
   },
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 48192,
-      "withAnswerKey": 37905,
+      "canonical": 60293,
+      "withAnswerKey": 48866,
       "keyConflicts": 0,
-      "appearances": 76058
+      "appearances": 88160
+    },
+    {
+      "subjectCode": "ISC",
+      "canonical": 54722,
+      "withAnswerKey": 52907,
+      "keyConflicts": 0,
+      "appearances": 70561
     },
     {
       "subjectCode": "BIO",
-      "canonical": 36893,
-      "withAnswerKey": 34488,
+      "canonical": 42068,
+      "withAnswerKey": 39663,
       "keyConflicts": 0,
-      "appearances": 65191
+      "appearances": 70369
     },
     {
       "subjectCode": "MTH",
@@ -102,13 +109,6 @@
       "withAnswerKey": 12503,
       "keyConflicts": 0,
       "appearances": 32326
-    },
-    {
-      "subjectCode": "ISC",
-      "canonical": 29645,
-      "withAnswerKey": 27830,
-      "keyConflicts": 0,
-      "appearances": 30561
     },
     {
       "subjectCode": "ACC",
@@ -8287,10 +8287,10 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "USMLE",
-      "nextPage": 2,
-      "totalHarvested": 5000,
-      "status": "active",
-      "updatedAt": "2026-12-29T18:37:35.922Z"
+      "nextPage": 4,
+      "totalHarvested": 10178,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:42:36.048Z"
     },
     {
       "cursorKey": "ghlearner:bece:v1",
@@ -8395,9 +8395,79 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-29T19:08:59.079Z",
       "updatedAt": "2026-12-29T18:38:59.079Z"
+    },
+    {
+      "cursorKey": "global-ds:medqa-usmle:__ALL__",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "USMLE",
+      "nextPage": 1,
+      "totalHarvested": 2,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:42:36.050Z"
+    },
+    {
+      "cursorKey": "global:commonsense-qa:default:test:0",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "SAT",
+      "nextPage": 2,
+      "totalHarvested": 1140,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:42:37.690Z"
+    },
+    {
+      "cursorKey": "global:commonsense-qa:default:train:1",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "SAT",
+      "nextPage": 3,
+      "totalHarvested": 9741,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:42:39.867Z"
+    },
+    {
+      "cursorKey": "global:commonsense-qa:default:validation:2",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "SAT",
+      "nextPage": 2,
+      "totalHarvested": 1221,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:42:40.250Z"
+    },
+    {
+      "cursorKey": "global-ds:commonsense-qa:__ALL__",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "SAT",
+      "nextPage": 1,
+      "totalHarvested": 3,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:42:40.252Z"
+    },
+    {
+      "cursorKey": "global:mmlu:all:auxiliary_train:0",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "MMLU",
+      "nextPage": 9,
+      "totalHarvested": 40000,
+      "status": "active",
+      "updatedAt": "2026-12-29T18:43:33.480Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52588168718_1",
+      "source": "all",
+      "itemsFetched": 57280,
+      "newCanonical": 42353,
+      "clonesLinked": 14927,
+      "keyConflicts": 10854,
+      "status": "continuing",
+      "timestamp": "2026-12-29T18:44:36.351Z"
+    },
     {
       "runId": "gh_52586227312_1",
       "source": "all",
@@ -8637,16 +8707,6 @@
       "keyConflicts": 7,
       "status": "continuing",
       "timestamp": "2026-12-29T11:50:12.443Z"
-    },
-    {
-      "runId": "gh_52513611347_1",
-      "source": "all",
-      "itemsFetched": 600,
-      "newCanonical": 461,
-      "clonesLinked": 139,
-      "keyConflicts": 8,
-      "status": "continuing",
-      "timestamp": "2026-12-29T11:47:19.319Z"
     }
   ]
 }

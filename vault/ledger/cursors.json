@@ -8027,10 +8027,10 @@
     "source": "global-exams",
     "subjectCode": "MULTI",
     "examBody": "USMLE",
-    "nextPage": 2,
-    "totalHarvested": 5000,
-    "status": "active",
-    "updatedAt": "2026-12-29T18:37:35.922Z"
+    "nextPage": 4,
+    "totalHarvested": 10178,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:42:36.048Z"
   },
   {
     "cursorKey": "ghlearner:bece:v1",
@@ -8135,5 +8135,65 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-29T19:08:59.079Z",
     "updatedAt": "2026-12-29T18:38:59.079Z"
+  },
+  {
+    "cursorKey": "global-ds:medqa-usmle:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "USMLE",
+    "nextPage": 1,
+    "totalHarvested": 2,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:42:36.050Z"
+  },
+  {
+    "cursorKey": "global:commonsense-qa:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 2,
+    "totalHarvested": 1140,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:42:37.690Z"
+  },
+  {
+    "cursorKey": "global:commonsense-qa:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 3,
+    "totalHarvested": 9741,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:42:39.867Z"
+  },
+  {
+    "cursorKey": "global:commonsense-qa:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 2,
+    "totalHarvested": 1221,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:42:40.250Z"
+  },
+  {
+    "cursorKey": "global-ds:commonsense-qa:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:42:40.252Z"
+  },
+  {
+    "cursorKey": "global:mmlu:all:auxiliary_train:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 9,
+    "totalHarvested": 40000,
+    "status": "active",
+    "updatedAt": "2026-12-29T18:43:33.480Z"
   }
 ]
