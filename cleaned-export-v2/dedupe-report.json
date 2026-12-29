@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "3.0.0-wave2-pre-label",
+  "targetExamBodies": [
+    "JAMB",
+    "NECO",
+    "POST_UTME",
+    "WAEC"
+  ],
+  "excludedButStillCollectedInVault": [
+    "BECE",
+    "GMAT_GRE",
+    "MMLU",
+    "RACE",
+    "ARC",
+    "SCIQ",
+    "SAT",
+    "USMLE"
+  ],
+  "eduprepDbSnapshotRows": 119049,
+  "funnel": {
+    "vault_total": 594861,
+    "already_in_wave1_clean": 72522,
+    "dup_wave1_same_year_position": 8893,
+    "already_in_wave1_broken_quarantine": 1144,
+    "dup_wave1_same_stem_year": 6686,
+    "quarantined_obj_fewer_than_4_opts": 248,
+    "excluded_non_target_body": 282560,
+    "quarantined_short_stem": 106,
+    "dup_internal_same_year_position": 20134,
+    "dup_internal_same_stem_year": 6309,
+    "dup_eduprep_exact_stem_year": 23695,
+    "dup_eduprep_near_same_year": 2567,
+    "kept_diff_year_vs_w1": 1139,
+    "kept_diff_year_vs_eduprep": 3056,
+    "final_net_new_obj": 162253,
+    "final_net_new_theory_practical": 7744
+  },
+  "finalByExamBody": {
+    "JAMB": 137798,
+    "WAEC": 26659,
+    "NECO": 5897,
+    "POST_UTME": 642
+  },
+  "finalTopSources": {
+    "gh-disc:oyetunjiobadiah/erudite-elite-tutors-jamb-cbt": 35245,
+    "hf:asogwa": 21146,
+    "gh-tree:calix02-UTME-HOST": 17834,
+    "gh-disc:Omightyandrew/jamb_cbt": 14789,
+    "gh-disc:flexisystems2000/Flexi-JAMB-CBT-App-": 10594,
+    "gh-disc:graphixjuls/akada": 8358,
+    "gh-disc:halsas2018-cmyk/halsas2018-cmyk.github.io": 5959,
+    "schoolngr:english-language": 4443,
+    "gh-disc:KodenOps/myexamprep": 3878,
+    "gh-tree:ogunmuyiwa-alocpack": 3052,
+    "gh-tree:ogunmuyiwa-alocpack-v2": 3052,
+    "gh-tree:wisdom209-jamb": 2801,
+    "gh-disc:Manuel-ExE/prepahead": 2516,
+    "gh-disc:imradexglobal/edulogng": 2460,
+    "gh-disc:dammycute/waec-questions": 2456,
+    "schoolngr:physics": 2285,
+    "gh-disc:aaronudekaanen2002-sudo/utme-prepmaster-data": 2258,
+    "schoolngr:mathematics": 2189,
+    "gh-disc:hassanyerima/yerima-prep": 2057,
+    "schoolngr:chemistry": 2051,
+    "gh-tree:lahan-jamb-js": 1981,
+    "gh-disc:kariosv4sure/IAE-CBT-PLATFORM": 1976,
+    "gh-disc:Ernieblaze/rsu-post-utme-practice": 1917,
+    "acadmate:jamb": 1667,
+    "schoolngr:life-changer": 1479
+  }
+}
