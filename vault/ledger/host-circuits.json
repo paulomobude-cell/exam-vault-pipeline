@@ -1,1 +1,11 @@
-{}\n
+{
+  "web.archive.org": {
+    "host": "web.archive.org",
+    "consecutiveWafBlocks": 1,
+    "totalWafBlocks": 1,
+    "openUntilEpochMs": 1798535557300,
+    "updatedAt": "2026-12-29T08:38:32.114Z",
+    "lastStatus": 429,
+    "lastReason": "replay_429"
+  }
+}

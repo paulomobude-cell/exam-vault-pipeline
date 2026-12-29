@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T08:18:04.896Z",
+  "updatedAt": "2026-12-29T08:38:33.645Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 95899,
+    "canonicalQuestions": 95949,
     "withAnswerKey": 80742,
     "keyConflicts": 4992,
-    "missingKey": 15157,
-    "totalAppearances": 130865,
+    "missingKey": 15207,
+    "totalAppearances": 130915,
     "deduplicatedClonesSaved": 34966,
     "passages": 481,
     "diagramAssets": 463,
     "sqlBatchFiles": 21
   },
   "byExamBody": {
-    "JAMB": 61768,
+    "JAMB": 61818,
     "WAEC": 49054,
     "NECO": 20018,
     "POST_UTME": 25
@@ -22,10 +22,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 13809,
+      "canonical": 13859,
       "withAnswerKey": 9402,
       "keyConflicts": 0,
-      "appearances": 16424
+      "appearances": 16474
     },
     {
       "subjectCode": "BIO",
@@ -1836,10 +1836,11 @@
       "source": "github-datasets",
       "subjectCode": "MTH",
       "examBody": "MULTI",
-      "nextPage": 3,
+      "nextPage": 4,
       "totalHarvested": 0,
       "status": "active",
-      "updatedAt": "2026-12-29T08:02:21.148Z"
+      "updatedAt": "2026-12-29T08:38:32.114Z",
+      "gapStrikes": 0
     },
     {
       "cursorKey": "wayback:myschool-chm",
@@ -1860,9 +1861,29 @@
       "totalHarvested": 0,
       "status": "active",
       "updatedAt": "2026-12-29T08:08:28.867Z"
+    },
+    {
+      "cursorKey": "gh-search:hanzif1/HM-RAG:src/outputs_web/videomme/web_agent_output_batch_17.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-29T08:38:14.523Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52480406849_1",
+      "source": "all",
+      "itemsFetched": 50,
+      "newCanonical": 50,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-29T08:38:33.022Z"
+    },
     {
       "runId": "gh_52478960608_1",
       "source": "all",
