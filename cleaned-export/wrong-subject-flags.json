@@ -1,5 +1,227 @@
 [
   {
+    "id": "q_civ_aa4b4678-b7d",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "Broken: multiple correct options (both A and C are advantages of constitutional democracy)",
+    "stemPreview": "One advantage of constitutional democracy is"
+  },
+  {
+    "id": "q_civ_1512363e-a60",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "Broken: all four options are valid advantages of constitutional democracy",
+    "stemPreview": "All of the following are advantages of constitutional democracy except"
+  },
+  {
+    "id": "q_civ_6d79f3f2-83e",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "Broken: option C ('all of the above') contradicts 'except' stem",
+    "stemPreview": "All the following are key concept of the constitutional democracy except"
+  },
+  {
+    "id": "q_civ_d6b365e9-f5a",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: mismatched stem and options (options duplicated from human rights question)",
+    "stemPreview": "Which of the following is not necessary for civil servants to perform effectively"
+  },
+  {
+    "id": "q_civ_20cad307-050",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: references missing picture/image",
+    "stemPreview": "The drunkard as depicted in the picture will not likely perform his parental role because"
+  },
+  {
+    "id": "q_civ_21c42a57-969",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: references missing picture/image",
+    "stemPreview": "The above picture portrays drunkenness mainly as"
+  },
+  {
+    "id": "q_civ_b01adb4d-566",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: references missing road sign image",
+    "stemPreview": "The road signs in the picture above indicate"
+  },
+  {
+    "id": "q_civ_5f48d526-ddc",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: duplicate correct option (A and B both 1993)",
+    "stemPreview": "The National Agency for the Food and Drug Administration and Control (NAFDAC) was established in?"
+  },
+  {
+    "id": "q_civ_47545b69-174",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: references missing dialogue/passage",
+    "stemPreview": "Use the dialogue to answer the question below Which of the following is the consequence of lack of understanding between the Iwuya and Ipaja"
+  },
+  {
+    "id": "q_civ_aaf6245f-d6d",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: references missing dialogue/passage",
+    "stemPreview": "The remarks of Ayo in the above dialogue portrays the importance of?"
+  },
+  {
+    "id": "q_civ_648db469-c52",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: references missing road sign image",
+    "stemPreview": "The road sign above means"
+  },
+  {
+    "id": "q_civ_aad45a56-e3d",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: references missing dialogue/passage",
+    "stemPreview": "From the above dialogue, the headmaster could be described as a"
+  },
+  {
+    "id": "q_civ_310f9d45-ec8",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: missing 'not' in stem (A, C, D are all civil society groups)",
+    "stemPreview": "Which of the following is an example of civil society"
+  },
+  {
+    "id": "q_civ_f373b2bc-473",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: references missing diagram/image",
+    "stemPreview": "From the disgram, activities of deviant in the society can be curtailed by?"
+  },
+  {
+    "id": "q_civ_51e2a34a-985",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: references missing picture/image",
+    "stemPreview": "The act of the deviant in the picture contradicts the skill of"
+  },
+  {
+    "id": "q_civ_4048e616-df4",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "broken: references missing dialogue/passage",
+    "stemPreview": "An implication of Uche's action from the dialogue is that he is?"
+  },
+  {
+    "id": "q_civ_795ff14e-83c",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing road sign image",
+    "stemPreview": "The road sign indicates"
+  },
+  {
+    "id": "q_civ_566bd788-b0e",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing image",
+    "stemPreview": "The blindfold on the symbol of the woman in the image indicates that laws must be applied"
+  },
+  {
+    "id": "q_civ_b40df66f-e32",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing dialogue/passage",
+    "stemPreview": "From the dialogue above, the problem of Zainab is that of ____________"
+  },
+  {
+    "id": "q_civ_74ec2450-408",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing cartoon image",
+    "stemPreview": "Based on the cartoon, it is evident that fuel scarcity is associated with the following except"
+  },
+  {
+    "id": "q_civ_228811c8-8e7",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing cartoon image",
+    "stemPreview": "the statement \"government has started the war on corruption\" is an indication that"
+  },
+  {
+    "id": "q_civ_2eee4ea9-880",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing image",
+    "stemPreview": "Use this image to answer the question below The people depicted in the image are engaged in ____________"
+  },
+  {
+    "id": "q_civ_04e50a9b-231",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing image",
+    "stemPreview": "Use the image to answer the question below. The aim of those engaged in the activity captured in the image is to ____________"
+  },
+  {
+    "id": "q_civ_800cd65f-897",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing image",
+    "stemPreview": "Use the image to answer the question below. Which type of skill is dominant in the image?"
+  },
+  {
+    "id": "q_civ_ede6d5eb-4f9",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing cartoon image",
+    "stemPreview": "Use the cartoon image to answer the question below. The phrase the music has changed refers to the fact that"
+  },
+  {
+    "id": "q_civ_70b08110-7a4",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing cartoon image",
+    "stemPreview": "Use the cartoon image to answer the question below. The first statement in the cartoon affirms that the speaker was ____________"
+  },
+  {
+    "id": "q_civ_7db83df4-d55",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing cartoon image",
+    "stemPreview": "Use the cartoon image to answer the question below. A way Chief Jeunkoku can evade sanction is if there is ____________"
+  },
+  {
+    "id": "q_civ_b0b1aa45-d10",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "BROKEN: references missing traffic sign image",
+    "stemPreview": "Use this image to answer this question, The traffic sign in the image is to caution road drivers that"
+  },
+  {
+    "id": "q_civ_7642aef7-fa5",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "Economics (population census definition)",
+    "stemPreview": "The counting of people occupying a particular place at a particular time is referred to"
+  },
+  {
+    "id": "q_civ_22c1be42-0db",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "Economics (population census procedures)",
+    "stemPreview": "The following are the procedures of population census except"
+  },
+  {
+    "id": "q_civ_b8a01f15-159",
+    "currentSubjectCode": "CIV",
+    "wrongSubject": "Economics (population definition); BROKEN: malformed stem ('is census') and duplicate option label B",
+    "stemPreview": "The total number of people occupying a particular place at a particular time is census"
+  },
+  {
+    "id": "q_csc_29d30ddf-76a",
+    "currentSubjectCode": "CSC",
+    "wrongSubject": "Broken: missing HTML tag name in stem",
+    "stemPreview": "In web design, the tag in HTML is primarily used to"
+  },
+  {
+    "id": "q_csc_8149c891-8ee",
+    "currentSubjectCode": "CSC",
+    "wrongSubject": "Broken: missing HTML tag name (<head>) in stem",
+    "stemPreview": "In HTML, the section mainly contains"
+  },
+  {
+    "id": "q_csc_6dad737f-976",
+    "currentSubjectCode": "CSC",
+    "wrongSubject": "broken: corrupted/garbled BASIC expression options (leaked Opera/Python text)",
+    "stemPreview": "Change a$frac{(b-c)^2}{d +2}$ in algebraic expression to BASIC arithmetic expression."
+  },
+  {
+    "id": "q_csc_6dbf8d84-6d1",
+    "currentSubjectCode": "CSC",
+    "wrongSubject": "broken: references missing Fig.4 image",
+    "stemPreview": "In word processing, the icon in Fig.4 is used for ____________"
+  },
+  {
+    "id": "q_csc_eccdef50-a29",
+    "currentSubjectCode": "CSC",
+    "wrongSubject": "broken: references missing Fig 2 logic gate diagram",
+    "stemPreview": "Use the logic gate in Fig 2 to answer question 12. Which of the logic gates will give an output opposite to the input state?"
+  },
+  {
+    "id": "q_csc_261f8231-caa",
+    "currentSubjectCode": "CSC",
+    "wrongSubject": "broken: references missing Fig 2 logic gate diagram",
+    "stemPreview": "Use the logic gate in Fig 2 to answer question 13. Which of the following statements is true about logic gates X and Y?"
+  },
+  {
     "id": "q_fdn_286bc56f-6d3",
     "currentSubjectCode": "FDN",
     "wrongSubject": "Broken: stem asks what the baseline recipe is called, but correct option D repeats the stem verbatim instead of naming the term (control)",

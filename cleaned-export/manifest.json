@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 4972,
-    "remainingToLabel": 68694,
+    "manuallyLabeled": 8522,
+    "remainingToLabel": 65144,
     "batchFiles": 52,
-    "wrongSubjectFlags": 7
+    "wrongSubjectFlags": 44
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -180,21 +180,21 @@
       "subjectCode": "CSC",
       "netNewQuestions": 1961,
       "skippedAlreadyInEduprep": 6,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 1961,
       "batchFiles": [
         "batches/CSC-batch-001.json"
       ],
-      "remainingToLabel": 1961
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "CIV",
       "netNewQuestions": 1589,
       "skippedAlreadyInEduprep": 1,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 1589,
       "batchFiles": [
         "batches/CIV-batch-001.json"
       ],
-      "remainingToLabel": 1589
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "IRS",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T10:02:44.872024+00:00"
+  "updatedAt": "2026-12-29T13:33:54.620321+00:00"
 }
