@@ -1,5 +1,15 @@
 [
   {
+    "runId": "gh_52503440820_1",
+    "source": "all",
+    "itemsFetched": 8814,
+    "newCanonical": 3571,
+    "clonesLinked": 5243,
+    "keyConflicts": 525,
+    "status": "continuing",
+    "timestamp": "2026-12-29T10:47:35.314Z"
+  },
+  {
     "runId": "gh_52502433763_1",
     "source": "all",
     "itemsFetched": 20197,
