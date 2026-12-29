@@ -222,6 +222,12 @@ const GITHUB_REPO_DISCOVERY_QUERIES: Array<{ slug: string; q: string }> = [
   { slug: "wassce-questions-big", q: "wassce questions size:>100" },
   { slug: "post-utme-big", q: "post-utme size:>100" },
   { slug: "nigeria-past-questions-big", q: "nigeria past questions size:>150" },
+  { slug: "cbt-nigeria-big", q: "cbt nigeria size:>150" },
+  { slug: "utme-cbt-big", q: "utme cbt size:>150" },
+  { slug: "waec-neco-jamb-big", q: "waec neco jamb size:>100" },
+  { slug: "jamb-mock-big", q: "jamb mock size:>100" },
+  { slug: "nigeria-exam-prep-big", q: "nigeria exam prep size:>150" },
+  { slug: "past-questions-api-ng", q: "past questions nigeria size:>100" },
   { slug: "jamb-questions-json", q: "jamb questions json" },
   { slug: "waec-questions-json", q: "waec questions json" },
   { slug: "ssce-past-questions", q: "ssce past questions" },
@@ -247,7 +253,7 @@ const DISCOVERY_EXCLUDED_DESC_REGEX =
   /\b(?:auto[- ]?generated|ai[- ]?generated|synthetic\s+question|rag\s+system\s+for\s+generat|wikipedia\s+question\s+answering)\b/i;
 
 const DISCOVERY_EXCLUDED_PATHS =
-  /(?:^|\/)(?:node_modules|vendor|dist|dev-dist|build|\.next|\.git|\.github|\.vscode|ios|android\/gradle|__pycache__|coverage|locales?|i18n|videomme|mmlu|gsm8k|squad|hotpotqa|outputs_web|benchmarks?|cbt-question-generator|plab(?:_one)?|ielts(?:-[a-z]+)?|sat-(?:math|reading)|gre|gmat|toefl|bece)\b|(?:package(?:-lock)?|composer|tsconfig|eslint|prettier|firebase|vercel|manifest|schema|swagger|openapi|metadata|brochure|syllabus|audit|config|settings|lock)\.json$/i;
+  /(?:^|\/)(?:node_modules|vendor|dist|dev-dist|build|\.next|\.git|\.github|\.vscode|ios|android\/gradle|__pycache__|coverage|locales?|i18n|videomme|mmlu|gsm8k|squad|hotpotqa|outputs_web|benchmarks?|cbt-question-generator|plab(?:_one)?|ielts(?:-[a-z]+)?|sat-(?:math|reading)|gre|gmat|toefl|bece)\b|(?:^|[/_-])jss[123](?:[/_-]|$)|(?:package(?:-lock)?|composer|tsconfig|eslint|prettier|firebase|vercel|manifest|schema|swagger|openapi|metadata|brochure|syllabus|audit|config|settings|lock)\.json$/i;
 
 const NIGERIAN_EXAM_DOMAIN_REGEX =
   /\b(?:jamb|utme|waec|wassce|neco|ssce|nabteb|post[-_\s]?utme|putme|aloc|myschool|passnownow|exampadi|unilag|uniben|unilorin|unical|oau|futa|futo|abu\s+zaria|nigeria[n]?|naija)\b/i;
@@ -1872,7 +1878,7 @@ export async function harvestGithubDatasets(
     cursorMap,
     completedKeys,
     deadlineEpochMs,
-    20
+    35
   );
   if (hasMoreSearchPages) hasMoreWork = true;
   if (discoveredRepos.length > 0) {

@@ -105,9 +105,9 @@ async function main() {
         if (wb.hasMoreWork) needsContinuation = true;
       } else if (adapter === "schoolngr") {
         const s = await harvestSchoolNgrClassroom(ingestor, {
-          maxPagesThisRun: explicitMaxPages ? maxPages : 600,
-          pagesPerSubjectSlice: 60,
-          concurrency: 4,
+          maxPagesThisRun: explicitMaxPages ? maxPages : 1800,
+          pagesPerSubjectSlice: 120,
+          concurrency: 6,
           deadlineEpochMs,
         });
         itemsFetched += s.fetched;
