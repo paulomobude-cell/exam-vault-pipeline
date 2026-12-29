@@ -1011,10 +1011,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 6,
+    "nextPage": 7,
     "totalHarvested": 17,
     "status": "active",
-    "updatedAt": "2026-12-29T17:10:22.963Z"
+    "updatedAt": "2026-12-29T18:37:49.860Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -7305,10 +7305,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 2,
-    "totalHarvested": 20,
+    "nextPage": 3,
+    "totalHarvested": 40,
     "status": "active",
-    "updatedAt": "2026-12-29T17:10:32.147Z"
+    "updatedAt": "2026-12-29T18:37:58.822Z"
   },
   {
     "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
@@ -7671,5 +7671,469 @@
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
     "updatedAt": "2026-12-29T17:30:53.374Z"
+  },
+  {
+    "cursorKey": "global:sciq:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIQ",
+    "nextPage": 2,
+    "totalHarvested": 1000,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:17.369Z"
+  },
+  {
+    "cursorKey": "global:sciq:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIQ",
+    "nextPage": 4,
+    "totalHarvested": 11679,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:19.217Z"
+  },
+  {
+    "cursorKey": "global:sciq:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIQ",
+    "nextPage": 2,
+    "totalHarvested": 1000,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:19.533Z"
+  },
+  {
+    "cursorKey": "global-ds:sciq:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIQ",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:19.535Z"
+  },
+  {
+    "cursorKey": "global:ai2-arc:ARC-Challenge:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 2,
+    "totalHarvested": 1172,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:19.925Z"
+  },
+  {
+    "cursorKey": "global:ai2-arc:ARC-Challenge:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 2,
+    "totalHarvested": 1119,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:20.222Z"
+  },
+  {
+    "cursorKey": "global:ai2-arc:ARC-Challenge:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 2,
+    "totalHarvested": 299,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:20.418Z"
+  },
+  {
+    "cursorKey": "global:ai2-arc:ARC-Easy:test:3",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 2,
+    "totalHarvested": 2376,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:20.918Z"
+  },
+  {
+    "cursorKey": "global:ai2-arc:ARC-Easy:train:4",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 2,
+    "totalHarvested": 2251,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:21.394Z"
+  },
+  {
+    "cursorKey": "global:ai2-arc:ARC-Easy:validation:5",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 2,
+    "totalHarvested": 570,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:21.620Z"
+  },
+  {
+    "cursorKey": "global-ds:ai2-arc:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 1,
+    "totalHarvested": 6,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:21.621Z"
+  },
+  {
+    "cursorKey": "global:openbookqa:main:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 2,
+    "totalHarvested": 498,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:21.863Z"
+  },
+  {
+    "cursorKey": "global:openbookqa:main:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 2,
+    "totalHarvested": 4945,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:22.549Z"
+  },
+  {
+    "cursorKey": "global:openbookqa:main:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 2,
+    "totalHarvested": 498,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:22.765Z"
+  },
+  {
+    "cursorKey": "global-ds:openbookqa:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:22.766Z"
+  },
+  {
+    "cursorKey": "global:qasc:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 2,
+    "totalHarvested": 920,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:23.068Z"
+  },
+  {
+    "cursorKey": "global:qasc:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 3,
+    "totalHarvested": 8134,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:24.283Z"
+  },
+  {
+    "cursorKey": "global:qasc:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 2,
+    "totalHarvested": 926,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:24.556Z"
+  },
+  {
+    "cursorKey": "global-ds:qasc:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "ARC",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:24.557Z"
+  },
+  {
+    "cursorKey": "global:agieval-sat-math:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 2,
+    "totalHarvested": 220,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:25.153Z"
+  },
+  {
+    "cursorKey": "global-ds:agieval-sat-math:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 1,
+    "totalHarvested": 1,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:25.155Z"
+  },
+  {
+    "cursorKey": "global:agieval-sat-en:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 2,
+    "totalHarvested": 206,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:26.592Z"
+  },
+  {
+    "cursorKey": "global-ds:agieval-sat-en:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 1,
+    "totalHarvested": 1,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:26.594Z"
+  },
+  {
+    "cursorKey": "global:agieval-lsat-lr:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 2,
+    "totalHarvested": 510,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:26.988Z"
+  },
+  {
+    "cursorKey": "global-ds:agieval-lsat-lr:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 1,
+    "totalHarvested": 1,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:26.989Z"
+  },
+  {
+    "cursorKey": "global:agieval-lsat-rc:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 2,
+    "totalHarvested": 269,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:27.678Z"
+  },
+  {
+    "cursorKey": "global-ds:agieval-lsat-rc:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 1,
+    "totalHarvested": 1,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:27.680Z"
+  },
+  {
+    "cursorKey": "global:agieval-lsat-ar:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 2,
+    "totalHarvested": 230,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:27.997Z"
+  },
+  {
+    "cursorKey": "global-ds:agieval-lsat-ar:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 1,
+    "totalHarvested": 1,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:27.999Z"
+  },
+  {
+    "cursorKey": "global:agieval-gaokao-en:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 2,
+    "totalHarvested": 306,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:28.546Z"
+  },
+  {
+    "cursorKey": "global-ds:agieval-gaokao-en:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 1,
+    "totalHarvested": 1,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:28.547Z"
+  },
+  {
+    "cursorKey": "global:mmlu-pro:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 4,
+    "totalHarvested": 12032,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:32.210Z"
+  },
+  {
+    "cursorKey": "global:mmlu-pro:default:validation:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 70,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:32.369Z"
+  },
+  {
+    "cursorKey": "global-ds:mmlu-pro:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 1,
+    "totalHarvested": 2,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:32.371Z"
+  },
+  {
+    "cursorKey": "global:medqa-usmle:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "USMLE",
+    "nextPage": 2,
+    "totalHarvested": 1273,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:33.238Z"
+  },
+  {
+    "cursorKey": "global:medqa-usmle:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "USMLE",
+    "nextPage": 2,
+    "totalHarvested": 5000,
+    "status": "active",
+    "updatedAt": "2026-12-29T18:37:35.922Z"
+  },
+  {
+    "cursorKey": "ghlearner:bece:v1",
+    "source": "ghlearner-wassce",
+    "subjectCode": "MULTI",
+    "examBody": "BECE",
+    "nextPage": 42,
+    "totalHarvested": 1570,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:37:48.266Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-geography-p2.json",
+    "source": "github-datasets",
+    "subjectCode": "GEO",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:38:06.143Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-government-p2.json",
+    "source": "github-datasets",
+    "subjectCode": "GOV",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:38:06.267Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-physics-p2.json",
+    "source": "github-datasets",
+    "subjectCode": "PHY",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:38:06.434Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-commerce-p2.json",
+    "source": "github-datasets",
+    "subjectCode": "COM",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:38:06.560Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-chemistry-p1.json",
+    "source": "github-datasets",
+    "subjectCode": "CHM",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:38:06.884Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-chemistry-p2.json",
+    "source": "github-datasets",
+    "subjectCode": "CHM",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:38:07.026Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-economics-p1.json",
+    "source": "github-datasets",
+    "subjectCode": "ECO",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:38:07.148Z"
+  },
+  {
+    "cursorKey": "classroom-api-v2:igbo:full",
+    "source": "public-classroom",
+    "subjectCode": "IGB",
+    "examBody": "WAEC",
+    "nextPage": 73,
+    "totalHarvested": 365,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-29T18:38:53.678Z"
+  },
+  {
+    "cursorKey": "classroom-api-v2:arabic:full",
+    "source": "public-classroom",
+    "subjectCode": "ARB",
+    "examBody": "WAEC",
+    "nextPage": 23,
+    "totalHarvested": 110,
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-29T19:08:59.079Z",
+    "updatedAt": "2026-12-29T18:38:59.079Z"
   }
 ]

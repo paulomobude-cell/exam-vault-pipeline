@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:42:42.765Z",
+  "updatedAt": "2026-12-29T18:37:14.670Z",
   "cleanRevision": "3.8.0-clean-diagrams-phy",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
@@ -15,6 +15,7 @@
   "adapterPriorityOrder": [
     "inbox",
     "huggingface-datasets",
+    "global-exams",
     "smartest-ng",
     "kuulchat-wassce",
     "ghlearner-wassce",
@@ -27,5 +28,5 @@
     "myschoolgist",
     "assure"
   ],
-  "lastTuningAction": "Healed 3 zero-harvest captive-200 web cursor(s) back to 'active' p.1."
+  "lastTuningAction": "Updated priority queue to [inbox -> huggingface-datasets -> global-exams -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> github-datasets -> schoolngr -> public-classroom -> wp-portals -> passnownow -> myschoolgist -> assure]."
 }
