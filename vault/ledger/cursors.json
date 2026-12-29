@@ -8361,12 +8361,12 @@
     "source": "public-classroom",
     "subjectCode": "HMG",
     "examBody": "WAEC",
-    "nextPage": 95,
-    "totalHarvested": 470,
-    "status": "active",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-29T19:43:42.997Z",
-    "updatedAt": "2026-12-29T19:43:49.559Z"
+    "nextPage": 96,
+    "totalHarvested": 480,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-29T19:57:43.501Z"
   },
   {
     "cursorKey": "global:race:all:validation:2",
@@ -8423,10 +8423,10 @@
     "source": "global-exams",
     "subjectCode": "MULTI",
     "examBody": "NEET",
-    "nextPage": 22,
-    "totalHarvested": 104978,
+    "nextPage": 33,
+    "totalHarvested": 159966,
     "status": "active",
-    "updatedAt": "2026-12-29T19:44:05.028Z"
+    "updatedAt": "2026-12-29T19:54:01.694Z"
   },
   {
     "cursorKey": "gh-code-search:jamb-question-options",
@@ -8447,5 +8447,29 @@
     "totalHarvested": 287,
     "status": "completed",
     "updatedAt": "2026-12-29T19:44:22.612Z"
+  },
+  {
+    "cursorKey": "wayback:myschoolgist-pq",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 0,
+    "status": "active",
+    "gapStrikes": 1,
+    "zeroYieldPages": 1,
+    "updatedAt": "2026-12-29T19:57:41.951Z"
+  },
+  {
+    "cursorKey": "classroom-api-v2:hausa:full",
+    "source": "public-classroom",
+    "subjectCode": "HAU",
+    "examBody": "WAEC",
+    "nextPage": 95,
+    "totalHarvested": 470,
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-29T20:28:03.830Z",
+    "updatedAt": "2026-12-29T19:58:03.830Z"
   }
 ]

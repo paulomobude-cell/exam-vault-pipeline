@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T19:48:12.538Z",
+  "updatedAt": "2026-12-29T19:58:34.540Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 792670,
-    "withAnswerKey": 682732,
-    "keyConflicts": 80257,
-    "missingKey": 109938,
-    "totalAppearances": 1159870,
-    "deduplicatedClonesSaved": 367200,
+    "canonicalQuestions": 837658,
+    "withAnswerKey": 727719,
+    "keyConflicts": 81738,
+    "missingKey": 109939,
+    "totalAppearances": 1215258,
+    "deduplicatedClonesSaved": 377600,
     "passages": 29241,
     "diagramAssets": 5333,
-    "sqlBatchFiles": 211
+    "sqlBatchFiles": 223
   },
   "byExamBody": {
-    "JAMB": 422804,
+    "JAMB": 423204,
     "WAEC": 146013,
     "NECO": 31697,
     "POST_UTME": 1726,
@@ -23,7 +23,7 @@
     "SCIQ": 13679,
     "ARC": 23708,
     "USMLE": 11451,
-    "NEET": 162175,
+    "NEET": 217163,
     "SAT": 13843,
     "RACE": 97658,
     "GMAT_GRE": 97958,
@@ -31,18 +31,18 @@
   },
   "bySubject": [
     {
+      "subjectCode": "BIO",
+      "canonical": 166334,
+      "withAnswerKey": 148752,
+      "keyConflicts": 0,
+      "appearances": 209160
+    },
+    {
       "subjectCode": "ENG",
       "canonical": 139627,
       "withAnswerKey": 128200,
       "keyConflicts": 0,
       "appearances": 185818
-    },
-    {
-      "subjectCode": "BIO",
-      "canonical": 132235,
-      "withAnswerKey": 114653,
-      "keyConflicts": 0,
-      "appearances": 167580
     },
     {
       "subjectCode": "MTH",
@@ -60,10 +60,10 @@
     },
     {
       "subjectCode": "CHM",
-      "canonical": 61089,
-      "withAnswerKey": 36527,
+      "canonical": 66397,
+      "withAnswerKey": 41835,
       "keyConflicts": 0,
-      "appearances": 81946
+      "appearances": 88595
     },
     {
       "subjectCode": "PHY",
@@ -122,18 +122,18 @@
       "appearances": 26774
     },
     {
+      "subjectCode": "PHE",
+      "canonical": 18927,
+      "withAnswerKey": 18547,
+      "keyConflicts": 0,
+      "appearances": 21954
+    },
+    {
       "subjectCode": "AGR",
       "canonical": 10797,
       "withAnswerKey": 8805,
       "keyConflicts": 0,
       "appearances": 17672
-    },
-    {
-      "subjectCode": "PHE",
-      "canonical": 13483,
-      "withAnswerKey": 13103,
-      "keyConflicts": 0,
-      "appearances": 15195
     },
     {
       "subjectCode": "HIS",
@@ -178,18 +178,18 @@
       "appearances": 3851
     },
     {
+      "subjectCode": "HAU",
+      "canonical": 665,
+      "withAnswerKey": 663,
+      "keyConflicts": 0,
+      "appearances": 3536
+    },
+    {
       "subjectCode": "ART",
       "canonical": 2150,
       "withAnswerKey": 2085,
       "keyConflicts": 0,
       "appearances": 3139
-    },
-    {
-      "subjectCode": "HAU",
-      "canonical": 528,
-      "withAnswerKey": 527,
-      "keyConflicts": 0,
-      "appearances": 3136
     },
     {
       "subjectCode": "FUR_MTH",
@@ -8625,12 +8625,12 @@
       "source": "public-classroom",
       "subjectCode": "HMG",
       "examBody": "WAEC",
-      "nextPage": 95,
-      "totalHarvested": 470,
-      "status": "active",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-29T19:43:42.997Z",
-      "updatedAt": "2026-12-29T19:43:49.559Z"
+      "nextPage": 96,
+      "totalHarvested": 480,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-29T19:57:43.501Z"
     },
     {
       "cursorKey": "global:race:all:validation:2",
@@ -8687,10 +8687,10 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "NEET",
-      "nextPage": 22,
-      "totalHarvested": 104978,
+      "nextPage": 33,
+      "totalHarvested": 159966,
       "status": "active",
-      "updatedAt": "2026-12-29T19:44:05.028Z"
+      "updatedAt": "2026-12-29T19:54:01.694Z"
     },
     {
       "cursorKey": "gh-code-search:jamb-question-options",
@@ -8711,9 +8711,43 @@
       "totalHarvested": 287,
       "status": "completed",
       "updatedAt": "2026-12-29T19:44:22.612Z"
+    },
+    {
+      "cursorKey": "wayback:myschoolgist-pq",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 2,
+      "totalHarvested": 0,
+      "status": "active",
+      "gapStrikes": 1,
+      "zeroYieldPages": 1,
+      "updatedAt": "2026-12-29T19:57:41.951Z"
+    },
+    {
+      "cursorKey": "classroom-api-v2:hausa:full",
+      "source": "public-classroom",
+      "subjectCode": "HAU",
+      "examBody": "WAEC",
+      "nextPage": 95,
+      "totalHarvested": 470,
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-29T20:28:03.830Z",
+      "updatedAt": "2026-12-29T19:58:03.830Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52600404611_1",
+      "source": "all",
+      "itemsFetched": 55468,
+      "newCanonical": 44988,
+      "clonesLinked": 10400,
+      "keyConflicts": 1481,
+      "status": "continuing",
+      "timestamp": "2026-12-29T19:58:26.250Z"
+    },
     {
       "runId": "gh_52598751859_1",
       "source": "all",
@@ -8953,16 +8987,6 @@
       "keyConflicts": 1435,
       "status": "continuing",
       "timestamp": "2026-12-29T16:24:13.856Z"
-    },
-    {
-      "runId": "gh_52536957431_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T14:05:42.856Z"
     }
   ]
 }
