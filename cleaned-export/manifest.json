@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 27120,
-    "remainingToLabel": 46546,
+    "manuallyLabeled": 31737,
+    "remainingToLabel": 41929,
     "batchFiles": 52,
-    "wrongSubjectFlags": 319
+    "wrongSubjectFlags": 347
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -111,13 +111,13 @@
       "subjectCode": "GOV",
       "netNewQuestions": 4617,
       "skippedAlreadyInEduprep": 3079,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 4617,
       "batchFiles": [
         "batches/GOV-batch-001.json",
         "batches/GOV-batch-002.json",
         "batches/GOV-batch-003.json"
       ],
-      "remainingToLabel": 4617
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "PHY",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T14:01:19.954737+00:00"
+  "updatedAt": "2026-12-29T14:06:13.256720+00:00"
 }
