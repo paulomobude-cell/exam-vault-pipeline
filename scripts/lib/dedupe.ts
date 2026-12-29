@@ -114,13 +114,88 @@ export function buildFingerprint(
   };
 }
 
+/**
+ * 6-Band LSH index over 64-bit SimHash (bands of 11+11+11+11+10+10 = 64 bits).
+ * By the Pigeonhole Principle, any two 64-bit hashes with Hamming distance <= 5
+ * MUST share at least 1 identical band — guaranteeing 100% exact recall in O(1) time.
+ */
+export class SimHashBandIndex {
+  private bands: Array<Map<number, Array<{ fp: QuestionFingerprint; hash: bigint }>>> = [
+    new Map(),
+    new Map(),
+    new Map(),
+    new Map(),
+    new Map(),
+    new Map(),
+  ];
+
+  private static extractBands(h: bigint): [number, number, number, number, number, number] {
+    return [
+      Number(h & 0x7ffn),
+      Number((h >> 11n) & 0x7ffn),
+      Number((h >> 22n) & 0x7ffn),
+      Number((h >> 33n) & 0x7ffn),
+      Number((h >> 44n) & 0x3ffn),
+      Number((h >> 54n) & 0x3ffn),
+    ];
+  }
+
+  add(fp: QuestionFingerprint): void {
+    const hash = BigInt(`0x${fp.simhashHex}`);
+    const entry = { fp, hash };
+    const keys = SimHashBandIndex.extractBands(hash);
+    for (let i = 0; i < 6; i++) {
+      const bucket = this.bands[i].get(keys[i]);
+      if (bucket) bucket.push(entry);
+      else this.bands[i].set(keys[i], [entry]);
+    }
+  }
+
+  queryNearMatches(
+    candidate: Omit<QuestionFingerprint, "canonicalId">,
+    maxHamming = 5
+  ): QuestionFingerprint | null {
+    const candHash = BigInt(`0x${candidate.simhashHex}`);
+    const keys = SimHashBandIndex.extractBands(candHash);
+    const seen = new Set<string>();
+
+    for (let i = 0; i < 6; i++) {
+      const bucket = this.bands[i].get(keys[i]);
+      if (!bucket) continue;
+      for (const { fp, hash } of bucket) {
+        if (fp.numericSig !== candidate.numericSig) continue;
+        if (seen.has(fp.canonicalId)) continue;
+        seen.add(fp.canonicalId);
+
+        let xor = candHash ^ hash;
+        let dist = 0;
+        while (xor > 0n) {
+          xor &= xor - 1n;
+          dist++;
+          if (dist > maxHamming) break;
+        }
+        if (dist <= maxHamming) {
+          const jac = jaccardSimilarity(candidate.tokens, fp.tokens);
+          if (jac >= 0.86) return fp;
+        }
+      }
+    }
+    return null;
+  }
+}
+
 export function findMatchingClone(
   candidate: Omit<QuestionFingerprint, "canonicalId">,
   existing: QuestionFingerprint[],
-  exactMap: Map<string, QuestionFingerprint>
+  exactMap: Map<string, QuestionFingerprint>,
+  bandIndex?: SimHashBandIndex
 ): QuestionFingerprint | null {
   const exact = exactMap.get(candidate.exactHash);
   if (exact) return exact;
+
+  if (bandIndex) {
+    return bandIndex.queryNearMatches(candidate, 5);
+  }
 
   for (const item of existing) {
     if (item.numericSig !== candidate.numericSig) continue;

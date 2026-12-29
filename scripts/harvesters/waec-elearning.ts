@@ -34,6 +34,7 @@ export async function harvestWaecElearning(
   const completed = new Set(cursors.filter((c) => c.status === "completed").map((c) => c.cursorKey));
 
   let pagesCrawled = 0;
+  let consecutiveFailures = 0;
   let fetched = 0;
   let newCanonical = 0;
   let clonesLinked = 0;
@@ -49,12 +50,20 @@ export async function harvestWaecElearning(
     if (isHostCircuitOpen(stream.url)) break;
 
     const mainRes = await fetchHtmlWithFallback(stream.url, {
-      timeoutMs: 14_000,
+      timeoutMs: 10_000,
       allowPlaywrightFallback: false,
       adapterName: "waec-elearning",
     });
     pagesCrawled++;
-    if (!mainRes.html) continue;
+    if (!mainRes.html) {
+      consecutiveFailures++;
+      if (consecutiveFailures >= 2) {
+        console.warn("[WaecElearning] waeconline.org.ng unreachable after 2 consecutive streams — aborting for this run.");
+        break;
+      }
+      continue;
+    }
+    consecutiveFailures = 0;
 
     const $ = cheerio.load(mainRes.html);
     const baseDir = stream.url.slice(0, stream.url.lastIndexOf("/") + 1);
