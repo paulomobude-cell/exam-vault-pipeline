@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:59:16.905Z",
+  "updatedAt": "2026-12-29T12:06:08.104Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -2037,10 +2037,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-29T12:03:14.267Z",
-      "updatedAt": "2026-12-29T10:03:14.267Z"
+      "status": "asn_quarantined",
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-30T12:06:03.385Z",
+      "updatedAt": "2026-12-29T12:06:03.385Z"
     },
     {
       "cursorKey": "wp-portal:classnotes:waec",
@@ -6023,6 +6023,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52515970570_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-29T12:06:05.928Z"
+    },
+    {
       "runId": "gh_52515533011_1",
       "source": "all",
       "itemsFetched": 0,
@@ -6261,16 +6271,6 @@
       "keyConflicts": 1658,
       "status": "continuing",
       "timestamp": "2026-12-29T09:58:46.897Z"
-    },
-    {
-      "runId": "gh_52495183137_1",
-      "source": "all",
-      "itemsFetched": 7135,
-      "newCanonical": 2490,
-      "clonesLinked": 4645,
-      "keyConflicts": 519,
-      "status": "continuing",
-      "timestamp": "2026-12-29T09:54:29.951Z"
     }
   ]
 }
