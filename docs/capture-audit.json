@@ -1,11 +1,11 @@
 {
-  "auditedAt": "2026-12-29T19:38:26.353Z",
-  "totalCanonicalQuestions": 744253,
-  "captureVerified": 734260,
-  "missingDiagram": 2061,
-  "missingPassage": 255,
-  "ocrCorrupted": 7217,
-  "incompleteOptions": 460,
+  "auditedAt": "2026-12-29T19:48:05.366Z",
+  "totalCanonicalQuestions": 792670,
+  "captureVerified": 782620,
+  "missingDiagram": 2093,
+  "missingPassage": 256,
+  "ocrCorrupted": 7221,
+  "incompleteOptions": 480,
   "bySubject": [
     {
       "subjectCode": "ENG",
@@ -27,12 +27,12 @@
     },
     {
       "subjectCode": "BIO",
-      "total": 95340,
-      "captureVerified": 94994,
-      "missingDiagram": 275,
-      "missingPassage": 2,
-      "ocrCorrupted": 10,
-      "incompleteOptions": 59
+      "total": 132235,
+      "captureVerified": 131842,
+      "missingDiagram": 301,
+      "missingPassage": 3,
+      "ocrCorrupted": 14,
+      "incompleteOptions": 75
     },
     {
       "subjectCode": "ISC",
@@ -45,12 +45,12 @@
     },
     {
       "subjectCode": "CHM",
-      "total": 55349,
-      "captureVerified": 55092,
-      "missingDiagram": 139,
+      "total": 61089,
+      "captureVerified": 60828,
+      "missingDiagram": 141,
       "missingPassage": 1,
       "ocrCorrupted": 114,
-      "incompleteOptions": 3
+      "incompleteOptions": 5
     },
     {
       "subjectCode": "PHY",
@@ -125,6 +125,15 @@
       "incompleteOptions": 0
     },
     {
+      "subjectCode": "PHE",
+      "total": 13483,
+      "captureVerified": 13475,
+      "missingDiagram": 4,
+      "missingPassage": 0,
+      "ocrCorrupted": 0,
+      "incompleteOptions": 4
+    },
+    {
       "subjectCode": "AGR",
       "total": 10797,
       "captureVerified": 10720,
@@ -132,15 +141,6 @@
       "missingPassage": 0,
       "ocrCorrupted": 4,
       "incompleteOptions": 3
-    },
-    {
-      "subjectCode": "PHE",
-      "total": 7701,
-      "captureVerified": 7699,
-      "missingDiagram": 0,
-      "missingPassage": 0,
-      "ocrCorrupted": 0,
-      "incompleteOptions": 2
     },
     {
       "subjectCode": "IRS",

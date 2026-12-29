@@ -1,26 +1,26 @@
 # 🔎 Capture Completeness Audit (Answer-Key Agnostic)
 
-* **Audited At:** `2026-12-29T19:38:26.353Z`
+* **Audited At:** `2026-12-29T19:48:05.366Z`
 * **Policy:** Answer keys and explanations are **not** required. Questions are audited strictly on stem integrity, option completeness, OCR health, and attached diagram/passage presence.
 
 ## Summary
 | Metric | Count |
 | :--- | ---: |
-| **Total Canonical Questions** | **744,253** |
-| **Capture Verified (Self-Contained)** | **734,260** |
-| **Missing Diagram (needs WebP asset)** | 2,061 |
-| **Missing Passage (needs context)** | 255 |
-| **OCR Corrupted** | 7,217 |
-| **Incomplete Options** | 460 |
+| **Total Canonical Questions** | **792,670** |
+| **Capture Verified (Self-Contained)** | **782,620** |
+| **Missing Diagram (needs WebP asset)** | 2,093 |
+| **Missing Passage (needs context)** | 256 |
+| **OCR Corrupted** | 7,221 |
+| **Incomplete Options** | 480 |
 
 ## By Subject
 | Subject | Total | Capture Verified | Missing Diagram | Missing Passage | OCR Corrupted | Incomplete Options |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | **ENG** | 139,627 | 138,739 | 34 | 199 | 360 | 295 |
 | **MTH** | 134,647 | 131,607 | 433 | 1 | 2,537 | 69 |
-| **BIO** | 95,340 | 94,994 | 275 | 2 | 10 | 59 |
+| **BIO** | 132,235 | 131,842 | 301 | 3 | 14 | 75 |
 | **ISC** | 90,288 | 86,912 | 179 | 2 | 3,182 | 13 |
-| **CHM** | 55,349 | 55,092 | 139 | 1 | 114 | 3 |
+| **CHM** | 61,089 | 60,828 | 141 | 1 | 114 | 5 |
 | **PHY** | 49,323 | 48,814 | 492 | 0 | 13 | 4 |
 | **GOV** | 22,918 | 22,558 | 3 | 2 | 355 | 0 |
 | **CRS** | 19,578 | 19,576 | 2 | 0 | 0 | 0 |
@@ -29,8 +29,8 @@
 | **COM** | 15,368 | 14,991 | 10 | 0 | 367 | 0 |
 | **GEO** | 14,511 | 14,337 | 174 | 0 | 0 | 0 |
 | **ACC** | 13,888 | 13,806 | 1 | 0 | 81 | 0 |
+| **PHE** | 13,483 | 13,475 | 4 | 0 | 0 | 4 |
 | **AGR** | 10,797 | 10,720 | 70 | 0 | 4 | 3 |
-| **PHE** | 7,701 | 7,699 | 0 | 0 | 0 | 2 |
 | **IRS** | 7,032 | 7,031 | 0 | 0 | 1 | 0 |
 | **SOC** | 5,770 | 5,763 | 0 | 1 | 6 | 0 |
 | **CSC** | 5,705 | 5,683 | 15 | 0 | 5 | 2 |

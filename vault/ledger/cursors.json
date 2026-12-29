@@ -7305,10 +7305,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 5,
-    "totalHarvested": 79,
+    "nextPage": 6,
+    "totalHarvested": 81,
     "status": "active",
-    "updatedAt": "2026-12-29T18:56:10.737Z"
+    "updatedAt": "2026-12-29T19:44:05.520Z"
   },
   {
     "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
@@ -8363,10 +8363,10 @@
     "examBody": "WAEC",
     "nextPage": 95,
     "totalHarvested": 470,
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-29T19:43:42.997Z",
-    "updatedAt": "2026-12-29T19:13:42.997Z"
+    "updatedAt": "2026-12-29T19:43:49.559Z"
   },
   {
     "cursorKey": "global:race:all:validation:2",
@@ -8423,9 +8423,29 @@
     "source": "global-exams",
     "subjectCode": "MULTI",
     "examBody": "NEET",
-    "nextPage": 11,
-    "totalHarvested": 49988,
+    "nextPage": 22,
+    "totalHarvested": 104978,
     "status": "active",
-    "updatedAt": "2026-12-29T19:37:45.888Z"
+    "updatedAt": "2026-12-29T19:44:05.028Z"
+  },
+  {
+    "cursorKey": "gh-code-search:jamb-question-options",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 3,
+    "status": "active",
+    "updatedAt": "2026-12-29T19:44:15.590Z"
+  },
+  {
+    "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
+    "source": "github-datasets",
+    "subjectCode": "CIV",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 287,
+    "status": "completed",
+    "updatedAt": "2026-12-29T19:44:22.612Z"
   }
 ]
