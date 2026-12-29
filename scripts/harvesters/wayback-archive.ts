@@ -51,15 +51,28 @@ export async function harvestWaybackArchive(
   const cdxProbeUrl = "https://web.archive.org/cdx/search/cdx";
 
   try {
+    if (breaker.isOpen(cdxProbeUrl)) {
+      console.log(
+        `[Wayback] web.archive.org circuit is open until ${breaker.getOpenUntilIso(cdxProbeUrl) ?? "cooldown"} — skipping.`
+      );
+      return { pagesCrawled, fetched, newCanonical, clonesLinked, keyConflicts, hasMoreWork: false };
+    }
+
     for (const stream of WAYBACK_PREFIX_STREAMS) {
       const existing = cursorMap.get(stream.key);
-      if (existing?.status === "completed") continue;
+      if (
+        existing?.status === "completed" ||
+        existing?.status === "blocked" ||
+        existing?.status === "asn_quarantined"
+      ) {
+        continue;
+      }
       if (pagesCrawled >= options.maxPagesThisRun || Date.now() >= options.deadlineEpochMs) {
         hasMoreWork = true;
         break;
       }
       if (breaker.isOpen(cdxProbeUrl)) {
-        hasMoreWork = true;
+        // Do NOT set hasMoreWork = true when Wayback itself is in cooldown — avoids tight empty self-relay loops!
         break;
       }
 
@@ -70,14 +83,16 @@ export async function harvestWaybackArchive(
       let cdxOk = false;
       try {
         const res = await fetch(cdxUrl, {
-          headers: { "User-Agent": "ExamVaultWaybackHarvester/3.10" },
+          headers: { "User-Agent": "ExamVaultWaybackHarvester/4.0" },
           signal: AbortSignal.timeout(18_000),
         });
         const text = await res.text();
         const kind = classifyHttpResponse(res.status, text.slice(0, 4096));
         if (kind !== "ok") {
-          breaker.recordOutcome(cdxProbeUrl, kind, res.status, `cdx_${res.status}`);
-          hasMoreWork = true;
+          const recordedKind = res.status === 503 || res.status === 429 ? "rate_limited" : kind;
+          breaker.recordOutcome(cdxProbeUrl, recordedKind, res.status, `cdx_${res.status}`);
+          console.warn(`[Wayback] CDX ${stream.key} returned HTTP ${res.status} (${recordedKind}).`);
+          if (breaker.isOpen(cdxProbeUrl)) break;
           continue;
         }
         breaker.recordOutcome(cdxProbeUrl, "ok", res.status);
@@ -86,11 +101,10 @@ export async function harvestWaybackArchive(
         cdxOk = true;
       } catch (err) {
         breaker.recordOutcome(cdxProbeUrl, "transient_error", undefined, String(err));
-        hasMoreWork = true;
         continue;
       }
 
-      const prevGapStrikes = Number((existing as { gapStrikes?: number } | undefined)?.gapStrikes ?? 0);
+      const prevGapStrikes = Number(existing?.gapStrikes ?? 0);
       if (cdxOk && rows.length === 0) {
         const nextGapStrikes = prevGapStrikes + 1;
         const skipPages = nextGapStrikes >= 2 ? 3 : 1;
@@ -103,31 +117,41 @@ export async function harvestWaybackArchive(
           nextPage: basePage + skipPages,
           totalHarvested: existing?.totalHarvested ?? 0,
           status: exhaustedAfterHop ? "completed" : "active",
+          gapStrikes: nextGapStrikes,
+          zeroYieldPages: (existing?.zeroYieldPages ?? 0) + 1,
           updatedAt: new Date().toISOString(),
-          ...({ gapStrikes: nextGapStrikes } as Record<string, unknown>),
         });
         if (!exhaustedAfterHop) hasMoreWork = true;
         continue;
       }
 
       const batch: RawHarvestedQuestion[] = [];
+      let replayTrippedCircuit = false;
       for (const [ts, origUrl] of rows) {
-        if (Date.now() >= options.deadlineEpochMs) {
+        if (Date.now() >= options.deadlineEpochMs || pagesCrawled >= options.maxPagesThisRun) {
           hasMoreWork = true;
           break;
         }
         const replayUrl = `https://web.archive.org/web/${ts}id_/${origUrl}`;
-        if (breaker.isOpen(replayUrl)) continue;
+        if (breaker.isOpen(replayUrl)) {
+          replayTrippedCircuit = true;
+          break;
+        }
         try {
           const res = await fetch(replayUrl, {
-            headers: { "User-Agent": "ExamVaultWaybackHarvester/3.10" },
+            headers: { "User-Agent": "ExamVaultWaybackHarvester/4.0" },
             signal: AbortSignal.timeout(12_000),
           });
           pagesCrawled++;
           const html = await res.text();
           const kind = classifyHttpResponse(res.status, html.slice(0, 4096));
           if (kind !== "ok") {
-            breaker.recordOutcome(replayUrl, kind, res.status, `replay_${res.status}`);
+            const recordedKind = res.status === 503 || res.status === 429 ? "rate_limited" : kind;
+            breaker.recordOutcome(replayUrl, recordedKind, res.status, `replay_${res.status}`);
+            if (breaker.isOpen(replayUrl)) {
+              replayTrippedCircuit = true;
+              break;
+            }
             continue;
           }
           breaker.recordOutcome(replayUrl, "ok", res.status);
@@ -179,15 +203,28 @@ export async function harvestWaybackArchive(
         } catch (err) {
           breaker.recordOutcome(replayUrl, "transient_error", undefined, String(err));
         }
+
+        // Polite pacing to stay well below Internet Archive's per-IP rate limit
+        await new Promise((r) => setTimeout(r, 1100));
       }
 
-      const stats = await ingestor.ingestBatch(batch);
-      fetched += batch.length;
-      newCanonical += stats.newCanonical;
-      clonesLinked += stats.clonesLinked;
-      keyConflicts += stats.keyConflicts;
+      if (batch.length > 0) {
+        const stats = await ingestor.ingestBatch(batch);
+        fetched += batch.length;
+        newCanonical += stats.newCanonical;
+        clonesLinked += stats.clonesLinked;
+        keyConflicts += stats.keyConflicts;
+      }
 
+      if (replayTrippedCircuit) {
+        // Don't advance page or claim hasMoreWork when Wayback rate-limited mid-page
+        break;
+      }
+
+      const nextZeroYieldPages = batch.length === 0 ? (existing?.zeroYieldPages ?? 0) + 1 : 0;
       const isExhausted = rows.length < 25 && batch.length === 0 && prevGapStrikes >= 2;
+      const shouldCoolDownZeroYield = !isExhausted && nextZeroYieldPages >= 3;
+
       await upsertCursor({
         cursorKey: stream.key,
         source: "github-datasets",
@@ -195,11 +232,15 @@ export async function harvestWaybackArchive(
         examBody: "MULTI",
         nextPage: basePage + 1,
         totalHarvested: (existing?.totalHarvested ?? 0) + batch.length,
-        status: isExhausted ? "completed" : "active",
+        status: isExhausted ? "completed" : shouldCoolDownZeroYield ? "blocked" : "active",
+        nextRetryAfter: shouldCoolDownZeroYield
+          ? new Date(Date.now() + 24 * 60 * 60_000).toISOString()
+          : null,
+        gapStrikes: 0,
+        zeroYieldPages: nextZeroYieldPages,
         updatedAt: new Date().toISOString(),
-        ...({ gapStrikes: 0 } as Record<string, unknown>),
       });
-      if (!isExhausted) hasMoreWork = true;
+      if (!isExhausted && !shouldCoolDownZeroYield) hasMoreWork = true;
     }
   } finally {
     await breaker.flush();

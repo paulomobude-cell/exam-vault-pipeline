@@ -5,6 +5,7 @@ import { closeSharedBrowser, ensureProxyPoolReady, loadRuntimeConfigSync } from 
 import { harvestGithubDatasets } from "./harvesters/github-repos.js";
 import { harvestWaecElearning } from "./harvesters/waec-elearning.js";
 import { harvestWaybackArchive } from "./harvesters/wayback-archive.js";
+import { harvestWpExamPortals } from "./harvesters/wp-exam-portals.js";
 import { harvestMySchoolGist } from "./harvesters/myschoolgist.js";
 import { harvestPublicClassroom } from "./harvesters/public-classroom.js";
 import { harvestPassnownow } from "./harvesters/passnownow.js";
@@ -12,8 +13,10 @@ import { harvestAssurePortal } from "./harvesters/assure-ng.js";
 import { harvestInboxJsonDumps } from "./harvesters/inbox-files.js";
 import { buildAndWritePublicTelemetry } from "./3-build-telemetry.js";
 import { runCaptureAudit } from "./audit-capture.js";
+import { isHostCircuitOpenSync } from "./lib/waf-circuit.js";
 
 const MAX_RUNTIME_MINUTES = Number(process.env.MAX_RUNTIME_MINUTES ?? "50");
+const STRICT_WAF_SOURCES = new Set(["public-classroom", "assure", "myschoolgist"]);
 
 function getArg(flag: string, fallback = ""): string {
   const idx = process.argv.indexOf(flag);
@@ -41,7 +44,16 @@ async function main() {
     ? `gh_${process.env.GITHUB_RUN_ID}_${process.env.GITHUB_RUN_ATTEMPT ?? "1"}`
     : `local_${crypto.randomUUID().slice(0, 8)}`;
 
-  if (sourceMode !== "inbox" && sourceMode !== "github-datasets") {
+  const initialCursors = await loadCursors();
+  const hasActiveStrictWafCursor = initialCursors.some(
+    (c) => STRICT_WAF_SOURCES.has(c.source) && c.status === "active"
+  );
+  if (
+    hasActiveStrictWafCursor &&
+    sourceMode !== "inbox" &&
+    sourceMode !== "github-datasets" &&
+    sourceMode !== "wp-portals"
+  ) {
     await ensureProxyPoolReady();
   }
 
@@ -83,12 +95,22 @@ async function main() {
         keyConflicts += w.keyConflicts;
         if (w.hasMoreWork) needsContinuation = true;
 
-        const wb = await harvestWaybackArchive(ingestor, { maxPagesThisRun: 40, deadlineEpochMs });
+        const wb = await harvestWaybackArchive(ingestor, { maxPagesThisRun: 25, deadlineEpochMs });
         itemsFetched += wb.fetched;
         newCanonical += wb.newCanonical;
         clonesLinked += wb.clonesLinked;
         keyConflicts += wb.keyConflicts;
         if (wb.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "wp-portals") {
+        const s = await harvestWpExamPortals(ingestor, {
+          maxPagesThisRun: Math.max(20, Math.floor(maxPages / 2)),
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
       } else if (adapter === "myschoolgist") {
         const s = await harvestMySchoolGist(ingestor, {
           maxPagesThisRun: Math.max(15, Math.floor(maxPages / 2)),
@@ -140,10 +162,15 @@ async function main() {
     }
 
     const updatedCursors = await loadCursors();
-    const anyReadyActive = updatedCursors.some((c) => c.status === "active");
-    const anyCoolingDown = updatedCursors.some(
-      (c) => c.status === "blocked" || c.status === "asn_quarantined"
-    );
+    const waybackCircuitOpen = isHostCircuitOpenSync("web.archive.org");
+    const anyReadyActive = updatedCursors.some((c) => {
+      if (c.status !== "active") return false;
+      if (c.cursorKey.startsWith("wayback:") && waybackCircuitOpen) return false;
+      return true;
+    });
+    const anyCoolingDown =
+      waybackCircuitOpen ||
+      updatedCursors.some((c) => c.status === "blocked" || c.status === "asn_quarantined");
 
     const runStatus =
       needsContinuation || anyReadyActive
@@ -195,7 +222,9 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error(err);
-  process.exit(1);
-});
+main()
+  .then(() => process.exit(0))
+  .catch((err) => {
+    console.error(err);
+    process.exit(1);
+  });

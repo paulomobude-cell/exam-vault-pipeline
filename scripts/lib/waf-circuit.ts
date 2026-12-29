@@ -41,9 +41,50 @@ export function classifyHttpResponse(status: number, bodySnippet: string): Fetch
   return status >= 200 && status < 300 ? "ok" : "transient_error";
 }
 
+export function loadHostCircuitsSync(): Record<string, HostCircuitState> {
+  if (!fsSync.existsSync(LEDGER_PATH)) return {};
+  try {
+    return JSON.parse(fsSync.readFileSync(LEDGER_PATH, "utf8")) as Record<string, HostCircuitState>;
+  } catch {
+    return {};
+  }
+}
+
+export function isHostCircuitOpenSync(hostOrUrl: string, nowMs = Date.now()): boolean {
+  let host = hostOrUrl.toLowerCase();
+  try {
+    if (hostOrUrl.includes("://")) host = new URL(hostOrUrl).hostname.toLowerCase();
+  } catch {
+    // keep raw string
+  }
+  const map = loadHostCircuitsSync();
+  const state = map[host];
+  return Boolean(state && state.openUntilEpochMs > nowMs);
+}
+
+export function getCircuitOpenUntilSync(hostOrUrl: string, nowMs = Date.now()): string | null {
+  let host = hostOrUrl.toLowerCase();
+  try {
+    if (hostOrUrl.includes("://")) host = new URL(hostOrUrl).hostname.toLowerCase();
+  } catch {
+    // keep raw string
+  }
+  const map = loadHostCircuitsSync();
+  const state = map[host];
+  if (state && state.openUntilEpochMs > nowMs) {
+    return new Date(state.openUntilEpochMs).toISOString();
+  }
+  return null;
+}
+
 export class HostCircuitBreaker {
   private circuits = new Map<string, HostCircuitState>();
   private dirty = false;
+
+  loadSync(): void {
+    const raw = loadHostCircuitsSync();
+    this.circuits = new Map(Object.entries(raw));
+  }
 
   async load(): Promise<void> {
     if (!fsSync.existsSync(LEDGER_PATH)) return;
@@ -68,6 +109,14 @@ export class HostCircuitBreaker {
     return Boolean(state && state.openUntilEpochMs > nowMs);
   }
 
+  getOpenUntilIso(url: string, nowMs = Date.now()): string | null {
+    const state = this.circuits.get(this.hostOf(url));
+    if (state && state.openUntilEpochMs > nowMs) {
+      return new Date(state.openUntilEpochMs).toISOString();
+    }
+    return null;
+  }
+
   recordOutcome(url: string, kind: FetchClassification, status?: number, reason?: string): void {
     const host = this.hostOf(url);
     const now = Date.now();
@@ -85,7 +134,7 @@ export class HostCircuitBreaker {
     } else if (kind === "waf_block" || kind === "rate_limited") {
       prev.consecutiveWafBlocks += 1;
       prev.totalWafBlocks += 1;
-      const baseMinutes = Math.min(120, 30 * 2 ** Math.min(2, prev.consecutiveWafBlocks - 1));
+      const baseMinutes = Math.min(180, 30 * 2 ** Math.min(2, prev.consecutiveWafBlocks - 1));
       const jitterMs = Math.floor(Math.random() * 5 * 60_000);
       prev.openUntilEpochMs = now + baseMinutes * 60_000 + jitterMs;
     }
@@ -95,6 +144,16 @@ export class HostCircuitBreaker {
     prev.updatedAt = new Date(now).toISOString();
     this.circuits.set(host, prev);
     this.dirty = true;
+  }
+
+  flushSync(): void {
+    if (!this.dirty) return;
+    fsSync.mkdirSync(path.dirname(LEDGER_PATH), { recursive: true });
+    const obj = Object.fromEntries(
+      Array.from(this.circuits.entries()).sort(([a], [b]) => a.localeCompare(b))
+    );
+    fsSync.writeFileSync(LEDGER_PATH, JSON.stringify(obj, null, 2) + "\n", "utf8");
+    this.dirty = false;
   }
 
   async flush(): Promise<void> {

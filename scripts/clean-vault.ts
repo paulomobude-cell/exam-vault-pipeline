@@ -16,7 +16,11 @@ import { linkSamOyeDiagrams } from "./link-sam-oye-diagrams.js";
 
 export const TARGET_CLEAN_REVISION = "3.8.0-clean-diagrams-phy";
 
-const BANNED_SOURCE_PREFIXES = ["gh-tree:Rila-JAMB-CBT:", "nigerianscholars:"];
+const BANNED_SOURCE_PREFIXES = [
+  "gh-tree:Rila-JAMB-CBT:",
+  "nigerianscholars:",
+  "gh-search:hanzif1/HM-RAG:",
+];
 const MAX_SQL_BATCH_BYTES = 5 * 1024 * 1024;
 
 function sqlLit(val: unknown): string {

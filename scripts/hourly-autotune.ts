@@ -23,6 +23,8 @@ const CONFIG_PATH = path.resolve("vault/ledger/runtime-config.json");
 const LOG_PATH = path.resolve("vault/ledger/autotune-log.json");
 const PROXY_HUNTER_BOOTSTRAP_REV = "3.8.0-positive-dom-proof";
 
+const STRICT_WAF_SOURCES = new Set(["public-classroom", "assure", "myschoolgist"]);
+
 async function main() {
   // 0. Sanitize blank-option/incomplete Qs, reroute BIO->PHY, link sam-oye WebP diagrams & rebuild SQL batches
   const cleanStats = await ensureVaultSanitized({ force: false, updateTelemetry: false });
@@ -34,27 +36,14 @@ async function main() {
     proxyPoolManager.resetPoisonedHistorySync();
   }
 
-  const hunted = await huntAndValidateFreeProxies({ forceRefresh: isFirstV38Boot });
-  proxyPoolManager.reloadFromSources();
-  proxyPoolManager.flushToDiskSync();
-
-  const cfg = loadRuntimeConfigSync();
   const rawCursors = await loadCursors();
   const runs = await loadRunHistory();
   const changes: string[] = [];
   const nowMs = Date.now();
-  const hasProxies = hasConfiguredProxyPool();
-  const onUnproxiedAzure = isUnproxiedAzureRunner();
 
   if (cleanStats.ran) {
     changes.push(
       `Sanitized v3.8 (${cleanStats.reroutedBioToPhy} BIO->PHY rerouted, -${cleanStats.purgedQuestions} blank-option/incomplete Qs, +${cleanStats.diagramsLinked} WebP diagrams, ${cleanStats.sqlBatchesRebuilt} SQL batches).`
-    );
-  }
-
-  if (hunted.verifiedCount > 0) {
-    changes.push(
-      `Hunted ${hunted.verifiedCount} positive-DOM proxies (${hunted.wafPiercerCount} card-verified myschool.ng WAF-piercers across ${Object.keys(hunted.byProvider).join(",")}).`
     );
   }
 
@@ -72,7 +61,8 @@ async function main() {
     if (
       (c.source as string) === "nigerian-scholars" ||
       c.cursorKey.startsWith("nigerianscholars:") ||
-      c.cursorKey.startsWith("gh-tree:Rila-JAMB-CBT")
+      c.cursorKey.startsWith("gh-tree:Rila-JAMB-CBT") ||
+      c.cursorKey.startsWith("gh-search:hanzif1/HM-RAG:")
     ) {
       removedBloat++;
       continue;
@@ -88,8 +78,39 @@ async function main() {
   }
 
   if (removedBloat > 0) {
-    changes.push(`Compacted cursor ledger (-${removedBloat} completed sub-file entries).`);
+    changes.push(`Compacted cursor ledger (-${removedBloat} completed/banned entries).`);
   }
+
+  // Check if any strict-WAF web cursor is currently active or ready to unlock before spending time hunting proxies
+  const hasWafWebWorkPending = compacted.some((c) => {
+    if (!STRICT_WAF_SOURCES.has(c.source)) return false;
+    if (c.status === "active") return true;
+    if (isFirstV38Boot && (c.status === "blocked" || c.status === "asn_quarantined")) return true;
+    if (c.status === "blocked" || c.status === "asn_quarantined") {
+      const retryEpoch = c.nextRetryAfter
+        ? Date.parse(c.nextRetryAfter)
+        : Date.parse(c.updatedAt) + 20 * 60_000;
+      return Number.isFinite(retryEpoch) && nowMs >= retryEpoch;
+    }
+    return false;
+  });
+
+  if (hasWafWebWorkPending || isFirstV38Boot) {
+    const hunted = await huntAndValidateFreeProxies({ forceRefresh: isFirstV38Boot });
+    proxyPoolManager.reloadFromSources();
+    proxyPoolManager.flushToDiskSync();
+    if (hunted.verifiedCount > 0) {
+      changes.push(
+        `Hunted ${hunted.verifiedCount} positive-DOM proxies (${hunted.wafPiercerCount} card-verified myschool.ng WAF-piercers across ${Object.keys(hunted.byProvider).join(",")}).`
+      );
+    }
+  } else {
+    console.log("[Autotune] Skipping proxy hunt: 0 strict-WAF web cursors active or due to unlock.");
+  }
+
+  const cfg = loadRuntimeConfigSync();
+  const hasProxies = hasConfiguredProxyPool();
+  const onUnproxiedAzure = isUnproxiedAzureRunner();
 
   // 2. Heal zero-harvest captive-200 web cursors & unlock ready backoff cursors
   let healedZeroHarvestWeb = 0;
@@ -97,7 +118,7 @@ async function main() {
   let quarantinedCount = 0;
 
   for (const c of compacted) {
-    const isWebSource = c.source !== "github-datasets" && c.source !== "inbox";
+    const isWebSource = c.source !== "github-datasets" && c.source !== "inbox" && c.source !== "wp-portals";
     const isCoreClassroomZero =
       c.source === "public-classroom" &&
       c.status === "completed" &&
@@ -140,7 +161,7 @@ async function main() {
 
     if (c.status === "blocked") {
       const strikes = c.consecutiveBlocks ?? 1;
-      if (onUnproxiedAzure && strikes >= 3 && c.totalHarvested === 0) {
+      if (onUnproxiedAzure && STRICT_WAF_SOURCES.has(c.source) && strikes >= 3 && c.totalHarvested === 0) {
         c.status = "asn_quarantined";
         c.nextRetryAfter = new Date(nowMs + 24 * 60 * 60_000).toISOString();
         c.updatedAt = new Date().toISOString();
@@ -186,11 +207,19 @@ async function main() {
 
   await saveCursors(compacted);
 
-  const baseOrder = ["inbox", "github-datasets", "passnownow", "myschoolgist", "assure", "public-classroom"];
+  const baseOrder = [
+    "inbox",
+    "github-datasets",
+    "wp-portals",
+    "passnownow",
+    "myschoolgist",
+    "assure",
+    "public-classroom",
+  ];
   const activeSources = new Set(compacted.filter((c) => c.status === "active").map((c) => c.source));
   const prioritized = [
-    ...baseOrder.filter((a) => a === "inbox" || a === "github-datasets" || activeSources.has(a as any)),
-    ...baseOrder.filter((a) => a !== "inbox" && a !== "github-datasets" && !activeSources.has(a as any)),
+    ...baseOrder.filter((a) => a === "inbox" || a === "github-datasets" || a === "wp-portals" || activeSources.has(a as any)),
+    ...baseOrder.filter((a) => a !== "inbox" && a !== "github-datasets" && a !== "wp-portals" && !activeSources.has(a as any)),
   ];
 
   if (JSON.stringify(prioritized) !== JSON.stringify(cfg.adapterPriorityOrder)) {
@@ -224,7 +253,12 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error("[Autotune] Error:", err);
-  process.exit(1);
-});
+main()
+  .then(() => {
+    // Explicit exit prevents lingering Playwright APIRequestContext driver processes/sockets from stalling CI
+    process.exit(0);
+  })
+  .catch((err) => {
+    console.error("[Autotune] Error:", err);
+    process.exit(1);
+  });

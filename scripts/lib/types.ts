@@ -3,6 +3,7 @@ export type ExamBody = "JAMB" | "WAEC" | "NECO" | "POST_UTME";
 export type HarvesterSource =
   | "public-classroom"
   | "github-datasets"
+  | "wp-portals"
   | "myschoolgist"
   | "passnownow"
   | "assure"
@@ -92,6 +93,9 @@ export interface CrawlCursorEntry {
   status: "active" | "completed" | "blocked" | "asn_quarantined";
   consecutiveBlocks?: number;
   nextRetryAfter?: string | null;
+  gapStrikes?: number;
+  zeroYieldPages?: number;
+  lastError?: string;
   updatedAt: string;
 }
 

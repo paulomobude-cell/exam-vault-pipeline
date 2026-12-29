@@ -10,6 +10,11 @@ import {
   loadCachedHuntedProxiesSync,
   ProxyTier,
 } from "./proxy-hunter.js";
+import { HostCircuitBreaker } from "./waf-circuit.js";
+import { fetchWaybackRawHtml } from "./archive-first-fetch.js";
+
+const persistentBreaker = new HostCircuitBreaker();
+persistentBreaker.loadSync();
 
 export const USER_AGENT_POOL = [
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -84,6 +89,7 @@ const PROXY_HEALTH_PATH = path.resolve("vault/ledger/proxy-health.json");
 const DEFAULT_ADAPTER_ORDER = [
   "inbox",
   "github-datasets",
+  "wp-portals",
   "passnownow",
   "myschoolgist",
   "assure",
@@ -532,7 +538,7 @@ function getHost(url: string): string {
 }
 
 export function isHostCircuitOpen(url: string): boolean {
-  return (hostBlockStrikes.get(getHost(url)) ?? 0) >= getHostThreshold();
+  return (hostBlockStrikes.get(getHost(url)) ?? 0) >= getHostThreshold() || persistentBreaker.isOpen(url);
 }
 
 export function recordHostOutcome(url: string, blocked: boolean) {
@@ -542,12 +548,15 @@ export function recordHostOutcome(url: string, blocked: boolean) {
     const next = (hostBlockStrikes.get(host) ?? 0) + 1;
     hostBlockStrikes.set(host, next);
     if (next === threshold) {
+      persistentBreaker.recordOutcome(url, "waf_block", 403, `tripped_after_${next}_blocks`);
+      persistentBreaker.flushSync();
       console.warn(
-        `[CircuitBreaker] Tripped for ${host} after ${next} consecutive multi-proxy blocks — pausing ${host} until next proxy refresh.`
+        `[CircuitBreaker] Tripped for ${host} after ${next} consecutive multi-proxy blocks — pausing ${host} until next cooldown window.`
       );
     }
   } else {
     hostBlockStrikes.set(host, 0);
+    persistentBreaker.recordOutcome(url, "ok", 200);
   }
 }
 
@@ -784,6 +793,14 @@ export async function fetchHtmlWithFallback(
     }
   }
 
+  if (isStrictTarget && !persistentBreaker.isOpen("https://web.archive.org/cdx/search/cdx")) {
+    const archivedHtml = await fetchWaybackRawHtml(url, persistentBreaker);
+    persistentBreaker.flushSync();
+    if (archivedHtml && hasExpectedTargetDom(url, 200, archivedHtml)) {
+      return { html: archivedHtml, blocked: false, status: 200 };
+    }
+  }
+
   recordHostOutcome(url, true);
   return { html: null, blocked: true, status: lastStatus };
 }
@@ -997,6 +1014,7 @@ export async function fetchBinaryBuffer(url: string, timeoutMs = 15_000): Promis
 
 export async function closeSharedBrowser() {
   proxyPoolManager.flushToDiskSync();
+  persistentBreaker.flushSync();
   if (sharedBrowser) {
     await sharedBrowser.close().catch(() => {});
     sharedBrowser = null;

@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-29T08:55:19.395Z",
+    "changes": [
+      "Updated priority queue to [inbox -> github-datasets -> wp-portals -> passnownow -> myschoolgist -> assure -> public-classroom]."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-29T08:55:19.395Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 1,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure",
+        "public-classroom"
+      ],
+      "lastTuningAction": "Updated priority queue to [inbox -> github-datasets -> wp-portals -> passnownow -> myschoolgist -> assure -> public-classroom]."
+    }
+  },
+  {
     "timestamp": "2026-12-29T08:21:44.369Z",
     "changes": [
       "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode)."
