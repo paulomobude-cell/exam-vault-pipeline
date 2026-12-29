@@ -19,6 +19,7 @@ on:
         options:
           - all
           - huggingface-datasets
+          - global-exams
           - smartest-ng
           - kuulchat-wassce
           - ghlearner-wassce

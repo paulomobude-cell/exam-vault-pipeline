@@ -4,6 +4,7 @@ import { appendRunHistory, loadCursors, VaultIngestor } from "./lib/git-vault.js
 import { closeSharedBrowser, ensureProxyPoolReady, loadRuntimeConfigSync } from "./lib/http.js";
 import { harvestGithubDatasets } from "./harvesters/github-repos.js";
 import { harvestHuggingFaceDatasets } from "./harvesters/huggingface-datasets.js";
+import { harvestGlobalExams } from "./harvesters/global-exams.js";
 import { harvestSmartestNg } from "./harvesters/smartest-ng.js";
 import { harvestKuulchatWassce } from "./harvesters/kuulchat-wassce.js";
 import { harvestGhLearnerWassce } from "./harvesters/ghlearner-wassce.js";
@@ -28,6 +29,7 @@ const DIRECT_OPEN_SOURCES = new Set([
   "inbox",
   "github-datasets",
   "huggingface-datasets",
+  "global-exams",
   "smartest-ng",
   "kuulchat-wassce",
   "ghlearner-wassce",
@@ -98,6 +100,17 @@ async function main() {
         const s = await harvestHuggingFaceDatasets(ingestor, {
           sliceSize: 3000,
           maxSlicesThisRun: explicitMaxPages ? Math.max(1, maxPages) : 12,
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "global-exams") {
+        const s = await harvestGlobalExams(ingestor, {
+          sliceSize: 5000,
+          maxRowsThisRun: explicitMaxPages ? Math.max(5000, maxPages * 500) : 55_000,
           deadlineEpochMs,
         });
         itemsFetched += s.fetched;

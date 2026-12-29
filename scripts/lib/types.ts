@@ -1,9 +1,25 @@
-export type ExamBody = "JAMB" | "WAEC" | "NECO" | "POST_UTME";
+export type ExamBody =
+  | "JAMB"
+  | "WAEC"
+  | "NECO"
+  | "POST_UTME"
+  | "BECE"
+  | "NEET"
+  | "JEE"
+  | "MMLU"
+  | "GMAT_GRE"
+  | "RACE"
+  | "USMLE"
+  | "SCIENCEQA"
+  | "SCIQ"
+  | "ARC"
+  | "SAT";
 
 export type HarvesterSource =
   | "public-classroom"
   | "github-datasets"
   | "huggingface-datasets"
+  | "global-exams"
   | "smartest-ng"
   | "acadmate-ng"
   | "kuulchat-wassce"
@@ -34,6 +50,7 @@ export interface RawHarvestedQuestion {
   explanationMd: string | null;
   topicSlug?: string | null;
   imageUrls?: string[];
+  imageBuffers?: Array<{ bytes: Uint8Array; sourceUrl: string }>;
 }
 
 export interface PassageRecord {

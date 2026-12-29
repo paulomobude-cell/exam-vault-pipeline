@@ -18,6 +18,8 @@
   },
   "dependencies": {
     "cheerio": "^1.0.0",
+    "hyparquet": "^1.35.3",
+    "hyparquet-compressors": "^1.1.5",
     "p-limit": "^6.2.0",
     "playwright": "^1.50.1",
     "sharp": "^0.33.5"
