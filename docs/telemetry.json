@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-29T18:44:40.119Z",
+  "updatedAt": "2026-12-29T18:50:59.086Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 412106,
-    "withAnswerKey": 365641,
-    "keyConflicts": 48243,
+    "canonicalQuestions": 446470,
+    "withAnswerKey": 400005,
+    "keyConflicts": 63763,
     "missingKey": 46465,
-    "totalAppearances": 717743,
-    "deduplicatedClonesSaved": 305637,
+    "totalAppearances": 772744,
+    "deduplicatedClonesSaved": 326274,
     "passages": 1315,
     "diagramAssets": 5333,
-    "sqlBatchFiles": 109
+    "sqlBatchFiles": 125
   },
   "byExamBody": {
-    "JAMB": 422391,
+    "JAMB": 422394,
     "WAEC": 145576,
     "NECO": 31697,
     "POST_UTME": 1726,
     "BECE": 1570,
     "SCIQ": 13679,
     "ARC": 23708,
-    "MMLU": 52102,
+    "MMLU": 107100,
     "USMLE": 11451,
     "SAT": 13843
   },
   "bySubject": [
+    {
+      "subjectCode": "ISC",
+      "canonical": 89083,
+      "withAnswerKey": 87268,
+      "keyConflicts": 0,
+      "appearances": 125559
+    },
     {
       "subjectCode": "ENG",
       "canonical": 60293,
       "withAnswerKey": 48866,
       "keyConflicts": 0,
       "appearances": 88160
-    },
-    {
-      "subjectCode": "ISC",
-      "canonical": 54722,
-      "withAnswerKey": 52907,
-      "keyConflicts": 0,
-      "appearances": 70561
     },
     {
       "subjectCode": "BIO",
@@ -56,10 +56,10 @@
     },
     {
       "subjectCode": "GOV",
-      "canonical": 20666,
-      "withAnswerKey": 18025,
+      "canonical": 20669,
+      "withAnswerKey": 18028,
       "keyConflicts": 0,
-      "appearances": 49555
+      "appearances": 49558
     },
     {
       "subjectCode": "PHY",
@@ -1271,10 +1271,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 7,
-      "totalHarvested": 17,
+      "nextPage": 8,
+      "totalHarvested": 18,
       "status": "active",
-      "updatedAt": "2026-12-29T18:37:49.860Z"
+      "updatedAt": "2026-12-29T18:50:09.590Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -7565,10 +7565,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 3,
-      "totalHarvested": 40,
+      "nextPage": 4,
+      "totalHarvested": 59,
       "status": "active",
-      "updatedAt": "2026-12-29T18:37:58.822Z"
+      "updatedAt": "2026-12-29T18:50:16.505Z"
     },
     {
       "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
@@ -8451,13 +8451,33 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "MMLU",
-      "nextPage": 9,
-      "totalHarvested": 40000,
+      "nextPage": 20,
+      "totalHarvested": 94998,
       "status": "active",
-      "updatedAt": "2026-12-29T18:43:33.480Z"
+      "updatedAt": "2026-12-29T18:50:09.068Z"
+    },
+    {
+      "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/government/topics/nigerian-politics/military-rule-and-democracy.questions.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 3,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:50:23.603Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52589172097_1",
+      "source": "all",
+      "itemsFetched": 55001,
+      "newCanonical": 34364,
+      "clonesLinked": 20637,
+      "keyConflicts": 15520,
+      "status": "continuing",
+      "timestamp": "2026-12-29T18:50:53.762Z"
+    },
     {
       "runId": "gh_52588168718_1",
       "source": "all",
@@ -8697,16 +8717,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-29T11:53:18.386Z"
-    },
-    {
-      "runId": "gh_52514128067_1",
-      "source": "all",
-      "itemsFetched": 83,
-      "newCanonical": 73,
-      "clonesLinked": 10,
-      "keyConflicts": 7,
-      "status": "continuing",
-      "timestamp": "2026-12-29T11:50:12.443Z"
     }
   ]
 }

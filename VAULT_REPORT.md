@@ -1,33 +1,33 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-29T18:44:40.119Z`
+* **Last Heartbeat:** `2026-12-29T18:50:59.086Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **412,106** |
-| **Questions with Published Answer Key** | **365,641** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **717,743** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **305,637** |
+| **Unique Canonical Questions (`vault/questions/`)** | **446,470** |
+| **Questions with Published Answer Key** | **400,005** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **772,744** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **326,274** |
 | **Shared Passages (`vault/passages/`)** | **1,315** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **5,333** |
-| **Portable SQL Batch Files (`vault/sql-batches/`)** | **109** |
+| **Portable SQL Batch Files (`vault/sql-batches/`)** | **125** |
 
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME | BECE | MMLU | ARC | SAT | SCIQ | USMLE |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 422,391 | 145,576 | 31,697 | 1,726 | 1,570 | 52,102 | 23,708 | 13,843 | 13,679 | 11,451 |
+| 422,394 | 145,576 | 31,697 | 1,726 | 1,570 | 107,100 | 23,708 | 13,843 | 13,679 | 11,451 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
+| **ISC** | 89,083 | 87,268 | 125,559 |
 | **ENG** | 60,293 | 48,866 | 88,160 |
-| **ISC** | 54,722 | 52,907 | 70,561 |
 | **BIO** | 42,068 | 39,663 | 70,369 |
 | **MTH** | 32,100 | 27,440 | 50,006 |
-| **GOV** | 20,666 | 18,025 | 49,555 |
+| **GOV** | 20,669 | 18,028 | 49,558 |
 | **PHY** | 30,112 | 27,149 | 47,491 |
 | **CRS** | 19,383 | 17,805 | 46,886 |
 | **CHM** | 27,654 | 24,727 | 46,829 |

@@ -1,12 +1,21 @@
 {
-  "auditedAt": "2026-12-29T18:44:36.341Z",
-  "totalCanonicalQuestions": 412106,
-  "captureVerified": 407238,
-  "missingDiagram": 1568,
-  "missingPassage": 249,
-  "ocrCorrupted": 2726,
-  "incompleteOptions": 325,
+  "auditedAt": "2026-12-29T18:50:53.754Z",
+  "totalCanonicalQuestions": 446470,
+  "captureVerified": 439954,
+  "missingDiagram": 1647,
+  "missingPassage": 250,
+  "ocrCorrupted": 4284,
+  "incompleteOptions": 335,
   "bySubject": [
+    {
+      "subjectCode": "ISC",
+      "total": 89083,
+      "captureVerified": 85713,
+      "missingDiagram": 179,
+      "missingPassage": 1,
+      "ocrCorrupted": 3177,
+      "incompleteOptions": 13
+    },
     {
       "subjectCode": "ENG",
       "total": 60293,
@@ -15,15 +24,6 @@
       "missingPassage": 199,
       "ocrCorrupted": 42,
       "incompleteOptions": 270
-    },
-    {
-      "subjectCode": "ISC",
-      "total": 54722,
-      "captureVerified": 53000,
-      "missingDiagram": 100,
-      "missingPassage": 0,
-      "ocrCorrupted": 1619,
-      "incompleteOptions": 3
     },
     {
       "subjectCode": "BIO",
@@ -63,8 +63,8 @@
     },
     {
       "subjectCode": "GOV",
-      "total": 20666,
-      "captureVerified": 20520,
+      "total": 20669,
+      "captureVerified": 20523,
       "missingDiagram": 1,
       "missingPassage": 2,
       "ocrCorrupted": 143,

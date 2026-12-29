@@ -1011,10 +1011,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 7,
-    "totalHarvested": 17,
+    "nextPage": 8,
+    "totalHarvested": 18,
     "status": "active",
-    "updatedAt": "2026-12-29T18:37:49.860Z"
+    "updatedAt": "2026-12-29T18:50:09.590Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -7305,10 +7305,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 3,
-    "totalHarvested": 40,
+    "nextPage": 4,
+    "totalHarvested": 59,
     "status": "active",
-    "updatedAt": "2026-12-29T18:37:58.822Z"
+    "updatedAt": "2026-12-29T18:50:16.505Z"
   },
   {
     "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
@@ -8191,9 +8191,19 @@
     "source": "global-exams",
     "subjectCode": "MULTI",
     "examBody": "MMLU",
-    "nextPage": 9,
-    "totalHarvested": 40000,
+    "nextPage": 20,
+    "totalHarvested": 94998,
     "status": "active",
-    "updatedAt": "2026-12-29T18:43:33.480Z"
+    "updatedAt": "2026-12-29T18:50:09.068Z"
+  },
+  {
+    "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/government/topics/nigerian-politics/military-rule-and-democracy.questions.json",
+    "source": "github-datasets",
+    "subjectCode": "GOV",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:50:23.603Z"
   }
 ]
