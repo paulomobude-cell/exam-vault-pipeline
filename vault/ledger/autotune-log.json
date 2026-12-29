@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-29T07:32:11.026Z",
+    "changes": [
+      "Hunted 8 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode)."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-29T07:32:11.026Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 1,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "passnownow",
+        "myschoolgist",
+        "assure",
+        "public-classroom"
+      ],
+      "lastTuningAction": "Hunted 8 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode)."
+    }
+  },
+  {
     "timestamp": "2026-12-29T07:25:50.607Z",
     "changes": [
       "Hunted 12 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode)."
