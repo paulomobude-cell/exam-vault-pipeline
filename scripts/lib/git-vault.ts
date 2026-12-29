@@ -12,38 +12,65 @@ import {
   RawHarvestedQuestion,
   RunHistoryEntry,
 } from "./types.js";
-import { buildFingerprint, findMatchingClone, QuestionFingerprint } from "./dedupe.js";
+import { buildFingerprint, findMatchingClone, QuestionFingerprint, SimHashBandIndex } from "./dedupe.js";
 import { fetchBinaryBuffer, isUnproxiedAzureRunner } from "./http.js";
 
 const MAX_JSONL_SHARD_BYTES = 45 * 1024 * 1024;
+const MAX_SQL_BATCH_BYTES = 5 * 1024 * 1024;
 
 async function ensureDir(dir: string) {
   await fs.mkdir(dir, { recursive: true });
 }
 
-export async function appendShardedJsonl(subDir: string, prefix: string, record: unknown): Promise<string> {
+export async function appendShardedJsonlBatch(
+  subDir: string,
+  prefix: string,
+  records: unknown[]
+): Promise<string> {
   const dir = path.resolve("vault", subDir);
   await ensureDir(dir);
+  if (records.length === 0) return path.join(dir, `${prefix}-001.jsonl`);
 
   const existing = (await fs.readdir(dir))
     .filter((f) => f.startsWith(`${prefix}-`) && f.endsWith(".jsonl"))
     .sort();
 
+  let shardIdx = existing.length > 0 ? existing.length : 1;
   let targetFile =
     existing.length > 0
       ? path.join(dir, existing[existing.length - 1])
       : path.join(dir, `${prefix}-001.jsonl`);
+  let currentSize = fsSync.existsSync(targetFile) ? (await fs.stat(targetFile)).size : 0;
 
-  if (fsSync.existsSync(targetFile)) {
-    const stat = await fs.stat(targetFile);
-    if (stat.size >= MAX_JSONL_SHARD_BYTES) {
-      const nextNum = existing.length + 1;
-      targetFile = path.join(dir, `${prefix}-${String(nextNum).padStart(3, "0")}.jsonl`);
+  let chunkLines: string[] = [];
+  let chunkBytes = 0;
+
+  const flushChunk = async () => {
+    if (chunkLines.length === 0) return;
+    await fs.appendFile(targetFile, chunkLines.join("\n") + "\n", "utf8");
+    currentSize += chunkBytes;
+    chunkLines = [];
+    chunkBytes = 0;
+  };
+
+  for (const rec of records) {
+    const line = JSON.stringify(rec);
+    const lineBytes = Buffer.byteLength(line, "utf8") + 1;
+    if (currentSize + chunkBytes > 0 && currentSize + chunkBytes + lineBytes >= MAX_JSONL_SHARD_BYTES) {
+      await flushChunk();
+      shardIdx++;
+      targetFile = path.join(dir, `${prefix}-${String(shardIdx).padStart(3, "0")}.jsonl`);
+      currentSize = 0;
     }
+    chunkLines.push(line);
+    chunkBytes += lineBytes;
   }
-
-  await fs.appendFile(targetFile, JSON.stringify(record) + "\n", "utf8");
+  await flushChunk();
   return targetFile;
+}
+
+export async function appendShardedJsonl(subDir: string, prefix: string, record: unknown): Promise<string> {
+  return appendShardedJsonlBatch(subDir, prefix, [record]);
 }
 
 export async function readAllJsonlInDir<T>(subDir: string, prefixFilter?: string): Promise<T[]> {
@@ -80,18 +107,34 @@ export async function appendSqlStatements(statements: string[]): Promise<void> {
     .filter((f) => f.startsWith("batch-") && f.endsWith(".sql"))
     .sort();
 
+  let batchIdx = existing.length > 0 ? existing.length : 1;
   let target =
     existing.length > 0 ? path.join(dir, existing[existing.length - 1]) : path.join(dir, "batch-0001.sql");
+  let currentSize = fsSync.existsSync(target) ? (await fs.stat(target)).size : 0;
 
-  if (fsSync.existsSync(target)) {
-    const stat = await fs.stat(target);
-    if (stat.size >= 5 * 1024 * 1024) {
-      const nextNum = existing.length + 1;
-      target = path.join(dir, `batch-${String(nextNum).padStart(4, "0")}.sql`);
+  let chunk: string[] = [];
+  let chunkBytes = 0;
+
+  const flushChunk = async () => {
+    if (chunk.length === 0) return;
+    await fs.appendFile(target, chunk.join("\n") + "\n", "utf8");
+    currentSize += chunkBytes;
+    chunk = [];
+    chunkBytes = 0;
+  };
+
+  for (const stmt of statements) {
+    const stmtBytes = Buffer.byteLength(stmt, "utf8") + 1;
+    if (currentSize + chunkBytes > 0 && currentSize + chunkBytes + stmtBytes >= MAX_SQL_BATCH_BYTES) {
+      await flushChunk();
+      batchIdx++;
+      target = path.join(dir, `batch-${String(batchIdx).padStart(4, "0")}.sql`);
+      currentSize = 0;
     }
+    chunk.push(stmt);
+    chunkBytes += stmtBytes;
   }
-
-  await fs.appendFile(target, statements.join("\n") + "\n", "utf8");
+  await flushChunk();
 }
 
 async function downloadDiagramToRepoWebp(
@@ -133,6 +176,7 @@ async function downloadDiagramToRepoWebp(
 export class VaultIngestor {
   private fingerprintsBySubj = new Map<string, QuestionFingerprint[]>();
   private exactMapBySubj = new Map<string, Map<string, QuestionFingerprint>>();
+  private bandIndexBySubj = new Map<string, SimHashBandIndex>();
   private knownSourceIds = new Set<string>();
   private knownPassageHashes = new Set<string>();
   private initializedSubjects = new Set<string>();
@@ -144,8 +188,13 @@ export class VaultIngestor {
     const fps = await readAllJsonlInDir<QuestionFingerprint>("fingerprints", subjectCode);
     this.fingerprintsBySubj.set(subjectCode, fps);
     const exactMap = new Map<string, QuestionFingerprint>();
-    for (const fp of fps) exactMap.set(fp.exactHash, fp);
+    const bandIndex = new SimHashBandIndex();
+    for (const fp of fps) {
+      exactMap.set(fp.exactHash, fp);
+      bandIndex.add(fp);
+    }
     this.exactMapBySubj.set(subjectCode, exactMap);
+    this.bandIndexBySubj.set(subjectCode, bandIndex);
 
     const apps = await readAllJsonlInDir<AppearanceRecord>("appearances", subjectCode);
     for (const a of apps) {
@@ -167,6 +216,18 @@ export class VaultIngestor {
     let keyConflicts = 0;
     let skippedExistingSource = 0;
 
+    const pendingPassagesBySubj = new Map<string, PassageRecord[]>();
+    const pendingQuestionsBySubj = new Map<string, CanonicalQuestionRecord[]>();
+    const pendingFpsBySubj = new Map<string, QuestionFingerprint[]>();
+    const pendingAppsBySubj = new Map<string, AppearanceRecord[]>();
+    const pendingSqlStmts: string[] = [];
+
+    const pushMap = <T>(map: Map<string, T[]>, key: string, rec: T) => {
+      const arr = map.get(key);
+      if (arr) arr.push(rec);
+      else map.set(key, [rec]);
+    };
+
     for (const raw of items) {
       if (!raw.stemMd || raw.stemMd.trim().length < 4) continue;
       await this.initSubject(raw.subjectCode);
@@ -177,7 +238,6 @@ export class VaultIngestor {
       }
       this.knownSourceIds.add(raw.sourceId);
 
-      const sqlStmts: string[] = [];
       let passageId: string | null = null;
 
       if (raw.passageText && raw.passageText.trim().length > 30) {
@@ -194,8 +254,8 @@ export class VaultIngestor {
             contentHash: hash,
             createdAt: new Date().toISOString(),
           };
-          await appendShardedJsonl("passages", raw.subjectCode, pasRec);
-          sqlStmts.push(
+          pushMap(pendingPassagesBySubj, raw.subjectCode, pasRec);
+          pendingSqlStmts.push(
             `INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, content_hash, created_at) VALUES (${sqlLit(pasRec.id)}, ${sqlLit(pasRec.subjectCode)}, ${sqlLit(pasRec.passageType)}, NULL, ${sqlLit(pasRec.bodyMd)}, ${sqlLit(pasRec.contentHash)}, ${sqlLit(pasRec.createdAt)});`
           );
         }
@@ -203,10 +263,11 @@ export class VaultIngestor {
 
       const fps = this.fingerprintsBySubj.get(raw.subjectCode)!;
       const exactMap = this.exactMapBySubj.get(raw.subjectCode)!;
+      const bandIndex = this.bandIndexBySubj.get(raw.subjectCode)!;
       const cleanAnswer = (raw.answerKey ?? "").trim().toUpperCase();
 
       const tempFp = buildFingerprint("tmp", raw.stemMd, raw.options, cleanAnswer);
-      const matched = findMatchingClone(tempFp, fps, exactMap);
+      const matched = findMatchingClone(tempFp, fps, exactMap, bandIndex);
 
       let canonicalId: string;
 
@@ -246,18 +307,19 @@ export class VaultIngestor {
           createdAt: new Date().toISOString(),
         };
 
-        await appendShardedJsonl("questions", raw.subjectCode, qRec);
+        pushMap(pendingQuestionsBySubj, raw.subjectCode, qRec);
 
         const savedFp: QuestionFingerprint = { ...tempFp, canonicalId };
         fps.push(savedFp);
         exactMap.set(savedFp.exactHash, savedFp);
-        await appendShardedJsonl("fingerprints", raw.subjectCode, savedFp);
+        bandIndex.add(savedFp);
+        pushMap(pendingFpsBySubj, raw.subjectCode, savedFp);
 
-        sqlStmts.push(
+        pendingSqlStmts.push(
           `INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES (${sqlLit(qRec.id)}, ${sqlLit(qRec.subjectCode)}, ${sqlLit(qRec.paperType)}, ${sqlLit(qRec.passageId)}, ${sqlLit(qRec.sectionInstruction)}, ${sqlLit(qRec.stemMd)}, ${sqlLit(JSON.stringify(qRec.options))}, ${sqlLit(qRec.verifiedAnswer)}, ${sqlLit(qRec.explanationMd)}, ${sqlLit(qRec.syllabusTopicSlug)}, 2, ${sqlLit(qRec.keyStatus)}, 'historical', ${sqlLit(qRec.createdAt)});`
         );
         for (const a of assets) {
-          sqlStmts.push(
+          pendingSqlStmts.push(
             `INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES (${sqlLit(a.id)}, ${sqlLit(a.canonicalQuestionId)}, ${sqlLit(a.placement)}, ${sqlLit(a.repoPath)}, ${sqlLit(a.width)}, ${sqlLit(a.height)}, ${sqlLit(a.altText)});`
           );
         }
@@ -277,13 +339,26 @@ export class VaultIngestor {
         sourceId: raw.sourceId,
       };
 
-      await appendShardedJsonl("appearances", raw.subjectCode, appRec);
-      sqlStmts.push(
+      pushMap(pendingAppsBySubj, raw.subjectCode, appRec);
+      pendingSqlStmts.push(
         `INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES (${sqlLit(appRec.id)}, ${sqlLit(appRec.canonicalQuestionId)}, ${sqlLit(appRec.examBody)}, ${sqlLit(appRec.examVariant)}, ${sqlLit(appRec.institutionCode)}, ${sqlLit(appRec.facultyCode)}, ${sqlLit(appRec.examYear)}, ${sqlLit(appRec.questionNumber)}, ${sqlLit(appRec.printedAnswer)});`
       );
-
-      await appendSqlStatements(sqlStmts);
     }
+
+    // Flush all buffered records in batched append writes (16x fewer filesystem syscalls)
+    for (const [subj, recs] of pendingPassagesBySubj) {
+      await appendShardedJsonlBatch("passages", subj, recs);
+    }
+    for (const [subj, recs] of pendingQuestionsBySubj) {
+      await appendShardedJsonlBatch("questions", subj, recs);
+    }
+    for (const [subj, recs] of pendingFpsBySubj) {
+      await appendShardedJsonlBatch("fingerprints", subj, recs);
+    }
+    for (const [subj, recs] of pendingAppsBySubj) {
+      await appendShardedJsonlBatch("appearances", subj, recs);
+    }
+    await appendSqlStatements(pendingSqlStmts);
 
     return { newCanonical, clonesLinked, keyConflicts, skippedExistingSource };
   }

@@ -76,6 +76,7 @@ const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
   { cursorKey: "gh:Base10:waec-questions", rawUrl: "https://raw.githubusercontent.com/HexAI-inc/Base10/main/waec-tutor/data/waec_questions.json", defaultExam: "WAEC" },
   { cursorKey: "gh:veetech:examPaperJamb", rawUrl: "https://raw.githubusercontent.com/Charletontech/veetech-server/main/services/examPaperJamb.json", defaultExam: "JAMB" },
   { cursorKey: "gh:veetech:examPaper", rawUrl: "https://raw.githubusercontent.com/Charletontech/veetech-server/main/services/examPaper.json", defaultExam: "JAMB" },
+  { cursorKey: "gh:static-db:chemistry", rawUrl: "https://raw.githubusercontent.com/ProdevappOFFICIAL/static-db/main/chemistry.json", defaultSubject: "CHM", defaultExam: "JAMB" },
 ];
 
 const SAM_OYE_ALL_QUES_PY_CURSOR = "gh:sam-oye:all-ques-py:v3.9";
@@ -83,6 +84,39 @@ const SAM_OYE_ALL_QUES_PY_URL =
   "https://raw.githubusercontent.com/sam-oye/questions/master/subject/all%20question%20in%20python/ques.py";
 
 const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
+  {
+    cursorKeyPrefix: "gh-tree:ExamGenius",
+    owner: "Olalekan2040-slack",
+    repo: "ExamGenius",
+    branch: "master",
+    pathPrefix: "JAMB copy/",
+    allowedFilenameRegex: /^questions\.json$/i,
+  },
+  {
+    cursorKeyPrefix: "gh-tree:wisdom209-jamb",
+    owner: "wisdom209",
+    repo: "jamb_questions",
+    branch: "main",
+    pathPrefix: "",
+    allowedFilenameRegex: /^jambquestions\.json$/i,
+    excludedPathRegex: /plab/i,
+  },
+  {
+    cursorKeyPrefix: "gh-tree:aloc-official-sql",
+    owner: "Seunope",
+    repo: "aloc-endpoints",
+    branch: "master",
+    pathPrefix: "storage/backups/",
+    allowedFilenameRegex: /^2020-08-20\.sql$/i,
+  },
+  {
+    cursorKeyPrefix: "gh-tree:ogunmuyiwa-alocpack",
+    owner: "ogunmuyiwajonathan",
+    repo: "jamb-utme-prep-offline",
+    branch: "main",
+    pathPrefix: "app/src/main/assets/alocpack/",
+    allowedFilenameRegex: /\.json$/i,
+  },
   {
     cursorKeyPrefix: "gh-tree:calix02-UTME-HOST",
     owner: "calix02-stack",
@@ -177,36 +211,42 @@ const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
 ];
 
 const GITHUB_REPO_DISCOVERY_QUERIES: Array<{ slug: string; q: string }> = [
-  { slug: "jamb-past-questions", q: "jamb past questions" },
-  { slug: "waec-past-questions", q: "waec past questions" },
-  { slug: "neco-past-questions", q: "neco past questions" },
-  { slug: "wassce-questions", q: "wassce past questions" },
-  { slug: "utme-past-questions", q: "utme past questions" },
-  { slug: "post-utme-questions", q: "post-utme past questions" },
-  { slug: "jamb-cbt", q: "jamb waec cbt" },
-  { slug: "aloc-questions", q: "aloc past questions" },
-  { slug: "nigeria-past-questions", q: "nigeria past questions" },
-  { slug: "ssce-past-questions", q: "ssce past questions" },
-  { slug: "nabteb-questions", q: "nabteb past questions" },
+  { slug: "jamb-past-questions-big", q: "jamb past questions size:>150" },
+  { slug: "waec-past-questions-big", q: "waec past questions size:>150" },
+  { slug: "jamb-cbt-big", q: "jamb cbt size:>150" },
+  { slug: "waec-cbt-big", q: "waec cbt size:>150" },
+  { slug: "neco-past-questions-big", q: "neco past questions size:>100" },
+  { slug: "utme-past-questions-big", q: "utme past questions size:>150" },
+  { slug: "aloc-questions-big", q: "aloc past questions size:>100" },
+  { slug: "wassce-questions-big", q: "wassce questions size:>100" },
+  { slug: "post-utme-big", q: "post-utme size:>100" },
+  { slug: "nigeria-past-questions-big", q: "nigeria past questions size:>150" },
   { slug: "jamb-questions-json", q: "jamb questions json" },
   { slug: "waec-questions-json", q: "waec questions json" },
-  { slug: "unilag-uniben-putme", q: "post utme nigeria" },
+  { slug: "ssce-past-questions", q: "ssce past questions" },
+  { slug: "nabteb-questions", q: "nabteb past questions" },
 ];
 
 const GITHUB_CODE_DISCOVERY_QUERIES: Array<{ slug: string; q: string }> = [
   { slug: "jamb-waec-options", q: '"jamb" "waec" "options" extension:json' },
   { slug: "waec-question-option", q: '"waec" "question" "option" extension:json' },
   { slug: "jamb-question-options", q: '"jamb" "question" "options" extension:json' },
+  { slug: "utme-question-options", q: '"utme" "question" "options" extension:json' },
+  { slug: "ssce-question-options", q: '"ssce" "question" "options" extension:json' },
   { slug: "neco-question-options", q: '"neco" "question" "options" extension:json' },
   { slug: "wassce-question-options", q: '"wassce" "question" "options" extension:json' },
   { slug: "post-utme-options", q: '"post-utme" "question" "options" extension:json' },
+  { slug: "past-questions-options", q: '"past questions" "options" extension:json' },
 ];
 
 const DISCOVERY_EXCLUDED_REPOS =
-  /exam-vault-pipeline|rila-jamb-cbt|hm-rag|nyt_crosswords|examtopics-data|autosdk|yc-oss|sifter-skillup|educationusa/i;
+  /exam-vault-pipeline|rila-jamb-cbt|hm-rag|nyt_crosswords|examtopics-data|autosdk|yc-oss|sifter-skillup|educationusa|oshituo-web\/cbt-elite|kolaw12\/ai-quiz-generator|tonyywang\/jambalaya|ollybanty\/examprep-ng-backend/i;
+
+const DISCOVERY_EXCLUDED_DESC_REGEX =
+  /\b(?:auto[- ]?generated|ai[- ]?generated|synthetic\s+question|rag\s+system\s+for\s+generat|wikipedia\s+question\s+answering)\b/i;
 
 const DISCOVERY_EXCLUDED_PATHS =
-  /(?:^|\/)(?:node_modules|vendor|dist|build|\.next|\.git|\.github|\.vscode|ios|android\/gradle|__pycache__|coverage|locales?|i18n|videomme|mmlu|gsm8k|squad|hotpotqa|outputs_web|benchmarks?)\b|(?:package(?:-lock)?|composer|tsconfig|eslint|prettier|firebase|vercel|manifest|schema|swagger|openapi|metadata|brochure|syllabus|audit|config|settings|lock)\.json$/i;
+  /(?:^|\/)(?:node_modules|vendor|dist|dev-dist|build|\.next|\.git|\.github|\.vscode|ios|android\/gradle|__pycache__|coverage|locales?|i18n|videomme|mmlu|gsm8k|squad|hotpotqa|outputs_web|benchmarks?|cbt-question-generator|plab(?:_one)?|ielts(?:-[a-z]+)?|sat-(?:math|reading)|gre|gmat|toefl|bece)\b|(?:package(?:-lock)?|composer|tsconfig|eslint|prettier|firebase|vercel|manifest|schema|swagger|openapi|metadata|brochure|syllabus|audit|config|settings|lock)\.json$/i;
 
 const NIGERIAN_EXAM_DOMAIN_REGEX =
   /\b(?:jamb|utme|waec|wassce|neco|ssce|nabteb|post[-_\s]?utme|putme|aloc|myschool|passnownow|exampadi|unilag|uniben|unilorin|unical|oau|futa|futo|abu\s+zaria|nigeria[n]?|naija)\b/i;
@@ -291,6 +331,8 @@ export function inferSubjectFromIdentifier(rawIdent: string): string {
     english: "ENG",
     civ: "CIV",
     civic: "CIV",
+    civiledu: "CIV",
+    civiceducation: "CIV",
     his: "HIS",
     hist: "HIS",
     history: "HIS",
@@ -306,6 +348,19 @@ export function inferSubjectFromIdentifier(rawIdent: string): string {
     igbo: "IGB",
     hau: "HAU",
     hausa: "HAU",
+    arb: "ARB",
+    arabic: "ARB",
+    mus: "MUS",
+    music: "MUS",
+    art: "ART",
+    fineart: "ART",
+    visualart: "ART",
+    phe: "PHE",
+    mkt: "MKT",
+    marketing: "MKT",
+    tdr: "TDR",
+    fdn: "FDN",
+    hmg: "HMG",
   };
 
   if (TOKEN_MAP[stripped]) return TOKEN_MAP[stripped];
@@ -368,6 +423,7 @@ export function normalizeArbitraryJsonItem(
   const rawStem = sanitizeLatexOcrArtifacts(
     String(
       src.question ??
+        src.Question ??
         src.stem_text ??
         src.question_text ??
         src.stem ??
@@ -387,7 +443,7 @@ export function normalizeArbitraryJsonItem(
 
   const options: Array<{ key: string; textMd: string }> = [];
   const letters = ["A", "B", "C", "D", "E"];
-  const rawOpts = src.options ?? src.choices ?? null;
+  const rawOpts = src.options ?? src.Options ?? src.choices ?? null;
   let flagCorrectKey: string | null = null;
 
   if (Array.isArray(rawOpts)) {
@@ -430,6 +486,11 @@ export function normalizeArbitraryJsonItem(
       "optionC",
       "optionD",
       "optionE",
+      "OptionA",
+      "OptionB",
+      "OptionC",
+      "OptionD",
+      "OptionE",
       "option_a",
       "option_b",
       "option_c",
@@ -450,6 +511,16 @@ export function normalizeArbitraryJsonItem(
           if (val) options.push({ key: keyLetter, textMd: val });
         }
       }
+    }
+    // Support OpenTDB-style { correct_answer: "...", incorrect_answers: [...] }
+    if (options.length === 0 && Array.isArray(src.incorrect_answers) && src.correct_answer) {
+      const combined = [String(src.correct_answer), ...src.incorrect_answers.map((v: any) => String(v ?? ""))]
+        .map((s) => sanitizeLatexOcrArtifacts(cleanHtmlFragmentToMd(s.trim())))
+        .filter(Boolean);
+      const unique = Array.from(new Set(combined)).sort((a, b) => a.localeCompare(b));
+      unique.slice(0, 5).forEach((val, i) => {
+        options.push({ key: letters[i], textMd: val });
+      });
     }
   }
 
@@ -478,6 +549,7 @@ export function normalizeArbitraryJsonItem(
       src.key ??
       src.answers ??
       src.answer ??
+      src.Answer ??
       null;
 
     if (rawAns !== null && rawAns !== undefined) {
@@ -487,7 +559,7 @@ export function normalizeArbitraryJsonItem(
       } else if (/^[0-4]$/.test(s) && typeof rawAns !== "string") {
         answerKey = letters[Number(s)] ?? null;
       } else {
-        const strippedAns = cleanHtmlFragmentToMd(s.replace(/^[A-Ea-e][.):]\s*/, ""));
+        const strippedAns = sanitizeLatexOcrArtifacts(cleanHtmlFragmentToMd(s.replace(/^[A-Ea-e][.):]\s*/, "")));
         const matchedOpt = options.find((o) => o.textMd.toLowerCase() === strippedAns.toLowerCase());
         if (matchedOpt) answerKey = matchedOpt.key;
       }
@@ -496,7 +568,8 @@ export function normalizeArbitraryJsonItem(
 
   const hadRawOptionsField =
     rawOpts !== null ||
-    ["optionA", "optionB", "optionC", "optionD", "option_a", "option_b", "a", "b", "c", "d"].some((k) => k in src);
+    Array.isArray(src.incorrect_answers) ||
+    ["optionA", "optionB", "optionC", "optionD", "OptionA", "OptionB", "option_a", "option_b", "a", "b", "c", "d"].some((k) => k in src);
   if (hadRawOptionsField && options.length < 2) {
     return null;
   }
@@ -511,7 +584,7 @@ export function normalizeArbitraryJsonItem(
   }
 
   const explicitSubj =
-    src.subject ?? src.subject_id ?? src.subjectId ?? src.subjectSlug ?? src.subjectCode ?? src.subject_name;
+    src.subject ?? src.Subject ?? src.subject_id ?? src.subjectId ?? src.subjectSlug ?? src.subjectCode ?? src.subject_name ?? src.category;
   const subjectCode =
     (explicitSubj ? inferSubjectFromIdentifier(String(explicitSubj)) || normalizeSubjectCode(String(explicitSubj)) : "") ||
     (fallbackSubject ? normalizeSubjectCode(fallbackSubject) : "");
@@ -519,13 +592,13 @@ export function normalizeArbitraryJsonItem(
 
   const rawExamField = Array.isArray(src.exam)
     ? src.exam[0]
-    : (src.exam ?? src.exam_body ?? src.examBody ?? src.exam_type ?? src.examType ?? src.board ?? src.type ?? fallbackExam);
+    : (src.exam ?? src.Exam ?? src.exam_body ?? src.examBody ?? src.exam_type ?? src.examType ?? src.examtype ?? src.board ?? src.type ?? fallbackExam);
   const { examBody, institutionCode } = normalizeExamBody(String(rawExamField ?? fallbackExam));
 
-  const examYear = Number.parseInt(String(src.year ?? src.exam_year ?? src.examYear ?? "0"), 10) || 0;
-  const explanationRaw = src.explanation ?? src.explanation_text ?? src.solution ?? src.rationale ?? null;
-  const cleanedTopic = src.topic
-    ? String(src.topic)
+  const examYear = Number.parseInt(String(src.year ?? src.Year ?? src.exam_year ?? src.examYear ?? src.examyear ?? "0"), 10) || 0;
+  const explanationRaw = src.explanation ?? src.Explanation ?? src.explanation_text ?? src.text_explanation ?? src.solution ?? src.rationale ?? null;
+  const cleanedTopic = (src.topic ?? src.Topic)
+    ? String(src.topic ?? src.Topic)
         .replace(/[\[\]'"\\]+/g, "")
         .trim()
         .toLowerCase()
@@ -541,17 +614,17 @@ export function normalizeArbitraryJsonItem(
   }
 
   return {
-    sourceId: `${sourcePrefix}:${src.id ?? src.num ?? src.n ?? idx}`,
+    sourceId: `${sourcePrefix}:${src.id ?? src.num ?? src.n ?? src.number ?? idx}`,
     examBody,
     institutionCode,
     examYear,
     questionNumber:
-      Number(src.num ?? src.n ?? src.questionNumber ?? src.question_main_number ?? src.display_order ?? idx + 1) ||
+      Number(src.num ?? src.n ?? src.number ?? src.questionNumber ?? src.question_main_number ?? src.display_order ?? idx + 1) ||
       idx + 1,
     subjectCode,
     paperType: options.length >= 2 ? "OBJ" : "THEORY",
     passageText: src.passage ?? src.passage_text ?? (src.hasPassage && src.section ? src.section : null),
-    sectionInstruction: src.directive ?? src.instruction ?? src.section_instruction ?? null,
+    sectionInstruction: src.directive ?? src.instruction ?? src.section_instruction ?? (!src.hasPassage && typeof src.section === "string" && src.section.trim() ? src.section.trim() : null),
     stemMd,
     options,
     answerKey,
@@ -595,6 +668,7 @@ function extractQuestionArrayFromJson(
   }
   if (!parsed || typeof parsed !== "object") return { items: [] };
 
+  const meta = parsed.meta && typeof parsed.meta === "object" ? parsed.meta : null;
   const topExam =
     typeof parsed.exam === "string"
       ? parsed.exam
@@ -602,14 +676,23 @@ function extractQuestionArrayFromJson(
         ? parsed.exam_body
         : typeof parsed.board === "string"
           ? parsed.board
-          : undefined;
+          : typeof meta?.exam === "string"
+            ? meta.exam
+            : undefined;
   const topSubject =
     typeof parsed.subject === "string"
       ? parsed.subject
       : typeof parsed.subject_id === "string"
         ? parsed.subject_id
+        : typeof meta?.subject === "string"
+          ? meta.subject
+          : undefined;
+  const topYear =
+    typeof parsed.year === "number"
+      ? parsed.year
+      : typeof meta?.year === "number"
+        ? meta.year
         : undefined;
-  const topYear = typeof parsed.year === "number" ? parsed.year : undefined;
 
   // Support compact-v1 format (e.g., calix02-stack/UTME-HOST: bases + rows + passages + topic_questions)
   if (Array.isArray(parsed.bases) && Array.isArray(parsed.rows)) {
@@ -662,6 +745,42 @@ function extractQuestionArrayFromJson(
     }
   }
 
+  // Support nested object map under parsed.questions (e.g. wisdom209/jamb_questions: { questions: { "1978": { "1": {...}, "2": {...} } } })
+  if (parsed.questions && typeof parsed.questions === "object" && !Array.isArray(parsed.questions)) {
+    const flat: any[] = [];
+    for (const [k1, v1] of Object.entries(parsed.questions)) {
+      if (!v1 || typeof v1 !== "object") continue;
+      if (Array.isArray(v1)) {
+        const ym = k1.match(/(19[789]\d|20[012]\d)/);
+        const y = ym ? Number(ym[1]) : undefined;
+        for (const q of v1) {
+          if (q && typeof q === "object") flat.push({ ...q, year: q.year ?? y });
+        }
+      } else if ("question" in (v1 as Record<string, unknown>) || "stem" in (v1 as Record<string, unknown>)) {
+        flat.push({ ...(v1 as Record<string, unknown>), id: (v1 as any).id ?? k1 });
+      } else {
+        const ym = k1.match(/(19[789]\d|20[012]\d)/);
+        const y = ym ? Number(ym[1]) : undefined;
+        for (const [k2, v2] of Object.entries(v1 as Record<string, unknown>)) {
+          if (v2 && typeof v2 === "object" && !Array.isArray(v2)) {
+            const obj = v2 as Record<string, unknown>;
+            if ("question" in obj || "stem" in obj || "Question" in obj) {
+              flat.push({
+                ...obj,
+                year: obj.year ?? y,
+                num: obj.num ?? (Number.parseInt(k2, 10) || undefined),
+                id: obj.id ?? `${k1}_${k2}`,
+              });
+            }
+          }
+        }
+      }
+    }
+    if (flat.length > 0) {
+      return { items: flat, topExam, topSubject, topYear };
+    }
+  }
+
   if (Array.isArray(parsed.sections)) {
     const flat: any[] = [];
     for (const sec of parsed.sections) {
@@ -673,13 +792,43 @@ function extractQuestionArrayFromJson(
     return { items: flat, topExam, topSubject, topYear };
   }
 
-  for (const val of Object.values(parsed)) {
-    if (Array.isArray(val) && val.length > 0 && typeof val[0] === "object") {
-      const sample = val[0] as Record<string, unknown>;
-      if ("question" in sample || "stem" in sample || "stem_text" in sample || "options" in sample || "choices" in sample) {
-        return { items: val, topExam, topSubject, topYear };
+  // Support year/exam-keyed multi-array maps (e.g. { "UTME - 2000": [...], "UTME - 2001": [...] })
+  const bucketed: any[] = [];
+  for (const [key, val] of Object.entries(parsed)) {
+    if (!Array.isArray(val) || val.length === 0 || typeof val[0] !== "object" || val[0] === null) continue;
+    const sample = val[0] as Record<string, unknown>;
+    if (
+      "question" in sample ||
+      "stem" in sample ||
+      "stem_text" in sample ||
+      "options" in sample ||
+      "choices" in sample ||
+      "incorrect_answers" in sample
+    ) {
+      const ym = key.match(/(19[789]\d|20[012]\d)/);
+      const bucketYear = ym ? Number(ym[1]) : undefined;
+      const bucketExam = /neco/i.test(key)
+        ? "NECO"
+        : /waec|wassce/i.test(key)
+          ? "WAEC"
+          : /post/i.test(key)
+            ? "POST_UTME"
+            : /jamb|utme/i.test(key)
+              ? "JAMB"
+              : topExam;
+      for (const q of val as any[]) {
+        if (q && typeof q === "object") {
+          bucketed.push({
+            ...q,
+            year: q.year ?? bucketYear,
+            exam: q.exam ?? bucketExam,
+          });
+        }
       }
     }
+  }
+  if (bucketed.length > 0) {
+    return { items: bucketed, topExam, topSubject, topYear };
   }
 
   return { items: [] };
@@ -751,10 +900,74 @@ function parseJsonlQuestions(jsonlText: string): any[] {
 }
 
 /**
- * Safely extracts year-bucketed question objects from minified JS bundles like
+ * Extracts valid JSON arrays assigned to JS/TS variables (`const X = [...]`, `export default [...]`)
+ * by scanning balanced brackets safely without eval().
+ */
+function extractJsonArraysFromJs(jsText: string): any[] {
+  const out: any[] = [];
+  const startRegex = /(?:=|export\s+default)\s*\[/g;
+  let m: RegExpExecArray | null;
+  while ((m = startRegex.exec(jsText)) !== null) {
+    const bracketStart = jsText.indexOf("[", m.index);
+    if (bracketStart < 0) continue;
+    let depth = 0;
+    let inStr = false;
+    let quote = "";
+    let escaped = false;
+    let endIdx = -1;
+    for (let i = bracketStart; i < jsText.length; i++) {
+      const ch = jsText[i];
+      if (inStr) {
+        if (escaped) {
+          escaped = false;
+        } else if (ch === "\\") {
+          escaped = true;
+        } else if (ch === quote) {
+          inStr = false;
+        }
+      } else {
+        if (ch === '"' || ch === "'") {
+          inStr = true;
+          quote = ch;
+        } else if (ch === "[") {
+          depth++;
+        } else if (ch === "]") {
+          depth--;
+          if (depth === 0) {
+            endIdx = i;
+            break;
+          }
+        }
+      }
+    }
+    if (endIdx > bracketStart + 2) {
+      const slice = jsText.slice(bracketStart, endIdx + 1);
+      if (/["']?(?:question|Question|stem|stem_text)["']?\s*:/.test(slice)) {
+        try {
+          const parsed = JSON.parse(slice);
+          if (Array.isArray(parsed)) {
+            for (const item of parsed) {
+              if (item && typeof item === "object") out.push(item);
+            }
+          }
+        } catch {
+          // Non-strict JS literal (unquoted keys / single quotes); regex fallback below will handle it
+        }
+      }
+      startRegex.lastIndex = endIdx + 1;
+    }
+  }
+  return out;
+}
+
+/**
+ * Safely extracts year-bucketed or general question objects from JS/TS bundles like
  * `const PHYSICS={year_1978:[{question:"...",options:["..."]}],...}` without eval().
  */
 function parseJsYearBundle(jsText: string): any[] {
+  const jsonDirect = extractJsonArraysFromJs(jsText);
+  if (jsonDirect.length > 0) return jsonDirect;
+
   const out: any[] = [];
   const yearRegex = /year_(\d{4})\s*:\s*\[/g;
   const markers: Array<{ year: number; start: number }> = [];
@@ -762,16 +975,12 @@ function parseJsYearBundle(jsText: string): any[] {
   while ((ym = yearRegex.exec(jsText)) !== null) {
     markers.push({ year: Number(ym[1]), start: ym.index });
   }
-  if (markers.length === 0) return out;
 
   const qObjRegex =
-    /\{[^{}]*?question\s*:\s*(["'])((?:\\.|(?!\1)[\s\S])*?)\1[^{}]*?options\s*:\s*\[([\s\S]*?)\][^{}]*?\}/g;
+    /\{[^{}]*?["']?(?:question|Question|stem|text)["']?\s*:\s*(["'])((?:\\.|(?!\1)[\s\S])*?)\1[^{}]*?["']?options["']?\s*:\s*\[([\s\S]*?)\][^{}]*?\}/g;
   const strItemRegex = /(["'])((?:\\.|(?!\1)[\s\S])*?)\1/g;
 
-  for (let i = 0; i < markers.length; i++) {
-    const { year, start } = markers[i];
-    const end = i + 1 < markers.length ? markers[i + 1].start : jsText.length;
-    const slice = jsText.slice(start, end);
+  const extractFromSlice = (slice: string, defaultYear?: number) => {
     qObjRegex.lastIndex = 0;
     let qm: RegExpExecArray | null;
     while ((qm = qObjRegex.exec(slice)) !== null) {
@@ -785,13 +994,144 @@ function parseJsYearBundle(jsText: string): any[] {
         const txt = sm[2].replace(/\\(["'\\])/g, "$1").trim();
         if (txt) options.push(txt);
       }
-      const ansMatch = fullObj.match(/answer\s*:\s*(?:(["'])((?:\\.|(?!\1)[\s\S])*?)\1|(\d))/);
+      const ansMatch = fullObj.match(
+        /["']?(?:correctAnswer|correct_answer|correctOption|answerIndex|answer|Answer)["']?\s*:\s*(?:(["'])((?:\\.|(?!\1)[\s\S])*?)\1|(\d))/
+      );
       const answer = ansMatch ? (ansMatch[3] !== undefined ? Number(ansMatch[3]) : ansMatch[2]) : null;
+      const yMatch = fullObj.match(/["']?year["']?\s*:\s*["']?(19[789]\d|20[012]\d)["']?/);
+      const year = yMatch ? Number(yMatch[1]) : defaultYear;
       if (question.length >= 6 && options.length >= 2) {
         out.push({ question, options, answer, year, exam: "JAMB" });
       }
     }
+  };
+
+  if (markers.length > 0) {
+    for (let i = 0; i < markers.length; i++) {
+      const { year, start } = markers[i];
+      const end = i + 1 < markers.length ? markers[i + 1].start : jsText.length;
+      extractFromSlice(jsText.slice(start, end), year);
+    }
+  } else {
+    extractFromSlice(jsText);
   }
+  return out;
+}
+
+/**
+ * Safely parses MySQL/PostgreSQL `CREATE TABLE` + `INSERT INTO ... VALUES (...),(...);` dumps
+ * (such as the official ALOC SQL backup) without executing SQL.
+ */
+function parseMysqlInsertDump(sqlText: string): any[] {
+  const tableColumns = new Map<string, string[]>();
+  const createRegex = /CREATE\s+TABLE\s+(?:IF\s+NOT\s+EXISTS\s+)?[`"']?([a-zA-Z0-9_]+)[`"']?\s*\(([\s\S]*?)\)\s*(?:ENGINE|;)/gi;
+  let cm: RegExpExecArray | null;
+  while ((cm = createRegex.exec(sqlText)) !== null) {
+    const tbl = cm[1].toLowerCase();
+    const cols: string[] = [];
+    for (const line of cm[2].split(/\r?\n/)) {
+      const trimmed = line.trim();
+      if (!trimmed || /^(?:PRIMARY|UNIQUE|KEY|INDEX|CONSTRAINT|FOREIGN|FULLTEXT)\b/i.test(trimmed)) continue;
+      const colMatch = trimmed.match(/^[`"']?([a-zA-Z0-9_]+)[`"']?\s+/);
+      if (colMatch) cols.push(colMatch[1]);
+    }
+    if (cols.length > 0) tableColumns.set(tbl, cols);
+  }
+
+  const out: any[] = [];
+  const insertRegex = /INSERT\s+INTO\s+[`"']?([a-zA-Z0-9_]+)[`"']?(?:\s*\(([^)]+)\))?\s*VALUES\s*/gi;
+  let im: RegExpExecArray | null;
+  while ((im = insertRegex.exec(sqlText)) !== null) {
+    const tbl = im[1].toLowerCase();
+    const explicitCols = im[2]
+      ? im[2].split(",").map((c) => c.trim().replace(/^[`"']|[`"']$/g, ""))
+      : null;
+    const cols = explicitCols ?? tableColumns.get(tbl);
+    if (!cols || cols.length < 4) continue;
+
+    const lowerCols = cols.map((c) => c.toLowerCase());
+    const hasQuestionCol = lowerCols.some((c) => /^(?:question|question_text|stem|stem_text)$/.test(c));
+    if (!hasQuestionCol) continue;
+
+    const tableSubject = inferSubjectFromIdentifier(tbl);
+    const hasSubjectCol = lowerCols.some((c) => /^(?:subject|subject_id|subject_name|subject_code)$/.test(c));
+    // Strict gate: ignore non-academic trivia/app tables (e.g. entertainment, sport, fashion)
+    if (!tableSubject && !hasSubjectCol) continue;
+
+    // Scan tuples until terminating semicolon outside quotes
+    let pos = insertRegex.lastIndex;
+    const len = sqlText.length;
+    while (pos < len) {
+      while (pos < len && /[\s,]/.test(sqlText[pos])) pos++;
+      if (pos >= len || sqlText[pos] === ";") break;
+      if (sqlText[pos] !== "(") {
+        pos++;
+        continue;
+      }
+      pos++; // skip '('
+      const values: Array<string | number | null> = [];
+      let fieldVal = "";
+      let inStr = false;
+      let isQuoted = false;
+      while (pos < len) {
+        const ch = sqlText[pos];
+        if (inStr) {
+          if (ch === "\\" && pos + 1 < len) {
+            const nxt = sqlText[pos + 1];
+            if (nxt === "n") fieldVal += "\n";
+            else if (nxt === "r") fieldVal += "\r";
+            else if (nxt === "t") fieldVal += "\t";
+            else fieldVal += nxt;
+            pos += 2;
+          } else if (ch === "'" && sqlText[pos + 1] === "'") {
+            fieldVal += "'";
+            pos += 2;
+          } else if (ch === "'") {
+            inStr = false;
+            pos++;
+          } else {
+            fieldVal += ch;
+            pos++;
+          }
+        } else {
+          if (ch === "'") {
+            inStr = true;
+            isQuoted = true;
+            pos++;
+          } else if (ch === "," || ch === ")") {
+            if (isQuoted) {
+              values.push(fieldVal);
+            } else {
+              const raw = fieldVal.trim();
+              if (!raw || raw.toUpperCase() === "NULL") values.push(null);
+              else if (/^-?\d+(?:\.\d+)?$/.test(raw)) values.push(Number(raw));
+              else values.push(raw);
+            }
+            fieldVal = "";
+            isQuoted = false;
+            pos++;
+            if (ch === ")") break;
+          } else {
+            fieldVal += ch;
+            pos++;
+          }
+        }
+      }
+
+      if (values.length === cols.length) {
+        const rowObj: Record<string, unknown> = {};
+        for (let c = 0; c < cols.length; c++) {
+          rowObj[cols[c]] = values[c];
+        }
+        if (tableSubject && !rowObj.subject) {
+          rowObj.subject = tableSubject;
+        }
+        out.push(rowObj);
+      }
+    }
+    insertRegex.lastIndex = pos + 1;
+  }
+
   return out;
 }
 
@@ -1010,7 +1350,7 @@ async function fetchGithubRepoTreeFiles(target: GithubTreeRepoTarget): Promise<s
   return [];
 }
 
-function parseRawTextByExtension(
+export function parseRawTextByExtension(
   relPath: string,
   text: string,
   fileCursorKey: string,
@@ -1044,7 +1384,7 @@ function parseRawTextByExtension(
     return normalized;
   }
 
-  if (lowerPath.endsWith(".min.js") || lowerPath.endsWith(".js")) {
+  if (lowerPath.endsWith(".min.js") || lowerPath.endsWith(".js") || lowerPath.endsWith(".ts")) {
     const jsItems = parseJsYearBundle(text);
     jsItems.forEach((item, idx) => {
       const q = normalizeArbitraryJsonItem(
@@ -1053,6 +1393,22 @@ function parseRawTextByExtension(
         idx,
         inferred.subject,
         item.exam ?? inferred.exam,
+        { requireMcq: options.requireMcq }
+      );
+      if (q) normalized.push(q);
+    });
+    return normalized;
+  }
+
+  if (lowerPath.endsWith(".sql")) {
+    const sqlItems = parseMysqlInsertDump(text);
+    sqlItems.forEach((item, idx) => {
+      const q = normalizeArbitraryJsonItem(
+        item,
+        fileCursorKey,
+        idx,
+        "",
+        item.examtype ?? item.exam ?? inferred.exam,
         { requireMcq: options.requireMcq }
       );
       if (q) normalized.push(q);
@@ -1127,7 +1483,7 @@ async function discoverExamReposPaginated(
   cursorMap: Map<string, { nextPage: number; status: string; totalHarvested: number }>,
   completedKeys: Set<string>,
   deadlineEpochMs: number,
-  maxNewRepos = 5
+  maxNewRepos = 20
 ): Promise<{ repos: DiscoveredRepoInfo[]; hasMoreSearchPages: boolean }> {
   const headers = buildGithubApiHeaders();
   const curatedRepoSet = new Set(
@@ -1186,6 +1542,7 @@ async function discoverExamReposPaginated(
       const items = body.items ?? [];
       let addedFromQuery = 0;
 
+      // Consume the entire page so advancing nextPage never drops trailing repositories
       for (const item of items) {
         const fullName = item.full_name ?? "";
         const lowerFull = fullName.toLowerCase();
@@ -1194,6 +1551,7 @@ async function discoverExamReposPaginated(
         if (!fullName || sizeKb < 8) continue;
         if (curatedRepoSet.has(lowerFull)) continue;
         if (DISCOVERY_EXCLUDED_REPOS.test(fullName)) continue;
+        if (DISCOVERY_EXCLUDED_DESC_REGEX.test(desc)) continue;
         if (!NIGERIAN_EXAM_DOMAIN_REGEX.test(`${fullName} ${desc}`)) continue;
 
         const repoCursorKey = `gh-disc-repo:${fullName}:__ALL__`;
@@ -1206,7 +1564,6 @@ async function discoverExamReposPaginated(
           sizeKb,
         });
         addedFromQuery++;
-        if (found.length >= maxNewRepos) break;
       }
 
       const exhausted = items.length < 25 || page >= 10;
@@ -1511,9 +1868,14 @@ export async function harvestGithubDatasets(
     cursorMap,
     completedKeys,
     deadlineEpochMs,
-    5
+    20
   );
   if (hasMoreSearchPages) hasMoreWork = true;
+  if (discoveredRepos.length > 0) {
+    console.log(
+      `[GitHubDiscRepo] Crawling ${discoveredRepos.length} newly discovered Nigerian exam repo(s)...`
+    );
+  }
 
   for (const repoInfo of discoveredRepos) {
     if (Date.now() >= deadlineEpochMs) {
@@ -1530,14 +1892,21 @@ export async function harvestGithubDatasets(
       repo,
       branch: repoInfo.defaultBranch,
       pathPrefix: "",
-      allowedFilenameRegex: /\.(?:json|jsonl|csv|py)$/i,
+      allowedFilenameRegex: /\.(?:json|jsonl|csv|py|js|ts|sql)$/i,
       excludedPathRegex: DISCOVERY_EXCLUDED_PATHS,
     });
 
     const filteredFiles = candidateFiles
       .filter((p) => !DISCOVERY_EXCLUDED_PATHS.test(p))
-      .filter((p) => /(?:question|exam|past|jamb|waec|neco|wassce|utme|putme|bank|quiz|cbt|subject|paper)/i.test(p))
-      .slice(0, 60);
+      .filter((p) => {
+        if (/\.(?:js|ts)$/i.test(p) && !/(?:data|question|past|bank|aloc|_500|_1000|jamb|waec|neco)/i.test(p)) {
+          return false;
+        }
+        return /(?:question|exam|past|jamb|waec|neco|wassce|utme|putme|aloc|bank|quiz|cbt|subject|paper|backup|english|math|physics|chem|bio|econ|gov|comm|account|agric|geog|lit|crs|crk|irs|irk|civic|hist|comp|hausa|igbo|yoruba|french|art|music|19\d\d|20\d\d)/i.test(
+          p
+        );
+      })
+      .slice(0, 300);
 
     let repoHarvested = 0;
     for (const relPath of filteredFiles) {
@@ -1559,7 +1928,7 @@ export async function harvestGithubDatasets(
         const text = await res.text();
         if (text.length < 100 || text.length > 15 * 1024 * 1024) continue;
 
-        const inferred = inferMetaFromRepoPath(relPath, false);
+        const inferred = inferMetaFromRepoPath(`${repoInfo.fullName}/${relPath}`, false);
         const normalized = parseRawTextByExtension(relPath, text, fileCursorKey, inferred, {
           requireMcq: true,
         });
