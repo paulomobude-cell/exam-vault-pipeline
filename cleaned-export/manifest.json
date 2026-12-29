@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 63090,
-    "remainingToLabel": 10576,
+    "manuallyLabeled": 69090,
+    "remainingToLabel": 4576,
     "batchFiles": 52,
-    "wrongSubjectFlags": 1253
+    "wrongSubjectFlags": 1367
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -23,7 +23,7 @@
       "subjectCode": "ENG",
       "netNewQuestions": 10576,
       "skippedAlreadyInEduprep": 2825,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 6000,
       "batchFiles": [
         "batches/ENG-batch-001.json",
         "batches/ENG-batch-002.json",
@@ -32,7 +32,7 @@
         "batches/ENG-batch-005.json",
         "batches/ENG-batch-006.json"
       ],
-      "remainingToLabel": 10576
+      "remainingToLabel": 4576
     },
     {
       "subjectCode": "BIO",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T14:41:57.215212+00:00"
+  "updatedAt": "2026-12-29T14:46:12.794233+00:00"
 }
