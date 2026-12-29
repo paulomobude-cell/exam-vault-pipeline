@@ -6317,10 +6317,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T16:59:49.563Z"
+    "updatedAt": "2026-12-29T17:03:26.364Z"
   },
   {
     "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6329,10 +6329,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T16:59:51.066Z"
+    "updatedAt": "2026-12-29T17:03:26.364Z"
   },
   {
     "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -6409,10 +6409,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 5,
-    "totalHarvested": 7,
+    "nextPage": 6,
+    "totalHarvested": 10,
     "status": "active",
-    "updatedAt": "2026-12-29T16:58:06.856Z"
+    "updatedAt": "2026-12-29T17:03:28.573Z"
   },
   {
     "cursorKey": "gh-repo-search:waec-physics",
@@ -7181,10 +7181,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T16:59:52.592Z"
+    "updatedAt": "2026-12-29T17:03:26.364Z"
   },
   {
     "cursorKey": "classroom-api:english-language:y2026",
@@ -7209,5 +7209,35 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-29T17:29:59.058Z",
     "updatedAt": "2026-12-29T16:59:59.058Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:vanandrew/jamb:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:03:35.727Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:fugalh/jamb:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:03:36.323Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:domus-apps/jamb:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:03:36.676Z"
   }
 ]
