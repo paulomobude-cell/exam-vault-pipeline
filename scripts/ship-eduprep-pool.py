@@ -206,9 +206,18 @@ def main():
             if q.get("paperType") == "THEORY":
                 skipped_theory += 1
                 continue
-            if skip_assets and q.get("assets"):
-                skipped_assets += 1
-                continue
+            assets = q.get("assets") or []
+            image_url = None
+            if assets:
+                if skip_assets:
+                    skipped_assets += 1
+                    continue
+                first_rp = assets[0].get("repoPath", "")
+                if not first_rp or not os.path.exists(first_rp):
+                    skipped_assets += 1
+                    continue
+                parts = first_rp.split("/")
+                image_url = f"https://api.eduprep.ng/pool-assets/{parts[-2]}/{parts[-1]}"
             opts = q.get("options") or []
             if len(opts) < 2:
                 skipped_no_opts += 1
@@ -229,7 +238,7 @@ def main():
                 skipped_dup_key += 1
                 continue
             seen_keys.add(ckey)
-            candidates.append((q, q_html, ckey))
+            candidates.append((q, q_html, ckey, image_url))
 
     print(
         f"Pool scan: {len(candidates)} eligible net-new OBJ | "
@@ -240,14 +249,14 @@ def main():
     )
 
     selected = candidates if args.limit == 0 else candidates[: args.limit]
-    subj_dist = Counter(q["subjectCode"] for q, _, _ in selected)
+    subj_dist = Counter(q["subjectCode"] for q, _, _, _ in selected)
     print(f"Selected {len(selected)} questions for '{args.label}' (tag={args.tag})", flush=True)
     print("Subject breakdown:", dict(subj_dist.most_common()), flush=True)
 
     if args.dry_run:
         if selected:
-            q0, qh0, ck0 = selected[0]
-            print("\nSample row[0]:", q0["id"], q0["subjectCode"], "contentKey=", ck0, q0["eduprepTaxonomy"])
+            q0, qh0, ck0, img0 = selected[0]
+            print("\nSample row[0]:", q0["id"], q0["subjectCode"], "contentKey=", ck0, "imageUrl=", img0, q0["eduprepTaxonomy"])
             print("  html:", qh0[:160])
             print("  options:", [(o.get("key"), (o.get("textMd") or "")[:40]) for o in q0.get("options", [])])
         return
@@ -270,7 +279,7 @@ def main():
         o_bytes = 0
 
         while idx_pos < len(selected) and len(chunk_qids) < args.chunk_size:
-            q, q_html, ckey = selected[idx_pos]
+            q, q_html, ckey, image_url = selected[idx_pos]
             canon_id = q["id"]
             db_qid = f"ev_{hashlib.sha256(canon_id.encode('utf-8')).hexdigest()[:12]}"
 
@@ -285,7 +294,7 @@ def main():
 
             qv = (
                 f"({sql_str(db_qid)}, NULL, {sql_str(sid)}, {sql_str(tid)}, {sql_str(stid)}, NULL, "
-                f"{sql_str(q_html)}, NULL, 'MCQ', {sql_str(diff)}, 1, NULL, {year_sql}, 0, "
+                f"{sql_str(q_html)}, {sql_str(image_url)}, 'MCQ', {sql_str(diff)}, 1, NULL, {year_sql}, 0, "
                 f"{sql_str(exam_body)}, 0, {sql_str(ckey)}, {sql_str(source_url)}, NULL, NULL, NULL, NULL)"
             )
             row_o_vals = []
