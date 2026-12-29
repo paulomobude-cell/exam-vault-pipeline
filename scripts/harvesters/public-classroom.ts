@@ -1,16 +1,27 @@
-import * as cheerio from "cheerio";
 import pLimit from "p-limit";
 import { ExamBody, RawHarvestedQuestion } from "../lib/types.js";
 import {
-  fetchHtmlWithFallback,
   isHostCircuitOpen,
   loadRuntimeConfigSync,
   recordHostOutcome,
+  USER_AGENT_POOL,
 } from "../lib/http.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody } from "../lib/normalize.js";
 import { loadCursors, recordCursorBlock, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
-export const CLASSROOM_SUBJECTS: Array<{ slug: string; code: string }> = [
+const MYSCHOOL_API_BASE = "https://myschool.ng/api/web/v1/classroom";
+const MYSCHOOL_IMG_BASE = "https://myschool.ng/storage/classroom/";
+
+export const CLASSROOM_SUBJECTS: Array<{ slug: string; code: string; missingIn2025Dump?: boolean }> = [
+  // Subjects absent or sparse in the 2025 SQLite dump first so they populate immediately
+  { slug: "igbo", code: "IGB", missingIn2025Dump: true },
+  { slug: "arabic", code: "ARB", missingIn2025Dump: true },
+  { slug: "home-economics", code: "HMG", missingIn2025Dump: true },
+  { slug: "hausa", code: "HAU", missingIn2025Dump: true },
+  { slug: "technical-drawing", code: "TDR", missingIn2025Dump: true },
+  { slug: "food-and-nutrition", code: "FDN", missingIn2025Dump: true },
+  { slug: "home-management", code: "HMG", missingIn2025Dump: true },
+  // Core high-volume subjects
   { slug: "english-language", code: "ENG" },
   { slug: "mathematics", code: "MTH" },
   { slug: "physics", code: "PHY" },
@@ -30,234 +41,215 @@ export const CLASSROOM_SUBJECTS: Array<{ slug: string; code: string }> = [
   { slug: "history", code: "HIS" },
   { slug: "computer-studies", code: "CSC" },
   { slug: "data-processing", code: "DPR" },
+  { slug: "fine-arts", code: "ART" },
+  { slug: "music", code: "MUS" },
+  { slug: "french", code: "FRE" },
+  { slug: "animal-husbandry", code: "AGR" },
+  { slug: "insurance", code: "COM" },
+  { slug: "yoruba", code: "YOR" },
+  { slug: "book-keeping", code: "ACC" },
+  { slug: "catering-craft-practice", code: "FDN" },
+  { slug: "marketing", code: "MKT" },
+  { slug: "physical-education", code: "PHE" },
+  { slug: "office-practice", code: "COM" },
 ];
 
-const NON_EMPTY_CORE_SUBJECTS = new Set([
-  "ENG",
-  "MTH",
-  "PHY",
-  "CHM",
-  "BIO",
-  "ECO",
-  "GOV",
-  "LIT",
-  "COM",
-  "ACC",
-  "CRS",
-  "AGR",
-  "GEO",
-  "CIV",
-  "IRS",
-]);
-
-const EXAM_FILTERS: Array<{ param: string; body: ExamBody }> = [
-  { param: "jamb", body: "JAMB" },
-  { param: "waec", body: "WAEC" },
-  { param: "neco", body: "NECO" },
-  { param: "post-utme", body: "POST_UTME" },
-];
-
-async function fetchQuestionDetail(detailUrl: string): Promise<{
-  answerKey: string | null;
-  explanationMd: string | null;
-  passageText: string | null;
-  extraImages: string[];
-}> {
-  const { html } = await fetchHtmlWithFallback(detailUrl, { adapterName: "public-classroom" });
-  if (!html) return { answerKey: null, explanationMd: null, passageText: null, extraImages: [] };
-
-  const $ = cheerio.load(html);
-  const bodyText = $.root().text();
-
-  let answerKey: string | null = null;
-  const ansMatch =
-    bodyText.match(/Correct\s+(?:Option|Answer)\s*[:.\-\s]*\n*\s*([A-Ea-e])\b/i) ??
-    bodyText.match(/The\s+correct\s+answer\s+is\s+([A-Ea-e])\b/i);
-  if (ansMatch) {
-    answerKey = ansMatch[1].toUpperCase();
-  }
-
-  let explanationMd: string | null = null;
-  $("h4, h5, strong, .text-success").each((_, el) => {
-    const heading = $(el).text().trim();
-    if (/^(?:Explanation|Correct Option)/i.test(heading) && !explanationMd) {
-      const container = $(el).closest("div");
-      const rawHtml = container.html() ?? "";
-      const cleaned = cleanHtmlFragmentToMd(rawHtml)
-        .replace(/Get Myschool's Detailed AI Explanation\.?/gi, "")
-        .replace(/^Explanation\s*/i, "")
-        .replace(/^Correct\s+Option\s*[A-Ea-e]\.?\s*/i, "")
-        .trim();
-      if (cleaned && !/^No explanation available/i.test(cleaned)) {
-        explanationMd = cleaned;
-      }
-    }
-  });
-
-  let passageText: string | null = null;
-  $(".card-body, .well, blockquote").each((_, el) => {
-    const txt = $(el).text().trim();
-    if (
-      !passageText &&
-      txt.length > 180 &&
-      (/Read the passage/i.test(txt) || /passage carefully/i.test(txt) || /answer the question/i.test(txt))
-    ) {
-      passageText = cleanHtmlFragmentToMd($(el).html() ?? "");
-    }
-  });
-
-  const extraImages: string[] = [];
-  $(".question-desc img, .media-body img, .card-body img").each((_, img) => {
-    const src = $(img).attr("src");
-    if (src && !/avatar|logo|banner|ads|icon/i.test(src)) {
-      extraImages.push(src.startsWith("http") ? src : `https://myschool.ng${src}`);
-    }
-  });
-
-  return { answerKey, explanationMd, passageText, extraImages };
+interface MyschoolApiOption {
+  id: number;
+  description: string;
+  tag: string;
+  is_correct: number | boolean;
 }
 
-async function scrapeClassroomListingPage(
-  subjectSlug: string,
+interface MyschoolApiQuestion {
+  id: number;
+  question: string;
+  image?: string | null;
+  ref?: { content?: string | null } | null;
+  options?: MyschoolApiOption[];
+  collection?: { exam_year?: number | string; exam_type?: string } | null;
+}
+
+interface MyschoolApiResponse {
+  status?: number;
+  data?: {
+    practice_questions?: {
+      current_page?: number;
+      last_page?: number;
+      total?: number;
+      next_page_url?: string | null;
+      data?: MyschoolApiQuestion[];
+    };
+  };
+}
+
+function extractInlineImgUrls(html: string): string[] {
+  const out: string[] = [];
+  for (const m of html.matchAll(/<img[^>]+src=["']([^"']+)["']/gi)) {
+    const src = (m[1] ?? "").trim();
+    if (!src || src.startsWith("data:") || /avatar|logo|banner|icon/i.test(src)) continue;
+    out.push(/^https?:\/\//i.test(src) ? src : `https://myschool.ng${src.startsWith("/") ? "" : "/"}${src}`);
+  }
+  return out;
+}
+
+export function mapMyschoolApiQuestion(
+  q: MyschoolApiQuestion,
   subjectCode: string,
-  examParam: string,
-  fallbackExamBody: ExamBody,
-  pageNum: number,
-  requestDelayMs: number
-): Promise<{ items: RawHarvestedQuestion[]; hasNextPage: boolean; blocked: boolean }> {
-  const listUrl = `https://myschool.ng/classroom/${subjectSlug}?exam_type=${examParam}&page=${pageNum}`;
-  const { html, blocked, status } = await fetchHtmlWithFallback(listUrl, { adapterName: "public-classroom" });
-  if (blocked) return { items: [], hasNextPage: false, blocked: true };
-  if (status === 404 || !html) return { items: [], hasNextPage: false, blocked: false };
+  subjectSlug: string,
+  fallbackExamBody: ExamBody
+): RawHarvestedQuestion | null {
+  const rawHtml = String(q.question ?? "");
+  const stemMd = cleanHtmlFragmentToMd(rawHtml);
+  if (stemMd.length < 6 || /\*{2,}\s*incomplete\b/i.test(stemMd)) return null;
 
-  const $ = cheerio.load(html);
-  const rawCards: Array<{
-    qId: string;
-    detailUrl: string | null;
-    examTag: string;
-    year: number;
-    qNum: number;
-    stemMd: string;
-    options: Array<{ key: string; textMd: string }>;
-    images: string[];
-  }> = [];
-
-  const cardEls = $(".question-item, .media").filter((_, el) => {
-    const t = $(el).text();
-    return /View Explanation/i.test(t) || /Question\s+\d+/i.test(t);
-  });
-
-  cardEls.each((idx, card) => {
-    const $card = $(card);
-    const detailHref =
-      $card
-        .find('a[href*="/classroom/"]')
-        .filter((_, a) => /\/\d+/.test($(a).attr("href") ?? ""))
-        .first()
-        .attr("href") ?? null;
-    const detailUrl = detailHref
-      ? detailHref.startsWith("http")
-        ? detailHref
-        : `https://myschool.ng${detailHref}`
-      : null;
-
-    const idMatch = detailUrl?.match(/\/classroom\/[^/]+\/(\d+)/);
-    const qId = idMatch ? idMatch[1] : `${examParam}-p${pageNum}-${idx}`;
-
-    const cardText = $card.text();
-    const badgeMatch = cardText.match(/\b(jamb|waec|neco|post[\s-]?utme|nabteb)\s+(\d{4})\b/i);
-    const examTag = badgeMatch ? badgeMatch[1] : examParam;
-    const year = badgeMatch ? Number.parseInt(badgeMatch[2], 10) : 0;
-
-    const qNumMatch = cardText.match(/Question\s+(\d+)/i);
-    const qNum = qNumMatch ? Number.parseInt(qNumMatch[1], 10) : idx + 1;
-
-    const descEl = $card.find(".question-desc").first();
-    const stemHtml = descEl.length > 0 ? descEl.html() ?? "" : $card.find("p").first().html() ?? "";
-    const stemMd = cleanHtmlFragmentToMd(stemHtml);
-
-    const options: Array<{ key: string; textMd: string }> = [];
-    $card.find("ul li").each((_, li) => {
-      const liMd = cleanHtmlFragmentToMd($(li).html() ?? "");
-      const m = liMd.match(/^([A-Ea-e])[.)\s]+([\s\S]+)$/);
-      if (m && m[2].trim()) {
-        options.push({ key: m[1].toUpperCase(), textMd: m[2].trim() });
+  const options: Array<{ key: string; textMd: string }> = [];
+  let answerKey: string | null = null;
+  for (const opt of q.options ?? []) {
+    const key = String(opt.tag ?? "").trim().toUpperCase();
+    const textMd = cleanHtmlFragmentToMd(String(opt.description ?? ""));
+    if (/^[A-E]$/.test(key) && textMd) {
+      options.push({ key, textMd });
+      if (opt.is_correct === 1 || opt.is_correct === true) {
+        answerKey = key;
       }
-    });
-
-    const images: string[] = [];
-    $card.find("img").each((_, img) => {
-      const src = $(img).attr("src");
-      if (src && !/avatar|logo|banner|ads|icon/i.test(src)) {
-        images.push(src.startsWith("http") ? src : `https://myschool.ng${src}`);
-      }
-    });
-
-    if (stemMd.length >= 6 && !/\*{2,}\s*incomplete\b/i.test(stemMd)) {
-      rawCards.push({ qId, detailUrl, examTag, year, qNum, stemMd, options, images });
     }
-  });
-
-  if (rawCards.length === 0) {
-    // Guard against captive/challenge HTTP-200 pages that slipped past transport checks on page 1:
-    // Core JAMB/WAEC/NECO subjects on myschool.ng ALWAYS have page-1 cards; 0 cards on page 1 = soft block.
-    const isCoreExam = examParam === "jamb" || examParam === "waec" || examParam === "neco";
-    if (pageNum === 1 && isCoreExam && NON_EMPTY_CORE_SUBJECTS.has(subjectCode)) {
-      console.warn(
-        `[Classroom] Suspicious 0-card HTTP-200 on ${subjectCode} (${examParam}) page 1 — treating as soft block instead of marking completed.`
-      );
-      recordHostOutcome(listUrl, true);
-      return { items: [], hasNextPage: false, blocked: true };
-    }
-    return { items: [], hasNextPage: false, blocked: false };
   }
 
-  const fetchDetails = process.env.FETCH_CLASSROOM_DETAILS === "true";
-  const limit = pLimit(2);
-  const items = (
-    await Promise.all(
-      rawCards.map((c) =>
-        limit(async () => {
-          let detail: {
-            answerKey: string | null;
-            explanationMd: string | null;
-            passageText: string | null;
-            extraImages: string[];
-          } = { answerKey: null, explanationMd: null, passageText: null, extraImages: [] };
+  const images = new Set<string>(extractInlineImgUrls(rawHtml));
+  const rawImg = String(q.image ?? "").trim();
+  if (rawImg && !rawImg.startsWith("data:") && !/no_image_placeholder/i.test(rawImg)) {
+    images.add(/^https?:\/\//i.test(rawImg) ? rawImg : `${MYSCHOOL_IMG_BASE}${encodeURIComponent(rawImg)}`);
+  }
 
-          if (fetchDetails && c.detailUrl) {
-            await new Promise((r) => setTimeout(r, requestDelayMs + Math.floor(Math.random() * 250)));
-            detail = await fetchQuestionDetail(c.detailUrl);
-          }
+  const rawRef = String(q.ref?.content ?? "");
+  const passageText = rawRef ? cleanHtmlFragmentToMd(rawRef) : null;
 
-          if (detail.answerKey && /^[A-E]$/.test(detail.answerKey) && c.options.length < 2) {
-            return null;
-          }
+  const rawExam = String(q.collection?.exam_type ?? fallbackExamBody);
+  const { examBody, institutionCode } = normalizeExamBody(rawExam);
+  const yearNum = Number.parseInt(String(q.collection?.exam_year ?? "0"), 10);
+  const examYear = Number.isFinite(yearNum) && yearNum >= 1970 && yearNum <= 2030 ? yearNum : 0;
 
-          const { examBody, institutionCode } = normalizeExamBody(c.examTag || fallbackExamBody);
-          return {
-            sourceId: `classroom:${subjectCode}:${c.qId}`,
-            sourceUrl: c.detailUrl ?? listUrl,
-            examBody,
-            institutionCode,
-            examYear: c.year,
-            questionNumber: c.qNum,
-            subjectCode,
-            paperType: c.options.length >= 2 ? "OBJ" : "THEORY",
-            passageText: detail.passageText,
-            stemMd: c.stemMd,
-            options: c.options,
-            answerKey: detail.answerKey,
-            explanationMd: detail.explanationMd,
-            imageUrls: [...c.images, ...detail.extraImages],
-          } as RawHarvestedQuestion;
-        })
+  return {
+    sourceId: `myschool-api:${subjectCode}:${q.id}`,
+    sourceUrl: `https://myschool.ng/classroom/${subjectSlug}/${q.id}`,
+    examBody,
+    institutionCode,
+    examYear,
+    questionNumber: q.id,
+    subjectCode,
+    paperType: options.length >= 2 ? "OBJ" : "THEORY",
+    passageText: passageText && passageText.length >= 20 ? passageText : null,
+    stemMd,
+    options,
+    answerKey,
+    explanationMd: null,
+    imageUrls: Array.from(images),
+  };
+}
+
+export async function fetchMyschoolApiPage(
+  subjectSlug: string,
+  subjectCode: string,
+  queryParams: string,
+  fallbackExamBody: ExamBody,
+  pageNum: number
+): Promise<{ items: RawHarvestedQuestion[]; hasNextPage: boolean; lastPage: number; blocked: boolean }> {
+  const url = `${MYSCHOOL_API_BASE}/${subjectSlug}?${queryParams}&page=${pageNum}`;
+  const ua = USER_AGENT_POOL[pageNum % USER_AGENT_POOL.length];
+  try {
+    const res = await fetch(url, {
+      headers: {
+        "User-Agent": ua,
+        Accept: "application/json",
+        Referer: `https://myschool.ng/classroom/${subjectSlug}`,
+      },
+      signal: AbortSignal.timeout(18_000),
+    });
+
+    if (res.status === 403 || res.status === 429 || res.status === 503) {
+      recordHostOutcome(url, true);
+      return { items: [], hasNextPage: false, lastPage: 0, blocked: true };
+    }
+    if (res.status === 404) {
+      return { items: [], hasNextPage: false, lastPage: 0, blocked: false };
+    }
+    if (!res.ok) {
+      return { items: [], hasNextPage: false, lastPage: 0, blocked: false };
+    }
+
+    const ct = (res.headers.get("content-type") ?? "").toLowerCase();
+    if (!ct.includes("application/json")) {
+      recordHostOutcome(url, true);
+      return { items: [], hasNextPage: false, lastPage: 0, blocked: true };
+    }
+
+    const json = (await res.json()) as MyschoolApiResponse;
+    recordHostOutcome(url, false);
+
+    const pq = json.data?.practice_questions;
+    const rawList = pq?.data ?? [];
+    const items: RawHarvestedQuestion[] = [];
+    for (const q of rawList) {
+      const mapped = mapMyschoolApiQuestion(q, subjectCode, subjectSlug, fallbackExamBody);
+      if (mapped) items.push(mapped);
+    }
+
+    const lastPage = Number(pq?.last_page ?? pageNum);
+    const hasNextPage = Boolean(pq?.next_page_url) || pageNum < lastPage;
+    return { items, hasNextPage, lastPage, blocked: false };
+  } catch {
+    return { items: [], hasNextPage: false, lastPage: 0, blocked: true };
+  }
+}
+
+interface ClassroomStream {
+  cursorKey: string;
+  subjectSlug: string;
+  subjectCode: string;
+  queryParams: string;
+  fallbackExamBody: ExamBody;
+}
+
+function buildClassroomStreams(subjectFilter?: string): ClassroomStream[] {
+  const subjects = subjectFilter
+    ? CLASSROOM_SUBJECTS.filter(
+        (s) => s.code === subjectFilter.toUpperCase() || s.slug === subjectFilter.toLowerCase()
       )
-    )
-  ).filter((x): x is RawHarvestedQuestion => x !== null);
+    : CLASSROOM_SUBJECTS;
 
-  const hasNextPage = $(`a[href*="page=${pageNum + 1}"]`).length > 0 || $('a[rel="next"]').length > 0;
-  return { items, hasNextPage, blocked: false };
+  const streams: ClassroomStream[] = [];
+  // Phase 1: Brand-new 2026 questions across all 37 subjects (not in 2025 SQLite dump)
+  for (const s of subjects) {
+    streams.push({
+      cursorKey: `classroom-api:${s.slug}:y2026`,
+      subjectSlug: s.slug,
+      subjectCode: s.code,
+      queryParams: "exam_year=2026",
+      fallbackExamBody: "JAMB",
+    });
+  }
+  // Phase 2: All pages for subjects absent from 2025 SQLite dump (Igbo, Hausa, Arabic, Technical Drawing, etc.)
+  for (const s of subjects.filter((x) => x.missingIn2025Dump)) {
+    streams.push({
+      cursorKey: `classroom-api:${s.slug}:all`,
+      subjectSlug: s.slug,
+      subjectCode: s.code,
+      queryParams: "exam_type=all",
+      fallbackExamBody: "WAEC",
+    });
+  }
+  // Phase 3: 2025 questions across all 37 subjects (catches late-2025 uploads added after SQLite snapshot)
+  for (const s of subjects) {
+    streams.push({
+      cursorKey: `classroom-api:${s.slug}:y2025`,
+      subjectSlug: s.slug,
+      subjectCode: s.code,
+      queryParams: "exam_year=2025",
+      fallbackExamBody: "JAMB",
+    });
+  }
+  return streams;
 }
 
 export async function harvestPublicClassroom(
@@ -279,126 +271,125 @@ export async function harvestPublicClassroom(
   let keyConflicts = 0;
   let hasMoreWork = false;
 
-  const subjects = options.subjectFilter
-    ? CLASSROOM_SUBJECTS.filter(
-        (s) => s.code === options.subjectFilter!.toUpperCase() || s.slug === options.subjectFilter!.toLowerCase()
-      )
-    : CLASSROOM_SUBJECTS;
+  const streams = buildClassroomStreams(options.subjectFilter);
+  const maxPages = Math.max(options.maxPagesThisRun, 300);
+  const concurrency = 4;
+  const limit = pLimit(concurrency);
 
-  outer: for (const subj of subjects) {
-    for (const ex of EXAM_FILTERS) {
-      if (isHostCircuitOpen("https://myschool.ng")) {
-        break outer;
-      }
+  for (const stream of streams) {
+    if (isHostCircuitOpen("https://myschool.ng")) break;
+    if (pagesCrawled >= maxPages || Date.now() >= options.deadlineEpochMs) {
+      hasMoreWork = true;
+      break;
+    }
 
-      const cursorKey = `classroom:${subj.code}:${ex.param}`;
-      const existing = cursorMap.get(cursorKey);
-      if (
-        existing?.status === "completed" ||
-        existing?.status === "blocked" ||
-        existing?.status === "asn_quarantined"
-      ) {
-        continue;
-      }
+    const existing = cursorMap.get(stream.cursorKey);
+    if (
+      existing?.status === "completed" ||
+      existing?.status === "blocked" ||
+      existing?.status === "asn_quarantined"
+    ) {
+      continue;
+    }
 
-      let pageNum = existing?.nextPage ?? 1;
-      let cumulative = existing?.totalHarvested ?? 0;
+    let pageNum = Math.max(1, existing?.nextPage ?? 1);
+    let cumulative = existing?.totalHarvested ?? 0;
 
-      while (true) {
-        if (pagesCrawled >= options.maxPagesThisRun || Date.now() >= options.deadlineEpochMs) {
-          hasMoreWork = true;
-          break outer;
-        }
+    while (pagesCrawled < maxPages && Date.now() < options.deadlineEpochMs) {
+      const remaining = Math.min(concurrency * 3, maxPages - pagesCrawled);
+      const batchPages = Array.from({ length: remaining }, (_, i) => pageNum + i);
 
-        console.log(`[Classroom] Crawling ${subj.code} (${ex.body}) page ${pageNum}...`);
-        const res = await scrapeClassroomListingPage(
-          subj.slug,
-          subj.code,
-          ex.param,
-          ex.body,
-          pageNum,
-          cfg.requestDelayMs
-        );
-
-        if (res.blocked) {
-          await recordCursorBlock(
-            {
-              cursorKey,
-              source: "public-classroom",
-              subjectCode: subj.code,
-              examBody: ex.body,
-              nextPage: pageNum,
-              totalHarvested: cumulative,
-            },
-            existing
-          );
-          if (isHostCircuitOpen("https://myschool.ng")) {
-            for (const s2 of subjects) {
-              for (const e2 of EXAM_FILTERS) {
-                const k2 = `classroom:${s2.code}:${e2.param}`;
-                const ex2 = cursorMap.get(k2);
-                if (!ex2 || ex2.status === "active") {
-                  await recordCursorBlock(
-                    {
-                      cursorKey: k2,
-                      source: "public-classroom",
-                      subjectCode: s2.code,
-                      examBody: e2.body,
-                      nextPage: ex2?.nextPage ?? 1,
-                      totalHarvested: ex2?.totalHarvested ?? 0,
-                    },
-                    ex2
-                  );
-                }
-              }
+      const results = await Promise.all(
+        batchPages.map((p) =>
+          limit(async () => {
+            if (p > pageNum) {
+              await new Promise((r) => setTimeout(r, Math.min(cfg.requestDelayMs, 300)));
             }
-            break outer;
-          }
+            return {
+              page: p,
+              res: await fetchMyschoolApiPage(
+                stream.subjectSlug,
+                stream.subjectCode,
+                stream.queryParams,
+                stream.fallbackExamBody,
+                p
+              ),
+            };
+          })
+        )
+      );
+
+      let hitBlock = false;
+      let reachedEnd = false;
+      let lastSuccessfulPage = pageNum - 1;
+      const batchItems: RawHarvestedQuestion[] = [];
+
+      for (const { page, res } of results) {
+        if (res.blocked) {
+          hitBlock = true;
           break;
         }
-
-        if (res.items.length === 0) {
-          await upsertCursor({
-            cursorKey,
-            source: "public-classroom",
-            subjectCode: subj.code,
-            examBody: ex.body,
-            nextPage: pageNum,
-            totalHarvested: cumulative,
-            status: "completed",
-            consecutiveBlocks: 0,
-            nextRetryAfter: null,
-            updatedAt: new Date().toISOString(),
-          });
-          break;
-        }
-
-        const stats = await ingestor.ingestBatch(res.items);
         pagesCrawled++;
-        fetched += res.items.length;
-        cumulative += res.items.length;
+        if (res.items.length === 0) {
+          reachedEnd = true;
+          break;
+        }
+        batchItems.push(...res.items);
+        lastSuccessfulPage = page;
+        if (!res.hasNextPage) {
+          reachedEnd = true;
+          break;
+        }
+      }
+
+      if (batchItems.length > 0) {
+        const stats = await ingestor.ingestBatch(batchItems);
+        fetched += batchItems.length;
+        cumulative += batchItems.length;
         newCanonical += stats.newCanonical;
         clonesLinked += stats.clonesLinked;
         keyConflicts += stats.keyConflicts;
-
-        const nextStatus = res.hasNextPage ? "active" : "completed";
-        await upsertCursor({
-          cursorKey,
-          source: "public-classroom",
-          subjectCode: subj.code,
-          examBody: ex.body,
-          nextPage: pageNum + 1,
-          totalHarvested: cumulative,
-          status: nextStatus,
-          consecutiveBlocks: 0,
-          nextRetryAfter: null,
-          updatedAt: new Date().toISOString(),
-        });
-
-        if (!res.hasNextPage) break;
-        pageNum++;
-        await new Promise((r) => setTimeout(r, cfg.requestDelayMs + Math.floor(Math.random() * 500)));
+        console.log(
+          `[MyschoolAPI] ${stream.cursorKey} pages ${pageNum}..${lastSuccessfulPage}: ${batchItems.length} Qs (+${stats.newCanonical} new, ${stats.clonesLinked} clones)`
+        );
       }
+
+      if (hitBlock) {
+        await recordCursorBlock(
+          {
+            cursorKey: stream.cursorKey,
+            source: "public-classroom",
+            subjectCode: stream.subjectCode,
+            examBody: stream.fallbackExamBody,
+            nextPage: Math.max(pageNum, lastSuccessfulPage + 1),
+            totalHarvested: cumulative,
+          },
+          existing
+        );
+        break;
+      }
+
+      const nextPage = lastSuccessfulPage + 1;
+      await upsertCursor({
+        cursorKey: stream.cursorKey,
+        source: "public-classroom",
+        subjectCode: stream.subjectCode,
+        examBody: stream.fallbackExamBody,
+        nextPage: reachedEnd ? Math.max(1, lastSuccessfulPage) : nextPage,
+        totalHarvested: cumulative,
+        status: reachedEnd ? "completed" : "active",
+        consecutiveBlocks: 0,
+        nextRetryAfter: null,
+        updatedAt: new Date().toISOString(),
+      });
+
+      if (reachedEnd) break;
+      pageNum = nextPage;
+    }
+
+    if (pagesCrawled >= maxPages || Date.now() >= options.deadlineEpochMs) {
+      hasMoreWork = true;
+      break;
     }
   }
 

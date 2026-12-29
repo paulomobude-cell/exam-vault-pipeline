@@ -88,13 +88,27 @@ const PROXY_HEALTH_PATH = path.resolve("vault/ledger/proxy-health.json");
 
 const DEFAULT_ADAPTER_ORDER = [
   "inbox",
+  "huggingface-datasets",
+  "smartest-ng",
+  "kuulchat-wassce",
+  "ghlearner-wassce",
+  "acadmate-ng",
   "github-datasets",
   "schoolngr",
+  "public-classroom",
   "wp-portals",
   "passnownow",
   "myschoolgist",
   "assure",
-  "public-classroom",
+];
+
+const AUTO_INJECT_WAVE3_ADAPTERS = [
+  "huggingface-datasets",
+  "smartest-ng",
+  "kuulchat-wassce",
+  "ghlearner-wassce",
+  "acadmate-ng",
+  "schoolngr",
 ];
 
 export function loadRuntimeConfigSync(): RuntimeConfig {
@@ -104,10 +118,13 @@ export function loadRuntimeConfigSync(): RuntimeConfig {
     const order = (parsed.adapterPriorityOrder ?? DEFAULT_ADAPTER_ORDER).filter(
       (a) => a !== "nigerian-scholars"
     );
-    if (!order.includes("schoolngr")) {
-      const ghIdx = order.indexOf("github-datasets");
-      if (ghIdx >= 0) order.splice(ghIdx + 1, 0, "schoolngr");
-      else order.unshift("schoolngr");
+    const insertBase = order.indexOf("inbox") >= 0 ? order.indexOf("inbox") + 1 : 0;
+    let offset = 0;
+    for (const adapter of AUTO_INJECT_WAVE3_ADAPTERS) {
+      if (!order.includes(adapter)) {
+        order.splice(insertBase + offset, 0, adapter);
+        offset++;
+      }
     }
     return {
       updatedAt: parsed.updatedAt ?? new Date().toISOString(),

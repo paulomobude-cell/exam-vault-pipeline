@@ -245,6 +245,43 @@ const GITHUB_REPO_DISCOVERY_QUERIES: Array<{ slug: string; q: string; sort?: "up
   { slug: "wassce-questions-best", q: "wassce past questions", sort: "" },
   { slug: "post-utme-questions-best", q: "post utme past questions", sort: "" },
   { slug: "aloc-jamb-best", q: "aloc jamb", sort: "" },
+  // Wave 3: subject-specific, university Post-UTME, WASSCE, JUPEB, IJMB, GCE queries
+  { slug: "jamb-physics", q: "jamb physics", sort: "" },
+  { slug: "jamb-chemistry", q: "jamb chemistry", sort: "" },
+  { slug: "jamb-biology", q: "jamb biology", sort: "" },
+  { slug: "jamb-mathematics", q: "jamb mathematics", sort: "" },
+  { slug: "jamb-english", q: "jamb english", sort: "" },
+  { slug: "jamb-economics", q: "jamb economics", sort: "" },
+  { slug: "jamb-government", q: "jamb government", sort: "" },
+  { slug: "jamb-commerce", q: "jamb commerce", sort: "" },
+  { slug: "jamb-accounting", q: "jamb accounting", sort: "" },
+  { slug: "jamb-geography", q: "jamb geography", sort: "" },
+  { slug: "jamb-literature", q: "jamb literature", sort: "" },
+  { slug: "jamb-crs", q: "jamb crs OR crk", sort: "" },
+  { slug: "waec-physics", q: "waec physics", sort: "" },
+  { slug: "waec-chemistry", q: "waec chemistry", sort: "" },
+  { slug: "waec-biology", q: "waec biology", sort: "" },
+  { slug: "waec-mathematics", q: "waec mathematics", sort: "" },
+  { slug: "waec-english", q: "waec english", sort: "" },
+  { slug: "waec-economics", q: "waec economics", sort: "" },
+  { slug: "waec-government", q: "waec government", sort: "" },
+  { slug: "wassce-past-questions-all", q: "wassce past questions", sort: "updated" },
+  { slug: "wassce-pasco", q: "wassce pasco", sort: "" },
+  { slug: "ghana-wassce", q: "ghana wassce questions", sort: "" },
+  { slug: "oau-post-utme", q: "oau post utme", sort: "" },
+  { slug: "unilag-post-utme", q: "unilag post utme", sort: "" },
+  { slug: "unilorin-post-utme", q: "unilorin post utme", sort: "" },
+  { slug: "uniben-post-utme", q: "uniben post utme", sort: "" },
+  { slug: "ui-post-utme", q: "university of ibadan post utme", sort: "" },
+  { slug: "unn-post-utme", q: "unn post utme", sort: "" },
+  { slug: "abu-post-utme", q: "abu zaria post utme", sort: "" },
+  { slug: "futa-post-utme", q: "futa post utme", sort: "" },
+  { slug: "lasu-post-utme", q: "lasu post utme", sort: "" },
+  { slug: "jupeb-past-questions", q: "jupeb past questions", sort: "" },
+  { slug: "ijmb-past-questions", q: "ijmb past questions", sort: "" },
+  { slug: "myschool-scraper-pq", q: "myschool past questions", sort: "" },
+  { slug: "neco-ssce-questions", q: "neco ssce questions", sort: "" },
+  { slug: "nigeria-cbt-questions", q: "nigeria cbt questions", sort: "" },
 ];
 
 const GITHUB_CODE_DISCOVERY_QUERIES: Array<{ slug: string; q: string }> = [
@@ -257,6 +294,12 @@ const GITHUB_CODE_DISCOVERY_QUERIES: Array<{ slug: string; q: string }> = [
   { slug: "wassce-question-options", q: '"wassce" "question" "options" extension:json' },
   { slug: "post-utme-options", q: '"post-utme" "question" "options" extension:json' },
   { slug: "past-questions-options", q: '"past questions" "options" extension:json' },
+  { slug: "jamb-examtype-json", q: '"examtype" "jamb" extension:json' },
+  { slug: "waec-examtype-json", q: '"examtype" "waec" extension:json' },
+  { slug: "jamb-question-csv", q: '"jamb" "option_a" extension:csv' },
+  { slug: "waec-question-csv", q: '"waec" "option_a" extension:csv' },
+  { slug: "jamb-sql-dump", q: '"INSERT INTO" "jamb" "option" extension:sql' },
+  { slug: "waec-sql-dump", q: '"INSERT INTO" "waec" "option" extension:sql' },
 ];
 
 const DISCOVERY_EXCLUDED_REPOS =
@@ -1710,9 +1753,11 @@ async function discoverPublicGithubQuestionFiles(
   const discovered: GithubSearchCandidate[] = [];
   const seen = new Set<string>();
   let hasMoreCodePages = false;
+  let requestsMade = 0;
+  const maxRequestsThisRun = 8;
 
   for (const qDef of GITHUB_CODE_DISCOVERY_QUERIES) {
-    if (Date.now() >= deadlineEpochMs || discovered.length >= maxCandidates) {
+    if (Date.now() >= deadlineEpochMs || discovered.length >= maxCandidates || requestsMade >= maxRequestsThisRun) {
       hasMoreCodePages = true;
       break;
     }
@@ -1738,6 +1783,7 @@ async function discoverPublicGithubQuestionFiles(
 
     const url = `https://api.github.com/search/code?q=${encodeURIComponent(qDef.q)}&per_page=30&page=${page}`;
     try {
+      requestsMade++;
       const res = await fetch(url, { headers, signal: AbortSignal.timeout(15_000) });
       if (res.status === 401 || res.status === 403 || res.status === 429) {
         console.warn(`[GitHubDiscovery] Code search ${qDef.slug} HTTP ${res.status} — stopping code search for this run.`);
@@ -1758,7 +1804,7 @@ async function discoverPublicGithubQuestionFiles(
         const fullName = item.repository?.full_name ?? "";
         const relPath = item.path ?? "";
         const desc = item.repository?.description ?? "";
-        if (!fullName || !relPath || !relPath.toLowerCase().endsWith(".json")) continue;
+        if (!fullName || !relPath || !/\.(?:json|jsonl|csv|sql|js|ts)$/i.test(relPath)) continue;
         if (DISCOVERY_EXCLUDED_REPOS.test(fullName) || DISCOVERY_EXCLUDED_PATHS.test(relPath)) continue;
         if (!NIGERIAN_EXAM_DOMAIN_REGEX.test(`${fullName} ${desc} ${relPath}`)) continue;
 
@@ -1787,7 +1833,8 @@ async function discoverPublicGithubQuestionFiles(
       });
       if (!exhausted) hasMoreCodePages = true;
 
-      await new Promise((r) => setTimeout(r, 2500));
+      // GitHub /search/code enforces 10 requests/minute -> 6.5s spacing avoids HTTP 429
+      await new Promise((r) => setTimeout(r, 6500));
     } catch (err) {
       console.warn(`[GitHubDiscovery] Code search error on ${qDef.slug}:`, err);
     }
