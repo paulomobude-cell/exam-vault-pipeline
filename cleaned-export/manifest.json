@@ -11,8 +11,8 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 11374,
-    "remainingToLabel": 62292,
+    "manuallyLabeled": 14809,
+    "remainingToLabel": 58857,
     "batchFiles": 52,
     "wrongSubjectFlags": 157
   },
@@ -158,12 +158,12 @@
       "subjectCode": "AGR",
       "netNewQuestions": 3435,
       "skippedAlreadyInEduprep": 610,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 3435,
       "batchFiles": [
         "batches/AGR-batch-001.json",
         "batches/AGR-batch-002.json"
       ],
-      "remainingToLabel": 3435
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "ACC",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T13:40:18.134402+00:00"
+  "updatedAt": "2026-12-29T13:44:08.300000+00:00"
 }
