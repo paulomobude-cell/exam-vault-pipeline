@@ -1,47 +1,32 @@
-# Cleaned & Frozen Exam Vault JSON Export
+# Cleaned Export (`2.0.0-net-new-manual`)
 
-This directory is a **frozen, harvester-isolated snapshot** of the cleaned, deduplicated, and enriched past questions. Automated GitHub Actions harvester runs write only to `vault/` and will **not** modify files here.
+This directory is **isolated from `vault/`** so subsequent harvester runs do not overwrite it.
 
-## Contents
-- [`manifest.json`](./manifest.json) — Master index with totals, taxonomy validation metrics, and per-subject batch file paths.
-- [`eduprep-taxonomy-snapshot.json`](./eduprep-taxonomy-snapshot.json) — Live snapshot of `eduprep-db` (`Subject`, `Topic`, `SubTopic` tables: 25 subjects, 663 topics, 2,001 subtopics).
-- [`grouped-by-topic-index.json`](./grouped-by-topic-index.json) — Full question count breakdown grouped by `Subject → Topic → SubTopic` using exact `eduprep-db` IDs and titles.
-- [`passages.json`](./passages.json) — Lookup map of all **673** shared reading passages keyed by `passageId`.
-- `batches/{SUBJECT}-batch-{NNN}.json` — **61** JSON batch files (up to 2,000 questions per file), totaling **94,706** unique, 100% capture-verified questions (**92,819** OBJ with 4–5 complete options + **1,887** THEORY) and **129,960** embedded exam appearances.
+## What's Inside
 
-## Record Schema
-Each item in `batches/*.json` is self-contained:
-```json
-{
-  "id": "q_eng_...",
-  "subjectCode": "ENG",
-  "paperType": "OBJ",
-  "stemMd": "...",
-  "options": [{ "key": "A", "textMd": "..." }],
-  "passageId": "pas_... or null",
-  "sectionInstruction": null,
-  "assets": [{ "id": "ast_...", "placement": "stem", "repoPath": "vault/assets/...", "width": 400, "height": 300, "altText": "..." }],
-  "syllabusTopicSlug": "eng/lexis-structure",
-  "difficulty": 2,
-  "eduprepTaxonomy": {
-    "subjectId": "cmuygfeog0000zqrjn92b9g8s",
-    "subjectName": "Use of English",
-    "subjectSlug": "use-of-english",
-    "topicId": "cmve6bttx00ez2qqabv4gu2ny",
-    "topicTitle": "Lexis and Structure",
-    "topicSlug": "lexis-and-structure",
-    "subTopicId": "cmve6btua00f12qqakid21tnz",
-    "subTopicTitle": "Synonyms",
-    "matchMethod": "exact_eduprep_match | eduprep_tfidf_classifier",
-    "confidence": 0.87
-  },
-  "appearances": [{ "examBody": "JAMB", "examYear": 2018, "questionNumber": 14, "institutionCode": "", "sourceId": "..." }],
-  "verifiedAnswer": "B",
-  "explanationMd": ""
-}
-```
+| Path | Description |
+| --- | --- |
+| `manifest.json` | Export metadata, schema version (`2.0.0-net-new-manual`), totals, and per-subject progress (`manuallyLabeled`, `remainingToLabel`, `skippedAlreadyInEduprep`, `batchFiles`). |
+| `batches/{SUBJ}-batch-{NNN}.json` | 52 batch files (≤2,000 Qs each) containing all **73,666 net-new** questions (deduplicated against Cloudflare D1 `eduprep-db`). Every question carries a validated `eduprepTaxonomy` object with `matchMethod: "manual_review"`. |
+| `labels/*.jsonl` | Raw per-part manual review logs (`id`, `subjectId`, `topicId`, `subTopicId`, `wrongSubject`). |
+| `eduprep-taxonomy-snapshot.json` | Read-only snapshot of `eduprep-db` taxonomy (`25` subjects, `663` topics, `2,001` subtopics). No writes were ever made to `eduprep-db`. |
+| `grouped-by-topic-index.json` | Counting/aggregation summary built purely from the manually assigned `eduprepTaxonomy` labels (no automated classification). |
+| `wrong-subject-flags.json` | All **1,378** questions flagged during manual review (`234` cross-subject re-homed + `1,144` `BROKEN:` missing maps/diagrams/tables/passages or corrupted OCR). |
+| `passages.json` | All **673** linked comprehension/cloze/literature passages referenced by `passageId`. |
 
-To regenerate this export intentionally after future cleaning runs:
+## Totals
+
+- **Clean vault questions:** 94,706
+- **Already in `eduprep-db` (deduplicated out):** 21,040
+- **Net-new questions exported:** **73,666** (71,779 OBJ + 1,887 Theory; 90,454 appearances)
+- **Manually labeled:** **73,666 / 73,666** (`remainingToLabel: 0`)
+- **Taxonomy validation:** 0 missing labels, 0 invalid `(subjectId, topicId, subTopicId)` links, 0 duplicate IDs
+- **Flagged for follow-up:** **1,378** (`234` cross-subject + `1,144` `BROKEN:`)
+
+## Re-validating & Merging Labels
+
 ```bash
-npm run export-cleaned
+python3 scripts/apply-manual-labels.py
 ```
+
+`scripts/apply-manual-labels.py` only validates and merges manual label logs from `cleaned-export/labels/*.jsonl` against `eduprep-taxonomy-snapshot.json`; it performs zero automated topic/subtopic classification.

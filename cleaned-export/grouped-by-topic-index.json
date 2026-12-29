@@ -1,0 +1,2571 @@
+{
+  "generatedFrom": "manual_review labels in cleaned-export/batches/*.json",
+  "schemaVersion": "2.0.0-net-new-manual",
+  "totals": {
+    "netNewQuestions": 73666,
+    "manuallyLabeled": 73666,
+    "wrongSubjectFlags": 1378,
+    "crossSubjectFlags": 234,
+    "brokenFlags": 1144
+  },
+  "byEduprepSubject": [
+    {
+      "subjectId": "cmuygfeog0000zqrjn92b9g8s",
+      "slug": "use-of-english",
+      "name": "Use of English",
+      "count": 10580,
+      "topics": [
+        {
+          "topicId": "cmve6bttx00ez2qqabv4gu2ny",
+          "title": "Lexis and Structure",
+          "count": 6627
+        },
+        {
+          "topicId": "cmve6btsq00ed2qqac3ei8asu",
+          "title": "Comprehension and Summary",
+          "count": 2976
+        },
+        {
+          "topicId": "cmve6btut00ff2qqaerfkcjz8",
+          "title": "Oral Forms",
+          "count": 977
+        }
+      ]
+    },
+    {
+      "subjectId": "cmuygfi460004zqrjkmhd7xmh",
+      "slug": "biology",
+      "name": "Biology",
+      "count": 6486,
+      "topics": [
+        {
+          "topicId": "cmve6bv2v01212qqaf2vns5gh",
+          "title": "Nutrition",
+          "count": 787
+        },
+        {
+          "topicId": "cmve6bv5o013p2qqaysa6f63w",
+          "title": "Co-ordination and control",
+          "count": 539
+        },
+        {
+          "topicId": "cmve6bv3a012b2qqahormed85",
+          "title": "Transport",
+          "count": 512
+        },
+        {
+          "topicId": "cmve6bv1101112qqafa33ktfb",
+          "title": "Living organisms",
+          "count": 463
+        },
+        {
+          "topicId": "cmve6bv9h01612qqatdfpk7pr",
+          "title": "Heredity",
+          "count": 458
+        },
+        {
+          "topicId": "cmve6bv1h01192qqa5gda317u",
+          "title": "Evolution among living organisms",
+          "count": 445
+        },
+        {
+          "topicId": "cmve6bv3o012l2qqab29iupgy",
+          "title": "Respiration",
+          "count": 418
+        },
+        {
+          "topicId": "cmve6bv4y013b2qqa1ztpe0do",
+          "title": "Reproduction",
+          "count": 382
+        },
+        {
+          "topicId": "cmve6bv4n01332qqadky0jjp7",
+          "title": "Support and movement",
+          "count": 374
+        },
+        {
+          "topicId": "cmve6bv3z012v2qqap8q0bf75",
+          "title": "Excretion",
+          "count": 363
+        },
+        {
+          "topicId": "cmve6bv8f01592qqakmsn9oyn",
+          "title": "Humans and Environment",
+          "count": 328
+        },
+        {
+          "topicId": "cmve6bv2c011p2qqabizboi0y",
+          "title": "Structural/functional and behavioural adaptations of organisms",
+          "count": 283
+        },
+        {
+          "topicId": "cmve6bv6b01432qqaqyznl4zv",
+          "title": "Symbiotic interactions of plants and animals",
+          "count": 252
+        },
+        {
+          "topicId": "cmve6bv8u015p2qqafn7di4ls",
+          "title": "Variation in population",
+          "count": 150
+        },
+        {
+          "topicId": "cmve6bv2o011x2qqa8nwqfl3f",
+          "title": "Internal structure of a flowering plant",
+          "count": 119
+        },
+        {
+          "topicId": "cmve6bv7m014r2qqacxq16xri",
+          "title": "The Ecology of Populations",
+          "count": 114
+        },
+        {
+          "topicId": "cmve6bvah016n2qqal45uizq1",
+          "title": "Theories of evolution",
+          "count": 98
+        },
+        {
+          "topicId": "cmve6bv5c013j2qqauj1bq9o6",
+          "title": "Growth",
+          "count": 84
+        },
+        {
+          "topicId": "cmve6bv63013z2qqawhjlp7nu",
+          "title": "Factors affecting the distribution of Organisms",
+          "count": 83
+        },
+        {
+          "topicId": "cmve6bv8001512qqaqwzpfqxh",
+          "title": "SOIL",
+          "count": 81
+        },
+        {
+          "topicId": "cmve6bvaq016v2qqa6ohllt7v",
+          "title": "Evidence of evolution",
+          "count": 55
+        },
+        {
+          "topicId": "cmve6bv6i01492qqamar4n6vi",
+          "title": "Natural Habitats",
+          "count": 48
+        },
+        {
+          "topicId": "cmve6bv75014f2qqabzkdj3xn",
+          "title": "Local (Nigerian) Biomes",
+          "count": 32
+        },
+        {
+          "topicId": "cmve6bva7016h2qqamxq1vbdv",
+          "title": "Biotechnology",
+          "count": 18
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6bylo02mg2qqa4jnsdhhg",
+      "slug": "government",
+      "name": "Government",
+      "count": 6180,
+      "topics": [
+        {
+          "topicId": "cmve6bypx02o02qqar6mvfofe",
+          "title": "Citizenship",
+          "count": 814
+        },
+        {
+          "topicId": "cmve6bym102mm2qqamct5gp89",
+          "title": "Basic Concepts of Government",
+          "count": 650
+        },
+        {
+          "topicId": "cmve6bz3102ta2qqa79g7mo0y",
+          "title": "International Organizations",
+          "count": 395
+        },
+        {
+          "topicId": "cmve6byms02my2qqaf79ufia0",
+          "title": "Arms of Government",
+          "count": 303
+        },
+        {
+          "topicId": "cmve6byr902oc2qqai7zp3v4j",
+          "title": "The Electoral Process",
+          "count": 269
+        },
+        {
+          "topicId": "cmve6byrv02om2qqa5em36j0k",
+          "title": "Political Parties and Party Systems",
+          "count": 247
+        },
+        {
+          "topicId": "cmve6byoz02ns2qqabgstoa06",
+          "title": "Principles of Democratic Government",
+          "count": 244
+        },
+        {
+          "topicId": "cmve6byot02no2qqaqcjfy4ua",
+          "title": "Constitution",
+          "count": 223
+        },
+        {
+          "topicId": "cmve6byvv02ps2qqa41vn8hg7",
+          "title": "Process of Decolonization",
+          "count": 223
+        },
+        {
+          "topicId": "cmve6bz0e02s02qqacy2a164u",
+          "title": "The Military in Nigerian Politics",
+          "count": 191
+        },
+        {
+          "topicId": "cmve6byuj02pa2qqa1z5gy6ke",
+          "title": "Pre - colonial Polities",
+          "count": 181
+        },
+        {
+          "topicId": "cmve6bync02n82qqadchdx1lv",
+          "title": "Structures of Governance",
+          "count": 180
+        },
+        {
+          "topicId": "cmve6byv202pg2qqa7k8ijluq",
+          "title": "Imperialists Penetration",
+          "count": 174
+        },
+        {
+          "topicId": "cmve6byo802ng2qqaplmu98pt",
+          "title": "Systems of Governance",
+          "count": 168
+        },
+        {
+          "topicId": "cmve6bysv02os2qqawg4ke6vo",
+          "title": "Pressure Groups",
+          "count": 161
+        },
+        {
+          "topicId": "cmve6byz002r62qqaijwhuqj1",
+          "title": "The Structure and Workings of Nigerian Federalism",
+          "count": 161
+        },
+        {
+          "topicId": "cmve6bywk02q42qqasgy8d09t",
+          "title": "Constitutional Development in Nigeria",
+          "count": 149
+        },
+        {
+          "topicId": "cmve6byx202qg2qqav255r7jv",
+          "title": "Post - Independence Constitutions",
+          "count": 144
+        },
+        {
+          "topicId": "cmve6byx902qk2qqauf7jygmz",
+          "title": "Institutions of Government in the Post - Independence Nigeria",
+          "count": 127
+        },
+        {
+          "topicId": "cmve6bytj02oy2qqa55plrano",
+          "title": "Public Opinion",
+          "count": 122
+        },
+        {
+          "topicId": "cmve6byu502p42qqa5ghgu2r5",
+          "title": "The Civil Service/Public Service",
+          "count": 119
+        },
+        {
+          "topicId": "cmve6bz0z02sc2qqanfupki2i",
+          "title": "Foreign Policy",
+          "count": 110
+        },
+        {
+          "topicId": "cmve6byol02nk2qqafikd6mwy",
+          "title": "Political Ideologies",
+          "count": 100
+        },
+        {
+          "topicId": "cmve6bz2h02sw2qqa0ls0qym3",
+          "title": "Nigeria in International Organizations",
+          "count": 94
+        },
+        {
+          "topicId": "cmve6byy802qw2qqaefrmcziy",
+          "title": "Political Parties and Party Politics in Post-Independence Nigeria",
+          "count": 90
+        },
+        {
+          "topicId": "cmve6bz0002rq2qqa2df7uvif",
+          "title": "Local Government",
+          "count": 87
+        },
+        {
+          "topicId": "cmve6bz2002sq2qqamuvfrwxo",
+          "title": "Nigeria's Relations with African",
+          "count": 86
+        },
+        {
+          "topicId": "cmve6bymj02mu2qqa35g87d3k",
+          "title": "Forms of Government",
+          "count": 75
+        },
+        {
+          "topicId": "cmve6byzh02rg2qqa6absp6g3",
+          "title": "Public Corporations and Parastatals",
+          "count": 70
+        },
+        {
+          "topicId": "cmve6bylt02mi2qqamq7u6yiw",
+          "title": "Definition and Scope of Government",
+          "count": 68
+        },
+        {
+          "topicId": "cmve6bypc02nw2qqa2o3b9jlj",
+          "title": "Processes of Legislation",
+          "count": 62
+        },
+        {
+          "topicId": "cmve6bz1602sg2qqaia8sflf5",
+          "title": "Nigeria's Foreign Policy",
+          "count": 52
+        },
+        {
+          "topicId": "cmve6byxz02qs2qqafppbd0d5",
+          "title": "Public Commissions Established by the 1979 and Subsequent Constitutions",
+          "count": 41
+        }
+      ]
+    },
+    {
+      "subjectId": "cmuygffp80001zqrjf9pm6nom",
+      "slug": "mathematics",
+      "name": "Mathematics",
+      "count": 5462,
+      "topics": [
+        {
+          "topicId": "cmve6btxo00h72qqa1feectzu",
+          "title": "Polynomials",
+          "count": 684
+        },
+        {
+          "topicId": "cmve6btwo00gh2qqay7sd1l7o",
+          "title": "Indices, Logarithms and Surds",
+          "count": 517
+        },
+        {
+          "topicId": "cmve6bu2h00iz2qqaooegy0wy",
+          "title": "Mensuration",
+          "count": 481
+        },
+        {
+          "topicId": "cmve6bu1300ip2qqaj7qb45bj",
+          "title": "Euclidean Geometry",
+          "count": 392
+        },
+        {
+          "topicId": "cmve6bu4500jp2qqawt8ddkv6",
+          "title": "Trigonometry",
+          "count": 386
+        },
+        {
+          "topicId": "cmve6btvy00fz2qqa3yi3vhah",
+          "title": "Fractions, Decimals, Approximations and Percentages",
+          "count": 352
+        },
+        {
+          "topicId": "cmve6bu3g00jf2qqa50zaw7i0",
+          "title": "Coordinate Geometry",
+          "count": 305
+        },
+        {
+          "topicId": "cmve6bu6a00kr2qqaz9r87bh0",
+          "title": "Measures of Location",
+          "count": 244
+        },
+        {
+          "topicId": "cmve6btxb00gz2qqa0sry0k1m",
+          "title": "Sets",
+          "count": 234
+        },
+        {
+          "topicId": "cmve6btva00fr2qqatmbvl3mu",
+          "title": "Number bases/Modular Arithmetic",
+          "count": 226
+        },
+        {
+          "topicId": "cmve6bu7b00l72qqadzqzmui5",
+          "title": "Probability",
+          "count": 201
+        },
+        {
+          "topicId": "cmve6bu5g00kf2qqa7no9k8v9",
+          "title": "Integration",
+          "count": 194
+        },
+        {
+          "topicId": "cmve6btza00i52qqazs5tdpvv",
+          "title": "Progression",
+          "count": 185
+        },
+        {
+          "topicId": "cmve6bu4z00k32qqa74nyma26",
+          "title": "Differentiation",
+          "count": 183
+        },
+        {
+          "topicId": "cmve6bu0700ih2qqa87fj8rn7",
+          "title": "Matrices and Determinants",
+          "count": 156
+        },
+        {
+          "topicId": "cmve6btyb00hn2qqa368jh96h",
+          "title": "Variation",
+          "count": 150
+        },
+        {
+          "topicId": "cmve6btz000hz2qqa1q3qvrlw",
+          "title": "Inequalities",
+          "count": 148
+        },
+        {
+          "topicId": "cmve6bu6q00kx2qqal8oe2mpa",
+          "title": "Measures of Dispersion: range, mean deviation, variance and standard deviation.",
+          "count": 104
+        },
+        {
+          "topicId": "cmve6bu5700k92qqan4ratya7",
+          "title": "Application of differentiation",
+          "count": 81
+        },
+        {
+          "topicId": "cmve6bu5p00kl2qqaz6ha27jn",
+          "title": "Representation of data",
+          "count": 73
+        },
+        {
+          "topicId": "cmve6btzn00ib2qqa86jscrqf",
+          "title": "Binary Operations",
+          "count": 70
+        },
+        {
+          "topicId": "cmve6bu7200l12qqa7tdro36y",
+          "title": "Permutation and Combination",
+          "count": 58
+        },
+        {
+          "topicId": "cmve6bu3700jb2qqald5425gb",
+          "title": "Loci: locus in 2 dimensions based on geometric principles relating to lines and curves.",
+          "count": 38
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6bxhw025x2qqax0d9k7i7",
+      "slug": "economics",
+      "name": "Economics",
+      "count": 4991,
+      "topics": [
+        {
+          "topicId": "cmve6bxjv026l2qqax05svrbl",
+          "title": "The Theory of Demand",
+          "count": 363
+        },
+        {
+          "topicId": "cmve6bxi3025z2qqa6slybpqy",
+          "title": "Economics as a science",
+          "count": 309
+        },
+        {
+          "topicId": "cmve6bxnv028j2qqa3xslj34w",
+          "title": "Market Structures",
+          "count": 298
+        },
+        {
+          "topicId": "cmve6bxq0029l2qqau493ulbr",
+          "title": "Financial Institutions",
+          "count": 297
+        },
+        {
+          "topicId": "cmve6bxmj027r2qqa4n966wy2",
+          "title": "The Theory of Production",
+          "count": 290
+        },
+        {
+          "topicId": "cmve6bxvg02cn2qqapftg02oo",
+          "title": "International Trade",
+          "count": 275
+        },
+        {
+          "topicId": "cmve6bxn702872qqan9dufjfz",
+          "title": "Theory of Costs and Revenue",
+          "count": 260
+        },
+        {
+          "topicId": "cmve6bxm0027f2qqa4pr0dgw0",
+          "title": "The Theory of Price Determination",
+          "count": 257
+        },
+        {
+          "topicId": "cmve6bxoo028r2qqaid97hdxs",
+          "title": "National Income",
+          "count": 252
+        },
+        {
+          "topicId": "cmve6bxr302a12qqax88qytln",
+          "title": "Public Finance",
+          "count": 248
+        },
+        {
+          "topicId": "cmve6bxpd02972qqa867y739d",
+          "title": "Money and Inflation",
+          "count": 240
+        },
+        {
+          "topicId": "cmve6bxjc026f2qqaks5f9gyk",
+          "title": "Methods and Tools of Economic Analysis",
+          "count": 202
+        },
+        {
+          "topicId": "cmve6bxwc02d12qqaq2r1qcp7",
+          "title": "Factors of Production and their Theories",
+          "count": 199
+        },
+        {
+          "topicId": "cmve6bxl102772qqa0mxvjccb",
+          "title": "The Theory of Supply",
+          "count": 187
+        },
+        {
+          "topicId": "cmve6bxkb026v2qqaiq80ikq0",
+          "title": "The Theory of Consumer Behaviour",
+          "count": 172
+        },
+        {
+          "topicId": "cmve6bxiq02672qqaii86jqvp",
+          "title": "Economic Systems",
+          "count": 168
+        },
+        {
+          "topicId": "cmve6bxrv02aj2qqamug9lia5",
+          "title": "Economic Growth and Development",
+          "count": 157
+        },
+        {
+          "topicId": "cmve6bxug02bx2qqapscvlcbx",
+          "title": "Business Organizations",
+          "count": 151
+        },
+        {
+          "topicId": "cmve6bxsd02av2qqa3m2vyrr8",
+          "title": "Agriculture in Nigeria",
+          "count": 150
+        },
+        {
+          "topicId": "cmve6bxvx02cx2qqaidjb5rjf",
+          "title": "International Economic Organizations",
+          "count": 142
+        },
+        {
+          "topicId": "cmve6bxt502b72qqahv03fnjt",
+          "title": "Industry and Industrialization",
+          "count": 138
+        },
+        {
+          "topicId": "cmve6bxuz02cb2qqakc8btrw8",
+          "title": "Population",
+          "count": 134
+        },
+        {
+          "topicId": "cmve6bxtr02bj2qqaia5fvky2",
+          "title": "Natural Resources and the Nigerian",
+          "count": 102
+        }
+      ]
+    },
+    {
+      "subjectId": "cmuygfhfp0003zqrjh2d70ltt",
+      "slug": "chemistry",
+      "name": "Chemistry",
+      "count": 4960,
+      "topics": [
+        {
+          "topicId": "cmve6burt00w52qqavio9jjqo",
+          "title": "Atomic Structure and Bonding",
+          "count": 850
+        },
+        {
+          "topicId": "cmve6buze01052qqakggcelx3",
+          "title": "Organic Compounds",
+          "count": 577
+        },
+        {
+          "topicId": "cmve6butn00x32qqaofuhmax0",
+          "title": "Acids, Bases and Salts",
+          "count": 455
+        },
+        {
+          "topicId": "cmve6bur600vr2qqa0es74dxz",
+          "title": "Chemical Combination",
+          "count": 413
+        },
+        {
+          "topicId": "cmve6bure00vv2qqaf9hul4t6",
+          "title": "Kinetic Theory of Matter and Gas",
+          "count": 402
+        },
+        {
+          "topicId": "cmve6but000wr2qqawmig0etp",
+          "title": "Environmental Pollution",
+          "count": 303
+        },
+        {
+          "topicId": "cmve6buqp00vf2qqafvk3l6ha",
+          "title": "Separation of Mixtures and Purification of Chemical Substances",
+          "count": 299
+        },
+        {
+          "topicId": "cmve6busl00wj2qqajw847vux",
+          "title": "Solubility",
+          "count": 280
+        },
+        {
+          "topicId": "cmve6buua00xf2qqaqqeopi8u",
+          "title": "Oxidation and Reduction - Redox",
+          "count": 268
+        },
+        {
+          "topicId": "cmve6buut00xt2qqaxukzxuxo",
+          "title": "Electrolysis",
+          "count": 218
+        },
+        {
+          "topicId": "cmve6buvo00y52qqa60i11u0m",
+          "title": "Energy Changes",
+          "count": 195
+        },
+        {
+          "topicId": "cmve6bux200yt2qqazoffcxoo",
+          "title": "Non-metals and their Compounds",
+          "count": 169
+        },
+        {
+          "topicId": "cmve6buyb00zf2qqa5bwxdkp2",
+          "title": "Metals and their Compounds",
+          "count": 157
+        },
+        {
+          "topicId": "cmve6buwv00yp2qqabl7q4jtb",
+          "title": "Chemical Equilibra",
+          "count": 124
+        },
+        {
+          "topicId": "cmve6buwb00yd2qqaoagoh12f",
+          "title": "Rates of Chemical Reaction",
+          "count": 117
+        },
+        {
+          "topicId": "cmve6buse00wf2qqa7w5n1yef",
+          "title": "Nuclear Chemistry",
+          "count": 83
+        },
+        {
+          "topicId": "cmve6bv0h010t2qqa6dtrm6rx",
+          "title": "Chemistry and Industry",
+          "count": 50
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6bwcg01p02qqae4vvdvmo",
+      "slug": "geography",
+      "name": "Geography",
+      "count": 4835,
+      "topics": [
+        {
+          "topicId": "cmw979ita0094dnqm97pb7d0d",
+          "title": "Selected economic activities",
+          "count": 473
+        },
+        {
+          "topicId": "cmw979ihs005cdnqm5ufqmdad",
+          "title": "The earth's crust",
+          "count": 460
+        },
+        {
+          "topicId": "cmw979ilf006gdnqmiegi3byo",
+          "title": "Weather and climate",
+          "count": 436
+        },
+        {
+          "topicId": "cmw979iha0054dnqmowy8uy21",
+          "title": "The earth as a planet",
+          "count": 366
+        },
+        {
+          "topicId": "cmw979iub009idnqmqa96e4dd",
+          "title": "Broad outline of Nigeria",
+          "count": 346
+        },
+        {
+          "topicId": "cmw979iks0066dnqmgh8uvsdp",
+          "title": "Water bodies",
+          "count": 325
+        },
+        {
+          "topicId": "cmw979ir3008ednqmb5jp84y9",
+          "title": "Population",
+          "count": 256
+        },
+        {
+          "topicId": "cmw979idw0048dnqm6ykz07r5",
+          "title": "Map reading and interpretation",
+          "count": 250
+        },
+        {
+          "topicId": "cmw979irv008qdnqmbwiqw8eb",
+          "title": "Settlement",
+          "count": 243
+        },
+        {
+          "topicId": "cmw979iv7009udnqmhcxqwpyz",
+          "title": "Economic and human geography of Nigeria",
+          "count": 235
+        },
+        {
+          "topicId": "cmw979icg003ydnqm08fx1vd7",
+          "title": "Scale and measurement",
+          "count": 213
+        },
+        {
+          "topicId": "cmw979ipd007wdnqmmogaey9y",
+          "title": "Environmental hazards",
+          "count": 190
+        },
+        {
+          "topicId": "cmw979inb0076dnqmjkq4efkd",
+          "title": "Soils",
+          "count": 145
+        },
+        {
+          "topicId": "cmw979ijq005wdnqmuxa7ir4y",
+          "title": "Denudation processes in the tropics",
+          "count": 140
+        },
+        {
+          "topicId": "cmw979iem004gdnqmzmre9ved",
+          "title": "Interpretation of statistical data, maps and diagrams",
+          "count": 124
+        },
+        {
+          "topicId": "cmw979imc006wdnqmy55b8zhm",
+          "title": "Vegetation",
+          "count": 120
+        },
+        {
+          "topicId": "cmw979iob007idnqmnm4je4cv",
+          "title": "Environmental resources",
+          "count": 104
+        },
+        {
+          "topicId": "cmw979ivw00a6dnqmf2ce0xop",
+          "title": "ECOWAS",
+          "count": 89
+        },
+        {
+          "topicId": "cmw979iik005mdnqmad8yh68r",
+          "title": "Volcanism and earthquakes",
+          "count": 74
+        },
+        {
+          "topicId": "cmw979iop007odnqmkd3sh3sz",
+          "title": "Environmental interaction",
+          "count": 62
+        },
+        {
+          "topicId": "cmw979iq90084dnqmkq7suusw",
+          "title": "Environmental conservation",
+          "count": 52
+        },
+        {
+          "topicId": "cmw979ige004udnqm0legw969",
+          "title": "Geographic Information System (GIS)",
+          "count": 48
+        },
+        {
+          "topicId": "cmw979if7004kdnqmzqx4empn",
+          "title": "Elementary surveying",
+          "count": 47
+        },
+        {
+          "topicId": "cmw979ibx003udnqm1hhgbdqs",
+          "title": "Maps",
+          "count": 37
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6bzt303512qqa2avb1pqo",
+      "slug": "christian-religious-studies",
+      "name": "Christian Religious Studies",
+      "count": 4708,
+      "topics": [
+        {
+          "topicId": "cmve6bzu5035h2qqalqhtlz4i",
+          "title": "Leadership Qualities",
+          "count": 319
+        },
+        {
+          "topicId": "cmve6bzv103672qqa4bass3be",
+          "title": "Obedience and Disobedience",
+          "count": 210
+        },
+        {
+          "topicId": "cmve6c06z03aj2qqay3zd34gr",
+          "title": "The trials and the death of Jesus",
+          "count": 188
+        },
+        {
+          "topicId": "cmve6c0ik03dr2qqaxbhjft6p",
+          "title": "Christian living in the community",
+          "count": 188
+        },
+        {
+          "topicId": "cmve6bzw6036z2qqankgg1m7t",
+          "title": "Decision - Making",
+          "count": 177
+        },
+        {
+          "topicId": "cmve6bzz803832qqav2ojr0qd",
+          "title": "Social justice, True religion and Divine love",
+          "count": 174
+        },
+        {
+          "topicId": "cmve6bzvn036r2qqarl1rmnmt",
+          "title": "A man after God's own heart",
+          "count": 172
+        },
+        {
+          "topicId": "cmve6bzy6037n2qqammxlyjbg",
+          "title": "Concern for Judah",
+          "count": 172
+        },
+        {
+          "topicId": "cmve6c01o038x2qqapmim63f1",
+          "title": "Miracles",
+          "count": 158
+        },
+        {
+          "topicId": "cmve6c0ce03bz2qqazx6j05ag",
+          "title": "Mission to the Gentiles",
+          "count": 137
+        },
+        {
+          "topicId": "cmve6c011038r2qqahohk4xsb",
+          "title": "Discipleship",
+          "count": 136
+        },
+        {
+          "topicId": "cmve6bzt903532qqar4rjx39a",
+          "title": "The Sovereignty of God",
+          "count": 134
+        },
+        {
+          "topicId": "cmve6bzxa037d2qqaoxqr8gj4",
+          "title": "The Supremacy of God",
+          "count": 134
+        },
+        {
+          "topicId": "cmve6c0as03bp2qqafd90yb0n",
+          "title": "Opposition to the Gospel message",
+          "count": 127
+        },
+        {
+          "topicId": "cmve6bzww03772qqarj1zvjkt",
+          "title": "Greed and its effects",
+          "count": 127
+        },
+        {
+          "topicId": "cmve6bzut035z2qqavrhvzipw",
+          "title": "Parental Responsibility",
+          "count": 122
+        },
+        {
+          "topicId": "cmve6c038039f2qqa3ewlr16e",
+          "title": "The Parables",
+          "count": 118
+        },
+        {
+          "topicId": "cmve6c03s039t2qqaye2h17ov",
+          "title": "Sermon on the Mount",
+          "count": 117
+        },
+        {
+          "topicId": "cmve6c00l038n2qqayie1skv8",
+          "title": "The baptism and temptation of Jesus",
+          "count": 116
+        },
+        {
+          "topicId": "cmve6c07n03ar2qqaqli17ezb",
+          "title": "Resurrection, appearances and ascension of Jesus",
+          "count": 116
+        },
+        {
+          "topicId": "cmve6bztp03572qqar7fugbqp",
+          "title": "The Covenant",
+          "count": 103
+        },
+        {
+          "topicId": "cmve6c09z03bj2qqa8sa0wtzx",
+          "title": "The Holy Spirit and the mission of the Church",
+          "count": 102
+        },
+        {
+          "topicId": "cmve6c0df03c92qqak5el3k0n",
+          "title": "Justification by Faith",
+          "count": 96
+        },
+        {
+          "topicId": "cmve6c00b038h2qqad6yw15my",
+          "title": "The birth and early life of Jesus",
+          "count": 91
+        },
+        {
+          "topicId": "cmve6c0e903ch2qqa8u6e7fxp",
+          "title": "New life in Christ",
+          "count": 90
+        },
+        {
+          "topicId": "cmve6bzuj035r2qqa79sbuj2r",
+          "title": "Divine Providence, Guidance and Protection",
+          "count": 89
+        },
+        {
+          "topicId": "cmve6bzxp037h2qqa6r21k94a",
+          "title": "Religious reforms in Judah",
+          "count": 84
+        },
+        {
+          "topicId": "cmve6c09i03bd2qqagochlo1k",
+          "title": "Fellowship in the Early Church",
+          "count": 73
+        },
+        {
+          "topicId": "cmve6c0f303ct2qqauv765d0k",
+          "title": "Forgiveness",
+          "count": 71
+        },
+        {
+          "topicId": "cmve6bzyn037v2qqaweobl34t",
+          "title": "Faith, Courage and Protection",
+          "count": 64
+        },
+        {
+          "topicId": "cmve6c0hr03dd2qqavk357mrd",
+          "title": "The second coming of Christ",
+          "count": 55
+        },
+        {
+          "topicId": "cmve6bzzk03892qqa1rl1zkoh",
+          "title": "Holiness and Divine call",
+          "count": 52
+        },
+        {
+          "topicId": "cmve6c08503av2qqabz6c2sf6",
+          "title": "Jesus' teachings about",
+          "count": 52
+        },
+        {
+          "topicId": "cmve6c0i903dn2qqac4qbgucr",
+          "title": "Effective prayer",
+          "count": 50
+        },
+        {
+          "topicId": "cmve6c0gq03d52qqa2g7phjyd",
+          "title": "Civic responsibility",
+          "count": 46
+        },
+        {
+          "topicId": "cmve6c0ff03cx2qqa94k63ycn",
+          "title": "Spiritual gifts",
+          "count": 44
+        },
+        {
+          "topicId": "cmve6c0dq03cd2qqa3eyefuh7",
+          "title": "The Law and Grace",
+          "count": 43
+        },
+        {
+          "topicId": "cmve6c047039x2qqa17pukezn",
+          "title": "Mission of the disciples",
+          "count": 42
+        },
+        {
+          "topicId": "cmve6c0eu03cp2qqa0ub787pc",
+          "title": "Humility",
+          "count": 42
+        },
+        {
+          "topicId": "cmve6c0i003dj2qqazfnyvxen",
+          "title": "Impartiality",
+          "count": 39
+        },
+        {
+          "topicId": "cmve6bzyv037z2qqaipe3vi6d",
+          "title": "God's message to Nineveh",
+          "count": 34
+        },
+        {
+          "topicId": "cmve6c000038d2qqae7cv5qck",
+          "title": "Punishment and Hope",
+          "count": 34
+        },
+        {
+          "topicId": "cmve6c0ej03cl2qqazeswgkww",
+          "title": "Christians as joint heirs with Christ",
+          "count": 33
+        },
+        {
+          "topicId": "cmve6c0g003d12qqavnsh8rvb",
+          "title": "Christian Giving",
+          "count": 29
+        },
+        {
+          "topicId": "cmve6c05m03a72qqasmy2qjno",
+          "title": "The Transfiguration",
+          "count": 23
+        },
+        {
+          "topicId": "cmve6c0hd03d92qqakfx5nn0i",
+          "title": "Dignity of labour",
+          "count": 23
+        },
+        {
+          "topicId": "cmve6c09003b72qqay9jstlvh",
+          "title": "Love",
+          "count": 21
+        },
+        {
+          "topicId": "cmve6c06703ab2qqafgx5nqk9",
+          "title": "The Triumphal Entry and the cleansing of the Temple",
+          "count": 17
+        },
+        {
+          "topicId": "cmve6c06l03af2qqav8mwpoe5",
+          "title": "The Last Supper",
+          "count": 13
+        },
+        {
+          "topicId": "cmve6c0jd03e52qqasrg3mcno",
+          "title": "Sexual Immorality",
+          "count": 7
+        },
+        {
+          "topicId": "cmve6c05103a32qqapvcjncbs",
+          "title": "The Great Confession",
+          "count": 3
+        },
+        {
+          "topicId": "cmve6c0j303e12qqatki5wcpo",
+          "title": "Corruption",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6bxww02dc2qqad0wwmf8e",
+      "slug": "commerce",
+      "name": "Commerce",
+      "count": 4486,
+      "topics": [
+        {
+          "topicId": "cmve6bxz102ec2qqakyp5odxx",
+          "title": "Aids-to-trade",
+          "count": 1108
+        },
+        {
+          "topicId": "cmve6by6m02g62qqahu7tb88y",
+          "title": "Elements of Marketing",
+          "count": 613
+        },
+        {
+          "topicId": "cmve6bxxx02dq2qqagll1jf9y",
+          "title": "Trade",
+          "count": 568
+        },
+        {
+          "topicId": "cmve6by3u02fc2qqawc2zaqui",
+          "title": "Business Units",
+          "count": 384
+        },
+        {
+          "topicId": "cmve6bxyc02e22qqaquf5s1sk",
+          "title": "Purchase and Sale of Goods",
+          "count": 327
+        },
+        {
+          "topicId": "cmve6by4o02fi2qqaqf6ysr7g",
+          "title": "Financing Business",
+          "count": 255
+        },
+        {
+          "topicId": "cmve6by7902gc2qqaryv8ttls",
+          "title": "Legal Aspects of Business",
+          "count": 234
+        },
+        {
+          "topicId": "cmve6bxxl02dm2qqa911o09xt",
+          "title": "Production",
+          "count": 191
+        },
+        {
+          "topicId": "cmve6by5y02fw2qqao1iphe7y",
+          "title": "Stock Exchange",
+          "count": 180
+        },
+        {
+          "topicId": "cmve6bxx302de2qqah9f2ivht",
+          "title": "Commerce",
+          "count": 155
+        },
+        {
+          "topicId": "cmve6by6802g02qqankwhkrwh",
+          "title": "Elements of Business Management",
+          "count": 127
+        },
+        {
+          "topicId": "cmve6by7y02go2qqadjsp0h6g",
+          "title": "Business Environment and Social",
+          "count": 123
+        },
+        {
+          "topicId": "cmve6bxxb02di2qqaw9zn0jz1",
+          "title": "Occupation",
+          "count": 93
+        },
+        {
+          "topicId": "cmve6by5d02fo2qqaczlf22mm",
+          "title": "Trade Associations",
+          "count": 64
+        },
+        {
+          "topicId": "cmve6by5n02fs2qqawpjd57sp",
+          "title": "Money",
+          "count": 56
+        },
+        {
+          "topicId": "cmve6by7o02gi2qqaziufjk9v",
+          "title": "Commodity Exchange",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "subjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+      "slug": "physics",
+      "name": "Physics",
+      "count": 4471,
+      "topics": [
+        {
+          "topicId": "cmve6bu8n00m12qqad8dg976l",
+          "title": "Motion",
+          "count": 538
+        },
+        {
+          "topicId": "cmve6bui800qx2qqask2qmhvh",
+          "title": "Waves",
+          "count": 291
+        },
+        {
+          "topicId": "cmve6bupk00ux2qqatxobu70k",
+          "title": "Elementary Modern Physics",
+          "count": 257
+        },
+        {
+          "topicId": "cmve6buc000o32qqao108wl61",
+          "title": "Work, Energy and Power",
+          "count": 233
+        },
+        {
+          "topicId": "cmve6buk200s32qqaywkcvnqv",
+          "title": "Refraction of Light Through at Plane and Curved Surfaces",
+          "count": 183
+        },
+        {
+          "topicId": "cmve6bumk00tb2qqa99ltjy7s",
+          "title": "Current Electricity",
+          "count": 163
+        },
+        {
+          "topicId": "cmve6bugp00q32qqav54uqra2",
+          "title": "Gas Laws",
+          "count": 161
+        },
+        {
+          "topicId": "cmve6bu7t00ld2qqaz950frmw",
+          "title": "Measurements and Units",
+          "count": 138
+        },
+        {
+          "topicId": "cmve6bu8f00lv2qqaskuyz6i2",
+          "title": "Scalars and Vectors",
+          "count": 134
+        },
+        {
+          "topicId": "cmve6bud900op2qqahffx1h1v",
+          "title": "Simple Machines",
+          "count": 128
+        },
+        {
+          "topicId": "cmve6budy00ox2qqaf79vw35h",
+          "title": "Pressure",
+          "count": 127
+        },
+        {
+          "topicId": "cmve6buj100rh2qqayo65qw5v",
+          "title": "Characteristics of Sound Waves",
+          "count": 120
+        },
+        {
+          "topicId": "cmve6buo100u12qqazy4y32d2",
+          "title": "Electromagnetic Induction",
+          "count": 118
+        },
+        {
+          "topicId": "cmve6bued00p92qqagah2l5eu",
+          "title": "Liquids At Rest",
+          "count": 116
+        },
+        {
+          "topicId": "cmve6budl00ot2qqaq6cxqsvt",
+          "title": "Elasticity: Hooke's law and Young's modulus",
+          "count": 104
+        },
+        {
+          "topicId": "cmve6buat00nf2qqa39szdy7v",
+          "title": "Equilibrium of Forces",
+          "count": 102
+        },
+        {
+          "topicId": "cmve6bumw00th2qqahnetjqov",
+          "title": "Electrical Energy and Power",
+          "count": 96
+        },
+        {
+          "topicId": "cmve6bujm00rx2qqahq84oeck",
+          "title": "Reflection of Light at Plane and Curved",
+          "count": 96
+        },
+        {
+          "topicId": "cmve6buak00n92qqa5nbxw2r3",
+          "title": "Gravitational field",
+          "count": 94
+        },
+        {
+          "topicId": "cmve6buh600qh2qqa98nfh92h",
+          "title": "Structure of Matter and Kinetic Theory",
+          "count": 94
+        },
+        {
+          "topicId": "cmve6bulm00sv2qqacbaa5so7",
+          "title": "Electrostatics",
+          "count": 90
+        },
+        {
+          "topicId": "cmve6buf700pj2qqa7j7ds1gk",
+          "title": "Quantity of Heat",
+          "count": 89
+        },
+        {
+          "topicId": "cmve6bufe00pn2qqaa1crvywp",
+          "title": "Change of State",
+          "count": 88
+        },
+        {
+          "topicId": "cmve6buhr00qr2qqaci4npy9o",
+          "title": "Heat Transfer",
+          "count": 86
+        },
+        {
+          "topicId": "cmve6bul800sl2qqaeq7bsdxi",
+          "title": "Dispersion of light and colours",
+          "count": 83
+        },
+        {
+          "topicId": "cmve6bulz00t12qqa6ek7cvnc",
+          "title": "Capacitors",
+          "count": 80
+        },
+        {
+          "topicId": "cmve6bubq00nx2qqa4viinr4f",
+          "title": "Friction",
+          "count": 79
+        },
+        {
+          "topicId": "cmve6bug600pt2qqa5t8hts94",
+          "title": "Thermal Expansion",
+          "count": 78
+        },
+        {
+          "topicId": "cmve6buet00pd2qqa58gmawcu",
+          "title": "Temperature and Its Measurement",
+          "count": 68
+        },
+        {
+          "topicId": "cmve6buks00sf2qqaqel598dv",
+          "title": "Optical Instruments",
+          "count": 67
+        },
+        {
+          "topicId": "cmve6buh000qb2qqa026jt37j",
+          "title": "Vapours",
+          "count": 60
+        },
+        {
+          "topicId": "cmve6buiv00rd2qqafr9l4onb",
+          "title": "Propagation of Sound Waves",
+          "count": 59
+        },
+        {
+          "topicId": "cmve6buoi00uf2qqa4aztmmy2",
+          "title": "Simple A. C. Circuits",
+          "count": 58
+        },
+        {
+          "topicId": "cmve6bun900tn2qqaj4uqf9v2",
+          "title": "Magnets and Magnetic Fields",
+          "count": 57
+        },
+        {
+          "topicId": "cmve6buns00tv2qqa2ckq3y25",
+          "title": "Force on a Current-Carrying Conductor in a Magnetic Field",
+          "count": 57
+        },
+        {
+          "topicId": "cmve6bupz00v52qqa32b4wbtw",
+          "title": "Introductory Electronics",
+          "count": 22
+        },
+        {
+          "topicId": "cmve6buj900rn2qqai9dzm4nk",
+          "title": "Light Energy",
+          "count": 21
+        },
+        {
+          "topicId": "cmve6bup100un2qqadx2puuvj",
+          "title": "Conduction of Electricity Through",
+          "count": 15
+        },
+        {
+          "topicId": "cmve6bum800t72qqa92n4vkj0",
+          "title": "Electric Cells",
+          "count": 12
+        },
+        {
+          "topicId": "cmve6buqb00v92qqaw63uncih",
+          "title": "Introduction to fibre optics and lasers",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6bz4702tn2qqasnn5vix1",
+      "slug": "literature-in-english",
+      "name": "Literature in English",
+      "count": 4016,
+      "topics": [
+        {
+          "topicId": "cmve6bz5q02u72qqax5bgxrdp",
+          "title": "Poetry",
+          "count": 1393
+        },
+        {
+          "topicId": "cmve6bz5102tz2qqafdagt31z",
+          "title": "Prose",
+          "count": 1060
+        },
+        {
+          "topicId": "cmve6bz4d02tp2qqa70uu9pr9",
+          "title": "Drama",
+          "count": 1001
+        },
+        {
+          "topicId": "cmve6bz6i02uf2qqabzxa8adf",
+          "title": "General Literary Terms",
+          "count": 303
+        },
+        {
+          "topicId": "cmve6bz6r02uj2qqamtfffd6c",
+          "title": "Literary Appreciation",
+          "count": 259
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6bvaz016y2qqatnba9tgq",
+      "slug": "agricultural-science",
+      "name": "Agricultural Science",
+      "count": 3475,
+      "topics": [
+        {
+          "topicId": "cmve6bvmr01cs2qqa1xrlzqkz",
+          "title": "Animal nutrition",
+          "count": 228
+        },
+        {
+          "topicId": "cmve6bvbv017k2qqa1332ohjr",
+          "title": "Agricultural Genetics",
+          "count": 184
+        },
+        {
+          "topicId": "cmve6bvf2019c2qqa1pg26b63",
+          "title": "Soil Fertility",
+          "count": 169
+        },
+        {
+          "topicId": "cmve6bvlw01ca2qqawp68gjau",
+          "title": "Anatomy and physiology of farm animals",
+          "count": 167
+        },
+        {
+          "topicId": "cmve6bveq01942qqa6je61ei8",
+          "title": "Soil Water and Soil Conservation",
+          "count": 147
+        },
+        {
+          "topicId": "cmve6bvm801ck2qqa35v3cub8",
+          "title": "Reproduction in farm animals",
+          "count": 142
+        },
+        {
+          "topicId": "cmve6bvnb01d42qqa795l57da",
+          "title": "Animal Health",
+          "count": 136
+        },
+        {
+          "topicId": "cmve6bvcy01802qqax33cnmyf",
+          "title": "History of Agricultural Development in West Africa",
+          "count": 127
+        },
+        {
+          "topicId": "cmve6bvhh01as2qqais57ug00",
+          "title": "Crop Husbandry",
+          "count": 122
+        },
+        {
+          "topicId": "cmve6bvec018u2qqa45ycjkbq",
+          "title": "Rocks and Soil formation",
+          "count": 119
+        },
+        {
+          "topicId": "cmve6bvhu01aw2qqau4yfi55a",
+          "title": "Pasture and Forage Crops",
+          "count": 114
+        },
+        {
+          "topicId": "cmve6bvka01bu2qqaoji9w7b9",
+          "title": "Forest Management (Silviculture)",
+          "count": 110
+        },
+        {
+          "topicId": "cmve6bvjp01bm2qqav2tcehon",
+          "title": "Crop Pests",
+          "count": 104
+        },
+        {
+          "topicId": "cmve6bvn301d02qqawidq0qfp",
+          "title": "Livestock management",
+          "count": 94
+        },
+        {
+          "topicId": "cmve6bviy01be2qqajs7czazb",
+          "title": "Crop Diseases",
+          "count": 92
+        },
+        {
+          "topicId": "cmve6bvs201g62qqa0df8w01f",
+          "title": "Processing and storage",
+          "count": 86
+        },
+        {
+          "topicId": "cmve6bvbj017c2qqaq9nrqkz8",
+          "title": "Agricultural Ecology",
+          "count": 82
+        },
+        {
+          "topicId": "cmve6bvgp01aa2qqak5xk8bmh",
+          "title": "Plant Propagation Methods",
+          "count": 80
+        },
+        {
+          "topicId": "cmve6bvpe01ek2qqak3hbm361",
+          "title": "Farm Management",
+          "count": 78
+        },
+        {
+          "topicId": "cmve6bvdr018e2qqajm8ts3nb",
+          "title": "Roles of Government and NGOs in Agricultural Development",
+          "count": 77
+        },
+        {
+          "topicId": "cmve6bvrs01fy2qqa1qz8fwcn",
+          "title": "Mechanization and sources of farm power",
+          "count": 77
+        },
+        {
+          "topicId": "cmve6bvii01b42qqacpjqplum",
+          "title": "Floriculture",
+          "count": 75
+        },
+        {
+          "topicId": "cmve6bvip01b82qqajl9tvdqc",
+          "title": "Weeds",
+          "count": 72
+        },
+        {
+          "topicId": "cmve6bvlb01c02qqafgaojphl",
+          "title": "Forms and classification of major farm animals in West Africa",
+          "count": 67
+        },
+        {
+          "topicId": "cmve6bvbe01782qqaoshh2j9q",
+          "title": "Importance of Agriculture",
+          "count": 66
+        },
+        {
+          "topicId": "cmve6bvg4019u2qqa2kvjtfib",
+          "title": "Plant Forms and Functions",
+          "count": 66
+        },
+        {
+          "topicId": "cmve6bvol01du2qqarlxgtdr5",
+          "title": "Factors of agricultural production",
+          "count": 65
+        },
+        {
+          "topicId": "cmve6bvb301702qqasnw6c4hl",
+          "title": "Meaning and Scope of Agriculture",
+          "count": 59
+        },
+        {
+          "topicId": "cmve6bvri01fs2qqah33jgh6o",
+          "title": "Farm machinery and implements",
+          "count": 59
+        },
+        {
+          "topicId": "cmve6bvow01e42qqaw5ojgpxi",
+          "title": "Basic Economic Principles",
+          "count": 52
+        },
+        {
+          "topicId": "cmve6bvh701ak2qqa194f84qw",
+          "title": "Cropping Systems, Planting Patterns and Plant Densities",
+          "count": 50
+        },
+        {
+          "topicId": "cmve6bvqj01f42qqa3nqwr2pb",
+          "title": "Agricultural Extension",
+          "count": 43
+        },
+        {
+          "topicId": "cmve6bvnw01dc2qqawz4dzwcc",
+          "title": "Fisheries and Wildlife",
+          "count": 40
+        },
+        {
+          "topicId": "cmve6bvfs019o2qqaez082tig",
+          "title": "Land Preparation and Soil Tillage",
+          "count": 38
+        },
+        {
+          "topicId": "cmve6bvr001fe2qqa34schr5v",
+          "title": "Farm surveying and farmstead planning",
+          "count": 37
+        },
+        {
+          "topicId": "cmve6bvlo01c62qqa05cqufgg",
+          "title": "General terminologies in animal production",
+          "count": 32
+        },
+        {
+          "topicId": "cmve6bvrc01fo2qqaqfx2yc4r",
+          "title": "Simple farm tools",
+          "count": 30
+        },
+        {
+          "topicId": "cmve6bvq101ew2qqarfekfm54",
+          "title": "Marketing of Agricultural Produce",
+          "count": 30
+        },
+        {
+          "topicId": "cmve6bvoa01dk2qqavyo3c1xt",
+          "title": "Bee-keeping (Apiculture)",
+          "count": 19
+        },
+        {
+          "topicId": "cmve6bvgd01a02qqa2ggh6m88",
+          "title": "Growth, Development and Reproduction",
+          "count": 17
+        },
+        {
+          "topicId": "cmve6bvcs017w2qqauc35q2rq",
+          "title": "Farm Inputs",
+          "count": 14
+        },
+        {
+          "topicId": "cmve6bvsn01gc2qqanfqpcw3j",
+          "title": "Introduction to biotechnology",
+          "count": 7
+        },
+        {
+          "topicId": "cmve6bvsu01gg2qqas0gcf6cj",
+          "title": "Application of ICT in agriculture",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6by8j02gr2qqaduwly9gs",
+      "slug": "principles-of-accounts",
+      "name": "Principles of Accounts",
+      "count": 2779,
+      "topics": [
+        {
+          "topicId": "cmve6byci02ih2qqarwxwn2py",
+          "title": "Final Accounts of a Sole",
+          "count": 464
+        },
+        {
+          "topicId": "cmve6by9d02h72qqayfdwvmg5",
+          "title": "Principles of Double Entry",
+          "count": 309
+        },
+        {
+          "topicId": "cmve6byj502lb2qqacirbi78q",
+          "title": "Introduction to Company Accounts",
+          "count": 267
+        },
+        {
+          "topicId": "cmve6by8m02gt2qqa75bxihnl",
+          "title": "Nature and Significance of Book keeping and Accounting",
+          "count": 198
+        },
+        {
+          "topicId": "cmve6byk402ln2qqarmjecmz1",
+          "title": "Public Sector Accounting",
+          "count": 195
+        },
+        {
+          "topicId": "cmve6byes02jh2qqac0klc10p",
+          "title": "Manufacturing Accounts",
+          "count": 172
+        },
+        {
+          "topicId": "cmve6bye302j52qqad41bqu81",
+          "title": "Incomplete Records and Single Entry",
+          "count": 160
+        },
+        {
+          "topicId": "cmve6byfe02jr2qqapxorf5lq",
+          "title": "Accounts of Not-For-Profit-Making",
+          "count": 145
+        },
+        {
+          "topicId": "cmve6byih02kx2qqaip2sm6ox",
+          "title": "Partnership Accounts",
+          "count": 140
+        },
+        {
+          "topicId": "cmve6bydp02ix2qqa449owx5u",
+          "title": "Control Accounts",
+          "count": 129
+        },
+        {
+          "topicId": "cmve6bykw02m52qqa0wrj8w2z",
+          "title": "Information Technology in Accounting",
+          "count": 114
+        },
+        {
+          "topicId": "cmve6bybr02i52qqakuq3axl8",
+          "title": "Bank Transactions and Reconciliation",
+          "count": 112
+        },
+        {
+          "topicId": "cmve6byax02hx2qqauy2e68lz",
+          "title": "Cash Book",
+          "count": 106
+        },
+        {
+          "topicId": "cmve6byhr02kn2qqaivtylq0x",
+          "title": "Joint Venture Accounts",
+          "count": 83
+        },
+        {
+          "topicId": "cmve6bygk02kb2qqaryiyg19y",
+          "title": "Branch Accounts",
+          "count": 80
+        },
+        {
+          "topicId": "cmve6byg302k12qqapgp04k6y",
+          "title": "Departmental Accounts",
+          "count": 77
+        },
+        {
+          "topicId": "cmve6byd902ip2qqagwoxvdyj",
+          "title": "Stock Valuation",
+          "count": 19
+        },
+        {
+          "topicId": "cmve6byad02hn2qqaw8dxaxgh",
+          "title": "Ethics, Professional and Regulatory Bodies in Accounting",
+          "count": 9
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6bvts01gt2qqadpwdolsk",
+      "slug": "computer-studies",
+      "name": "Computer Studies",
+      "count": 2255,
+      "topics": [
+        {
+          "topicId": "cmve6bvuh01hd2qqa5cwt962w",
+          "title": "Overview of Computing Systems",
+          "count": 538
+        },
+        {
+          "topicId": "cmve6bvvp01i92qqa384ofhl0",
+          "title": "Spreadsheet package",
+          "count": 135
+        },
+        {
+          "topicId": "cmve6bvv501hx2qqa974qidx0",
+          "title": "Word Processing package",
+          "count": 126
+        },
+        {
+          "topicId": "cmve6bvuv01hp2qqa36bfwthc",
+          "title": "Data and Information",
+          "count": 113
+        },
+        {
+          "topicId": "cmve6bw0j01kv2qqaipn6wa4c",
+          "title": "Internet",
+          "count": 93
+        },
+        {
+          "topicId": "cmve6bvwg01il2qqawoahduqx",
+          "title": "Database package",
+          "count": 92
+        },
+        {
+          "topicId": "cmve6bvxe01j72qqa9dardu05",
+          "title": "Presentation Package",
+          "count": 91
+        },
+        {
+          "topicId": "cmve6bw1n01lf2qqayd6bvc0x",
+          "title": "Networking",
+          "count": 84
+        },
+        {
+          "topicId": "cmve6bwb401op2qqa79xy89wf",
+          "title": "Computer Security",
+          "count": 83
+        },
+        {
+          "topicId": "cmve6bvu601h32qqavrhc0jyb",
+          "title": "Classification of computing devices",
+          "count": 74
+        },
+        {
+          "topicId": "cmve6bw2501lp2qqaga5igdta",
+          "title": "World Wide Web (www)",
+          "count": 67
+        },
+        {
+          "topicId": "cmve6bvxy01jl2qqadutcru7n",
+          "title": "Concept of Computer Files",
+          "count": 67
+        },
+        {
+          "topicId": "cmve6bvtx01gv2qqacy86ha35",
+          "title": "History of computing",
+          "count": 65
+        },
+        {
+          "topicId": "cmve6bw0b01kp2qqalbiexh5j",
+          "title": "Application areas of ICT",
+          "count": 63
+        },
+        {
+          "topicId": "cmve6bvyg01jx2qqabervhkd2",
+          "title": "Handling Computer Files",
+          "count": 55
+        },
+        {
+          "topicId": "cmve6bw4p01n12qqa71tlrwpp",
+          "title": "Programming Language Structure",
+          "count": 55
+        },
+        {
+          "topicId": "cmve6bw3e01mj2qqa8dhu5390",
+          "title": "High Level Languages (HLL)",
+          "count": 45
+        },
+        {
+          "topicId": "cmve6bwbm01ot2qqata20xtnf",
+          "title": "Cyber risks and protection",
+          "count": 45
+        },
+        {
+          "topicId": "cmve6bvzz01kj2qqarmsq6npy",
+          "title": "Communication Systems",
+          "count": 41
+        },
+        {
+          "topicId": "cmve6bwa201of2qqasfiwc4nd",
+          "title": "Ethical issues",
+          "count": 37
+        },
+        {
+          "topicId": "cmve6bvyy01k72qqa36yv1qr7",
+          "title": "Booting and shutting down process",
+          "count": 36
+        },
+        {
+          "topicId": "cmve6bw3x01mr2qqao4xs4zoi",
+          "title": "Algorithm and Flowcharts",
+          "count": 33
+        },
+        {
+          "topicId": "cmve6bw1301l52qqadghkmhxw",
+          "title": "Electronic Mail",
+          "count": 31
+        },
+        {
+          "topicId": "cmve6bvx201iz2qqauqcm8z7s",
+          "title": "Graphics Package",
+          "count": 25
+        },
+        {
+          "topicId": "cmve6bw2v01m72qqac7lcdbvi",
+          "title": "Cables and Connectors",
+          "count": 24
+        },
+        {
+          "topicId": "cmve6bvzj01kb2qqao5ydzepm",
+          "title": "Computer Maintenance",
+          "count": 22
+        },
+        {
+          "topicId": "cmve6bw5a01nb2qqa9ce4udl4",
+          "title": "Program Development",
+          "count": 21
+        },
+        {
+          "topicId": "cmve6bvzr01kf2qqazntff6pq",
+          "title": "Computer Room Management",
+          "count": 21
+        },
+        {
+          "topicId": "cmve6bvxo01jd2qqa2ho521tq",
+          "title": "Web Design Package",
+          "count": 17
+        },
+        {
+          "topicId": "cmve6bw5s01nl2qqa03oltmsv",
+          "title": "System Development Life Cycle (SDLC)",
+          "count": 15
+        },
+        {
+          "topicId": "cmve6bw3401md2qqa1yjj3770",
+          "title": "Programming Language (PL)",
+          "count": 14
+        },
+        {
+          "topicId": "cmve6bwc401ox2qqatzrn92yv",
+          "title": "Potentials for Higher Studies in Computing",
+          "count": 10
+        },
+        {
+          "topicId": "cmve6bw8k01o32qqappbx04hn",
+          "title": "Fundamentals of Robotics",
+          "count": 9
+        },
+        {
+          "topicId": "cmve6bw8301nz2qqaky992a2b",
+          "title": "Applications of AI",
+          "count": 4
+        },
+        {
+          "topicId": "cmve6bw7701nv2qqatn9lk840",
+          "title": "Branches of AI",
+          "count": 3
+        },
+        {
+          "topicId": "cmve6bw6l01nr2qqaej9g7gkr",
+          "title": "Definition of AI",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6c0k003ec2qqadzd5ifkx",
+      "slug": "islamic-studies",
+      "name": "Islamic Studies",
+      "count": 843,
+      "topics": [
+        {
+          "topicId": "cmve6c0xb03k82qqasjy6u9lj",
+          "title": "Ibadat and their types",
+          "count": 136
+        },
+        {
+          "topicId": "cmve6c0k503ee2qqab6yflozm",
+          "title": "Revelation of the Glorious Qur'\u0101n",
+          "count": 125
+        },
+        {
+          "topicId": "cmve6c0r503gm2qqacjs69kqb",
+          "title": "Had\u012bth",
+          "count": 113
+        },
+        {
+          "topicId": "cmve6c0m703f42qqakl31qh32",
+          "title": "Study of the Arabic text of the following suwar/ayats with tajw\u012bd",
+          "count": 74
+        },
+        {
+          "topicId": "cmve6c0pp03fy2qqadkyh3uxe",
+          "title": "Study of the Arabic text of the following suwar/ayats with tajw\u012bd",
+          "count": 63
+        },
+        {
+          "topicId": "cmve6c13q03mq2qqa32whoal7",
+          "title": "The Life of Prophet Muhammad (SAW)",
+          "count": 49
+        },
+        {
+          "topicId": "cmve6c0zj03l62qqa50prcloo",
+          "title": "Family Matters",
+          "count": 36
+        },
+        {
+          "topicId": "cmve6c0vy03jk2qqahgfzoifg",
+          "title": "Articles of faith",
+          "count": 35
+        },
+        {
+          "topicId": "cmve6c0ub03ig2qqagqr0ihd9",
+          "title": "Part Ii: Tawh\u012bd and Fiqh",
+          "count": 31
+        },
+        {
+          "topicId": "cmve6c14203mw2qqaoxrrzx5o",
+          "title": "The Rightly Guided Caliphs (al-Khulafa'u rashidun) - the lives and contributions of the four",
+          "count": 30
+        },
+        {
+          "topicId": "cmve6c0ld03ew2qqayd7njzyz",
+          "title": "Tafs\u012br",
+          "count": 27
+        },
+        {
+          "topicId": "cmve6c0rx03h42qqaocf73llk",
+          "title": "Moral lessons in the Glorious Qur'\u0101n and Had\u012bth",
+          "count": 26
+        },
+        {
+          "topicId": "cmve6c0ls03f02qqaei5xvu7p",
+          "title": "Introduction to Tajw\u012bd (Theory and Practice",
+          "count": 19
+        },
+        {
+          "topicId": "cmve6c13i03mm2qqawy045lka",
+          "title": "Pre-Islamic Arabia (Jahiliyyah)",
+          "count": 19
+        },
+        {
+          "topicId": "cmve6c11l03ly2qqas7m5g9z5",
+          "title": "Sources and Schools of Law",
+          "count": 18
+        },
+        {
+          "topicId": "cmve6c15k03n42qqasqgrz40n",
+          "title": "The Impact of Islam in West Africa",
+          "count": 16
+        },
+        {
+          "topicId": "cmve6c12x03ma2qqap6f7dyuj",
+          "title": "Islamic Political System",
+          "count": 12
+        },
+        {
+          "topicId": "cmve6c12303m22qqa1cik3x1m",
+          "title": "Islamic Economic System",
+          "count": 11
+        },
+        {
+          "topicId": "cmve6c14c03n02qqaovgp87sx",
+          "title": "Early contact of Islam with Africa",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6c16903nd2qqaiagfloll",
+      "slug": "art",
+      "name": "Art",
+      "count": 798,
+      "topics": [
+        {
+          "topicId": "cmve6c1a803ov2qqa59fa570n",
+          "title": "Artistic Skills, Techniques And Processes",
+          "count": 295
+        },
+        {
+          "topicId": "cmve6c18303nx2qqaf00s83x0",
+          "title": "Historical Dimensions of Art",
+          "count": 249
+        },
+        {
+          "topicId": "cmve6c19m03oh2qqa5lll6ojk",
+          "title": "Development in Contemporary",
+          "count": 60
+        },
+        {
+          "topicId": "cmve6c1cu03p52qqa5wfdbwc3",
+          "title": "Tools, Materials And Equipment",
+          "count": 45
+        },
+        {
+          "topicId": "cmve6c18l03o52qqadv5pkjbu",
+          "title": "Traditional African Art",
+          "count": 38
+        },
+        {
+          "topicId": "cmve6c1eo03pp2qqaumtk983k",
+          "title": "Art Entrepreneurship",
+          "count": 27
+        },
+        {
+          "topicId": "cmve6c16y03nn2qqa10e6nhy9",
+          "title": "Elements and Principles Of Design",
+          "count": 24
+        },
+        {
+          "topicId": "cmve6c16e03nf2qqaql5k8iri",
+          "title": "Classification of Art",
+          "count": 24
+        },
+        {
+          "topicId": "cmve6c17f03nt2qqa27kcll3y",
+          "title": "Art Terms",
+          "count": 15
+        },
+        {
+          "topicId": "cmve6c19b03od2qqaaevg8o1v",
+          "title": "Nigerian Crafts",
+          "count": 8
+        },
+        {
+          "topicId": "cmve6c18v03o92qqazy7q3rbl",
+          "title": "Traditional Nigerian Art",
+          "count": 7
+        },
+        {
+          "topicId": "cmve6c1e203pj2qqa93jv338r",
+          "title": "Meaning and Functions of Art",
+          "count": 5
+        },
+        {
+          "topicId": "cmve6c1dn03pf2qqao1hc2qjm",
+          "title": "Art Appreciation",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6bwhf01q12qqaqeglj3mq",
+      "slug": "home-economics",
+      "name": "Home Economics",
+      "count": 771,
+      "topics": [
+        {
+          "topicId": "cmve6bwsg01vt2qqa3cmxxkx4",
+          "title": "Food Storage and Preservation",
+          "count": 144
+        },
+        {
+          "topicId": "cmve6bwp001tx2qqastwij7fy",
+          "title": "Foods and Nutrition",
+          "count": 130
+        },
+        {
+          "topicId": "cmve6bwpe01u72qqadpzgxoth",
+          "title": "Meal planning",
+          "count": 120
+        },
+        {
+          "topicId": "cmve6bwpv01uj2qqav80fryc3",
+          "title": "Cookers and cooking",
+          "count": 84
+        },
+        {
+          "topicId": "cmve6bwqz01v12qqappt5anu2",
+          "title": "Basic mixtures",
+          "count": 72
+        },
+        {
+          "topicId": "cmve6bws601vl2qqabrn6q9jy",
+          "title": "Kitchen safety and hygiene",
+          "count": 51
+        },
+        {
+          "topicId": "cmve6bwo301tf2qqaefqbo78d",
+          "title": "Consumer Education",
+          "count": 44
+        },
+        {
+          "topicId": "cmve6bwra01v52qqad64zogod",
+          "title": "Scientific methods in Foods and Nutrition",
+          "count": 42
+        },
+        {
+          "topicId": "cmve6bwqm01uv2qqa6frixf0y",
+          "title": "Flours and uses",
+          "count": 39
+        },
+        {
+          "topicId": "cmve6bwrv01vd2qqawqvew0vs",
+          "title": "The Kitchen",
+          "count": 30
+        },
+        {
+          "topicId": "cmve6bwmj01sp2qqaor2pinqw",
+          "title": "Home surfaces",
+          "count": 8
+        },
+        {
+          "topicId": "cmve6bwib01q92qqa2a37zlei",
+          "title": "Areas/Careers in Home Economics",
+          "count": 7
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6bwvs01xq2qqa4as4b230",
+      "slug": "physical-and-health-education",
+      "name": "Physical and Health Education",
+      "count": 742,
+      "topics": [
+        {
+          "topicId": "cmve6bxdz024e2qqaeo0lvmah",
+          "title": "Community Health",
+          "count": 123
+        },
+        {
+          "topicId": "cmve6bxdm02442qqa08sgmxys",
+          "title": "Personal Health",
+          "count": 94
+        },
+        {
+          "topicId": "cmve6bxea024m2qqayguzzms2",
+          "title": "Environmental health",
+          "count": 62
+        },
+        {
+          "topicId": "cmw979j0500b2dnqmez8piwsm",
+          "title": "Drugs",
+          "count": 62
+        },
+        {
+          "topicId": "cmve6bwwm01y02qqa89jowyqd",
+          "title": "Philosophy, objectives and settings of Health",
+          "count": 59
+        },
+        {
+          "topicId": "cmve6bx8v02282qqam9cl17ec",
+          "title": "First Aid",
+          "count": 55
+        },
+        {
+          "topicId": "cmw979ixj00akdnqmj998flaq",
+          "title": "Food",
+          "count": 49
+        },
+        {
+          "topicId": "cmve6bx0n01y82qqa4wzjqq2x",
+          "title": "Cells, Tissues and Systems of the Human",
+          "count": 43
+        },
+        {
+          "topicId": "cmve6bxf502522qqaj65rcdo1",
+          "title": "Communicable diseases",
+          "count": 43
+        },
+        {
+          "topicId": "cmve6bx2301yu2qqaxzrl8esu",
+          "title": "Nervous System and Sense organs",
+          "count": 30
+        },
+        {
+          "topicId": "cmve6bxgd025i2qqajtnvw3hz",
+          "title": "Human sexuality education",
+          "count": 25
+        },
+        {
+          "topicId": "cmw979izc00audnqmu6xk1jjg",
+          "title": "Nutrition",
+          "count": 24
+        },
+        {
+          "topicId": "cmw979j2s00bcdnqmvmck2el4",
+          "title": "Non-communicable diseases",
+          "count": 16
+        },
+        {
+          "topicId": "cmve6bxhd025o2qqacckn4yoe",
+          "title": "Family planning",
+          "count": 16
+        },
+        {
+          "topicId": "cmve6bx9l022o2qqar6l3quyz",
+          "title": "Safety Education",
+          "count": 9
+        },
+        {
+          "topicId": "cmve6bxfz025c2qqaymwq7fy2",
+          "title": "Family",
+          "count": 9
+        },
+        {
+          "topicId": "cmve6bx3l01zo2qqarub21f56",
+          "title": "Somatotypes and Posture",
+          "count": 6
+        },
+        {
+          "topicId": "cmve6bx1601yi2qqafnjknpvx",
+          "title": "Skeletal system",
+          "count": 4
+        },
+        {
+          "topicId": "cmve6bx3501zi2qqa5hdor3m9",
+          "title": "Excretory System",
+          "count": 4
+        },
+        {
+          "topicId": "cmve6bx2i01z22qqa556upb65",
+          "title": "Circulatory System",
+          "count": 4
+        },
+        {
+          "topicId": "cmve6bxer024y2qqa0viwamym",
+          "title": "Disease - Meaning and causes",
+          "count": 3
+        },
+        {
+          "topicId": "cmve6bx2u01za2qqap8uav5ny",
+          "title": "Respiratory System",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6bz7g02um2qqavpty9ky6",
+      "slug": "history",
+      "name": "History",
+      "count": 574,
+      "topics": [
+        {
+          "topicId": "cmve6bz9902vg2qqaf6b82fa2",
+          "title": "Economic Activities and Growth of States",
+          "count": 55
+        },
+        {
+          "topicId": "cmve6bz8o02v42qqamgbwfn6g",
+          "title": "Origins and formation of States in the Nigeria Area",
+          "count": 44
+        },
+        {
+          "topicId": "cmve6bz9t02vq2qqa5fli5pog",
+          "title": "External Influences",
+          "count": 31
+        },
+        {
+          "topicId": "cmve6bz7p02uo2qqakgptmtv6",
+          "title": "Land and Peoples of the Nigeria Area",
+          "count": 29
+        },
+        {
+          "topicId": "cmve6bz8f02uy2qqazy7y1iay",
+          "title": "Early Centres of Civilization",
+          "count": 29
+        },
+        {
+          "topicId": "cmve6bzgz02zi2qqau0f97u04",
+          "title": "Constitutional Developments, Nationalism and Independence",
+          "count": 28
+        },
+        {
+          "topicId": "cmve6bzsa034k2qqahx75q6zc",
+          "title": "Problems of Nation-building in Africa",
+          "count": 27
+        },
+        {
+          "topicId": "cmve6bzpe03362qqaevw1quud",
+          "title": "The New Imperialism and European",
+          "count": 22
+        },
+        {
+          "topicId": "cmve6bzaf02vw2qqap71s0b44",
+          "title": "The Sokoto Caliphate",
+          "count": 22
+        },
+        {
+          "topicId": "cmve6bzdb02xg2qqa35cakj4j",
+          "title": "European Penetration and Impact",
+          "count": 21
+        },
+        {
+          "topicId": "cmve6bzb002w62qqapzf6lrk4",
+          "title": "Kanem-Borno",
+          "count": 18
+        },
+        {
+          "topicId": "cmve6bzbx02wo2qqahezzluin",
+          "title": "Benin",
+          "count": 17
+        },
+        {
+          "topicId": "cmve6bzfd02yi2qqanuwcub1n",
+          "title": "Colonial Administration After the Amalgamation",
+          "count": 17
+        },
+        {
+          "topicId": "cmve6bzqh033g2qqadxxrms6q",
+          "title": "Patterns of Colonial Rule in Africa",
+          "count": 17
+        },
+        {
+          "topicId": "cmve6bzm6031m2qqax0ltmui8",
+          "title": "Nigeria in International Organizations",
+          "count": 17
+        },
+        {
+          "topicId": "cmve6bzbl02wg2qqa0k9p3lbi",
+          "title": "Yorubaland",
+          "count": 14
+        },
+        {
+          "topicId": "cmve6bzg102ys2qqaj75cjv9t",
+          "title": "The Colonial Economy",
+          "count": 14
+        },
+        {
+          "topicId": "cmve6bzhp03002qqabuoieyu8",
+          "title": "The Politics of the First Republic and Military intervention",
+          "count": 14
+        },
+        {
+          "topicId": "cmve6bzrp03442qqa3j1noehx",
+          "title": "Apartheid in South Africa",
+          "count": 14
+        },
+        {
+          "topicId": "cmve6bzia030i2qqaoch7rsx3",
+          "title": "The Nigerian Civil War",
+          "count": 13
+        },
+        {
+          "topicId": "cmve6bzjw030y2qqabxkvb14k",
+          "title": "The Second Republic",
+          "count": 11
+        },
+        {
+          "topicId": "cmve6bzrc033u2qqaqvexidla",
+          "title": "The Politics of Decolonization",
+          "count": 11
+        },
+        {
+          "topicId": "cmve6bzod032m2qqa8o30dew4",
+          "title": "Ethiopia in the 19th century",
+          "count": 10
+        },
+        {
+          "topicId": "cmve6bzne03262qqajd9k2nnq",
+          "title": "Sierra Leone, Liberia and Christian",
+          "count": 10
+        },
+        {
+          "topicId": "cmve6bzj6030q2qqaia5ievpe",
+          "title": "The Gowon Regime.",
+          "count": 9
+        },
+        {
+          "topicId": "cmve6bzlg031e2qqae1pky864",
+          "title": "The Abacha Regime",
+          "count": 9
+        },
+        {
+          "topicId": "cmve6bzcm02x42qqaqpe10z7f",
+          "title": "Igbo",
+          "count": 8
+        },
+        {
+          "topicId": "cmve6bzgn02z82qqanq315z8z",
+          "title": "Social Development under Colonial Rule",
+          "count": 7
+        },
+        {
+          "topicId": "cmve6bzf302yc2qqagykah337",
+          "title": "The Amalgamation of 1914",
+          "count": 6
+        },
+        {
+          "topicId": "cmve6bze002xu2qqad8mrdp35",
+          "title": "British Conquest of the Nigeria Area",
+          "count": 6
+        },
+        {
+          "topicId": "cmve6bzc902ww2qqauqlrt7gq",
+          "title": "Nupe",
+          "count": 4
+        },
+        {
+          "topicId": "cmve6bzee02y42qqanlcxor5j",
+          "title": "The Establishment of Colonial Rule up to 1914",
+          "count": 4
+        },
+        {
+          "topicId": "cmve6bzlv031i2qqa3amvbr1t",
+          "title": "Transition to the Fourth Republic",
+          "count": 4
+        },
+        {
+          "topicId": "cmve6bzd002xa2qqatllekggw",
+          "title": "Efik",
+          "count": 3
+        },
+        {
+          "topicId": "cmve6bzki03162qqakc8rn511",
+          "title": "The Babangida Regime",
+          "count": 3
+        },
+        {
+          "topicId": "cmve6bzkv031a2qqanwlrzv5z",
+          "title": "The Interim National Government (ING)",
+          "count": 2
+        },
+        {
+          "topicId": "cmve6bzjo030u2qqarimmz0r4",
+          "title": "Murtala/Obasanjo Regime",
+          "count": 2
+        },
+        {
+          "topicId": "cmve6bzkb03122qqaeukti29z",
+          "title": "The Buhari Regime",
+          "count": 1
+        },
+        {
+          "topicId": "cmve6bzn2031y2qqavaigz2zs",
+          "title": "Islamic Reform Movements and State",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6c1sn03un2qqa1rwyyl6n",
+      "slug": "french",
+      "name": "French",
+      "count": 206,
+      "topics": [
+        {
+          "topicId": "cmve6c1sx03ut2qqawbcba5me",
+          "title": "Structure of written French: basic form classes",
+          "count": 117
+        },
+        {
+          "topicId": "cmw992mfm00463c6ffnxw4iys",
+          "title": "Structure of written French: basic processes in language structure",
+          "count": 40
+        },
+        {
+          "topicId": "cmw992mh9004i3c6fescra80a",
+          "title": "Structure of written French: set expressions",
+          "count": 35
+        },
+        {
+          "topicId": "cmw992mdq003q3c6faa9prqn5",
+          "title": "Structure of written French: vocabulary span",
+          "count": 8
+        },
+        {
+          "topicId": "cmw992mep003w3c6ftw41r0ww",
+          "title": "Structure of written French: word order",
+          "count": 6
+        }
+      ]
+    },
+    {
+      "subjectId": "cmve6c2nk046t2qqaqx6cdl45",
+      "slug": "yoruba",
+      "name": "Yoruba",
+      "count": 48,
+      "topics": [
+        {
+          "topicId": "cmw992nis00cs3c6fonnfnol1",
+          "title": "Grammar",
+          "count": 13
+        },
+        {
+          "topicId": "cmve6c2p7047j2qqam2a6uwlw",
+          "title": "Literature",
+          "count": 11
+        },
+        {
+          "topicId": "cmw992nhx00ci3c6fm4cffj0n",
+          "title": "Sound System",
+          "count": 6
+        },
+        {
+          "topicId": "cmw992nma00dk3c6f0l1eimr6",
+          "title": "Written Literature: Prose (\u00cct\u00e0n \u00c0r\u00f2s\u1ecd)",
+          "count": 5
+        },
+        {
+          "topicId": "cmw992nlr00dg3c6fsp1o9cmc",
+          "title": "Oral Literature: Drama (Er\u00e9 On\u00ed\u1e63e)",
+          "count": 3
+        },
+        {
+          "topicId": "cmw992nrq00ec3c6flrpa7cxy",
+          "title": "\u00c8t\u00f2 \u00ccgb\u00e9y\u00e0w\u00f3 \u00e0ti \u00ccs\u1ecdm\u1ecdl\u00f3r\u00fak\u1ecd",
+          "count": 2
+        },
+        {
+          "topicId": "cmw992nmt00do3c6fwit3o3q7",
+          "title": "Written Literature: Poetry (Ew\u00ec)",
+          "count": 2
+        },
+        {
+          "topicId": "cmw992nnm00ds3c6fnczor1u6",
+          "title": "Written Literature: Drama (Er\u00e9 On\u00edt\u00e0n)",
+          "count": 2
+        },
+        {
+          "topicId": "cmw992nl700dc3c6famvkti08",
+          "title": "Oral Literature: Prose (\u00cct\u00e0n \u00c0r\u00f2s\u1ecd)",
+          "count": 2
+        },
+        {
+          "topicId": "cmw992nud00ew3c6ftf0yq76y",
+          "title": "\u1eb8\u0300k\u1ecd\u0301 Il\u00e9",
+          "count": 1
+        },
+        {
+          "topicId": "cmw992nog00dw3c6fbhhzele3",
+          "title": "\u00c8r\u00f2 \u00e0ti \u00ccgb\u00e0gb\u1ecd\u0301",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

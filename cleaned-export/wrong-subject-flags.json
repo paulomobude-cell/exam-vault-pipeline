@@ -3372,6 +3372,72 @@
     "stemPreview": "Read the passage carefully and answer the question labeled 13"
   },
   {
+    "id": "q_eng_99cc9bc2-595",
+    "currentSubjectCode": "ENG",
+    "wrongSubject": "BROKEN: missing target sentence (She tries in vain to steal the show bled into question 16)",
+    "stemPreview": "Choose from the options A to E the one that is the MOST APPROPRIATE INTERPRETATION for each of the following statements. This means she trie"
+  },
+  {
+    "id": "q_eng_08bb4af7-934",
+    "currentSubjectCode": "ENG",
+    "wrongSubject": "BROKEN: truncated sentence ('Soyinka has')",
+    "stemPreview": "After the sentence, a list of possible interpretations of all or part of the sentence is given. Choose the interpretation you consider appro"
+  },
+  {
+    "id": "q_eng_a5a3d9ae-c96",
+    "currentSubjectCode": "ENG",
+    "wrongSubject": "BROKEN: options mismatched/corrupted (none antonym of inconsequential)",
+    "stemPreview": "The economist argued that the apparently inconsequential rise in the price of petrol had a .......effect on the cost of living"
+  },
+  {
+    "id": "q_eng_ec842316-38a",
+    "currentSubjectCode": "ENG",
+    "wrongSubject": "BROKEN: passage text corrupted/spliced with unrelated cloze text",
+    "stemPreview": "When industries are located in the rural areas, it involves much less cost for the prospecti _____ , who specialize in one kind of topic. An"
+  },
+  {
+    "id": "q_eng_2ebe6e7b-609",
+    "currentSubjectCode": "ENG",
+    "wrongSubject": "BROKEN: instruction asks opposite in meaning but options paraphrase the quote",
+    "stemPreview": "Choose the word or phrase from options A - E which has the opposite in meaning to the underlined word or words in each sentences:\nNever in t"
+  },
+  {
+    "id": "q_eng_5be41fb1-ae0",
+    "currentSubjectCode": "ENG",
+    "wrongSubject": "BROKEN: instruction says opposite in meaning but options are nearest/synonyms",
+    "stemPreview": "In the question below choose the option opposite in meaning to the word underlined:\nThe judge came down heavily on the accused person in his"
+  },
+  {
+    "id": "q_eng_dd17f4e1-aaf",
+    "currentSubjectCode": "ENG",
+    "wrongSubject": "BROKEN: instruction says opposite in meaning but options are nearest/paraphrases",
+    "stemPreview": "In the question below choose the option opposite in meaning to the word underlined:\nEmployees have been urged to desist from witch-hunting a"
+  },
+  {
+    "id": "q_eng_8d77efbc-6ae",
+    "currentSubjectCode": "ENG",
+    "wrongSubject": "BROKEN: JAMB paper-type cover/instruction item, not a content question",
+    "stemPreview": "Which type of this paper are you answering?"
+  },
+  {
+    "id": "q_eng_770e4c11-29c",
+    "currentSubjectCode": "ENG",
+    "wrongSubject": "BROKEN: two questions merged into one stem",
+    "stemPreview": "From the words or groups of words lettered A to D, choose the words or group of words that best completes each of the following sentences.If"
+  },
+  {
+    "id": "q_eng_a45a400f-c3a",
+    "currentSubjectCode": "ENG",
+    "wrongSubject": "BROKEN: missing gap word in stem",
+    "stemPreview": "From the list of words lettered A to D, choose the one that is most nearly opposite in meaning to the underlined word and that wil, at the s"
+  },
+  {
+    "id": "q_eng_0314c757-58e",
+    "currentSubjectCode": "ENG",
+    "wrongSubject": "BROKEN: garbled stem text",
+    "stemPreview": "The purpose of education progress, not to it s to facilitate ..."
+  },
+  {
     "id": "q_fdn_286bc56f-6d3",
     "currentSubjectCode": "FDN",
     "wrongSubject": "Broken: stem asks what the baseline recipe is called, but correct option D repeats the stem verbatim instead of naming the term (control)",
