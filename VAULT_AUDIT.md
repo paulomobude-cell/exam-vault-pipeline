@@ -1,27 +1,27 @@
 # 🔎 Capture Completeness Audit (Answer-Key Agnostic)
 
-* **Audited At:** `2026-12-29T19:31:59.978Z`
+* **Audited At:** `2026-12-29T19:38:26.353Z`
 * **Policy:** Answer keys and explanations are **not** required. Questions are audited strictly on stem integrity, option completeness, OCR health, and attached diagram/passage presence.
 
 ## Summary
 | Metric | Count |
 | :--- | ---: |
-| **Total Canonical Questions** | **689,079** |
-| **Capture Verified (Self-Contained)** | **679,161** |
-| **Missing Diagram (needs WebP asset)** | 2,024 |
-| **Missing Passage (needs context)** | 253 |
-| **OCR Corrupted** | 7,214 |
-| **Incomplete Options** | 427 |
+| **Total Canonical Questions** | **744,253** |
+| **Capture Verified (Self-Contained)** | **734,260** |
+| **Missing Diagram (needs WebP asset)** | 2,061 |
+| **Missing Passage (needs context)** | 255 |
+| **OCR Corrupted** | 7,217 |
+| **Incomplete Options** | 460 |
 
 ## By Subject
 | Subject | Total | Capture Verified | Missing Diagram | Missing Passage | OCR Corrupted | Incomplete Options |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | **ENG** | 139,627 | 138,739 | 34 | 199 | 360 | 295 |
-| **MTH** | 134,479 | 131,440 | 432 | 1 | 2,537 | 69 |
+| **MTH** | 134,647 | 131,607 | 433 | 1 | 2,537 | 69 |
+| **BIO** | 95,340 | 94,994 | 275 | 2 | 10 | 59 |
 | **ISC** | 90,288 | 86,912 | 179 | 2 | 3,182 | 13 |
-| **BIO** | 53,794 | 53,507 | 249 | 0 | 7 | 31 |
-| **PHY** | 48,976 | 48,472 | 487 | 0 | 13 | 4 |
-| **CHM** | 48,485 | 48,236 | 134 | 1 | 114 | 0 |
+| **CHM** | 55,349 | 55,092 | 139 | 1 | 114 | 3 |
+| **PHY** | 49,323 | 48,814 | 492 | 0 | 13 | 4 |
 | **GOV** | 22,918 | 22,558 | 3 | 2 | 355 | 0 |
 | **CRS** | 19,578 | 19,576 | 2 | 0 | 0 | 0 |
 | **ECO** | 18,296 | 18,022 | 108 | 0 | 165 | 1 |
@@ -30,6 +30,7 @@
 | **GEO** | 14,511 | 14,337 | 174 | 0 | 0 | 0 |
 | **ACC** | 13,888 | 13,806 | 1 | 0 | 81 | 0 |
 | **AGR** | 10,797 | 10,720 | 70 | 0 | 4 | 3 |
+| **PHE** | 7,701 | 7,699 | 0 | 0 | 0 | 2 |
 | **IRS** | 7,032 | 7,031 | 0 | 0 | 1 | 0 |
 | **SOC** | 5,770 | 5,763 | 0 | 1 | 6 | 0 |
 | **CSC** | 5,705 | 5,683 | 15 | 0 | 5 | 2 |
@@ -37,7 +38,6 @@
 | **CIV** | 3,919 | 3,915 | 4 | 0 | 0 | 0 |
 | **ART** | 2,150 | 2,146 | 4 | 0 | 0 | 0 |
 | **FUR_MTH** | 1,565 | 1,552 | 12 | 0 | 1 | 0 |
-| **PHE** | 1,452 | 1,452 | 0 | 0 | 0 | 0 |
 | **FDN** | 1,369 | 1,366 | 1 | 0 | 2 | 0 |
 | **YOR** | 1,310 | 1,309 | 0 | 0 | 0 | 1 |
 | **MKT** | 1,120 | 1,119 | 1 | 0 | 0 | 0 |

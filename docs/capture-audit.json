@@ -1,11 +1,11 @@
 {
-  "auditedAt": "2026-12-29T19:31:59.978Z",
-  "totalCanonicalQuestions": 689079,
-  "captureVerified": 679161,
-  "missingDiagram": 2024,
-  "missingPassage": 253,
-  "ocrCorrupted": 7214,
-  "incompleteOptions": 427,
+  "auditedAt": "2026-12-29T19:38:26.353Z",
+  "totalCanonicalQuestions": 744253,
+  "captureVerified": 734260,
+  "missingDiagram": 2061,
+  "missingPassage": 255,
+  "ocrCorrupted": 7217,
+  "incompleteOptions": 460,
   "bySubject": [
     {
       "subjectCode": "ENG",
@@ -18,12 +18,21 @@
     },
     {
       "subjectCode": "MTH",
-      "total": 134479,
-      "captureVerified": 131440,
-      "missingDiagram": 432,
+      "total": 134647,
+      "captureVerified": 131607,
+      "missingDiagram": 433,
       "missingPassage": 1,
       "ocrCorrupted": 2537,
       "incompleteOptions": 69
+    },
+    {
+      "subjectCode": "BIO",
+      "total": 95340,
+      "captureVerified": 94994,
+      "missingDiagram": 275,
+      "missingPassage": 2,
+      "ocrCorrupted": 10,
+      "incompleteOptions": 59
     },
     {
       "subjectCode": "ISC",
@@ -35,31 +44,22 @@
       "incompleteOptions": 13
     },
     {
-      "subjectCode": "BIO",
-      "total": 53794,
-      "captureVerified": 53507,
-      "missingDiagram": 249,
-      "missingPassage": 0,
-      "ocrCorrupted": 7,
-      "incompleteOptions": 31
+      "subjectCode": "CHM",
+      "total": 55349,
+      "captureVerified": 55092,
+      "missingDiagram": 139,
+      "missingPassage": 1,
+      "ocrCorrupted": 114,
+      "incompleteOptions": 3
     },
     {
       "subjectCode": "PHY",
-      "total": 48976,
-      "captureVerified": 48472,
-      "missingDiagram": 487,
+      "total": 49323,
+      "captureVerified": 48814,
+      "missingDiagram": 492,
       "missingPassage": 0,
       "ocrCorrupted": 13,
       "incompleteOptions": 4
-    },
-    {
-      "subjectCode": "CHM",
-      "total": 48485,
-      "captureVerified": 48236,
-      "missingDiagram": 134,
-      "missingPassage": 1,
-      "ocrCorrupted": 114,
-      "incompleteOptions": 0
     },
     {
       "subjectCode": "GOV",
@@ -134,6 +134,15 @@
       "incompleteOptions": 3
     },
     {
+      "subjectCode": "PHE",
+      "total": 7701,
+      "captureVerified": 7699,
+      "missingDiagram": 0,
+      "missingPassage": 0,
+      "ocrCorrupted": 0,
+      "incompleteOptions": 2
+    },
+    {
       "subjectCode": "IRS",
       "total": 7032,
       "captureVerified": 7031,
@@ -194,15 +203,6 @@
       "missingDiagram": 12,
       "missingPassage": 0,
       "ocrCorrupted": 1,
-      "incompleteOptions": 0
-    },
-    {
-      "subjectCode": "PHE",
-      "total": 1452,
-      "captureVerified": 1452,
-      "missingDiagram": 0,
-      "missingPassage": 0,
-      "ocrCorrupted": 0,
       "incompleteOptions": 0
     },
     {
