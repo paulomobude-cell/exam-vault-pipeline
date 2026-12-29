@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 22653,
-    "remainingToLabel": 51013,
+    "manuallyLabeled": 27120,
+    "remainingToLabel": 46546,
     "batchFiles": 52,
-    "wrongSubjectFlags": 277
+    "wrongSubjectFlags": 319
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -123,13 +123,13 @@
       "subjectCode": "PHY",
       "netNewQuestions": 4467,
       "skippedAlreadyInEduprep": 1049,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 4467,
       "batchFiles": [
         "batches/PHY-batch-001.json",
         "batches/PHY-batch-002.json",
         "batches/PHY-batch-003.json"
       ],
-      "remainingToLabel": 4467
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "LIT",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T13:54:13.091511+00:00"
+  "updatedAt": "2026-12-29T14:01:19.954737+00:00"
 }

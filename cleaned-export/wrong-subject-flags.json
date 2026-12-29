@@ -1660,5 +1660,257 @@
     "currentSubjectCode": "PHE",
     "wrongSubject": "Broken question: all four options are factually correct",
     "stemPreview": "Which of the following eye defects is correctly matched with its description?"
+  },
+  {
+    "id": "q_phy_b7fb1454-4ca",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "Chemistry: relative atomic mass and isotopes",
+    "stemPreview": "Elements with relative atomic masses that are not whole numbers"
+  },
+  {
+    "id": "q_phy_f83b45ae-b42",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing diagram showing force directions/angles",
+    "stemPreview": "Three forces with magnitudes 16 N, 12 N and 21 N are shown in the diagram below. Determine the magnitude of their resultant force and angle "
+  },
+  {
+    "id": "q_phy_6277d70f-29c",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: mismatched stem (calorimeter) and options (compass directions)",
+    "stemPreview": "Calorimeter is an apparatuses used for measuring the heat (Q) generated or absorbed by change of phase (state) or other physical change"
+  },
+  {
+    "id": "q_phy_9c0d6af7-a78",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing diagram of transistor symbols",
+    "stemPreview": "Use the figures above to answer the question below\n\nWhich of the following diagrams represents correctly an n-p-n transistor?"
+  },
+  {
+    "id": "q_phy_b5e17b53-f92",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing figure showing wave and axes OX/OY",
+    "stemPreview": "The above figure shows the motion of a progressive wave along a string. The particle motion of the medium is in direction?"
+  },
+  {
+    "id": "q_phy_efde0520-275",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "Mathematics: solving a simple linear equation",
+    "stemPreview": "If x + 5 = 12, find x."
+  },
+  {
+    "id": "q_phy_233e6b52-ab3",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "Chemistry: chemical symbol for sodium",
+    "stemPreview": "The chemical symbol for sodium is:"
+  },
+  {
+    "id": "q_phy_2c803ab5-ed3",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "Use of English: antonym vocabulary question",
+    "stemPreview": "Choose the antonym of 'expand':"
+  },
+  {
+    "id": "q_phy_47675e4a-e53",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "Mathematics: solving a simple linear equation",
+    "stemPreview": "Solve: 2x − 3 = 7"
+  },
+  {
+    "id": "q_phy_51a4f6a1-03a",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "Chemistry: molar volume / stoichiometry of oxygen at s.t.p.",
+    "stemPreview": "Calculate the volume occupied by 8.0 g of oxygen gas at s.t.p. [O = 16; molar volume of a gas at s.t.p. = 22.4 dm³]"
+  },
+  {
+    "id": "q_phy_66229532-51c",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing given forces/diagram",
+    "stemPreview": "Determine the equilibrant."
+  },
+  {
+    "id": "q_phy_f80f5244-adf",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing initial velocity/angle context",
+    "stemPreview": "How long after the ball leaves the club will it land on the fairway?"
+  },
+  {
+    "id": "q_phy_d4701e15-49c",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing initial velocity/angle context",
+    "stemPreview": "What horizontal distance will the ball travel before striking the fairway?"
+  },
+  {
+    "id": "q_phy_ea770743-5bd",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: options omit metre (m)",
+    "stemPreview": "Unit of distance is …………"
+  },
+  {
+    "id": "q_phy_999abbb9-9c3",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing machine problem context",
+    "stemPreview": "The total work done by the effort"
+  },
+  {
+    "id": "q_phy_da63f940-aa1",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing machine problem context",
+    "stemPreview": "The efficiency of the system"
+  },
+  {
+    "id": "q_phy_5c973914-9b9",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing machine problem context",
+    "stemPreview": "The effort applied"
+  },
+  {
+    "id": "q_phy_5fc4518d-5e2",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: refers to previous question ('in the above')",
+    "stemPreview": "The potential difference across the 1.5 Ω resistor in the above is:"
+  },
+  {
+    "id": "q_phy_99d239a5-4f4",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: refers to previous question ('in the above')",
+    "stemPreview": "The range of the stone in the above is:"
+  },
+  {
+    "id": "q_phy_a53b696a-d4a",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: truncated stem (missing amplitude/rest of question)",
+    "stemPreview": "A body executing a simple harmonic motion has an angular velocity of 22 radians per second. If it has a maximum"
+  },
+  {
+    "id": "q_phy_1caecad6-311",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing graph options",
+    "stemPreview": "Which of the following graphs describes a body that accelerates uniformly with an initial velocity greater than zero?"
+  },
+  {
+    "id": "q_phy_905ebbe6-bb1",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing circuit diagram",
+    "stemPreview": "Calculate the total charge in the circuit"
+  },
+  {
+    "id": "q_phy_a3380c25-7bf",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing circuit diagram",
+    "stemPreview": "Calculate the potential difference across the capacitors in parallel"
+  },
+  {
+    "id": "q_phy_ca775029-0f8",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing graph options",
+    "stemPreview": "Which of the following velocity-time graph does not represent an accelerated motion?"
+  },
+  {
+    "id": "q_phy_c4a2fd63-bb6",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing diagram options",
+    "stemPreview": "Which of the following diagrams correctly illustrates the vibration of air column for second harmonics in an open pipe?"
+  },
+  {
+    "id": "q_phy_82db3425-236",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing velocity-time graphs/options",
+    "stemPreview": "Which of the velocity-time graphs below correctly describes the motion of a body by a force that is equal to the frictional force acting on "
+  },
+  {
+    "id": "q_phy_10ba9cce-daf",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing cooling curve diagram",
+    "stemPreview": "In the experiment in which a molten substance is allowed to cool, the cooling curve shown above was obtained. The temperature 60 o C is know"
+  },
+  {
+    "id": "q_phy_42e41340-e5c",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing half-life decay graphs/options",
+    "stemPreview": "Which of the following graphs is correct for the decay of a radioactive substance with a half-life of 2 years?"
+  },
+  {
+    "id": "q_phy_d8ff02c6-902",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing temperature-time graphs/options",
+    "stemPreview": "The identical cups containing the same volume of water at 45 ∘ C and 5 ∘ C are left in a room a 25 ∘ C. which of the following graphs correc"
+  },
+  {
+    "id": "q_phy_20494431-db1",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing diagram/context for ball on plank",
+    "stemPreview": "The normal force on the ball is"
+  },
+  {
+    "id": "q_phy_bb2e58a9-a91",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing diagram/context for ball on plank",
+    "stemPreview": "The net force on the ball along the plank is"
+  },
+  {
+    "id": "q_phy_8faf7520-e6e",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing wave diagram",
+    "stemPreview": "Determine the values of the amplitude and wavelength , respectively of the wave"
+  },
+  {
+    "id": "q_phy_ba78f164-670",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing wave diagram",
+    "stemPreview": "Determine the speed of the wave"
+  },
+  {
+    "id": "q_phy_11113e8d-557",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing diagram and truncated stem",
+    "stemPreview": "A ball is dropped and it hits the floor at a point"
+  },
+  {
+    "id": "q_phy_41f4c30e-b5a",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing energy-level diagram",
+    "stemPreview": "Calculate the first activation energy of the atom. . $ h=8.6 x 1044 Js;o V=1.6 x 10-10 C; c = 3.0 x 108 ms-1 $"
+  },
+  {
+    "id": "q_phy_89457635-728",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing energy-level diagram",
+    "stemPreview": "If the atom de-activates from n = 2, the wavelength of the emitted radiation is"
+  },
+  {
+    "id": "q_phy_385d11a4-083",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing circuit diagram",
+    "stemPreview": "Calculate the current, I."
+  },
+  {
+    "id": "q_phy_fb1c5ff9-73c",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing projectile context/diagram",
+    "stemPreview": "Calculate the speed of projection."
+  },
+  {
+    "id": "q_phy_dd3268e6-b27",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing projectile context/diagram",
+    "stemPreview": "Determine the potential energy of the body at the maximum height of its motion."
+  },
+  {
+    "id": "q_phy_fb610adc-e10",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing barometer diagram",
+    "stemPreview": "The diagram illustrates a simple barometer. Which distance measures the atmospheric pressure?"
+  },
+  {
+    "id": "q_phy_767b6efc-51d",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing lens diagram",
+    "stemPreview": "The Lens illustrated can best be described as a"
+  },
+  {
+    "id": "q_phy_9fa8a3d6-ec5",
+    "currentSubjectCode": "PHY",
+    "wrongSubject": "BROKEN: missing three-pin plug diagram",
+    "stemPreview": "The diagrams illustrates the wire connections to a three-pin plug. The wires P, Q and R respectively are:"
   }
 ]
