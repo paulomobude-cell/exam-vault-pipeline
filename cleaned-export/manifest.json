@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 51171,
-    "remainingToLabel": 22495,
+    "manuallyLabeled": 56591,
+    "remainingToLabel": 17075,
     "batchFiles": 52,
-    "wrongSubjectFlags": 934
+    "wrongSubjectFlags": 1109
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -51,13 +51,13 @@
       "subjectCode": "MTH",
       "netNewQuestions": 5420,
       "skippedAlreadyInEduprep": 1267,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 5420,
       "batchFiles": [
         "batches/MTH-batch-001.json",
         "batches/MTH-batch-002.json",
         "batches/MTH-batch-003.json"
       ],
-      "remainingToLabel": 5420
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "CHM",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T14:30:34.051472+00:00"
+  "updatedAt": "2026-12-29T14:36:20.765064+00:00"
 }

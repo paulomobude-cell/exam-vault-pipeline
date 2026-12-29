@@ -5340,6 +5340,1056 @@
     "stemPreview": "The amount of money charged for a ____________"
   },
   {
+    "id": "q_mth_cb100ed2-efd",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing exponent in -2x^{}",
+    "stemPreview": "If −2x^{} +6x^{2} +17x - 21 is divided by (x+1), then the remainder is"
+  },
+  {
+    "id": "q_mth_8fdedce5-38b",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing percentage loss and selling price typo",
+    "stemPreview": "A trader bought goats for ₦4,000 each. He sold them for ₦18,000 at a loss of . How many goats did he buy?"
+  },
+  {
+    "id": "q_mth_e69e8f2d-5a0",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing fraction slashes in equation",
+    "stemPreview": "Solve the following equation: 2(2r−1) - 5/3 = 1(r+2)"
+  },
+  {
+    "id": "q_mth_317fad83-628",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing fraction slashes (13, 23)",
+    "stemPreview": "Three brothers in a business deal share the profit at the end of a contract. The first received 13\nof the profit and the second 23\nof the re"
+  },
+  {
+    "id": "q_mth_e6eb7340-2dd",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: corrupted formula in stem",
+    "stemPreview": "If the volume of a frustrum is given as V=πh/3(R 2 2</sup), find dV/dR\n."
+  },
+  {
+    "id": "q_mth_a31cd04e-d9b",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing fraction slash (13 instead of 1/3)",
+    "stemPreview": "Solve for t in the equation 3/4\nt + 13\n(21 - t) = 11"
+  },
+  {
+    "id": "q_mth_f9a87d22-a61",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: exponent typo 4x^{23} instead of 4x^3",
+    "stemPreview": "Divide 4x^{23} - 3x + 1 by 2x - 1"
+  },
+  {
+    "id": "q_mth_d0e725dd-d9a",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "Biology: cell organelles (mitochondrion)",
+    "stemPreview": "The powerhouse of the cell is the:"
+  },
+  {
+    "id": "q_mth_e532cdfd-d63",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "Biology: circulatory organ (heart)",
+    "stemPreview": "Which organ pumps blood around the body?"
+  },
+  {
+    "id": "q_mth_559d75ba-187",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "Physics: vector quantity (velocity)",
+    "stemPreview": "Which of these is a vector quantity?"
+  },
+  {
+    "id": "q_mth_382285ce-19f",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "Biology: photosynthesis",
+    "stemPreview": "The main gas used in photosynthesis is:"
+  },
+  {
+    "id": "q_mth_fafe3e30-1b8",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing problem statement/table for proportionality",
+    "stemPreview": "What is the constant of proportionality?"
+  },
+  {
+    "id": "q_mth_7b6eb627-b3a",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing train speed/context passage",
+    "stemPreview": "How far will the train go in 45 secs?"
+  },
+  {
+    "id": "q_mth_f28c219d-794",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: corrupted formula; expression does not match options",
+    "stemPreview": "2Ö2 – 3**/**3 + Ö8"
+  },
+  {
+    "id": "q_mth_46b5ff7a-733",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing question prompt and mismatched options",
+    "stemPreview": "Exact value : 25 m, Approximate Measurement: 5.5 m"
+  },
+  {
+    "id": "q_mth_9ad9884f-968",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: asks for first significant figure but options are rounded values",
+    "stemPreview": "What is the first significant figure of 46.057?"
+  },
+  {
+    "id": "q_mth_626c9fb7-6e6",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing second equation / unfactorable quadratic over reals",
+    "stemPreview": "Solve these equations by factoring x: y = x^{2} – 5x + 7"
+  },
+  {
+    "id": "q_mth_86384e9a-c08",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing frequency table",
+    "stemPreview": "Determine ∑f"
+  },
+  {
+    "id": "q_mth_f884e5a0-3d2",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing frequency table",
+    "stemPreview": "∑fd, if d = X – A"
+  },
+  {
+    "id": "q_mth_a98aa9ac-4ce",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing frequency table",
+    "stemPreview": "Mean X҄, as X҄ = A + ∑fd/∑f"
+  },
+  {
+    "id": "q_mth_f3b0ba62-062",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing data/table for variance",
+    "stemPreview": "What is the Variance?"
+  },
+  {
+    "id": "q_mth_936c9e38-b0c",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing data/table for standard deviation",
+    "stemPreview": "What is the Standard Variation?"
+  },
+  {
+    "id": "q_mth_165b9ac4-9a9",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: corrupted exponent; 8.325 x 10^2 does not match any option",
+    "stemPreview": "Express in their natural form 8.325 x 10^{2}"
+  },
+  {
+    "id": "q_mth_008a6f39-8b9",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: option A formula stripped/corrupted ($x 3$)",
+    "stemPreview": "Solve the quadratic inequality $x^{2} - 9 > 0$."
+  },
+  {
+    "id": "q_mth_3c870e9d-4a2",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: option A formula stripped/corrupted ($x 2$)",
+    "stemPreview": "The solution set of $x^{2} + x - 6 > 0$ is"
+  },
+  {
+    "id": "q_mth_0ae45a79-b6f",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing upper bound in set U",
+    "stemPreview": "If U = {x : x is an integer and 1 ≤ x ≤ } E1 = {x: x is a multiple of 3} E2 = {x: x is a multiple of 4} and an integer is picked at random f"
+  },
+  {
+    "id": "q_mth_6b0d21f9-af7",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: OCR typo sin 3o instead of sin 30°",
+    "stemPreview": "Evaluate ($\\sin$45o + $\\sin$3o ) in surd form"
+  },
+  {
+    "id": "q_mth_a6e716da-61a",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram showing angle x",
+    "stemPreview": "Given the quadrilateral RSTO inscribed in the circle with O as centre. Find the size angle x and given RST = 60o"
+  },
+  {
+    "id": "q_mth_43828083-7d7",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing data table/distribution",
+    "stemPreview": "What is the probability of selecting a student from the group that scored 2 or 3"
+  },
+  {
+    "id": "q_mth_7e54337c-b97",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: OCR typo 0°S instead of θ°S",
+    "stemPreview": "What is the circumference of latitude 0$^o$S if R is the radius of the earth?"
+  },
+  {
+    "id": "q_mth_651654a6-98c",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing figure/diagram",
+    "stemPreview": "In this fiqure, PQ = PR = PS and SRT = 68$^o$. Find QPS"
+  },
+  {
+    "id": "q_mth_a9778652-7f2",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing pie chart",
+    "stemPreview": "The pie chart shows the income of a civil servant in month. If his monthly income is N6,000. Find his monthly basic salary."
+  },
+  {
+    "id": "q_mth_88eadade-683",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing number line diagram",
+    "stemPreview": "The number line is represented by inequality."
+  },
+  {
+    "id": "q_mth_4ec19bee-171",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing data table or chart",
+    "stemPreview": "Estimate the median."
+  },
+  {
+    "id": "q_mth_e1382de4-8c7",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing data table or chart",
+    "stemPreview": "Estimate the mean"
+  },
+  {
+    "id": "q_mth_2f007f49-163",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: OCR-corrupted formula (l misread as 1/I)",
+    "stemPreview": "If $\\frac{t}{1}$ = $\\sqrt{(\\frac{4\\pi^2}{g}})$, what is the value of g when I = 4.5; t = 5 secs"
+  },
+  {
+    "id": "q_mth_b47bbdbc-391",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing value of y",
+    "stemPreview": "Given that x 2 + y 2 + k = 60 and x = $\\sqrt{10}$ when y = , find the value of k."
+  },
+  {
+    "id": "q_mth_a917eed9-9be",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing frequency table",
+    "stemPreview": "A group of students took a test and the following frequency table shows the scores above Find the mode"
+  },
+  {
+    "id": "q_mth_775ddfa3-460",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing frequency table",
+    "stemPreview": "A group of students took a test and the following frequency table shows the scores above The mean score is"
+  },
+  {
+    "id": "q_mth_1f3fb084-bf1",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing frequency table",
+    "stemPreview": "A group of students took a test and the following frequency table shows the scores above The median score is"
+  },
+  {
+    "id": "q_mth_09268f8b-630",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing statements I, II, III",
+    "stemPreview": "Which of the following is a correct method for constructing an angle of 60 o at Q?"
+  },
+  {
+    "id": "q_mth_2dc54071-e31",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram of regions P, Q, R, S, T",
+    "stemPreview": "Which of the regions P, Q, R, S and T satisfies the following 0 < y < 1, y < x + 2, x < 0"
+  },
+  {
+    "id": "q_mth_38d8c3d2-b72",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing pie chart",
+    "stemPreview": "The annual salary of Mr. Johnson Mohammed for 1989 was N12,000.00. He spent this on agriculture projects, education of his children, food it"
+  },
+  {
+    "id": "q_mth_70e94cad-b7d",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing coordinate diagram",
+    "stemPreview": "Find the coordinates of point B"
+  },
+  {
+    "id": "q_mth_1b9d5638-8ed",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing trials table",
+    "stemPreview": "A bag contains red, black and green identical balls. A ball is picked and replaced. The table shows the result of 100 trials. Find the exper"
+  },
+  {
+    "id": "q_mth_28e8cbc7-209",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing number line diagram",
+    "stemPreview": "Interprete the inequality represented on the number line"
+  },
+  {
+    "id": "q_mth_739098e2-514",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing leading term",
+    "stemPreview": "+ 15b = x (2 + 3b). What is x?"
+  },
+  {
+    "id": "q_mth_5d097165-2c4",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram image1",
+    "stemPreview": "In the diagram, $\\angle QPR=90^{o} .$ If \\includegraphics*[width=0.82in, height=0.25in, keepaspectratio=false]{image1} , find the value of *"
+  },
+  {
+    "id": "q_mth_c75d897d-2f4",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram, /PQ/ = /QR/and /PR/ = /RS/ = /SP/.Calculate the size of $\\angle QRS$."
+  },
+  {
+    "id": "q_mth_ffa54c7d-bf4",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram, PQ//RS,QU//PT and $\\angle PSR=42^{o} .$Find angle *x*."
+  },
+  {
+    "id": "q_mth_d7d26900-ac5",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the figure /PX/=/XQ/,PQ//YZ and XY//QR. Whatis the ratio of the area ofYZQ to area of $\\Delta YZR?$"
+  },
+  {
+    "id": "q_mth_5994a1e1-935",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram, O is thecentre of the circle andPQRS is a cyclic quadrilateral. Find the valueof *x*."
+  },
+  {
+    "id": "q_mth_b6b5c22a-a1b",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "If the perimeter of $\\Delta PQR$ inthe diagram is 24cm, what isthe area of $\\Delta PRS$?"
+  },
+  {
+    "id": "q_mth_d964e66b-a15",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram, PX is atangent to the circle andRST is an equilateral triangle. Calculate $\\angle PTS.$"
+  },
+  {
+    "id": "q_mth_d9edfddd-a6f",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram, $\\angle QPR=60^{o} ,\\, \\, \\angle PQR=50^{o} ,\\, \\, \\angle QRS=2x^{o} ,$$\\angle SRP=3x^{o} ,\\angle UQP=y^{o} $ and $RS//TU$. "
+  },
+  {
+    "id": "q_mth_9da5c6b7-cbf",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram, find the sizeof the angle marked *a*$^{o}$."
+  },
+  {
+    "id": "q_mth_96a4aa97-3d1",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing graph/diagram",
+    "stemPreview": "Find the co-ordinates of point P."
+  },
+  {
+    "id": "q_mth_062b1e49-8a9",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing graph/diagram",
+    "stemPreview": "Find the values of *x* when *y* = 0."
+  },
+  {
+    "id": "q_mth_d20fa3f5-d7b",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing option diagrams",
+    "stemPreview": "Which of the following illustrates the solution of $\\frac{\\left(3x+4\\right)}{2}<x+3?$"
+  },
+  {
+    "id": "q_mth_0a7736ba-bcf",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram/angle data",
+    "stemPreview": "Calculate the perpendicular distance between the parallel sides."
+  },
+  {
+    "id": "q_mth_2be02bc9-b40",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram/angle data",
+    "stemPreview": "Calculate, correct to the nearest cm$^{2}$, the area of the trapezium."
+  },
+  {
+    "id": "q_mth_b5e7c9c7-6ac",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2009\\_q\\_19 \\$ In the diagram, /TP/ = 12cm and it is 6cm from O, the centre. Calculate $\\angle TOP.$"
+  },
+  {
+    "id": "q_mth_89113599-d9b",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2009\\_q\\_21 \\$ In the diagram, IG is parallel to JE, $J\\hat{E}F=120^o$ and $F\\hat{H}G=130^o$. Find the angle marked *t*."
+  },
+  {
+    "id": "q_mth_c0e3461f-9e5",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2009\\_q\\_23 \\$ Find the value of *x* in the diagram."
+  },
+  {
+    "id": "q_mth_a152742e-464",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram, /SQ/ = 4cm, /PT/ = 7cm, /TR/ = 5cm and ST//QR. If /SP/ = *x*cm, find the value of *x*.\\$ 2009\\_q\\_23 \\$"
+  },
+  {
+    "id": "q_mth_ba6a53ff-ad3",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "Find the bearing of *X* from *Y*."
+  },
+  {
+    "id": "q_mth_bf4ef33d-ad2",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "If /XY/ = 50m, how far east of X is Y?"
+  },
+  {
+    "id": "q_mth_0a220d17-d4a",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2009\\_q\\_38 \\$ . In the diagram, angle 200$^{o}$ is subtended at the centre of the circle. Find the value of *x*."
+  },
+  {
+    "id": "q_mth_9c8c2669-f1f",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing pie chart",
+    "stemPreview": "The pie chart shows the distribution of 4320 students who graduated from four departments in a university. Use the information to answer que"
+  },
+  {
+    "id": "q_mth_0ab7293d-64f",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing pie chart",
+    "stemPreview": "The pie chart shows the distribution of 4320 students who graduated from four departments in a university. Use the information to answer que"
+  },
+  {
+    "id": "q_mth_66bf12fd-439",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2009\\_q\\_45 \\$ . From the diagram, which of the following statements is/are correct? I. XQ is a radius of a circle centre Q. II. /XQ/ = /"
+  },
+  {
+    "id": "q_mth_06893940-b2c",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "Find the value of *x* in the diagram. \\$ 2009\\_q\\_46 \\$ ."
+  },
+  {
+    "id": "q_mth_2ce7cfbc-ce0",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing option Venn diagrams",
+    "stemPreview": "Which shaded region in the following diagrams represents $\\left(P\\cup Q\\right)nR?$"
+  },
+  {
+    "id": "q_mth_4d0bd762-fb8",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_3 \\$. In the diagram, $\\angle PSR=22^o,\\angle SPQ=58^o,\\angle PQR=45^o,$ calculate the obtuse angle QRS"
+  },
+  {
+    "id": "q_mth_4c6d6b33-5ff",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing bar chart",
+    "stemPreview": "If 50\\% is the pass mark, how many students passed the test?"
+  },
+  {
+    "id": "q_mth_adc132e7-78c",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing bar chart",
+    "stemPreview": "What percentage of the students had marks ranging from 35 to 50?"
+  },
+  {
+    "id": "q_mth_0dbdcce0-4dc",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_10 \\$. What is the value of *m* in the diagram."
+  },
+  {
+    "id": "q_mth_2e67b5bd-ece",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_11 \\$. In the diagram, QR//ST, /PQ/ = /PR/ and $\\angle PST=75^o$. Find the value of *y*."
+  },
+  {
+    "id": "q_mth_dbe67e68-e7b",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_21 \\$. In the diagram, triangles HKL and HIJ are similar. Which of the following ratios is equal to $\\frac{LH}{JH}$?"
+  },
+  {
+    "id": "q_mth_0dc0521c-82b",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_22 \\$. In the diagram, the tangent MN makes an angle of 55$^{o}$ with the chord PS. If O is the centre of the circle, find $\\ang"
+  },
+  {
+    "id": "q_mth_7a66665c-494",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_31 \\$. In the diagram, O is the centre of the circle. $\\angle SQR=60^o,\\angle SPR=y$ and $\\angle SOR=3x.$ Find the value of $\\le"
+  },
+  {
+    "id": "q_mth_97012ffe-0d6",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_33 \\$. The shaded portion in the diagram is the solution of"
+  },
+  {
+    "id": "q_mth_c569741c-138",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_34 \\$. In the diagram, /EF/ = 8cm, /FG/ = *x* cm, /GH/ = ( *x* + 2) cm, $\\angle EFG=90^o.$ If the area of the shaded portion is "
+  },
+  {
+    "id": "q_mth_419aa5ee-d72",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_35 \\$. In the diagram, GI is tangent to the circle at H. If EF//GI, calculate the size of $\\angle EHF$"
+  },
+  {
+    "id": "q_mth_59c42718-f6e",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "What is the equation of the line described in the table?"
+  },
+  {
+    "id": "q_mth_a36488a0-d04",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_41 \\$. The diagram is net of a right rectangular pyramid. Calculate the total surface area."
+  },
+  {
+    "id": "q_mth_7293bbcd-7a6",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_42 \\$. The diagram shows a rectangular cardboard from which a semi-circle is cut off. Calculate the area of the remaining part."
+  },
+  {
+    "id": "q_mth_052c08b2-b51",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_44 \\$. In the diagram, O is the centre of the circle. Find the value of *x*."
+  },
+  {
+    "id": "q_mth_069c3106-268",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2010\\_q\\_46 \\$. In the diagram, $\\angle WOX=60^o,\\angle YOE=50^o$, and $\\angle OXY=30^o$. What is the bearing of X from Y?"
+  },
+  {
+    "id": "q_mth_8f05ce56-3be",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2011\\_q\\_4 \\$. The diagram shows a cyclic quadrilateral PQRS with its diagonals intersecting at K. Which of the following triangles is si"
+  },
+  {
+    "id": "q_mth_8df9bea1-c3f",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "5. \\$ 2011\\_q\\_5 \\$. In the diagram, OP and OR are radii, /PQ/ = /QR/ and reflex angle POR is 240$^{o}$. Calculate the value of *x.*"
+  },
+  {
+    "id": "q_mth_c7474c18-0d7",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "10. \\$ 2011\\_q\\_10 \\$. Find the size of the angle marked *x* in the diagram."
+  },
+  {
+    "id": "q_mth_afd46ca9-389",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing histogram",
+    "stemPreview": "How many members are in the club?"
+  },
+  {
+    "id": "q_mth_0f9134c3-25d",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing histogram",
+    "stemPreview": "What is their modal age?"
+  },
+  {
+    "id": "q_mth_d4e37dc9-4aa",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2011\\_q\\_23 \\$. In the diagram, $MN//OP,\\angle NMQ=65^o$ and $\\angle QOP=125^o$. What is the size of $\\angle MQR?$"
+  },
+  {
+    "id": "q_mth_129dae45-42f",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing cumulative frequency curve",
+    "stemPreview": "Estimate the median of the data represented on the graph."
+  },
+  {
+    "id": "q_mth_8267fa41-a97",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing cumulative frequency curve",
+    "stemPreview": "What is the 80$^{th}$ percentile?"
+  },
+  {
+    "id": "q_mth_a12a7c51-b0a",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "27. \\$ 2011\\_q\\_27 \\$. From the diagram, which of the following statements are true? I. $m=q$ II. $n=q$ III. $n+p=180^o$ IV. $p+m=180^o$"
+  },
+  {
+    "id": "q_mth_f922be43-c67",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing graph",
+    "stemPreview": "What is the equation of the line of symmetry of the graph?"
+  },
+  {
+    "id": "q_mth_b644caef-71a",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "37. \\$ 2011\\_q\\_37 \\$. In the diagram, STUV is a straight line. $\\angle TSY=\\angle UXY=40^o$ and $\\angle VUW=110^o$. Calculate $\\angle TYW$"
+  },
+  {
+    "id": "q_mth_768c3187-272",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing Venn diagram",
+    "stemPreview": "44. \\$ 2011\\_q\\_44 \\$. The Venn diagram shows the number of students in a class who like reading (R), dancing #@ and swimming (S). How many "
+  },
+  {
+    "id": "q_mth_1d7fc620-7dd",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "47. \\$ 2011\\_q\\_47 \\$. In the diagram, PQ//TS, PR//TU, relex angle QPS = 245$^{o}$, angle PST = 115$^{o}$, angle STU = 65$^{o}$ and angle RP"
+  },
+  {
+    "id": "q_mth_e833be2d-ba2",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing option number lines",
+    "stemPreview": "Illustrate the inequality $-1<3x+5<14$ on a number line."
+  },
+  {
+    "id": "q_mth_049862ae-f6c",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing option number lines",
+    "stemPreview": "Represent the inequality $-7<4x+9=13$ on a number line"
+  },
+  {
+    "id": "q_mth_fc60ee4d-7f3",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2012\\_q\\_18 \\$. In the diagram, $/QR/=10m,/SR/=8m,\\angle QPS=30^o,\\angle QRP=90^o$ and $/PS/=x$. Find *x*."
+  },
+  {
+    "id": "q_mth_571916f4-bc2",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2012\\_q\\_20 \\$. In the diagram, O is the centre of the circle PQRS and $\\angle POR=x^o$, find *x*."
+  },
+  {
+    "id": "q_mth_e2ebaf00-945",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2012\\_q\\_21 \\$. The diagram is the O. If $\\angle SPR=2m$ and $\\angle SQR=n$, express *m* in terms of *n*."
+  },
+  {
+    "id": "q_mth_db3da33b-7dc",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2012\\_q\\_22 \\$. In the diagram, $MQ//RS,\\angle TUV=70^o,\\angle RLV=30^o$. Find the value of *x*."
+  },
+  {
+    "id": "q_mth_b91b63db-604",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2012\\_q\\_23 \\$. In the dagram, MN, PQ and RS and three intersecting straight lines. Which of the following statement(s) is/are true? I. $"
+  },
+  {
+    "id": "q_mth_d7ccc682-b1c",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2012\\_q\\_26 \\$. The positions of three ships P, Q and R at sea are illustrated in the diagram. The arrows indicate the North direction. T"
+  },
+  {
+    "id": "q_mth_2be88241-de5",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing frequency table",
+    "stemPreview": "How many students are the class?"
+  },
+  {
+    "id": "q_mth_0afdcae5-c5e",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing frequency table",
+    "stemPreview": "Calculate the mean of the distribution"
+  },
+  {
+    "id": "q_mth_7b6fcee4-832",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing frequency table",
+    "stemPreview": "What is the median of the distribution?"
+  },
+  {
+    "id": "q_mth_ba8c4cf7-4b7",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2012\\_q\\_36 \\$. In the diagram, MN//PO, $\\angle PMN=112^o,\\angle NOP=37^o$ and $\\angle MPN=y.$ Find the value of *y*."
+  },
+  {
+    "id": "q_mth_a7e82cf6-095",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2012\\_q\\_41 \\$. The diagram is a circle with centre O. PRST are points on the circle. Find the value of $\\angle PRS$."
+  },
+  {
+    "id": "q_mth_1dc69149-1f7",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2012\\_q\\_42 \\$. The diagram is a circle of radius /OQ/ = 4cm. TR is a tangent to the circle at R. If TPO = 120$^{o}$, find /PQ/."
+  },
+  {
+    "id": "q_mth_71ccf6c3-579",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2012\\_q\\_44 \\$. In the diagram, $/SR/=/QR/,\\angle SRP=65^o$ and $\\angle RPQ=48^o$, find $\\angle PRQ$."
+  },
+  {
+    "id": "q_mth_a9420ac6-1af",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2012\\_q\\_47 \\$. The diagram is a polygon. Find the largest of its interior angles."
+  },
+  {
+    "id": "q_mth_bdc7b6e3-42b",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing option number lines",
+    "stemPreview": "Which of the following lines represents the solution of the inequality $7x<9x-4?$"
+  },
+  {
+    "id": "q_mth_70eda98a-71a",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2013\\_q\\_19 \\$. In the diagram, $\\overline{VX}$ is a tangent to the circle UYW at W. If WY//UV, $\\angle UYW=95^o$ and$\\angle UWY=46^o$, f"
+  },
+  {
+    "id": "q_mth_a82499d9-143",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2013\\_q\\_22 \\$. Find the value of *m* in the diagram."
+  },
+  {
+    "id": "q_mth_48f8a562-a70",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2013\\_q\\_23 \\$. In the diagram, O is the centre of the circle, OM{ extbar}{ extbar}XZ and $\\angle ZOM=25^o$. Calculate $\\angle XYZ$."
+  },
+  {
+    "id": "q_mth_3d643dcd-289",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing histogram/table",
+    "stemPreview": "Estimate the mode of the distribution."
+  },
+  {
+    "id": "q_mth_6995fa92-411",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing histogram/table",
+    "stemPreview": "What is the median class?"
+  },
+  {
+    "id": "q_mth_7690cabf-ac7",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "How many textbooks are for the Technical class?"
+  },
+  {
+    "id": "q_mth_0312b626-c51",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "What percentage of the total number of textbooks belongs to Science?"
+  },
+  {
+    "id": "q_mth_195895b4-ad4",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2013\\_q\\_39 \\$. In the diagram, PQ is a straight line. Calculate the value of the angle labelled 2 *y*."
+  },
+  {
+    "id": "q_mth_abc0690d-ac8",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2013\\_q\\_43 \\$. In the diagram, $\\overline{ST}//\\overline{PQ},$ reflex angle ${SQR =\\ }198^o$ and $\\angle RQP=72^o$. Find the value of *y"
+  },
+  {
+    "id": "q_mth_a761c9f3-69d",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing Venn diagram",
+    "stemPreview": "\\$ 2013\\_q\\_44 \\$. Using the Venn diagram, find $n\\left(XnY'\\right)$."
+  },
+  {
+    "id": "q_mth_767cef4e-d18",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing option number lines",
+    "stemPreview": "Which of the following number lines represents the solution to the inequality: $-9=\\frac{2}{3}x-7<5?$"
+  },
+  {
+    "id": "q_mth_7ea70f2e-fce",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2014\\_q\\_8 \\$. In the diagram, the value of *x* + *y* = 220$^{o}$. find the value of *n*."
+  },
+  {
+    "id": "q_mth_fa0758d7-1ea",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2014\\_q\\_15 \\$. In the diagram, $\\angle QPT=\\angle PTS=90^o,\\angle PQR=110^o$ and $\\angle TRS=20^o$. Find the size of the obtuse angle QR"
+  },
+  {
+    "id": "q_mth_29f32a11-16f",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2014\\_q\\_20 \\$. In the diagram, PQR is a straight line, $\\left(m+n\\right)=120^o$ and $\\left(n+r\\right)=100^o.$ Find $\\left(m+r\\right).$"
+  },
+  {
+    "id": "q_mth_b68755a9-d99",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "Find the value of *x*."
+  },
+  {
+    "id": "q_mth_8c5f2ab6-e17",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "Calculate the value of *y*."
+  },
+  {
+    "id": "q_mth_6c6b7bbe-c27",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing graph/diagram",
+    "stemPreview": "What are the coordinates of the point S?"
+  },
+  {
+    "id": "q_mth_d6c07a13-784",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing graph/diagram",
+    "stemPreview": "Find the minimum value of *y*."
+  },
+  {
+    "id": "q_mth_ee765599-83b",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing part of question stem",
+    "stemPreview": "A ship sails *x*km due north to F. Find the bearing of F from the starting point."
+  },
+  {
+    "id": "q_mth_9d3b8f4a-492",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2014\\_q\\_32 \\$. In the figure, PQ is a tangent to the circle at R and UT is parallel to PQ. If $\\angle TRQ=x^o$, find $\\angle URT$ in ter"
+  },
+  {
+    "id": "q_mth_277ac3c3-9fb",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2014\\_q\\_41 \\$. Determine the value of *m* in the diagram."
+  },
+  {
+    "id": "q_mth_02fe243c-237",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2014\\_q\\_44 \\$. In the diagram, O is the centre of the circle, $\\overline{PR}$ is a tangent to the circle at Q and $\\angle SOQ=86^o$. Cal"
+  },
+  {
+    "id": "q_mth_a18e9476-95c",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2015\\_q\\_16 \\$. In the diagram, O is the centre of the circle. If PQ//RS and angle ONS = 140$^{o}$, find the size of angle POM."
+  },
+  {
+    "id": "q_mth_30a18eb4-db0",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2015\\_q\\_17 \\$. In the diagram, PTR is a tangent to the centre O. If angle TON = 108$^{o}$, calculate the size of angle PTN."
+  },
+  {
+    "id": "q_mth_b9eb0556-885",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2015\\_q\\_18 \\$. In the diagram, $PQ//RT,QR//SU,\\angle PQR=48^o$ and $\\angle RTS=X$. Find the value of *X. *"
+  },
+  {
+    "id": "q_mth_5a28897f-666",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "Calculate the value of angle PTR."
+  },
+  {
+    "id": "q_mth_b9b4a339-021",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "Find the size of angle PRS"
+  },
+  {
+    "id": "q_mth_2b4d4764-e0d",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2015\\_q\\_30 \\$. In the diagram, $VW//YZ,\\left|WX\\right|=6cm,\\left|XY\\right|=16cm,\\left|YZ\\right|=20cm$ and $\\left|ZX\\right|=12cm$. Calcul"
+  },
+  {
+    "id": "q_mth_13c23d4b-9aa",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2015\\_q\\_33 \\$. In the diagram, $\\overline{QT}$ and $\\overline{PR}$ are straight lines, $\\angle ROS=\\left(3n-20m\\right),\\angle SOT=n,\\ang"
+  },
+  {
+    "id": "q_mth_e2c9c41d-364",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing option number lines",
+    "stemPreview": "Illustrate graphically, the solution of $\\frac{y}{2}+\\frac{1}{8}>\\frac{5y}{8}$"
+  },
+  {
+    "id": "q_mth_93682572-1c6",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing Venn diagram",
+    "stemPreview": "\\$ 2015\\_q\\_42 \\$. Describe the shaded portion in the diagram."
+  },
+  {
+    "id": "q_mth_e3b1b2ab-246",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing option Venn diagrams",
+    "stemPreview": "Consider the following statements: X: Locally manufactured tyres are attractive. Y: Many locally manufactured tyres do not last long. Denoti"
+  },
+  {
+    "id": "q_mth_4b769b30-b23",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing option number lines",
+    "stemPreview": "Which of the following number lines illustrates the solution of the inequality $4=\\frac{1}{3}\\left(2x-1\\right)<5?$"
+  },
+  {
+    "id": "q_mth_e692dfb3-f7a",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2016\\_q\\_18 \\$. In the diagram, $\\overline{YW}$ is tangent to the circle at *X,* $\\left|UV\\right|=\\left|VX\\right|$ and $\\angle VXW=50^o$,"
+  },
+  {
+    "id": "q_mth_aa0eb117-534",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2016\\_q\\_19 \\$. In the diagram, $\\overline{PF},\\overline{QT},\\overline{RG}$ intersect at *S* and $PG//RG$. If $\\angle SPQ=113^o$ and $\\an"
+  },
+  {
+    "id": "q_mth_78fa2ad0-edf",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2016\\_q\\_20 \\$. In the diagram, $\\angle XOZ={\\left(10m\\right)}^o$ and $\\angle XWZ=m^o$find the value of *m*"
+  },
+  {
+    "id": "q_mth_a49237d6-7da",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2016\\_q\\_22 \\$. In the diagram, $TS$ is tangent to the circle at *S,* $\\left|PR\\right|=\\left|SR\\right|$ and $\\angle PQR=117^o$, Find the "
+  },
+  {
+    "id": "q_mth_561c7b35-e96",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2016\\_q\\_23 \\$. In the diagram, $PR//SV//WY,{TX//QY, \\angle \\ }{PQT =\\ }48^o$ and $\\angle TXW=60^o$, Find $\\angle TQU$."
+  },
+  {
+    "id": "q_mth_5989cc01-c04",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2016\\_q\\_26 \\$. In the diagram, $TX$ is perpendicular to $UW,\\left|UX\\right|=1cm$and $\\left|TX\\right|=\\left|WX\\right|=\\sqrt{13}cm.$, Find"
+  },
+  {
+    "id": "q_mth_a1ba49f7-14f",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing pie chart",
+    "stemPreview": "\\$ 2016\\_q\\_30 \\$. The figure is a pie chart which represents the expenditure of a family in a year. If the total income of the family was L"
+  },
+  {
+    "id": "q_mth_993a3c1f-2f9",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2016\\_q\\_36 \\$. In the diagram, MOPQ is a trapezium with QP//MO, MQ//NP, NQ//OP, /QP/ = 9cm and the height of $?QNP=6cm,$ calculate the a"
+  },
+  {
+    "id": "q_mth_647d416e-c46",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing Venn diagram",
+    "stemPreview": "\\$ 2016\\_q\\_38 \\$. Examine $M'nN$ from the Venn diagram."
+  },
+  {
+    "id": "q_mth_e01b0f02-8a1",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2016\\_q\\_41 \\$. In the diagram, O is the centre of the circle, $\\angle QPS=100^o,\\angle PSQ=60^o$ and $\\angle QRS=80^o$. Calculate $\\angl"
+  },
+  {
+    "id": "q_mth_4f2cd60d-a9a",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing cumulative frequency curve",
+    "stemPreview": "\\$ 2016\\_q\\_45 \\$. Find the lower quartile of the distribution illustrated by the cumulative frequency curve."
+  },
+  {
+    "id": "q_mth_20b95b5e-f01",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2016\\_q\\_50 \\$. From the diagram, which of the following is true?"
+  },
+  {
+    "id": "q_mth_9765757b-39e",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2018\\_q\\_16 \\$. In the diagram, which of the following ratios is equal to $\\frac{\\left|PN\\right|}{\\left|PQ\\right|}?$"
+  },
+  {
+    "id": "q_mth_d48b79a8-815",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2018\\_q\\_17 \\$. In the diagram, PS and RS are tangents to the circle centre O, $\\angle PSR=70^o,\\angle POR=m$ and $\\angle PQR=n,$ find $\\"
+  },
+  {
+    "id": "q_mth_aeadbe6d-cbb",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2018\\_q\\_18 \\$. Find the value of *t* in the diagram."
+  },
+  {
+    "id": "q_mth_0e671e1b-da5",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2018\\_q\\_19 \\$. In the diagram, PR is the tangent to the circle Q, $QT//RS,\\angle SQR=35^o$ and $\\angle RSQ=50^o,$ find the value of $\\an"
+  },
+  {
+    "id": "q_mth_a180fb31-cdc",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing option number lines",
+    "stemPreview": "The solution of $x+2=2x+1$ is illustrated as"
+  },
+  {
+    "id": "q_mth_627d5fbc-fa0",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2018\\_q\\_40 \\$. The diagram shows a trapezium inscribed in a semi-circle. If O is the mid-point of WZ and /WX/ = /XY/=/YZ/, calculate the"
+  },
+  {
+    "id": "q_mth_a4e595a3-52f",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2018\\_q\\_47 \\$. In the diagram, PQ//RS. Find *x* in terms of *y* and *z*."
+  },
+  {
+    "id": "q_mth_ea3a634b-80a",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2022\\_q\\_19 \\$. In the diagram, $\\left|XY\\right|=\\left|YZ\\right|$ and $\\angle XYZ=130^o$. Find the value of *y*."
+  },
+  {
+    "id": "q_mth_d17a0b57-9e6",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2022\\_q\\_25 \\$. In the diagram, $\\angle WZY$ and $\\angle WYX$ are right angles. Find the perimeter of WXYZ."
+  },
+  {
+    "id": "q_mth_2f79e852-46e",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2022\\_q\\_27 \\$. In the diagram *MRW *and *MNST* are straight lines. $\\left|MN\\right|=\\left|NR\\right|,\\angle {MNR =\\ }110^o$ and $\\angle W"
+  },
+  {
+    "id": "q_mth_5794dd67-0ff",
+    "currentSubjectCode": "MTH",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "\\$ 2022\\_q\\_36 \\$. In the diagram, triangle MNR is inscribed in circle MNR and $\\overline{PQ}$ is a straight line. If $\\angle PMR=41^o$ and "
+  },
+  {
     "id": "q_phe_d1293b9a-6de",
     "currentSubjectCode": "PHE",
     "wrongSubject": "Broken question: all four options are factually correct",
