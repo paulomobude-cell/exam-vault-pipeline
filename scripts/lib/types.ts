@@ -3,6 +3,7 @@ export type ExamBody = "JAMB" | "WAEC" | "NECO" | "POST_UTME";
 export type HarvesterSource =
   | "public-classroom"
   | "github-datasets"
+  | "schoolngr"
   | "wp-portals"
   | "myschoolgist"
   | "passnownow"

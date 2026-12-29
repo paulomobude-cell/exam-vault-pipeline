@@ -3,6 +3,7 @@ import crypto from "node:crypto";
 import { appendRunHistory, loadCursors, VaultIngestor } from "./lib/git-vault.js";
 import { closeSharedBrowser, ensureProxyPoolReady, loadRuntimeConfigSync } from "./lib/http.js";
 import { harvestGithubDatasets } from "./harvesters/github-repos.js";
+import { harvestSchoolNgrClassroom } from "./harvesters/schoolngr-classroom.js";
 import { harvestWaecElearning } from "./harvesters/waec-elearning.js";
 import { harvestWaybackArchive } from "./harvesters/wayback-archive.js";
 import { harvestWpExamPortals } from "./harvesters/wp-exam-portals.js";
@@ -52,6 +53,7 @@ async function main() {
     hasActiveStrictWafCursor &&
     sourceMode !== "inbox" &&
     sourceMode !== "github-datasets" &&
+    sourceMode !== "schoolngr" &&
     sourceMode !== "wp-portals"
   ) {
     await ensureProxyPoolReady();
@@ -101,6 +103,18 @@ async function main() {
         clonesLinked += wb.clonesLinked;
         keyConflicts += wb.keyConflicts;
         if (wb.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "schoolngr") {
+        const s = await harvestSchoolNgrClassroom(ingestor, {
+          maxPagesThisRun: explicitMaxPages ? maxPages : 600,
+          pagesPerSubjectSlice: 60,
+          concurrency: 4,
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
       } else if (adapter === "wp-portals") {
         const s = await harvestWpExamPortals(ingestor, {
           maxPagesThisRun: Math.max(20, Math.floor(maxPages / 2)),

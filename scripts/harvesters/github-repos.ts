@@ -77,6 +77,7 @@ const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
   { cursorKey: "gh:veetech:examPaperJamb", rawUrl: "https://raw.githubusercontent.com/Charletontech/veetech-server/main/services/examPaperJamb.json", defaultExam: "JAMB" },
   { cursorKey: "gh:veetech:examPaper", rawUrl: "https://raw.githubusercontent.com/Charletontech/veetech-server/main/services/examPaper.json", defaultExam: "JAMB" },
   { cursorKey: "gh:static-db:chemistry", rawUrl: "https://raw.githubusercontent.com/ProdevappOFFICIAL/static-db/main/chemistry.json", defaultSubject: "CHM", defaultExam: "JAMB" },
+  { cursorKey: "gh:aceutme:scraped-questions", rawUrl: "https://raw.githubusercontent.com/RUTH-BOT-TECH/aceutme/main/src/data/scraped-questions.json", defaultExam: "JAMB" },
 ];
 
 const SAM_OYE_ALL_QUES_PY_CURSOR = "gh:sam-oye:all-ques-py:v3.9";
