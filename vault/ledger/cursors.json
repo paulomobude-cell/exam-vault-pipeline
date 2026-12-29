@@ -2077,10 +2077,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 2,
-    "totalHarvested": 5,
-    "status": "active",
-    "updatedAt": "2026-12-29T09:40:16.002Z"
+    "nextPage": 3,
+    "totalHarvested": 10,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:42:49.840Z"
   },
   {
     "cursorKey": "gh-disc-repo:apreezofficial/beceyy-prep:__ALL__",
@@ -2143,5 +2143,55 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-29T10:10:31.040Z",
     "updatedAt": "2026-12-29T09:40:31.040Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:nasiru4177/My_project:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:42:51.402Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:UniterInovar/WAEC-NECO-JAMB-IGCSE-past-questions:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:42:52.017Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:CAMPUSMATES12/EYES-OF-3080-enquiry:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:42:52.365Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Victorr204/Exam-sharp-school:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:42:52.677Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:ao-kamal/passkey-scraper:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:42:53.015Z"
   }
 ]
