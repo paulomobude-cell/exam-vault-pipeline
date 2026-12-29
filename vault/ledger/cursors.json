@@ -1705,206 +1705,6 @@
     "updatedAt": "2026-12-29T09:26:15.551Z"
   },
   {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-acc.json",
-    "source": "github-datasets",
-    "subjectCode": "ACC",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 4631,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:26:20.395Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-agr.json",
-    "source": "github-datasets",
-    "subjectCode": "AGR",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 3475,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:26:31.556Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-bio.json",
-    "source": "github-datasets",
-    "subjectCode": "BIO",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 5014,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:26:42.815Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-chem.json",
-    "source": "github-datasets",
-    "subjectCode": "CHM",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 4643,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:26:49.105Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-civ.json",
-    "source": "github-datasets",
-    "subjectCode": "CIV",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 744,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:26:50.533Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-com.json",
-    "source": "github-datasets",
-    "subjectCode": "COM",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 3741,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:26:57.307Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-crs.json",
-    "source": "github-datasets",
-    "subjectCode": "CRS",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 5311,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:27:07.563Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-eco.json",
-    "source": "github-datasets",
-    "subjectCode": "ECO",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 4846,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:27:15.880Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-eng.json",
-    "source": "github-datasets",
-    "subjectCode": "ENG",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 5890,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:27:37.915Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-geo.json",
-    "source": "github-datasets",
-    "subjectCode": "GEO",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 4333,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:27:47.496Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-gov.json",
-    "source": "github-datasets",
-    "subjectCode": "GOV",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 1897,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:27:57.946Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-irs.json",
-    "source": "github-datasets",
-    "subjectCode": "IRS",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 554,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:27:58.848Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-lhm.json",
-    "source": "github-datasets",
-    "subjectCode": "ENG",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:27:58.962Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-lit-marriage-of-anansewa.json",
-    "source": "github-datasets",
-    "subjectCode": "LIT",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 52,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:27:59.277Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-lit.json",
-    "source": "github-datasets",
-    "subjectCode": "LIT",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 2673,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:04.967Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-math.json",
-    "source": "github-datasets",
-    "subjectCode": "MTH",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 5167,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:08.071Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-phy.json",
-    "source": "github-datasets",
-    "subjectCode": "PHY",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 5614,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:15.924Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-w2w.json",
-    "source": "github-datasets",
-    "subjectCode": "ENG",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:16.077Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-waec-eng.json",
-    "source": "github-datasets",
-    "subjectCode": "ENG",
-    "examBody": "WAEC",
-    "nextPage": 1,
-    "totalHarvested": 288,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:18.755Z"
-  },
-  {
-    "cursorKey": "gh-tree:calix02-UTME-HOST:questions-waec-math.json",
-    "source": "github-datasets",
-    "subjectCode": "MTH",
-    "examBody": "WAEC",
-    "nextPage": 1,
-    "totalHarvested": 200,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:19.209Z"
-  },
-  {
     "cursorKey": "gh-tree:calix02-UTME-HOST:__ALL__",
     "source": "github-datasets",
     "subjectCode": "MULTI",
@@ -1913,76 +1713,6 @@
     "totalHarvested": 59073,
     "status": "completed",
     "updatedAt": "2026-12-29T09:28:19.210Z"
-  },
-  {
-    "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_chemistry_jamb.json",
-    "source": "github-datasets",
-    "subjectCode": "CHM",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 20,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:19.714Z"
-  },
-  {
-    "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_chemistry_waec.json",
-    "source": "github-datasets",
-    "subjectCode": "CHM",
-    "examBody": "WAEC",
-    "nextPage": 1,
-    "totalHarvested": 55,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:20.053Z"
-  },
-  {
-    "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_english_jamb.json",
-    "source": "github-datasets",
-    "subjectCode": "ENG",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 50,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:20.740Z"
-  },
-  {
-    "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_english_waec.json",
-    "source": "github-datasets",
-    "subjectCode": "ENG",
-    "examBody": "WAEC",
-    "nextPage": 1,
-    "totalHarvested": 34,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:21.215Z"
-  },
-  {
-    "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_math_jamb.json",
-    "source": "github-datasets",
-    "subjectCode": "MTH",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 50,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:21.432Z"
-  },
-  {
-    "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_physics_jamb.json",
-    "source": "github-datasets",
-    "subjectCode": "PHY",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 20,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:21.604Z"
-  },
-  {
-    "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_physics_waec.json",
-    "source": "github-datasets",
-    "subjectCode": "PHY",
-    "examBody": "WAEC",
-    "nextPage": 1,
-    "totalHarvested": 25,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:21.793Z"
   },
   {
     "cursorKey": "gh-tree:SheriffMudasir-exam-ai:__ALL__",
@@ -1995,46 +1725,6 @@
     "updatedAt": "2026-12-29T09:28:21.794Z"
   },
   {
-    "cursorKey": "gh-tree:lahan-jamb-js:src/scraper/past-questions/chemistry.min.js",
-    "source": "github-datasets",
-    "subjectCode": "CHM",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 1108,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:23.972Z"
-  },
-  {
-    "cursorKey": "gh-tree:lahan-jamb-js:src/scraper/past-questions/english.min.js",
-    "source": "github-datasets",
-    "subjectCode": "ENG",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 1735,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:40.919Z"
-  },
-  {
-    "cursorKey": "gh-tree:lahan-jamb-js:src/scraper/past-questions/mathematics.min.js",
-    "source": "github-datasets",
-    "subjectCode": "MTH",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 1339,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:42.111Z"
-  },
-  {
-    "cursorKey": "gh-tree:lahan-jamb-js:src/scraper/past-questions/physics.min.js",
-    "source": "github-datasets",
-    "subjectCode": "PHY",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 994,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:43.625Z"
-  },
-  {
     "cursorKey": "gh-tree:lahan-jamb-js:__ALL__",
     "source": "github-datasets",
     "subjectCode": "MULTI",
@@ -2043,56 +1733,6 @@
     "totalHarvested": 5176,
     "status": "completed",
     "updatedAt": "2026-12-29T09:28:43.626Z"
-  },
-  {
-    "cursorKey": "gh-tree:GbotemiB-waec-neco:data/YOR/2010/2010.csv",
-    "source": "github-datasets",
-    "subjectCode": "YOR",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:44.110Z"
-  },
-  {
-    "cursorKey": "gh-tree:GbotemiB-waec-neco:data/YOR/2011/2011.csv",
-    "source": "github-datasets",
-    "subjectCode": "YOR",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:44.209Z"
-  },
-  {
-    "cursorKey": "gh-tree:GbotemiB-waec-neco:data/YOR/2012/2012.csv",
-    "source": "github-datasets",
-    "subjectCode": "YOR",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:44.302Z"
-  },
-  {
-    "cursorKey": "gh-tree:GbotemiB-waec-neco:data/YOR/2013/2013.csv",
-    "source": "github-datasets",
-    "subjectCode": "YOR",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:44.394Z"
-  },
-  {
-    "cursorKey": "gh-tree:GbotemiB-waec-neco:data/igbo_questions/IGBO.csv",
-    "source": "github-datasets",
-    "subjectCode": "IGB",
-    "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "status": "completed",
-    "updatedAt": "2026-12-29T09:28:44.502Z"
   },
   {
     "cursorKey": "gh-tree:GbotemiB-waec-neco:__ALL__",
@@ -2109,10 +1749,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 2,
-    "totalHarvested": 5,
+    "nextPage": 3,
+    "totalHarvested": 10,
     "status": "active",
-    "updatedAt": "2026-12-29T09:28:45.398Z"
+    "updatedAt": "2026-12-29T09:32:00.855Z"
   },
   {
     "cursorKey": "gh-disc-repo:Meentv/Meen-Prep:__ALL__",
@@ -2227,5 +1867,147 @@
     "nextRetryAfter": null,
     "zeroYieldPages": 2,
     "updatedAt": "2026-12-29T09:29:23.920Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:KumskidExamTutorclaude/KUMSKID-EXAM-CLAUDE-:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:02.398Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Tajudeen001-security/JAMB-WAEC-NECO-Prep:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:02.658Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:boldmindng/educenter-web:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:02.918Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:thepreppadi/preppadi-website:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:03.231Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:BoluOlajiga/sophia-data-pipeline:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:03.506Z"
+  },
+  {
+    "cursorKey": "gh-code-search:jamb-waec-options",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 11,
+    "status": "active",
+    "updatedAt": "2026-12-29T09:32:04.634Z"
+  },
+  {
+    "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 40,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:08.186Z"
+  },
+  {
+    "cursorKey": "gh-search:miwas1/Ossuary:apps/seance/data/bank/jamb-biology/JAMB-BIOL-05.json",
+    "source": "github-datasets",
+    "subjectCode": "BIO",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 15,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:08.380Z"
+  },
+  {
+    "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/waec.json",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 370,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:09.570Z"
+  },
+  {
+    "cursorKey": "gh-search:VicThagOd/Campus-Guide:src/data/jamb/wounds_to_wings.json",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 400,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:10.093Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-literature-p3.json",
+    "source": "github-datasets",
+    "subjectCode": "LIT",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:10.573Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-literature-p1.json",
+    "source": "github-datasets",
+    "subjectCode": "LIT",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:10.735Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-literature-p6.json",
+    "source": "github-datasets",
+    "subjectCode": "LIT",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:32:11.108Z"
+  },
+  {
+    "cursorKey": "wp-portal:flashlearners:waec",
+    "source": "wp-portals",
+    "subjectCode": "MULTI",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-29T10:02:23.909Z",
+    "updatedAt": "2026-12-29T09:32:23.909Z"
   }
 ]

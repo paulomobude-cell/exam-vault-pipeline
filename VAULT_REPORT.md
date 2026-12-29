@@ -1,7 +1,7 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-29T09:29:25.972Z`
+* **Last Heartbeat:** `2026-12-29T09:32:27.186Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
@@ -9,8 +9,8 @@
 | :--- | ---: |
 | **Unique Canonical Questions (`vault/questions/`)** | **121,799** |
 | **Questions with Published Answer Key** | **103,020** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **195,656** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **73,857** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **196,631** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **74,832** |
 | **Shared Passages (`vault/passages/`)** | **537** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **463** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **29** |
@@ -18,24 +18,24 @@
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME |
 | ---: | ---: | ---: | ---: |
-| 125,669 | 49,944 | 20,018 | 25 |
+| 126,125 | 50,463 | 20,018 | 25 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
-| **ENG** | 17,474 | 11,507 | 24,497 |
-| **BIO** | 10,660 | 9,613 | 20,306 |
-| **ECO** | 8,873 | 8,191 | 18,003 |
-| **CRS** | 8,326 | 7,978 | 17,146 |
-| **GEO** | 8,149 | 6,997 | 16,131 |
-| **GOV** | 9,582 | 8,426 | 15,965 |
-| **MTH** | 9,619 | 7,699 | 13,807 |
-| **PHY** | 8,830 | 7,343 | 12,633 |
-| **CHM** | 7,933 | 6,508 | 12,333 |
-| **COM** | 5,689 | 4,454 | 8,763 |
-| **ACC** | 5,029 | 5,029 | 8,519 |
-| **LIT** | 5,844 | 5,187 | 7,752 |
-| **AGR** | 6,180 | 5,341 | 7,702 |
+| **ENG** | 17,474 | 11,507 | 24,932 |
+| **BIO** | 10,660 | 9,613 | 20,350 |
+| **ECO** | 8,873 | 8,191 | 18,033 |
+| **CRS** | 8,326 | 7,978 | 17,171 |
+| **GEO** | 8,149 | 6,997 | 16,156 |
+| **GOV** | 9,582 | 8,426 | 15,995 |
+| **MTH** | 9,619 | 7,699 | 13,834 |
+| **PHY** | 8,830 | 7,343 | 12,663 |
+| **CHM** | 7,933 | 6,508 | 12,363 |
+| **COM** | 5,689 | 4,454 | 8,788 |
+| **ACC** | 5,029 | 5,029 | 8,544 |
+| **LIT** | 5,844 | 5,187 | 7,922 |
+| **AGR** | 6,180 | 5,341 | 7,727 |
 | **CIV** | 2,194 | 1,740 | 2,706 |
 | **CSC** | 1,971 | 1,838 | 2,095 |
 | **IRS** | 1,299 | 1,299 | 1,625 |
@@ -44,7 +44,7 @@
 | **PHE** | 742 | 742 | 800 |
 | **ART** | 798 | 798 | 799 |
 | **MKT** | 676 | 399 | 778 |
-| **FRE** | 209 | 209 | 558 |
+| **FRE** | 209 | 209 | 587 |
 | **DPR** | 284 | 284 | 500 |
 | **YOR** | 48 | 48 | 500 |
-| **FUR_MTH** | 41 | 41 | 72 |
+| **FUR_MTH** | 41 | 41 | 97 |
