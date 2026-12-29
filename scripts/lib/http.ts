@@ -89,6 +89,7 @@ const PROXY_HEALTH_PATH = path.resolve("vault/ledger/proxy-health.json");
 const DEFAULT_ADAPTER_ORDER = [
   "inbox",
   "github-datasets",
+  "schoolngr",
   "wp-portals",
   "passnownow",
   "myschoolgist",
@@ -100,6 +101,14 @@ export function loadRuntimeConfigSync(): RuntimeConfig {
   try {
     const raw = fs.readFileSync(path.resolve("vault/ledger/runtime-config.json"), "utf8");
     const parsed = JSON.parse(raw) as Partial<RuntimeConfig>;
+    const order = (parsed.adapterPriorityOrder ?? DEFAULT_ADAPTER_ORDER).filter(
+      (a) => a !== "nigerian-scholars"
+    );
+    if (!order.includes("schoolngr")) {
+      const ghIdx = order.indexOf("github-datasets");
+      if (ghIdx >= 0) order.splice(ghIdx + 1, 0, "schoolngr");
+      else order.unshift("schoolngr");
+    }
     return {
       updatedAt: parsed.updatedAt ?? new Date().toISOString(),
       cleanRevision: parsed.cleanRevision,
@@ -111,9 +120,7 @@ export function loadRuntimeConfigSync(): RuntimeConfig {
       requestDelayMs: parsed.requestDelayMs ?? 650,
       maxPagesPerAdapter: parsed.maxPagesPerAdapter ?? 60,
       forcePlaywrightAdapters: parsed.forcePlaywrightAdapters ?? [],
-      adapterPriorityOrder: (parsed.adapterPriorityOrder ?? DEFAULT_ADAPTER_ORDER).filter(
-        (a) => a !== "nigerian-scholars"
-      ),
+      adapterPriorityOrder: order,
       lastTuningAction: parsed.lastTuningAction ?? "Default config",
     };
   } catch {
