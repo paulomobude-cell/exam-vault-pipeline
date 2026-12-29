@@ -2071,5 +2071,77 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-29T10:07:58.453Z",
     "updatedAt": "2026-12-29T09:37:58.453Z"
+  },
+  {
+    "cursorKey": "gh-repo-search:waec-past-questions",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 5,
+    "status": "active",
+    "updatedAt": "2026-12-29T09:40:16.002Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:apreezofficial/beceyy-prep:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:40:17.449Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Staypaid001/Naija-Study:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:40:17.683Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:wizzylord225/Divine-past-question-:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:40:17.896Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Josino08/naija-teacher-prompts:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:40:18.151Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:novastardev/learnsphere:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 40,
+    "status": "completed",
+    "updatedAt": "2026-12-29T09:40:19.225Z"
+  },
+  {
+    "cursorKey": "wp-portal:flashlearners:post-utme",
+    "source": "wp-portals",
+    "subjectCode": "MULTI",
+    "examBody": "POST_UTME",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-29T10:10:31.040Z",
+    "updatedAt": "2026-12-29T09:40:31.040Z"
   }
 ]

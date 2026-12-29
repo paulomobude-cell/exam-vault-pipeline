@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T09:38:00.652Z",
+  "updatedAt": "2026-12-29T09:40:33.789Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 121799,
-    "withAnswerKey": 103020,
-    "keyConflicts": 9609,
+    "canonicalQuestions": 121831,
+    "withAnswerKey": 103052,
+    "keyConflicts": 9612,
     "missingKey": 18779,
-    "totalAppearances": 196631,
-    "deduplicatedClonesSaved": 74832,
+    "totalAppearances": 196671,
+    "deduplicatedClonesSaved": 74840,
     "passages": 537,
     "diagramAssets": 463,
     "sqlBatchFiles": 29
   },
   "byExamBody": {
-    "JAMB": 126125,
+    "JAMB": 126165,
     "WAEC": 50463,
     "NECO": 20018,
     "POST_UTME": 25
@@ -29,10 +29,10 @@
     },
     {
       "subjectCode": "BIO",
-      "canonical": 10660,
-      "withAnswerKey": 9613,
+      "canonical": 10668,
+      "withAnswerKey": 9621,
       "keyConflicts": 0,
-      "appearances": 20350
+      "appearances": 20360
     },
     {
       "subjectCode": "ECO",
@@ -64,24 +64,24 @@
     },
     {
       "subjectCode": "MTH",
-      "canonical": 9619,
-      "withAnswerKey": 7699,
+      "canonical": 9628,
+      "withAnswerKey": 7708,
       "keyConflicts": 0,
-      "appearances": 13834
+      "appearances": 13844
     },
     {
       "subjectCode": "PHY",
-      "canonical": 8830,
-      "withAnswerKey": 7343,
+      "canonical": 8838,
+      "withAnswerKey": 7351,
       "keyConflicts": 0,
-      "appearances": 12663
+      "appearances": 12673
     },
     {
       "subjectCode": "CHM",
-      "canonical": 7933,
-      "withAnswerKey": 6508,
+      "canonical": 7940,
+      "withAnswerKey": 6515,
       "keyConflicts": 0,
-      "appearances": 12363
+      "appearances": 12373
     },
     {
       "subjectCode": "COM",
@@ -2269,9 +2269,91 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-29T10:07:58.453Z",
       "updatedAt": "2026-12-29T09:37:58.453Z"
+    },
+    {
+      "cursorKey": "gh-repo-search:waec-past-questions",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "active",
+      "updatedAt": "2026-12-29T09:40:16.002Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:apreezofficial/beceyy-prep:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:40:17.449Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Staypaid001/Naija-Study:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:40:17.683Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:wizzylord225/Divine-past-question-:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:40:17.896Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Josino08/naija-teacher-prompts:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:40:18.151Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:novastardev/learnsphere:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:40:19.225Z"
+    },
+    {
+      "cursorKey": "wp-portal:flashlearners:post-utme",
+      "source": "wp-portals",
+      "subjectCode": "MULTI",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-29T10:10:31.040Z",
+      "updatedAt": "2026-12-29T09:40:31.040Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52493035109_1",
+      "source": "all",
+      "itemsFetched": 40,
+      "newCanonical": 32,
+      "clonesLinked": 8,
+      "keyConflicts": 3,
+      "status": "continuing",
+      "timestamp": "2026-12-29T09:40:32.630Z"
+    },
     {
       "runId": "gh_52492137759_1",
       "source": "all",
@@ -2511,16 +2593,6 @@
       "keyConflicts": 0,
       "status": "completed",
       "timestamp": "2026-12-28T16:14:32.817Z"
-    },
-    {
-      "runId": "gh_52331906393_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "completed",
-      "timestamp": "2026-12-28T16:05:09.246Z"
     }
   ]
 }
