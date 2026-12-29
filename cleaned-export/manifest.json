@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 36445,
-    "remainingToLabel": 37221,
+    "manuallyLabeled": 41320,
+    "remainingToLabel": 32346,
     "batchFiles": 52,
-    "wrongSubjectFlags": 355
+    "wrongSubjectFlags": 821
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -87,13 +87,13 @@
       "subjectCode": "GEO",
       "netNewQuestions": 4875,
       "skippedAlreadyInEduprep": 1545,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 4875,
       "batchFiles": [
         "batches/GEO-batch-001.json",
         "batches/GEO-batch-002.json",
         "batches/GEO-batch-003.json"
       ],
-      "remainingToLabel": 4875
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "CRS",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T14:12:40.249858+00:00"
+  "updatedAt": "2026-12-29T14:20:35.279581+00:00"
 }

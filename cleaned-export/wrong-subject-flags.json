@@ -1170,6 +1170,2802 @@
     "stemPreview": "The moment of a force about a point is measured in:"
   },
   {
+    "id": "q_geo_4cd87198-1a0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram/map of drainage pattern",
+    "stemPreview": "The type of drainage is"
+  },
+  {
+    "id": "q_geo_67140068-34b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing correct option (isohyet)",
+    "stemPreview": "A lines drawn on a maps to show places of equal rainfall is called"
+  },
+  {
+    "id": "q_geo_0f359959-5ae",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map showing region P",
+    "stemPreview": "What type of climate is experienced in the region \"P\" shaded on the map?"
+  },
+  {
+    "id": "q_geo_760b4e43-e95",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Civic/Government question about societal issues and human rights",
+    "stemPreview": "One major societal issues in Nigeria is:"
+  },
+  {
+    "id": "q_geo_57b5e150-4ca",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map for area calculation",
+    "stemPreview": "What is the size, in square kilometers of the area covered by the map?"
+  },
+  {
+    "id": "q_geo_06454760-b0b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map showing ocean currents X and Y",
+    "stemPreview": "The Ocean currents marked X and Y are the"
+  },
+  {
+    "id": "q_geo_4fdd0b3e-a23",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map showing main road",
+    "stemPreview": "The length of the main road to the nearest kilometer is"
+  },
+  {
+    "id": "q_geo_b8afbf54-eab",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map for area calculation",
+    "stemPreview": "The total area covered by the map is approximately"
+  },
+  {
+    "id": "q_geo_5c07d94f-17b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing Station Y climatic table",
+    "stemPreview": "The mean annual rainfall of Station Y is"
+  },
+  {
+    "id": "q_geo_15fded68-e17",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map showing location x",
+    "stemPreview": "What is the approximate height of the location marked x?"
+  },
+  {
+    "id": "q_geo_db7ff781-d22",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map showing area Z",
+    "stemPreview": "The most extensive vegetation type in the are marked Z is the"
+  },
+  {
+    "id": "q_geo_14059682-691",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map for road pattern",
+    "stemPreview": "The roads in area run mainly along"
+  },
+  {
+    "id": "q_geo_265dd061-438",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map for human activity",
+    "stemPreview": "The major human activity in the area is probably"
+  },
+  {
+    "id": "q_geo_2e90b92d-292",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map showing feature Y",
+    "stemPreview": "The feature marked Y is best described as"
+  },
+  {
+    "id": "q_geo_a6525141-c8f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Commerce: bonded warehouse",
+    "stemPreview": "At a Nigerian seaport, imported goods are placed in a bonded warehouse before customs duty is paid. The main function of the bonded warehous"
+  },
+  {
+    "id": "q_geo_5f8676ff-d72",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: NPK fertilizer calculation",
+    "stemPreview": "A farmer in Gboko applies 250 kg of NPK fertilizer with the grade 20:10:10 to a 0.5-hectare plot of maize. How much actual nitrogen (N) is a"
+  },
+  {
+    "id": "q_geo_077a143e-b4a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: poultry laying percentage",
+    "stemPreview": "A poultry farmer in Ilorin keeps 1,500 laying hens and collects 1,200 eggs in one day. What is the laying percentage for that day?"
+  },
+  {
+    "id": "q_geo_fcf0464a-58f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: sales revenue calculation",
+    "stemPreview": "A gas-processing company in Delta State produces 2,500 tonnes of liquefied petroleum gas (LPG) in a month and sells it at ₦180,000 per tonne"
+  },
+  {
+    "id": "q_geo_06a0c3f0-0a1",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: urea fertilizer rate calculation",
+    "stemPreview": "A farmer in Kano wants to supply 40 kg of nitrogen per hectare using urea fertilizer containing 46% N. How many kilograms of urea should be "
+  },
+  {
+    "id": "q_geo_d01c7c9b-a37",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: crop rotation legume selection",
+    "stemPreview": "A farmer in Minna wants to improve soil nitrogen by including a leguminous crop in rotation. Which crop is most suitable?"
+  },
+  {
+    "id": "q_geo_acaf4365-1f8",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Commerce: transport cost calculation",
+    "stemPreview": "A trader in Kano hires lorries to move 240 bags of rice to Ibadan. Each lorry carries 30 bags and charges ₦18,000 per trip. If every lorry m"
+  },
+  {
+    "id": "q_geo_8cb04c5f-bde",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: urea fertilizer calculation",
+    "stemPreview": "A farmer in Niger State applies 120 kg of urea (46% N) per hectare to a 2.5 ha plot. How much nitrogen is applied to the whole plot?"
+  },
+  {
+    "id": "q_geo_9c6141f3-98a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: terms of trade",
+    "stemPreview": "Which situation indicates an improvement in a country's terms of trade?"
+  },
+  {
+    "id": "q_geo_8bb1b7ad-c19",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: balance of trade calculation",
+    "stemPreview": "A country has visible exports worth ₦45 billion, visible imports worth ₦30 billion and net invisible earnings of ₦8 billion. Its balance of "
+  },
+  {
+    "id": "q_geo_295b55ab-98e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: liming acidic soil",
+    "stemPreview": "An agricultural officer advises a farmer near Makurdi to apply lime to a field before planting. The advice is most likely given because the "
+  },
+  {
+    "id": "q_geo_fc8690e0-13f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: seed rate calculation",
+    "stemPreview": "A farmer in Kebbi State plans to sow millet on a 2.5-hectare farm at a seed rate of 20 kg per hectare. What quantity of millet seed is requi"
+  },
+  {
+    "id": "q_geo_4bf3c481-19f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Commerce: trading profit calculation",
+    "stemPreview": "A cooperative in Abeokuta buys 500 bags of fertiliser at ₦18,000 per bag and sells them to members at ₦19,800 per bag. What is the total pro"
+  },
+  {
+    "id": "q_geo_63905a76-d72",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Astronomy: stellar parallax out of syllabus",
+    "stemPreview": "A star is observed to have a parallax angle of 0.1 arcsecond. What is its distance in parsecs and approximately in light years? (1 parsec ≈ "
+  },
+  {
+    "id": "q_geo_a91fceee-ac7",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Commerce: unit cost calculation",
+    "stemPreview": "A farmer in Oyo State buys 50 kg of fertilizer at ₦5,000 per 25 kg bag. How much does the fertilizer cost in naira and which unit rate is co"
+  },
+  {
+    "id": "q_geo_7ebcd4aa-88d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: liming acidic soil",
+    "stemPreview": "A farmer in Benue wants to reduce the acidity of an acidic soil with pH 4.8 to about pH 6.5 for yam cultivation. Which amendment will achiev"
+  },
+  {
+    "id": "q_geo_f81cdf2f-498",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Commerce: port dues calculation",
+    "stemPreview": "A container ship pays port dues calculated at ₦250 per gross ton. If a ship of 18,400 gross tons calls at Port Harcourt once, how much in po"
+  },
+  {
+    "id": "q_geo_83e939ec-24c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: oil royalty revenue calculation",
+    "stemPreview": "If a Nigerian crude oil field produces 10,000 barrels per day and the government royalties are set at ₦200 per barrel, what is the daily roy"
+  },
+  {
+    "id": "q_geo_81d60045-ba0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: NPK fertilizer calculation",
+    "stemPreview": "A yam farmer in Ekiti applies 50 kg of compound NPK (15:15:15) per hectare. How many kilograms of nitrogen (N) has the farmer applied per he"
+  },
+  {
+    "id": "q_geo_adf3c4ed-3ac",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Commerce: fertilizer cost calculation",
+    "stemPreview": "A farmer in Kaduna applies NPK fertilizer at the rate of 120 kg per hectare. The bag available is 50 kg and costs ₦7,500. How much will the "
+  },
+  {
+    "id": "q_geo_22d0d75a-849",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: crop yield calculation",
+    "stemPreview": "A maize variety yields 4.5 tonnes per hectare under optimal conditions. If a farmer plants 0.8 ha and achieves 90% of optimum yield due to p"
+  },
+  {
+    "id": "q_geo_d5979698-d32",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Commerce: transport cost saving calculation",
+    "stemPreview": "A coastal trader ships 120 tonnes of yams from Port Harcourt to Douala using a vessel that charges N3,000 per tonne. If road transport from "
+  },
+  {
+    "id": "q_geo_9c25e110-400",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: liming acidic soil",
+    "stemPreview": "A farmer in southern Nigeria wants to reduce soil acidity in a field with pH 4.8. Which of the following is the best immediate soil amendmen"
+  },
+  {
+    "id": "q_geo_3bb6da01-fca",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: lime application rate calculation",
+    "stemPreview": "A farmer in Oyo plans to apply lime to a 2-hectare field to raise pH. The recommended rate is 1.2 tonnes per hectare. How many kilograms of "
+  },
+  {
+    "id": "q_geo_27d5bcdc-352",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Commerce: freight and port handling cost",
+    "stemPreview": "A Nigerian exporter ships 20 tonnes of cocoa by road from Ibadan to the port in Apapa. If road freight is ₦9,000 per tonne and port handling"
+  },
+  {
+    "id": "q_geo_1121bc72-23d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Commerce: bill of lading",
+    "stemPreview": "In overseas trade, which document serves as a receipt issued by the shipping company for goods loaded on board and can also act as a documen"
+  },
+  {
+    "id": "q_geo_6f5e0b2a-2f4",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: NPK fertilizer calculation",
+    "stemPreview": "A farmer applies 200 kg of NPK fertilizer grade 20:10:10 to one hectare of maize. How many kilograms of actual nitrogen are supplied to that"
+  },
+  {
+    "id": "q_geo_6a806036-dcc",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Commerce: letter of credit",
+    "stemPreview": "In international trade, which document does a Nigerian exporter usually require to ensure payment after shipping goods to an overseas buyer?"
+  },
+  {
+    "id": "q_geo_39c17aa7-b1e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: apiculture definition",
+    "stemPreview": "A farmer in Gboko, Benue State, keeps bees in hives to produce honey. This branch of agriculture is called"
+  },
+  {
+    "id": "q_geo_32399b7e-e4e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: poultry culling",
+    "stemPreview": "A poultry farmer in Ibadan removes old hens that are no longer laying well from the flock. This practice is called"
+  },
+  {
+    "id": "q_geo_59171807-380",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: SSP fertilizer rate calculation",
+    "stemPreview": "A farmer in Kogi State wants to supply 45 kg of phosphorus (P₂O₅) per hectare using single superphosphate containing 18% P₂O₅. How much sing"
+  },
+  {
+    "id": "q_geo_d2d7f61e-f83",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: farm record keeping",
+    "stemPreview": "Mrs Okafor keeps layers in Awka. She wants to know whether her poultry enterprise made a profit during the year. Which record is most useful"
+  },
+  {
+    "id": "q_geo_fde02da1-5e1",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: crop yield calculation",
+    "stemPreview": "A farmer in Kaduna State harvested 3,600 kg of maize from a 1.5-hectare farm. What was the yield per hectare?"
+  },
+  {
+    "id": "q_geo_ee07873d-284",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Commerce: freight surcharge calculation",
+    "stemPreview": "A transporter charges ₦8,500 per tonne to move onions from Kano to Lagos. For a consignment of 40 tonnes, a 5% fuel surcharge is added. What"
+  },
+  {
+    "id": "q_geo_87e51ad7-4b0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: grain storage pest control",
+    "stemPreview": "A maize farmer in Ogbomoso plans to store his grain for six months. Which practice will best reduce damage by weevils?"
+  },
+  {
+    "id": "q_geo_6e1a2d45-90b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: poultry nutrient deficiency",
+    "stemPreview": "A poultry farmer in Ilorin notices that the eggshells from his layers are thin and easily broken. Which mineral is most needed in the feed t"
+  },
+  {
+    "id": "q_geo_b85504a9-b06",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: balance of trade calculation",
+    "stemPreview": "In a year, a country exported goods worth ₦84 billion and imported goods worth ₦105 billion. What was the country’s balance of trade?"
+  },
+  {
+    "id": "q_geo_4d50dc5c-2fc",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: farm profit calculation",
+    "stemPreview": "A farmer in Kaduna sold 1,200 kg of maize at ₦450 per kg. The cost of inputs and labour was ₦180,000. What profit did the farmer make?"
+  },
+  {
+    "id": "q_geo_aa359941-fbb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: biological pest control",
+    "stemPreview": "Which of the following is an example of biological pest control in a maize field?"
+  },
+  {
+    "id": "q_geo_966076a7-1cd",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: fertilizer N gap calculation",
+    "stemPreview": "A maize farmer in Kaduna applies a fertilizer mixture containing 60 kg nitrogen (N), 30 kg phosphorus (P₂O₅) and 10 kg potassium (K₂O) per h"
+  },
+  {
+    "id": "q_geo_a7a13fc7-c8a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: daily profit calculation",
+    "stemPreview": "A small-scale oil company extracts 2,400 barrels of crude oil per day and sells it at 1,200 Naira per barrel. If daily operating cost is 600"
+  },
+  {
+    "id": "q_geo_0d0508ac-36a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: liming acidic soil",
+    "stemPreview": "A farmer in Anambra tests soil pH and finds pH = 5.0. Which amendment will most effectively raise the pH toward neutral for yam and cassava "
+  },
+  {
+    "id": "q_geo_eca46b64-5a9",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: crop yield calculation",
+    "stemPreview": "A farmer in Oyo State intends to plant maize on a 4 ha field. Recommended planting density is 53,333 plants per hectare, and expected yield "
+  },
+  {
+    "id": "q_geo_c791704f-67d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Math: speed-distance-time calculation",
+    "stemPreview": "A goods truck travels from Kano to Kaduna, distance 200 km, at an average speed of 50 km/h. If it stops twice for 30 minutes each, what is t"
+  },
+  {
+    "id": "q_geo_66fe1880-08b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: NPK fertilizer calculation",
+    "stemPreview": "A farmer applies 60 kg of NPK (15:15:15) fertilizer per hectare to a maize field. How much actual nitrogen (N) in kg is added per hectare?"
+  },
+  {
+    "id": "q_geo_bb97c296-244",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: economic diversification policy",
+    "stemPreview": "Which policy would best encourage diversification of Nigeria's economy away from crude oil dependence?"
+  },
+  {
+    "id": "q_geo_96b672f1-04e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: liming acidic soil",
+    "stemPreview": "A farmer tests a plot and finds pH 5.0 and poor crop growth. Which amendment is best to raise pH and improve fertility?"
+  },
+  {
+    "id": "q_geo_fb7b3449-67b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: balance of trade",
+    "stemPreview": "If Nigeria's visible exports in a year are ₦18 trillion and visible imports are ₦22 trillion, the country has a"
+  },
+  {
+    "id": "q_geo_022da699-148",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: grain storage pest control",
+    "stemPreview": "A smallholder farmer in Nsukka wants to store dry maize for several months with little weevil damage. Which practice is most suitable?"
+  },
+  {
+    "id": "q_geo_3c3a6005-24f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: livestock feed cost calculation",
+    "stemPreview": "A farmer in Zaria keeps 40 goats. Each goat consumes 0.5 kg of concentrate per day. If a 25 kg bag of concentrate costs ₦18,000, what is the"
+  },
+  {
+    "id": "q_geo_7893bf7e-c3c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: balance of trade",
+    "stemPreview": "If Nigeria's visible exports are greater than its visible imports, the country is said to have a"
+  },
+  {
+    "id": "q_geo_3987296e-3f3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: fertilizer cost per hectare",
+    "stemPreview": "A farmer in Ogun State buys four 50 kg bags of urea at ₦42,000 per bag and applies them evenly on an 8-hectare field. What is the fertilizer"
+  },
+  {
+    "id": "q_geo_c13f980c-692",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agric: NPK fertilizer calculation",
+    "stemPreview": "A farmer in Kaduna applies 300 kg of NPK 20:10:10 fertilizer per hectare to a 2 ha maize field. How much phosphorus (P₂O₅) is applied in tot"
+  },
+  {
+    "id": "q_geo_5ec11f4b-273",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics/Commerce: import duty calculation",
+    "stemPreview": "A Lagos importer buys machinery from China for ₦15,000,000. If import duty is 12%, how much duty is paid?"
+  },
+  {
+    "id": "q_geo_e1812a8d-d59",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: balance of payments calculation",
+    "stemPreview": "A country has visible exports of ₦80 million, visible imports of ₦95 million, earnings from services of ₦30 million and payments for service"
+  },
+  {
+    "id": "q_geo_90e746a5-091",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agricultural Science: maize plant density calculation",
+    "stemPreview": "A maize farmer in Oyo State has a rectangular field measuring 200 m by 100 m. He plants maize at a spacing of 1 m between plants and 0.5 m b"
+  },
+  {
+    "id": "q_geo_4bac8aa5-0f9",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agricultural Science: agricultural extension services",
+    "stemPreview": "The main purpose of agricultural extension services in Nigeria is to"
+  },
+  {
+    "id": "q_geo_8170833e-3ff",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agricultural Science: yam plant density calculation",
+    "stemPreview": "A farmer in Nsukka plants yam on 3.5 hectares at a spacing of 1 m × 1 m. If one sett is planted per stand, how many yam setts are required? "
+  },
+  {
+    "id": "q_geo_9bb4b2b9-0f4",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: import quota trade policy",
+    "stemPreview": "A government introduces an import quota on foreign rice mainly to ..."
+  },
+  {
+    "id": "q_geo_0af0d6d6-584",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics/Government: OPEC purpose",
+    "stemPreview": "What is the primary purpose of the Organization of Petroleum Exporting Countries (OPEC)?"
+  },
+  {
+    "id": "q_geo_f5444308-fb6",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: balance of trade vs balance of payments",
+    "stemPreview": "What is the difference between balance of trade and balance of payments?"
+  },
+  {
+    "id": "q_geo_564b9358-e00",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics/Government: OPEC purpose",
+    "stemPreview": "What is the primary objective of the Organization of Petroleum Exporting Countries (OPEC)?"
+  },
+  {
+    "id": "q_geo_00174ec9-2c1",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: purpose of import tariffs",
+    "stemPreview": "What is the primary purpose of imposing tariffs on imported goods?"
+  },
+  {
+    "id": "q_geo_5dd7ad1a-297",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: comparative advantage",
+    "stemPreview": "What is the main economic principle behind international trade?"
+  },
+  {
+    "id": "q_geo_75794e49-876",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Economics: balance of payments definition",
+    "stemPreview": "Which of the following best describes the balance of payments of a country?"
+  },
+  {
+    "id": "q_geo_793ca144-e12",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: multiple correct options (Ghana, Senegal, Nigeria are all ECOWAS founding members)",
+    "stemPreview": "Which of the following countries was a founding member of ECOWAS?"
+  },
+  {
+    "id": "q_geo_a04ed6a3-eff",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map excerpt (River Yate valley)",
+    "stemPreview": "Which of the following is not likely to be cultivated in the north-west of the river Yate valley is"
+  },
+  {
+    "id": "q_geo_ebb277c2-c85",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: garbled stem (references land and sea breeze instead of weather instruments)",
+    "stemPreview": "Which of the following pair is not correct in the development of land and sea breeze?"
+  },
+  {
+    "id": "q_geo_ba6c6774-e78",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing Fig 1 diagram",
+    "stemPreview": "The total value of the word's export commodities represented in Fig 1 is"
+  },
+  {
+    "id": "q_geo_e1848249-e07",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "From the above diagram, Brazil's contribution to the export of bananas is"
+  },
+  {
+    "id": "q_geo_9c8d96ca-fb7",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "Identify the shaded natural region in the diagram"
+  },
+  {
+    "id": "q_geo_decf9ea9-0d2",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing topographical map",
+    "stemPreview": "Which of these is not a likely reason why the only road on the mapped area runs along the elevated feature ?"
+  },
+  {
+    "id": "q_geo_2f87fde2-569",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing topographical map",
+    "stemPreview": "The true bearing, to the nearest degree of the highest peak in the mapped area from the center of the bridge across River Obe is?"
+  },
+  {
+    "id": "q_geo_131da5e3-8da",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing topographical map",
+    "stemPreview": "Ketegi settlement is typically a"
+  },
+  {
+    "id": "q_geo_08151269-739",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing topographical map",
+    "stemPreview": "The feature running across the middle of the mapped area from N.W to S.E, on which most of the settlements are located, is a (an)"
+  },
+  {
+    "id": "q_geo_45c8bdb6-6f4",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing topographical map",
+    "stemPreview": "The ground distance along the river from the confluence of Rivers Obe and Opi to the bridge across River Obe is 5.5kilometres. What is the s"
+  },
+  {
+    "id": "q_geo_09669d49-fc6",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Describe the climate of the shaded area on the above map"
+  },
+  {
+    "id": "q_geo_3042f909-942",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "Which of the following statement is a correct inference from the above diagram?"
+  },
+  {
+    "id": "q_geo_b20c4acc-f6d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map/cross-section",
+    "stemPreview": "Which is the most accurate south-north cross-section of the area along the Y-X line?"
+  },
+  {
+    "id": "q_geo_845c388d-4ce",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following statements does NOT describe a physical division of the map correctly?"
+  },
+  {
+    "id": "q_geo_c89e6a8c-b2c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Evidence that the southern half of the area is of greater value to man than the northern half does NOT include"
+  },
+  {
+    "id": "q_geo_41881461-7a1",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the size, in square kilometres of the area covered by the map?"
+  },
+  {
+    "id": "q_geo_cc675b03-6d0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the approximate height of the location marked X?"
+  },
+  {
+    "id": "q_geo_d83d8d96-b92",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The length of the main road to the nearest kilometre is"
+  },
+  {
+    "id": "q_geo_0a94b9d5-726",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Name the feature crossed by the footpath between points Y and Z"
+  },
+  {
+    "id": "q_geo_8ebb48fb-dd6",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the average gradient of the slope marked G-H?"
+  },
+  {
+    "id": "q_geo_1af61048-098",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The above diagram shows the position of the Earth in relation to the sun on June 21st. The earth's axis is inclined from the vertical at an "
+  },
+  {
+    "id": "q_geo_6f24f64c-aea",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing contour diagram",
+    "stemPreview": "The above diagram on which the contour are in metres, shows a"
+  },
+  {
+    "id": "q_geo_45f96cff-54d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What type of climate experienced in the region 'P' shaded on the map"
+  },
+  {
+    "id": "q_geo_28076284-d28",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map of Obodo",
+    "stemPreview": "The length of the railway line shown on obodo map is"
+  },
+  {
+    "id": "q_geo_ee2fb9a9-83e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map of Obodo",
+    "stemPreview": "The location of the spot height(160m) east of fari near the centre of the map of obodo may be described as a"
+  },
+  {
+    "id": "q_geo_525cbde5-4c4",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map of Obodo",
+    "stemPreview": "A profile drawn along M-P east of Parko - Ego road on the map describes a"
+  },
+  {
+    "id": "q_geo_6c95e174-a60",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The drainage pattern of the area shown on the map is best described as"
+  },
+  {
+    "id": "q_geo_eb2216ae-b0d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate graph",
+    "stemPreview": "The above graphs describe the climate of"
+  },
+  {
+    "id": "q_geo_71923d05-fd0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The feature marked X in the above diagram is"
+  },
+  {
+    "id": "q_geo_f0c50c00-848",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing sketch",
+    "stemPreview": "The feature marked X in the above sketch is formed by"
+  },
+  {
+    "id": "q_geo_54885e56-539",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate graph",
+    "stemPreview": "Identify the climatic type illustrated on the above graph"
+  },
+  {
+    "id": "q_geo_58f66441-316",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "Two points, T and S on the ground as shown in the above diagram, also appear on a topographical map covering the area. Which of the followin"
+  },
+  {
+    "id": "q_geo_e89116e6-96e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "Referring to the above diagram, it is FALSE to deduce that under normal circumstances"
+  },
+  {
+    "id": "q_geo_aec39a18-75d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following sets of minerals are produced in the shaded area marked K?"
+  },
+  {
+    "id": "q_geo_0183eebc-821",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The country marked L has in recent years overtaken that marked M in the production of"
+  },
+  {
+    "id": "q_geo_cde4834d-63c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The line marked N connects"
+  },
+  {
+    "id": "q_geo_6dca7303-373",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The export trade of the country marked G is based mainly on"
+  },
+  {
+    "id": "q_geo_1dcee239-5cd",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "In the country marked H the three leading products in order of importance are"
+  },
+  {
+    "id": "q_geo_c87c9d82-110",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The points marked (1) and (2) on the map are both sites of"
+  },
+  {
+    "id": "q_geo_f474b66a-23f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The feature through which the River Ngu flows at XX is known as a"
+  },
+  {
+    "id": "q_geo_dab9ec80-374",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of these statements does NOT correctly describe settlements and relief in the area? The settlements"
+  },
+  {
+    "id": "q_geo_e585718b-01a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The perimeter of Lake Ehoma is approximately"
+  },
+  {
+    "id": "q_geo_bc476477-752",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The relief feature along the western bank of the Cross River between Anofia and Unwana demonstrates"
+  },
+  {
+    "id": "q_geo_6e4da71d-7eb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The streams flowing from the eastern part of the area do not appear to reach the Cross River probably because they"
+  },
+  {
+    "id": "q_geo_af2bd976-ad0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The plain to the east of the Cross River is virtually uninhabited probably because"
+  },
+  {
+    "id": "q_geo_2dbc43c6-661",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "Which of the following observation can be inferred from the table above, which the hydro-electric power (HEP) development in some selected c"
+  },
+  {
+    "id": "q_geo_a10e3250-ab0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map of Ruwawa",
+    "stemPreview": "Ruwawa is located in"
+  },
+  {
+    "id": "q_geo_4d8246c4-0f8",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map of Ruwawa",
+    "stemPreview": "The most important factor in the economy of Ruwawa is"
+  },
+  {
+    "id": "q_geo_1ea78456-93d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map of Ruwawa",
+    "stemPreview": "The highest elevation above sea level is found on Juju Hill and is approximately"
+  },
+  {
+    "id": "q_geo_ce5c185c-806",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map of Ruwawa",
+    "stemPreview": "The length of the major road in Ruwawa is approximately"
+  },
+  {
+    "id": "q_geo_a21f6d55-36e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map of Ruwawa",
+    "stemPreview": "The inhabitants of the area north of the major road in Ruwawa rely more on ground water than on surface reservoirs because"
+  },
+  {
+    "id": "q_geo_6d5b16a1-6f6",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing Station X data/graph",
+    "stemPreview": "The annual range of temperature at Station X is"
+  },
+  {
+    "id": "q_geo_965a395c-19f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The shaded areas marked R and S are noted for the production of"
+  },
+  {
+    "id": "q_geo_fe05bc32-448",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The irrigation project in the area marked Q is devoted to the cultivation of"
+  },
+  {
+    "id": "q_geo_8b5d3839-108",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The railway extension from J to M was constructed in the 1960s to evacuate"
+  },
+  {
+    "id": "q_geo_4c43dd31-4a0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing Station X data/graph",
+    "stemPreview": "The temperature of the warmest month at Station X is"
+  },
+  {
+    "id": "q_geo_e09c26dc-b09",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing Station X data/graph",
+    "stemPreview": "The temperature in both July and September at Station X is"
+  },
+  {
+    "id": "q_geo_471ba718-097",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The point marked N which is the site of hydroelectric power project is at the"
+  },
+  {
+    "id": "q_geo_5930ef43-457",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The two locations marked X and Y have workable deposits of"
+  },
+  {
+    "id": "q_geo_c39f8b35-f08",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The bearing of Jata from Adaba is approximately"
+  },
+  {
+    "id": "q_geo_9276f755-e33",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Intervisibility is possible between the points marked X and Y because the intervening slope is"
+  },
+  {
+    "id": "q_geo_d2ae2ed1-aee",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The landform feature at the centre of the map can best be described as"
+  },
+  {
+    "id": "q_geo_c9b99bb4-9ee",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Given that the area shown on the map is in northern Nigeria, which of the following crop combinations would best be cultivated in the area t"
+  },
+  {
+    "id": "q_geo_25df5193-aa0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The Sennar Dam on the Nile river is that marked"
+  },
+  {
+    "id": "q_geo_c06ab530-d6d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which mineral production is common to the countries numbered 5 to 8?"
+  },
+  {
+    "id": "q_geo_a74dd866-20b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the ports indicated on the map does NOT have a natural harbour?"
+  },
+  {
+    "id": "q_geo_b88b87d4-c0c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The major export crop common to the countries shaded on the map is"
+  },
+  {
+    "id": "q_geo_4d78b7e0-e10",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The most important consideration in the siting of settlements in this area was probably"
+  },
+  {
+    "id": "q_geo_b8136dca-a19",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The hill slope along the line X-Y can be described as"
+  },
+  {
+    "id": "q_geo_f5513d3c-aac",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The gradient of the slope X-Y is approximately"
+  },
+  {
+    "id": "q_geo_06c5e8dd-270",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The central landform in the area shown on the map can be described generally as a"
+  },
+  {
+    "id": "q_geo_03c9e5c7-e8c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The natural vegetation of the shaded area is"
+  },
+  {
+    "id": "q_geo_67961dc8-871",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The vegetation belt numbered 4 on the map is the"
+  },
+  {
+    "id": "q_geo_958ad951-88d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The equable climate and open grass vegetation free of tsetse flies, are responsible for the large scale movement of nomadic cattle during th"
+  },
+  {
+    "id": "q_geo_5b873b72-3ea",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The largest concentration of domesticated livestock in Nigeria is found in the vegetation zone marked"
+  },
+  {
+    "id": "q_geo_bd0878e8-09f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Mahogany, obeche, African walnut are timber trees characteristics of the vegetation zone marked"
+  },
+  {
+    "id": "q_geo_df950191-e74",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area shaded receives little rainfall because"
+  },
+  {
+    "id": "q_geo_c10d51b3-e0e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The landform between River Oni and the Kedi-Ibaga road is a"
+  },
+  {
+    "id": "q_geo_69c1efca-2b0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing population pyramid diagram",
+    "stemPreview": "The population structure depicted above is that of"
+  },
+  {
+    "id": "q_geo_058d6c99-f8b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing population pyramid diagram",
+    "stemPreview": "A major implication of this population structure is a"
+  },
+  {
+    "id": "q_geo_72bf9639-dea",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The highest point above mean sea level in the region is just above"
+  },
+  {
+    "id": "q_geo_ecdad4a5-5e7",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of these triangulation stations is NOT visible from the edge of the quarry?"
+  },
+  {
+    "id": "q_geo_65bf5047-a8e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The settlements in the area mapped are located mainly on the"
+  },
+  {
+    "id": "q_geo_05c64f0a-eec",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The settlements pattern is BEST described as"
+  },
+  {
+    "id": "q_geo_48702074-5f7",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The agricultural products associated with the shaded areas are"
+  },
+  {
+    "id": "q_geo_f1a1013a-79f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Region 1 is located in the"
+  },
+  {
+    "id": "q_geo_2a22bf70-ccf",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Region 2 is located in the"
+  },
+  {
+    "id": "q_geo_b3b3881e-0c8",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The diagram showing proportion are"
+  },
+  {
+    "id": "q_geo_04f5a305-e87",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In P, what percentage does Cameroon account for?"
+  },
+  {
+    "id": "q_geo_bba6b9ce-f93",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The graphic technique used in Q is"
+  },
+  {
+    "id": "q_geo_af4c836b-2da",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram/map",
+    "stemPreview": "Rainfall would normally be expected at location"
+  },
+  {
+    "id": "q_geo_c3f835b1-c0d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing isobar diagram",
+    "stemPreview": "In which direction will the winds blow?"
+  },
+  {
+    "id": "q_geo_f5fa8206-46e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The channel of River Kudi is broad and"
+  },
+  {
+    "id": "q_geo_af67441a-25a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The general landscape of the area can be described as a"
+  },
+  {
+    "id": "q_geo_5cfe9195-b2d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following settlements has the grid reference 098172?"
+  },
+  {
+    "id": "q_geo_85275ae5-e2c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "A major problem the settlements in this area are likely to face is that of"
+  },
+  {
+    "id": "q_geo_027695c4-0bf",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing cross-section diagrams",
+    "stemPreview": "Which of the following cross sections best illustrates a glaciated valley?"
+  },
+  {
+    "id": "q_geo_b358d411-11c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing cross-section diagrams",
+    "stemPreview": "The cross section marked IV best illustrate a river valley at its"
+  },
+  {
+    "id": "q_geo_e2a72d6f-974",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The diversions marked T, X, Y and Z are known collectively as"
+  },
+  {
+    "id": "q_geo_88859533-10f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The features marked PQ is a fault"
+  },
+  {
+    "id": "q_geo_128196e8-654",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing data table",
+    "stemPreview": "The two most appropriate statistical diagrams that can be used to depict the data are?"
+  },
+  {
+    "id": "q_geo_40072657-70b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "River Owa overflows its bank because"
+  },
+  {
+    "id": "q_geo_46f8af9d-a4a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Assuming that the area depicted on the map is located in the tropics, what crops are likely to thrive during the dry season in the area mark"
+  },
+  {
+    "id": "q_geo_47a9e310-0eb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The highest point in the area lies above"
+  },
+  {
+    "id": "q_geo_10419d47-e9b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The length Owa River from its source to where it terminates in the area mapped is?"
+  },
+  {
+    "id": "q_geo_8db1c0d2-7a4",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "There are more settlements to the south because the"
+  },
+  {
+    "id": "q_geo_4eee8d25-97b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The predominant type of agriculture in the eastern part the source of the raw material is?"
+  },
+  {
+    "id": "q_geo_99dafc84-a66",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which type of land management is best suited for the area around Aperi?"
+  },
+  {
+    "id": "q_geo_392ecfd9-1cb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate graph/data",
+    "stemPreview": "Monthly temperatures are above the average in"
+  },
+  {
+    "id": "q_geo_acc0e52a-00c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Aperi is typically a"
+  },
+  {
+    "id": "q_geo_7fb802b9-dbe",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The feature marked J is a"
+  },
+  {
+    "id": "q_geo_c25bf8e5-ed3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The average gradient the slope marked L-K is approximately"
+  },
+  {
+    "id": "q_geo_1807ab29-de2",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The roads in the area shown on the map appear to have been constructed mainly to avoid"
+  },
+  {
+    "id": "q_geo_802a9c66-adb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate graph/data",
+    "stemPreview": "The temperature in the month of December at station Y is"
+  },
+  {
+    "id": "q_geo_a3d0f4e4-6b9",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate graph/data",
+    "stemPreview": "The temperature of this region is characterized by a"
+  },
+  {
+    "id": "q_geo_371ba678-3d0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The major environmental problem associated with the area marked Y is"
+  },
+  {
+    "id": "q_geo_50cdccb8-3f9",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The most extensive vegetation type in the area marked Z is the"
+  },
+  {
+    "id": "q_geo_74c718f7-c6c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate graph",
+    "stemPreview": "Which type of climate is depicted by the graph?"
+  },
+  {
+    "id": "q_geo_69b18ebc-1bb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The main work of the rivers in the shaded area is likely to be"
+  },
+  {
+    "id": "q_geo_f0a19483-2a2",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the ocean currents on the map is the Benguela Current?"
+  },
+  {
+    "id": "q_geo_c9e2aa52-078",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The shaded areas marked Y on the map are"
+  },
+  {
+    "id": "q_geo_1a5507ab-2d0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The Ahaggar plateau is the shaded area marked"
+  },
+  {
+    "id": "q_geo_75f31671-852",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area shown on the map is a"
+  },
+  {
+    "id": "q_geo_20dcea0b-9e4",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The principal functions of Ubi are most likely to be"
+  },
+  {
+    "id": "q_geo_22b5152f-f93",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The approximate height of the rest house north-east of Jeta is"
+  },
+  {
+    "id": "q_geo_209519f1-905",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The low density of settlements in the Gindi river basin is best explained by the"
+  },
+  {
+    "id": "q_geo_c9ebaef2-0cf",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/diagram",
+    "stemPreview": "An alternative graphic method that can be used to depict the same information is the"
+  },
+  {
+    "id": "q_geo_bdd51a6f-642",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area shaded and marked Q is well known for its"
+  },
+  {
+    "id": "q_geo_ae7adea4-80c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which important mineral is exploited at the place marked X?"
+  },
+  {
+    "id": "q_geo_f6b836a3-f8d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/diagram",
+    "stemPreview": "If the total population of the city is 500,000. What is the population of ward4?"
+  },
+  {
+    "id": "q_geo_04870fd2-0b6",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate graph",
+    "stemPreview": "What climatic type is illustrated in the graph?"
+  },
+  {
+    "id": "q_geo_3857870d-56c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate graph",
+    "stemPreview": "The annual range of temperature as shown in the graph is approximately"
+  },
+  {
+    "id": "q_geo_254ad20c-df3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The relative relief of the area is slightly above"
+  },
+  {
+    "id": "q_geo_ff3b7df9-203",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The roads in the area run mainly along"
+  },
+  {
+    "id": "q_geo_e34cd4e1-1c2",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The river marked S has been dammed for Hydroelectric power generation at"
+  },
+  {
+    "id": "q_geo_650fcfa4-e2a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The fault scarp is marked"
+  },
+  {
+    "id": "q_geo_c69fdc60-9e0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The deposition along the channel of River Amy to the south west is probably due to the"
+  },
+  {
+    "id": "q_geo_839bc3df-c75",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The topography of the area may be be described as"
+  },
+  {
+    "id": "q_geo_71ce00db-df4",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The pattern of settlement distribution in the area is BEST explained in terms of the"
+  },
+  {
+    "id": "q_geo_f88d2be8-994",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The woodland vegetation in the area is probably due to the"
+  },
+  {
+    "id": "q_geo_4c818eca-930",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The stippled coastal seas are the world's major areas of"
+  },
+  {
+    "id": "q_geo_6b0796df-e94",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The major exports from the pacific country shown to the regions indicted by arrows are"
+  },
+  {
+    "id": "q_geo_c8e70470-a8a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the areas marked F,G,H,J and K are well known for rearing of cattle, sheep and pigs?"
+  },
+  {
+    "id": "q_geo_283fed8e-31f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The areas marked P are noted for the production of"
+  },
+  {
+    "id": "q_geo_3bb56f7d-e68",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the approximate length of the broad and shallow of River Amy?"
+  },
+  {
+    "id": "q_geo_fb3902b9-982",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The shaded areas numbered 1-6 are"
+  },
+  {
+    "id": "q_geo_6055b354-617",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The type of pattern illustrated is normally associated with"
+  },
+  {
+    "id": "q_geo_60c41d98-6be",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The drainage pattern illustrated in the diagram is"
+  },
+  {
+    "id": "q_geo_83e4fd97-7e3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The River marked R is the River"
+  },
+  {
+    "id": "q_geo_a4c45853-990",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The point marked with solid triangles are the locations of Nigeria's"
+  },
+  {
+    "id": "q_geo_b8af16a3-625",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The length of the road is approximately"
+  },
+  {
+    "id": "q_geo_6ef13d5d-822",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The gradient along the main river between the points marked X and Y is approximately"
+  },
+  {
+    "id": "q_geo_cf6bddcf-aab",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The feature marked P to the north-east is"
+  },
+  {
+    "id": "q_geo_707605c3-3f3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The bearing of Y from X is approximately"
+  },
+  {
+    "id": "q_geo_b9b22937-425",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The major constraint to road development in the area is the"
+  },
+  {
+    "id": "q_geo_9bb365e4-ccf",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The feature marked F-F is a"
+  },
+  {
+    "id": "q_geo_2870d367-413",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The force that is responsible for this type of process is primarily"
+  },
+  {
+    "id": "q_geo_713900fd-9b7",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The average gradient of the road descending the spur into Bobo town is approximately"
+  },
+  {
+    "id": "q_geo_e0ca0e31-9d3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The low islands and extensive sand banks indicate that the channel of River Bintu is probably"
+  },
+  {
+    "id": "q_geo_abe37375-b70",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "To build a road from Achira to Gara will require"
+  },
+  {
+    "id": "q_geo_2302acf7-278",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Motorists will probably cross the river from Bobo to Achira by"
+  },
+  {
+    "id": "q_geo_b6d51c9b-750",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The most important factor that probably explains the distribution of cultivation on the mapped area is"
+  },
+  {
+    "id": "q_geo_7bc0d4c4-9ba",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/graph",
+    "stemPreview": "Which of these statements is true concerning the three rates illustrated above?"
+  },
+  {
+    "id": "q_geo_84720bdb-6e3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/graph",
+    "stemPreview": "The range of population growth in the less developed regions during the period illustrated is approximately"
+  },
+  {
+    "id": "q_geo_7025d56f-0ff",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The ocean feature at point S is best described as"
+  },
+  {
+    "id": "q_geo_0443627c-3ea",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "A profile drawn along LK, north east of River Aye describes"
+  },
+  {
+    "id": "q_geo_a6a21e36-b76",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The drainage pattern of the area shown is"
+  },
+  {
+    "id": "q_geo_5797b8be-216",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The prominent feature running approximately N.W to S.E is best described as"
+  },
+  {
+    "id": "q_geo_278f2d09-42c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The distance between the two confluences along River Kedi is"
+  },
+  {
+    "id": "q_geo_b112a56a-61c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate chart/table",
+    "stemPreview": "The modal temperature for the town is"
+  },
+  {
+    "id": "q_geo_0cd12685-93e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate chart/table",
+    "stemPreview": "The annual range of temperature for the town is"
+  },
+  {
+    "id": "q_geo_4aa2a0ce-d07",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The feature is a product of"
+  },
+  {
+    "id": "q_geo_afb74a28-99c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The landform is a"
+  },
+  {
+    "id": "q_geo_9c14d16a-fb2",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Tap is visible from"
+  },
+  {
+    "id": "q_geo_1219c525-4b6",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Roads and settlements are restricted in the area because of the"
+  },
+  {
+    "id": "q_geo_3cae59f6-c64",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The bearing of the end of the secondary road at Ned from the road junction at Gag is approximately"
+  },
+  {
+    "id": "q_geo_ed2a8d5d-dad",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The approximate elevation of the spot height indicated on the eastern peak is"
+  },
+  {
+    "id": "q_geo_be4a8a05-5cf",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/diagram",
+    "stemPreview": "Tree crop production represents"
+  },
+  {
+    "id": "q_geo_94105aa7-214",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/diagram",
+    "stemPreview": "Cocoa production represents"
+  },
+  {
+    "id": "q_geo_e7687239-813",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The most prominent economic activity in the North-Western part of the area is likely to be"
+  },
+  {
+    "id": "q_geo_29b5087b-fc4",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The distance as the crow flies between the trigonometrical station and Josan is approximately"
+  },
+  {
+    "id": "q_geo_a7b7e996-76b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The feature, running approximately North to North-East, on which the trigonometrical station is located is a"
+  },
+  {
+    "id": "q_geo_0b6935cd-d83",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The crop that will be most suitable for cultivation in the lower basin of River Madu is"
+  },
+  {
+    "id": "q_geo_4de11565-aec",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The feature is one of the landforms association with"
+  },
+  {
+    "id": "q_geo_1ca54e01-2b6",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The prevailing winds indicated are active over most of the country from"
+  },
+  {
+    "id": "q_geo_73d585e1-c5b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The total annual rainfall received within the shaded area ranges from"
+  },
+  {
+    "id": "q_geo_f2392171-082",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "A common feature of the lakes marked F, G, H is that they are"
+  },
+  {
+    "id": "q_geo_796b7776-b64",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The Oke-Hatis Road passes through the floodable plain of River Haba by means of"
+  },
+  {
+    "id": "q_geo_71649025-91a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The length of the secondary road on the map is approximately"
+  },
+  {
+    "id": "q_geo_95a3ea8f-750",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The feature marked Y North of Hatis is"
+  },
+  {
+    "id": "q_geo_9711a5c3-326",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The most prominent feature of River Haba downstream of the bridge is a"
+  },
+  {
+    "id": "q_geo_2a922f72-6d5",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The lake marked N is mostly used for"
+  },
+  {
+    "id": "q_geo_b8a7da20-b66",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The main occupation of the people in the area on the map is most likely to be"
+  },
+  {
+    "id": "q_geo_05855daa-450",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The condition that promotes the formation of these soils is"
+  },
+  {
+    "id": "q_geo_774ccda9-f06",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The most common mature soil types in the shaded portion are"
+  },
+  {
+    "id": "q_geo_f0a3b837-001",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following pairs of settlements is intervisible?"
+  },
+  {
+    "id": "q_geo_7ba43481-076",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The approximate gradient between the point marked X and the trigonometrical station is"
+  },
+  {
+    "id": "q_geo_1506dbd9-bcb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The total land area of Nuriki District is"
+  },
+  {
+    "id": "q_geo_01f7d267-edb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The steepest part of the area is devoid of settlements because it"
+  },
+  {
+    "id": "q_geo_f1083c2d-e6b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What pattern of flow did the river develop towards the southern edge of the mapped area?"
+  },
+  {
+    "id": "q_geo_3d4fdffc-a9c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "In what stage of development is the river?"
+  },
+  {
+    "id": "q_geo_7be27236-ba8",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "Express the agricultural production of Y in degrees."
+  },
+  {
+    "id": "q_geo_94ce94ab-13f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The distance by road from Zara to Lime is approximately"
+  },
+  {
+    "id": "q_geo_872788e2-c71",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The height of the point marked X is approximately"
+  },
+  {
+    "id": "q_geo_90a5371a-dbb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Zara town is located in the"
+  },
+  {
+    "id": "q_geo_ead2961f-6b3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The two likely occupations in the area are fishing and"
+  },
+  {
+    "id": "q_geo_4ae2b61d-b71",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing histogram",
+    "stemPreview": "The histogram shows that a steady growth of gross capital formation occurred between"
+  },
+  {
+    "id": "q_geo_482e97b8-44c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "All the settlements are located"
+  },
+  {
+    "id": "q_geo_cf4656a3-90e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram/map",
+    "stemPreview": "The rock that is igneous is"
+  },
+  {
+    "id": "q_geo_1b2b9b1e-aae",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram/map",
+    "stemPreview": "Limestone can be identified within the area marked"
+  },
+  {
+    "id": "q_geo_96306299-c25",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The Town marked X and Y respectively are"
+  },
+  {
+    "id": "q_geo_9273459a-1e5",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The Major cash crop in the shaded portion is"
+  },
+  {
+    "id": "q_geo_871e7fb5-5d0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The production of the crop is usually done mainly through"
+  },
+  {
+    "id": "q_geo_7a8200af-a2b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The feature shown are"
+  },
+  {
+    "id": "q_geo_6245e59d-2d5",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The feature are usually associated with"
+  },
+  {
+    "id": "q_geo_054af4f0-389",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Places that are likely to be visible from the trigonometrical station are"
+  },
+  {
+    "id": "q_geo_a35a7861-caa",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The total area covered by the map is approximately"
+  },
+  {
+    "id": "q_geo_040ec57a-e2c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The dominant settlement pattern in the Eastern part of the map can best be described as"
+  },
+  {
+    "id": "q_geo_32ea751c-0ba",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The reservoir was created primarily for"
+  },
+  {
+    "id": "q_geo_dec04bb8-6c5",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The average gradient of the rail line from the centre of Zafi to the bridge over River Saga is approximately"
+  },
+  {
+    "id": "q_geo_4b395188-f7e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The railway has most probably been constructed to transport"
+  },
+  {
+    "id": "q_geo_174dc1fa-130",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The shaded area is the"
+  },
+  {
+    "id": "q_geo_92730edf-482",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The main annual rainfall in the shaded area is"
+  },
+  {
+    "id": "q_geo_1c3e63f4-8be",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The rains occur mainly as a result of"
+  },
+  {
+    "id": "q_geo_ddaa7593-6a3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The landform is the result"
+  },
+  {
+    "id": "q_geo_5c1dbb72-03d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The slope identified as X is"
+  },
+  {
+    "id": "q_geo_26c30999-df6",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/diagram",
+    "stemPreview": "The total number of Acacia albida in the four sites is approximately"
+  },
+  {
+    "id": "q_geo_f664f79f-bfa",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/diagram",
+    "stemPreview": "Which of the following statements about the diagram is true?"
+  },
+  {
+    "id": "q_geo_101532c0-71b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area lies mainly in the"
+  },
+  {
+    "id": "q_geo_045bd988-43d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The relief pattern on the map reveals"
+  },
+  {
+    "id": "q_geo_8f5f60ca-b4c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The landform marked X is a"
+  },
+  {
+    "id": "q_geo_81b47131-abb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The bearing of La'ah from Gambo is"
+  },
+  {
+    "id": "q_geo_5ba124f9-95f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The major economic activity in the area is likely to be"
+  },
+  {
+    "id": "q_geo_1e170819-b77",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The total length of River Maya is approximately"
+  },
+  {
+    "id": "q_geo_ee1320ae-b41",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following ethnic groups is mainly found in the area marked I?"
+  },
+  {
+    "id": "q_geo_fe32e038-b43",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The major export crop cultivated in the area marked III is"
+  },
+  {
+    "id": "q_geo_b78e4105-d73",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The total length of the railway line is approximately"
+  },
+  {
+    "id": "q_geo_54355d2f-da7",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Kondo is situated mainly on a"
+  },
+  {
+    "id": "q_geo_bda31674-c43",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Abag and Lobodo are most likely to be"
+  },
+  {
+    "id": "q_geo_4d514cd1-6f3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area likely to experience seasonal flooding lies"
+  },
+  {
+    "id": "q_geo_a292a221-d01",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The slope East of Parko-Gbo Road is"
+  },
+  {
+    "id": "q_geo_88c876ac-e2a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "The combined petroleum production of Saudi Arabia and Russia in 2003 in million tonnes is approximately"
+  },
+  {
+    "id": "q_geo_10e2efae-e61",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "If the total production of petroleum is estimated to be 201 million tonnes, what is the approximate percentage of the production by the USA?"
+  },
+  {
+    "id": "q_geo_748b10db-6b9",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The bearing of Olefi from Kosi is"
+  },
+  {
+    "id": "q_geo_ccdf419d-2b7",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The length of River Tere from the edge of the map to the confluence with River Epe is approximately"
+  },
+  {
+    "id": "q_geo_bec1a4de-8a7",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The likely human activity in the northern part of the map is"
+  },
+  {
+    "id": "q_geo_f9254017-10c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The second largest settlement on the map is"
+  },
+  {
+    "id": "q_geo_54024977-cb9",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following towns are not intervisible?"
+  },
+  {
+    "id": "q_geo_c50a013d-a1d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The processes of landform development illustrated is"
+  },
+  {
+    "id": "q_geo_60a606bf-e83",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following crops are likely to do well in the south west?"
+  },
+  {
+    "id": "q_geo_7699fed7-877",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The location of Sabe town has been influenced mostly by the"
+  },
+  {
+    "id": "q_geo_20d12089-2f9",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The total length of River Yalen from the boundary at Ijer to its confluence with River Ayila is approximately"
+  },
+  {
+    "id": "q_geo_0d3eb79b-a69",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The elevation of the point marked Z is approximately"
+  },
+  {
+    "id": "q_geo_da61db3a-258",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The river marked X is"
+  },
+  {
+    "id": "q_geo_17df2d22-700",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "The least of all the pollutants in the atmosphere is"
+  },
+  {
+    "id": "q_geo_4c2c4bee-3b2",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The force that is primarily responsible for this type of process is"
+  },
+  {
+    "id": "q_geo_4885f0a3-0b8",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the direction of Gado from Pev?"
+  },
+  {
+    "id": "q_geo_aefe3b46-cc6",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The feature marked M-N is a"
+  },
+  {
+    "id": "q_geo_1628652a-e6a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The likely economic activity of the area is"
+  },
+  {
+    "id": "q_geo_f4e85027-98f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The drainage pattern on River Kuku is"
+  },
+  {
+    "id": "q_geo_3b238ba2-b36",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "If the total number of livestock is 6 million, what is the number of cattle produced"
+  },
+  {
+    "id": "q_geo_f33250f7-cfd",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "The total number of pigs, camels and donkeys is"
+  },
+  {
+    "id": "q_geo_b6047767-a08",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The features shown North of Abu is"
+  },
+  {
+    "id": "q_geo_b3aa0706-6e7",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The Inhabitants of Abu are most likely to be"
+  },
+  {
+    "id": "q_geo_15b5fa88-3c9",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The spot height on the map is"
+  },
+  {
+    "id": "q_geo_5816f0f3-b81",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area marked S is"
+  },
+  {
+    "id": "q_geo_93cbe25b-692",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area shaded R is"
+  },
+  {
+    "id": "q_geo_daba759c-613",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area can be described as a"
+  },
+  {
+    "id": "q_geo_0104150e-8bf",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The distribution of settlements in the area is mostly influenced by"
+  },
+  {
+    "id": "q_geo_593b7884-869",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "Production of diamond in thousand of carats. The percentage of diamond produced by 'Other' is approximately"
+  },
+  {
+    "id": "q_geo_fdbfda21-8ac",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "Production of diamond in thousand of carats. In the pie chart,Zaire accounts for about"
+  },
+  {
+    "id": "q_geo_873e5650-111",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The coral deposits marked M are called"
+  },
+  {
+    "id": "q_geo_9df3b181-c1c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The feature marked N is the"
+  },
+  {
+    "id": "q_geo_099137c1-461",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area marked Q is best known for mining of"
+  },
+  {
+    "id": "q_geo_29a7ba07-b2b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The soil type found in the area marked S is"
+  },
+  {
+    "id": "q_geo_91ec2d19-cf4",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area marked T is rich in"
+  },
+  {
+    "id": "q_geo_65a6b616-4e3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area marked K represents what type of vegetation?"
+  },
+  {
+    "id": "q_geo_db998541-540",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The area marked Y is known for"
+  },
+  {
+    "id": "q_geo_bb64715d-646",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate table/graph",
+    "stemPreview": "The annual range of temperature of Delhi is"
+  },
+  {
+    "id": "q_geo_33f7038b-721",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate table/graph",
+    "stemPreview": "The climate can be described as"
+  },
+  {
+    "id": "q_geo_045a6fea-569",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "The total groundnut export from 2000 to 2003 is ?"
+  },
+  {
+    "id": "q_geo_ae2bff9c-d4a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart/table",
+    "stemPreview": "The total export in 2002 is?"
+  },
+  {
+    "id": "q_geo_8f44ddcb-75c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The likely occupation of the people in the area is"
+  },
+  {
+    "id": "q_geo_67c0aebb-6be",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "River Yoo flows towards the"
+  },
+  {
+    "id": "q_geo_01687161-cbc",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The bearing of Jodo from Joyo is"
+  },
+  {
+    "id": "q_geo_553a883f-dfb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map/original scale",
+    "stemPreview": "If the map is enlarged twice, the new scale would be"
+  },
+  {
+    "id": "q_geo_99c3d6d1-b75",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate table/graph",
+    "stemPreview": "The annual range of temperature of Delhi is"
+  },
+  {
+    "id": "q_geo_6eb7caf3-882",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Use the map to answer the following question\nThe area marked O is a"
+  },
+  {
+    "id": "q_geo_d11f644c-bb1",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart",
+    "stemPreview": "Use the information given in the chart and answer the question. If the total population of the city is 500,000 what is the population of war"
+  },
+  {
+    "id": "q_geo_dc6158e5-b02",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing chart",
+    "stemPreview": "Use the information given in the chart and answer the question. An alternative graphic method that can be used to depict the same informatio"
+  },
+  {
+    "id": "q_geo_9e962c63-f39",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map and answer the question. The area covered by the map is approximately"
+  },
+  {
+    "id": "q_geo_b5474f29-7a8",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map and answer the question. The bearing of Jata from Adaba is approximately"
+  },
+  {
+    "id": "q_geo_a2e4c13b-d2f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map and answer the question. Intervisibility is possible between the points marked X and Y because the intervening slope is"
+  },
+  {
+    "id": "q_geo_56005a55-5b0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map and answer the question. The land-form feature at the centre of the map can best be described as"
+  },
+  {
+    "id": "q_geo_a300b5ad-ea0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The major environmental problem associated with Area marked Y is____________"
+  },
+  {
+    "id": "q_geo_9d3ce910-ae3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The feature is one or the land forms associated with_________"
+  },
+  {
+    "id": "q_geo_8375fc72-951",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing context/antecedent",
+    "stemPreview": "In surveying, it is best dealt with by"
+  },
+  {
+    "id": "q_geo_3fb3cedc-707",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The part labeled X in the soil profile is known as"
+  },
+  {
+    "id": "q_geo_0553cf5f-7dc",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "Agricultural Science: soil fertility / nitrogen cycle",
+    "stemPreview": "The soil gains nitrogen through one of the following except"
+  },
+  {
+    "id": "q_geo_d53e6105-553",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: mismatched stem and options",
+    "stemPreview": "The point at which piracy occurs in a river is referred to as the"
+  },
+  {
+    "id": "q_geo_d86c8c77-b85",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram/chart",
+    "stemPreview": "The figure 1 is a"
+  },
+  {
+    "id": "q_geo_865b637b-024",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram/chart",
+    "stemPreview": "What percentage of the world export commodities in figure 1 is represented by crude oil?"
+  },
+  {
+    "id": "q_geo_da99f1bc-cc1",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing diagram/chart",
+    "stemPreview": "In which of the following ways can the data shown in figure 1 be represented?"
+  },
+  {
+    "id": "q_geo_e78a4794-db5",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climate table",
+    "stemPreview": "(a) Plot a combined rainfall and temperature graph for Station X(b) Calculate the (i) annual temperature range (ii) mean annual temperature "
+  },
+  {
+    "id": "q_geo_35343e0a-3dc",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map on a scale of 1:50,000 and answer the following questions(a) In your answer book, draw an outline of the map to the scale of 1"
+  },
+  {
+    "id": "q_geo_778e2f4c-3fa",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing topographical map",
+    "stemPreview": "(a) (i) Draw an annotated cross profile from point A to point B.(ii) Are points A and B intervisible? (Give one reason for your answer)(b) I"
+  },
+  {
+    "id": "q_geo_c35d0c1f-4c3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing attached map A of Nigeria",
+    "stemPreview": "Use TABLE ll below and the attached map A for Nigeria to answer the questions that follow TABLE II: Volume of Rail Passenger Traffic Generat"
+  },
+  {
+    "id": "q_geo_2a08e8b5-0ff",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map extract",
+    "stemPreview": "Study the map extract on a scale of 1:50,000 and answer the following questions:(a) On the map, mark and name one example of each of the fol"
+  },
+  {
+    "id": "q_geo_6b731a7c-a57",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map extract",
+    "stemPreview": "Study the map extract on a scale of 1:100,000 and answer the following questions: (a) Draw an outline of the map on a scale of 1:300,000. On"
+  },
+  {
+    "id": "q_geo_292bd162-0b7",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map extract",
+    "stemPreview": "Study the map extract on a scale of 1:50,000 and answer the following questions:(a) Draw an outline of the area to a scale of 1:150,000(b) O"
+  },
+  {
+    "id": "q_geo_db6ca893-f58",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map extract",
+    "stemPreview": "Study the map extract on a scale of 1:50,000 and answer the following questions:(a) Calculate the distance \"as the crow flies\" from Agbeyang"
+  },
+  {
+    "id": "q_geo_b305c320-5df",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The distance by road from Mami to Buto is approximately _______?"
+  },
+  {
+    "id": "q_geo_b7badfa8-25c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the direction of flow of River Afikpo?"
+  },
+  {
+    "id": "q_geo_5b70401b-f47",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the settlement of Ede?"
+  },
+  {
+    "id": "q_geo_2be2dfcf-807",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the contour interval of the map?"
+  },
+  {
+    "id": "q_geo_866f91c5-186",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which economic activity could be practiced in the south-eastern part of mapped area?"
+  },
+  {
+    "id": "q_geo_7eef13f0-798",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following modes of transport is commonly used in the mapped area?"
+  },
+  {
+    "id": "q_geo_b64eb361-87a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the approximate distance as the crow flies from Mami to Esho?"
+  },
+  {
+    "id": "q_geo_feb44fe6-958",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following settlements performs administrative function?"
+  },
+  {
+    "id": "q_geo_f06f5589-91a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "In which part of the mapped area is lumbering a likely economic activity?"
+  },
+  {
+    "id": "q_geo_653c6f93-81e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the scale of the map in statement form?"
+  },
+  {
+    "id": "q_geo_4e34e302-ce2",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The scale of the map in statement form is"
+  },
+  {
+    "id": "q_geo_a0c011e5-c04",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Farming is common in"
+  },
+  {
+    "id": "q_geo_ceb6bd83-d97",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The western part of R. Gembeh flows through"
+  },
+  {
+    "id": "q_geo_286996ad-010",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The contour interval on the map is"
+  },
+  {
+    "id": "q_geo_864a7f0c-a15",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The lowest point in the map is in the"
+  },
+  {
+    "id": "q_geo_13d612f7-b5a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The distance as the crow flies from Bebe to Bodel is"
+  },
+  {
+    "id": "q_geo_194cc5a4-987",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The bearing of Bodel from Bebe is"
+  },
+  {
+    "id": "q_geo_a7bde0c6-a17",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following statements is true about the drainage of the mapped area?"
+  },
+  {
+    "id": "q_geo_33ba2e27-3de",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The common modes of transportation in the mapped area are"
+  },
+  {
+    "id": "q_geo_6e49713b-dbb",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The crowfly distance from Doba to Sasi is approximately"
+  },
+  {
+    "id": "q_geo_a5dc483a-9e2",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the direction of IREWA and Oki?"
+  },
+  {
+    "id": "q_geo_8d5fc066-759",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The symbol A950 to the north-east of IREWA is"
+  },
+  {
+    "id": "q_geo_a4a511a5-fc8",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The feature marked H on the map can best be described as a"
+  },
+  {
+    "id": "q_geo_fa4b1de7-bb1",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following settlements is located at the highest altitude?"
+  },
+  {
+    "id": "q_geo_fc99c907-205",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The most likely occupation of the people of Oki is"
+  },
+  {
+    "id": "q_geo_afa845b4-768",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following best explains the growth of IREWA?"
+  },
+  {
+    "id": "q_geo_bc5b129a-61b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The most probable reason for the construction of the road from IREWA through Sasi to the plantation is"
+  },
+  {
+    "id": "q_geo_8eae525e-bc8",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following towns may not be visible from the feature marked H?"
+  },
+  {
+    "id": "q_geo_b42dfd62-603",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What type of settlement is ALADE from the map?"
+  },
+  {
+    "id": "q_geo_25ac09f2-64b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The most important settlement in the area is"
+  },
+  {
+    "id": "q_geo_85af27e6-81a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the contour interval of the map?"
+  },
+  {
+    "id": "q_geo_b05ed28f-157",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The approximate length of R. Ofon is"
+  },
+  {
+    "id": "q_geo_64eced7c-90b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Which of the following settlements is nodal?"
+  },
+  {
+    "id": "q_geo_3abd8e18-661",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The highest elevation in the mapped area is approximately"
+  },
+  {
+    "id": "q_geo_0d214772-f47",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the relief feature marked X?"
+  },
+  {
+    "id": "q_geo_977a11ee-959",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "If the map of NITY DISTRICT is reduced to half, what will be the scale of the new map in Representative Fraction (RF)?"
+  },
+  {
+    "id": "q_geo_dd08b23a-5a8",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The relief feature on the west of NITY which extends to the north-western corner of the map is a"
+  },
+  {
+    "id": "q_geo_3258d18b-d2c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "In which settlement is mining practised in the mapped area?"
+  },
+  {
+    "id": "q_geo_e08a24e0-d10",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Where can civil conflicts be resolved in the District?"
+  },
+  {
+    "id": "q_geo_870ee63e-df3",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The scale of the map is"
+  },
+  {
+    "id": "q_geo_63376cf3-3cf",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The height at point P is about"
+  },
+  {
+    "id": "q_geo_8858d722-273",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The countour interval on the map is"
+  },
+  {
+    "id": "q_geo_cf80454d-fd5",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "What is the approximate distance from Obasa to Oju as the crowflies?"
+  },
+  {
+    "id": "q_geo_a2099ba1-8b5",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The bearing of Danki from Oju is"
+  },
+  {
+    "id": "q_geo_a52884fe-346",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The feature in the south-west of Musa is"
+  },
+  {
+    "id": "q_geo_ac6392e7-23d",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "The lower section of R. Kam is showing signs of old stage because of the presence of"
+  },
+  {
+    "id": "q_geo_adb35ace-ff9",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Musa settlement is likely to be"
+  },
+  {
+    "id": "q_geo_58deafbc-bbf",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "A seaport can be sited in all the following settlements except"
+  },
+  {
+    "id": "q_geo_c25a83df-a5a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "All the following settlements are intervisible from KUSH except"
+  },
+  {
+    "id": "q_geo_057c0d76-5ad",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climatic data table",
+    "stemPreview": "The annual range of temperature is"
+  },
+  {
+    "id": "q_geo_a5ac61e4-b2e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climatic data table",
+    "stemPreview": "Which climatic region is represented by the data?"
+  },
+  {
+    "id": "q_geo_c010f1c1-588",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climatic data table",
+    "stemPreview": "Which of the following towns experiences the type of climate represented?"
+  },
+  {
+    "id": "q_geo_eb8c4c2f-b86",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing climatic data table",
+    "stemPreview": "The mean temperature from July to December is"
+  },
+  {
+    "id": "q_geo_9b33e8f0-113",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing data values in Table X",
+    "stemPreview": "The countries listed in Table X below contributed money as indicated for a joint project in the year 2017. Use the data in the table to answ"
+  },
+  {
+    "id": "q_geo_014d3fe0-6fd",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question belowThe scale of the map in representative fraction (RF) is"
+  },
+  {
+    "id": "q_geo_b87a1986-c1a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question belowWhat is the approximate distance between the settlements of Dambo and"
+  },
+  {
+    "id": "q_geo_a4d2d0b3-496",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question belowLine A - B in the mapped area can be best described as"
+  },
+  {
+    "id": "q_geo_650cc8e9-043",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question belowThe southeastern part of the map area is _____"
+  },
+  {
+    "id": "q_geo_20607fe7-86b",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question belowThe highest point of the mapped area is found in the _____"
+  },
+  {
+    "id": "q_geo_8dad9c1a-d6a",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question belowThe bearing of ILO from Hume is about _____"
+  },
+  {
+    "id": "q_geo_4365b998-62e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question belowThe direction of DAMBO from Hume is _____"
+  },
+  {
+    "id": "q_geo_c523a6a5-c20",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question belowAll the following are man-made features found on the mapped area exce"
+  },
+  {
+    "id": "q_geo_c883ea4e-b8c",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question belowThe distance between DAMBO and Ogoh as the crow flies is approximatel"
+  },
+  {
+    "id": "q_geo_c5616cb8-a14",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question belowThe most population means of transportation in the mapped area is ___"
+  },
+  {
+    "id": "q_geo_423f620c-344",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map of country M",
+    "stemPreview": "Table X below contains data on the distribution of Groundnut production in four regions of country M in the year 2013. Use the data in the t"
+  },
+  {
+    "id": "q_geo_91988723-001",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of NONSO DISTRICT and use it to answer this question.What is the scale of the map in statement form?"
+  },
+  {
+    "id": "q_geo_e5577dd5-0c6",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of NONSO DISTRICT and use it to answer this question.The growth of NONSOsettlement is probablybecause"
+  },
+  {
+    "id": "q_geo_09a795b2-dec",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of NONSO DISTRICT and use it to answer this question.The highest spot on the mapped area is approximately"
+  },
+  {
+    "id": "q_geo_3e086077-60f",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of NONSO DISTRICT and use it to answer this question.The distance as the crow flies from Bukolato Balu is approximately"
+  },
+  {
+    "id": "q_geo_39ce58a5-a56",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of NONSO DISTRICT and use it to answer this question.The commercial centre in the mapped area is"
+  },
+  {
+    "id": "q_geo_bd97ca97-3b6",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of NONSO DISTRICT and use it to answer this question.watershed in the mapped area is situated"
+  },
+  {
+    "id": "q_geo_b75870fb-7a2",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of NONSO DISTRICT and use it to answer this question.If the map is reduced by half itsoriginal size, what would be the scale o"
+  },
+  {
+    "id": "q_geo_9d2fbda3-4a0",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of NONSO DISTRICT and use it to answer this question.What is the direction of flow of River Juth?"
+  },
+  {
+    "id": "q_geo_2efdda70-10e",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of NONSO DISTRICT and use it to answer this question.Which of the following settlements is nucleated?"
+  },
+  {
+    "id": "q_geo_70866d7a-f52",
+    "currentSubjectCode": "GEO",
+    "wrongSubject": "BROKEN: missing map",
+    "stemPreview": "Study the map of NONSO DISTRICT and use it to answer this question.What is the contour interval on the mapped area?"
+  },
+  {
     "id": "q_gov_9136d0da-c2f",
     "currentSubjectCode": "GOV",
     "wrongSubject": "History: 18th century Industrial Revolution in Europe",
