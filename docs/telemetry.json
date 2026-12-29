@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T17:03:53.825Z",
+  "updatedAt": "2026-12-29T17:07:18.662Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 311979,
-    "withAnswerKey": 269095,
+    "canonicalQuestions": 311982,
+    "withAnswerKey": 269098,
     "keyConflicts": 36074,
     "missingKey": 42884,
-    "totalAppearances": 599219,
+    "totalAppearances": 599222,
     "deduplicatedClonesSaved": 287240,
     "passages": 1315,
     "diagramAssets": 5331,
     "sqlBatchFiles": 78
   },
   "byExamBody": {
-    "JAMB": 421827,
+    "JAMB": 421830,
     "WAEC": 143993,
     "NECO": 31673,
     "POST_UTME": 1726
@@ -92,10 +92,10 @@
     },
     {
       "subjectCode": "COM",
-      "canonical": 14226,
-      "withAnswerKey": 11709,
+      "canonical": 14229,
+      "withAnswerKey": 11712,
       "keyConflicts": 0,
-      "appearances": 31479
+      "appearances": 31482
     },
     {
       "subjectCode": "ACC",
@@ -1258,10 +1258,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 4,
-      "totalHarvested": 15,
+      "nextPage": 5,
+      "totalHarvested": 17,
       "status": "active",
-      "updatedAt": "2026-12-29T16:54:45.259Z"
+      "updatedAt": "2026-12-29T17:06:51.845Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -6656,10 +6656,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 6,
-      "totalHarvested": 10,
+      "nextPage": 7,
+      "totalHarvested": 13,
       "status": "active",
-      "updatedAt": "2026-12-29T17:03:28.573Z"
+      "updatedAt": "2026-12-29T17:06:48.947Z"
     },
     {
       "cursorKey": "gh-repo-search:waec-physics",
@@ -7486,9 +7486,59 @@
       "totalHarvested": 0,
       "status": "completed",
       "updatedAt": "2026-12-29T17:03:36.676Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:notthatbravo/jamb:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:06:50.412Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:sogaiu/jamb:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:06:50.683Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:IvanPenga/Jamb:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:06:50.954Z"
+    },
+    {
+      "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/commerce/topics/nigerian-environment/business-environment.questions.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 3,
+      "status": "completed",
+      "updatedAt": "2026-12-29T17:06:59.182Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52570661439_1",
+      "source": "all",
+      "itemsFetched": 3,
+      "newCanonical": 3,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-29T17:07:16.366Z"
+    },
     {
       "runId": "gh_52570008685_1",
       "source": "all",
@@ -7728,16 +7778,6 @@
       "keyConflicts": 297,
       "status": "continuing",
       "timestamp": "2026-12-29T11:21:49.089Z"
-    },
-    {
-      "runId": "gh_52508291026_1",
-      "source": "all",
-      "itemsFetched": 5546,
-      "newCanonical": 2579,
-      "clonesLinked": 2967,
-      "keyConflicts": 416,
-      "status": "continuing",
-      "timestamp": "2026-12-29T11:16:34.498Z"
     }
   ]
 }

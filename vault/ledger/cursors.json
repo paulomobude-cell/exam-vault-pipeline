@@ -1011,10 +1011,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 4,
-    "totalHarvested": 15,
+    "nextPage": 5,
+    "totalHarvested": 17,
     "status": "active",
-    "updatedAt": "2026-12-29T16:54:45.259Z"
+    "updatedAt": "2026-12-29T17:06:51.845Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -6409,10 +6409,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 6,
-    "totalHarvested": 10,
+    "nextPage": 7,
+    "totalHarvested": 13,
     "status": "active",
-    "updatedAt": "2026-12-29T17:03:28.573Z"
+    "updatedAt": "2026-12-29T17:06:48.947Z"
   },
   {
     "cursorKey": "gh-repo-search:waec-physics",
@@ -7239,5 +7239,45 @@
     "totalHarvested": 0,
     "status": "completed",
     "updatedAt": "2026-12-29T17:03:36.676Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:notthatbravo/jamb:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:06:50.412Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:sogaiu/jamb:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:06:50.683Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:IvanPenga/Jamb:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:06:50.954Z"
+  },
+  {
+    "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/commerce/topics/nigerian-environment/business-environment.questions.json",
+    "source": "github-datasets",
+    "subjectCode": "COM",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:06:59.182Z"
   }
 ]
