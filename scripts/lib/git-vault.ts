@@ -137,7 +137,7 @@ export async function appendSqlStatements(statements: string[]): Promise<void> {
   await flushChunk();
 }
 
-async function downloadDiagramToRepoWebp(
+export async function downloadDiagramToRepoWebp(
   imageUrl: string,
   subjectCode: string,
   canonicalId: string,
@@ -173,12 +173,98 @@ async function downloadDiagramToRepoWebp(
   }
 }
 
+export async function downloadUniqueDiagrams(
+  candidateUrls: string[],
+  subjectCode: string,
+  canonicalId: string,
+  maxAssets = 4
+): Promise<AssetRecord[]> {
+  const assets: AssetRecord[] = [];
+  const uniqueUrls = Array.from(new Set(candidateUrls));
+  const resolvedBasenames = new Set<string>();
+
+  for (const url of uniqueUrls) {
+    if (assets.length >= maxAssets) break;
+    let baseKey = url;
+    try {
+      const pathname = new URL(url).pathname;
+      const base = pathname.split("/").pop() ?? "";
+      if (base && /\.(?:png|jpe?g|webp|gif|svg|bmp)$/i.test(base)) {
+        baseKey = base.toLowerCase();
+      }
+    } catch {
+      // keep full url as key
+    }
+    if (resolvedBasenames.has(baseKey)) continue;
+
+    const ast = await downloadDiagramToRepoWebp(url, subjectCode, canonicalId, assets.length);
+    if (ast) {
+      assets.push(ast);
+      resolvedBasenames.add(baseKey);
+    }
+  }
+  return assets;
+}
+
+export async function patchCanonicalAssetsInShards(
+  subjectCode: string,
+  patchMap: Map<string, AssetRecord[]>
+): Promise<number> {
+  if (patchMap.size === 0) return 0;
+  const dir = path.resolve("vault/questions");
+  if (!fsSync.existsSync(dir)) return 0;
+  const prefix = `${subjectCode}-`;
+  const files = (await fs.readdir(dir))
+    .filter((f) => f.startsWith(prefix) && f.endsWith(".jsonl"))
+    .sort();
+
+  let patchedCount = 0;
+  for (const file of files) {
+    const fullPath = path.join(dir, file);
+    const raw = await fs.readFile(fullPath, "utf8");
+    const lines = raw.split("\n");
+    let modified = false;
+
+    for (let i = 0; i < lines.length; i++) {
+      const line = lines[i].trim();
+      if (!line) continue;
+      // Fast pre-check before JSON.parse on 250K lines
+      let matchedId: string | null = null;
+      for (const cid of patchMap.keys()) {
+        if (line.includes(`"${cid}"`)) {
+          matchedId = cid;
+          break;
+        }
+      }
+      if (!matchedId) continue;
+      const rec = JSON.parse(line) as CanonicalQuestionRecord;
+      const newAssets = patchMap.get(rec.id);
+      if (newAssets && newAssets.length > 0 && (rec.assets?.length ?? 0) === 0) {
+        rec.assets = newAssets;
+        lines[i] = JSON.stringify(rec);
+        modified = true;
+        patchedCount++;
+      }
+    }
+
+    if (modified) {
+      await fs.writeFile(fullPath, lines.join("\n"), "utf8");
+    }
+  }
+  return patchedCount;
+}
+
+export function buildAssetInsertSql(a: AssetRecord): string {
+  return `INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES (${sqlLit(a.id)}, ${sqlLit(a.canonicalQuestionId)}, ${sqlLit(a.placement)}, ${sqlLit(a.repoPath)}, ${sqlLit(a.width)}, ${sqlLit(a.height)}, ${sqlLit(a.altText)});`;
+}
+
 export class VaultIngestor {
   private fingerprintsBySubj = new Map<string, QuestionFingerprint[]>();
   private exactMapBySubj = new Map<string, Map<string, QuestionFingerprint>>();
   private bandIndexBySubj = new Map<string, SimHashBandIndex>();
   private knownSourceIds = new Set<string>();
   private knownPassageHashes = new Set<string>();
+  private canonicalHasAssets = new Set<string>();
   private initializedSubjects = new Set<string>();
 
   async initSubject(subjectCode: string) {
@@ -196,6 +282,13 @@ export class VaultIngestor {
     this.exactMapBySubj.set(subjectCode, exactMap);
     this.bandIndexBySubj.set(subjectCode, bandIndex);
 
+    const existingQuestions = await readAllJsonlInDir<CanonicalQuestionRecord>("questions", subjectCode);
+    for (const q of existingQuestions) {
+      if (Array.isArray(q.assets) && q.assets.length > 0) {
+        this.canonicalHasAssets.add(q.id);
+      }
+    }
+
     const apps = await readAllJsonlInDir<AppearanceRecord>("appearances", subjectCode);
     for (const a of apps) {
       if (a.sourceId) this.knownSourceIds.add(a.sourceId);
@@ -210,14 +303,18 @@ export class VaultIngestor {
     clonesLinked: number;
     keyConflicts: number;
     skippedExistingSource: number;
+    diagramsBackfilled: number;
   }> {
     let newCanonical = 0;
     let clonesLinked = 0;
     let keyConflicts = 0;
     let skippedExistingSource = 0;
+    let diagramsBackfilled = 0;
 
     const pendingPassagesBySubj = new Map<string, PassageRecord[]>();
     const pendingQuestionsBySubj = new Map<string, CanonicalQuestionRecord[]>();
+    const pendingQuestionsById = new Map<string, CanonicalQuestionRecord>();
+    const pendingAssetPatchesBySubj = new Map<string, Map<string, AssetRecord[]>>();
     const pendingFpsBySubj = new Map<string, QuestionFingerprint[]>();
     const pendingAppsBySubj = new Map<string, AppearanceRecord[]>();
     const pendingSqlStmts: string[] = [];
@@ -277,15 +374,39 @@ export class VaultIngestor {
         if (cleanAnswer && matched.answerKey && cleanAnswer !== matched.answerKey) {
           keyConflicts++;
         }
+
+        // Backfill missing diagram onto an existing diagram-less canonical question
+        if ((raw.imageUrls?.length ?? 0) > 0 && !this.canonicalHasAssets.has(canonicalId)) {
+          const backfilled = await downloadUniqueDiagrams(raw.imageUrls ?? [], raw.subjectCode, canonicalId, 4);
+          if (backfilled.length > 0) {
+            this.canonicalHasAssets.add(canonicalId);
+            diagramsBackfilled += backfilled.length;
+            const inFlightRec = pendingQuestionsById.get(canonicalId);
+            if (inFlightRec) {
+              inFlightRec.assets = backfilled;
+            } else {
+              let subjPatch = pendingAssetPatchesBySubj.get(raw.subjectCode);
+              if (!subjPatch) {
+                subjPatch = new Map();
+                pendingAssetPatchesBySubj.set(raw.subjectCode, subjPatch);
+              }
+              subjPatch.set(canonicalId, backfilled);
+            }
+            for (const a of backfilled) {
+              pendingSqlStmts.push(buildAssetInsertSql(a));
+            }
+          }
+        }
       } else {
         canonicalId = `q_${raw.subjectCode.toLowerCase()}_${crypto.randomUUID().slice(0, 12)}`;
         newCanonical++;
 
-        const assets: AssetRecord[] = [];
-        const uniqueUrls = Array.from(new Set(raw.imageUrls ?? [])).slice(0, 4);
-        for (let i = 0; i < uniqueUrls.length; i++) {
-          const ast = await downloadDiagramToRepoWebp(uniqueUrls[i], raw.subjectCode, canonicalId, i);
-          if (ast) assets.push(ast);
+        const assets =
+          (raw.imageUrls?.length ?? 0) > 0
+            ? await downloadUniqueDiagrams(raw.imageUrls ?? [], raw.subjectCode, canonicalId, 4)
+            : [];
+        if (assets.length > 0) {
+          this.canonicalHasAssets.add(canonicalId);
         }
 
         const keyStatus: CanonicalQuestionRecord["keyStatus"] = cleanAnswer ? "verified" : "unverified";
@@ -308,6 +429,7 @@ export class VaultIngestor {
         };
 
         pushMap(pendingQuestionsBySubj, raw.subjectCode, qRec);
+        pendingQuestionsById.set(canonicalId, qRec);
 
         const savedFp: QuestionFingerprint = { ...tempFp, canonicalId };
         fps.push(savedFp);
@@ -319,9 +441,7 @@ export class VaultIngestor {
           `INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES (${sqlLit(qRec.id)}, ${sqlLit(qRec.subjectCode)}, ${sqlLit(qRec.paperType)}, ${sqlLit(qRec.passageId)}, ${sqlLit(qRec.sectionInstruction)}, ${sqlLit(qRec.stemMd)}, ${sqlLit(JSON.stringify(qRec.options))}, ${sqlLit(qRec.verifiedAnswer)}, ${sqlLit(qRec.explanationMd)}, ${sqlLit(qRec.syllabusTopicSlug)}, 2, ${sqlLit(qRec.keyStatus)}, 'historical', ${sqlLit(qRec.createdAt)});`
         );
         for (const a of assets) {
-          pendingSqlStmts.push(
-            `INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES (${sqlLit(a.id)}, ${sqlLit(a.canonicalQuestionId)}, ${sqlLit(a.placement)}, ${sqlLit(a.repoPath)}, ${sqlLit(a.width)}, ${sqlLit(a.height)}, ${sqlLit(a.altText)});`
-          );
+          pendingSqlStmts.push(buildAssetInsertSql(a));
         }
       }
 
@@ -352,6 +472,9 @@ export class VaultIngestor {
     for (const [subj, recs] of pendingQuestionsBySubj) {
       await appendShardedJsonlBatch("questions", subj, recs);
     }
+    for (const [subj, patchMap] of pendingAssetPatchesBySubj) {
+      await patchCanonicalAssetsInShards(subj, patchMap);
+    }
     for (const [subj, recs] of pendingFpsBySubj) {
       await appendShardedJsonlBatch("fingerprints", subj, recs);
     }
@@ -360,7 +483,7 @@ export class VaultIngestor {
     }
     await appendSqlStatements(pendingSqlStmts);
 
-    return { newCanonical, clonesLinked, keyConflicts, skippedExistingSource };
+    return { newCanonical, clonesLinked, keyConflicts, skippedExistingSource, diagramsBackfilled };
   }
 }
 

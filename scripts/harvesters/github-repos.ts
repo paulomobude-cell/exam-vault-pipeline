@@ -111,7 +111,7 @@ const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
     allowedFilenameRegex: /^2020-08-20\.sql$/i,
   },
   {
-    cursorKeyPrefix: "gh-tree:ogunmuyiwa-alocpack",
+    cursorKeyPrefix: "gh-tree:ogunmuyiwa-alocpack-v2",
     owner: "ogunmuyiwajonathan",
     repo: "jamb-utme-prep-offline",
     branch: "main",
@@ -211,7 +211,7 @@ const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
   },
 ];
 
-const GITHUB_REPO_DISCOVERY_QUERIES: Array<{ slug: string; q: string }> = [
+const GITHUB_REPO_DISCOVERY_QUERIES: Array<{ slug: string; q: string; sort?: "updated" | "stars" | "forks" | "" }> = [
   { slug: "jamb-past-questions-big", q: "jamb past questions size:>150" },
   { slug: "waec-past-questions-big", q: "waec past questions size:>150" },
   { slug: "jamb-cbt-big", q: "jamb cbt size:>150" },
@@ -232,6 +232,19 @@ const GITHUB_REPO_DISCOVERY_QUERIES: Array<{ slug: string; q: string }> = [
   { slug: "waec-questions-json", q: "waec questions json" },
   { slug: "ssce-past-questions", q: "ssce past questions" },
   { slug: "nabteb-questions", q: "nabteb past questions" },
+  // Multi-sort (stars & best-match) queries to surface classic high-yield repos missed by sort=updated
+  { slug: "jamb-questions-stars", q: "jamb questions size:>100", sort: "stars" },
+  { slug: "waec-questions-stars", q: "waec questions size:>100", sort: "stars" },
+  { slug: "utme-questions-stars", q: "utme questions size:>100", sort: "stars" },
+  { slug: "neco-questions-stars", q: "neco questions size:>80", sort: "stars" },
+  { slug: "post-utme-stars", q: "post utme size:>80", sort: "stars" },
+  { slug: "nigeria-cbt-stars", q: "nigeria cbt size:>100", sort: "stars" },
+  { slug: "jamb-questions-best", q: "jamb past questions", sort: "" },
+  { slug: "waec-questions-best", q: "waec past questions", sort: "" },
+  { slug: "neco-questions-best", q: "neco past questions", sort: "" },
+  { slug: "wassce-questions-best", q: "wassce past questions", sort: "" },
+  { slug: "post-utme-questions-best", q: "post utme past questions", sort: "" },
+  { slug: "aloc-jamb-best", q: "aloc jamb", sort: "" },
 ];
 
 const GITHUB_CODE_DISCOVERY_QUERIES: Array<{ slug: string; q: string }> = [
@@ -405,13 +418,69 @@ function isSyntheticAiItem(src: any): boolean {
   return Boolean(authorFields && SYNTHETIC_AI_AUTHOR_REGEX.test(authorFields));
 }
 
+function buildGithubRawBaseUrls(owner: string, repo: string, branch: string, relPath: string): string[] {
+  const root = `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/`;
+  const parts = relPath.split("/").filter(Boolean);
+  parts.pop(); // drop filename
+  const out: string[] = [];
+  if (parts.length > 0) {
+    out.push(`${root}${parts.map((s) => encodeURIComponent(s)).join("/")}/`);
+  }
+  if (parts.length > 1) {
+    out.push(`${root}${parts.slice(0, -1).map((s) => encodeURIComponent(s)).join("/")}/`);
+  }
+  if (!out.includes(root)) out.push(root);
+  return out;
+}
+
+function resolveImageCandidates(rawCandidates: string[], rawBaseUrls: string[] = []): string[] {
+  const resolved: string[] = [];
+  const seen = new Set<string>();
+  for (const rawVal of rawCandidates) {
+    const cleaned = rawVal.trim();
+    if (!cleaned || /^(?:none|null|n\/a|false|undefined|-)$/i.test(cleaned)) continue;
+    if (cleaned.startsWith("data:")) continue;
+    if (/^https?:\/\//i.test(cleaned)) {
+      if (!seen.has(cleaned)) {
+        seen.add(cleaned);
+        resolved.push(cleaned);
+      }
+      continue;
+    }
+    if (cleaned.startsWith("//")) {
+      const abs = `https:${cleaned}`;
+      if (!seen.has(abs)) {
+        seen.add(abs);
+        resolved.push(abs);
+      }
+      continue;
+    }
+    // Relative asset path inside a GitHub repo (e.g. "images/jambpro_physics_abc.png")
+    if (rawBaseUrls.length > 0 && /\.(?:png|jpe?g|webp|gif|svg|bmp)(?:[?#].*)?$/i.test(cleaned)) {
+      const rel = cleaned.replace(/^\/+/, "");
+      for (const base of rawBaseUrls) {
+        try {
+          const abs = new URL(rel, base).toString();
+          if (!seen.has(abs)) {
+            seen.add(abs);
+            resolved.push(abs);
+          }
+        } catch {
+          // ignore malformed relative path
+        }
+      }
+    }
+  }
+  return resolved.slice(0, 6);
+}
+
 export function normalizeArbitraryJsonItem(
   item: any,
   sourcePrefix: string,
   idx: number,
   fallbackSubject = "ENG",
   fallbackExam = "JAMB",
-  optionsConfig: { requireMcq?: boolean } = {}
+  optionsConfig: { requireMcq?: boolean; rawBaseUrls?: string[] } = {}
 ): RawHarvestedQuestion | null {
   if (!item || typeof item !== "object") return null;
 
@@ -616,11 +685,42 @@ export function normalizeArbitraryJsonItem(
     : "";
   const topicSlug = cleanedTopic ? `${subjectCode.toLowerCase()}/${cleanedTopic}` : null;
 
-  const imageUrls: string[] = [];
-  const candidateImg = src.image ?? src.imageUrl ?? src.diagram ?? null;
-  if (typeof candidateImg === "string" && candidateImg.startsWith("http")) {
-    imageUrls.push(candidateImg);
+  const rawImgCandidates: string[] = [];
+  // 1. Extract inline <img src="..."> from raw HTML stem BEFORE cleanHtmlFragmentToMd stripped tags
+  const inlineImgRegex = /<img\b[^>]*\bsrc\s*=\s*["']([^"']+)["']/gi;
+  let imgMatch: RegExpExecArray | null;
+  while ((imgMatch = inlineImgRegex.exec(rawStem)) !== null) {
+    if (imgMatch[1]) rawImgCandidates.push(imgMatch[1]);
   }
+  // 2. Extract from all known single-value and array image/diagram fields
+  for (const field of [
+    src.image,
+    src.imageUrl,
+    src.image_url,
+    src.diagram,
+    src.diagramUrl,
+    src.diagram_url,
+    src.img,
+    src.img_url,
+    src.picture,
+    src.figure,
+    src.media,
+  ]) {
+    if (typeof field === "string" && field.trim()) {
+      rawImgCandidates.push(field.trim());
+    }
+  }
+  for (const arrField of [src.images, src.diagrams, src.imageUrls, src.image_urls]) {
+    if (Array.isArray(arrField)) {
+      for (const el of arrField) {
+        if (typeof el === "string" && el.trim()) rawImgCandidates.push(el.trim());
+        else if (el && typeof el === "object" && typeof (el.url ?? el.src ?? el.path) === "string") {
+          rawImgCandidates.push(String(el.url ?? el.src ?? el.path).trim());
+        }
+      }
+    }
+  }
+  const imageUrls = resolveImageCandidates(rawImgCandidates, optionsConfig.rawBaseUrls);
 
   return {
     sourceId: `${sourcePrefix}:${src.id ?? src.num ?? src.n ?? src.number ?? idx}`,
@@ -1365,10 +1465,11 @@ export function parseRawTextByExtension(
   text: string,
   fileCursorKey: string,
   inferred: { subject: string; exam: string; year: number },
-  options: { isPythonDictLiteral?: boolean; requireMcq?: boolean } = {}
+  options: { isPythonDictLiteral?: boolean; requireMcq?: boolean; rawBaseUrls?: string[] } = {}
 ): RawHarvestedQuestion[] {
   const lowerPath = relPath.toLowerCase();
   const normalized: RawHarvestedQuestion[] = [];
+  const normOpts = { requireMcq: options.requireMcq, rawBaseUrls: options.rawBaseUrls };
 
   if (options.isPythonDictLiteral || lowerPath.endsWith(".py")) {
     const parsedPy = parseVariableScopedPythonBundle(text, fileCursorKey);
@@ -1387,7 +1488,7 @@ export function parseRawTextByExtension(
         idx,
         inferred.subject,
         item.type ?? inferred.exam,
-        { requireMcq: options.requireMcq }
+        normOpts
       );
       if (q) normalized.push(q);
     });
@@ -1403,7 +1504,7 @@ export function parseRawTextByExtension(
         idx,
         inferred.subject,
         item.exam ?? inferred.exam,
-        { requireMcq: options.requireMcq }
+        normOpts
       );
       if (q) normalized.push(q);
     });
@@ -1419,7 +1520,7 @@ export function parseRawTextByExtension(
         idx,
         "",
         item.examtype ?? item.exam ?? inferred.exam,
-        { requireMcq: options.requireMcq }
+        normOpts
       );
       if (q) normalized.push(q);
     });
@@ -1436,7 +1537,7 @@ export function parseRawTextByExtension(
         idx,
         inferred.subject,
         inferred.exam,
-        { requireMcq: options.requireMcq }
+        normOpts
       );
       if (q) normalized.push(q);
     });
@@ -1453,7 +1554,7 @@ export function parseRawTextByExtension(
         idx,
         inferred.subject,
         inferred.exam,
-        { requireMcq: options.requireMcq }
+        normOpts
       );
       if (q) normalized.push(q);
     });
@@ -1474,7 +1575,7 @@ export function parseRawTextByExtension(
       idx,
       ext.topSubject ?? inferred.subject,
       ext.topExam ?? inferred.exam,
-      { requireMcq: options.requireMcq }
+      normOpts
     );
     if (q) normalized.push(q);
   });
@@ -1528,7 +1629,8 @@ async function discoverExamReposPaginated(
       continue;
     }
 
-    const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(qDef.q)}&sort=updated&per_page=25&page=${page}`;
+    const sortParam = qDef.sort === undefined ? "&sort=updated" : qDef.sort ? `&sort=${qDef.sort}` : "";
+    const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(qDef.q)}${sortParam}&per_page=25&page=${page}`;
     try {
       const res = await fetch(url, { headers, signal: AbortSignal.timeout(15_000) });
       if (res.status === 403 || res.status === 429) {
@@ -1829,6 +1931,7 @@ export async function harvestGithubDatasets(
         const inferred = inferMetaFromRepoPath(relPath, true);
         const normalized = parseRawTextByExtension(relPath, text, fileCursorKey, inferred, {
           isPythonDictLiteral: target.isPythonDictLiteral,
+          rawBaseUrls: buildGithubRawBaseUrls(target.owner, target.repo, target.branch, relPath),
         });
 
         const stats = await ingestor.ingestBatch(normalized);
@@ -1941,6 +2044,7 @@ export async function harvestGithubDatasets(
         const inferred = inferMetaFromRepoPath(`${repoInfo.fullName}/${relPath}`, false);
         const normalized = parseRawTextByExtension(relPath, text, fileCursorKey, inferred, {
           requireMcq: true,
+          rawBaseUrls: buildGithubRawBaseUrls(owner, repo, repoInfo.defaultBranch, relPath),
         });
         if (normalized.length < 3) continue;
 
@@ -1987,6 +2091,7 @@ export async function harvestGithubDatasets(
       break;
     }
     const cursorKey = `gh-search:${cand.fullName}:${cand.path}`;
+    const [candOwner, candRepo] = cand.fullName.split("/");
     const encodedPath = cand.path
       .split("/")
       .map((seg) => encodeURIComponent(seg))
@@ -2004,6 +2109,10 @@ export async function harvestGithubDatasets(
       const inferred = inferMetaFromRepoPath(cand.path, false);
       const normalized = parseRawTextByExtension(cand.path, text, cursorKey, inferred, {
         requireMcq: true,
+        rawBaseUrls:
+          candOwner && candRepo
+            ? buildGithubRawBaseUrls(candOwner, candRepo, cand.defaultBranch, cand.path)
+            : [],
       });
       if (normalized.length < 3) continue;
 
