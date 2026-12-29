@@ -103,9 +103,17 @@ export async function buildAndWritePublicTelemetry(
 | **Portable SQL Batch Files (\`vault/sql-batches/\`)** | **${telemetry.totals.sqlBatchFiles.toLocaleString()}** |
 
 ## Appearances by Exam Body
-| JAMB | WAEC | NECO | POST-UTME |
-| ---: | ---: | ---: | ---: |
-| ${(byExamBody.JAMB ?? 0).toLocaleString()} | ${(byExamBody.WAEC ?? 0).toLocaleString()} | ${(byExamBody.NECO ?? 0).toLocaleString()} | ${(byExamBody.POST_UTME ?? 0).toLocaleString()} |
+${(() => {
+  const coreOrder = ["JAMB", "WAEC", "NECO", "POST_UTME", "BECE"];
+  const extraBodies = Object.keys(byExamBody)
+    .filter((k) => !coreOrder.includes(k) && (byExamBody[k] ?? 0) > 0)
+    .sort((a, b) => (byExamBody[b] ?? 0) - (byExamBody[a] ?? 0));
+  const cols = [...coreOrder.filter((k) => k !== "BECE" || (byExamBody[k] ?? 0) > 0), ...extraBodies];
+  const header = `| ${cols.map((c) => c.replace("_", "-")).join(" | ")} |`;
+  const sep = `| ${cols.map(() => "---:").join(" | ")} |`;
+  const vals = `| ${cols.map((c) => (byExamBody[c] ?? 0).toLocaleString()).join(" | ")} |`;
+  return `${header}\n${sep}\n${vals}`;
+})()}
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |

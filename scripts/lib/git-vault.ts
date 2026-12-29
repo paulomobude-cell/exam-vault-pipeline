@@ -206,6 +206,47 @@ export async function downloadUniqueDiagrams(
   return assets;
 }
 
+export async function saveDiagramBuffersToRepoWebp(
+  buffers: Array<{ bytes: Uint8Array; sourceUrl: string }>,
+  subjectCode: string,
+  canonicalId: string,
+  maxAssets = 4
+): Promise<AssetRecord[]> {
+  const assets: AssetRecord[] = [];
+  const assetDir = path.resolve("vault/assets", subjectCode);
+  await ensureDir(assetDir);
+
+  for (const item of buffers) {
+    if (assets.length >= maxAssets) break;
+    if (!item?.bytes || item.bytes.length < 150) continue;
+    try {
+      const fileName = `${canonicalId}-${assets.length}.webp`;
+      const fullPath = path.join(assetDir, fileName);
+      const info = await sharp(Buffer.from(item.bytes))
+        .resize({ width: 1024, height: 1024, fit: "inside", withoutEnlargement: true })
+        .webp({ quality: 76, effort: 4 })
+        .toFile(fullPath);
+      if ((info.width ?? 0) < 16 || (info.height ?? 0) < 16) {
+        await fs.unlink(fullPath).catch(() => {});
+        continue;
+      }
+      assets.push({
+        id: `ast_${crypto.randomUUID().slice(0, 12)}`,
+        canonicalQuestionId: canonicalId,
+        placement: "stem",
+        repoPath: `vault/assets/${subjectCode}/${fileName}`,
+        sourceUrl: item.sourceUrl,
+        width: info.width,
+        height: info.height,
+        altText: `${subjectCode} exam diagram`,
+      });
+    } catch {
+      // ignore corrupted/non-raster buffer
+    }
+  }
+  return assets;
+}
+
 export async function patchCanonicalAssetsInShards(
   subjectCode: string,
   patchMap: Map<string, AssetRecord[]>
@@ -376,8 +417,14 @@ export class VaultIngestor {
         }
 
         // Backfill missing diagram onto an existing diagram-less canonical question
-        if ((raw.imageUrls?.length ?? 0) > 0 && !this.canonicalHasAssets.has(canonicalId)) {
-          const backfilled = await downloadUniqueDiagrams(raw.imageUrls ?? [], raw.subjectCode, canonicalId, 4);
+        if (
+          ((raw.imageUrls?.length ?? 0) > 0 || (raw.imageBuffers?.length ?? 0) > 0) &&
+          !this.canonicalHasAssets.has(canonicalId)
+        ) {
+          const backfilled =
+            (raw.imageBuffers?.length ?? 0) > 0
+              ? await saveDiagramBuffersToRepoWebp(raw.imageBuffers ?? [], raw.subjectCode, canonicalId, 4)
+              : await downloadUniqueDiagrams(raw.imageUrls ?? [], raw.subjectCode, canonicalId, 4);
           if (backfilled.length > 0) {
             this.canonicalHasAssets.add(canonicalId);
             diagramsBackfilled += backfilled.length;
@@ -402,9 +449,11 @@ export class VaultIngestor {
         newCanonical++;
 
         const assets =
-          (raw.imageUrls?.length ?? 0) > 0
-            ? await downloadUniqueDiagrams(raw.imageUrls ?? [], raw.subjectCode, canonicalId, 4)
-            : [];
+          (raw.imageBuffers?.length ?? 0) > 0
+            ? await saveDiagramBuffersToRepoWebp(raw.imageBuffers ?? [], raw.subjectCode, canonicalId, 4)
+            : (raw.imageUrls?.length ?? 0) > 0
+              ? await downloadUniqueDiagrams(raw.imageUrls ?? [], raw.subjectCode, canonicalId, 4)
+              : [];
         if (assets.length > 0) {
           this.canonicalHasAssets.add(canonicalId);
         }

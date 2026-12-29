@@ -155,7 +155,8 @@ export async function fetchMyschoolApiPage(
   fallbackExamBody: ExamBody,
   pageNum: number
 ): Promise<{ items: RawHarvestedQuestion[]; hasNextPage: boolean; lastPage: number; blocked: boolean }> {
-  const url = `${MYSCHOOL_API_BASE}/${subjectSlug}?${queryParams}&page=${pageNum}`;
+  const qs = queryParams ? `${queryParams}&page=${pageNum}` : `page=${pageNum}`;
+  const url = `${MYSCHOOL_API_BASE}/${subjectSlug}?${qs}`;
   const ua = USER_AGENT_POOL[pageNum % USER_AGENT_POOL.length];
   try {
     const res = await fetch(url, {
@@ -219,43 +220,23 @@ function buildClassroomStreams(subjectFilter?: string): ClassroomStream[] {
     : CLASSROOM_SUBJECTS;
 
   const streams: ClassroomStream[] = [];
-  // Phase 1: Brand-new 2026 questions across all 37 subjects (not in 2025 SQLite dump)
+  // Phase 1: All pages for the 7 subjects absent from the 2025 SQLite dump (omit exam_type — exam_type=all returns 0!)
+  for (const s of subjects.filter((x) => x.missingIn2025Dump)) {
+    streams.push({
+      cursorKey: `classroom-api-v2:${s.slug}:full`,
+      subjectSlug: s.slug,
+      subjectCode: s.code,
+      queryParams: "",
+      fallbackExamBody: "WAEC",
+    });
+  }
+  // Phase 2: Brand-new 2026 questions across all 37 subjects (not in 2025 SQLite dump)
   for (const s of subjects) {
     streams.push({
       cursorKey: `classroom-api:${s.slug}:y2026`,
       subjectSlug: s.slug,
       subjectCode: s.code,
       queryParams: "exam_year=2026",
-      fallbackExamBody: "JAMB",
-    });
-  }
-  // Phase 2: All pages for subjects absent from 2025 SQLite dump (Igbo, Hausa, Arabic, Technical Drawing, etc.)
-  for (const s of subjects.filter((x) => x.missingIn2025Dump)) {
-    streams.push({
-      cursorKey: `classroom-api:${s.slug}:all`,
-      subjectSlug: s.slug,
-      subjectCode: s.code,
-      queryParams: "exam_type=all",
-      fallbackExamBody: "WAEC",
-    });
-  }
-  // Phase 3: 2025 questions across all 37 subjects (catches late-2025 uploads added after SQLite snapshot)
-  for (const s of subjects) {
-    streams.push({
-      cursorKey: `classroom-api:${s.slug}:y2025`,
-      subjectSlug: s.slug,
-      subjectCode: s.code,
-      queryParams: "exam_year=2025",
-      fallbackExamBody: "JAMB",
-    });
-  }
-  // Phase 4: Complete all-years sweep across the remaining 30 subjects (1978-2026) + /storage/classroom/ diagrams
-  for (const s of subjects.filter((x) => !x.missingIn2025Dump)) {
-    streams.push({
-      cursorKey: `classroom-api:${s.slug}:all`,
-      subjectSlug: s.slug,
-      subjectCode: s.code,
-      queryParams: "exam_type=all",
       fallbackExamBody: "JAMB",
     });
   }
@@ -282,8 +263,8 @@ export async function harvestPublicClassroom(
   let hasMoreWork = false;
 
   const streams = buildClassroomStreams(options.subjectFilter);
-  const maxPages = Math.max(options.maxPagesThisRun, 1800);
-  const concurrency = 6;
+  const maxPages = Math.min(Math.max(options.maxPagesThisRun, 120), 250);
+  const concurrency = 2;
   const limit = pLimit(concurrency);
 
   for (const stream of streams) {

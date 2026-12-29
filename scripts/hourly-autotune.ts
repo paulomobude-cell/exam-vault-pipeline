@@ -211,6 +211,7 @@ async function main() {
   const baseOrder = [
     "inbox",
     "huggingface-datasets",
+    "global-exams",
     "smartest-ng",
     "kuulchat-wassce",
     "ghlearner-wassce",
@@ -226,6 +227,7 @@ async function main() {
   const alwaysPriority = new Set([
     "inbox",
     "huggingface-datasets",
+    "global-exams",
     "smartest-ng",
     "kuulchat-wassce",
     "ghlearner-wassce",
