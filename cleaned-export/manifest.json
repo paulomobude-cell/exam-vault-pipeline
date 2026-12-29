@@ -1,0 +1,305 @@
+{
+  "schemaVersion": "1.0.0",
+  "exportedAt": "2026-12-29T09:15:58.782Z",
+  "isolatedFromHarvester": true,
+  "batchSizeLimit": 2000,
+  "totals": {
+    "questions": 94706,
+    "objQuestions": 92819,
+    "theoryQuestions": 1887,
+    "appearances": 129960,
+    "passages": 673,
+    "questionsWithDiagrams": 861,
+    "questionsWithPassages": 2630,
+    "batchFiles": 61
+  },
+  "passagesFile": "passages.json",
+  "subjects": [
+    {
+      "subjectCode": "ENG",
+      "questions": 13401,
+      "obj": 13140,
+      "theory": 261,
+      "appearances": 16346,
+      "batchFiles": [
+        "batches/ENG-batch-001.json",
+        "batches/ENG-batch-002.json",
+        "batches/ENG-batch-003.json",
+        "batches/ENG-batch-004.json",
+        "batches/ENG-batch-005.json",
+        "batches/ENG-batch-006.json",
+        "batches/ENG-batch-007.json"
+      ]
+    },
+    {
+      "subjectCode": "BIO",
+      "questions": 9328,
+      "obj": 9219,
+      "theory": 109,
+      "appearances": 15021,
+      "batchFiles": [
+        "batches/BIO-batch-001.json",
+        "batches/BIO-batch-002.json",
+        "batches/BIO-batch-003.json",
+        "batches/BIO-batch-004.json",
+        "batches/BIO-batch-005.json"
+      ]
+    },
+    {
+      "subjectCode": "ECO",
+      "questions": 7715,
+      "obj": 7377,
+      "theory": 338,
+      "appearances": 12991,
+      "batchFiles": [
+        "batches/ECO-batch-001.json",
+        "batches/ECO-batch-002.json",
+        "batches/ECO-batch-003.json",
+        "batches/ECO-batch-004.json"
+      ]
+    },
+    {
+      "subjectCode": "GOV",
+      "questions": 7696,
+      "obj": 7355,
+      "theory": 341,
+      "appearances": 14068,
+      "batchFiles": [
+        "batches/GOV-batch-001.json",
+        "batches/GOV-batch-002.json",
+        "batches/GOV-batch-003.json",
+        "batches/GOV-batch-004.json"
+      ]
+    },
+    {
+      "subjectCode": "CRS",
+      "questions": 6791,
+      "obj": 6443,
+      "theory": 348,
+      "appearances": 11835,
+      "batchFiles": [
+        "batches/CRS-batch-001.json",
+        "batches/CRS-batch-002.json",
+        "batches/CRS-batch-003.json",
+        "batches/CRS-batch-004.json"
+      ]
+    },
+    {
+      "subjectCode": "MTH",
+      "questions": 6687,
+      "obj": 6648,
+      "theory": 39,
+      "appearances": 6956,
+      "batchFiles": [
+        "batches/MTH-batch-001.json",
+        "batches/MTH-batch-002.json",
+        "batches/MTH-batch-003.json",
+        "batches/MTH-batch-004.json"
+      ]
+    },
+    {
+      "subjectCode": "GEO",
+      "questions": 6420,
+      "obj": 5980,
+      "theory": 440,
+      "appearances": 11497,
+      "batchFiles": [
+        "batches/GEO-batch-001.json",
+        "batches/GEO-batch-002.json",
+        "batches/GEO-batch-003.json",
+        "batches/GEO-batch-004.json"
+      ]
+    },
+    {
+      "subjectCode": "CHM",
+      "questions": 5706,
+      "obj": 5703,
+      "theory": 3,
+      "appearances": 6446,
+      "batchFiles": [
+        "batches/CHM-batch-001.json",
+        "batches/CHM-batch-002.json",
+        "batches/CHM-batch-003.json"
+      ]
+    },
+    {
+      "subjectCode": "PHY",
+      "questions": 5516,
+      "obj": 5509,
+      "theory": 7,
+      "appearances": 5861,
+      "batchFiles": [
+        "batches/PHY-batch-001.json",
+        "batches/PHY-batch-002.json",
+        "batches/PHY-batch-003.json"
+      ]
+    },
+    {
+      "subjectCode": "LIT",
+      "questions": 4559,
+      "obj": 4558,
+      "theory": 1,
+      "appearances": 5022,
+      "batchFiles": [
+        "batches/LIT-batch-001.json",
+        "batches/LIT-batch-002.json",
+        "batches/LIT-batch-003.json"
+      ]
+    },
+    {
+      "subjectCode": "COM",
+      "questions": 4530,
+      "obj": 4530,
+      "theory": 0,
+      "appearances": 5018,
+      "batchFiles": [
+        "batches/COM-batch-001.json",
+        "batches/COM-batch-002.json",
+        "batches/COM-batch-003.json"
+      ]
+    },
+    {
+      "subjectCode": "AGR",
+      "questions": 4045,
+      "obj": 4045,
+      "theory": 0,
+      "appearances": 4227,
+      "batchFiles": [
+        "batches/AGR-batch-001.json",
+        "batches/AGR-batch-002.json",
+        "batches/AGR-batch-003.json"
+      ]
+    },
+    {
+      "subjectCode": "ACC",
+      "questions": 3767,
+      "obj": 3767,
+      "theory": 0,
+      "appearances": 3888,
+      "batchFiles": [
+        "batches/ACC-batch-001.json",
+        "batches/ACC-batch-002.json"
+      ]
+    },
+    {
+      "subjectCode": "CSC",
+      "questions": 1967,
+      "obj": 1967,
+      "theory": 0,
+      "appearances": 2092,
+      "batchFiles": [
+        "batches/CSC-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "CIV",
+      "questions": 1590,
+      "obj": 1590,
+      "theory": 0,
+      "appearances": 1954,
+      "batchFiles": [
+        "batches/CIV-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "IRS",
+      "questions": 845,
+      "obj": 845,
+      "theory": 0,
+      "appearances": 1071,
+      "batchFiles": [
+        "batches/IRS-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "ART",
+      "questions": 798,
+      "obj": 798,
+      "theory": 0,
+      "appearances": 799,
+      "batchFiles": [
+        "batches/ART-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "FDN",
+      "questions": 771,
+      "obj": 771,
+      "theory": 0,
+      "appearances": 800,
+      "batchFiles": [
+        "batches/FDN-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "PHE",
+      "questions": 742,
+      "obj": 742,
+      "theory": 0,
+      "appearances": 800,
+      "batchFiles": [
+        "batches/PHE-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "MKT",
+      "questions": 674,
+      "obj": 674,
+      "theory": 0,
+      "appearances": 776,
+      "batchFiles": [
+        "batches/MKT-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "HIS",
+      "questions": 578,
+      "obj": 578,
+      "theory": 0,
+      "appearances": 866,
+      "batchFiles": [
+        "batches/HIS-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "DPR",
+      "questions": 283,
+      "obj": 283,
+      "theory": 0,
+      "appearances": 500,
+      "batchFiles": [
+        "batches/DPR-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "FRE",
+      "questions": 208,
+      "obj": 208,
+      "theory": 0,
+      "appearances": 554,
+      "batchFiles": [
+        "batches/FRE-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "YOR",
+      "questions": 48,
+      "obj": 48,
+      "theory": 0,
+      "appearances": 500,
+      "batchFiles": [
+        "batches/YOR-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "FUR_MTH",
+      "questions": 41,
+      "obj": 41,
+      "theory": 0,
+      "appearances": 72,
+      "batchFiles": [
+        "batches/FUR_MTH-batch-001.json"
+      ]
+    }
+  ]
+}

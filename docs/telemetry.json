@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:00:31.601Z",
+  "updatedAt": "2026-12-29T09:16:11.247Z",
   "lastRunStatus": "healthy",
   "lastSource": "audit-capture",
   "totals": {
@@ -9,7 +9,7 @@
     "missingKey": 14583,
     "totalAppearances": 129960,
     "deduplicatedClonesSaved": 35254,
-    "passages": 482,
+    "passages": 673,
     "diagramAssets": 861,
     "sqlBatchFiles": 21
   },

@@ -1,7 +1,7 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `HEALTHY`
-* **Last Heartbeat:** `2026-12-29T09:00:31.601Z`
+* **Last Heartbeat:** `2026-12-29T09:16:11.247Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
@@ -11,7 +11,7 @@
 | **Questions with Published Answer Key** | **80,123** |
 | **Total Exam Appearances Linked (`vault/appearances/`)** | **129,960** |
 | **Duplicate Clones Merged (`vault/fingerprints/`)** | **35,254** |
-| **Shared Passages (`vault/passages/`)** | **482** |
+| **Shared Passages (`vault/passages/`)** | **673** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **861** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **21** |
 

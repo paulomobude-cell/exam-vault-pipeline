@@ -12,6 +12,8 @@
     "repair-gaps": "tsx scripts/repair-capture-gaps.ts",
     "normalize": "tsx scripts/normalize-vault.ts",
     "dedupe-pass": "tsx scripts/dedupe-second-pass.ts",
+    "enrich": "tsx scripts/enrich-vault.ts",
+    "export-cleaned": "tsx scripts/export-cleaned-json.ts",
     "profile": "tsx scripts/profile-vault.ts",
     "rebuild-sql": "tsx -e \"import('./scripts/clean-vault.ts').then(m => m.rebuildSqlBatchesFromSanitizedVault().then(n => console.log('Rebuilt', n, 'SQL batches')))\"",
     "audit": "tsx scripts/audit-capture.ts",

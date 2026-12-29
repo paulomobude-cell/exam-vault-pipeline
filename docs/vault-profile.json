@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T09:00:37.839Z",
+  "generatedAt": "2026-12-29T09:16:17.085Z",
   "totals": {
     "canonicalQuestions": 94706,
     "appearances": 129960,
     "withAnswer": 80123,
     "withoutAnswer": 14583,
     "withExplanation": 29687,
-    "withPassageId": 1396,
-    "longInlinePassageCandidates": 1502,
+    "withPassageId": 2630,
+    "longInlinePassageCandidates": 360,
     "withAssets": 861,
     "paperTypeCounts": {
       "OBJ": 92819,
@@ -18,7 +18,9 @@
       "unverified": 14583
     },
     "difficultyCounts": {
-      "2": 94706
+      "1": 32373,
+      "2": 48174,
+      "3": 14159
     },
     "optionLenCounts": {
       "0": 1887,
@@ -28,10 +30,10 @@
   },
   "slugStats": {
     "empty": 0,
-    "generic": 27221,
+    "generic": 8357,
     "trailingHyphen": 0,
     "overlongGt50": 0,
-    "clean": 67485
+    "clean": 86349
   },
   "noiseStats": {
     "rawHtmlTag": 2,
@@ -41,7 +43,7 @@
     "redundantOptionPrefix": 0,
     "leadingQuestionNumber": 7,
     "excessiveWhitespace": 0,
-    "leadingStrayPunct": 0
+    "leadingStrayPunct": 1
   },
   "yearStats": {
     "totalApp": 129960,
@@ -262,9 +264,9 @@
     ]
   },
   "dedupeStats": {
-    "withinSubjectLooseExactGroups": 448,
-    "withinSubjectLooseExactExtraRows": 468,
-    "withinSubjectSimhashPairs": 1919,
+    "withinSubjectLooseExactGroups": 649,
+    "withinSubjectLooseExactExtraRows": 709,
+    "withinSubjectSimhashPairs": 1868,
     "crossSubjectExactGroups": 176,
     "crossSubjectExactExtraRows": 184,
     "crossSubjectTopPairs": {
@@ -624,10 +626,10 @@
       "answerPct": 69.6,
       "explanationPct": 30.9,
       "yearPct": 74.3,
-      "cleanSlugPct": 50.9,
-      "noiseAny": 0,
-      "looseDupExtra": 37,
-      "simhashNearPairs": 1648
+      "cleanSlugPct": 86.7,
+      "noiseAny": 1,
+      "looseDupExtra": 275,
+      "simhashNearPairs": 1612
     },
     {
       "subject": "BIO",
@@ -636,7 +638,7 @@
       "answerPct": 89.2,
       "explanationPct": 31.9,
       "yearPct": 72.7,
-      "cleanSlugPct": 80.1,
+      "cleanSlugPct": 91.3,
       "noiseAny": 1,
       "looseDupExtra": 58,
       "simhashNearPairs": 62
@@ -648,7 +650,7 @@
       "answerPct": 91.4,
       "explanationPct": 30.2,
       "yearPct": 74.3,
-      "cleanSlugPct": 43.7,
+      "cleanSlugPct": 84.5,
       "noiseAny": 1,
       "looseDupExtra": 56,
       "simhashNearPairs": 19
@@ -660,7 +662,7 @@
       "answerPct": 85,
       "explanationPct": 29.8,
       "yearPct": 74.6,
-      "cleanSlugPct": 68.1,
+      "cleanSlugPct": 91.7,
       "noiseAny": 0,
       "looseDupExtra": 80,
       "simhashNearPairs": 20
@@ -672,7 +674,7 @@
       "answerPct": 94.9,
       "explanationPct": 18.7,
       "yearPct": 77.1,
-      "cleanSlugPct": 37.9,
+      "cleanSlugPct": 90.9,
       "noiseAny": 0,
       "looseDupExtra": 29,
       "simhashNearPairs": 24
@@ -684,7 +686,7 @@
       "answerPct": 84.3,
       "explanationPct": 51.6,
       "yearPct": 45,
-      "cleanSlugPct": 92.7,
+      "cleanSlugPct": 94.9,
       "noiseAny": 8,
       "looseDupExtra": 49,
       "simhashNearPairs": 1
@@ -696,7 +698,7 @@
       "answerPct": 83.3,
       "explanationPct": 25.2,
       "yearPct": 77,
-      "cleanSlugPct": 44.9,
+      "cleanSlugPct": 86.5,
       "noiseAny": 0,
       "looseDupExtra": 41,
       "simhashNearPairs": 15
@@ -708,7 +710,7 @@
       "answerPct": 86.7,
       "explanationPct": 44.4,
       "yearPct": 40.4,
-      "cleanSlugPct": 95.9,
+      "cleanSlugPct": 97.2,
       "noiseAny": 0,
       "looseDupExtra": 75,
       "simhashNearPairs": 15
@@ -720,7 +722,7 @@
       "answerPct": 84.2,
       "explanationPct": 41.2,
       "yearPct": 46.2,
-      "cleanSlugPct": 97.8,
+      "cleanSlugPct": 98.4,
       "noiseAny": 0,
       "looseDupExtra": 20,
       "simhashNearPairs": 12
@@ -732,10 +734,10 @@
       "answerPct": 85.6,
       "explanationPct": 36.7,
       "yearPct": 28.7,
-      "cleanSlugPct": 98.2,
+      "cleanSlugPct": 98.8,
       "noiseAny": 0,
-      "looseDupExtra": 1,
-      "simhashNearPairs": 57
+      "looseDupExtra": 4,
+      "simhashNearPairs": 42
     },
     {
       "subject": "COM",
@@ -744,7 +746,7 @@
       "answerPct": 72.8,
       "explanationPct": 43.5,
       "yearPct": 43.7,
-      "cleanSlugPct": 72.4,
+      "cleanSlugPct": 84.1,
       "noiseAny": 0,
       "looseDupExtra": 11,
       "simhashNearPairs": 10
@@ -756,7 +758,7 @@
       "answerPct": 79.3,
       "explanationPct": 9.2,
       "yearPct": 21.2,
-      "cleanSlugPct": 93.8,
+      "cleanSlugPct": 95,
       "noiseAny": 0,
       "looseDupExtra": 4,
       "simhashNearPairs": 10
@@ -768,7 +770,7 @@
       "answerPct": 100,
       "explanationPct": 41.9,
       "yearPct": 40.8,
-      "cleanSlugPct": 60.9,
+      "cleanSlugPct": 85.9,
       "noiseAny": 0,
       "looseDupExtra": 2,
       "simhashNearPairs": 5
