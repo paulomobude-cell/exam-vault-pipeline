@@ -1,5 +1,45 @@
 [
   {
+    "runId": "gh_52493035109_1",
+    "source": "all",
+    "itemsFetched": 40,
+    "newCanonical": 32,
+    "clonesLinked": 8,
+    "keyConflicts": 3,
+    "status": "continuing",
+    "timestamp": "2026-12-29T09:40:32.630Z"
+  },
+  {
+    "runId": "gh_52492137759_1",
+    "source": "all",
+    "itemsFetched": 0,
+    "newCanonical": 0,
+    "clonesLinked": 0,
+    "keyConflicts": 0,
+    "status": "continuing",
+    "timestamp": "2026-12-29T09:37:59.717Z"
+  },
+  {
+    "runId": "gh_52491683336_1",
+    "source": "all",
+    "itemsFetched": 975,
+    "newCanonical": 0,
+    "clonesLinked": 975,
+    "keyConflicts": 17,
+    "status": "continuing",
+    "timestamp": "2026-12-29T09:32:25.786Z"
+  },
+  {
+    "runId": "gh_52490759619_1",
+    "source": "all",
+    "itemsFetched": 64791,
+    "newCanonical": 25900,
+    "clonesLinked": 38891,
+    "keyConflicts": 4600,
+    "status": "continuing",
+    "timestamp": "2026-12-29T09:29:25.106Z"
+  },
+  {
     "runId": "gh_52480406849_1",
     "source": "all",
     "itemsFetched": 50,
