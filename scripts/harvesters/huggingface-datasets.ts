@@ -126,6 +126,11 @@ function resolvePhotoUrls(photo: string, editorImages: string, questionHtml: str
   return urls;
 }
 
+const HF_ASOGWA_DB_URLS = [
+  "https://huggingface.co/datasets/asogwa001/nigerian-national-exams-pq/resolve/main/questions_1.db",
+  "https://hf-mirror.com/datasets/asogwa001/nigerian-national-exams-pq/resolve/main/questions_1.db",
+];
+
 async function ensureDbDownloaded(destPath: string): Promise<boolean> {
   try {
     const stat = await fsp.stat(destPath);
@@ -134,25 +139,32 @@ async function ensureDbDownloaded(destPath: string): Promise<boolean> {
     // not downloaded yet
   }
 
-  console.log(`[HuggingFace] Downloading asogwa001/nigerian-national-exams-pq SQLite DB...`);
-  const res = await fetch(HF_ASOGWA_DB_URL, {
-    headers: { "User-Agent": "ExamVaultHarvester/2.0 (Educational Archive)" },
-    signal: AbortSignal.timeout(180_000),
-  });
-  if (!res.ok) {
-    console.warn(`[HuggingFace] Download failed: HTTP ${res.status}`);
-    return false;
+  for (const url of HF_ASOGWA_DB_URLS) {
+    console.log(`[HuggingFace] Downloading asogwa001/nigerian-national-exams-pq SQLite DB from ${new URL(url).hostname}...`);
+    try {
+      const res = await fetch(url, {
+        headers: { "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36" },
+        signal: AbortSignal.timeout(180_000),
+      });
+      if (!res.ok) {
+        console.warn(`[HuggingFace] Download from ${new URL(url).hostname} failed: HTTP ${res.status}`);
+        continue;
+      }
+      const buf = Buffer.from(await res.arrayBuffer());
+      if (buf.length < 1_000_000) {
+        console.warn(`[HuggingFace] Unexpectedly small DB payload (${buf.length} bytes) from ${new URL(url).hostname}`);
+        continue;
+      }
+      const tmpPath = `${destPath}.tmp`;
+      await fsp.writeFile(tmpPath, buf);
+      await fsp.rename(tmpPath, destPath);
+      console.log(`[HuggingFace] Downloaded ${(buf.length / 1048576).toFixed(2)} MB to ${destPath}`);
+      return true;
+    } catch (err) {
+      console.warn(`[HuggingFace] Download error from ${new URL(url).hostname}:`, err);
+    }
   }
-  const buf = Buffer.from(await res.arrayBuffer());
-  if (buf.length < 1_000_000) {
-    console.warn(`[HuggingFace] Unexpectedly small DB payload (${buf.length} bytes)`);
-    return false;
-  }
-  const tmpPath = `${destPath}.tmp`;
-  await fsp.writeFile(tmpPath, buf);
-  await fsp.rename(tmpPath, destPath);
-  console.log(`[HuggingFace] Downloaded ${(buf.length / 1048576).toFixed(2)} MB to ${destPath}`);
-  return true;
+  return false;
 }
 
 export function mapAsogwaRowToRawQuestion(

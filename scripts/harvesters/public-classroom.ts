@@ -249,6 +249,16 @@ function buildClassroomStreams(subjectFilter?: string): ClassroomStream[] {
       fallbackExamBody: "JAMB",
     });
   }
+  // Phase 4: Complete all-years sweep across the remaining 30 subjects (1978-2026) + /storage/classroom/ diagrams
+  for (const s of subjects.filter((x) => !x.missingIn2025Dump)) {
+    streams.push({
+      cursorKey: `classroom-api:${s.slug}:all`,
+      subjectSlug: s.slug,
+      subjectCode: s.code,
+      queryParams: "exam_type=all",
+      fallbackExamBody: "JAMB",
+    });
+  }
   return streams;
 }
 
@@ -272,8 +282,8 @@ export async function harvestPublicClassroom(
   let hasMoreWork = false;
 
   const streams = buildClassroomStreams(options.subjectFilter);
-  const maxPages = Math.max(options.maxPagesThisRun, 300);
-  const concurrency = 4;
+  const maxPages = Math.max(options.maxPagesThisRun, 1800);
+  const concurrency = 6;
   const limit = pLimit(concurrency);
 
   for (const stream of streams) {
