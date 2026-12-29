@@ -23,7 +23,7 @@ const CONFIG_PATH = path.resolve("vault/ledger/runtime-config.json");
 const LOG_PATH = path.resolve("vault/ledger/autotune-log.json");
 const PROXY_HUNTER_BOOTSTRAP_REV = "3.8.0-positive-dom-proof";
 
-const STRICT_WAF_SOURCES = new Set(["public-classroom", "assure", "myschoolgist"]);
+const STRICT_WAF_SOURCES = new Set(["assure", "myschoolgist"]);
 
 async function main() {
   // 0. Sanitize blank-option/incomplete Qs, reroute BIO->PHY, link sam-oye WebP diagrams & rebuild SQL batches
@@ -61,6 +61,7 @@ async function main() {
     if (
       (c.source as string) === "nigerian-scholars" ||
       c.cursorKey.startsWith("nigerianscholars:") ||
+      c.cursorKey.startsWith("classroom:") ||
       c.cursorKey.startsWith("gh-tree:Rila-JAMB-CBT") ||
       c.cursorKey.startsWith("gh-search:hanzif1/HM-RAG:")
     ) {
@@ -209,17 +210,35 @@ async function main() {
 
   const baseOrder = [
     "inbox",
+    "huggingface-datasets",
+    "smartest-ng",
+    "kuulchat-wassce",
+    "ghlearner-wassce",
+    "acadmate-ng",
     "github-datasets",
+    "schoolngr",
+    "public-classroom",
     "wp-portals",
     "passnownow",
     "myschoolgist",
     "assure",
-    "public-classroom",
   ];
+  const alwaysPriority = new Set([
+    "inbox",
+    "huggingface-datasets",
+    "smartest-ng",
+    "kuulchat-wassce",
+    "ghlearner-wassce",
+    "acadmate-ng",
+    "github-datasets",
+    "schoolngr",
+    "public-classroom",
+    "wp-portals",
+  ]);
   const activeSources = new Set(compacted.filter((c) => c.status === "active").map((c) => c.source));
   const prioritized = [
-    ...baseOrder.filter((a) => a === "inbox" || a === "github-datasets" || a === "wp-portals" || activeSources.has(a as any)),
-    ...baseOrder.filter((a) => a !== "inbox" && a !== "github-datasets" && a !== "wp-portals" && !activeSources.has(a as any)),
+    ...baseOrder.filter((a) => alwaysPriority.has(a) || activeSources.has(a as any)),
+    ...baseOrder.filter((a) => !alwaysPriority.has(a) && !activeSources.has(a as any)),
   ];
 
   if (JSON.stringify(prioritized) !== JSON.stringify(cfg.adapterPriorityOrder)) {

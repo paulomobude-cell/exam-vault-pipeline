@@ -3,6 +3,11 @@ import crypto from "node:crypto";
 import { appendRunHistory, loadCursors, VaultIngestor } from "./lib/git-vault.js";
 import { closeSharedBrowser, ensureProxyPoolReady, loadRuntimeConfigSync } from "./lib/http.js";
 import { harvestGithubDatasets } from "./harvesters/github-repos.js";
+import { harvestHuggingFaceDatasets } from "./harvesters/huggingface-datasets.js";
+import { harvestSmartestNg } from "./harvesters/smartest-ng.js";
+import { harvestKuulchatWassce } from "./harvesters/kuulchat-wassce.js";
+import { harvestGhLearnerWassce } from "./harvesters/ghlearner-wassce.js";
+import { harvestAcadmateNg } from "./harvesters/acadmate-ng.js";
 import { harvestSchoolNgrClassroom } from "./harvesters/schoolngr-classroom.js";
 import { harvestWaecElearning } from "./harvesters/waec-elearning.js";
 import { harvestWaybackArchive } from "./harvesters/wayback-archive.js";
@@ -18,7 +23,19 @@ import { backfillMissingSchoolNgrDiagrams } from "./backfill-diagrams.js";
 import { isHostCircuitOpenSync } from "./lib/waf-circuit.js";
 
 const MAX_RUNTIME_MINUTES = Number(process.env.MAX_RUNTIME_MINUTES ?? "50");
-const STRICT_WAF_SOURCES = new Set(["public-classroom", "assure", "myschoolgist"]);
+const STRICT_WAF_SOURCES = new Set(["assure", "myschoolgist"]);
+const DIRECT_OPEN_SOURCES = new Set([
+  "inbox",
+  "github-datasets",
+  "huggingface-datasets",
+  "smartest-ng",
+  "kuulchat-wassce",
+  "ghlearner-wassce",
+  "acadmate-ng",
+  "schoolngr",
+  "public-classroom",
+  "wp-portals",
+]);
 
 function getArg(flag: string, fallback = ""): string {
   const idx = process.argv.indexOf(flag);
@@ -50,13 +67,7 @@ async function main() {
   const hasActiveStrictWafCursor = initialCursors.some(
     (c) => STRICT_WAF_SOURCES.has(c.source) && c.status === "active"
   );
-  if (
-    hasActiveStrictWafCursor &&
-    sourceMode !== "inbox" &&
-    sourceMode !== "github-datasets" &&
-    sourceMode !== "schoolngr" &&
-    sourceMode !== "wp-portals"
-  ) {
+  if (hasActiveStrictWafCursor && !DIRECT_OPEN_SOURCES.has(sourceMode)) {
     await ensureProxyPoolReady();
   }
 
@@ -83,6 +94,61 @@ async function main() {
         newCanonical += s.newCanonical;
         clonesLinked += s.clonesLinked;
         keyConflicts += s.keyConflicts;
+      } else if (adapter === "huggingface-datasets") {
+        const s = await harvestHuggingFaceDatasets(ingestor, {
+          sliceSize: 3000,
+          maxSlicesThisRun: explicitMaxPages ? Math.max(1, maxPages) : 12,
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "smartest-ng") {
+        const s = await harvestSmartestNg(ingestor, {
+          maxPapersThisRun: explicitMaxPages ? maxPages : 120,
+          concurrency: 4,
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "kuulchat-wassce") {
+        const s = await harvestKuulchatWassce(ingestor, {
+          maxPapersThisRun: explicitMaxPages ? maxPages : 80,
+          concurrency: 3,
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "ghlearner-wassce") {
+        const s = await harvestGhLearnerWassce(ingestor, {
+          maxPapersThisRun: explicitMaxPages ? maxPages : 60,
+          concurrency: 3,
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "acadmate-ng") {
+        const s = await harvestAcadmateNg(ingestor, {
+          maxPagesThisRun: explicitMaxPages ? maxPages : 200,
+          concurrency: 4,
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
       } else if (adapter === "github-datasets") {
         const s = await harvestGithubDatasets(ingestor, deadlineEpochMs);
         itemsFetched += s.fetched;
@@ -159,7 +225,7 @@ async function main() {
       } else if (adapter === "public-classroom") {
         const s = await harvestPublicClassroom(ingestor, {
           subjectFilter: subjectFilter || undefined,
-          maxPagesThisRun: maxPages,
+          maxPagesThisRun: explicitMaxPages ? maxPages : 400,
           deadlineEpochMs,
         });
         itemsFetched += s.fetched;
