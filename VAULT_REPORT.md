@@ -1,16 +1,16 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-29T10:59:20.349Z`
+* **Last Heartbeat:** `2026-12-29T11:05:00.225Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **235,560** |
-| **Questions with Published Answer Key** | **207,038** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **416,454** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **180,894** |
+| **Unique Canonical Questions (`vault/questions/`)** | **238,330** |
+| **Questions with Published Answer Key** | **209,803** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **422,594** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **184,264** |
 | **Shared Passages (`vault/passages/`)** | **939** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **465** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **57** |
@@ -18,24 +18,24 @@
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME |
 | ---: | ---: | ---: | ---: |
-| 312,009 | 77,229 | 25,807 | 1,409 |
+| 313,737 | 81,374 | 26,074 | 1,409 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
-| **ENG** | 32,018 | 24,109 | 47,038 |
-| **BIO** | 17,298 | 15,412 | 36,151 |
-| **CRS** | 16,402 | 15,592 | 35,795 |
-| **GOV** | 16,691 | 14,722 | 34,799 |
-| **ECO** | 14,569 | 13,303 | 31,034 |
-| **MTH** | 20,087 | 17,178 | 28,761 |
-| **PHY** | 19,043 | 16,781 | 28,685 |
-| **CHM** | 17,554 | 15,308 | 28,607 |
-| **GEO** | 12,224 | 11,053 | 24,848 |
-| **LIT** | 12,554 | 11,353 | 23,182 |
-| **COM** | 12,226 | 10,294 | 22,106 |
-| **ACC** | 12,031 | 11,507 | 20,475 |
-| **AGR** | 8,825 | 7,634 | 11,739 |
+| **ENG** | 32,486 | 24,575 | 47,618 |
+| **BIO** | 17,493 | 15,607 | 36,702 |
+| **CRS** | 16,414 | 15,604 | 36,291 |
+| **GOV** | 17,115 | 15,146 | 35,399 |
+| **ECO** | 14,598 | 13,331 | 31,530 |
+| **MTH** | 20,428 | 17,518 | 29,241 |
+| **CHM** | 17,843 | 15,597 | 29,146 |
+| **PHY** | 19,368 | 17,106 | 29,145 |
+| **GEO** | 12,236 | 11,065 | 25,243 |
+| **LIT** | 12,897 | 11,695 | 23,631 |
+| **COM** | 12,293 | 10,361 | 22,706 |
+| **ACC** | 12,178 | 11,654 | 20,801 |
+| **AGR** | 8,943 | 7,752 | 11,907 |
 | **HIS** | 2,739 | 2,738 | 8,988 |
 | **IRS** | 5,941 | 5,937 | 6,744 |
 | **CIV** | 3,375 | 2,576 | 4,947 |
