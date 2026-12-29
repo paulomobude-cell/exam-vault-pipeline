@@ -1,20 +1,20 @@
 {
-  "auditedAt": "2026-12-29T11:40:41.382Z",
-  "totalCanonicalQuestions": 248567,
-  "captureVerified": 245514,
+  "auditedAt": "2026-12-29T11:44:05.792Z",
+  "totalCanonicalQuestions": 249063,
+  "captureVerified": 246008,
   "missingDiagram": 2230,
-  "missingPassage": 204,
+  "missingPassage": 205,
   "ocrCorrupted": 373,
-  "incompleteOptions": 246,
+  "incompleteOptions": 247,
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "total": 35744,
-      "captureVerified": 35351,
+      "total": 36240,
+      "captureVerified": 35845,
       "missingDiagram": 8,
-      "missingPassage": 164,
+      "missingPassage": 165,
       "ocrCorrupted": 12,
-      "incompleteOptions": 209
+      "incompleteOptions": 210
     },
     {
       "subjectCode": "MTH",
