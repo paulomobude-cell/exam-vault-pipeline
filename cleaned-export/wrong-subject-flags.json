@@ -1146,6 +1146,366 @@
     "stemPreview": "Use the logic gate in Fig 2 to answer question 13. Which of the following statements is true about logic gates X and Y?"
   },
   {
+    "id": "q_eco_c270850e-465",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: truncated question stem",
+    "stemPreview": "In which of the following ways has"
+  },
+  {
+    "id": "q_eco_f80eb15b-207",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "Use the table below to answer this question. The maximum number of workers that should be hired is"
+  },
+  {
+    "id": "q_eco_9319191c-9fd",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "Use the table below to answer this question. What is the marginal productivity when the number of workers is increased from 2 to 3?"
+  },
+  {
+    "id": "q_eco_cc9f1e86-f3b",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "Use the table below to answer questions 42 and 43. The difference in each country's total output on specialization is"
+  },
+  {
+    "id": "q_eco_dfa03514-26e",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "Use the table below to answer questions 42 and 43. Applying the law of comparative cost, how many units of groundnuts will Nigeria produce?"
+  },
+  {
+    "id": "q_eco_48d89e6f-4fd",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "From the table below, what is the value of X?"
+  },
+  {
+    "id": "q_eco_940b93ff-510",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "From the table below, it can be inferred that there is"
+  },
+  {
+    "id": "q_eco_3ee3747b-84e",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "Use the table below to answer questions 34 and 35. Find the mean price of the distribution."
+  },
+  {
+    "id": "q_eco_82fb985b-968",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "From the table above, find the range of the distribution"
+  },
+  {
+    "id": "q_eco_fc27fb46-cb7",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: exam paper-type question",
+    "stemPreview": "Which Question Paper Type of Economics is given to you?"
+  },
+  {
+    "id": "q_eco_14493c20-d16",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "From the table below, calculate the price elasticity of demand."
+  },
+  {
+    "id": "q_eco_b1ee8a00-c70",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "From the table above, the price elasticity of supply is"
+  },
+  {
+    "id": "q_eco_a788ab09-e2b",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "Use the table below to answer this question. The table shows the wage distribution of workers. What is the median wage?"
+  },
+  {
+    "id": "q_eco_f3e4c7dc-4b5",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "Use the table below to answer this question. The table shows the wage distribution of workers. Calculate the mean wage."
+  },
+  {
+    "id": "q_eco_0003af6f-109",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "Commerce: banking/cheque terminology",
+    "stemPreview": "A drawer of a cheque is the"
+  },
+  {
+    "id": "q_eco_d9942ce3-67f",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "Given the table above, what is the firm's short-run profit-maximizing output?"
+  },
+  {
+    "id": "q_eco_5f2c62a1-3e7",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "Use the table below to answer questions 34 and 35. What is the median quantity?"
+  },
+  {
+    "id": "q_eco_c2722683-19f",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: truncated stem",
+    "stemPreview": "Which of the following is a condition necessary"
+  },
+  {
+    "id": "q_eco_7c6aff6c-43a",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: truncated stem",
+    "stemPreview": "If the price Index of export is 140% and import is 200%, what is ____________"
+  },
+  {
+    "id": "q_eco_7cf2ed92-c7b",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: corrupted/truncated stem",
+    "stemPreview": "Which of the following functions except"
+  },
+  {
+    "id": "q_eco_3468651a-c69",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In this diagram, So So is the original supply curve while S1 S1 represent?"
+  },
+  {
+    "id": "q_eco_aef9a2f9-e0f",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table (depends on Q1818)",
+    "stemPreview": "What is the growth rate of employment?"
+  },
+  {
+    "id": "q_eco_0a3f8fcb-6c0",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram/table",
+    "stemPreview": "What is the market equilibrium price?"
+  },
+  {
+    "id": "q_eco_b9119911-67b",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram P1 S is a supply curve for a manufactured. itis shows that"
+  },
+  {
+    "id": "q_eco_c1562f5d-cf2",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The curves Do Do and SoSo are the demand and supply curves respectively. What happens when government subsidizes producers in order to boost"
+  },
+  {
+    "id": "q_eco_3d6203d4-38e",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram I refers to the calculation of national income through the"
+  },
+  {
+    "id": "q_eco_186f5ed5-7bd",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram III refers to the calculationof national income through the"
+  },
+  {
+    "id": "q_eco_a60617b7-b2c",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram, (III) refers to the calculation of national income through the"
+  },
+  {
+    "id": "q_eco_0bc95ab4-701",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In the diagram, the supply curve So So shifts to a new position S1 S1 to indicate"
+  },
+  {
+    "id": "q_eco_a704bb20-460",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The diagram illustrates"
+  },
+  {
+    "id": "q_eco_af4ba4c4-09d",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The interdependence between households and business enterprises illustrated in the figure is known as"
+  },
+  {
+    "id": "q_eco_29a361b4-63d",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table",
+    "stemPreview": "In the table, the marginal cost when output is two, units is"
+  },
+  {
+    "id": "q_eco_e562120d-bd0",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: truncated stem",
+    "stemPreview": "Which of the following methods is most likely to lead an economy?"
+  },
+  {
+    "id": "q_eco_2890fc97-3bd",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In which of the diagrams above, is the consumer surplus correctly shaded?"
+  },
+  {
+    "id": "q_eco_a246d030-fad",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: mismatched stem and options",
+    "stemPreview": "Efficiency of labour is enhanced by?"
+  },
+  {
+    "id": "q_eco_2264d28f-e2e",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "If in this demand-supply diagram, the quantity supplied is OQ, then"
+  },
+  {
+    "id": "q_eco_9c924a8c-ca6",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "The long-run equilibrium price and quantity forthe firm are respectively"
+  },
+  {
+    "id": "q_eco_308b990f-194",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "Consider the following diagram where XYZ represents the average curve of a firm. XY shows that as out put increases the average declines. Ho"
+  },
+  {
+    "id": "q_eco_83aed4d6-585",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing diagram",
+    "stemPreview": "In thediagram above, what is the lowest possible price the monopolist could charge and still break even without there being excess demand?"
+  },
+  {
+    "id": "q_eco_2a7a0a3b-1d7",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing table/quantity data to compute marginal revenue",
+    "stemPreview": "Determine the marginal revenue ifthe total revenue is ₦80.00"
+  },
+  {
+    "id": "q_eco_1e4237de-a3b",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing circular flow diagram",
+    "stemPreview": "In the circular flow of income above, the direction of flow ofpayments for consumption purchases is shown by the arrow"
+  },
+  {
+    "id": "q_eco_05f94008-08e",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing PPF/curve diagram",
+    "stemPreview": "The current stage of the economy is depicted in curve I. Point P suggests that the economy is"
+  },
+  {
+    "id": "q_eco_7ab7678f-5fb",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing cost table",
+    "stemPreview": "The average total cost when output is 200 units in the table aboveis"
+  },
+  {
+    "id": "q_eco_ada92a40-bb8",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing indifference curve diagram",
+    "stemPreview": "In the diagram L1L1 and L2L2 are budget lines. 1112 and 1 3 are indifference curves. which points are optimal?"
+  },
+  {
+    "id": "q_eco_aaa22f34-c64",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing supply-demand diagram",
+    "stemPreview": "The supply of commodity II increasing from S1S1 to S2S2"
+  },
+  {
+    "id": "q_eco_aa1ce616-5b9",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing total utility diagram",
+    "stemPreview": "The diagramshows the total utility curve. At the point M, marginal utility"
+  },
+  {
+    "id": "q_eco_32fc2086-58a",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing PPF diagram",
+    "stemPreview": "If the country is currently producing at point Y, it can increase production of producer goods by moving to the point"
+  },
+  {
+    "id": "q_eco_8e1cee5d-5e7",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing utility table",
+    "stemPreview": "In the table above, the price of commodity y is ₦2 and that of x is ₦1 while the individual has an income of ₦12. Determine the combination "
+  },
+  {
+    "id": "q_eco_3e78bc36-f57",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing demand/supply diagram",
+    "stemPreview": "A movement from M to T implies that there has been"
+  },
+  {
+    "id": "q_eco_bfd4180c-fc0",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing chart/table for sector contribution",
+    "stemPreview": "The percentage contribution of the transport sector is:"
+  },
+  {
+    "id": "q_eco_de870b81-70b",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing chart/table for oil sector contribution",
+    "stemPreview": "If the contribution of the oil sector is ₦3.6 million, what is the contribution of the other sectors?"
+  },
+  {
+    "id": "q_eco_5e409f5a-ed7",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing pie chart/table for GDP sector contributions",
+    "stemPreview": "If the GDP is ₦60 billion, what is the difference between the contributions of oil and manufacturing sectors?"
+  },
+  {
+    "id": "q_eco_eb5e8b49-cdf",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing demand table/data",
+    "stemPreview": "From the above, calculate the price elasticity of demand"
+  },
+  {
+    "id": "q_eco_11725dfa-2cc",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing chart/table for national income sector contribution",
+    "stemPreview": "If the national income is 60m, the contribution of the manufacturing sector is"
+  },
+  {
+    "id": "q_eco_938c5318-299",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing profit-maximization diagram",
+    "stemPreview": "From the diagram, determine the profit-maximizing output"
+  },
+  {
+    "id": "q_eco_38aacf4c-b06",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing budget line diagram",
+    "stemPreview": "In the diagram, the consumer budget line shift from JK to GH. What can definitely be deduced from the diagram?"
+  },
+  {
+    "id": "q_eco_e750f5d5-e58",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing government budget table",
+    "stemPreview": "Given the table, if the total budget of the country to be 100 million naira, what is the ratio of expenditure on manufacturing to agricultur"
+  },
+  {
+    "id": "q_eco_2b9dc113-596",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing pie chart of population age distribution",
+    "stemPreview": "This is a pie chart showing the age distribution of the population. The total population is 120 million. The official school-leaving age is "
+  },
+  {
+    "id": "q_eco_3459a934-733",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing pie chart of farmers' crop output",
+    "stemPreview": "The pie chart here represents the hypothetical output of farmers in a country in a particular year. The total output of the crops was 72,000"
+  },
+  {
+    "id": "q_eco_0dee8758-0f0",
+    "currentSubjectCode": "ECO",
+    "wrongSubject": "BROKEN: missing pie chart of sectoral budget allocation",
+    "stemPreview": "A country allocation to various sectors of the economy is shown in the pie chat below, use it to answer the question.\nIf the budget of the c"
+  },
+  {
     "id": "q_fdn_286bc56f-6d3",
     "currentSubjectCode": "FDN",
     "wrongSubject": "Broken: stem asks what the baseline recipe is called, but correct option D repeats the stem verbatim instead of naming the term (control)",

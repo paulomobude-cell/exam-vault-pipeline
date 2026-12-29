@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 41320,
-    "remainingToLabel": 32346,
+    "manuallyLabeled": 46205,
+    "remainingToLabel": 27461,
     "batchFiles": 52,
-    "wrongSubjectFlags": 821
+    "wrongSubjectFlags": 881
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -75,13 +75,13 @@
       "subjectCode": "ECO",
       "netNewQuestions": 4885,
       "skippedAlreadyInEduprep": 2830,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 4885,
       "batchFiles": [
         "batches/ECO-batch-001.json",
         "batches/ECO-batch-002.json",
         "batches/ECO-batch-003.json"
       ],
-      "remainingToLabel": 4885
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "GEO",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T14:20:35.279581+00:00"
+  "updatedAt": "2026-12-29T14:26:30.980346+00:00"
 }
