@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:32:27.186Z",
+  "updatedAt": "2026-12-29T09:38:00.652Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -1947,10 +1947,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 3,
-      "totalHarvested": 10,
-      "status": "active",
-      "updatedAt": "2026-12-29T09:32:00.855Z"
+      "nextPage": 4,
+      "totalHarvested": 15,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:35:04.119Z"
     },
     {
       "cursorKey": "gh-disc-repo:Meentv/Meen-Prep:__ALL__",
@@ -2207,9 +2207,81 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-29T10:02:23.909Z",
       "updatedAt": "2026-12-29T09:32:23.909Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:SeniorKhalid/PrepMasterNG:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:35:05.791Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Pro-dream2/BrainBoost-AI.:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:35:06.134Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Oluwafemi-Moyinoluwa/Quiz-website:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:35:06.412Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Oreva27/naija-cbt:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:35:06.766Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:obedav/TunedU-Edu-App:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:35:07.013Z"
+    },
+    {
+      "cursorKey": "wp-portal:flashlearners:neco",
+      "source": "wp-portals",
+      "subjectCode": "MULTI",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-29T10:07:58.453Z",
+      "updatedAt": "2026-12-29T09:37:58.453Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52492137759_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-29T09:37:59.717Z"
+    },
     {
       "runId": "gh_52491683336_1",
       "source": "all",
@@ -2449,16 +2521,6 @@
       "keyConflicts": 0,
       "status": "completed",
       "timestamp": "2026-12-28T16:05:09.246Z"
-    },
-    {
-      "runId": "gh_52330099441_1",
-      "source": "all",
-      "itemsFetched": 50755,
-      "newCanonical": 44052,
-      "clonesLinked": 6342,
-      "keyConflicts": 2201,
-      "status": "completed",
-      "timestamp": "2026-12-28T15:59:26.943Z"
     }
   ]
 }
