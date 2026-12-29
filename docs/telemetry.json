@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T16:50:54.582Z",
+  "updatedAt": "2026-12-29T16:55:14.120Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 309205,
-    "withAnswerKey": 266321,
-    "keyConflicts": 36039,
+    "canonicalQuestions": 311832,
+    "withAnswerKey": 268948,
+    "keyConflicts": 36065,
     "missingKey": 42884,
-    "totalAppearances": 593716,
-    "deduplicatedClonesSaved": 284511,
+    "totalAppearances": 599016,
+    "deduplicatedClonesSaved": 287184,
     "passages": 1315,
     "diagramAssets": 5330,
     "sqlBatchFiles": 78
   },
   "byExamBody": {
-    "JAMB": 416324,
+    "JAMB": 421624,
     "WAEC": 143993,
     "NECO": 31673,
     "POST_UTME": 1726
@@ -42,6 +42,13 @@
       "appearances": 48346
     },
     {
+      "subjectCode": "MTH",
+      "canonical": 30263,
+      "withAnswerKey": 25802,
+      "keyConflicts": 0,
+      "appearances": 47762
+    },
+    {
       "subjectCode": "CRS",
       "canonical": 19143,
       "withAnswerKey": 17805,
@@ -61,13 +68,6 @@
       "withAnswerKey": 21105,
       "keyConflicts": 0,
       "appearances": 42961
-    },
-    {
-      "subjectCode": "MTH",
-      "canonical": 27636,
-      "withAnswerKey": 23175,
-      "keyConflicts": 0,
-      "appearances": 42462
     },
     {
       "subjectCode": "ECO",
@@ -1258,10 +1258,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 3,
-      "totalHarvested": 14,
+      "nextPage": 4,
+      "totalHarvested": 15,
       "status": "active",
-      "updatedAt": "2026-12-29T11:56:09.763Z"
+      "updatedAt": "2026-12-29T16:54:45.259Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -6656,10 +6656,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 3,
+      "nextPage": 4,
       "totalHarvested": 0,
       "status": "active",
-      "updatedAt": "2026-12-29T16:50:03.351Z"
+      "updatedAt": "2026-12-29T16:54:32.368Z"
     },
     {
       "cursorKey": "gh-repo-search:waec-physics",
@@ -7246,10 +7246,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 2,
-      "totalHarvested": 7,
-      "status": "active",
-      "updatedAt": "2026-12-29T16:50:20.465Z"
+      "nextPage": 3,
+      "totalHarvested": 8,
+      "status": "completed",
+      "updatedAt": "2026-12-29T16:54:33.937Z"
     },
     {
       "cursorKey": "gh-disc-repo:OSAIGB/uniben-post-utme-score-calculator:__ALL__",
@@ -7340,9 +7340,29 @@
       "totalHarvested": 0,
       "status": "completed",
       "updatedAt": "2026-12-29T16:50:25.052Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:imradexglobal/edulogng:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 5300,
+      "status": "completed",
+      "updatedAt": "2026-12-29T16:54:43.677Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52568381507_1",
+      "source": "all",
+      "itemsFetched": 5300,
+      "newCanonical": 2627,
+      "clonesLinked": 2673,
+      "keyConflicts": 26,
+      "status": "continuing",
+      "timestamp": "2026-12-29T16:55:10.810Z"
+    },
     {
       "runId": "gh_52566142537_1",
       "source": "all",
@@ -7582,16 +7602,6 @@
       "keyConflicts": 478,
       "status": "continuing",
       "timestamp": "2026-12-29T11:04:58.442Z"
-    },
-    {
-      "runId": "gh_52505459432_1",
-      "source": "all",
-      "itemsFetched": 7066,
-      "newCanonical": 2928,
-      "clonesLinked": 4138,
-      "keyConflicts": 301,
-      "status": "continuing",
-      "timestamp": "2026-12-29T10:59:18.690Z"
     }
   ]
 }

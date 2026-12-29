@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-29T16:50:51.501Z",
-  "totalCanonicalQuestions": 309205,
-  "captureVerified": 306772,
+  "auditedAt": "2026-12-29T16:55:10.802Z",
+  "totalCanonicalQuestions": 311832,
+  "captureVerified": 309399,
   "missingDiagram": 1403,
   "missingPassage": 242,
   "ocrCorrupted": 476,
@@ -18,8 +18,8 @@
     },
     {
       "subjectCode": "MTH",
-      "total": 27636,
-      "captureVerified": 27101,
+      "total": 30263,
+      "captureVerified": 29728,
       "missingDiagram": 320,
       "missingPassage": 0,
       "ocrCorrupted": 212,

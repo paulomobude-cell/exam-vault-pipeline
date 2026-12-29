@@ -1011,10 +1011,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 3,
-    "totalHarvested": 14,
+    "nextPage": 4,
+    "totalHarvested": 15,
     "status": "active",
-    "updatedAt": "2026-12-29T11:56:09.763Z"
+    "updatedAt": "2026-12-29T16:54:45.259Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -6409,10 +6409,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 3,
+    "nextPage": 4,
     "totalHarvested": 0,
     "status": "active",
-    "updatedAt": "2026-12-29T16:50:03.351Z"
+    "updatedAt": "2026-12-29T16:54:32.368Z"
   },
   {
     "cursorKey": "gh-repo-search:waec-physics",
@@ -6999,10 +6999,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 2,
-    "totalHarvested": 7,
-    "status": "active",
-    "updatedAt": "2026-12-29T16:50:20.465Z"
+    "nextPage": 3,
+    "totalHarvested": 8,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:54:33.937Z"
   },
   {
     "cursorKey": "gh-disc-repo:OSAIGB/uniben-post-utme-score-calculator:__ALL__",
@@ -7093,5 +7093,15 @@
     "totalHarvested": 0,
     "status": "completed",
     "updatedAt": "2026-12-29T16:50:25.052Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:imradexglobal/edulogng:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 5300,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:54:43.677Z"
   }
 ]
