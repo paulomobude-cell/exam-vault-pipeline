@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "exportedAt": "2026-12-29T09:15:58.782Z",
   "isolatedFromHarvester": true,
   "batchSizeLimit": 2000,
@@ -301,5 +301,16 @@
         "batches/FUR_MTH-batch-001.json"
       ]
     }
-  ]
+  ],
+  "eduprepTaxonomy": {
+    "snapshotFile": "eduprep-taxonomy-snapshot.json",
+    "groupedIndexFile": "grouped-by-topic-index.json",
+    "database": "eduprep-db",
+    "databaseId": "35d298f7-b712-4c48-89fc-cf7cf7e94459",
+    "totalQuestionsMapped": 94706,
+    "exactEduprepMatches": 17701,
+    "classifierMatches": 77005,
+    "holdoutTopicAccuracyPct": 78.1,
+    "holdoutSubTopicAccuracyPct": 64.6
+  }
 }
