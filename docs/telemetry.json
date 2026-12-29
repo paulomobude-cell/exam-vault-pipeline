@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:57:16.954Z",
+  "updatedAt": "2026-12-29T23:05:46.540Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -6582,10 +6582,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-29T22:56:13.400Z"
+      "updatedAt": "2026-12-29T23:03:32.601Z"
     },
     {
       "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6594,10 +6594,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-29T22:56:14.657Z"
+      "updatedAt": "2026-12-29T23:03:32.601Z"
     },
     {
       "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7446,10 +7446,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-29T22:56:15.915Z"
+      "updatedAt": "2026-12-29T23:03:32.601Z"
     },
     {
       "cursorKey": "classroom-api:english-language:y2026",
@@ -7570,10 +7570,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 6,
+      "nextPage": 7,
       "totalHarvested": 81,
       "status": "active",
-      "updatedAt": "2026-12-29T19:44:05.520Z"
+      "updatedAt": "2026-12-29T23:03:36.709Z"
     },
     {
       "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
@@ -8804,10 +8804,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-29T22:56:09.649Z"
+      "updatedAt": "2026-12-29T23:03:32.601Z"
     },
     {
       "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8816,10 +8816,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-29T22:56:10.919Z"
+      "updatedAt": "2026-12-29T23:03:32.601Z"
     },
     {
       "cursorKey": "classroom-api-v2:home-management:full",
@@ -8828,10 +8828,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-29T22:56:12.143Z"
+      "updatedAt": "2026-12-29T23:03:32.601Z"
     },
     {
       "cursorKey": "classroom-api:chemistry:y2026",
@@ -8871,6 +8871,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52632347333_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-29T23:05:38.548Z"
+    },
     {
       "runId": "gh_52630784099_1",
       "source": "all",
@@ -9110,16 +9120,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-29T17:03:51.721Z"
-    },
-    {
-      "runId": "gh_52569075635_1",
-      "source": "all",
-      "itemsFetched": 203,
-      "newCanonical": 147,
-      "clonesLinked": 56,
-      "keyConflicts": 9,
-      "status": "continuing",
-      "timestamp": "2026-12-29T17:00:07.537Z"
     }
   ]
 }
