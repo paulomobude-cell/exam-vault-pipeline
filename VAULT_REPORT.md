@@ -1,7 +1,7 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-29T17:07:18.662Z`
+* **Last Heartbeat:** `2026-12-29T17:11:21.247Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
@@ -9,8 +9,8 @@
 | :--- | ---: |
 | **Unique Canonical Questions (`vault/questions/`)** | **311,982** |
 | **Questions with Published Answer Key** | **269,098** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **599,222** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **287,240** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **600,479** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **288,497** |
 | **Shared Passages (`vault/passages/`)** | **1,315** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **5,331** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **78** |
@@ -18,19 +18,19 @@
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME |
 | ---: | ---: | ---: | ---: |
-| 421,830 | 143,993 | 31,673 | 1,726 |
+| 421,830 | 145,226 | 31,697 | 1,726 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
-| **ENG** | 46,728 | 36,651 | 74,066 |
-| **BIO** | 23,820 | 21,470 | 51,772 |
-| **GOV** | 19,655 | 17,014 | 48,346 |
-| **MTH** | 30,291 | 25,830 | 47,807 |
+| **ENG** | 46,728 | 36,651 | 74,327 |
+| **BIO** | 23,820 | 21,470 | 51,965 |
+| **GOV** | 19,655 | 17,014 | 48,399 |
+| **MTH** | 30,291 | 25,830 | 48,172 |
 | **CRS** | 19,143 | 17,805 | 46,646 |
-| **PHY** | 26,926 | 23,967 | 43,989 |
-| **CHM** | 24,028 | 21,105 | 42,961 |
-| **ECO** | 17,054 | 15,213 | 40,789 |
+| **PHY** | 26,926 | 23,967 | 44,154 |
+| **CHM** | 24,028 | 21,105 | 43,078 |
+| **ECO** | 17,054 | 15,213 | 40,892 |
 | **GEO** | 14,286 | 12,276 | 33,276 |
 | **LIT** | 17,582 | 15,713 | 32,726 |
 | **COM** | 14,229 | 11,712 | 31,482 |

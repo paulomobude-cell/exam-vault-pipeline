@@ -1011,10 +1011,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 5,
+    "nextPage": 6,
     "totalHarvested": 17,
     "status": "active",
-    "updatedAt": "2026-12-29T17:06:51.845Z"
+    "updatedAt": "2026-12-29T17:10:22.963Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -6409,10 +6409,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 7,
-    "totalHarvested": 13,
+    "nextPage": 8,
+    "totalHarvested": 15,
     "status": "active",
-    "updatedAt": "2026-12-29T17:06:48.947Z"
+    "updatedAt": "2026-12-29T17:10:20.890Z"
   },
   {
     "cursorKey": "gh-repo-search:waec-physics",
@@ -7279,5 +7279,175 @@
     "totalHarvested": 3,
     "status": "completed",
     "updatedAt": "2026-12-29T17:06:59.182Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:sedatsevgili/jamb-api:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:22.394Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:clintonpi/unilag-calc:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:22.635Z"
+  },
+  {
+    "cursorKey": "gh-code-search:waec-question-option",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 20,
+    "status": "active",
+    "updatedAt": "2026-12-29T17:10:32.147Z"
+  },
+  {
+    "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 287,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:40.985Z"
+  },
+  {
+    "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/static/data/waec_questions.json",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 287,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:41.116Z"
+  },
+  {
+    "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-07-waec-neco.json",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "NECO",
+    "nextPage": 1,
+    "totalHarvested": 36,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:41.688Z"
+  },
+  {
+    "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-06-waec-sci.json",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 36,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:41.767Z"
+  },
+  {
+    "cursorKey": "gh-search:miwas1/Ossuary:apps/seance/data/bank/waec-biology/WAEC-BIOL-02.json",
+    "source": "github-datasets",
+    "subjectCode": "BIO",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 11,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:41.966Z"
+  },
+  {
+    "cursorKey": "gh-search:calix02-stack/UTME-HOST:questions-waec-math.json",
+    "source": "github-datasets",
+    "subjectCode": "MTH",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 200,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:42.193Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-english-p2.json",
+    "source": "github-datasets",
+    "subjectCode": "ENG",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:42.323Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-economics-p6.json",
+    "source": "github-datasets",
+    "subjectCode": "ECO",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:42.416Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-government-p1.json",
+    "source": "github-datasets",
+    "subjectCode": "GOV",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:42.526Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-biology-p2.json",
+    "source": "github-datasets",
+    "subjectCode": "BIO",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:42.782Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-mathematics-p1.json",
+    "source": "github-datasets",
+    "subjectCode": "MTH",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:42.896Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-physics-p1.json",
+    "source": "github-datasets",
+    "subjectCode": "PHY",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:42.998Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-english-p1.json",
+    "source": "github-datasets",
+    "subjectCode": "ENG",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:43.211Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-economics-p2.json",
+    "source": "github-datasets",
+    "subjectCode": "ECO",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T17:10:43.497Z"
   }
 ]
