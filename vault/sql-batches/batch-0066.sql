@@ -27155,3 +27155,4732 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_hau_59ee01d6-c91', 'HAU', 'OBJ', NULL, NULL, 'Wace kalma ce aka kirkira ta hanyar amfani da goshi "ma-"?', '[{"key":"A","textMd":"Aikace"},{"key":"B","textMd":"Ma''aikaci"},{"key":"C","textMd":"Aiki"},{"key":"D","textMd":"Aikata"}]', 'B', '', 'hau/general', 2, 'verified', 'historical', '2026-12-29T16:24:05.519Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8bdb3b54-08d', 'q_hau_59ee01d6-c91', 'JAMB', 'MAIN', '', '', 2026, 79779, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4f49a98b-d1f', 'q_hau_db6cca00-ec8', 'JAMB', 'MAIN', '', '', 2026, 79780, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7bc8a2ac-db9', 'q_chm_5b746233-e2c', 'JAMB', 'MAIN', '', '', 1988, 2, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6a7c1cd-d39', 'q_chm_61b54978-3f1', 'JAMB', 'MAIN', '', '', 1978, 3, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dcf9a903-a2d', 'q_chm_5cc455e0-480', 'JAMB', 'MAIN', '', '', 1978, 4, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eeed60f2-d8c', 'q_chm_5757c1bf-782', 'JAMB', 'MAIN', '', '', 1978, 5, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_88bc7cb2-6bb', 'q_mth_49129c05-a07', 'JAMB', 'MAIN', '', '', 1999, 6, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0674dab4-0fe', 'q_chm_25c50154-cc6', 'JAMB', 'MAIN', '', '', 1978, 7, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4ba28f7c-a75', 'q_mth_784485b7-117', 'JAMB', 'MAIN', '', '', 1999, 9, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_acd87e57-29c', 'q_mth_e3226704-b57', 'JAMB', 'MAIN', '', '', 1999, 10, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9859dd8c-4f7', 'q_mth_b906be31-d50', 'JAMB', 'MAIN', '', '', 1999, 11, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7323616e-57a', 'q_mth_6392829e-c6e', 'JAMB', 'MAIN', '', '', 1999, 12, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cca68425-270', 'q_mth_5cf3235d-2aa', 'JAMB', 'MAIN', '', '', 1999, 13, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_99122b5c-87d', 'MTH', 'OBJ', NULL, NULL, 'What is the answer when 2434$_6$ is divided by 42$_6$?', '[{"key":"A","textMd":"23_{6}"},{"key":"B","textMd":"35_{6}"},{"key":"C","textMd":"52_{6}"},{"key":"D","textMd":"55_{6}"}]', 'B', 'Hint: Two methods can be used;
+
+1. Direct division (if you know division in number bases)
+
+2. Convert both sides to base 10, divide and convert your answer back to base 6. Your answer should be 356
+
+
+
+ 2434$_6$ to base 10
+
+
+
+ 2 $\times$ 6$^3$ + 4 $\times$ 6$^2$ + 3 $\times$ 6$^1$ + 4 $\times$ 6$^0$
+
+
+
+ 2 $\times$ 216 + 4 $\times$ 36 + 3 $\times$ 6 + 4 $\times$ 1
+
+
+
+ 432 + 144 + 18 + 4 = 598
+
+
+
+ And: 42$_6$ to base 10
+
+
+
+ 4 $\times$ 6$^1$ + 2 $\times$ 6$^0$
+
+
+
+ 4 $\times$ 6 + 2 $\times$ 1
+
+
+
+ 24 + 2 = 26
+
+
+
+ Then divide 598 by 26 
+
+
+
+ = 23
+
+
+
+ Then convert 23$_{10}$ to base 6
+
+
+
+ 
+ 
+ 
+ 6 
+ 23 
+ 
+ 
+ 6 
+ 3 r 5 
+ 
+ 
+ 6 
+ 0 r 3 
+ 
+ 
+ 
+
+ 23$_{10}$ = 35$_6$', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:27:45.758Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9d133f37-bf2', 'q_mth_99122b5c-87d', 'JAMB', 'MAIN', '', '', 1999, 14, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62afd7eb-eda', 'q_mth_5a59044e-7cd', 'JAMB', 'MAIN', '', '', 1999, 15, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9d08983a-f2e', 'q_mth_e216a5e8-a62', 'JAMB', 'MAIN', '', '', 1999, 16, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d0eba7ac-51a', 'q_mth_03002a5e-57b', 'JAMB', 'MAIN', '', '', 1999, 17, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f8169be9-454', 'q_mth_a4002140-3b0', 'JAMB', 'MAIN', '', '', 1999, 18, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fef40dc1-bd7', 'q_mth_8ce76788-b63', 'JAMB', 'MAIN', '', '', 1999, 19, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f4d24ef-b64', 'q_mth_04040fe3-e11', 'JAMB', 'MAIN', '', '', 1999, 20, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f75b5d2-f03', 'q_mth_b0fdc6d6-ebd', 'JAMB', 'MAIN', '', '', 1988, 21, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_499ceab6-5a0', 'q_mth_5d2dd671-7ba', 'JAMB', 'MAIN', '', '', 1999, 22, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_148c533b-d6e', 'q_mth_4e8d78ea-622', 'JAMB', 'MAIN', '', '', 1999, 23, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_08981a86-a74', 'q_mth_bdeb8426-5a0', 'JAMB', 'MAIN', '', '', 1999, 24, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed910ff6-951', 'q_mth_0052906f-ffb', 'JAMB', 'MAIN', '', '', 1999, 25, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0559a6c4-289', 'q_mth_61dce8d7-b24', 'JAMB', 'MAIN', '', '', 1999, 26, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_b730635e-a01', 'MTH', 'OBJ', NULL, NULL, 'A man 1.7m tall observes a bird on top of a tree at an angle of 30°. if the distance between the man&#39;s head and the bird is 25m, what is the height of the tree?', '[{"key":"A","textMd":"26.7m"},{"key":"B","textMd":"14.2m"},{"key":"C","textMd":"$1.7+(25\\frac{\\sqrt{3}}{3}m$"},{"key":"D","textMd":"$1.7+(25\\frac{\\sqrt{2}}{2}m$"}]', 'B', 'Hint: Make a sketch forming a right angled triangle. Let x = height of the tree above the man. Such that x/25 = sin 30.
+
+
+
+ x = 12.5m
+
+
+
+ The height of the tree = 12.5 + 1.7
+
+
+
+ = 14.2 m', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:27:45.762Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7382b3e7-e66', 'q_mth_b730635e-a01', 'JAMB', 'MAIN', '', '', 1999, 27, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec804842-d3e', 'q_mth_83a9bfd3-ebb', 'JAMB', 'MAIN', '', '', 1999, 28, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_996d0cd8-d88', 'q_mth_9f68027d-42d', 'JAMB', 'MAIN', '', '', 1999, 29, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_630917a9-099', 'q_mth_eedf947d-0d8', 'JAMB', 'MAIN', '', '', 1999, 30, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_75da55b0-644', 'q_chm_bf865535-bc9', 'JAMB', 'MAIN', '', '', 1978, 31, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_67c16cb3-66c', 'q_chm_439d704f-678', 'JAMB', 'MAIN', '', '', 1978, 32, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d8ef3ae-f93', 'q_crs_c68962a3-407', 'JAMB', 'MAIN', '', '', 1978, 33, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_298c0faa-b37', 'q_crs_15961b58-b1b', 'JAMB', 'MAIN', '', '', 1978, 34, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48a8b3d6-a48', 'q_crs_0ddee678-3c1', 'JAMB', 'MAIN', '', '', 1978, 35, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a33dbe9d-b01', 'q_crs_66ce9f67-b76', 'JAMB', 'MAIN', '', '', 1978, 36, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7ac3e057-9d1', 'q_crs_40a65b3d-c96', 'JAMB', 'MAIN', '', '', 1978, 37, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_64ecd3e6-ea5', 'q_chm_5e2dc5a3-cb6', 'JAMB', 'MAIN', '', '', 1978, 38, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_109a71dc-10d', 'q_chm_4b01a665-640', 'JAMB', 'MAIN', '', '', 1978, 39, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_983a1d3c-269', 'q_chm_9eb76102-8c3', 'JAMB', 'MAIN', '', '', 1978, 40, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fedc2129-420', 'q_chm_e3464e8b-383', 'JAMB', 'MAIN', '', '', 1978, 41, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_188f0bdc-4c8', 'q_gov_0165000f-2f7', 'JAMB', 'MAIN', '', '', 2001, 42, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_53aa7520-a95', 'q_chm_0fc0dd08-eaa', 'JAMB', 'MAIN', '', '', 1978, 43, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_384cd4d9-6af', 'q_gov_3e1dbce9-dd2', 'JAMB', 'MAIN', '', '', 2001, 44, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ac4ee90-fc4', 'q_crs_c4d38e6e-109', 'JAMB', 'MAIN', '', '', 1978, 45, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_57151570-5c1', 'q_crs_6cd44acf-f82', 'JAMB', 'MAIN', '', '', 1978, 46, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1e2cb31e-4e0', 'q_chm_d49f4a98-4fe', 'JAMB', 'MAIN', '', '', 1978, 47, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4cdb9e12-bb1', 'q_gov_16783cf4-d9d', 'JAMB', 'MAIN', '', '', 2001, 48, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_953728ec-063', 'q_crs_1d9c3a33-dbf', 'JAMB', 'MAIN', '', '', 1978, 49, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5669f711-82c', 'q_chm_6462cd5b-ab2', 'JAMB', 'MAIN', '', '', 1978, 50, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_988bc648-59e', 'q_chm_24854f5d-63a', 'JAMB', 'MAIN', '', '', 1978, 51, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_047e5733-0f8', 'q_gov_5e64f2e9-474', 'JAMB', 'MAIN', '', '', 2001, 52, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_dd159d92-9c2', 'CRS', 'OBJ', NULL, NULL, 'The law books used for the great reformation of Israel&#39;s social and religious institution were found in the temple in 621 BC during the reign of', '[{"key":"A","textMd":"Hezekiah"},{"key":"B","textMd":"Josiah"},{"key":"C","textMd":"Moses"},{"key":"D","textMd":"Ahab"},{"key":"E","textMd":"Hammurabi"}]', 'B', 'The discovery of the law books in the temple and the subsequent reforms are associated with King Josiah of Judah. This event is described in 2 Kings 22-23 and 2 Chronicles 34-35. King Josiah initiated religious reforms in Judah, and during the repairs to the temple, the high priest Hilkiah found a book of the law (likely a portion of the Torah or Pentateuch). This discovery played a significant role in Josiah&#39;s efforts to restore proper worship and adherence to the laws of God.', 'crs/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.303Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_68d7615d-901', 'q_crs_dd159d92-9c2', 'JAMB', 'MAIN', '', '', 1978, 53, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ff8d0e9-c8f', 'q_chm_5dccb641-90b', 'JAMB', 'MAIN', '', '', 1978, 54, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_184d3b6f-b57', 'q_gov_3559048d-b1c', 'JAMB', 'MAIN', '', '', 2001, 55, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7fd55d1-dd2', 'q_crs_eff25b74-5b5', 'JAMB', 'MAIN', '', '', 1978, 56, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_01674754-425', 'q_gov_58c38065-56a', 'JAMB', 'MAIN', '', '', 2001, 57, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac5368b5-203', 'q_chm_057270a9-536', 'JAMB', 'MAIN', '', '', 1978, 58, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_645f284e-4a0', 'q_crs_5182a0b0-673', 'JAMB', 'MAIN', '', '', 1978, 59, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_711c31d0-3f1', 'q_chm_8104692c-266', 'JAMB', 'MAIN', '', '', 1978, 60, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa341230-c31', 'q_crs_b292a0f9-1cd', 'JAMB', 'MAIN', '', '', 1978, 61, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e7a107b-0fc', 'q_gov_e60326e7-faa', 'JAMB', 'MAIN', '', '', 2001, 62, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_13b4472e-e19', 'q_gov_6377d844-0ec', 'JAMB', 'MAIN', '', '', 2001, 63, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c0fd1bd-89a', 'q_chm_fc39760e-4d7', 'JAMB', 'MAIN', '', '', 1978, 64, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2784c659-b6e', 'q_chm_a7c00b03-cfd', 'JAMB', 'MAIN', '', '', 1978, 65, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_34f9eb5b-a9c', 'q_crs_dc17c062-83b', 'JAMB', 'MAIN', '', '', 1978, 66, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_18d70627-a4c', 'q_chm_28812fe3-3dc', 'JAMB', 'MAIN', '', '', 1978, 67, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e35b5e6-777', 'q_crs_bebe963f-607', 'JAMB', 'MAIN', '', '', 1978, 68, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8d355e6-74d', 'q_chm_ab3412d6-6ae', 'JAMB', 'MAIN', '', '', 1978, 69, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_627eeb1a-32d', 'CRS', 'OBJ', NULL, NULL, 'Joseph&#39;s brothers hated him more because', '[{"key":"A","textMd":"Of the coat Jacob gave him"},{"key":"B","textMd":"He was the son of Rachael"},{"key":"C","textMd":"His father loved him"},{"key":"D","textMd":"Of his dreams"},{"key":"E","textMd":"He brought an evil report of them to his father"}]', 'D', 'In the biblical narrative found in Genesis 37, Joseph, the son of Jacob and Rachel, had dreams that he shared with his brothers. In these dreams, Joseph portrayed himself as having authority or dominance over his brothers, symbolised by sheaves of grain bowing to his sheaf and stars bowing down to him.
+
+
+
+ The dreams that showed that Joseph would be more powerful than his brothers increased their feelings of jealousy and resentment. Additionally, Joseph&#39;s father, Jacob, showed him favouritism and this is exemplified by the coat of many colours that he gave to Joseph. This further fueled the animosity among the brothers.
+
+
+
+ So, the reason why Joseph&#39;s brothers hated him more was because of the dreams he shared, which implied a future where he would be in a position of authority over them.', 'crs/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.305Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4050e5d-2da', 'q_crs_627eeb1a-32d', 'JAMB', 'MAIN', '', '', 1978, 70, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_12f27a6f-06b', 'q_chm_55b64fae-ec3', 'JAMB', 'MAIN', '', '', 1978, 71, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db6731f8-9fc', 'q_crs_16bae3e7-d6a', 'JAMB', 'MAIN', '', '', 1978, 72, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b4c10ccc-deb', 'q_chm_55681f5f-564', 'JAMB', 'MAIN', '', '', 1978, 73, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a4cdf228-107', 'q_chm_406fd8f2-478', 'JAMB', 'MAIN', '', '', 1978, 74, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5b367c39-0bc', 'q_chm_753f0238-c40', 'JAMB', 'MAIN', '', '', 1978, 75, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f9b4d85-832', 'q_gov_0d1bda25-f37', 'JAMB', 'MAIN', '', '', 2001, 76, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ddd86bd-682', 'q_crs_d9ed8bbd-c34', 'JAMB', 'MAIN', '', '', 1978, 77, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04aa2802-afb', 'q_gov_49cca0b6-d61', 'JAMB', 'MAIN', '', '', 2001, 78, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_aa81cca1-eff', 'CRS', 'OBJ', NULL, NULL, 'Jeremiah&#39;s vision of boiling pot represented', '[{"key":"A","textMd":"Israel''s sin"},{"key":"B","textMd":"The true worship of God"},{"key":"C","textMd":"Invasion from the north"},{"key":"D","textMd":"Repentance"},{"key":"E","textMd":"Judgement"}]', 'C', 'C. Invasion from the north
+
+
+
+ Jeremiah&#39;s vision of the boiling pot represented invasion from the north. This vision is described in Jeremiah 1:13-15 (RSV):
+
+
+
+ 13 The word of the Lord came to me a second time, saying, &ldquo;What do you see?&rdquo; And I said, &ldquo;I see a boiling pot, facing away from the north.&rdquo; 14 Then the Lord said to me, &ldquo;Out of the north evil shall break forth upon all the inhabitants of the land. 15 For lo, I am calling all the tribes of the kingdoms of the north, says the Lord; and they shall come and every one shall set his throne at the entrance of the gates of Jerusalem, against all its walls round about, and against all the cities of Judah. 1', 'crs/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.306Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cd212924-414', 'q_crs_aa81cca1-eff', 'JAMB', 'MAIN', '', '', 1978, 79, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9312aafd-af9', 'q_gov_c5456cdc-95a', 'JAMB', 'MAIN', '', '', 2001, 80, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f0e45039-78d', 'q_gov_3eca64f6-3ff', 'JAMB', 'MAIN', '', '', 2001, 81, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7019899-4f9', 'q_gov_8576b635-b27', 'JAMB', 'MAIN', '', '', 2001, 82, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a6ffd5c0-176', 'q_gov_7d9b81c9-16f', 'JAMB', 'MAIN', '', '', 2001, 83, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_782247d0-d69', 'ENG', 'OBJ', NULL, NULL, '**Choose the option that best conveys the meaning of the underlined portion in the following sentence;**
+
+
+
+ In the match against the uplanders team, the sub mariners turned out to be the dark horse', '[{"key":"A","textMd":"played most brilliantly"},{"key":"B","textMd":"played below their usual form"},{"key":"C","textMd":"won unexpectedly"},{"key":"D","textMd":"lost as expected"},{"key":"E","textMd":"won as expected"}]', 'C', 'The term "dark horse" is an idiomatic expression that refers to a little-known or less-favoured contender in a competition who unexpectedly achieves success. In the context of the sentence, describing the sub mariners as "the dark horse" suggests that they were not widely expected to win, but they surprised everyone by emerging victorious in the match against the uplanders team.
+
+
+
+ Therefore, option C, "won unexpectedly," accurately conveys the meaning of the underlined portion in the sentence.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.970Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0bfe6cda-be8', 'q_eng_782247d0-d69', 'JAMB', 'MAIN', '', '', 1978, 84, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e654800-e35', 'q_crs_43adbb89-486', 'JAMB', 'MAIN', '', '', 1978, 85, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_6b350edc-f47', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence:
+
+
+
+ Only the small fry gets punished for such social misdemeanours.', '[{"key":"A","textMd":"small boys"},{"key":"B","textMd":"unimportant people"},{"key":"C","textMd":"frightened people"},{"key":"D","textMd":"frivolous people"},{"key":"E","textMd":"inexperienced people"}]', 'B', 'The expression "small fry" in this context is used as a metaphor to refer to unimportant or insignificant people. So, the sentence is saying that only the unimportant or insignificant individuals get punished for such social misdemeanors.
+
+
+
+ Option B, "unimportant people," is the best fit because it conveys the idea that those who are not considered significant or influential in the situation are the ones facing punishment. The term "small fry" is often used to describe individuals of little importance or influence in a particular context.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.971Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2d7e08e-f27', 'q_eng_6b350edc-f47', 'JAMB', 'MAIN', '', '', 1978, 86, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3fcd3ff-63f', 'q_gov_7a141d5b-de8', 'JAMB', 'MAIN', '', '', 2001, 87, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4e60936-0fa', 'q_crs_4e71596d-830', 'JAMB', 'MAIN', '', '', 1978, 88, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_558c28f4-186', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence;
+
+
+
+ He spoke with his heart in his mouth', '[{"key":"A","textMd":"courageously"},{"key":"B","textMd":"with such unusual cowardice"},{"key":"C","textMd":"with a lot of confusion in his speech"},{"key":"D","textMd":"without being able to make up his mind"},{"key":"E","textMd":"with fright and agitation"}]', 'E', 'Heart is in his/her mouth; If someone&#39;s heart is in their mouth, they are feeling extremely nervous
+
+feeling of being anxious and worried.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.971Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_364a9ce1-451', 'q_eng_558c28f4-186', 'JAMB', 'MAIN', '', '', 1978, 89, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c56ce916-b9f', 'q_crs_00b10cac-b61', 'JAMB', 'MAIN', '', '', 1978, 90, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd8d3fa5-655', 'q_gov_cf4c0498-e2b', 'JAMB', 'MAIN', '', '', 2001, 91, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_080acce8-50f', 'ENG', 'OBJ', NULL, NULL, '**Choose the option that best conveys the meaning of the underlined portion in the following sentence;**
+
+
+
+ The leader in today&#39;s issue of our popular newspaper focuses on inflation', '[{"key":"A","textMd":"president"},{"key":"B","textMd":"headline"},{"key":"C","textMd":"editorial"},{"key":"D","textMd":"columnist"},{"key":"E","textMd":"proprietor"}]', 'C', 'A leader in a newspaper is a piece of writing which gives the editor&#39;s opinion on an important news item.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.972Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a8455fe-5c9', 'q_eng_080acce8-50f', 'JAMB', 'MAIN', '', '', 1978, 92, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83f77a08-430', 'q_crs_ed8dc269-f1b', 'JAMB', 'MAIN', '', '', 1978, 93, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2f18012-98a', 'q_gov_fd175ab7-2a6', 'JAMB', 'MAIN', '', '', 2001, 94, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_84621a5a-721', 'ENG', 'OBJ', NULL, NULL, '*Choose the option that best conveys the meaning of the underlined portion in the following sentence;*
+
+
+
+ From the ways my friend talks, you can see he is such a bore', '[{"key":"A","textMd":"rude"},{"key":"B","textMd":"brilliant"},{"key":"C","textMd":"uninteresting"},{"key":"D","textMd":"overbearing"},{"key":"E","textMd":"humorous"}]', 'C', 'A bore is generally an uninteresting person; a boring person.
+
+
+
+ To talk or act in a way that makes someone lose interest:', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.973Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c6de304-29f', 'q_eng_84621a5a-721', 'JAMB', 'MAIN', '', '', 1978, 95, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3a726111-293', 'q_crs_d0f42d78-427', 'JAMB', 'MAIN', '', '', 1978, 96, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad3ac131-593', 'q_gov_1697c3b6-149', 'JAMB', 'MAIN', '', '', 2001, 97, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_409b9dc7-a22', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence;
+
+His jail terms were to run concurrently', '[{"key":"A","textMd":"simultaneously"},{"key":"B","textMd":"uniformly"},{"key":"C","textMd":"laboriously"},{"key":"D","textMd":"consecutively"},{"key":"E","textMd":"judiciously"}]', 'A', 'The word "concurrently" means happening at the same time. In this context, it means that the sentences are served at the same time rather than one after the other.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.974Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6cf3cf8-200', 'q_eng_409b9dc7-a22', 'JAMB', 'MAIN', '', '', 1978, 98, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aeac624c-cd5', 'q_crs_1c3aa5da-551', 'JAMB', 'MAIN', '', '', 1978, 99, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5e34236c-dd7', 'ENG', 'OBJ', NULL, NULL, '**Choose the option that best conveys the meaning of the underlined portion in the following sentence;**
+
+
+
+ There is some obvious symmetry in the whole presentation', '[{"key":"A","textMd":"confusion"},{"key":"B","textMd":"hesitation"},{"key":"C","textMd":"excitement"},{"key":"D","textMd":"orderliness"},{"key":"E","textMd":"dissatisfaction"}]', 'D', 'The sentence suggests that the presentation has a sense of balance, harmony, and organization, which aligns with the meaning of "symmetry." Therefore, "orderliness" best captures this idea.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.974Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9457ef14-190', 'q_eng_5e34236c-dd7', 'JAMB', 'MAIN', '', '', 1978, 100, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b39332b6-1cf', 'q_gov_b33e830f-0d4', 'JAMB', 'MAIN', '', '', 2001, 101, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_0d14cb98-f3b', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence;
+
+The bill has to wait as we are now insolvent', '[{"key":"A","textMd":"overworked"},{"key":"B","textMd":"bankrupt"},{"key":"C","textMd":"unsettled"},{"key":"D","textMd":"insoluble"},{"key":"E","textMd":"affluent"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.979Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_927c1499-951', 'q_eng_0d14cb98-f3b', 'JAMB', 'MAIN', '', '', 1978, 102, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_eb799790-47c', 'ENG', 'OBJ', NULL, NULL, '*Choose the option that best conveys the meaning of the underlined portion in the following sentence;*
+
+
+
+ All his plans fell through', '[{"key":"A","textMd":"failed"},{"key":"B","textMd":"were accomplished"},{"key":"C","textMd":"had to be reviewed"},{"key":"D","textMd":"were rejected"},{"key":"E","textMd":"fell"}]', 'A', 'In this context fell through refers to something that has been planned or agreed on, but does not happen.
+
+
+
+ It simply means for something to fail.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.980Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c9a14d2c-a7b', 'q_eng_eb799790-47c', 'JAMB', 'MAIN', '', '', 1978, 103, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3d0d651-0be', 'q_gov_0f0b1fdf-ee0', 'JAMB', 'MAIN', '', '', 2001, 104, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1f2acd05-b7b', 'q_crs_845742e1-5e7', 'JAMB', 'MAIN', '', '', 1978, 105, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_802d44ca-e74', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence;
+
+The balance sheet at the end of the business year shows that we broke even', '[{"key":"A","textMd":"lost heavily"},{"key":"B","textMd":"made profit"},{"key":"C","textMd":"neither lost nor gained"},{"key":"D","textMd":"had no money to continue business"},{"key":"E","textMd":"were heavily indebted to our bankers"}]', 'C', '"broke even" is a popular idiom in business that means to have no profit or loss at the end of the business activity.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.980Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b9674140-2ed', 'q_eng_802d44ca-e74', 'JAMB', 'MAIN', '', '', 1978, 106, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f62b3676-160', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence;
+
+
+
+ He was appointed specifically to put the recruits through', '[{"key":"A","textMd":"assign them to work"},{"key":"B","textMd":"train them"},{"key":"C","textMd":"discipline them"},{"key":"D","textMd":"assist them at work"},{"key":"E","textMd":"supervise them at work"}]', 'B', 'To &#39;&#39;put through&#39;&#39; in this context means to train, educate, teach or instruct someone or something to complete a test or evaluation.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.981Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_279d2920-775', 'q_eng_f62b3676-160', 'JAMB', 'MAIN', '', '', 1978, 107, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_c1937a9e-fd4', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence;
+
+
+
+ The result of his experiment represents a break through in medical science', '[{"key":"A","textMd":"an outstanding success"},{"key":"B","textMd":"catastrophe"},{"key":"C","textMd":"an end to such experiments"},{"key":"D","textMd":"breaking point"},{"key":"E","textMd":"a colossal failure"}]', 'A', 'Break through in this context means an instance of achieving success in a particular sphere or activity. It simply means overcoming something and having an achievement. Option A correctly conveys the message.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.981Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_114d6bd1-404', 'q_eng_c1937a9e-fd4', 'JAMB', 'MAIN', '', '', 1978, 108, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bed15192-81e', 'q_gov_dbba5392-7ec', 'JAMB', 'MAIN', '', '', 2001, 109, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_64e4b169-a33', 'ENG', 'OBJ', NULL, NULL, '*Choose the option that best conveys the meaning of the underlined portion in the following sentence;*
+
+
+
+ Being an optimist, our professor always sees the bright side of most things', '[{"key":"A","textMd":"charming"},{"key":"B","textMd":"illumined"},{"key":"C","textMd":"brilliant"},{"key":"D","textMd":"pleasing"},{"key":"E","textMd":"cheerful"}]', 'E', 'If you &#39;&#39;see the bright side&#39;&#39;, you try to be cheerful about a bad situation by thinking of some advantages that could result from it, or thinking that it is not as bad as it could have been.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.981Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_47a7a65d-1ce', 'q_eng_64e4b169-a33', 'JAMB', 'MAIN', '', '', 1978, 110, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5ee7d62e-91c', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence;
+
+The state government appointed a commission of inquiry to go into the community&#39;s complaints carefully and without prejudice', '[{"key":"A","textMd":"investigate"},{"key":"B","textMd":"search"},{"key":"C","textMd":"look for"},{"key":"D","textMd":"account for"},{"key":"E","textMd":"ascertain"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:46.982Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c6ce6669-7f2', 'q_eng_5ee7d62e-91c', 'JAMB', 'MAIN', '', '', 1978, 111, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f34e4ebd-97d', 'q_gov_5e35eb03-c26', 'JAMB', 'MAIN', '', '', 2001, 112, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_91cac3e7-f62', 'q_eco_01da4c41-c44', 'JAMB', 'MAIN', '', '', 1978, 113, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_0d6cd231-2b7', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence:
+
+
+
+ 
+
+The traffic situation in Lagos can lead to disastrous consequences; a man lost a very lucrative job because he was held up by it.', '[{"key":"A","textMd":"confused"},{"key":"B","textMd":"delayed"},{"key":"C","textMd":"annoyed"},{"key":"D","textMd":"intrigued"},{"key":"E","textMd":"obstructed"}]', 'B', 'In the context of the sentence, the phrase "held up" is used to describe the reason behind the man losing his lucrative job. In this context, "held up" means that the man&#39;s progress or movement was delayed or hindered by the traffic situation in Lagos. Therefore, the option that best conveys the meaning of "held up" in this context is "delayed." It suggests that the man was unable to reach his destination in a timely manner, resulting in negative consequences such as losing his job.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:47.228Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4f5f7ba8-4ef', 'q_eng_0d6cd231-2b7', 'JAMB', 'MAIN', '', '', 1978, 114, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d5c0aba-051', 'q_gov_63ca3f30-18e', 'JAMB', 'MAIN', '', '', 2001, 115, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8543bcfa-68f', 'q_eco_a29ce65e-850', 'JAMB', 'MAIN', '', '', 1978, 116, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_d0165598-044', 'ENG', 'OBJ', NULL, NULL, '*Choose the option that best conveys the meaning of the underlined portion in the following sentence;*
+
+
+
+ Mrs. Dada has been deserted by her husband because he feels she has a heart of stone', '[{"key":"A","textMd":"she has a heavy heart"},{"key":"B","textMd":"she has little warmth of feeling"},{"key":"C","textMd":"she has a hard heart"},{"key":"D","textMd":"she is hard hearted"},{"key":"E","textMd":"she has a strong heart"}]', 'D', 'Heart of stone means; someone that is stern, strict or has a cruel nature;To be unkind or cruel .
+
+
+
+ Option D is correct.
+
+
+
+ To be &#39;&#39;hard hearted&#39;&#39; means to be incapable of being moved to pity or tenderness; unfeeling.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:47.229Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_921ad363-ea3', 'q_eng_d0165598-044', 'JAMB', 'MAIN', '', '', 1978, 117, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0c04a622-315', 'q_eco_8f4e81fb-6d5', 'JAMB', 'MAIN', '', '', 1978, 118, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f98fec0-38b', 'q_gov_6ce58dc2-cf6', 'JAMB', 'MAIN', '', '', 2001, 119, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3313a43c-59a', 'q_eng_69cd9924-dc3', 'JAMB', 'MAIN', '', '', 1978, 120, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6ce1032-83d', 'q_gov_f4885982-634', 'JAMB', 'MAIN', '', '', 2001, 121, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_538f1026-abc', 'q_eco_ca6ff899-85c', 'JAMB', 'MAIN', '', '', 1978, 122, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04ccb6b1-bd3', 'q_eco_5460916a-ff1', 'JAMB', 'MAIN', '', '', 1978, 123, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e47bf0d-693', 'q_eng_6fb73ee1-e1c', 'JAMB', 'MAIN', '', '', 1978, 124, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4f76557a-3eb', 'q_gov_70b9b957-936', 'JAMB', 'MAIN', '', '', 2002, 125, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_797e0078-457', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence;
+
+
+
+ The two sprinters were running neck and neck', '[{"key":"A","textMd":"exact level"},{"key":"B","textMd":"very slowly"},{"key":"C","textMd":"very fast"},{"key":"D","textMd":"with their necks together"},{"key":"E","textMd":"together"}]', 'A', 'When two people or things are **neck** and **neck**, they are so close or similar that it&#39;s impossible to tell who&#39;s better or winning. It means they are on equal levels on the race', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:47.230Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7145ca0-6fc', 'q_eng_797e0078-457', 'JAMB', 'MAIN', '', '', 1978, 126, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_0da267ae-b2d', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence;
+
+
+
+ He stared at her', '[{"key":"A","textMd":"glanced"},{"key":"B","textMd":"peeped"},{"key":"C","textMd":"looked"},{"key":"D","textMd":"gazed"},{"key":"E","textMd":"fixed"}]', 'D', 'The word "stared" in the sentence implies a prolonged and intense look. Among the options provided:
+
+
+
+ 
+ "Gazed" (Option D) is the most appropriate choice, as it also signifies a prolonged and intense look. 
+ 
+
+ The other options:
+
+
+
+ 
+ "Glanced" suggests a brief or quick look. 
+ "Peeped" implies a quick and furtive look, often from a hidden or secretive position. 
+ "Looked" is a general term and may not convey the intensity of staring. 
+ "Fixed" might imply a steady or unwavering look, but it doesn&#39;t capture the sense of intensity conveyed by "stared." 
+ 
+
+ Therefore, "gazed" best conveys the meaning of staring in this context.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:47.230Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_58caaf22-68b', 'q_eng_0da267ae-b2d', 'JAMB', 'MAIN', '', '', 1978, 127, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95912afb-f67', 'q_gov_e7f3cbfb-297', 'JAMB', 'MAIN', '', '', 2002, 128, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_71b04d6c-ef1', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in the following sentence:
+
+
+
+ When the man was caught by police, he presented a bold front.', '[{"key":"A","textMd":"he attacked the policemen boldly"},{"key":"B","textMd":"he walked up to the policemen"},{"key":"C","textMd":"he faced the situation with apparent boldness"},{"key":"D","textMd":"he bravely attempted to give them a present"},{"key":"E","textMd":"he frowned at them in a defiant manner"}]', 'C', 'The phrase **"presented a bold front"** is an idiom that means someone is **acting bravely or confidently in a difficult situation**, even if they might not feel that way inside.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:47.231Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bc25c8c8-e31', 'q_eng_71b04d6c-ef1', 'JAMB', 'MAIN', '', '', 1978, 129, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9510a09a-9d4', 'q_gov_dfc0920f-39a', 'JAMB', 'MAIN', '', '', 2002, 130, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf113d89-ddb', 'q_gov_8da3976f-ecc', 'JAMB', 'MAIN', '', '', 2002, 131, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cec35ea4-b2a', 'q_gov_50f295aa-49e', 'JAMB', 'MAIN', '', '', 2002, 132, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e40340ad-b9b', 'q_gov_6c85aac6-91e', 'JAMB', 'MAIN', '', '', 2002, 133, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d3209ea7-17a', 'q_gov_9312e755-03b', 'JAMB', 'MAIN', '', '', 2002, 134, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_35847df8-63b', 'q_gov_19f1768a-30f', 'JAMB', 'MAIN', '', '', 2002, 135, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_105e0c4e-d30', 'q_gov_8026f3e6-d06', 'JAMB', 'MAIN', '', '', 2002, 136, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c4a21da-b00', 'q_gov_f66dae44-add', 'JAMB', 'MAIN', '', '', 2002, 137, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f9e8d05a-189', 'q_gov_9ccde641-de3', 'JAMB', 'MAIN', '', '', 2002, 138, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_20d0076e-aa2', 'q_gov_970c97a9-5d9', 'JAMB', 'MAIN', '', '', 2002, 139, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16e890b6-353', 'q_gov_c2cae6a0-2f7', 'JAMB', 'MAIN', '', '', 1978, 140, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0471d348-3ca', 'q_eco_08215474-548', 'JAMB', 'MAIN', '', '', 1978, 141, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd0fb918-784', 'q_eco_29688ea2-696', 'JAMB', 'MAIN', '', '', 1978, 142, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2fe96a7f-980', 'q_eco_6eb5df9b-574', 'JAMB', 'MAIN', '', '', 1978, 143, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7ff8d3b-4b9', 'q_eco_53c6923c-00d', 'JAMB', 'MAIN', '', '', 1978, 144, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86d5beed-c49', 'q_eco_bb8dd44e-e83', 'JAMB', 'MAIN', '', '', 1978, 145, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54c26d02-29d', 'q_gov_2d93826f-cb4', 'JAMB', 'MAIN', '', '', 2001, 146, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae347156-299', 'q_crs_dc411da8-24e', 'JAMB', 'MAIN', '', '', 1978, 147, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_44c9a5de-4cf', 'q_crs_d03aa8ab-e7b', 'JAMB', 'MAIN', '', '', 1978, 148, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_634dd320-cae', 'q_crs_0c48d242-a22', 'JAMB', 'MAIN', '', '', 1978, 149, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_119dbf8d-381', 'q_crs_d443bdb7-997', 'JAMB', 'MAIN', '', '', 1978, 150, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8eca664-a85', 'q_gov_1d8b3ff3-59d', 'JAMB', 'MAIN', '', '', 2001, 151, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe3d27b4-ddc', 'q_crs_7ae99a23-ff0', 'JAMB', 'MAIN', '', '', 1978, 152, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec762666-954', 'q_crs_8613e286-279', 'JAMB', 'MAIN', '', '', 1978, 153, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_63c99a5a-7be', 'q_gov_de6c24f5-c9c', 'JAMB', 'MAIN', '', '', 2001, 154, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52722ca1-6b0', 'q_crs_ab1fdb46-c14', 'JAMB', 'MAIN', '', '', 1978, 155, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc0975b6-d08', 'q_crs_7bd2f74e-af5', 'JAMB', 'MAIN', '', '', 1978, 156, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f9ed1ad0-8ff', 'q_gov_98e95cc3-e5a', 'JAMB', 'MAIN', '', '', 2001, 157, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a64e44c7-ed7', 'q_crs_f54773da-ce1', 'JAMB', 'MAIN', '', '', 1978, 158, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7db5442c-86d', 'q_crs_4d85f925-c85', 'JAMB', 'MAIN', '', '', 1978, 159, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5036868a-4cd', 'q_crs_3c66d943-045', 'JAMB', 'MAIN', '', '', 1978, 160, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_07ec771c-352', 'q_crs_8f03c1d3-761', 'JAMB', 'MAIN', '', '', 1978, 161, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bc9c512c-378', 'q_gov_49ca013d-005', 'JAMB', 'MAIN', '', '', 2001, 162, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f80cf070-43e', 'q_crs_0d83ad05-127', 'JAMB', 'MAIN', '', '', 1978, 163, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d74d1db2-26d', 'q_crs_5cf6c01c-ec9', 'JAMB', 'MAIN', '', '', 1978, 164, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0aaeeccb-15a', 'q_gov_c4f09338-6d4', 'JAMB', 'MAIN', '', '', 2001, 165, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ae35d77-e9e', 'q_com_97280afd-77a', 'JAMB', 'MAIN', '', '', 1994, 167, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b312e155-2af', 'q_com_00783023-1a7', 'JAMB', 'MAIN', '', '', 1994, 168, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_573df0cb-f9d', 'q_com_19b8ed36-f74', 'JAMB', 'MAIN', '', '', 1994, 169, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d09d9195-849', 'q_com_2360402d-670', 'JAMB', 'MAIN', '', '', 1994, 170, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9547db78-77a', 'q_com_2e1aa27a-20a', 'JAMB', 'MAIN', '', '', 1994, 171, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e825128f-18c', 'q_com_2cc3325a-079', 'JAMB', 'MAIN', '', '', 1994, 172, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c8eeb89-f1a', 'q_com_946c803c-237', 'JAMB', 'MAIN', '', '', 1994, 173, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_53238bf6-d96', 'q_com_e715e823-482', 'JAMB', 'MAIN', '', '', 1994, 174, 'B');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_d4056d74-fb2', 'q_com_9aa94e4d-99b', 'stem', 'vault/assets/COM/q_com_9aa94e4d-99b-0.webp', 227, 206, 'COM exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_631ec9da-667', 'q_com_9aa94e4d-99b', 'JAMB', 'MAIN', '', '', 1994, 175, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_01edc43b-19b', 'q_com_aec748d9-ccb', 'JAMB', 'MAIN', '', '', 1994, 176, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e22965d6-595', 'q_com_f710e234-754', 'JAMB', 'MAIN', '', '', 1994, 177, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c407d5a0-aa9', 'q_com_5f99cf65-2d9', 'JAMB', 'MAIN', '', '', 1994, 178, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_967ef3ab-a89', 'q_com_5fa2db01-622', 'JAMB', 'MAIN', '', '', 1994, 179, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_abf81023-572', 'q_com_343153df-3c4', 'JAMB', 'MAIN', '', '', 1994, 180, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6488fc88-949', 'q_com_542e8543-82c', 'JAMB', 'MAIN', '', '', 1994, 181, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1614952f-b5c', 'q_com_c2b4f12b-363', 'JAMB', 'MAIN', '', '', 1994, 182, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b2d2737-2b7', 'q_com_3c9fc5e5-d57', 'JAMB', 'MAIN', '', '', 1994, 183, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b59f116-bc5', 'q_com_5c51564c-544', 'JAMB', 'MAIN', '', '', 1994, 184, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_88216724-f33', 'q_com_85427b8c-076', 'JAMB', 'MAIN', '', '', 1994, 185, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1fbc310-e57', 'q_com_87126e94-d6d', 'JAMB', 'MAIN', '', '', 1994, 186, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55f49728-293', 'q_com_befde55a-a07', 'JAMB', 'MAIN', '', '', 1994, 187, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e9425cb-70a', 'q_com_0c3f2d84-435', 'JAMB', 'MAIN', '', '', 1994, 188, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dfbf5437-63f', 'q_com_94cfd682-970', 'JAMB', 'MAIN', '', '', 1994, 189, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea1fad9a-cbd', 'q_com_6fd2efc0-d0c', 'JAMB', 'MAIN', '', '', 1994, 190, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cd4e75d7-74b', 'q_eco_356474a5-0b2', 'JAMB', 'MAIN', '', '', 1978, 191, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_102acdda-9e9', 'q_eco_6e1745ab-7bb', 'JAMB', 'MAIN', '', '', 1978, 192, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_801a3352-d79', 'q_eco_605d1f6e-d4a', 'JAMB', 'MAIN', '', '', 1978, 193, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_183bda42-ffb', 'q_eco_00151056-ddb', 'JAMB', 'MAIN', '', '', 1978, 194, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ccbf57d-e9a', 'q_eco_d6c85266-b01', 'JAMB', 'MAIN', '', '', 1978, 195, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82715982-a23', 'q_eco_48e913ed-2e6', 'JAMB', 'MAIN', '', '', 1978, 196, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e342390-047', 'q_eco_60ebf036-f0d', 'JAMB', 'MAIN', '', '', 1978, 197, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_33365a34-9e4', 'q_eco_7379f30b-347', 'JAMB', 'MAIN', '', '', 1978, 198, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fd44a1e5-5a1', 'q_eco_3b802f69-79c', 'JAMB', 'MAIN', '', '', 1978, 199, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_64a66b03-a5e', 'q_eco_d1105b30-3b8', 'JAMB', 'MAIN', '', '', 1978, 200, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2783ff41-bf2', 'q_eco_4a9da5fa-0c0', 'JAMB', 'MAIN', '', '', 1978, 201, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc5f86cd-38f', 'q_eco_e1b8ad61-17a', 'JAMB', 'MAIN', '', '', 1978, 202, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_69de3c30-16d', 'q_eco_8e4d2b67-14f', 'JAMB', 'MAIN', '', '', 1978, 203, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19c6f7f1-1c0', 'q_geo_38e74f08-531', 'JAMB', 'MAIN', '', '', 1978, 204, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5bc451c7-99e', 'q_geo_d2b2fb49-13e', 'JAMB', 'MAIN', '', '', 1978, 205, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fce9f4fc-5b4', 'q_geo_9a2bce1e-82e', 'JAMB', 'MAIN', '', '', 1978, 206, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad5d37d1-4a3', 'q_geo_5a8584fb-ec6', 'JAMB', 'MAIN', '', '', 1978, 207, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d6df903-a43', 'q_geo_a187104e-1d2', 'JAMB', 'MAIN', '', '', 1978, 208, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dbe5e193-e56', 'q_geo_fb01e95f-018', 'JAMB', 'MAIN', '', '', 1978, 209, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9fde78d6-098', 'q_geo_baf17397-bb3', 'JAMB', 'MAIN', '', '', 1978, 210, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7e37561-e79', 'q_geo_6e310801-08a', 'JAMB', 'MAIN', '', '', 1978, 211, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6ee39cd-17e', 'q_geo_d15adcc0-f86', 'JAMB', 'MAIN', '', '', 1978, 212, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8041d62-5f0', 'q_geo_4e8bbcb8-652', 'JAMB', 'MAIN', '', '', 1978, 213, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8ed1130-44a', 'q_geo_a95aec4b-724', 'JAMB', 'MAIN', '', '', 1978, 214, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f1f96178-f49', 'q_geo_7eb24bf2-0a9', 'JAMB', 'MAIN', '', '', 1978, 215, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c8ae603-a47', 'q_acc_e56aaf07-a3c', 'JAMB', 'MAIN', '', '', 1994, 216, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_65e1730d-0de', 'q_acc_8ec4469a-9cd', 'JAMB', 'MAIN', '', '', 1994, 217, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_33527c0c-46b', 'q_acc_2ec26a60-6e6', 'JAMB', 'MAIN', '', '', 1994, 218, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d3ceaf1-6ba', 'q_acc_17f7d0a5-4a3', 'JAMB', 'MAIN', '', '', 1994, 219, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eaab21f5-25b', 'q_acc_170eacb7-0cd', 'JAMB', 'MAIN', '', '', 1994, 220, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_538be59d-d0c', 'q_acc_1715f6df-ecf', 'JAMB', 'MAIN', '', '', 1994, 221, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_51064b4f-037', 'q_acc_af478d75-fe9', 'JAMB', 'MAIN', '', '', 1994, 222, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a87eb02-6a9', 'q_acc_3fb8db2f-989', 'JAMB', 'MAIN', '', '', 1994, 223, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2533a7c-835', 'q_acc_f7b0030d-333', 'JAMB', 'MAIN', '', '', 1994, 224, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f9e1ae5-65b', 'q_acc_43adc3da-41c', 'JAMB', 'MAIN', '', '', 1994, 225, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d889919a-89d', 'q_acc_9d64a00e-894', 'JAMB', 'MAIN', '', '', 1994, 226, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_22ac1781-990', 'q_acc_b1b4e9bf-8df', 'JAMB', 'MAIN', '', '', 1994, 227, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eaa00190-d99', 'q_acc_2e25dc7a-777', 'JAMB', 'MAIN', '', '', 1994, 228, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ba1ac93-306', 'q_acc_6d165628-fa7', 'JAMB', 'MAIN', '', '', 1994, 229, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0cbfa72-f09', 'q_acc_3e034a7c-c11', 'JAMB', 'MAIN', '', '', 1994, 230, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8cc0ffb-654', 'q_acc_e9e77cfb-478', 'JAMB', 'MAIN', '', '', 1994, 231, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_283c88f9-31a', 'q_acc_a6097ccc-9e8', 'JAMB', 'MAIN', '', '', 1994, 232, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bfa46e5b-64a', 'q_acc_83493ce8-8cd', 'JAMB', 'MAIN', '', '', 1994, 233, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ca891ede-da3', 'q_acc_3702b7e0-6b5', 'JAMB', 'MAIN', '', '', 1994, 234, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_852aabc2-f0b', 'q_acc_320eff55-4f9', 'JAMB', 'MAIN', '', '', 1994, 235, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_91fe7c64-467', 'q_acc_86349b41-832', 'JAMB', 'MAIN', '', '', 1994, 236, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3fdf7706-fb6', 'q_acc_cd74c9ed-45b', 'JAMB', 'MAIN', '', '', 1994, 237, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_32c4320b-775', 'q_acc_0495fd7b-08c', 'JAMB', 'MAIN', '', '', 1994, 238, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f173873-e15', 'q_acc_db043eb1-e3b', 'JAMB', 'MAIN', '', '', 1994, 239, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_acc_52631f95-067', 'ACC', 'OBJ', NULL, NULL, 'Kayode, Akpan and Kachalla are in partnership. Their respective capital accounts had the following balances: N40,000, N50,000 and N70,000.
+
+The partners agree to admit Wamo as a new partner with a one-fifth interest in the partnership capital in exchange for N50,000 cash. Wamo&#39;s equity in the resulting partnership is', '[{"key":"A","textMd":"N32,000"},{"key":"B","textMd":"N40,000"},{"key":"C","textMd":"N42,000"},{"key":"D","textMd":"N50,000"}]', 'D', '**Equity is the same as capital. This** is funds paid into a business by investors in exchange for common or preferred stock.
+
+
+
+ 50,000 is Wamo&#39;s equity contribution.', 'acc/general', 2, 'verified', 'historical', '2026-12-29T16:27:48.210Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b460bebc-364', 'q_acc_52631f95-067', 'JAMB', 'MAIN', '', '', 1994, 240, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f6c024f-fd3', 'q_crs_57c86788-965', 'JAMB', 'MAIN', '', '', 1978, 241, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5f65aabe-f1a', 'q_crs_8d4733d7-0f4', 'JAMB', 'MAIN', '', '', 1978, 242, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_42036c74-b33', 'q_gov_9a0f7c67-cdc', 'JAMB', 'MAIN', '', '', 2001, 243, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_41926906-454', 'q_crs_a49392c4-8d6', 'JAMB', 'MAIN', '', '', 1978, 244, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_950fb90f-ab0', 'q_crs_1e92c941-df8', 'JAMB', 'MAIN', '', '', 1978, 245, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_da599c47-215', 'q_crs_1b24b90b-af5', 'JAMB', 'MAIN', '', '', 1978, 246, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2ab6c940-290', 'q_gov_6d60de01-932', 'JAMB', 'MAIN', '', '', 2001, 247, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9bc3256-822', 'q_gov_bc419ef5-47c', 'JAMB', 'MAIN', '', '', 2001, 248, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f0cfe12-d6b', 'q_crs_aa21e893-892', 'JAMB', 'MAIN', '', '', 1978, 249, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8624869c-110', 'q_crs_f38ae525-8af', 'JAMB', 'MAIN', '', '', 1978, 250, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7fab3e4-d99', 'q_gov_216e16b7-e8c', 'JAMB', 'MAIN', '', '', 2001, 251, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5e251d9-a1c', 'q_crs_65bbc82f-553', 'JAMB', 'MAIN', '', '', 1978, 252, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_abcdc5a3-f86', 'q_gov_2af2eae6-158', 'JAMB', 'MAIN', '', '', 2001, 253, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_18adffb0-953', 'q_crs_03c35fc6-50a', 'JAMB', 'MAIN', '', '', 1978, 254, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f194e55f-535', 'q_crs_46e41a27-ee1', 'JAMB', 'MAIN', '', '', 1979, 255, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5486fced-901', 'q_gov_0dad9605-c8a', 'JAMB', 'MAIN', '', '', 2001, 256, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43aafaee-09e', 'q_crs_f582321f-e36', 'JAMB', 'MAIN', '', '', 1979, 257, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3fcb219c-f4a', 'q_gov_7b1cc043-48b', 'JAMB', 'MAIN', '', '', 2001, 258, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_908b0596-354', 'CRS', 'OBJ', NULL, NULL, 'Moses asked Pharaoh to allow the Hebrews to depart from Egypt to', '[{"key":"A","textMd":"buy more food from the land of Canaan"},{"key":"B","textMd":"fight the Jebusites"},{"key":"C","textMd":"smite the Amorites"},{"key":"D","textMd":"to make a sacrifice to the Lord in the wilderness"},{"key":"E","textMd":"rest in the wilderness"}]', 'D', 'Moses asked Pharaoh to allow the Hebrews to depart from Egypt specifically so that they could make a sacrifice to the Lord in the wilderness. This can be found in Exodus 3:18. Moses requested permission from Pharaoh to let the people go into the wilderness to worship and offer sacrifices to their God.', 'crs/general', 2, 'verified', 'historical', '2026-12-29T16:27:48.215Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bae4f97b-1f0', 'q_crs_908b0596-354', 'JAMB', 'MAIN', '', '', 1979, 259, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_39d6da09-a73', 'q_crs_cd448bbd-f95', 'JAMB', 'MAIN', '', '', 1979, 260, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15f959b9-239', 'q_gov_a1622087-635', 'JAMB', 'MAIN', '', '', 2001, 261, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c274bb2a-fca', 'q_crs_a9ae79b7-354', 'JAMB', 'MAIN', '', '', 1979, 262, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3eee21a6-e4c', 'q_crs_8b9e46a6-56f', 'JAMB', 'MAIN', '', '', 1979, 263, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_5574cdce-481', 'CRS', 'OBJ', NULL, NULL, 'The one who saved Joseph&#39;s life when his brothers wanted to kill him was', '[{"key":"A","textMd":"Simeon"},{"key":"B","textMd":"Reuben"},{"key":"C","textMd":"Benjamin"},{"key":"D","textMd":"Ishmael"},{"key":"E","textMd":"Pharoah"}]', 'B', 'In **Genesis 37:21-22**, when Joseph&rsquo;s brothers plotted to kill him out of jealousy, **Reuben**, the eldest brother, intervened. He persuaded them not to kill Joseph but instead to throw him into a pit, intending to later rescue him and return him to their father.', 'crs/general', 2, 'verified', 'historical', '2026-12-29T16:27:48.216Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_507b45c8-b4c', 'q_crs_5574cdce-481', 'JAMB', 'MAIN', '', '', 1979, 264, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0bb48052-a81', 'q_crs_ee416dc5-f45', 'JAMB', 'MAIN', '', '', 1979, 265, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7fd803bf-71a', 'q_crs_1b55861a-025', 'JAMB', 'MAIN', '', '', 1979, 266, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2fa0349b-def', 'q_crs_7687c305-85d', 'JAMB', 'MAIN', '', '', 1979, 267, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62d21b0a-4cc', 'q_crs_1a3575b0-58a', 'JAMB', 'MAIN', '', '', 1979, 268, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6922b8e1-d4f', 'q_crs_e11fa2e6-2c3', 'JAMB', 'MAIN', '', '', 1979, 269, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aac7e5f3-317', 'q_crs_8ede7dc9-5fa', 'JAMB', 'MAIN', '', '', 1979, 270, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f0352e18-fa8', 'q_crs_d2bb8ff6-829', 'JAMB', 'MAIN', '', '', 1979, 271, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_09e1bcf3-01d', 'q_crs_6c2716f6-098', 'JAMB', 'MAIN', '', '', 1979, 272, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6541bb44-543', 'q_crs_32546e0a-9df', 'JAMB', 'MAIN', '', '', 1979, 273, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e5164e8-bed', 'q_crs_325241e7-97b', 'JAMB', 'MAIN', '', '', 1979, 274, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_debffd0c-82a', 'q_crs_a5361be5-ba9', 'JAMB', 'MAIN', '', '', 1979, 275, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7159e6a9-ec6', 'q_crs_a2a89966-d69', 'JAMB', 'MAIN', '', '', 1979, 276, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff8308a3-1ac', 'q_crs_10f8dfdb-091', 'JAMB', 'MAIN', '', '', 1979, 277, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8fb9fb4e-020', 'q_crs_722337dd-118', 'JAMB', 'MAIN', '', '', 1979, 278, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fda61118-cd3', 'q_crs_a1484cad-50c', 'JAMB', 'MAIN', '', '', 1979, 279, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e3dc767-abb', 'q_crs_ee502ced-359', 'JAMB', 'MAIN', '', '', 1979, 280, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_94304b8f-972', 'q_crs_1c6f01b8-8ff', 'JAMB', 'MAIN', '', '', 1979, 281, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b58397bc-27a', 'q_crs_0f008256-296', 'JAMB', 'MAIN', '', '', 1979, 282, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad36b5e5-fda', 'q_crs_31f3af71-997', 'JAMB', 'MAIN', '', '', 1979, 283, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_740781e8-cf6', 'q_crs_b38a99df-337', 'JAMB', 'MAIN', '', '', 1979, 284, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a4417f73-77e', 'q_crs_ad625ca2-da9', 'JAMB', 'MAIN', '', '', 1979, 285, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ac02137-9f7', 'q_crs_90d255cb-739', 'JAMB', 'MAIN', '', '', 1979, 286, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb8b5250-e0b', 'q_bio_271b0710-2a5', 'JAMB', 'MAIN', '', '', 1978, 287, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_27178995-b06', 'q_lit_899cb8c0-9c0', 'JAMB', 'MAIN', '', '', 1978, 288, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea7e29e0-77f', 'q_lit_40a42d67-0c7', 'JAMB', 'MAIN', '', '', 1978, 289, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_bio_59a99611-726', 'BIO', 'OBJ', NULL, NULL, 'Given the equation:
+
+6CO$_2$ + 6H$_2$O &rarr; C$_6$H$_{12}$O$_6$ + 6O$_2$ {Under sunlight & Chlorophyll)
+
+
+
+The process represented by the above equation is?', '[{"key":"A","textMd":"proteinsynthesis"},{"key":"B","textMd":"respiration"},{"key":"C","textMd":"photosynthesis"},{"key":"D","textMd":"transpiration"},{"key":"E","textMd":"translocation"}]', 'C', 'The given equation is that of photosynthesis which is the use of sunlight and chlorophyll by green plants in order to yield their food. The equation yields sugar and oxygen.', 'bio/general', 2, 'verified', 'historical', '2026-12-29T16:27:48.840Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f6b15ca-478', 'q_bio_59a99611-726', 'JAMB', 'MAIN', '', '', 1978, 290, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_bio_c634ced4-b13', 'BIO', 'OBJ', NULL, NULL, 'Given the equation:
+
+6CO$_2$ + 6H$_2$O &rarr; C$_6$H$_{12}$O$_6$ + 6O$_2$ (Under sunlight & Chlorophyll)
+
+The oxygen given off during the above process is derived from', '[{"key":"A","textMd":"sunlight"},{"key":"B","textMd":"chlorophyll"},{"key":"C","textMd":"carbon dioxide"},{"key":"D","textMd":"atmosphere"},{"key":"E","textMd":"water"}]', 'E', 'The oxygen given of by plants is from WATER which is split during photolysis(splitting of water by sunlight).', 'bio/general', 2, 'verified', 'historical', '2026-12-29T16:27:48.841Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e8912889-263', 'q_bio_c634ced4-b13', 'JAMB', 'MAIN', '', '', 1978, 291, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_199f1f53-0ce', 'LIT', 'OBJ', NULL, NULL, 'In &#39;Fulani Cattle&#39; J.P Clark expresses', '[{"key":"A","textMd":"the anger and sympathy he feels at seeing cattle driven all the way from the North to the South of Nigeria to be slaughtered"},{"key":"B","textMd":"admiration for the beauty of Fulani cattle"},{"key":"C","textMd":"grief at the gradual destruction of this fine breed of cattle"},{"key":"D","textMd":"the joy of the cattle at being driven over pleasant fields"},{"key":"E","textMd":"the idea that more cattle should be taken to the South to be slaughtered"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:48.841Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2b0a9cf9-62e', 'q_lit_199f1f53-0ce', 'JAMB', 'MAIN', '', '', 1978, 292, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8885ea1f-3b3', 'q_bio_71cafcf8-5ec', 'JAMB', 'MAIN', '', '', 1978, 293, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_854965f5-a14', 'q_lit_7dafd367-ee5', 'JAMB', 'MAIN', '', '', 1978, 294, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_afe50656-415', 'q_phy_25c26c1a-b18', 'JAMB', 'MAIN', '', '', 1999, 295, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74df3cbc-ce7', 'q_bio_204573e9-57c', 'JAMB', 'MAIN', '', '', 1978, 296, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f2b26570-72b', 'q_phy_5d7469fa-d90', 'JAMB', 'MAIN', '', '', 1999, 297, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fd844773-cd5', 'q_bio_d2497d96-0a6', 'JAMB', 'MAIN', '', '', 1978, 298, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_61e8e3c8-12c', 'q_bio_e595da66-a48', 'JAMB', 'MAIN', '', '', 1978, 299, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_27777837-869', 'q_lit_4056a607-243', 'JAMB', 'MAIN', '', '', 1978, 300, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_05e256da-3f2', 'q_bio_f1def8f6-5c1', 'JAMB', 'MAIN', '', '', 1978, 301, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_129d19a5-57e', 'q_phy_7b34d441-2e1', 'JAMB', 'MAIN', '', '', 1999, 302, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_45a4610d-d1e', 'LIT', 'OBJ', NULL, NULL, 'The language of David Diop&#39;s &#39;Africa&#39; suggests', '[{"key":"A","textMd":"the beauty of the African country side"},{"key":"B","textMd":"that black is beautiful"},{"key":"C","textMd":"that the poet is sad because Africa has been exploited and laid waste for too long"},{"key":"D","textMd":"that the poet remembers the great empire of Africa"},{"key":"E","textMd":"that the poet sees Africa as a colonial power"}]', 'C', 'David Diop&rsquo;s poem &lsquo;Africa is a lamentation of the suffering and exploitation that Africa has endured over the centuries, particularly under the yoke of colonialism.
+
+
+
+ The poem is not about the beauty of the African countryside (option A) or the greatness of an African empire (option D). Rather, it is a deeply emotional and personal reflection on the pain and suffering that Africa has experienced throughout its history. The poet&rsquo;s language is not celebratory or triumphant, but rather mournful and sorrowful, as he reflects on the many injustices that have been inflicted upon the continent and its people.
+
+
+
+ Option B, &ldquo;that black is beautiful,&rdquo; is not a theme that is explicitly addressed in the poem. While the poet does celebrate the beauty of Africa and its people, he does not do so in terms of skin colour or race. Rather, his focus is on the land itself and the people who inhabit it.
+
+
+
+ Option E, &ldquo;that the poet sees Africa as a colonial power,&rdquo; is also not a theme that is addressed in the poem. Rather, the poem is a critique of colonialism and the damage that it has inflicted upon Africa and its people.
+
+
+
+ Therefore, option C, &ldquo;that the poet is sad because Africa has been exploited and laid waste for too long,&rdquo; is the most accurate answer to this question. The poem is a powerful and moving reflection on the pain and suffering that Africa has experienced throughout its history, and the poet&rsquo;s language is rich and evocative as he explores these themes.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.165Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3b1ef4ea-4b6', 'q_lit_45a4610d-d1e', 'JAMB', 'MAIN', '', '', 1978, 303, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_af6a38c2-55c', 'q_bio_7d0c9451-e87', 'JAMB', 'MAIN', '', '', 1978, 304, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_6ec84855-752', 'LIT', 'OBJ', NULL, NULL, 'In &#39;I Will Pronounce Your Name&#39;Senghor writes:&#39;Naett that is the dry tornado,the clap of lightening&#39;.
+
+The figure of speech used in the above line is', '[{"key":"A","textMd":"metaphor"},{"key":"B","textMd":"simile"},{"key":"C","textMd":"hyperbole"},{"key":"D","textMd":"irony"},{"key":"E","textMd":"synedoche"}]', 'A', 'Metaphor is a direct comparison, that is, unlike a simile, instead of saying A is like B, we say A is B.
+
+
+
+ &#39;Naett is directly compared to &#39;&#39;the dry tornado&#39;&#39; which is also &#39;&#39;the clap of lightening&#39;&#39;
+
+
+
+ Option A is the correct answer', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.165Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5adab13e-ac9', 'q_lit_6ec84855-752', 'JAMB', 'MAIN', '', '', 1978, 305, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89ca4af0-7a6', 'q_bio_e818fd5d-80b', 'JAMB', 'MAIN', '', '', 1978, 306, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_fc6e0b51-a06', 'LIT', 'OBJ', NULL, NULL, 'In &#39;The Duel&#39; Thomas ends his narrative', '[{"key":"A","textMd":"with a wish to see more duels fought"},{"key":"B","textMd":"in celebration of female fidelity"},{"key":"C","textMd":"in hopeless despair and anger"},{"key":"D","textMd":"with an unexpected turn of events"},{"key":"E","textMd":"in praise of matrimonial bliss"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.165Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f03448e5-3bd', 'q_lit_fc6e0b51-a06', 'JAMB', 'MAIN', '', '', 1978, 307, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6851e8b3-7e7', 'q_bio_76ecc501-84c', 'JAMB', 'MAIN', '', '', 1978, 308, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f511132c-084', 'q_phy_7a32d0ec-f43', 'JAMB', 'MAIN', '', '', 1999, 309, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_e3a7332a-b94', 'LIT', 'OBJ', NULL, NULL, 'In T.S Elliot&#39;s &#39;Journey of the Magi&#39; the old choirmaster could not be buried in the manner he wished because he unfortunately died', '[{"key":"A","textMd":"in summer"},{"key":"B","textMd":"in spring"},{"key":"C","textMd":"at night"},{"key":"D","textMd":"in winter"},{"key":"E","textMd":"in the chapel"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.165Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f74faf47-95f', 'q_lit_e3a7332a-b94', 'JAMB', 'MAIN', '', '', 1978, 310, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_0056f94d-b6a', 'LIT', 'OBJ', NULL, NULL, 'In &#39;The Castle&#39; Muir writes:Our only enemy was gold&#39;! This is true because', '[{"key":"A","textMd":"the castle was made of gold"},{"key":"B","textMd":"all the men swallowed gold"},{"key":"C","textMd":"there was no gold to pay for arms"},{"key":"D","textMd":"the captain stole all available gold"},{"key":"E","textMd":"gold was the cause of their betrayal"}]', 'E', 'The poem tells the story of the unexpected defeat of an empire. In the beginning, the narrator builds an atmospheres of confidence within the castle before the invasion, one that would lead the reader to assume the soldiers who were at the castle never suspected that such a fall was possible. However, the soldiers were betrayed by one of their own, the warder, who let the enemy through a small gate after being bribed. 
+
+
+
+ Hence the last two stanza reads;
+
+
+
+ &#39;&#39;Our only enemy was gold,
+
+And we had no arms to fight it with.&#39;&#39;', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.165Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ac976ce-cc1', 'q_lit_0056f94d-b6a', 'JAMB', 'MAIN', '', '', 1978, 311, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_8e09f660-def', 'LIT', 'OBJ', NULL, NULL, 'In &#39;The Flight to Australia&#39; the following line occurs:&#39;Tier upon tier it towered,the terrible Apennines&#39; The figure of speech used in this line is known as', '[{"key":"A","textMd":"alliteration"},{"key":"B","textMd":"litotes"},{"key":"C","textMd":"exaggeration"},{"key":"D","textMd":"parody"},{"key":"E","textMd":"metonym"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.166Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c73ecf62-c86', 'q_lit_8e09f660-def', 'JAMB', 'MAIN', '', '', 1978, 312, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c58c6275-6fe', 'q_phy_ccbc1a74-432', 'JAMB', 'MAIN', '', '', 1999, 313, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4f8f51c2-c7f', 'q_lit_1bba24e6-94e', 'JAMB', 'MAIN', '', '', 1978, 314, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2eb92a0e-ee6', 'q_bio_fe3d400a-419', 'JAMB', 'MAIN', '', '', 1978, 315, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d73d181-348', 'q_lit_8da84047-383', 'JAMB', 'MAIN', '', '', 1978, 316, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_47e05a36-87d', 'q_phy_2338ac2b-7ed', 'JAMB', 'MAIN', '', '', 1999, 317, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d9a5f97-07c', 'q_bio_5bfca692-7b3', 'JAMB', 'MAIN', '', '', 1978, 318, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_36b9dab9-5bb', 'q_lit_ef8bca3a-9b4', 'JAMB', 'MAIN', '', '', 1978, 319, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b95ebb9-593', 'q_phy_83c022e7-19d', 'JAMB', 'MAIN', '', '', 1999, 320, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dba68bb0-f3e', 'q_lit_dab17617-de8', 'JAMB', 'MAIN', '', '', 1978, 321, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_199111fe-b58', 'q_bio_0251174d-108', 'JAMB', 'MAIN', '', '', 1978, 322, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aad38f3d-afb', 'q_bio_0e6eba8c-f61', 'JAMB', 'MAIN', '', '', 1978, 323, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3da3dbfc-a07', 'q_bio_33754233-877', 'JAMB', 'MAIN', '', '', 1978, 324, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_28f2d24d-c67', 'PHY', 'OBJ', NULL, NULL, 'If the stress on a wire is 10$^7$Nm$^{-2}$ and the wire is stretched from its original length of 10.00 cm to 10.05 cm. The Young&#39;s modulus of the wire is', '[{"key":"A","textMd":"5 . 0 x 10^{4} Nm^{-2}"},{"key":"B","textMd":"5 . 0 x 10^{5} Nm^{-2}"},{"key":"C","textMd":"2 . 0 x 10^{8} Nm^{-2}"},{"key":"D","textMd":"2 . 0 x 10^{9} Nm^{-2}"}]', 'D', 'Y = $\frac{\text{stress}}{\text{strain}}$, but stress = 10$^7$Nm$^{-2}$ (given).
+
+
+
+Strain = $\frac{\text{e}}{l_o}$. = $\frac{(0.1005 - 0.100)}{0.1}$ = 0.005m
+
+
+
+Thus Y = $\frac{10^7}{0.005}$ = 2.0 x 10$^9$Nm$^{-2}$
+
+
+
+ (NOTE: cm &rarr; m)', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.172Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3aa83513-e1e', 'q_phy_28f2d24d-c67', 'JAMB', 'MAIN', '', '', 1999, 325, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce208ad5-5f2', 'q_bio_9cd81bf5-88f', 'JAMB', 'MAIN', '', '', 1978, 326, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_babb5595-097', 'q_phy_79ff35cc-8eb', 'JAMB', 'MAIN', '', '', 1999, 327, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ffa9e05a-69b', 'q_bio_e8cbd346-36b', 'JAMB', 'MAIN', '', '', 1978, 328, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cdc0658d-f31', 'q_phy_65328d61-3ec', 'JAMB', 'MAIN', '', '', 1999, 329, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19f97ad7-23f', 'q_phy_bcbb20cd-168', 'JAMB', 'MAIN', '', '', 1999, 330, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1909ae9b-8b7', 'q_bio_c805a591-b17', 'JAMB', 'MAIN', '', '', 1978, 331, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_31b4e8b5-6f9', 'q_bio_24d4bc33-18e', 'JAMB', 'MAIN', '', '', 1978, 332, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b087c4f-e46', 'q_bio_f55f2a8d-4f3', 'JAMB', 'MAIN', '', '', 1978, 333, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a42579bd-9bc', 'q_bio_be5dadc2-03c', 'JAMB', 'MAIN', '', '', 1978, 334, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab545c33-f3d', 'q_bio_51aa2b3b-108', 'JAMB', 'MAIN', '', '', 1978, 335, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4aa3fe7a-e6b', 'q_bio_0fc8a17a-500', 'JAMB', 'MAIN', '', '', 1978, 336, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e5e5e6b-af4', 'q_bio_9aff3211-9d8', 'JAMB', 'MAIN', '', '', 1978, 337, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14d9bc4d-901', 'q_bio_8db63c5b-c46', 'JAMB', 'MAIN', '', '', 1978, 338, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1d6115c-ec3', 'q_bio_d624d58d-b8e', 'JAMB', 'MAIN', '', '', 1978, 339, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b5cfb54-83a', 'q_bio_fd554c15-592', 'JAMB', 'MAIN', '', '', 1978, 340, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_835e7f77-78c', 'q_bio_0ee24571-963', 'JAMB', 'MAIN', '', '', 1978, 341, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_21d70553-0e4', 'q_bio_4b10bf69-917', 'JAMB', 'MAIN', '', '', 1978, 342, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c230751e-11c', 'q_bio_3e3e37ac-0e5', 'JAMB', 'MAIN', '', '', 1978, 343, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_006b5fba-3a0', 'q_bio_9a8f5f86-7f7', 'JAMB', 'MAIN', '', '', 1978, 344, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_170fdd34-c1e', 'q_bio_1efeca97-32c', 'JAMB', 'MAIN', '', '', 1978, 345, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a3edc678-43f', 'q_bio_1defd38b-4ac', 'JAMB', 'MAIN', '', '', 1978, 346, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8812ee1-7a4', 'q_bio_6a961e1e-0cf', 'JAMB', 'MAIN', '', '', 1978, 347, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a33f212-294', 'q_bio_4ad29c0d-350', 'JAMB', 'MAIN', '', '', 1978, 348, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_42fde5d8-5d2', 'q_bio_d3c66f47-401', 'JAMB', 'MAIN', '', '', 1978, 349, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_12afb1f6-dcc', 'q_bio_bcf10c44-5c1', 'JAMB', 'MAIN', '', '', 1978, 350, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3795f659-5fa', 'q_bio_4409f256-01a', 'JAMB', 'MAIN', '', '', 1978, 351, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90d0c1d6-0ea', 'q_geo_fa22fbcd-a4b', 'JAMB', 'MAIN', '', '', 1978, 352, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_657fa91b-5d5', 'q_geo_f2b6687b-27d', 'JAMB', 'MAIN', '', '', 1978, 353, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5780b30c-5d8', 'q_geo_e155d079-8a6', 'JAMB', 'MAIN', '', '', 1978, 354, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d422e319-b68', 'q_geo_37bbd10b-5ef', 'JAMB', 'MAIN', '', '', 1978, 355, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e390df33-27a', 'q_geo_d8474181-0f6', 'JAMB', 'MAIN', '', '', 1978, 356, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e12f09a-877', 'q_geo_60b1b125-085', 'JAMB', 'MAIN', '', '', 1978, 357, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6cb80984-6aa', 'q_geo_c32da048-58e', 'JAMB', 'MAIN', '', '', 1978, 358, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6b512e28-9a1', 'q_geo_219b36f0-3f5', 'JAMB', 'MAIN', '', '', 1978, 359, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d5eeb7b-0ea', 'q_geo_ed3e456e-6bb', 'JAMB', 'MAIN', '', '', 1978, 360, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8c088c0a-8a0', 'q_geo_5247efb3-8c7', 'JAMB', 'MAIN', '', '', 1978, 361, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84cd4f92-f62', 'q_geo_d6a085bc-3ad', 'JAMB', 'MAIN', '', '', 1978, 362, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d01e7a0-531', 'q_geo_bd3a960e-308', 'JAMB', 'MAIN', '', '', 1978, 363, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_df8af6a1-2da', 'q_geo_2baef4ed-8c7', 'JAMB', 'MAIN', '', '', 1978, 364, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aaa7711c-2f6', 'q_geo_45aa0162-fe6', 'JAMB', 'MAIN', '', '', 1978, 365, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f1ed7c1a-425', 'q_geo_86735f0f-df5', 'JAMB', 'MAIN', '', '', 1978, 366, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_41aeee6e-a60', 'q_geo_eeddf842-5ab', 'JAMB', 'MAIN', '', '', 1978, 367, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e62bb4ad-130', 'q_geo_affa353a-5a6', 'JAMB', 'MAIN', '', '', 1978, 368, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c0192a1-bc5', 'q_geo_55ee025a-736', 'JAMB', 'MAIN', '', '', 1978, 369, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e44d5777-d7b', 'q_geo_4150b11d-9eb', 'JAMB', 'MAIN', '', '', 1978, 370, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf65cdb7-65e', 'q_geo_a2c1eefb-491', 'JAMB', 'MAIN', '', '', 1978, 371, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_49440fe3-155', 'q_geo_940c066f-bfa', 'JAMB', 'MAIN', '', '', 1978, 372, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_75a3cd02-2c1', 'q_geo_e7dd7113-34e', 'JAMB', 'MAIN', '', '', 1978, 373, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0bedc84-c23', 'q_geo_01f4f11c-88d', 'JAMB', 'MAIN', '', '', 1978, 374, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2b21c64e-aee', 'q_geo_8db39a8e-0d8', 'JAMB', 'MAIN', '', '', 1978, 375, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3631738-93a', 'q_bio_cc5d0b40-d32', 'JAMB', 'MAIN', '', '', 1979, 376, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7a33e1de-816', 'q_bio_69066ae6-b46', 'JAMB', 'MAIN', '', '', 1979, 377, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d5d07c7e-517', 'q_bio_d7e280f2-146', 'JAMB', 'MAIN', '', '', 1979, 378, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b2df678-108', 'q_bio_bb9d7d86-d15', 'JAMB', 'MAIN', '', '', 1979, 379, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed284c49-c94', 'q_bio_9d2c904e-82e', 'JAMB', 'MAIN', '', '', 1979, 380, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1a59b810-ebf', 'q_bio_ceadef4a-569', 'JAMB', 'MAIN', '', '', 1979, 381, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0973a0c7-7e8', 'q_bio_eb58e1de-074', 'JAMB', 'MAIN', '', '', 1979, 382, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_451eced4-2df', 'q_bio_ecf62167-f4b', 'JAMB', 'MAIN', '', '', 1979, 383, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16235bbb-f44', 'q_bio_ac01a59a-1bd', 'JAMB', 'MAIN', '', '', 1979, 384, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2cff2616-3b3', 'q_bio_cc5aec15-8d6', 'JAMB', 'MAIN', '', '', 1979, 385, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f245ac2-b86', 'q_bio_15bf212d-293', 'JAMB', 'MAIN', '', '', 1979, 386, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ef488608-b7f', 'q_bio_b17617db-002', 'JAMB', 'MAIN', '', '', 1979, 387, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_010a8306-d64', 'q_bio_f2343e51-f8e', 'JAMB', 'MAIN', '', '', 1979, 388, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0d69a71c-cc4', 'q_bio_3b8e2bdd-1a8', 'JAMB', 'MAIN', '', '', 1979, 389, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5c40f8c8-c1a', 'q_bio_2a8c5e93-8a6', 'JAMB', 'MAIN', '', '', 1979, 390, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb721283-25d', 'q_bio_f7799727-d83', 'JAMB', 'MAIN', '', '', 1979, 391, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16f9274c-ffa', 'q_bio_56326391-aa5', 'JAMB', 'MAIN', '', '', 1979, 392, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_13f6c6af-220', 'q_bio_c3e7c955-b0c', 'JAMB', 'MAIN', '', '', 1979, 393, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a0ff1fb-ea3', 'q_bio_9cfbad15-34a', 'JAMB', 'MAIN', '', '', 1979, 394, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55da5bbd-9ba', 'q_bio_64045e1a-dff', 'JAMB', 'MAIN', '', '', 1979, 395, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_51c367f9-6ac', 'q_bio_5d42fba8-6d9', 'JAMB', 'MAIN', '', '', 1979, 396, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4003d59f-df9', 'q_bio_ac218f89-055', 'JAMB', 'MAIN', '', '', 1979, 397, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90b96b66-d9d', 'q_bio_4b12122f-a03', 'JAMB', 'MAIN', '', '', 1979, 398, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b0741da-df4', 'q_bio_5b2611ab-fef', 'JAMB', 'MAIN', '', '', 1979, 399, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9be870df-d00', 'q_bio_1b0d1bb4-b08', 'JAMB', 'MAIN', '', '', 1979, 400, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8cfdc470-acb', 'q_bio_9a28b636-9b2', 'JAMB', 'MAIN', '', '', 1979, 401, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d5a0ce5-dad', 'q_bio_9ae64225-ced', 'JAMB', 'MAIN', '', '', 1979, 402, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_81a0f775-739', 'q_bio_b6f62730-322', 'JAMB', 'MAIN', '', '', 1979, 403, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_36fca80b-142', 'q_bio_bf360ffe-68f', 'JAMB', 'MAIN', '', '', 1979, 404, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe6f1e92-df7', 'q_bio_793d8410-db3', 'JAMB', 'MAIN', '', '', 1979, 405, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_105fd318-3fa', 'q_bio_9d0d13ad-769', 'JAMB', 'MAIN', '', '', 1979, 406, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2fbf0b12-87a', 'q_bio_0f6b04e1-cad', 'JAMB', 'MAIN', '', '', 1979, 407, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d985b95-8af', 'q_bio_2c9a31e2-9f9', 'JAMB', 'MAIN', '', '', 1979, 408, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_371b5f76-6eb', 'q_bio_ee4c8147-47e', 'JAMB', 'MAIN', '', '', 1979, 409, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec101a54-760', 'q_bio_a8e6e171-7e7', 'JAMB', 'MAIN', '', '', 1979, 410, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71a3170b-1d2', 'q_bio_cc1769aa-fc9', 'JAMB', 'MAIN', '', '', 1979, 411, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f73b038-b6b', 'q_bio_0286d189-d72', 'JAMB', 'MAIN', '', '', 1979, 412, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ab90d3a-2b8', 'q_bio_d27b2269-358', 'JAMB', 'MAIN', '', '', 1979, 413, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c797898-5cb', 'q_bio_4b706cbf-259', 'JAMB', 'MAIN', '', '', 1979, 414, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8ff4d08e-e0b', 'q_bio_357bd279-6b8', 'JAMB', 'MAIN', '', '', 1979, 415, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_bio_041ee389-e7d', 'BIO', 'OBJ', NULL, NULL, 'Grasses &rarr; grasshopper&rarr; lizard &rarr; snakes &rarr; hawks. In the food chain, the organism which are the least in number are', '[{"key":"A","textMd":"grasses"},{"key":"B","textMd":"grasshopper"},{"key":"C","textMd":"lizards"},{"key":"D","textMd":"snakes"},{"key":"E","textMd":"hawks"}]', 'E', 'Tertiary consumers are typically the least numerous in a food chain because of energy loss at each trophic level, with only about 10% of energy being transferred to the next level, limiting the amount of energy available to support higher-level consumers. 
+
+
+
+ As energy flows up the food chain, a significant amount is lost as heat, used for metabolism, and not all food is consumed or digested. Only about 10% of the energy from one trophic level is available to the next. This energy loss means that there&#39;s less energy available to support larger populations of tertiary consumers, which are at the top of the food chain. 
+
+
+
+ In summary, as you move from left to right, i.e from the primary producers to the primary consumer to secondary producers and so on, the number of species decreases due to energy loss at each trophic level, thereby limiting the amount of energy available to support the higher level consumers.', 'bio/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.181Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4443bcc-ea7', 'q_bio_041ee389-e7d', 'JAMB', 'MAIN', '', '', 1979, 416, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_bio_39a0316f-4fd', 'BIO', 'OBJ', NULL, NULL, 'Grasses &rarr; Grasshoppers &rarr; Lizards &rarr; Snakes &rarr; Hawks
+
+
+
+ Which of these is not true? Grass in the above food chain', '[{"key":"A","textMd":"trap all the sunlight"},{"key":"B","textMd":"trap a small percent of the sun energy"},{"key":"C","textMd":"are primary producers"},{"key":"D","textMd":"are eaten by primary consumers"},{"key":"E","textMd":"contains chlorophyll"}]', 'A', 'Grasses typically trap around 1% of the sunlight that falls on their leaves. This energy is then converted into food energy through photosynthesis. The actual percentage can vary based on factors like light intensity, temperature, and atmospheric conditions.', 'bio/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.181Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2efa96ae-63e', 'q_bio_39a0316f-4fd', 'JAMB', 'MAIN', '', '', 1979, 417, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_795036c2-858', 'q_lit_276f6b56-c4f', 'JAMB', 'MAIN', '', '', 1978, 418, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6885293e-98f', 'q_lit_8a4e495d-05a', 'JAMB', 'MAIN', '', '', 1978, 419, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_27e25335-25f', 'q_lit_cbeed0f2-cb2', 'JAMB', 'MAIN', '', '', 1978, 420, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4ba29187-cfb', 'q_lit_6163887a-b9d', 'JAMB', 'MAIN', '', '', 1978, 421, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0fe77529-9f6', 'q_lit_5d6982f2-755', 'JAMB', 'MAIN', '', '', 1978, 422, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c5a5d3b6-074', 'q_lit_7226e98c-6f7', 'JAMB', 'MAIN', '', '', 1978, 423, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9d26b0ed-e2a', 'q_lit_5b0bebb6-e46', 'JAMB', 'MAIN', '', '', 1978, 424, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_613fa6fa-a92', 'q_lit_6d2a4753-a13', 'JAMB', 'MAIN', '', '', 1978, 425, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ef052f14-515', 'q_lit_8f932149-342', 'JAMB', 'MAIN', '', '', 1978, 427, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_1f1a1496-cbd', 'LIT', 'OBJ', NULL, NULL, 'As a character,Ozidi,in J.P Clark&#39;s play of that name,is ruined by', '[{"key":"A","textMd":"too great interest in women"},{"key":"B","textMd":"too much love of peace"},{"key":"C","textMd":"excessive belief in his own powers"},{"key":"D","textMd":"too great dependence on his grand-mother"},{"key":"E","textMd":"the wickedness of his enemies"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.182Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_53645ff7-6f6', 'q_lit_1f1a1496-cbd', 'JAMB', 'MAIN', '', '', 1978, 428, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_f0388391-d70', 'LIT', 'OBJ', NULL, NULL, 'In Twelfth Night
+
+&#39;If music be the food of love,play on
+
+Give me excess of it,that surfeiting,
+
+The appetite may sicken and die&#39;
+
+was spoken by', '[{"key":"A","textMd":"Curio"},{"key":"B","textMd":"Valentine"},{"key":"C","textMd":"Orsino"},{"key":"D","textMd":"Antonio"},{"key":"E","textMd":"Sir Andrew"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.182Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_736d0263-a83', 'q_lit_f0388391-d70', 'JAMB', 'MAIN', '', '', 1978, 429, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a29d293-c9e', 'q_lit_f2947cf0-7f3', 'JAMB', 'MAIN', '', '', 1978, 430, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b27d482-c05', 'q_lit_3ba7ddc8-78c', 'JAMB', 'MAIN', '', '', 1978, 431, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_f23daece-e1c', 'LIT', 'OBJ', NULL, NULL, 'Achebe&#39;s language and style in No Longer At Ease is remarkable', '[{"key":"A","textMd":"for its short and simple sentences"},{"key":"B","textMd":"for its day-to-day expressions"},{"key":"C","textMd":"for its reflection of the speech of the ordinary man"},{"key":"D","textMd":"for using the speech style of most African communities"},{"key":"E","textMd":"for reflecting the speech patterns of the different segments of the Nigerian society"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.182Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e19af376-b16', 'q_lit_f23daece-e1c', 'JAMB', 'MAIN', '', '', 1978, 432, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_28c5dfa0-44a', 'LIT', 'OBJ', NULL, NULL, 'In Wole Soyinka&#39;s poem,&#39;I Think It Rains&#39; rain symbolizes', '[{"key":"A","textMd":"the rise of sudden cloud from ashes"},{"key":"B","textMd":"loosening of parched tongues from the mouth"},{"key":"C","textMd":"inconveniences"},{"key":"D","textMd":"relief,and a feeling of goodness"},{"key":"E","textMd":"none of these"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.182Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb753421-b56', 'q_lit_28c5dfa0-44a', 'JAMB', 'MAIN', '', '', 1978, 433, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fa5af484-0aa', 'q_lit_4644088e-4f9', 'JAMB', 'MAIN', '', '', 1978, 434, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_566e7936-15a', 'LIT', 'OBJ', NULL, NULL, 'The casualties referred to in &#39;Casualties&#39; are', '[{"key":"A","textMd":"people killed during the civil war"},{"key":"B","textMd":"those who were wounded and had to endure a lot of pain"},{"key":"C","textMd":"those who lost their properties and relations"},{"key":"D","textMd":"victims of the Nigerian Civil War,both the living and the dead"},{"key":"E","textMd":"none of these"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.183Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7678638c-bdd', 'q_lit_566e7936-15a', 'JAMB', 'MAIN', '', '', 1978, 435, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_e5ff6e7f-842', 'LIT', 'OBJ', NULL, NULL, 'All this was a long time ago,i remember
+
+And i would do it again,but set down
+
+This set down
+
+This:were we led all that way for
+
+Birth and Death?There was a Birth,certainly,
+
+We had evidence and no doubt.I had seen birth and death,
+
+But had thought they were different;this birth was
+
+Hard and bitter agony for us,like Death,our death
+
+We returned to our places,these kingdoms,
+
+But no longer at ease here,in the old dispensation,
+
+With an alien people clutching their gods.
+
+I should be glad of another death.
+
+(From T.S Elliott&#39;s &#39;Journey Of The Magi&#39;)
+
+The Magi are no longer at ease because', '[{"key":"A","textMd":"they suffered alot on their way to Bethlehem"},{"key":"B","textMd":"they found greater spiritual satisfaction from their journey"},{"key":"C","textMd":"death and birth are one and the same thing"},{"key":"D","textMd":"their kingdoms can no longer offer them satisfaction"},{"key":"E","textMd":"the world has changed for the worse"}]', 'D', 'The Magi express a sense of disillusionment in the final lines of the stanza, stating:
+
+
+
+ 
+ *We returned to our places, these kingdoms,
+
+But no longer at ease here, in the old dispensation,
+
+With an alien people clutching their gods.*
+
+
+ 
+
+ This suggests that, after their transformative journey, the Magi no longer feel comfortable or at peace in their previous kingdoms. The experience has altered their perceptions, and they find it hard to reconcile with the old ways or the old beliefs.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.183Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a436b9d4-7d8', 'q_lit_e5ff6e7f-842', 'JAMB', 'MAIN', '', '', 1978, 436, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5806a71c-ea2', 'q_eco_5d717832-5cb', 'JAMB', 'MAIN', '', '', 1978, 437, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d38fc0b3-1cc', 'q_eco_175b07f9-216', 'JAMB', 'MAIN', '', '', 1978, 438, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a6897bf-f3e', 'q_eco_9d82ed8c-f9e', 'JAMB', 'MAIN', '', '', 1978, 439, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9fb3ced7-fbf', 'q_eco_5f44ee1a-7a0', 'JAMB', 'MAIN', '', '', 1978, 440, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a699a241-cca', 'q_eco_3f444fcf-8d9', 'JAMB', 'MAIN', '', '', 1978, 441, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab791e2e-fb2', 'q_eco_86ee14af-022', 'JAMB', 'MAIN', '', '', 1978, 442, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d4f5fb00-bd4', 'q_eco_f9e6b51a-598', 'JAMB', 'MAIN', '', '', 1978, 443, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa337c45-42c', 'q_eco_0db303c9-5b5', 'JAMB', 'MAIN', '', '', 1978, 444, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c5c0311-464', 'q_eco_05cf0f1d-c5c', 'JAMB', 'MAIN', '', '', 1978, 445, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_17fc29f2-d7c', 'q_eco_59afc443-6f9', 'JAMB', 'MAIN', '', '', 1978, 446, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff5b9430-cbe', 'q_eco_5963b7fe-534', 'JAMB', 'MAIN', '', '', 1978, 447, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_465ef055-e0f', 'q_eco_9b85cd12-a99', 'JAMB', 'MAIN', '', '', 1978, 448, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_068a0bc0-4c3', 'q_eco_ea06a809-8fe', 'JAMB', 'MAIN', '', '', 1978, 449, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb514fbc-0c0', 'q_eco_188e30e6-b4b', 'JAMB', 'MAIN', '', '', 1978, 450, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3bd24042-e22', 'q_eco_1442b206-509', 'JAMB', 'MAIN', '', '', 1978, 451, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a9fd127-234', 'q_eco_5650c3be-5a8', 'JAMB', 'MAIN', '', '', 1978, 452, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db2fb57a-595', 'q_eco_0ef610ae-ae0', 'JAMB', 'MAIN', '', '', 1978, 453, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f8b670aa-156', 'q_eco_51887780-285', 'JAMB', 'MAIN', '', '', 1978, 454, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c5d56543-0dc', 'q_eco_c7142961-bdc', 'JAMB', 'MAIN', '', '', 1978, 455, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fec32fc1-456', 'q_eco_6627131f-51f', 'JAMB', 'MAIN', '', '', 1978, 456, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e33366e-c95', 'q_eco_98204f2a-9f1', 'JAMB', 'MAIN', '', '', 1978, 457, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_228e64ba-68a', 'q_eco_7466945d-9f9', 'JAMB', 'MAIN', '', '', 1978, 458, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bc7c5729-ec3', 'q_eco_5e244a46-60b', 'JAMB', 'MAIN', '', '', 1978, 459, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b5b3e392-384', 'q_eco_197403d5-3f5', 'JAMB', 'MAIN', '', '', 1978, 460, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3a8ec54b-359', 'q_bio_6db7b762-b78', 'JAMB', 'MAIN', '', '', 1979, 461, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ca815006-ca6', 'q_bio_d3ab56b2-f1e', 'JAMB', 'MAIN', '', '', 1979, 462, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2e7dbf80-372', 'q_bio_8b1a68d3-7fc', 'JAMB', 'MAIN', '', '', 1979, 463, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_31349b70-537', 'q_bio_b6ab4656-4b6', 'JAMB', 'MAIN', '', '', 1979, 464, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38e47959-447', 'q_bio_6dd60fd0-4d9', 'JAMB', 'MAIN', '', '', 1979, 465, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_139fd296-8c8', 'q_eco_98617954-1e6', 'JAMB', 'MAIN', '', '', 1979, 467, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a5d8c235-873', 'q_eco_27839059-89b', 'JAMB', 'MAIN', '', '', 1979, 468, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_21e47a21-f7e', 'q_eco_aae2464f-64f', 'JAMB', 'MAIN', '', '', 1979, 469, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3b9dc934-af2', 'q_eco_01c0565b-868', 'JAMB', 'MAIN', '', '', 1979, 470, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_32e593e7-efe', 'q_eco_e273cce2-939', 'JAMB', 'MAIN', '', '', 1979, 471, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff5125ce-044', 'q_eco_ac4bf4f9-81f', 'JAMB', 'MAIN', '', '', 1979, 472, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84c095ea-03a', 'q_eco_1b802f0d-d8e', 'JAMB', 'MAIN', '', '', 1979, 473, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_65749ba5-d75', 'q_eco_ff8f9465-25d', 'JAMB', 'MAIN', '', '', 1979, 474, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f56b6003-f56', 'q_eco_156dc00c-83a', 'JAMB', 'MAIN', '', '', 1979, 475, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_35467419-8e4', 'q_eco_5fc54e70-fff', 'JAMB', 'MAIN', '', '', 1979, 476, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c987ce0d-a79', 'q_eco_757a125e-02c', 'JAMB', 'MAIN', '', '', 1979, 477, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f73f3c6a-c6d', 'q_eco_8bf4117d-4b7', 'JAMB', 'MAIN', '', '', 1979, 478, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_36529ddf-cbf', 'q_eco_ec1e2401-16c', 'JAMB', 'MAIN', '', '', 1979, 479, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_339a8494-29b', 'q_eco_409ae695-0aa', 'JAMB', 'MAIN', '', '', 1979, 480, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac6608bb-547', 'q_eco_2d297bf8-3ee', 'JAMB', 'MAIN', '', '', 1979, 481, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5431ccd2-6fc', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best convey the meaning of the underlined portion in each of the following sentence;
+
+I have been able to observe him __at close quarters__', '[{"key":"A","textMd":"in government house nearby"},{"key":"B","textMd":"within a short space of time"},{"key":"C","textMd":"in a small family house"},{"key":"D","textMd":"at close range"},{"key":"E","textMd":"at regular intervals"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.190Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_da4144be-b70', 'q_eng_5431ccd2-6fc', 'JAMB', 'MAIN', '', '', 1978, 482, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7410e3cb-412', 'q_lit_626f2f31-b47', 'JAMB', 'MAIN', '', '', 1978, 483, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_a22dc646-f2a', 'LIT', 'OBJ', NULL, NULL, 'Wole Soyinka&#39;s &#39;Telephone Conversation&#39; is', '[{"key":"A","textMd":"an attack on the British telephone system"},{"key":"B","textMd":"a complaint about the difficulty of getting telephones installed in private houses"},{"key":"C","textMd":"about the colour of Soyinka''s passport"},{"key":"D","textMd":"a humorous but satirical comment on colour prejudice in Britain"},{"key":"E","textMd":"about the game of hide and seek"}]', 'D', 'Wole Soyinka&rsquo;s *Telephone Conversation* is a satirical poem that highlights racial discrimination in Britain. The poem describes a telephone conversation between a Black African man (the speaker) and a white landlady who hesitates to rent an apartment to him after learning about his skin colour.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.190Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb26b850-ddc', 'q_lit_a22dc646-f2a', 'JAMB', 'MAIN', '', '', 1978, 485, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ef614d8a-93b', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that best conveys the meaning of the underlined portion in each of the following sentence;
+
+At the site of the ghastly accident the poor woman''s hair __stood on end__', '[{"key":"A","textMd":"the woman''s hair became straight"},{"key":"B","textMd":"the wind blew her hair upwards"},{"key":"C","textMd":"the woman was unmoved"},{"key":"D","textMd":"the woman disarranged her hair"},{"key":"E","textMd":"the woman was frightened"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.190Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_588030dc-b7f', 'q_eng_ef614d8a-93b', 'JAMB', 'MAIN', '', '', 1978, 486, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e8b6e754-45b', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+
+
+ When the beggar was tired he ..... down by the roadside', '[{"key":"A","textMd":"lied"},{"key":"B","textMd":"laid"},{"key":"C","textMd":"layed"},{"key":"D","textMd":"lay"},{"key":"E","textMd":"lain"}]', 'D', 'The verb "to lay" means to place something in a particular position. This most often means setting it down, perhaps on the ground or on a table. This verb is **transitive**, which means that it takes a direct object. In simple terms, "to lay" is an action you perform on something else.
+
+
+
+ On the other hand, the verb "to lie" means to take on a recumbent position, typically stretched out on your back or side. This verb is **intransitive**, meaning that it does not take a direct object. It&#39;s usually an action people or animals perform on themselves.
+
+
+
+ Now the main difference is in the past and present tense and this is where a lot of people get it wrong. 
+
+
+
+ 
+ 
+ 
+ 
+ **Verb**
+
+
+ 
+ 
+ **Present**
+
+
+ 
+ 
+ **Past**
+
+
+ 
+ 
+ **Past Participle**
+
+
+ 
+ 
+ 
+ 
+ to lie
+
+
+ 
+ 
+ lie
+
+
+ 
+ 
+ lay
+
+
+ 
+ 
+ lain
+
+
+ 
+ 
+ 
+ 
+ to lay
+
+
+ 
+ 
+ lay
+
+
+ 
+ 
+ laid
+
+
+ 
+ 
+ laid', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.191Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_32843e20-93a', 'q_eng_e8b6e754-45b', 'JAMB', 'MAIN', '', '', 1978, 487, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5dd25c4c-c7c', 'q_lit_2e73f3bd-975', 'JAMB', 'MAIN', '', '', 1978, 488, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_7e8f71ac-9d3', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+He did not like .... leaving the class early', '[{"key":"A","textMd":"we"},{"key":"B","textMd":"us"},{"key":"C","textMd":"our"},{"key":"D","textMd":"ourselves"},{"key":"E","textMd":"our selves"}]', 'C', '"Our" is a possessive pronoun that indicates ownership or association with the action of leaving the class early. It is the action of leaving the class early that he did not like and not the people who performed the action.
+
+
+
+If you make use of the objective pronoun "us", "leaving the class early" would be a direct object and that would not make sense. When you take away the indirect object, it should still contain the meaning expressed in the sentence. Take a look at the following:
+
+He gave the baby some milk -- He gave some milk
+
+He sent his mother some flowers -- He sent some flowers
+
+
+
+When you remove "us", It becomes "He does not like leaving the class early". The meaning becomes different. This means that "us" can&#39;t be the pronoun used.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.191Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d63c078-dd4', 'q_eng_7e8f71ac-9d3', 'JAMB', 'MAIN', '', '', 1978, 489, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_45a69377-a3d', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+
+
+ Before the operation, the dentist found that his patient&#39;s teeth....', '[{"key":"A","textMd":"have long decayed"},{"key":"B","textMd":"have long been decayed"},{"key":"C","textMd":"have long being decayed"},{"key":"D","textMd":"had long decayed"},{"key":"E","textMd":"had been decayed"}]', 'D', 'When you need to talk about two things that happened in the past and one event started and finished before the other one started, place &ldquo;**had**&rdquo; before the main verb for the event that happened first.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.191Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9d8d9ea3-27a', 'q_eng_45a69377-a3d', 'JAMB', 'MAIN', '', '', 1978, 490, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_0834cff8-dd4', 'LIT', 'OBJ', NULL, NULL, 'Maria:If you desire the spleen,and will laugh
+
+yourself into stitches,follow me.yond gull
+
+Malvolio is turned heathen,a very renegado;
+
+saved by believing rightly,can never believe
+
+such impossible passages of grossness.
+
+He&#39;s in yellow stockings.
+
+Sir Toby:And cross-gartered?
+
+Maria:Most villainously;like a pendant that keeps
+
+a school in church.i have dogged him:
+
+like his murderer.He does obey every point
+
+of the letter that i dropped to betray him:
+
+he does smile his face into more lines than
+
+is in the new map with the augmentation of
+
+the indies:you have not seen such a thing as
+
+&#39;tis.I can hardly forbear hurling things at
+
+him:if she do,he&#39;ll smile and take it for
+
+a great favour.
+
+(Twelfth Night)
+
+Which of the following statements reflects best the situation revealed above', '[{"key":"A","textMd":"Malvolio is greatly admired by Maria nad Sir Toby"},{"key":"B","textMd":"Malvolio''s dress and bearing will please Lady Olivia very much"},{"key":"C","textMd":"Malvolio is decieved into doing things hated by Olivia"},{"key":"D","textMd":"Malvolio is a heathen and pendant"},{"key":"E","textMd":"the Author of Twelfth Night pokes fun at foolishly misguided people like Malvolio here"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.192Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b4231223-ed0', 'q_lit_0834cff8-dd4', 'JAMB', 'MAIN', '', '', 1978, 491, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_22f2b09f-623', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+The employer, not the salesman and his representative .... responsible for the loss', '[{"key":"A","textMd":"are"},{"key":"B","textMd":"are being"},{"key":"C","textMd":"are never"},{"key":"D","textMd":"have been"},{"key":"E","textMd":"is"}]', 'E', 'The subject of the sentence is **"The employer"**, which is singular. The phrase **"not the salesman and his representative"** is a parenthetical element that does not affect the number of the verb.
+
+
+
+ ✅ **Correct sentence:**
+
+
+
+ 
+ *The employer, not the salesman and his representative, **is** responsible for the loss.*', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.192Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_771b3614-ddd', 'q_eng_22f2b09f-623', 'JAMB', 'MAIN', '', '', 1978, 492, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e89ee1dc-832', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+The boy was born before his parents actually got married and so the court has declared him ....', '[{"key":"A","textMd":"illegal"},{"key":"B","textMd":"illegitimate"},{"key":"C","textMd":"illicit"},{"key":"D","textMd":"unlawful"},{"key":"E","textMd":"untenable"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.193Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_99005e73-bfe', 'q_eng_e89ee1dc-832', 'JAMB', 'MAIN', '', '', 1978, 493, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_88898dde-b91', 'LIT', 'OBJ', NULL, NULL, 'New Year&#39;s Eve Midnight
+
+Now the bells are tolling-
+
+A year is dead.
+
+And my heart is slowly beating
+
+the Nunc Dimittis
+
+to all my hopes and mute
+
+yewnings of a year
+
+and ghosts hover round
+
+dream beyond dream
+
+
+
+Dream beyond dream
+
+mingling with the dying
+
+bell-sounds fading
+
+into memories
+
+like rain drops
+
+falling into a river.
+
+
+
+And now the bells are chimming-
+
+A year is born.
+
+And my heart-bell is ringing
+
+in dawn
+
+But it&#39;s shrouded things i see
+
+dimly stride
+
+on heart-canopied paths
+
+to a riverside
+
+The mood of the above poem is', '[{"key":"A","textMd":"optimism"},{"key":"B","textMd":"pessimism"},{"key":"C","textMd":"optimism mixed with pessimism"},{"key":"D","textMd":"much optimism qualified by a little pessimism"},{"key":"E","textMd":"much pessimism lightened by a little optimism"}]', 'B', 'The poem **"New Year&#39;s Eve Midnight"** captures the transition from one year to another and reflects on past regrets and uncertain future hopes. Let&#39;s break down the mood using specific lines:
+
+
+
+ **Pessimism** (dominant tone): 
+
+ 
+ 
+ **"A year is dead."**
+
+
+
+ 
+ 
+ A stark, final statement&mdash;death metaphor conveys a sense of loss or failure.
+
+
+ 
+ 
+ 
+ 
+ **"Nunc Dimittis to all my hopes..."**
+
+
+
+ 
+ 
+ *Nunc Dimittis* is a Latin hymn associated with death and letting go&mdash;indicates resignation or mourning for unfulfilled dreams.
+
+
+ 
+ 
+ 
+ 
+ **"ghosts hover round / dream beyond dream"**
+
+
+
+ 
+ 
+ Evokes haunting memories and regrets.
+
+
+ 
+ 
+ 
+ 
+ **"shrouded things I see / dimly stride"**
+
+
+
+ 
+ 
+ Suggests an uncertain, unclear future&mdash;shrouded, dimly seen, not hopeful.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.193Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16737846-a44', 'q_lit_88898dde-b91', 'JAMB', 'MAIN', '', '', 1978, 494, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_afbd707d-21a', 'q_eng_ff8d71e7-af2', 'JAMB', 'MAIN', '', '', 1978, 495, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_628af404-de2', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space:
+
+Last week, the .... at the theatre was the largest I had ever seen.', '[{"key":"A","textMd":"assembly"},{"key":"B","textMd":"congregation"},{"key":"C","textMd":"convention"},{"key":"D","textMd":"audience"},{"key":"E","textMd":"crowd"}]', 'D', 'We are looking for a word that **specifically refers to people gathered to watch a performance**, especially in a **theatre** setting. An "audience" is the group of people **watching or listening to a performance or presentation**, such as in a theatre.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.194Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d18f9b9a-918', 'q_eng_628af404-de2', 'JAMB', 'MAIN', '', '', 1978, 496, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8cb9936e-679', 'q_eng_ccf9ce9f-1e1', 'JAMB', 'MAIN', '', '', 1978, 497, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_95656372-498', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+Tennyson and Browning lived about the same time and therefore .... poets', '[{"key":"A","textMd":"contrary"},{"key":"B","textMd":"contractual"},{"key":"C","textMd":"contemporaneous"},{"key":"D","textMd":"contemporary"},{"key":"E","textMd":"contemptible"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.194Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cbb0cc66-7cc', 'q_eng_95656372-498', 'JAMB', 'MAIN', '', '', 1978, 498, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9e69b554-585', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+The green snake which lives in the green grass is using a perfect ....', '[{"key":"A","textMd":"ambush"},{"key":"B","textMd":"under cover"},{"key":"C","textMd":"camouflage"},{"key":"D","textMd":"shelter"},{"key":"E","textMd":"subterfuge"}]', 'C', 'The sentence describes how the green snake blends into the green grass, making it difficult to be seen. This is a clear example of **camouflage**, which refers to the ability to blend in with the surroundings to avoid detection.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.194Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_562f78fd-c79', 'q_eng_9e69b554-585', 'JAMB', 'MAIN', '', '', 1978, 499, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_6d1bf6fe-cb4', 'LIT', 'OBJ', NULL, NULL, 'In the fiction No Longer At Ease by Chinua Achebe,Obuajulu Okonkwo&#39;s fall can be traced to the fact that', '[{"key":"A","textMd":"the Nigerian society is often wicked to the individual"},{"key":"B","textMd":"he is at bottom a very bad man"},{"key":"C","textMd":"he believes in using bribes to get to the top"},{"key":"D","textMd":"the weaknesses within him and the society unite to pull him down"},{"key":"E","textMd":"he fancies women too much"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.195Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a9a4473-991', 'q_lit_6d1bf6fe-cb4', 'JAMB', 'MAIN', '', '', 1978, 500, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e3613886-95e', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+In order to carry out necessary examination the dead body was ....', '[{"key":"A","textMd":"extracted"},{"key":"B","textMd":"extradited"},{"key":"C","textMd":"exiled"},{"key":"D","textMd":"expelled"},{"key":"E","textMd":"exhumed"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.195Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8b391e30-64f', 'q_eng_e3613886-95e', 'JAMB', 'MAIN', '', '', 1978, 501, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ee5bd6ed-16b', 'ENG', 'OBJ', NULL, NULL, '*Complete each of the following sentences by choosing the option that **most suitably** fills the space;*
+
+
+
+ Remember this matter is strictly .....', '[{"key":"A","textMd":"between you and i"},{"key":"B","textMd":"among you and me"},{"key":"C","textMd":"among you and me"},{"key":"D","textMd":"between you and me"},{"key":"E","textMd":"between you and myself"}]', 'D', 'In standard English, it&#39;s grammatically correct to say &#39;between you and me&#39; and incorrect to say &#39;between you and I&#39;. The reason for this is that a preposition such as between should be followed by an objective pronoun (such as me, him, her, and us) rather than a subjective pronoun (such as I, he, she, and we)', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.195Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4cfc08f6-d11', 'q_eng_ee5bd6ed-16b', 'JAMB', 'MAIN', '', '', 1978, 502, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_2a339f28-2e1', 'LIT', 'OBJ', NULL, NULL, '&#39;All&#39;s over,Sweet&#39;,he cried
+
+To the wife,thus guise;for the young page was she
+
+&#39;Tis as we hoped and said&#39;t would be.
+
+He never guessed...we mount and ride
+
+To where our love can reign uneyed
+
+He&#39;s clay,and we are free.
+
+From Thomas Hardy&#39;s,The Duel)
+
+The theme of this poem is', '[{"key":"A","textMd":"bravery"},{"key":"B","textMd":"honour"},{"key":"C","textMd":"betrayal"},{"key":"D","textMd":"death of a fool"},{"key":"E","textMd":"the evil of duelling"}]', 'C', 'The speaker in the poem deceives and betrays his opponent and this leads to the opponent&#39;s death ("He never guessed...we mount and ride / To where our love can reign uneyed"). The poem revolves around the treachery and deceit involved in the duel and highlights the theme of betrayal.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.196Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89fe6748-bdb', 'q_lit_2a339f28-2e1', 'JAMB', 'MAIN', '', '', 1978, 503, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b91e5c7c-79a', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+
+
+ 
+
+He went abroad with a view .... a business partner', '[{"key":"A","textMd":"to find"},{"key":"B","textMd":"to be finding"},{"key":"C","textMd":"to have found"},{"key":"D","textMd":"to finding"},{"key":"E","textMd":"he will find"}]', 'D', 'This is because the phrase "with a view to" is commonly followed by a gerund (a verb ending in "-ing").
+
+
+
+ While "to" might initially seem to be part of the infinitive verb (like "to find"), in this specific phrase, "to" functions as a preposition. Prepositions are followed by nouns, pronouns or gerunds (verbs ending in -ing). Therefore, the correct construction is "to finding," where "finding" serves as a gerund.
+
+
+
+ If the phrase were structured differently, such as "He went abroad to find a business partner," it would be correct to use "to find" because here "to" is part of the infinitive verb.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.196Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ecbe2cee-8ec', 'q_eng_b91e5c7c-79a', 'JAMB', 'MAIN', '', '', 1978, 504, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_fa355adb-ee8', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+He had just entered the office .... the telephone rang', '[{"key":"A","textMd":"as"},{"key":"B","textMd":"before"},{"key":"C","textMd":"since"},{"key":"D","textMd":"when"},{"key":"E","textMd":"until"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.197Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d1db595-655', 'q_eng_fa355adb-ee8', 'JAMB', 'MAIN', '', '', 1978, 505, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_23bb7a53-bec', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+
+
+ They .... receive visitors on short notice.', '[{"key":"A","textMd":"use to"},{"key":"B","textMd":"are used to"},{"key":"C","textMd":"used to"},{"key":"D","textMd":"are always"},{"key":"E","textMd":"are use to"}]', 'C', '&#39;Use to&#39; and &#39;Used to&#39; are commonly used as modal verbs to establish a sentence mood. They are both used to explain that an action no longer happens. While &#39;use to&#39; indicate the present tense, &#39;used to&#39; indicates the past tense. However, while use to is used where &#39;did&#39; occurs, as in, I did not use to eat vegetables. &#39;used to&#39; is used in other sentence construction and can also function as an adjective.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.197Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae74fe31-83a', 'q_eng_23bb7a53-bec', 'JAMB', 'MAIN', '', '', 1978, 506, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_027a8f01-927', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+His suggestion are completely .... the point and cannot be accepted', '[{"key":"A","textMd":"to"},{"key":"B","textMd":"about"},{"key":"C","textMd":"beside"},{"key":"D","textMd":"on"},{"key":"E","textMd":"under"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.197Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2d0524d-29f', 'q_eng_027a8f01-927', 'JAMB', 'MAIN', '', '', 1978, 507, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d3b68dd-cd1', 'q_lit_48b8376b-25c', 'JAMB', 'MAIN', '', '', 1978, 509, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_ec17051e-66a', 'LIT', 'OBJ', NULL, NULL, '&#39;The Seas Eats Our Lands&#39; by Kwesi Brew
+
+
+
+ 
+
+Here stood our ancestral home:
+
+The crumbling wall marks the spot.
+
+Here a sheep was led to the slaughter
+
+To appease the gods and atone
+
+For faults which our destiny
+
+Has blossomed into crimes
+
+There my cursed father once stood
+
+And shouted to us,his children,
+
+To come back from our play
+
+To our evening meal and sleep
+
+The clouds were thickening in the red sky
+
+And night had charmed
+
+A black power into the pounding waves.
+
+
+
+Here once lay Keta
+
+Now her golden girls
+
+Erode into the arms
+
+of strange towns.
+
+
+
+In this poem,', '[{"key":"A","textMd":"the gods are being abused for their causing a natural disaster"},{"key":"B","textMd":"the poet''s father is being'' cursed'' for stopping the children''s play"},{"key":"C","textMd":"a natural disaster is linked to the moral and religious life if a people"},{"key":"D","textMd":"the''golden girls'' are praised for leaving home to go to the city"},{"key":"E","textMd":"nature is seen as an enemy"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.198Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3650b466-9a6', 'q_lit_ec17051e-66a', 'JAMB', 'MAIN', '', '', 1978, 511, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_110dda02-437', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+
+
+For .... he is a secretary we shall not have correct minutes', '[{"key":"A","textMd":"because"},{"key":"B","textMd":"as long as"},{"key":"C","textMd":"so long"},{"key":"D","textMd":"in as much"},{"key":"E","textMd":"although"}]', 'B', 'The sentence means that the correctness of the minutes depends on the condition that he is a secretary. The phrase **"as long as"** fits because it expresses a **condition** or **requirement** for something to happen (in this case, the accuracy of the minutes).', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.198Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_21e7d27a-40a', 'q_eng_110dda02-437', 'JAMB', 'MAIN', '', '', 1978, 512, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd41c949-f77', 'q_lit_ed601a56-4bf', 'JAMB', 'MAIN', '', '', 1978, 513, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_d97801b2-2df', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+He went up quickly and returned ....', '[{"key":"A","textMd":"fastest"},{"key":"B","textMd":"fastly"},{"key":"C","textMd":"as fastly"},{"key":"D","textMd":"as fast"},{"key":"E","textMd":"in fastness"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.199Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_93adfcbb-b69', 'q_eng_d97801b2-2df', 'JAMB', 'MAIN', '', '', 1978, 514, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1bf41118-8a7', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+Invariably, he ends his letters .... amicably', '[{"key":"A","textMd":"you"},{"key":"B","textMd":"your''s"},{"key":"C","textMd":"yours''"},{"key":"D","textMd":"yours"},{"key":"E","textMd":"your own"}]', 'D', 'The correct answer is **D. yours**. The phrase **"yours amicably"** is a standard and grammatically correct way to close a letter, whereas **"yours"** is a possessive pronoun. Students often make mistakes by adding apostrophes in the "yours" at the end of their letters but, this is grammatically inaccurate.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.199Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bc15fa7c-858', 'q_eng_1bf41118-8a7', 'JAMB', 'MAIN', '', '', 1978, 515, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f7ff76ea-71d', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+If i went to the cinema I .... early.', '[{"key":"A","textMd":"shall return"},{"key":"B","textMd":"am returning"},{"key":"C","textMd":"would return"},{"key":"D","textMd":"had return"},{"key":"E","textMd":"may return"}]', 'C', 'The sentence **"If I went to the cinema, I .... early"** is a **second conditional** sentence, which describes a hypothetical or unreal situation in the present or future. The structure of the **second conditional** is:
+
+ 
+
+
+
+ **If + past tense, ... would + base verb**
+
+
+
+ **"If I went"** (past tense) follows this rule, so the correct verb form in the main clause should be **"would return"**.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.200Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0523f48-8cc', 'q_eng_f7ff76ea-71d', 'JAMB', 'MAIN', '', '', 1978, 516, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_4b4bf610-8eb', 'LIT', 'OBJ', NULL, NULL, 'Gabriel Okara&#39;s &#39;The Call of the River Nun&#39;,treats', '[{"key":"A","textMd":"a personal problem that is of no significance to humanity in general"},{"key":"B","textMd":"a situation that has universal significance"},{"key":"C","textMd":"the River Nun as symbolizing decline"},{"key":"D","textMd":"the River Nun as a ghost"},{"key":"E","textMd":"the River Nun as a symbol of adulthood"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.200Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92d4513f-f01', 'q_lit_4b4bf610-8eb', 'JAMB', 'MAIN', '', '', 1978, 517, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e26d091f-f3a', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space
+
+
+
+ The traditional folktales form an .... to the book.', '[{"key":"A","textMd":"index"},{"key":"B","textMd":"insertion"},{"key":"C","textMd":"information"},{"key":"D","textMd":"overview"},{"key":"E","textMd":"appendix"}]', 'E', 'An **appendix** is a section at the end of a book or document that provides additional information or material related to the content, such as extra details, resources or references. In the context of the sentence, it suggests that the traditional folktales are supplementary to the main content of the book, which is typically what an appendix provides.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.200Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c03b0f60-b6d', 'q_eng_e26d091f-f3a', 'JAMB', 'MAIN', '', '', 1978, 518, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_09b5a8f8-cdb', 'q_lit_700346b1-fcb', 'JAMB', 'MAIN', '', '', 1978, 519, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_25a9715e-521', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space; 
+
+the frightening explosion in the factory .... whole wing', '[{"key":"A","textMd":"washed out"},{"key":"B","textMd":"wiped out"},{"key":"C","textMd":"rooted out"},{"key":"D","textMd":"flushed out"},{"key":"E","textMd":"cleared out"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.201Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb0dbe98-71c', 'q_eng_25a9715e-521', 'JAMB', 'MAIN', '', '', 1978, 520, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a3d7fc0-c8f', 'q_eng_e32588ec-cba', 'JAMB', 'MAIN', '', '', 1978, 521, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7becca53-018', 'q_lit_25d73d8d-f89', 'JAMB', 'MAIN', '', '', 1978, 522, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_dec460e2-b5c', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+As luck would have it, the weather brightened almost immediately and after six hours flight we .... at Heathrow Airport', '[{"key":"A","textMd":"touched down"},{"key":"B","textMd":"dropped"},{"key":"C","textMd":"came down"},{"key":"D","textMd":"flew down"},{"key":"E","textMd":"stopped"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.202Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c7be25a-c95', 'q_eng_dec460e2-b5c', 'JAMB', 'MAIN', '', '', 1978, 523, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7c885a8f-448', 'q_lit_c213ac1f-d65', 'JAMB', 'MAIN', '', '', 1978, 524, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_dce0f9be-b13', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+Before we left the airport, each passenger was made to .... certain form', '[{"key":"A","textMd":"fill in"},{"key":"B","textMd":"write in"},{"key":"C","textMd":"enter in"},{"key":"D","textMd":"go through"},{"key":"E","textMd":"read out"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.202Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4df92f2b-55b', 'q_eng_dce0f9be-b13', 'JAMB', 'MAIN', '', '', 1978, 525, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7251cf09-577', 'q_lit_35628c2f-18b', 'JAMB', 'MAIN', '', '', 1978, 526, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad177752-981', 'q_lit_0d0cb812-6ea', 'JAMB', 'MAIN', '', '', 1978, 527, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_563c4ed1-696', 'ENG', 'OBJ', NULL, NULL, '**Complete each of the following sentences by choosing the option that most suitably fills the space;**
+
+
+
+ My father cannot bear the .... of the concoction that emanates from my mothers soup pot', '[{"key":"A","textMd":"sweet"},{"key":"B","textMd":"savouring"},{"key":"C","textMd":"aroma"},{"key":"D","textMd":"smell"},{"key":"E","textMd":"scent"}]', 'C', 'Aroma means a distinctive, typically pleasant smell.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.203Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bdc3937a-d4b', 'q_eng_563c4ed1-696', 'JAMB', 'MAIN', '', '', 1978, 528, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ee911d1-3b2', 'q_lit_df75ad08-b95', 'JAMB', 'MAIN', '', '', 1978, 529, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_945ce5b5-a75', 'LIT', 'OBJ', NULL, NULL, 'In &#39;Tell Freedom&#39; injustice is symbolized by', '[{"key":"A","textMd":"the author''s life at Elsburg"},{"key":"B","textMd":"Peter''s friendship with Anne"},{"key":"C","textMd":"the Indian provison shops"},{"key":"D","textMd":"the sign''Reserved for Europeans Only''"},{"key":"E","textMd":"the activities of the street gangs"}]', 'D', '"Tell Freedom," is an autobiography by Peter Abrahams. He highlights and discusses the racial tension and discrimination that he experienced growing up as a coloured person in South Africa. The injustice is symbolized by various aspects of the author&#39;s experiences and observations. However, the sign Reserved for Europeans Only&#39; symbolizes a clear segregation and discrimination based on race and highlights the deep-rooted injustices prevalent during that time period.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.203Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7873a63a-76a', 'q_lit_945ce5b5-a75', 'JAMB', 'MAIN', '', '', 1979, 530, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b3522b4e-fe9', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+I would not have condescended to appease the traffic policeman but i happened .... traffic regulation', '[{"key":"A","textMd":"to have broken"},{"key":"B","textMd":"to be breaking"},{"key":"C","textMd":"to break"},{"key":"D","textMd":"to break in"},{"key":"E","textMd":"to have evaded"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.203Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0145d05-f71', 'q_eng_b3522b4e-fe9', 'JAMB', 'MAIN', '', '', 1978, 531, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2bf70dcb-051', 'q_lit_6c7f07c1-595', 'JAMB', 'MAIN', '', '', 1979, 532, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6586da5-26a', 'q_mth_10d1e1b3-a5d', 'JAMB', 'MAIN', '', '', 1999, 533, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_49ee003c-be8', 'q_lit_c52e984c-42e', 'JAMB', 'MAIN', '', '', 1979, 534, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ccd248a7-c2a', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+The managing director did not pay his staff last month ....?', '[{"key":"A","textMd":"didn''t he"},{"key":"B","textMd":"had he not"},{"key":"C","textMd":"is not it"},{"key":"D","textMd":"did he"},{"key":"E","textMd":"has he"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.204Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_705c0143-0e4', 'q_eng_ccd248a7-c2a', 'JAMB', 'MAIN', '', '', 1978, 535, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_727f38d8-af3', 'LIT', 'OBJ', NULL, NULL, 'The dominant feeling in Leopold Sedar Senghor&#39;s &#39;In Memoriam&#39; is', '[{"key":"A","textMd":"happiness"},{"key":"B","textMd":"nostalgia"},{"key":"C","textMd":"sadness"},{"key":"D","textMd":"despair"},{"key":"E","textMd":"hatred"}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.204Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_978b687c-da9', 'q_lit_727f38d8-af3', 'JAMB', 'MAIN', '', '', 1979, 536, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_f5a3e37b-201', 'LIT', 'OBJ', NULL, NULL, '&#39;Exposition&#39; in a play means', '[{"key":"A","textMd":"the initial unfolding of the necessary background of the play"},{"key":"B","textMd":"its climax"},{"key":"C","textMd":"the marriage of the hero and heroine"},{"key":"D","textMd":"the untangling of the plot"},{"key":"E","textMd":"the private speech of a character"}]', 'A', 'In drama, **exposition** refers to the portion of the play where the **background information** is provided. This includes details about the setting, characters, and previous events that are essential for understanding the plot. It usually occurs at the beginning of the play.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.204Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b58fb420-111', 'q_lit_f5a3e37b-201', 'JAMB', 'MAIN', '', '', 1979, 537, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4333effe-666', 'q_eng_a2b64bc1-850', 'JAMB', 'MAIN', '', '', 1978, 538, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f625052e-245', 'q_mth_91359dbb-c9e', 'JAMB', 'MAIN', '', '', 1999, 539, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e70c2497-943', 'q_lit_3f460774-c3b', 'JAMB', 'MAIN', '', '', 1979, 540, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_0a2258fb-9e1', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+Granted you are my senior by one year, you cannot .... me around as if i were your servant', '[{"key":"A","textMd":"control"},{"key":"B","textMd":"dribble"},{"key":"C","textMd":"order"},{"key":"D","textMd":"ask"},{"key":"E","textMd":"compel"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.205Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9f9d086b-3a3', 'q_eng_0a2258fb-9e1', 'JAMB', 'MAIN', '', '', 1978, 541, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e84c817-96e', 'q_lit_193d6e0b-b84', 'JAMB', 'MAIN', '', '', 1979, 542, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_532d28a7-8c7', 'q_mth_858b0e2f-f47', 'JAMB', 'MAIN', '', '', 1999, 543, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d38b4f74-184', 'q_mth_3eee6146-040', 'JAMB', 'MAIN', '', '', 1999, 544, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_c589ddf8-f1d', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+.... mark an important step in the history of industrial revolution', '[{"key":"A","textMd":"The invention of the locomotive engine"},{"key":"B","textMd":"The discovery of locomotion"},{"key":"C","textMd":"The discovery of the engine"},{"key":"D","textMd":"The process of locomotion"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.205Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a29297f-be9', 'q_eng_c589ddf8-f1d', 'JAMB', 'MAIN', '', '', 1978, 545, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e8ad9eb3-380', 'MTH', 'OBJ', NULL, NULL, 'What is the derivative of t^{2} sin (3t - 5) with respect to t?', '[{"key":"A","textMd":"6t cos (3t - 5)"},{"key":"B","textMd":"2t sin (3t - 5) - 3t^{2} cos (3t - 5)"},{"key":"C","textMd":"2t sin (3t - 5) + 3t^{2} cos (3t - 5)"},{"key":"D","textMd":"2t sin (3t - 5) + t^{2} cos 3t"}]', 'C', 't^{2} sin (3t - 5) = 2t sin ( 3t - 5) + t^{2} x 3 cos (3t - 5) = 2t sin (3t - 5) + 3t^{2} cos (3t - 5).
+
+
+
+Detailed answer below was provided by Ifechuks, a female prospective student of Okopoly.', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.205Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_03d12a01-a20', 'q_mth_e8ad9eb3-380', 'JAMB', 'MAIN', '', '', 1999, 546, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f974b0ce-60a', 'q_mth_82a5b75e-f15', 'JAMB', 'MAIN', '', '', 1999, 547, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_2bcdc916-348', 'PHY', 'OBJ', NULL, NULL, 'A piece of substance of specific head capacity 450JKg^{-1}K^{-1} falls through a vertical distance of 20m from rest. Calculate the rise in temperature of the substance on hitting the ground when all its energies are converted into heat. [g = 10ms^{-2}]', '[{"key":"A","textMd":"2/9°C"},{"key":"B","textMd":"4/9°C"},{"key":"C","textMd":"9/4°C"},{"key":"D","textMd":"9/2°C"}]', 'B', 'Energy at the height = mgh
+
+This energy is converted to heat energy - mcΔt
+
+∴ From the principle of energy conversion,
+
+mcΔt = mgh
+
+m x 450 x Δt = m x 10 x 20
+
+∴ Δt = m x 10 x 20/(m x 450)
+
+= 200/450
+
+= 4/9°C', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.207Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a7952fc0-8dc', 'q_phy_2bcdc916-348', 'JAMB', 'MAIN', '', '', 1999, 548, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1eb3bf68-f4e', 'q_mth_58083acb-c41', 'JAMB', 'MAIN', '', '', 1999, 549, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c8e7f32c-ece', 'q_mth_c2626856-7d7', 'JAMB', 'MAIN', '', '', 1999, 550, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7157c3d-2f0', 'q_phy_40eaa53c-727', 'JAMB', 'MAIN', '', '', 1999, 551, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_df661306-77d', 'q_mth_e3beaaac-70b', 'JAMB', 'MAIN', '', '', 2000, 552, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6d5b852e-992', 'q_phy_b3676878-55d', 'JAMB', 'MAIN', '', '', 1999, 553, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_267b4a8e-b53', 'q_mth_f608c626-ed5', 'JAMB', 'MAIN', '', '', 2000, 554, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1afd7ebe-3bb', 'q_mth_849e2e95-175', 'JAMB', 'MAIN', '', '', 2000, 555, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9588ac3e-843', 'q_mth_3f254b50-0c9', 'JAMB', 'MAIN', '', '', 2000, 556, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_aa2622fe-89f', 'PHY', 'OBJ', NULL, NULL, 'Calculate the mass of ice that would melt when 2kg of copper is quickly transferred from boiling water to a block of ice without heat loss.
+
+Specific heat capacity of copper = 400JKg-1K-1
+
+Latent heat of fusion of ice = 3.3 x 10$^5$JKg-1', '[{"key":"A","textMd":"8/33kg"},{"key":"B","textMd":"33/80kg"},{"key":"C","textMd":"80/33kg"},{"key":"D","textMd":"33/8kg"}]', 'A', 'Heat given off by the copper = MCt
+
+= 2 x 400 x (100 - 0)
+
+Heat absorbed by the ice = ML
+
+= M x 3.3 x 10$^5$
+
+Heat lost = Heat gained
+
+&there4; M x 3.3 x 10$^5$ = 2 x 400 x 100
+
+&there4; M =$\frac{(2 \times 400 \times 100)}{3.3 \times 10^5}$
+
+= $\frac{8}{33}$Kg', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.208Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7287e655-ad6', 'q_phy_aa2622fe-89f', 'JAMB', 'MAIN', '', '', 1999, 557, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_33371ae4-1a3', 'PHY', 'OBJ', NULL, NULL, 'The equation of a wave traveling along the positive x-direction is given by;
+
+y = 0.25 x 10$^{-3}$ sin (500t - 0.025x).
+
+Determine the angular frequency of the wave motion.', '[{"key":"A","textMd":"0.25 x 10^{-3}rad s^{-1}"},{"key":"B","textMd":"0.25 x 10^{-1}rad s^{-1}"},{"key":"C","textMd":"5.00 x 10^{2}rad s^{-1}"},{"key":"D","textMd":"2.50 x 10^{3}rad s^{-1}"}]', 'C', 'The general wave equation is given by;
+
+y = A Sin(wt - 2&pi;x/Wavelength)
+
+where w = angular velocity
+
+
+
+ Thus comparing this equation with the equation
+
+y = 0.25 x 10-3 Sin (500t - 0.025x)
+
+That Amplitude = 0.25 x 10-3m
+
+the angular velocity(w) = 500 (the coefficient of t in both equations)
+
+&there4; w = 500 rad s-1
+
+= 5.00 x 102rad s-1', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.208Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_67dbecfc-567', 'q_phy_33371ae4-1a3', 'JAMB', 'MAIN', '', '', 1999, 558, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d4dd7f8a-b8c', 'q_phy_2eb77468-ed3', 'JAMB', 'MAIN', '', '', 1999, 559, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc37fcb9-410', 'q_phy_4dc63d26-046', 'JAMB', 'MAIN', '', '', 1999, 560, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_92fd8c89-2ab', 'ENG', 'OBJ', NULL, NULL, '*Complete each of the following sentences by choosing the option that **most suitably** fills the space;*
+
+
+
+ Because the referee was partial and his opponent rough, the loser of the wrestling match received .... cheers than the winner', '[{"key":"A","textMd":"thunderous"},{"key":"B","textMd":"many more"},{"key":"C","textMd":"overwhelming"},{"key":"D","textMd":"a little more"},{"key":"E","textMd":"several"}]', 'B', 'From the statement above infers that, the loser of the wrestling match was cheered more than the winner because the referee was partial in his judgement. The phrase &#39;&#39;many more&#39;&#39; correctly fills in the gap.
+
+
+
+ **many more** is an adjective meaning much greater in number.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.209Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3eca2692-a5e', 'q_eng_92fd8c89-2ab', 'JAMB', 'MAIN', '', '', 1978, 561, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92b6d23f-f50', 'q_mth_5b8da02e-022', 'JAMB', 'MAIN', '', '', 2000, 562, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b116f5a1-82e', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;The boxer was highly rated .... his doggedness and ability to absorb heavy punches', '[{"key":"A","textMd":"by"},{"key":"B","textMd":"through"},{"key":"C","textMd":"for"},{"key":"D","textMd":"about"},{"key":"E","textMd":"in"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.210Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83de576c-d96', 'q_eng_b116f5a1-82e', 'JAMB', 'MAIN', '', '', 1978, 563, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e15c069-a2a', 'q_mth_b0b050af-b8c', 'JAMB', 'MAIN', '', '', 2000, 564, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3e58b29-412', 'q_eng_560f634a-df7', 'JAMB', 'MAIN', '', '', 1978, 565, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_3d7490cd-13d', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+The man no longer feared his opponent after their spokesman had assured him that they were well disposed .... him', '[{"key":"A","textMd":"to"},{"key":"B","textMd":"towards"},{"key":"C","textMd":"around"},{"key":"D","textMd":"about"},{"key":"E","textMd":"for"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.210Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66b51a7b-68f', 'q_eng_3d7490cd-13d', 'JAMB', 'MAIN', '', '', 1978, 566, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3741beff-3bc', 'q_mth_4aa52324-def', 'JAMB', 'MAIN', '', '', 2000, 567, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4ea617fe-bc9', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+My little boy is hyper-active and he is therefore prone .... accidents', '[{"key":"A","textMd":"with respect to"},{"key":"B","textMd":"for"},{"key":"C","textMd":"to"},{"key":"D","textMd":"about"},{"key":"E","textMd":"as regards"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.211Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_87a9056c-8dc', 'q_eng_4ea617fe-bc9', 'JAMB', 'MAIN', '', '', 1978, 568, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4e1e7561-b06', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+His horrible high-pitched laugh .... on my nerves', '[{"key":"A","textMd":"jags"},{"key":"B","textMd":"jabs"},{"key":"C","textMd":"jams"},{"key":"D","textMd":"jars"},{"key":"E","textMd":"jeers"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.211Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b67de064-2b4', 'q_eng_4e1e7561-b06', 'JAMB', 'MAIN', '', '', 1978, 569, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_cb569173-f30', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+The train rattled along .... full speed', '[{"key":"A","textMd":"in"},{"key":"B","textMd":"at"},{"key":"C","textMd":"with"},{"key":"D","textMd":"by"},{"key":"E","textMd":"on"}]', 'B', 'The preposition "at" is used to indicate a specific point in time or a particular speed. In this sentence, "at" is used to specify the speed at which the train is moving, which is "full speed." Therefore, the sentence reads, "The train rattled along at full speed," indicating that the train is moving rapidly.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.211Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd4095cb-3f3', 'q_eng_cb569173-f30', 'JAMB', 'MAIN', '', '', 1978, 570, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_a27e17c7-d35', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+If this had happened to you, what .....?', '[{"key":"A","textMd":"would you do"},{"key":"B","textMd":"have you done"},{"key":"C","textMd":"would you have done"},{"key":"D","textMd":"will you do"},{"key":"E","textMd":"would you be doing"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.212Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_23d177b3-03d', 'q_eng_a27e17c7-d35', 'JAMB', 'MAIN', '', '', 1978, 571, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ce4087d7-8cd', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+What a relief that the strike .... when it did!', '[{"key":"A","textMd":"would end"},{"key":"B","textMd":"was ending"},{"key":"C","textMd":"ended"},{"key":"D","textMd":"has ended"},{"key":"E","textMd":"is ending"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.212Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed05d71d-54f', 'q_eng_ce4087d7-8cd', 'JAMB', 'MAIN', '', '', 1978, 572, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30cb291c-a67', 'q_mth_9014e7f5-f82', 'JAMB', 'MAIN', '', '', 2000, 573, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_6c74c6ba-2da', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+We should take care .... the robbers come back', '[{"key":"A","textMd":"may be"},{"key":"B","textMd":"should in case"},{"key":"C","textMd":"perhaps"},{"key":"D","textMd":"probably"},{"key":"E","textMd":"in case"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.213Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f0d0472a-128', 'q_eng_6c74c6ba-2da', 'JAMB', 'MAIN', '', '', 1978, 574, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1d8931e6-2aa', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+By the time the rainy season ended, all the young cocoa trees .... in size', '[{"key":"A","textMd":"have double"},{"key":"B","textMd":"had doubled"},{"key":"C","textMd":"were doubling"},{"key":"D","textMd":"doubled"},{"key":"E","textMd":"will double"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.213Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f38abb4e-623', 'q_eng_1d8931e6-2aa', 'JAMB', 'MAIN', '', '', 1978, 575, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_814b78ac-dc8', 'q_mth_c5375813-48d', 'JAMB', 'MAIN', '', '', 2000, 576, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b5445b1d-5d3', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+There were so many children ....', '[{"key":"A","textMd":"that she couldn''t feed them all"},{"key":"B","textMd":"than she could feed"},{"key":"C","textMd":"that she couldn''t feed"},{"key":"D","textMd":"that she could feed them all"},{"key":"E","textMd":"more than she could feed them all"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.213Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c56c6d13-ca0', 'q_eng_b5445b1d-5d3', 'JAMB', 'MAIN', '', '', 1978, 577, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_a1a502ca-594', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+
+
+ Isn&#39;t it high time you .... your office?', '[{"key":"A","textMd":"are leaving"},{"key":"B","textMd":"do leave"},{"key":"C","textMd":"leave"},{"key":"D","textMd":"left"},{"key":"E","textMd":"did leave"}]', 'D', 'Whenever a sentence starts with "it is high time&#39;&#39; or it&#39;s time", it always followed by the subject+past tense.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.213Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ef069f9-211', 'q_eng_a1a502ca-594', 'JAMB', 'MAIN', '', '', 1978, 578, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0297a704-9ab', 'q_mth_89a7b1b8-cf3', 'JAMB', 'MAIN', '', '', 2000, 579, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9739da0e-a03', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space; 
+
+In West Africa the .... of sickle cell is about 25 percent', '[{"key":"A","textMd":"incident"},{"key":"B","textMd":"incidence"},{"key":"C","textMd":"accident"},{"key":"D","textMd":"accidence"},{"key":"E","textMd":"incense"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.214Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_44b9915f-e61', 'q_eng_9739da0e-a03', 'JAMB', 'MAIN', '', '', 1978, 580, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8f303a5f-3a3', 'ENG', 'OBJ', NULL, NULL, 'Complete each of the following sentences by choosing the option that **most suitably** fills the space;
+
+We got to the hall after the play ....', '[{"key":"A","textMd":"is started"},{"key":"B","textMd":"was starting"},{"key":"C","textMd":"had started"},{"key":"D","textMd":"has started"},{"key":"E","textMd":"would start"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.214Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_963d17ad-022', 'q_eng_8f303a5f-3a3', 'JAMB', 'MAIN', '', '', 1978, 581, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a4936b36-0c9', 'q_mth_227ff33e-a74', 'JAMB', 'MAIN', '', '', 2000, 582, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4348c148-c2f', 'ENG', 'OBJ', NULL, NULL, 'Substitute for the underlined word in the following sentence the word that most closely expresses the **opposite meaning**:
+
+The plaintiff made very cogent submissions to the trial judge', '[{"key":"A","textMd":"bailiff"},{"key":"B","textMd":"prosecutor"},{"key":"C","textMd":"lawyer"},{"key":"D","textMd":"defendant"},{"key":"E","textMd":"accused"}]', 'D', 'In legal terms, the plaintiff is the party who brings a case against another in a court of law, while the defendant is the party being sued or accused. Therefore, "defendant" is the opposite of "plaintiff."', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.214Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d06f318-df1', 'q_eng_4348c148-c2f', 'JAMB', 'MAIN', '', '', 1978, 583, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4ed2db86-201', 'ENG', 'OBJ', NULL, NULL, 'Choose the option which is **nearest in meaning** to the sentences in each of the following questions:
+
+The dog was limping. It appeared that one of its legs might have been injured', '[{"key":"A","textMd":"The dog was limping as if it had an injured leg"},{"key":"B","textMd":"The dog was limping as it had an injured leg"},{"key":"C","textMd":"The dog was limping so it had an injured leg"},{"key":"D","textMd":"The dog was limping so as it had an injured leg"},{"key":"E","textMd":"The dog was limping for it had an injured leg"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.214Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59b227e3-703', 'q_eng_4ed2db86-201', 'JAMB', 'MAIN', '', '', 1978, 584, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_94d0bb97-ead', 'ENG', 'OBJ', NULL, NULL, 'Choose the option which is **nearest in meaning** to the sentences in each of the following questions:
+
+I can walk that distance and have done so many times', '[{"key":"A","textMd":"I am used to walk that distance"},{"key":"B","textMd":"I used to walk that distance"},{"key":"C","textMd":"I used to walking that distance"},{"key":"D","textMd":"I am used to walking that distance"},{"key":"E","textMd":"I will walk that distance"}]', 'D', 'The original sentence indicates that the speaker is capable of walking the distance and has done it frequently. Option D, "I am used to walking that distance," closely matches this meaning by conveying that the speaker is accustomed to walking that distance regularly.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.215Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ddfe532a-45f', 'q_eng_94d0bb97-ead', 'JAMB', 'MAIN', '', '', 1978, 585, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_3a457248-691', 'ENG', 'OBJ', NULL, NULL, 'Choose the option which is **nearest in meaning** to the sentences in each of the following questions:
+
+For all he cared, his parent might have been dead for years', '[{"key":"A","textMd":"although concern about his parent,he had been unable to find out if they were alive"},{"key":"B","textMd":"He cared for no one except his parents, and it was possible that they had died long before"},{"key":"C","textMd":"he did not care whether his parents were alive or had died long before"},{"key":"D","textMd":"He was concerned about everyone not just his parents, who might have died long before"},{"key":"E","textMd":"He cared very much for his parents even though they were dead"}]', 'C', 'The phrase "For all he cared" means he is indifferent towards the situation, implying that he had no concern about whether his parents were alive or not. Option C accurately captures this sentiment of indifference.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.215Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_22bf4098-62f', 'q_eng_3a457248-691', 'JAMB', 'MAIN', '', '', 1978, 586, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b4ec4166-825', 'q_phy_2e47027a-369', 'JAMB', 'MAIN', '', '', 1999, 587, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_80940b72-ad4', 'q_phy_19eefaee-314', 'JAMB', 'MAIN', '', '', 1999, 588, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95908b59-b70', 'q_phy_fa4cedac-ade', 'JAMB', 'MAIN', '', '', 1999, 589, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_168b0874-813', 'q_bio_ec7540d8-5de', 'JAMB', 'MAIN', '', '', 1980, 590, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f1b56fb2-d70', 'q_phy_0f9474c6-0b2', 'JAMB', 'MAIN', '', '', 1999, 591, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2bd40e1-e2c', 'q_bio_71ead6c2-784', 'JAMB', 'MAIN', '', '', 1980, 592, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e84c211d-7ef', 'q_bio_a3703a3d-a8a', 'JAMB', 'MAIN', '', '', 1980, 593, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_860933e0-e20', 'q_phy_62ffc5b7-407', 'JAMB', 'MAIN', '', '', 1999, 594, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e719cefa-af3', 'q_bio_eee7f200-2a3', 'JAMB', 'MAIN', '', '', 1980, 595, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_818441b6-a43', 'q_phy_1a9d6f3d-385', 'JAMB', 'MAIN', '', '', 1999, 596, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_254d5564-34f', 'q_bio_159d8e52-cb8', 'JAMB', 'MAIN', '', '', 1980, 597, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f5fd65b-b5e', 'q_bio_51e58172-45b', 'JAMB', 'MAIN', '', '', 1980, 598, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d9a397cb-754', 'q_bio_18c7fe76-4f0', 'JAMB', 'MAIN', '', '', 1980, 599, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_e89e47ec-cab', 'PHY', 'OBJ', NULL, NULL, 'Four cells each of e.m.f 1.5V and internal resistance of 4&Omega; are connected in parallel. What is the effective e.m.f. and internal resistance of the combination?', '[{"key":"A","textMd":"6.0V, 16&Omega;"},{"key":"B","textMd":"6.0V, 1&Omega;"},{"key":"C","textMd":"1.5V, 4&Omega;"},{"key":"D","textMd":"1.5V, 1&Omega;"}]', 'D', 'Since all the cells are connected in parallel, the effective e.m.f. is just that of one single cell. Which means e.m.f. = 1.5V
+
+
+
+However, the effective internal resistance adds as parallel arrangement given as
+
+1/r = 1/r1 + 1/r2 + 1/r3 + 1/r4
+
+= 1/4 + 1/4 + 1/4 + 1/4
+
+= 1&Omega;
+
+&there4; r = 1&Omega;
+
+
+
+Answer = 1.5V, 1&Omega;', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.216Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f751c5a4-e12', 'q_phy_e89e47ec-cab', 'JAMB', 'MAIN', '', '', 1999, 600, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe62d954-677', 'q_bio_331ba328-4f8', 'JAMB', 'MAIN', '', '', 1980, 601, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_88df21aa-c07', 'q_bio_d82ac09a-f2f', 'JAMB', 'MAIN', '', '', 1980, 602, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06b799f4-e02', 'q_bio_58a1993c-f4d', 'JAMB', 'MAIN', '', '', 1980, 603, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d4cb8896-b31', 'q_bio_4766527b-89d', 'JAMB', 'MAIN', '', '', 1980, 604, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_17976e1a-98e', 'q_phy_37ab3f37-e23', 'JAMB', 'MAIN', '', '', 1999, 605, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e46d4ab6-2cd', 'q_bio_005ad31b-d4c', 'JAMB', 'MAIN', '', '', 1980, 606, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be159c48-40a', 'q_bio_a1c2958d-74c', 'JAMB', 'MAIN', '', '', 1980, 607, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec18687a-569', 'q_bio_34bdcf29-d0e', 'JAMB', 'MAIN', '', '', 1980, 608, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1495e760-971', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentence:
+
+....for the team for six years, he decided to join another', '[{"key":"A","textMd":"When he played"},{"key":"B","textMd":"Playing"},{"key":"C","textMd":"Having played"},{"key":"D","textMd":"In playing"},{"key":"E","textMd":"when he was playing"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.217Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be68c3a5-aac', 'q_eng_1495e760-971', 'JAMB', 'MAIN', '', '', 1979, 609, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2c845769-fd1', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentence:
+
+The bridge connecting the two cities was .... by the enemy', '[{"key":"A","textMd":"blown up"},{"key":"B","textMd":"blown down"},{"key":"C","textMd":"blown off"},{"key":"D","textMd":"blown over"},{"key":"E","textMd":"blown away"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.217Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac60eeba-2f5', 'q_eng_2c845769-fd1', 'JAMB', 'MAIN', '', '', 1979, 610, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_dc3c069c-a2e', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentence:
+
+My little boy is suffering .... jaundice', '[{"key":"A","textMd":"from"},{"key":"B","textMd":"of"},{"key":"C","textMd":"for"},{"key":"D","textMd":"with"},{"key":"E","textMd":"by"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.218Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_96bea0ad-3ae', 'q_eng_dc3c069c-a2e', 'JAMB', 'MAIN', '', '', 1979, 611, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4caec7ad-b33', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentence:
+
+They went to the market and bought a suitcase and .... bag', '[{"key":"A","textMd":"a big leather brown"},{"key":"B","textMd":"a leather brown big"},{"key":"C","textMd":"a big brown leather"},{"key":"D","textMd":"a brown big leather"},{"key":"E","textMd":"a leather big brown"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.218Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d0b6f409-c23', 'q_eng_4caec7ad-b33', 'JAMB', 'MAIN', '', '', 1979, 612, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1b13b688-69f', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentence:
+
+
+
+ By the end of this year, .... in this town for eleven years', '[{"key":"A","textMd":"i''m living"},{"key":"B","textMd":"i''d be living"},{"key":"C","textMd":"i''ll live"},{"key":"D","textMd":"i''ll have lived"},{"key":"E","textMd":"i have lived"}]', 'D', 'The correct option is D. The statement &#39;By the end of this year, i will have lived in this town for eleven years&#39; is a future perfect tense. A future perfect tense is a combination of future time and the present perfect tense. This means, the speaker has been living and still lives in the town, and by the end of the year it will be eleven years since he started living in the town.
+
+
+
+ This phrase **&#39;&#39;will + have&#39;&#39;** shows an action or event that started in the past, is starting or will start in the future and that will also be completed at some future time.
+
+
+
+ For instance, At 2:30 tomorrow afternoon, I **will have** **finished** my third class. (My classes won&#39;t begin until tomorrow morning and they won&#39;t finish until tomorrow at 2:30 PM.)', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.218Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f0d1e4df-ed3', 'q_eng_1b13b688-69f', 'JAMB', 'MAIN', '', '', 1979, 613, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2e9e1acd-43e', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentence:
+
+
+
+ If he had left home earlier, he .... late', '[{"key":"A","textMd":"would not be"},{"key":"B","textMd":"would have not be"},{"key":"C","textMd":"would not been"},{"key":"D","textMd":"would have been not"},{"key":"E","textMd":"would not have been"}]', 'E', '*The correct option* is &#39;&#39;**would not have been&#39;&#39;.**
+
+
+
+ Would is a conditional mood. &ldquo;*Have* + *been*&rdquo; marks the past tense. As you may know, conditional grammar expresses an idea that is *not* real. It didn&#39;t happen
+
+
+
+ From the above statement, we can see that ,he didn&#39;t leave earlier, so he arrived late at his destination.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.218Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2da1c6b4-63a', 'q_eng_2e9e1acd-43e', 'JAMB', 'MAIN', '', '', 1979, 614, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_7b74d541-c67', 'PHY', 'OBJ', NULL, NULL, 'A galvanometer has a resistance of 5&#937;. By using a shunt wire of resistance 0.05&#937;, the galvanometer could be converted to an ammeter capable of reading 2Amp. What is the current through the galvanometer?', '[{"key":"A","textMd":"2mA"},{"key":"B","textMd":"10mA"},{"key":"C","textMd":"20mA"},{"key":"D","textMd":"25mA"}]', 'C', 'Shunt resistance is usually given as
+
+R = igrg/(I - ig)
+
+Where R = 0.05&#937;
+
+rg = 5&#937;
+
+I = 2M
+
+&#8756; ig = IR/(rg + R)
+
+= (2 x 0.05)/(5 + 0.05)
+
+= 0.10/5.05
+
+= 0.0198A
+
+= 19.8mA
+
+= 20mA', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.218Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_10482400-3f0', 'q_phy_7b74d541-c67', 'JAMB', 'MAIN', '', '', 1999, 615, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_323df44d-06b', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentence:
+
+I saw you walking in that direction but i did not know exactly ....', '[{"key":"A","textMd":"where are you going"},{"key":"B","textMd":"where you were going"},{"key":"C","textMd":"where were you going to"},{"key":"D","textMd":"to where were you going"},{"key":"E","textMd":"where you are going"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.219Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a83f0553-313', 'q_eng_323df44d-06b', 'JAMB', 'MAIN', '', '', 1979, 616, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_aa81d304-612', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentence:
+
+The hill behind the town was so steep ....', '[{"key":"A","textMd":"that no man could find a foot-hold on"},{"key":"B","textMd":"that any man could find a foot-hold on it"},{"key":"C","textMd":"for no man to find a foot-hold on"},{"key":"D","textMd":"that no man could find a foot-hold on it"},{"key":"E","textMd":"for any man to find a foot-hold on"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.219Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92d85ea6-210', 'q_eng_aa81d304-612', 'JAMB', 'MAIN', '', '', 1979, 617, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_feb64048-17b', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentence:
+
+Walking down the street ....', '[{"key":"A","textMd":"the boy was knocked down by a car"},{"key":"B","textMd":"a car knocked the boy down"},{"key":"C","textMd":"the boy was knocked down by car"},{"key":"D","textMd":"a car collided with the boy"},{"key":"E","textMd":"a serious accident happened"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.219Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6aba8591-3c0', 'q_eng_feb64048-17b', 'JAMB', 'MAIN', '', '', 1979, 618, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_085288e7-adc', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentence:
+
+The project which seemed very near realization .... because of lack of funds', '[{"key":"A","textMd":"fell over"},{"key":"B","textMd":"fell through"},{"key":"C","textMd":"fell off"},{"key":"D","textMd":"fell in"},{"key":"E","textMd":"fell down"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.219Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_49203d22-4fd', 'q_eng_085288e7-adc', 'JAMB', 'MAIN', '', '', 1979, 619, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f7ded413-748', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentence:
+
+The chairman of the company was very sympathetic .... his staff', '[{"key":"A","textMd":"to"},{"key":"B","textMd":"at"},{"key":"C","textMd":"for"},{"key":"D","textMd":"from"},{"key":"E","textMd":"on"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.220Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b226afe-205', 'q_eng_f7ded413-748', 'JAMB', 'MAIN', '', '', 1979, 620, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6fb3f592-9b8', 'q_phy_e44ac82f-9ad', 'JAMB', 'MAIN', '', '', 1999, 621, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0bfbba12-4cc', 'q_eco_cb7a5223-699', 'JAMB', 'MAIN', '', '', 1979, 622, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_191234e6-bf3', 'q_eco_1e677da2-042', 'JAMB', 'MAIN', '', '', 1979, 623, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54de987c-767', 'q_eco_6fbfd7b1-2bd', 'JAMB', 'MAIN', '', '', 1979, 624, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_da6690c2-8cf', 'q_eco_26e57f54-a9c', 'JAMB', 'MAIN', '', '', 1979, 625, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6aaf7e93-607', 'q_phy_c0397fe7-965', 'JAMB', 'MAIN', '', '', 1999, 626, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a3c5513c-1e1', 'q_eco_d05c8b78-ff8', 'JAMB', 'MAIN', '', '', 1979, 627, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1271cb5-398', 'q_phy_f10082c0-564', 'JAMB', 'MAIN', '', '', 1999, 628, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d516ec36-feb', 'q_eco_6a1237ba-aaf', 'JAMB', 'MAIN', '', '', 1979, 629, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ffea0590-080', 'q_phy_57fb1506-ec7', 'JAMB', 'MAIN', '', '', 1999, 630, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc4f0411-af3', 'q_eco_76c8ec77-456', 'JAMB', 'MAIN', '', '', 1979, 631, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f46c3a6-c96', 'q_eco_6f97ce22-c33', 'JAMB', 'MAIN', '', '', 1979, 632, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6bec0365-846', 'q_eco_42023922-f40', 'JAMB', 'MAIN', '', '', 1979, 633, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_bb5c1152-f22', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentences:
+
+Jane asked James ....', '[{"key":"A","textMd":"whether could she meet him later"},{"key":"B","textMd":"could she meet him later"},{"key":"C","textMd":"if she could meet him later"},{"key":"D","textMd":"she could meet him later"},{"key":"E","textMd":"that she could meet him later"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.221Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0c165d1f-bf6', 'q_eng_bb5c1152-f22', 'JAMB', 'MAIN', '', '', 1979, 634, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b711054e-286', 'q_eco_723c9ad2-65e', 'JAMB', 'MAIN', '', '', 1979, 635, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b79e3a2-6f4', 'q_eco_12913d21-fb1', 'JAMB', 'MAIN', '', '', 1979, 636, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_728738a4-c39', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentences:
+
+After our series of quarrels, it would be ....to pretend that i have any more regard for him', '[{"key":"A","textMd":"hypothetical"},{"key":"B","textMd":"essential"},{"key":"C","textMd":"hypocritical"},{"key":"D","textMd":"necessary"},{"key":"E","textMd":"inevitable"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.221Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a7623dc7-1d6', 'q_eng_728738a4-c39', 'JAMB', 'MAIN', '', '', 1979, 637, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_62852eb2-5f5', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentences:
+
+
+
+ If the company had any delay at the customs office, it was .... their own making', '[{"key":"A","textMd":"at"},{"key":"B","textMd":"of"},{"key":"C","textMd":"from"},{"key":"D","textMd":"with"},{"key":"E","textMd":"through"}]', 'B', '**Of** is one of the preposition commonly used to describe a location, time or place.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.222Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_22e63c08-da1', 'q_eng_62852eb2-5f5', 'JAMB', 'MAIN', '', '', 1979, 638, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_84c2e1b4-dd8', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentences:
+
+There is an obvious need to ward .... enemy attacks', '[{"key":"A","textMd":"away"},{"key":"B","textMd":"against"},{"key":"C","textMd":"out"},{"key":"D","textMd":"apart"},{"key":"E","textMd":"off"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.222Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3eda92a7-540', 'q_eng_84c2e1b4-dd8', 'JAMB', 'MAIN', '', '', 1979, 639, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_a58f2967-751', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentences:
+
+David can only become more mature through .... to life outside his home', '[{"key":"A","textMd":"posting"},{"key":"B","textMd":"exposure"},{"key":"C","textMd":"exposition"},{"key":"D","textMd":"exposing"},{"key":"E","textMd":"positioning"}]', 'B', 'In the context of the sentence, "David can only become more mature through exposure to life outside his home," the word that best fits is "exposure."
+
+
+
+ "Exposure" in this context refers to the act of being exposed or subjected to new experiences, people, or environments. It implies that David can mature by gaining familiarity with life outside his home.
+
+
+
+ Options A, C, and E are not suitable in the context of gaining maturity through experiences. Option D, "exposing," is grammatically correct but does not convey the intended meaning as well as the more appropriate term "exposure."', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.222Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_080ed315-441', 'q_eng_a58f2967-751', 'JAMB', 'MAIN', '', '', 1979, 640, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f825411c-0f0', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentences:
+
+Many of those who .... the country''s educational policy have taught for many years', '[{"key":"A","textMd":"develope"},{"key":"B","textMd":"fabricate"},{"key":"C","textMd":"organize"},{"key":"D","textMd":"scheme"},{"key":"E","textMd":"formulate"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.223Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c38adba-454', 'q_eng_f825411c-0f0', 'JAMB', 'MAIN', '', '', 1979, 641, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_22a9a3d5-11e', 'ENG', 'OBJ', NULL, NULL, '*From the options lettered A-E, choose the option that best fills the gap in the following sentence. *
+
+
+
+ Mr. Thomas talked .... about the successes of his institute in the past year.', '[{"key":"A","textMd":"at a great length"},{"key":"B","textMd":"for great length"},{"key":"C","textMd":"at great length"},{"key":"D","textMd":"for a great length"},{"key":"E","textMd":"at great lengths"}]', 'C', 'The phrase "at great length" is an idiomatic expression that means in great detail or for a long time. The article &#39;a&#39; or the plural &#39;s&#39; should not be attached.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.223Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b4d97db-d98', 'q_eng_22a9a3d5-11e', 'JAMB', 'MAIN', '', '', 1979, 642, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_a1b81bcc-1dd', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentences:
+
+The governor commended the society''s .... services to the nation', '[{"key":"A","textMd":"humanitarian"},{"key":"B","textMd":"humanist"},{"key":"C","textMd":"humanity"},{"key":"D","textMd":"humanistic"},{"key":"E","textMd":"human"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.223Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_18746794-c36', 'q_eng_a1b81bcc-1dd', 'JAMB', 'MAIN', '', '', 1979, 643, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_88fa50ac-b71', 'PHY', 'OBJ', NULL, NULL, 'What is the speed of a particle of mass 10^{-27}kg whose wavelength is 10^{-8}m.
+
+
+
+[h = 6.63 x 10^{-34}Js]', '[{"key":"A","textMd":"6.63ms^{-1}"},{"key":"B","textMd":"66.30ms^{-1}"},{"key":"C","textMd":"663.00ms^{-1}"},{"key":"D","textMd":"6630.00ms^{-1}"}]', 'B', 'Energy of a particle is given by
+
+E = hf = hV/λ (since V = fxλ)
+
+But in terms of mass M, E = ∆MV^{2}
+
+∴ ∆MV^{2} = hV/λ
+
+∆MV = h/λ
+
+∴ V = h/λ∆M
+
+V = 6.63 x 10^{-34}/(10^{-27} x 10^{-8})
+
+V = 6.63 x 10^{-34}/10^{-35}
+
+V = 6.63 x 10^{-34+35}
+
+V = 6.63 x 10
+
+V = 66.3ms^{-1}', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.223Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ddee5f0-a84', 'q_phy_88fa50ac-b71', 'JAMB', 'MAIN', '', '', 1999, 644, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_82380a7e-4a8', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentences:
+
+The member of the panel were ....', '[{"key":"A","textMd":"discussing about it"},{"key":"B","textMd":"discussing on it"},{"key":"C","textMd":"discussing upon it"},{"key":"D","textMd":"discussing it"},{"key":"E","textMd":"discussing around it"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.223Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_353443cd-f64', 'q_eng_82380a7e-4a8', 'JAMB', 'MAIN', '', '', 1979, 645, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_52eb25bc-7ba', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentences:
+
+This writer analyses the evil society ....', '[{"key":"A","textMd":"so masterly"},{"key":"B","textMd":"very masterly"},{"key":"C","textMd":"in such a masterly way"},{"key":"D","textMd":"in a masterly way"},{"key":"E","textMd":"in so masterly a way"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.224Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_136e40b3-d44', 'q_eng_52eb25bc-7ba', 'JAMB', 'MAIN', '', '', 1979, 646, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_25c2203e-42b', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentences:
+
+
+
+ The Nigerian society of Engineers has set up .... to study the nation&#39;s problems', '[{"key":"A","textMd":"a brain trust"},{"key":"B","textMd":"a tribunal"},{"key":"C","textMd":"an inquiring"},{"key":"D","textMd":"an inquest"},{"key":"E","textMd":"a task force"}]', 'E', 'A task force is a unit specially organized for a task or a particular purpose.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.224Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1bac0ca1-28b', 'q_eng_25c2203e-42b', 'JAMB', 'MAIN', '', '', 1979, 647, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ae4b8cb9-890', 'ENG', 'OBJ', NULL, NULL, 'Choose the expression or word which **best complete** each sentences:
+
+It was a long poem but he learnt it ....', '[{"key":"A","textMd":"off head"},{"key":"B","textMd":"in memory"},{"key":"C","textMd":"by heart"},{"key":"D","textMd":"at heart"},{"key":"E","textMd":"from memory"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.224Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c5360e7-27d', 'q_eng_ae4b8cb9-890', 'JAMB', 'MAIN', '', '', 1979, 648, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f32783ac-643', 'q_phy_b54db6cb-159', 'JAMB', 'MAIN', '', '', 1999, 649, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b6c6b79e-858', 'ENG', 'OBJ', NULL, NULL, '*Choose the correct option that completes the following sentence:*
+
+
+
+ The young teacher was surprised that his promotion was approved by the old inspector who is generally known to ....', '[{"key":"A","textMd":"be generous"},{"key":"B","textMd":"be friendly to young people"},{"key":"C","textMd":"like young people"},{"key":"D","textMd":"be hard to please"},{"key":"E","textMd":"be very careful"}]', 'D', '- Someone who is hard to please is demanding
+
+- Requiring more than usually expected or thought due; especially great patience and effort and skill;', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.225Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5508be3b-352', 'q_eng_b6c6b79e-858', 'JAMB', 'MAIN', '', '', 1979, 650, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_88067927-ff4', 'ENG', 'OBJ', NULL, NULL, 'Complete the following with the **appropriate answer** to the question:
+
+
+
+John would you mind lifting this box?', '[{"key":"A","textMd":"yes, i mind"},{"key":"B","textMd":"no, i don''t"},{"key":"C","textMd":"no, i do"},{"key":"D","textMd":"yes, i don''t mind"},{"key":"E","textMd":"no i mind"}]', 'B', 'In response to the question "John, would you mind lifting this box?" the appropriate and polite response is typically "No, I don&#39;t mind." This implies that John is willing to lift the box and does not have an objection or reluctance to doing so.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.225Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c60f709-a6b', 'q_eng_88067927-ff4', 'JAMB', 'MAIN', '', '', 1979, 651, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6b80f3f2-41a', 'q_eng_10ae8ff4-724', 'JAMB', 'MAIN', '', '', 1979, 652, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_aeb1e7f6-b0b', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined statement or words:
+
+__If he were to apologize i would probably forgive him__', '[{"key":"A","textMd":"i shall not forgive him even if he apologize"},{"key":"B","textMd":"he is likely to apologize and be forgiven"},{"key":"C","textMd":"i shall definitely forgive him if he apologizes"},{"key":"D","textMd":"if he apologize i shall decide whether or not to forgive him"},{"key":"E","textMd":"he will not apologize and i will not forgive him"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.225Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2100e98a-987', 'q_eng_aeb1e7f6-b0b', 'JAMB', 'MAIN', '', '', 1979, 653, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb085b87-9bd', 'q_phy_fb1d67e4-774', 'JAMB', 'MAIN', '', '', 1999, 654, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_4aa53ba9-dcc', 'PHY', 'OBJ', NULL, NULL, '^{23}_{11}Na + Proton → ^{p}_{q}X + alpha particle
+
+What are the values of p and q respectively in the equation above?', '[{"key":"A","textMd":"10 and 20"},{"key":"B","textMd":"12 and 24"},{"key":"C","textMd":"20 and 10"},{"key":"D","textMd":"24 and 12"}]', 'C', '^{23}_{11}Na + Proton → ^{p}_{q}X + alpha particle
+
+Represent;
+
+^{23}_{11}Na + ^{1}_{1}P → ^{p}_{q}X + ^{4}_{2}He
+
+
+
+Thus from the above equations, p = 20 and q = 10', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.225Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b282e58b-14c', 'q_phy_4aa53ba9-dcc', 'JAMB', 'MAIN', '', '', 1999, 655, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55d46879-4db', 'q_eco_bfb1f95d-3c6', 'JAMB', 'MAIN', '', '', 1979, 656, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82c7147c-18c', 'q_eco_666f503b-498', 'JAMB', 'MAIN', '', '', 1979, 657, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7554914a-4db', 'q_eco_4596762f-d0b', 'JAMB', 'MAIN', '', '', 1979, 658, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b7d843a0-06b', 'q_eco_7009a56f-970', 'JAMB', 'MAIN', '', '', 1979, 659, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_12ca8ee0-425', 'q_phy_bb5e3115-a28', 'JAMB', 'MAIN', '', '', 1999, 660, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1c3053f-d42', 'q_eco_1eb9df09-a55', 'JAMB', 'MAIN', '', '', 1979, 661, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d9c178f0-fb7', 'q_eco_07ac62e4-4e8', 'JAMB', 'MAIN', '', '', 1979, 662, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5569121f-e6d', 'q_eco_21448c7d-94e', 'JAMB', 'MAIN', '', '', 1979, 663, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae65779e-3b4', 'q_phy_107f678a-dc4', 'JAMB', 'MAIN', '', '', 1999, 664, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89127f25-b5e', 'q_eco_b3ef61aa-59c', 'JAMB', 'MAIN', '', '', 1979, 665, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6693ecc3-74b', 'q_eco_f7188292-8aa', 'JAMB', 'MAIN', '', '', 1979, 666, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4af7d9d-784', 'q_eco_ad42ec86-3a0', 'JAMB', 'MAIN', '', '', 1979, 667, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_312f17c4-906', 'q_eco_09639a02-117', 'JAMB', 'MAIN', '', '', 1979, 668, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a6b11d9-0b8', 'q_lit_e0e6aefc-e78', 'JAMB', 'MAIN', '', '', 1979, 669, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14220bda-e4f', 'q_lit_2c12af37-3dc', 'JAMB', 'MAIN', '', '', 1979, 670, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_2fdf70f1-747', 'LIT', 'OBJ', NULL, NULL, 'In &#39;Come Away My Love&#39; Kariuki deals with the problems of', '[{"key":"A","textMd":"love in the abstract"},{"key":"B","textMd":"reflections on shop windows"},{"key":"C","textMd":"the music of the piano"},{"key":"D","textMd":"love between people of different races"},{"key":"E","textMd":"the light from the candle"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.228Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2cf7ba3-76e', 'q_lit_2fdf70f1-747', 'JAMB', 'MAIN', '', '', 1979, 671, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_22375417-19f', 'q_lit_fc22f6ea-402', 'JAMB', 'MAIN', '', '', 1979, 672, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c3aca8e0-a70', 'q_lit_8f958771-6b3', 'JAMB', 'MAIN', '', '', 1979, 673, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd52b82a-fe2', 'q_lit_998dd418-b01', 'JAMB', 'MAIN', '', '', 1979, 674, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_4ff872f2-518', 'LIT', 'OBJ', NULL, NULL, 'The central theme of Shakespeare&#39;s As You Like It is', '[{"key":"A","textMd":"wrestling"},{"key":"B","textMd":"disguise"},{"key":"C","textMd":"forest life"},{"key":"D","textMd":"disagreement between brothers"},{"key":"E","textMd":"the nature of true love"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.229Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_42563178-616', 'q_lit_4ff872f2-518', 'JAMB', 'MAIN', '', '', 1979, 675, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_063800c7-b9c', 'q_eco_efebd99c-4b0', 'JAMB', 'MAIN', '', '', 1979, 676, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff9cef11-70b', 'q_eco_f8d6908a-3da', 'JAMB', 'MAIN', '', '', 1979, 677, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb1e193c-90f', 'q_eco_dff57b66-b4f', 'JAMB', 'MAIN', '', '', 1979, 678, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0fd4a9db-053', 'q_eco_17e7d237-111', 'JAMB', 'MAIN', '', '', 1979, 679, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1e05fbab-2e7', 'q_eco_97c210a2-8db', 'JAMB', 'MAIN', '', '', 1979, 680, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa268c48-f10', 'q_eco_8ba202dc-064', 'JAMB', 'MAIN', '', '', 1979, 681, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84bffdf7-dd2', 'q_eco_c5a9b876-071', 'JAMB', 'MAIN', '', '', 1979, 682, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ef2da84-1eb', 'q_eco_dcdabb9a-322', 'JAMB', 'MAIN', '', '', 1979, 683, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7e4f508a-113', 'q_eco_eede86aa-463', 'JAMB', 'MAIN', '', '', 1979, 684, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e6f4cf2-248', 'q_eco_5f4a1722-025', 'JAMB', 'MAIN', '', '', 1979, 685, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84fa30f0-aaf', 'q_eco_3d3ee0c1-ab6', 'JAMB', 'MAIN', '', '', 1979, 686, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5c5c8ff1-cda', 'q_eco_bf126a7f-02a', 'JAMB', 'MAIN', '', '', 1980, 688, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15a966bd-55d', 'q_eco_5c0eca7a-2d5', 'JAMB', 'MAIN', '', '', 1980, 689, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_065ba8e7-4c5', 'q_eco_54402cfd-d47', 'JAMB', 'MAIN', '', '', 1980, 690, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd1a367c-890', 'q_eco_eacd6b23-3a5', 'JAMB', 'MAIN', '', '', 1980, 691, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_28ce4431-362', 'q_phy_e8a70659-aa3', 'JAMB', 'MAIN', '', '', 2000, 692, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_07599863-dc5', 'q_phy_b7e2d57f-4ee', 'JAMB', 'MAIN', '', '', 2000, 693, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30a9df61-bf8', 'q_phy_58562cc3-f22', 'JAMB', 'MAIN', '', '', 2000, 694, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1721d115-f36', 'q_phy_48b77846-7c7', 'JAMB', 'MAIN', '', '', 2000, 695, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1649933-d39', 'q_phy_8ee2f73f-7b4', 'JAMB', 'MAIN', '', '', 2000, 696, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa104b89-533', 'q_phy_d487560b-ce1', 'JAMB', 'MAIN', '', '', 2000, 697, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_057d924a-842', 'q_phy_8ed192b5-436', 'JAMB', 'MAIN', '', '', 2000, 698, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e93ff7b-c97', 'q_phy_acea86d1-340', 'JAMB', 'MAIN', '', '', 2000, 699, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c26e0654-f45', 'q_phy_aee83a1c-cb8', 'JAMB', 'MAIN', '', '', 2000, 700, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_32355f50-9e0', 'q_phy_9ef2ee50-55e', 'JAMB', 'MAIN', '', '', 2000, 701, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_856c34a5-b4c', 'q_phy_31ea0af3-553', 'JAMB', 'MAIN', '', '', 2000, 702, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_12b9e701-797', 'q_phy_8ac6a4ae-50d', 'JAMB', 'MAIN', '', '', 2000, 703, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c61324ff-1ae', 'q_phy_a4c70929-366', 'JAMB', 'MAIN', '', '', 2000, 704, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_294b75b6-8b5', 'q_phy_03120bf2-542', 'JAMB', 'MAIN', '', '', 2000, 705, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16972c67-03d', 'q_phy_5d7ce5b5-e6c', 'JAMB', 'MAIN', '', '', 2000, 706, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_778c9d01-026', 'q_phy_ffaf1514-6b9', 'JAMB', 'MAIN', '', '', 2000, 707, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_5f6ba43f-df8', 'PHY', 'OBJ', NULL, NULL, 'A metal of mass 0.5kg is heated to 100°C and then transferred to a well-lagged calorimeter of heat capacity 80JK^{-1} containing water of heat capacity 420JK^{-1} at 15°C. If the final steady temperature of the mixture is 25°C, find the specific heat capacity of the metal.', '[{"key":"A","textMd":"877Jkg^{-1}K^{-1}"},{"key":"B","textMd":"286Jkg^{-1}K^{-1}"},{"key":"C","textMd":"133Jkg^{-1}K^{-1}"},{"key":"D","textMd":"92Jkg^{-1}K^{-1}"}]', 'C', 'Let the specific heat cap. of the metal = C
+
+∴ Heat lost by the metal = heat gained by the Calorimeter + Water
+
+∴ 0.5 x C x [100 - 25]
+
+80 x [25 - 15] + 420 [25 - 15]
+
+0.5 x C x 75 = 80 x 10 + 420 x 10
+
+37.5C = 800 + 4200
+
+C = 5000/37.5 = 133.3Jkg^{-1}K^{-1}', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.233Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bdfe95ce-6e8', 'q_phy_5f6ba43f-df8', 'JAMB', 'MAIN', '', '', 2000, 708, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d4b808bc-d10', 'q_phy_db041039-165', 'JAMB', 'MAIN', '', '', 2000, 709, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c6acd232-449', 'q_phy_755fd60e-1d9', 'JAMB', 'MAIN', '', '', 2000, 710, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac8b2161-d3e', 'q_phy_ee43a906-35e', 'JAMB', 'MAIN', '', '', 2000, 711, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_17dcd4ab-020', 'q_phy_02af6b4c-450', 'JAMB', 'MAIN', '', '', 2000, 712, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_e26598b9-fc3', 'PHY', 'OBJ', NULL, NULL, 'An electron of charge 1.6 x 10^{-19}C and mass 9.1 x 10^{-31}kg is accelerated between two metal plates with a velocity of 4 x 10^{7}ms^{-1}, the potential difference between the plates is', '[{"key":"A","textMd":"4.55 x 10^{3}V"},{"key":"B","textMd":"4.55 x 10^{2}V"},{"key":"C","textMd":"9.10 x 10^{1}V"},{"key":"D","textMd":"4.55 x 10^{1}V"}]', 'A', 'When a charged particle is accelerated across a region of p.d. V Volt, the work done is the product of the charge Q and the p.d. V
+
+
+
+i.e. Work done = Q x V
+
+
+
+But this work done is equal to the K.E. imparted to the charge given by K.E = 1/2MV^{2}, where V is the velocity of the charge = Q x V = 1/2MV^{2}
+
+
+
+∴ p.d V = (1/2MV^{2})/Q
+
+= 1/2 x 9.1^{-31} x [4 x 10^{7}]^{2}/1.6 x 10^{-19}
+
+= 8 x 9.1 x 10^{2}/1.6
+
+= 4550V
+
+= 4.55 x 10^{3}V', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.233Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_27035349-d60', 'q_phy_e26598b9-fc3', 'JAMB', 'MAIN', '', '', 2000, 713, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5967fcf2-100', 'q_phy_78939edc-19d', 'JAMB', 'MAIN', '', '', 2000, 714, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5338177-fd6', 'q_phy_3b5cdf27-323', 'JAMB', 'MAIN', '', '', 2000, 715, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_31e15950-59f', 'q_phy_bf60a967-c59', 'JAMB', 'MAIN', '', '', 2000, 716, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cab96419-41f', 'q_phy_388a0142-8b3', 'JAMB', 'MAIN', '', '', 2000, 717, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_72c7dace-8c3', 'q_phy_02058bfa-b96', 'JAMB', 'MAIN', '', '', 2000, 718, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6d7756d0-5d2', 'q_mth_f18e1f6a-145', 'JAMB', 'MAIN', '', '', 2000, 719, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e7ece06c-3ff', 'q_mth_869d54d2-492', 'JAMB', 'MAIN', '', '', 2000, 720, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f972b975-a3a', 'q_mth_38df1707-687', 'JAMB', 'MAIN', '', '', 2000, 721, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9145efef-322', 'q_mth_c8dde77b-941', 'JAMB', 'MAIN', '', '', 2000, 722, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f2ae3e1-d5e', 'q_mth_ff613c12-a04', 'JAMB', 'MAIN', '', '', 2000, 723, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8bba9de9-520', 'q_com_9bf65c60-3c3', 'JAMB', 'MAIN', '', '', 1994, 724, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c07c2048-ef2', 'q_com_890e86b4-500', 'JAMB', 'MAIN', '', '', 1994, 725, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a18fb781-a95', 'q_com_4e16b3f2-403', 'JAMB', 'MAIN', '', '', 1994, 726, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f62e1d9-dfc', 'q_com_67623cd1-b27', 'JAMB', 'MAIN', '', '', 1994, 727, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8c5c312e-624', 'q_com_7d101e56-30b', 'JAMB', 'MAIN', '', '', 1994, 728, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a5a025f1-832', 'q_com_31d6b165-4bc', 'JAMB', 'MAIN', '', '', 1994, 729, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fef419ea-cce', 'q_com_6a5c6d04-c87', 'JAMB', 'MAIN', '', '', 1994, 730, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a2450955-b8a', 'q_com_9d13489c-eb5', 'JAMB', 'MAIN', '', '', 1994, 731, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1df4329-397', 'q_com_55eecf5b-26c', 'JAMB', 'MAIN', '', '', 1994, 732, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8026e53a-f04', 'q_com_188061ee-b2e', 'JAMB', 'MAIN', '', '', 1994, 733, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_12fd2318-7c1', 'q_com_9ab857d7-0d7', 'JAMB', 'MAIN', '', '', 1994, 734, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb379bf8-6c2', 'q_chm_b0dfbcc0-389', 'JAMB', 'MAIN', '', '', 1978, 735, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2bf450bf-9a4', 'q_chm_130266e7-790', 'JAMB', 'MAIN', '', '', 1978, 736, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_593a0ec3-46a', 'q_chm_bf9da756-cec', 'JAMB', 'MAIN', '', '', 1978, 737, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62987845-d12', 'q_com_0f1b5b3b-f6e', 'JAMB', 'MAIN', '', '', 1994, 738, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6488da01-1a2', 'q_com_58515070-ed5', 'JAMB', 'MAIN', '', '', 1994, 739, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed8c5fee-8db', 'q_com_f213fefa-39c', 'JAMB', 'MAIN', '', '', 1994, 740, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_deb8eb05-f5e', 'q_chm_f0ac7712-e22', 'JAMB', 'MAIN', '', '', 1978, 741, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0151dfd-b6c', 'q_chm_e6f8892c-9f0', 'JAMB', 'MAIN', '', '', 1978, 742, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_f3f751ef-b46', 'CHM', 'OBJ', NULL, NULL, 'Consider the following exothermic reaction
+
+2SO_{2(g)} + O_{2(g)} ↔ 2SO_{3(g)}
+
+If the temperature of the reaction is reduced from 800°C to 500°C, an no other change takes place, then', '[{"key":"A","textMd":"the reaction rate increases"},{"key":"B","textMd":"concentration of SO_{3} decreases"},{"key":"C","textMd":"concentration of SO_{3} increases"},{"key":"D","textMd":"SO_{2} gas becomes unreactive"},{"key":"E","textMd":"O_{3} gas becomes unreactive"}]', 'C', '', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.236Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7c549ee5-b4d', 'q_chm_f3f751ef-b46', 'JAMB', 'MAIN', '', '', 1978, 743, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_50fffe01-b0d', 'q_com_0f323ab5-f5b', 'JAMB', 'MAIN', '', '', 1994, 744, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5535c70-675', 'q_chm_6c1651d1-ffb', 'JAMB', 'MAIN', '', '', 1978, 745, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_086b89aa-248', 'q_chm_f32a08be-22c', 'JAMB', 'MAIN', '', '', 1978, 746, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2a7ae2b-5aa', 'q_com_2b53616b-49a', 'JAMB', 'MAIN', '', '', 1994, 747, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_514bc889-e27', 'q_com_c0c94480-c50', 'JAMB', 'MAIN', '', '', 1994, 748, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f40ca613-211', 'q_com_a5e1fce7-f56', 'JAMB', 'MAIN', '', '', 1994, 749, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_761c9163-f38', 'q_com_59152500-0d5', 'JAMB', 'MAIN', '', '', 1994, 750, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0246bf49-d12', 'q_com_85acebaa-f2a', 'JAMB', 'MAIN', '', '', 1994, 751, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c8ad3ead-bc8', 'q_com_e2247631-51c', 'JAMB', 'MAIN', '', '', 1994, 752, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e8a366e-acc', 'q_com_30e982f6-3ba', 'JAMB', 'MAIN', '', '', 1994, 753, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8b2b78b-eaf', 'q_com_ac454bd0-dad', 'JAMB', 'MAIN', '', '', 1994, 754, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3a1faeb2-91e', 'q_com_edd13893-0af', 'JAMB', 'MAIN', '', '', 1995, 755, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c3de491a-a0d', 'q_chm_5c759fc9-01c', 'JAMB', 'MAIN', '', '', 1978, 756, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_f6cd223a-5c3', 'CHM', 'OBJ', NULL, NULL, 'Consider the following equation H2O + 2Fe2+ + Cl2 &harr; 2Fe3+ + 2Cl- + H2O. Which behaves as an oxidizing agent?', '[{"key":"A","textMd":"Fe^{2+}"},{"key":"B","textMd":"Cl_{2}"},{"key":"C","textMd":"Fe^{3+}"},{"key":"D","textMd":"Cl^{-}"},{"key":"E","textMd":"H_{2}O"}]', 'B', '- An oxidizing agent is a substance that causes oxidation by accepting electrons; therefore, it gets reduced. A reducing agent is a substance that causes **reduction by losing electrons**; therefore it gets oxidized.
+
+
+
+ - Common examples of oxidizing agents include halogens **(such as chlorine and fluorine)**', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.237Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b5eeda11-54f', 'q_chm_f6cd223a-5c3', 'JAMB', 'MAIN', '', '', 1978, 759, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e24adfd-6f5', 'q_chm_0e187952-936', 'JAMB', 'MAIN', '', '', 1978, 761, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_502dbea9-024', 'q_chm_8cee0516-63a', 'JAMB', 'MAIN', '', '', 1978, 762, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52ac9130-131', 'q_chm_194bacdb-db4', 'JAMB', 'MAIN', '', '', 1978, 766, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90a843b4-c8a', 'q_chm_dac69a26-9ca', 'JAMB', 'MAIN', '', '', 1978, 767, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_29d4f9da-658', 'q_chm_366ed474-d72', 'JAMB', 'MAIN', '', '', 1978, 768, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_a0901a90-de9', 'CHM', 'OBJ', NULL, NULL, 'You are provided with five gas jars containing SO_{2}, CO_{2}, H_{2}, CO and NO respectively. Select a test from A to E which will identify ANY ONE of the gases completely', '[{"key":"A","textMd":"pass each gas into lime water"},{"key":"B","textMd":"pass each gas into water and test with litmus paper"},{"key":"C","textMd":"pass each gas into concentrated sulphuric acid"},{"key":"D","textMd":"expose each gas to atmospheric air"},{"key":"E","textMd":"expose each gas to fumes of hydrogen chloride"}]', 'A', '', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.238Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d9dae276-f45', 'q_chm_a0901a90-de9', 'JAMB', 'MAIN', '', '', 1978, 776, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54bcecdf-af1', 'q_chm_7af9bffb-ebf', 'JAMB', 'MAIN', '', '', 1978, 779, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_3264bb93-8ec', 'MTH', 'OBJ', NULL, NULL, 'If &alpha; and &beta; are the roots of the equation 3x$^2$ + 5x - 2 = 0, find the value of 1/&alpha; + 1/&beta;', '[{"key":"A","textMd":"-5/3"},{"key":"B","textMd":"-2/3"},{"key":"C","textMd":"1/2"},{"key":"D","textMd":"5/2"}]', 'D', '1/&alpha; + 1/&beta; = &beta;+&alpha;/&alpha;&beta;
+
+3x$^2$ + 5x - 2 = 0
+
+x$^2$ + 5x/3 - 2/3 = 0
+
+&alpha;&beta; = -2/3
+
+&beta;+&alpha; = -5/3
+
+
+
+ Thus; &beta;+&alpha;/&alpha;&beta; = -5/3 ÷ -2/3 = 5/2', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.238Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc38d93f-c56', 'q_mth_3264bb93-8ec', 'JAMB', 'MAIN', '', '', 2000, 787, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8845cb2-202', 'q_mth_8ac5e313-ecf', 'JAMB', 'MAIN', '', '', 2000, 788, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_258c10a7-626', 'q_mth_b4c1ff97-7fd', 'JAMB', 'MAIN', '', '', 2000, 789, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_27e481fc-7a1', 'MTH', 'OBJ', NULL, NULL, 'An equilateral triangle of side &radic;3cm is inscribed in a circle. Find the radius of the circle.', '[{"key":"A","textMd":"2/3 cm"},{"key":"B","textMd":"2 cm"},{"key":"C","textMd":"1 cm"},{"key":"D","textMd":"3 cm"}]', 'C', 'Since the inscribed triangle is equilateral, therefore the angles at all the points = 60°
+
+
+
+ Using the formula for inscribed circle, 
+
+
+
+ 2R = $\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$
+
+
+
+ where R = radius of the circle; a, b and c are the sides of the triangle.
+
+
+
+ &rArr; 2R = $\frac{\sqrt{3}}{\sin 60}$
+
+
+
+ 2R = $\frac{\sqrt{3}}{\frac{\sqrt{3}}{2}}$
+
+
+
+ 2R = 2
+
+
+
+ R = 1cm', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.239Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_685bd792-d71', 'q_mth_27e481fc-7a1', 'JAMB', 'MAIN', '', '', 2000, 791, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c420aba7-c52', 'q_mth_2f6ee102-734', 'JAMB', 'MAIN', '', '', 2000, 792, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b922a8b1-b10', 'q_mth_4dfa8431-26a', 'JAMB', 'MAIN', '', '', 2000, 793, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fcf5cf05-3d9', 'q_mth_db2fc2b8-422', 'JAMB', 'MAIN', '', '', 2000, 794, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_835062c5-797', 'q_mth_525efde6-73a', 'JAMB', 'MAIN', '', '', 2000, 795, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a6935f7d-cfa', 'q_mth_d32114ef-001', 'JAMB', 'MAIN', '', '', 2000, 796, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82bb780a-a22', 'q_com_d0f24502-85c', 'JAMB', 'MAIN', '', '', 1995, 797, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c5e46c2-9c3', 'q_com_65afbc46-6d3', 'JAMB', 'MAIN', '', '', 1995, 798, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5da29aa8-f2a', 'q_com_b8bc610f-c23', 'JAMB', 'MAIN', '', '', 1995, 799, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04ccfd7f-708', 'q_com_c8bc9507-17c', 'JAMB', 'MAIN', '', '', 1995, 800, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a615f63e-663', 'q_com_b4fa2bf4-5ab', 'JAMB', 'MAIN', '', '', 1995, 801, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ac96000-b12', 'q_com_6b4a9b3e-4f1', 'JAMB', 'MAIN', '', '', 1995, 802, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48bc8b3c-141', 'q_com_828a20ba-274', 'JAMB', 'MAIN', '', '', 1995, 803, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_454e505a-8dc', 'q_com_12c75f9f-724', 'JAMB', 'MAIN', '', '', 1995, 804, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6823536a-c10', 'q_com_cc9a3f4d-7ad', 'JAMB', 'MAIN', '', '', 1995, 805, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40de8f1a-36f', 'q_com_f4a2d63c-f5e', 'JAMB', 'MAIN', '', '', 1995, 806, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_94d51a72-732', 'q_com_d390c257-1ec', 'JAMB', 'MAIN', '', '', 1995, 807, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d64dfab-78e', 'q_com_804fd19a-d72', 'JAMB', 'MAIN', '', '', 1995, 808, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c55aea5-e4e', 'q_com_ffbba93e-8dd', 'JAMB', 'MAIN', '', '', 1995, 809, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b83a00db-a1b', 'q_com_649beafa-5d7', 'JAMB', 'MAIN', '', '', 1995, 810, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de61600c-33a', 'q_com_57c16762-dd8', 'JAMB', 'MAIN', '', '', 1995, 811, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3fab8b43-506', 'q_com_e6b9c727-832', 'JAMB', 'MAIN', '', '', 1995, 812, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a656e1f-8dc', 'q_com_8653bd10-177', 'JAMB', 'MAIN', '', '', 1995, 813, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_232eb692-b0c', 'q_com_02b86cd8-305', 'JAMB', 'MAIN', '', '', 1995, 814, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19bb155e-dfc', 'q_com_c0f55dfb-6c2', 'JAMB', 'MAIN', '', '', 1995, 815, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_28e02b0e-293', 'q_com_b66d5e2b-41c', 'JAMB', 'MAIN', '', '', 1995, 816, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a032bbd-4b5', 'q_com_52096462-845', 'JAMB', 'MAIN', '', '', 1995, 817, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_35cbf489-9b9', 'q_com_eb66103e-6cd', 'JAMB', 'MAIN', '', '', 1995, 818, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cfc8d61b-7af', 'q_com_e960aa15-b6e', 'JAMB', 'MAIN', '', '', 1995, 819, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1f3229dd-7b4', 'q_com_3d3b23f3-e5e', 'JAMB', 'MAIN', '', '', 1995, 820, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_60cd6ffe-033', 'q_com_90fba273-e55', 'JAMB', 'MAIN', '', '', 1995, 821, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d26db70-653', 'q_com_db7cf60c-cfc', 'JAMB', 'MAIN', '', '', 1995, 822, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0d8fc3c-e09', 'q_com_625e246c-55b', 'JAMB', 'MAIN', '', '', 1997, 823, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_823a134d-027', 'q_com_423bceda-afd', 'JAMB', 'MAIN', '', '', 1997, 824, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_766a1faa-687', 'q_com_96249ed7-b98', 'JAMB', 'MAIN', '', '', 1997, 825, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c9157b53-e6d', 'q_com_786de782-013', 'JAMB', 'MAIN', '', '', 1997, 826, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_4f213f4f-c5d', 'CHM', 'OBJ', NULL, NULL, '200cm$^3$ each of 0.1M solutions of lead (II) trioxonitrate(V) and hydrochloric acid were mixed. Assuming that lead (II) chloride is completely insoluble, calculate the mass of lead (II) chloride that will be precipitated.
+
+[Pb = 207, Cl= 35.5, N = 14, O = 16]', '[{"key":"A","textMd":"2.78g"},{"key":"B","textMd":"5.56g"},{"key":"C","textMd":"8.34g"},{"key":"D","textMd":"11.12g"}]', 'A', 'First, we need to write the balanced chemical equation for the reaction;
+
+
+
+ Pb(NO$_3$)$_2$ + 2HCl &rarr; PbCl$_2$ + 2HNO$_3$
+
+
+
+ 1mole 2moles
+
+
+
+ Recall that n = $\frac{CV}{1000}$
+
+
+
+ n =$\frac{{0.1}\times{200}}{1000}$
+
+
+
+ n = 0.02 mole of Pb(NO$_3$)$_2$
+
+
+
+ Similarly, from the question, both HCl and Pb(NO$_3$)$_2$ have the same concentration as well as volume. This implies the number of moles of HCl will also be the same. i.e 0.02mole of HCl
+
+
+
+ However, from the balanced chemical equation, if 2moles of HCl reacted with 1mole of Pb(NO$_3$)$_2$
+
+
+
+ then, from the calculations 0.02 mole HCl will react with 0.01 mole Pb(NO$_3$)$_2$ (Based on the stoichiometry above, i.e half the number of moles of HCl)
+
+
+
+ This implies that HCl will first be used up in the reaction, as the reactant, hence it is called the limiting reagent. Consequently, it will form the basis of our calculation.
+
+
+
+ The reference will now be between HCl and the insoluble salt, which is PbCl$_2$.
+
+
+
+ So, if 2 moles of HCl &rarr; 1 mole of PbCl$_2$
+
+
+
+ 0.02moles HCl &rarr; 0.01mole PbCl$_2$
+
+
+
+ n = $\frac{mass}{Molar Mass}$
+
+
+
+ Molar mass of PbCl$_2$ = 207 + 2(35.5) = 278g/mol
+
+
+
+ n = $\frac{mass}{Molar Mass}$
+
+
+
+ m = n x M 
+
+
+
+ m = 0.01 x 278 = 2.78g', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.242Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_818c9bb0-450', 'q_chm_4f213f4f-c5d', 'JAMB', 'MAIN', '', '', 1999, 827, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_557bd354-351', 'CHM', 'OBJ', NULL, NULL, '56.00cm^{3} of a gas at S.T.P. weighed 0.11g. What is the vapour density of the gas?
+
+[Molar volume of a gas at S.T.P = 22.4dm^{3}]', '[{"key":"A","textMd":"11.00"},{"key":"B","textMd":"22.00"},{"key":"C","textMd":"33.00"},{"key":"D","textMd":"44.00"}]', 'B', '56.00cm^{3} of a gas at S.T.P weighed 0.11g
+
+Molar volume of the gas = 22.4dm3 = 22400cm3
+
+molar mass = (22400 x 0.11)/56
+
+molar mass = 2464/56 = 44
+
+Vapour density = Molar mass/2 = 44/2 = 22', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.242Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a57fa78-2ac', 'q_chm_557bd354-351', 'JAMB', 'MAIN', '', '', 1999, 828, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_42dc9a80-14d', 'q_chm_05bb8484-16f', 'JAMB', 'MAIN', '', '', 1999, 829, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2c4071c4-b82', 'q_chm_c69e43c3-cba', 'JAMB', 'MAIN', '', '', 1999, 830, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e38b0ce-6ed', 'q_chm_66f2e2ee-a21', 'JAMB', 'MAIN', '', '', 1999, 831, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_35d24a36-e44', 'CHM', 'OBJ', NULL, NULL, 'Mg(s) + 2HCl(aq) &rarr; MgCl2(aq) + H2(g)
+
+From the equation above, the mass of magnesium required to react with 250cm3 of 0.5M HCl is
+
+[Mg = 24]', '[{"key":"A","textMd":"0.3g"},{"key":"B","textMd":"1.5g"},{"key":"C","textMd":"2.4g"},{"key":"D","textMd":"3.0g"}]', 'B', 'Molar conc. =no.of moles／Vol in dm3
+
+Vol=250cm3= 0.25dm3
+
+Molar conc=0.5M
+
+No of moles=molar conc *Vol in dm3
+
+=0.5*0.25
+
+=0.125mole of HCl
+
+2moles of HCl &rarr; １Mole of Mg
+
+0.125 mole &rarr;(0.125*1)/2
+
+=0.0625mole of Mg
+
+Reacting mass=no of moles* molar mass
+
+Mg=24
+
+Mass=0.0625*24
+
+=1.5g', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.243Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec3ad6e7-73e', 'q_chm_35d24a36-e44', 'JAMB', 'MAIN', '', '', 1999, 832, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_5c7ed13e-521', 'MTH', 'OBJ', NULL, NULL, 'If y = 2xcos2x - sin2x, find $\frac{dy}{dx}$ when x = $\frac{&pi;}{4}$', '[{"key":"A","textMd":"π"},{"key":"B","textMd":"-π"},{"key":"C","textMd":"$\\frac{π}{2}$"},{"key":"D","textMd":"-$\\frac{π}{2}$"}]', 'B', 'y = 2x cos2x - sin2x
+
+$\frac{dy}{dx}$ = 2 cos2x +(-2x. 2sin2x) - 2cos2x
+
+= 2 cos2x - 2x sin2x - cos2x
+
+= -2x 2sin2x
+
+= -4 x ($\frac{&pi;}{4}$) sin2 x ($\frac{&pi;}{4}$)
+
+= -(&pi;) x 1 = - &pi;', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.243Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5cb61f3-6af', 'q_mth_5c7ed13e-521', 'JAMB', 'MAIN', '', '', 2000, 833, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e567e949-1b5', 'MTH', 'OBJ', NULL, NULL, 'A bowl is designed by revolving completely the area enclosed by y = x2 - 1, y = 3 and x ≥ 0 around the y-axis. What is the volume of this bowl?', '[{"key":"A","textMd":"7π cubic units"},{"key":"B","textMd":"15π/2 cubic units"},{"key":"C","textMd":"8π cubic units"},{"key":"D","textMd":"17π/2 cubic units"}]', 'B', '&int;30 &pi;(y+1) dy = &pi;[y2 + y30
+
+= &pi;(9/2 + 3) = 15&pi;/2', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.243Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_044703a4-fda', 'q_mth_e567e949-1b5', 'JAMB', 'MAIN', '', '', 2000, 834, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e79fbf81-b17', 'MTH', 'OBJ', NULL, NULL, 'If the volume of a hemisphere is increasing at a steady rate of 18&pi; m$^{3}$ s$^{-1}$, at what rate is its radius changing when its is 6m?', '[{"key":"A","textMd":"2.50m/s"},{"key":"B","textMd":"2.00 m/s"},{"key":"C","textMd":"0.25 m/s"},{"key":"D","textMd":"0.20 m/s"}]', 'C', '$V = \frac{2}{3} \pi r^{3}$
+
+
+
+ Given: $\frac{\mathrm d V}{\mathrm d t} = 18\pi m^{3} s^{-1}$
+
+
+
+ $\frac{\mathrm d V}{\mathrm d t} = \frac{\mathrm d V}{\mathrm d r} \times \frac{\mathrm d r}{\mathrm d t}$
+
+
+
+ $\frac{\mathrm d V}{\mathrm d r} = 2\pi r^{2}$
+
+
+
+ $18\pi = 2\pi r^{2} \times \frac{\mathrm d r}{\mathrm d t}$
+
+
+
+ $\frac{\mathrm d r}{\mathrm d t} = \frac{18\pi}{2\pi r^{2}} = \frac{9}{r^{2}}$
+
+
+
+ The rate of change of the radius when r = 6m,
+
+
+
+ $\frac{\mathrm d r}{\mathrm d t} = \frac{9}{6^{2}} = \frac{1}{4}$
+
+
+
+ = $0.25 ms^{-1}$', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.243Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b8dbda9-3a7', 'q_mth_e79fbf81-b17', 'JAMB', 'MAIN', '', '', 2000, 835, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d58a8f64-ed3', 'q_chm_96490a8f-e3c', 'JAMB', 'MAIN', '', '', 1999, 836, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_432e4a66-198', 'q_chm_15a1c545-7dd', 'JAMB', 'MAIN', '', '', 1999, 837, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_65ee17e4-843', 'CHM', 'OBJ', NULL, NULL, 'In order to remove one electron from a 3S orbital of gaseous sodium atom, about 496KJMol^{-1} of energy is required. This energy is referred to as', '[{"key":"A","textMd":"electron affinity"},{"key":"B","textMd":"ionization energy"},{"key":"C","textMd":"activation evergy"},{"key":"D","textMd":"electronegativity"}]', 'B', '', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.243Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_caf88ccf-d2a', 'q_chm_65ee17e4-843', 'JAMB', 'MAIN', '', '', 1999, 838, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd6ee0e6-b14', 'q_chm_1bf74c53-e64', 'JAMB', 'MAIN', '', '', 1999, 839, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7689d24a-872', 'q_chm_89aed3b9-c59', 'JAMB', 'MAIN', '', '', 1999, 840, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_36611077-fa2', 'CHM', 'OBJ', NULL, NULL, '1s^{2}, 2s^{2}, 2p^{6}, 3s^{2}, 3p^{6}, 3d^{7}, 4s^{2}
+
+An element with the electronic configuration above is a', '[{"key":"A","textMd":"non-metal"},{"key":"B","textMd":"metal"},{"key":"C","textMd":"transition element"},{"key":"D","textMd":"group two element"}]', 'C', '', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.244Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30b83214-a22', 'q_chm_36611077-fa2', 'JAMB', 'MAIN', '', '', 1999, 841, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2273dfa2-d0b', 'q_chm_db93d867-4af', 'JAMB', 'MAIN', '', '', 1999, 842, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_e2b25316-9a1', 'LIT', 'OBJ', NULL, NULL, 'Which of the following statements is true of Shakespeare&#39;s Macbeth', '[{"key":"A","textMd":"Macbeth is a wicked woman who does not love her husband"},{"key":"B","textMd":"The Birnam wood actually moved"},{"key":"C","textMd":"The tragedy of Macbeth is caused by Macbeth''s ambition and some other factors"},{"key":"D","textMd":"Macbeth is the only cause of his own tragedy"},{"key":"E","textMd":"The witches have only good news for Macbeth"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.244Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2207755-3c7', 'q_lit_e2b25316-9a1', 'JAMB', 'MAIN', '', '', 1979, 843, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6990033-b58', 'q_lit_5ba3eaa7-df5', 'JAMB', 'MAIN', '', '', 1979, 844, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_037adf3d-523', 'q_lit_9fcc1a9e-d7c', 'JAMB', 'MAIN', '', '', 1979, 845, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_eb94b2b6-2c4', 'LIT', 'OBJ', NULL, NULL, '&#39;Stream-side Exchange&#39; primarily shows J.P Clark&#39;s interest in', '[{"key":"A","textMd":"birds"},{"key":"B","textMd":"children"},{"key":"C","textMd":"trade"},{"key":"D","textMd":"rivers"},{"key":"E","textMd":"destiny"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.244Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_332490e5-8cd', 'q_lit_eb94b2b6-2c4', 'JAMB', 'MAIN', '', '', 1979, 846, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_250b39f5-0ab', 'LIT', 'OBJ', NULL, NULL, 'In &#39;The Call of the River Nun&#39;,&#39;O&#39;incomprehensible God!&#39; expresses the poet&#39;s', '[{"key":"A","textMd":"anger against God"},{"key":"B","textMd":"horror of God"},{"key":"C","textMd":"acceptance of God"},{"key":"D","textMd":"rejection of God"},{"key":"E","textMd":"inability to understand life"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.244Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_91a99429-555', 'q_lit_250b39f5-0ab', 'JAMB', 'MAIN', '', '', 1979, 847, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fa0fdb83-594', 'q_bio_f565af42-08c', 'JAMB', 'MAIN', '', '', 1980, 848, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe340a13-a5f', 'q_bio_59634bce-98e', 'JAMB', 'MAIN', '', '', 1980, 850, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_f0d5e549-d5e', 'LIT', 'OBJ', NULL, NULL, 'Kalu Uka&#39;s &#39;Earth to Earth&#39; is about one of the following', '[{"key":"A","textMd":"death"},{"key":"B","textMd":"urine"},{"key":"C","textMd":"flowers"},{"key":"D","textMd":"goddess of the Earth"},{"key":"E","textMd":"love"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.244Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e52b95d0-a32', 'q_lit_f0d5e549-d5e', 'JAMB', 'MAIN', '', '', 1979, 851, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_1951382e-c2d', 'LIT', 'OBJ', NULL, NULL, 'Dennis Brutus&#39; &#39;A Troubadour I Traverse&#39; is on the following', '[{"key":"A","textMd":"a poem of resistance against oppression"},{"key":"B","textMd":"a poem about a lost lover"},{"key":"C","textMd":"a poem about a journey of exploration"},{"key":"D","textMd":"a poem of satisfaction with one''s society"},{"key":"E","textMd":"none of the above"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.245Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d6b718a-f6f', 'q_lit_1951382e-c2d', 'JAMB', 'MAIN', '', '', 1979, 852, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_eb28fa18-f25', 'LIT', 'OBJ', NULL, NULL, 'In &#39;The Vultures&#39; the vultures are', '[{"key":"A","textMd":"birds of prey"},{"key":"B","textMd":"African hunters"},{"key":"C","textMd":"colonial masters"},{"key":"D","textMd":"vampires"},{"key":"E","textMd":"sacrificial animals"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.245Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_144659c8-400', 'q_lit_eb28fa18-f25', 'JAMB', 'MAIN', '', '', 1979, 853, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_80fc4106-9f7', 'LIT', 'OBJ', NULL, NULL, 'In &#39;The Duel&#39; the line &#39;And the swords clicked and scrapped,and the onsets sped&#39; indicates', '[{"key":"A","textMd":"the depth of their fatique"},{"key":"B","textMd":"the loftiness of their hopes"},{"key":"C","textMd":"the abjectness of their fears"},{"key":"D","textMd":"the fervour of their prayers"},{"key":"E","textMd":"the fierceness of the fight"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.245Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_532401bd-7a3', 'q_lit_80fc4106-9f7', 'JAMB', 'MAIN', '', '', 1979, 854, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_02bf5a5c-e27', 'LIT', 'OBJ', NULL, NULL, '&#39;The Sacrilege&#39; ends on a note of the complexity of', '[{"key":"A","textMd":"revenge"},{"key":"B","textMd":"ambition"},{"key":"C","textMd":"faith"},{"key":"D","textMd":"fate"},{"key":"E","textMd":"existence"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.245Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d9e3861-31e', 'q_lit_02bf5a5c-e27', 'JAMB', 'MAIN', '', '', 1979, 855, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46928d97-661', 'q_acc_c005827c-a12', 'JAMB', 'MAIN', '', '', 1994, 856, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_cc57fc7e-cad', 'LIT', 'OBJ', NULL, NULL, '&#39;The Choir master&#39;s Burial&#39; shows man', '[{"key":"A","textMd":"gratitude"},{"key":"B","textMd":"ingratitude"},{"key":"C","textMd":"devotion"},{"key":"D","textMd":"spineless"},{"key":"E","textMd":"courage"}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.245Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7aced5c-b10', 'q_lit_cc57fc7e-cad', 'JAMB', 'MAIN', '', '', 1979, 857, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cbc310f9-8f6', 'q_acc_0215e22e-e82', 'JAMB', 'MAIN', '', '', 1994, 858, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_cbba213a-b55', 'LIT', 'OBJ', NULL, NULL, 'In &#39;Wild Grapes&#39; the narrator says &#39;You see me celebrate two birthdays,And give myself out as two different ages because', '[{"key":"A","textMd":"she is reincarnated"},{"key":"B","textMd":"she has first declared a false age"},{"key":"C","textMd":"the incident of the poem begins a new chapter in her life"},{"key":"D","textMd":"the grapes are wilder than herself"},{"key":"E","textMd":"the grapes are older than herself"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.245Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6511ef1c-95d', 'q_lit_cbba213a-b55', 'JAMB', 'MAIN', '', '', 1979, 859, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_a784b389-157', 'LIT', 'OBJ', NULL, NULL, '&#39;Strange Meeting&#39; reveals the absurdity of', '[{"key":"A","textMd":"cowardice"},{"key":"B","textMd":"love"},{"key":"C","textMd":"hatred"},{"key":"D","textMd":"war"},{"key":"E","textMd":"friendship"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.245Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a4596fb6-c3e', 'q_lit_a784b389-157', 'JAMB', 'MAIN', '', '', 1979, 860, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_78bdbeb8-961', 'LIT', 'OBJ', NULL, NULL, 'Romeo and Juliet
+
+"O&#39;Romeo,Romeo!Wherefore art thou Romeo?
+
+Deny thy father and refuse thy father and refuse thy name"
+
+Juliet makes this statement because', '[{"key":"A","textMd":"she hates Romeo"},{"key":"B","textMd":"she hates Romeo''s father"},{"key":"C","textMd":"she is anxiuos to marry Romeo"},{"key":"D","textMd":"she finds the name Romeo unromantic"},{"key":"E","textMd":"she wants Romeo to bear a particular name"}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.247Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6e63386-040', 'q_lit_78bdbeb8-961', 'JAMB', 'MAIN', '', '', 1979, 861, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f351fc1c-74d', 'q_lit_b1edba16-a21', 'JAMB', 'MAIN', '', '', 1979, 862, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8796441a-140', 'q_acc_c38675a1-62c', 'JAMB', 'MAIN', '', '', 1994, 863, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9d043b0f-10c', 'q_lit_ace25e70-78c', 'JAMB', 'MAIN', '', '', 1979, 864, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_b973d881-be0', 'LIT', 'OBJ', NULL, NULL, 'The Concubine
+
+&#39;Ihuoma,my child&#39; Wigwe began at last,&#39;really i ought to have come here with more people,but i have avoided formalities because i want to spare myself any embarrassment.Formalities will come later if all goes well&#39;.
+
+Wigwe has come to Ihuoma in order to', '[{"key":"A","textMd":"marry her clandestinely"},{"key":"B","textMd":"gain her consent before coming with relations"},{"key":"C","textMd":"persuade her to marry his own son"},{"key":"D","textMd":"dissuade her from marrying his own son"},{"key":"E","textMd":"inquire about her health"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.248Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c637e88b-27b', 'q_lit_b973d881-be0', 'JAMB', 'MAIN', '', '', 1979, 865, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_f5607d2e-1a1', 'LIT', 'OBJ', NULL, NULL, 'In &#39;The Executioner&#39;s Dream&#39;,the first line &#39;I dream I saw an eye,a pretty eye&#39; is', '[{"key":"A","textMd":"ironical"},{"key":"B","textMd":"complimentary"},{"key":"C","textMd":"exclamatory"},{"key":"D","textMd":"rhetorical"},{"key":"E","textMd":"interrogatory"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.248Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_562f8d19-44f', 'q_lit_f5607d2e-1a1', 'JAMB', 'MAIN', '', '', 1979, 866, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54be15f3-e7b', 'q_acc_7fbb7b6d-24a', 'JAMB', 'MAIN', '', '', 1994, 867, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_784360ec-0b8', 'q_acc_c8163e4f-f98', 'JAMB', 'MAIN', '', '', 1994, 868, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_39b37202-573', 'q_acc_5b6ebde8-d44', 'JAMB', 'MAIN', '', '', 1994, 869, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b740cc92-9fc', 'q_acc_136a0445-3ef', 'JAMB', 'MAIN', '', '', 1994, 870, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9a754a5-7b6', 'q_acc_0937fd67-b21', 'JAMB', 'MAIN', '', '', 1994, 871, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71eae7d4-000', 'q_acc_40824c24-d7a', 'JAMB', 'MAIN', '', '', 1994, 872, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e928c218-5f8', 'q_acc_0fa6773f-f27', 'JAMB', 'MAIN', '', '', 1994, 873, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ef23ab01-f2b', 'q_acc_7558b9c1-b08', 'JAMB', 'MAIN', '', '', 1995, 874, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_912ff881-d1a', 'q_acc_502accc0-5ab', 'JAMB', 'MAIN', '', '', 1995, 875, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_643071c4-33e', 'q_acc_5d47a01a-15a', 'JAMB', 'MAIN', '', '', 1995, 876, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b216e0ea-1d2', 'q_acc_0efbb57a-2b0', 'JAMB', 'MAIN', '', '', 1995, 877, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_36500009-9ca', 'q_acc_90c83d07-4d1', 'JAMB', 'MAIN', '', '', 1995, 878, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_9a267e46-2d7', 'LIT', 'OBJ', NULL, NULL, 'In Birago Diop&#39;s &#39;Vanity&#39;,these two lines &#39;Sad complaining voices of beggars
+
+Who indeed will hear them without laughter?&#39;contain', '[{"key":"A","textMd":"an exaggeration"},{"key":"B","textMd":"a hyperbole"},{"key":"C","textMd":"a paradox"},{"key":"D","textMd":"an understatement"},{"key":"E","textMd":"an illogicallity"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.249Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_09596857-c30', 'q_lit_9a267e46-2d7', 'JAMB', 'MAIN', '', '', 1979, 879, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_c4391bc4-b4e', 'LIT', 'OBJ', NULL, NULL, 'In &#39;Telephone Conversation&#39;, the tone of the question &#39;You mean-like plain or milk chocolate? is', '[{"key":"A","textMd":"sarcastic"},{"key":"B","textMd":"complimentary"},{"key":"C","textMd":"admissive"},{"key":"D","textMd":"pleading"},{"key":"E","textMd":"commanding"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.249Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c06d414f-e96', 'q_lit_c4391bc4-b4e', 'JAMB', 'MAIN', '', '', 1979, 880, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_4a304278-4b6', 'LIT', 'OBJ', NULL, NULL, 'In &#39;Night&#39;,Soyinka describes night as', '[{"key":"A","textMd":"horrifying"},{"key":"B","textMd":"terrifying"},{"key":"C","textMd":"protective"},{"key":"D","textMd":"soothing"},{"key":"E","textMd":"both protective and terrifying"}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.249Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f9c4655-5f6', 'q_lit_4a304278-4b6', 'JAMB', 'MAIN', '', '', 1979, 881, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_4c1be01d-9b5', 'LIT', 'OBJ', NULL, NULL, 'Modern African Stories
+
+In Alex la Guma&#39;s A Matter of Taste, it is a matter of taste to eat exactly what you want because', '[{"key":"A","textMd":"that is your own favourite choice"},{"key":"B","textMd":"you can afford it"},{"key":"C","textMd":"friends can always get it for you"},{"key":"D","textMd":"you can always have it as bonus at work"},{"key":"E","textMd":"your taste is always available"}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.249Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bfb4b6e9-e63', 'q_lit_4c1be01d-9b5', 'JAMB', 'MAIN', '', '', 1979, 882, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f40342ef-dec', 'q_lit_f23f75d1-be2', 'JAMB', 'MAIN', '', '', 1979, 883, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_22cff6d4-d48', 'q_lit_4e2c241c-459', 'JAMB', 'MAIN', '', '', 1979, 884, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5c5068f2-da1', 'q_acc_60793ca3-5ef', 'JAMB', 'MAIN', '', '', 1995, 885, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e4e4fe6-3c0', 'q_lit_360dfd03-209', 'JAMB', 'MAIN', '', '', 1979, 886, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_517489a2-393', 'q_acc_a1e1120f-ddc', 'JAMB', 'MAIN', '', '', 1995, 887, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1f57893-dcb', 'q_acc_8b788119-c99', 'JAMB', 'MAIN', '', '', 1995, 888, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f35d83d8-19e', 'q_acc_076cdf66-e23', 'JAMB', 'MAIN', '', '', 1995, 889, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_64aaadd3-5e8', 'q_acc_bb0a9a3c-af7', 'JAMB', 'MAIN', '', '', 1995, 890, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_daad8100-760', 'q_acc_649d1d0a-6b3', 'JAMB', 'MAIN', '', '', 1995, 891, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7cd3c052-f4f', 'q_acc_30475402-323', 'JAMB', 'MAIN', '', '', 1995, 892, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb22c7c7-519', 'q_acc_f961be3f-96f', 'JAMB', 'MAIN', '', '', 1995, 893, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a3ad18a0-e8e', 'q_acc_470ce365-8f1', 'JAMB', 'MAIN', '', '', 1995, 894, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf75fb12-6b9', 'q_acc_f31b0696-fd1', 'JAMB', 'MAIN', '', '', 1995, 895, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d32fc0e-96e', 'q_acc_7324802b-f6b', 'JAMB', 'MAIN', '', '', 1995, 896, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7e0a6c5-cf4', 'q_acc_93a434c6-7ca', 'JAMB', 'MAIN', '', '', 1995, 897, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82ffbe88-0da', 'q_acc_9347db01-416', 'JAMB', 'MAIN', '', '', 1995, 898, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_29d05c56-f51', 'q_acc_f049c36b-47a', 'JAMB', 'MAIN', '', '', 1995, 900, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d9f339f-a6e', 'q_acc_536ec074-908', 'JAMB', 'MAIN', '', '', 1995, 901, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be54e252-e2f', 'q_acc_b1cdf2e3-dfa', 'JAMB', 'MAIN', '', '', 1995, 902, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2c85622f-d2f', 'q_acc_540a6bad-390', 'JAMB', 'MAIN', '', '', 1995, 903, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_816b484d-ee2', 'q_lit_03d91ff9-02f', 'JAMB', 'MAIN', '', '', 1979, 904, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_b8960a4c-832', 'LIT', 'OBJ', NULL, NULL, 'Mtchali&#39;s &#39;Nightfall in Soweto&#39;is about one of the following', '[{"key":"A","textMd":"moonlight play at night"},{"key":"B","textMd":"disease that attacks the body"},{"key":"C","textMd":"a man fighting against a dangerous animal"},{"key":"D","textMd":"an animal attacking a helpless man"},{"key":"E","textMd":"a wicked man opressing a helpless man"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.253Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3c68df0-f6a', 'q_lit_b8960a4c-832', 'JAMB', 'MAIN', '', '', 1979, 905, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c781fd9e-9e1', 'q_lit_17e8f834-8f9', 'JAMB', 'MAIN', '', '', 1979, 906, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_1995fa9d-8ba', 'LIT', 'OBJ', NULL, NULL, 'Peter Abraham&#39;s Mine Boy is about one of the following', '[{"key":"A","textMd":"opression through labour"},{"key":"B","textMd":"the dignity of labour"},{"key":"C","textMd":"happy childhood"},{"key":"D","textMd":"conflict of the culture"},{"key":"E","textMd":"none of the above"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.253Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7cca5a45-249', 'q_lit_1995fa9d-8ba', 'JAMB', 'MAIN', '', '', 1979, 907, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a111f18a-ccd', 'q_lit_0a67044a-b79', 'JAMB', 'MAIN', '', '', 1979, 908, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_6adb0f86-e05', 'LIT', 'OBJ', NULL, NULL, 'Our attitude to the hero of George Elliot&#39;s Silas Marner is one of', '[{"key":"A","textMd":"contempt"},{"key":"B","textMd":"fear"},{"key":"C","textMd":"sympathy"},{"key":"D","textMd":"hatred"},{"key":"E","textMd":"none of the above"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.253Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bddf970e-449', 'q_lit_6adb0f86-e05', 'JAMB', 'MAIN', '', '', 1979, 909, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_9c9b48a4-604', 'LIT', 'OBJ', NULL, NULL, 'Kenneth Kaunda&#39;s Zambia Shall Be Free is a non-fictional work because', '[{"key":"A","textMd":"it is about politics"},{"key":"B","textMd":"it has no characters"},{"key":"C","textMd":"it evokes no feelings"},{"key":"D","textMd":"it is not written by a novelist"},{"key":"E","textMd":"it deals with real life events"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.253Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c8bec71c-027', 'q_lit_9c9b48a4-604', 'JAMB', 'MAIN', '', '', 1979, 910, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3369cc5a-344', 'q_lit_bfadd7a8-e96', 'JAMB', 'MAIN', '', '', 1979, 911, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ef97617-a1f', 'q_acc_78cd8796-cbc', 'JAMB', 'MAIN', '', '', 1995, 912, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_172832eb-092', 'q_lit_23020952-f95', 'JAMB', 'MAIN', '', '', 1979, 913, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f9a51335-ad7', 'q_acc_6ed9acac-9b1', 'JAMB', 'MAIN', '', '', 1995, 914, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_824868b7-43a', 'q_acc_7cbfebeb-c44', 'JAMB', 'MAIN', '', '', 1995, 915, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_f204a435-21a', 'LIT', 'OBJ', NULL, NULL, 'Kongi&#39;s Harvest', '[{"key":"A","textMd":"Kongi is a democratic ruler"},{"key":"B","textMd":"Kongi is a socialist"},{"key":"C","textMd":"Kongi is a dictator"},{"key":"D","textMd":"Kongi is a respecter of tradition"},{"key":"E","textMd":"none of the above"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.254Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8575a8c-782', 'q_lit_f204a435-21a', 'JAMB', 'MAIN', '', '', 1980, 917, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19ca3ee3-268', 'q_lit_216e6662-96e', 'JAMB', 'MAIN', '', '', 1980, 918, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_gov_2703cf9c-69f', 'GOV', 'OBJ', NULL, NULL, 'The Barclay&#39;s Bank and the British Petroleum Company in Nigeria were nationalised in the late 1970&#39;s for transacting business with', '[{"key":"A","textMd":"France"},{"key":"B","textMd":"South Africa"},{"key":"C","textMd":"Portugal"},{"key":"D","textMd":"Libya"}]', 'B', 'The Barclays Bank and the British Petroleum Company in Nigeria were nationalized in the late 1970s for transacting business with South Africa.
+
+
+
+It was Obasanjo&#39;s Administration that chased Britain&#39;s arrogance over Zimbabwe&#39;s Independence.', 'gov/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.254Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d462d720-ce7', 'q_gov_2703cf9c-69f', 'JAMB', 'MAIN', '', '', 2001, 919, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_536d6ae6-844', 'q_gov_8e313adb-62b', 'JAMB', 'MAIN', '', '', 2001, 920, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_gov_6ee8d8fd-630', 'GOV', 'OBJ', NULL, NULL, 'Nigeria&#39;s recognition of the Popular Movement for the Liberation of Angola to lead that country was made under', '[{"key":"A","textMd":"General Yakubu Gowon"},{"key":"B","textMd":"General Murtala Mohammed"},{"key":"C","textMd":"General Muhammadu Buhari"},{"key":"D","textMd":"General Ibrahim Babangida"}]', 'B', 'Nigeria&#39;s recognition of the popular movement for the liberation of Angola to lead that country was made under General Murtala Muhammed.
+
+
+
+According to J. U Anyaele (1994) Martala&#39;s administration&#39;s recognition of Agostintion Neto&#39;s popular movement for the liberation of Angola (MPLA) at the expenses of us and South Africa&#39;s support of UNITA and FNLA played a decisive role in Angolan independence"', 'gov/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.255Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a71a257b-7ea', 'q_gov_6ee8d8fd-630', 'JAMB', 'MAIN', '', '', 2001, 921, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9678da94-944', 'q_gov_f5ac9e3c-481', 'JAMB', 'MAIN', '', '', 2001, 922, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aea5e6dd-982', 'q_gov_aaa27ff2-579', 'JAMB', 'MAIN', '', '', 2001, 923, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_gov_7151aa22-ce5', 'GOV', 'OBJ', NULL, NULL, 'During the Civil War, the major power that expressed moral support for Biafra&#39;s self-determination was', '[{"key":"A","textMd":"France"},{"key":"B","textMd":"China"},{"key":"C","textMd":"the United States"},{"key":"D","textMd":"Great Britain"}]', 'A', 'During the Civil War, the major power that expressed moral support for Biafra&#39;s self determination was France.
+
+
+
+France gave both financial and material assistance to Biafra.', 'gov/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.255Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4247d98a-d6f', 'q_gov_7151aa22-ce5', 'JAMB', 'MAIN', '', '', 2001, 924, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_gov_563eba3d-570', 'GOV', 'OBJ', NULL, NULL, 'Nigeria&#39;s withdrawal from the Edinburgh Commonwealth Games in July 1986 was in protest against British', '[{"key":"A","textMd":"support for UNITA rebels in Angola"},{"key":"B","textMd":"supply of arms to Rhodesia"},{"key":"C","textMd":"failure to impose sanctions on South Africa"},{"key":"D","textMd":"negative utterances on Nigeria"}]', 'C', 'Nigeria&#39;s withdrawal from the Edinburgh Commonwealth Games in July 1986 was in protest against British failure to impose sanctions on South Africa.
+
+
+
+
+
+She, Britain did not support but in Apartheid regime in South Africa.', 'gov/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.255Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d547c43-d7e', 'q_gov_563eba3d-570', 'JAMB', 'MAIN', '', '', 2001, 925, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8438aeac-886', 'q_mth_f50f1df0-512', 'JAMB', 'MAIN', '', '', 2000, 926, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a7f92d99-588', 'q_gov_012f7e63-96f', 'JAMB', 'MAIN', '', '', 2001, 927, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8886bb30-bed', 'q_gov_3198646e-d6f', 'JAMB', 'MAIN', '', '', 2001, 928, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8428159c-3b1', 'q_geo_47c47bfd-cbe', 'JAMB', 'MAIN', '', '', 1999, 929, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fbe97032-605', 'q_geo_4e7a58d8-efe', 'JAMB', 'MAIN', '', '', 1999, 930, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c933484-245', 'q_geo_23c7fb1a-6c5', 'JAMB', 'MAIN', '', '', 1999, 931, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6cbe7ee6-7e5', 'q_geo_82cbc906-df2', 'JAMB', 'MAIN', '', '', 1999, 932, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5f6cebd5-88a', 'q_geo_e4182766-f89', 'JAMB', 'MAIN', '', '', 1999, 933, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ddc2145-343', 'q_geo_13457671-eee', 'JAMB', 'MAIN', '', '', 1999, 934, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f20d47a-b26', 'q_geo_6c7ba748-3c2', 'JAMB', 'MAIN', '', '', 1999, 935, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59d8132a-c36', 'q_geo_5b630251-529', 'JAMB', 'MAIN', '', '', 1999, 936, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9f6dd854-94c', 'q_geo_7ae45148-07e', 'JAMB', 'MAIN', '', '', 1999, 937, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_27fafff5-4a0', 'q_geo_cf619d78-4af', 'JAMB', 'MAIN', '', '', 1999, 938, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0de0da4c-2c1', 'q_geo_c780e5a7-5a9', 'JAMB', 'MAIN', '', '', 1999, 939, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5404e05b-6fe', 'q_geo_ea7b9c70-35d', 'JAMB', 'MAIN', '', '', 1999, 940, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_834b0dca-744', 'q_geo_6a0a9864-c52', 'JAMB', 'MAIN', '', '', 1999, 941, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8dde678f-219', 'q_geo_8bbef401-b46', 'JAMB', 'MAIN', '', '', 1999, 942, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1466ab53-c9f', 'q_geo_d0237e17-05e', 'JAMB', 'MAIN', '', '', 1999, 943, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1cb696f-997', 'q_geo_2e156805-980', 'JAMB', 'MAIN', '', '', 1999, 944, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_73aeaa34-82a', 'q_geo_ba5f63d3-c49', 'JAMB', 'MAIN', '', '', 1999, 945, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f49bfed1-4c3', 'q_geo_a8e84737-d00', 'JAMB', 'MAIN', '', '', 1999, 946, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac48514c-3a4', 'q_acc_df412ba4-91d', 'JAMB', 'MAIN', '', '', 1995, 947, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b7308b52-d7b', 'q_acc_c777fda0-ce4', 'JAMB', 'MAIN', '', '', 1995, 948, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_01cf24ac-81f', 'q_acc_dd4e84e2-fc6', 'JAMB', 'MAIN', '', '', 1995, 949, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c895aec8-55d', 'q_geo_a2a92d9c-f2b', 'JAMB', 'MAIN', '', '', 1999, 950, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_geo_29739749-2d1', 'GEO', 'OBJ', NULL, NULL, 'The population of a certain country was observed to be 46 million males and 41 million females within a land area of about 173,000km^{2}. What is the average density of the population?', '[{"key":"A","textMd":"503 persons per km^{2}"},{"key":"B","textMd":"351 persons per km^{2}"},{"key":"C","textMd":"266 persons per km^{2}"},{"key":"D","textMd":"237 persons per km^{2}"}]', 'A', '', 'geo/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.257Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6af2812-cf0', 'q_geo_29739749-2d1', 'JAMB', 'MAIN', '', '', 1999, 951, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a5f90c9-592', 'q_geo_e0278ad8-b05', 'JAMB', 'MAIN', '', '', 1999, 952, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b8bfdc3-890', 'q_geo_2ad99f44-cbb', 'JAMB', 'MAIN', '', '', 1999, 953, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f633a42f-5f9', 'q_geo_b15a574f-98e', 'JAMB', 'MAIN', '', '', 1999, 954, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a4b0ed62-14c', 'q_geo_d5d9f2dc-9b5', 'JAMB', 'MAIN', '', '', 1999, 955, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c827a70-f0d', 'q_geo_b477486d-1e8', 'JAMB', 'MAIN', '', '', 1999, 956, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0cc7ea6f-eb1', 'q_geo_151b0510-378', 'JAMB', 'MAIN', '', '', 1999, 957, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4db5dd59-f9c', 'q_geo_6577a04e-0e9', 'JAMB', 'MAIN', '', '', 1999, 958, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e63c7e2-03f', 'q_geo_5b312086-52a', 'JAMB', 'MAIN', '', '', 1999, 959, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00d39194-70a', 'q_gov_9e7d36fa-85d', 'JAMB', 'MAIN', '', '', 2001, 960, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b65ebd2c-683', 'q_gov_b02adc4e-872', 'JAMB', 'MAIN', '', '', 2002, 961, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7383994-2f0', 'q_geo_d8ea2bb2-686', 'JAMB', 'MAIN', '', '', 1999, 962, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_44885aa1-94c', 'q_gov_c43664a0-a2c', 'JAMB', 'MAIN', '', '', 2002, 963, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c528f6fb-480', 'q_geo_ee508c2b-6c5', 'JAMB', 'MAIN', '', '', 1999, 964, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_abc8a8c2-ef7', 'q_geo_e683599c-2c3', 'JAMB', 'MAIN', '', '', 1999, 965, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf2a9703-1f6', 'q_geo_83b53b86-5a4', 'JAMB', 'MAIN', '', '', 1999, 966, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f70861f2-b2c', 'q_gov_b8930147-329', 'JAMB', 'MAIN', '', '', 2002, 967, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6732c651-d6c', 'q_geo_9eefc944-b80', 'JAMB', 'MAIN', '', '', 1999, 968, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a683909c-7fb', 'q_geo_97419d9d-7f1', 'JAMB', 'MAIN', '', '', 1999, 969, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2e032fd-01d', 'q_gov_98fff342-95f', 'JAMB', 'MAIN', '', '', 2002, 970, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_53aa2a79-470', 'q_geo_c63a0dc2-b2b', 'JAMB', 'MAIN', '', '', 1999, 971, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1361e0d8-b29', 'q_geo_660dc986-02b', 'JAMB', 'MAIN', '', '', 1999, 972, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04912ad4-d25', 'q_geo_dbc9c87a-bb7', 'JAMB', 'MAIN', '', '', 1999, 973, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5719ec6-3d9', 'q_geo_0da7e0e2-9d0', 'JAMB', 'MAIN', '', '', 1999, 974, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6298da4f-5ba', 'q_geo_47c9900a-bc1', 'JAMB', 'MAIN', '', '', 1999, 975, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_730f8a86-d46', 'q_gov_b845c3ee-02d', 'JAMB', 'MAIN', '', '', 2002, 976, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_418752dd-357', 'q_gov_4aa5e5be-101', 'JAMB', 'MAIN', '', '', 2002, 977, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_436d2d4e-2dc', 'q_acc_fc8247ac-126', 'JAMB', 'MAIN', '', '', 1995, 978, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84ce78a9-b88', 'q_gov_f0790fbe-92a', 'JAMB', 'MAIN', '', '', 2002, 979, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f23391db-6ea', 'q_gov_19bf6532-ee7', 'JAMB', 'MAIN', '', '', 2002, 980, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5826374-12f', 'q_geo_0422bb0d-ab7', 'JAMB', 'MAIN', '', '', 2000, 981, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_185da5f5-b47', 'q_geo_9eaf8b9c-9e3', 'JAMB', 'MAIN', '', '', 2000, 982, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_153a9cc4-452', 'q_geo_b2b28d4a-417', 'JAMB', 'MAIN', '', '', 2000, 983, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa3398f5-311', 'q_acc_153df285-93c', 'JAMB', 'MAIN', '', '', 1995, 984, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_558a8439-601', 'q_gov_a199eeb7-ce6', 'JAMB', 'MAIN', '', '', 2002, 985, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98aefc28-323', 'q_gov_3c3000d6-82e', 'JAMB', 'MAIN', '', '', 2002, 986, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a7274e3-389', 'q_gov_5d5438df-4f3', 'JAMB', 'MAIN', '', '', 2002, 987, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ae9580b-c58', 'q_gov_68d9414f-17a', 'JAMB', 'MAIN', '', '', 2002, 988, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2c02088b-ea0', 'q_gov_74cb7f85-218', 'JAMB', 'MAIN', '', '', 2002, 989, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6bf28a3-917', 'q_acc_1e208bbb-dbe', 'JAMB', 'MAIN', '', '', 1995, 990, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b5ed2f6b-53e', 'q_crs_d2acea8f-579', 'JAMB', 'MAIN', '', '', 1979, 991, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4f1828de-fc6', 'q_gov_ffda28c0-9d3', 'JAMB', 'MAIN', '', '', 2002, 992, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e645ef46-827', 'q_crs_363b8913-0d0', 'JAMB', 'MAIN', '', '', 1979, 993, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ca0a5e89-879', 'q_gov_6cd1eea2-be4', 'JAMB', 'MAIN', '', '', 2002, 994, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f21c70e7-10d', 'q_gov_4bc46580-81d', 'JAMB', 'MAIN', '', '', 2002, 995, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c135c96-4f1', 'q_crs_5567d3eb-512', 'JAMB', 'MAIN', '', '', 1979, 996, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_786e8912-79c', 'q_gov_f93f0240-331', 'JAMB', 'MAIN', '', '', 2002, 997, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_gov_8772c7f9-842', 'GOV', 'OBJ', NULL, NULL, 'In Nigeria,the Council of State was first created by', '[{"key":"A","textMd":"General Murtala Muhammed"},{"key":"B","textMd":"General Olusegun Obasanjo"},{"key":"C","textMd":"Major-General Aguiyi Ironsi"},{"key":"D","textMd":"General Yakubu Gowon"}]', 'A', 'In Nigeria, the Council of State was created by General Murtala Muhammed which is generally referred to as general Murtala Muhammed and General Murtala Muhammed and General Olusegun Obasanjo regime as Obasanjo was second in command before the assassination of General Murtala Muhammed in 1976.
+
+
+
+The structure of this government was as follows:
+
+
+
+1. Supreme Military Council (SMC)
+
+
+
+2. National Council of States
+
+
+
+3. Civil Service
+
+
+
+4. Judiciary
+
+
+
+5. The State Governors who were placed under the control of the Chief of Staff Supreme Military Headquarters.
+
+
+
+6. The Federal executive Council the Structure of Military Government from 1966-1975 was as follows:
+
+
+
+1. Supreme Military Council (SMC)
+
+
+
+2. Federal Executive Council
+
+
+
+3. Advisory Judicial Committee and
+
+
+
+4. The Civil Service.', 'gov/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.261Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a36a9d91-d3b', 'q_gov_8772c7f9-842', 'JAMB', 'MAIN', '', '', 2002, 998, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d4891e0-341', 'q_crs_e09fb133-8cb', 'JAMB', 'MAIN', '', '', 1979, 999, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c1a21bdf-015', 'q_acc_5f925844-25c', 'JAMB', 'MAIN', '', '', 1995, 1000, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1cb77f7-7ed', 'q_acc_1c3c748a-8a5', 'JAMB', 'MAIN', '', '', 1995, 1001, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1423b555-021', 'q_crs_1b889c38-86e', 'JAMB', 'MAIN', '', '', 1979, 1002, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf108f19-48d', 'q_gov_b1a41aae-acd', 'JAMB', 'MAIN', '', '', 2002, 1003, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e91623ce-3cd', 'q_crs_52924d68-ddb', 'JAMB', 'MAIN', '', '', 1979, 1004, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_016708ab-3fe', 'q_crs_afb6d9b7-ee8', 'JAMB', 'MAIN', '', '', 1979, 1005, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7887470b-203', 'q_acc_70a8ccb0-8f5', 'JAMB', 'MAIN', '', '', 1995, 1006, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_366f580e-fc4', 'q_crs_9538b72e-e31', 'JAMB', 'MAIN', '', '', 1979, 1007, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a35e4a8e-5ac', 'q_crs_bc2a9244-708', 'JAMB', 'MAIN', '', '', 1979, 1008, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d62fd845-255', 'q_crs_d33a04bd-f40', 'JAMB', 'MAIN', '', '', 1979, 1009, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ef23b18-34f', 'q_crs_9acf31e8-d05', 'JAMB', 'MAIN', '', '', 1979, 1010, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7e1bbf0-607', 'q_crs_dae3fce6-43b', 'JAMB', 'MAIN', '', '', 1979, 1011, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6bd4285a-24e', 'q_crs_d45a1bc2-e52', 'JAMB', 'MAIN', '', '', 1979, 1012, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d140316c-b31', 'q_crs_9b089717-738', 'JAMB', 'MAIN', '', '', 1979, 1013, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_80e3f054-a02', 'q_acc_290c2e67-5a9', 'JAMB', 'MAIN', '', '', 1995, 1014, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c69dbb0e-840', 'q_crs_ac8a2d5b-b50', 'JAMB', 'MAIN', '', '', 1979, 1015, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_baf355d5-bf9', 'q_acc_fd06adaf-5b2', 'JAMB', 'MAIN', '', '', 1995, 1016, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_718e3aa7-9f5', 'q_gov_89a5bbe5-abc', 'JAMB', 'MAIN', '', '', 2002, 1017, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3e7c0cc-7a1', 'q_gov_759c3faa-ba0', 'JAMB', 'MAIN', '', '', 2002, 1018, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b06d03b-10a', 'q_crs_a4478757-f5e', 'JAMB', 'MAIN', '', '', 1979, 1019, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c22e2f34-b2d', 'q_crs_95d681ff-a6f', 'JAMB', 'MAIN', '', '', 1979, 1020, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e58236c3-1ee', 'q_gov_cd645598-786', 'JAMB', 'MAIN', '', '', 2002, 1021, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54a6e2fd-ac9', 'q_crs_bf9fe8dd-ebb', 'JAMB', 'MAIN', '', '', 1979, 1022, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_956404ef-883', 'q_gov_8af2df74-36b', 'JAMB', 'MAIN', '', '', 2002, 1023, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4afd225e-d86', 'q_gov_724c1584-ecd', 'JAMB', 'MAIN', '', '', 2002, 1024, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e329eb19-076', 'q_geo_4af12249-cf0', 'JAMB', 'MAIN', '', '', 2000, 1025, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c5b54b6-f29', 'q_gov_c2a37128-dd0', 'JAMB', 'MAIN', '', '', 2002, 1026, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f715927-c25', 'q_gov_ed2a73b3-a68', 'JAMB', 'MAIN', '', '', 2002, 1027, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1c35656-ebc', 'q_gov_f102f648-8a2', 'JAMB', 'MAIN', '', '', 2002, 1028, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9cff7419-6da', 'q_gov_fe96f956-296', 'JAMB', 'MAIN', '', '', 2002, 1029, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d7a4df7-664', 'q_gov_4b26645f-0b5', 'JAMB', 'MAIN', '', '', 2002, 1030, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b3e1be91-b29', 'q_geo_de8e38fb-592', 'JAMB', 'MAIN', '', '', 2000, 1031, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06185883-fb6', 'q_gov_b204d418-999', 'JAMB', 'MAIN', '', '', 2002, 1032, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a887bdce-5bf', 'q_acc_bba9c605-285', 'JAMB', 'MAIN', '', '', 1995, 1033, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9f3a9040-4a7', 'q_gov_56380e0b-7d5', 'JAMB', 'MAIN', '', '', 2002, 1034, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_965893ea-189', 'q_gov_13d2a788-10f', 'JAMB', 'MAIN', '', '', 2002, 1035, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3a0978d-685', 'q_gov_cd139945-6ae', 'JAMB', 'MAIN', '', '', 2002, 1036, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd475af6-bc0', 'q_crs_edb79fd4-d75', 'JAMB', 'MAIN', '', '', 1979, 1037, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a90c670-937', 'q_geo_25fa45d6-228', 'JAMB', 'MAIN', '', '', 2000, 1038, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a2e99582-fad', 'q_geo_da15ea77-733', 'JAMB', 'MAIN', '', '', 2000, 1039, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cab3299f-99a', 'q_gov_6ae3eac9-039', 'JAMB', 'MAIN', '', '', 2002, 1040, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f61ac42-890', 'q_geo_0804e857-791', 'JAMB', 'MAIN', '', '', 2000, 1041, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e0653a18-fe6', 'q_geo_c9c10a0f-681', 'JAMB', 'MAIN', '', '', 2000, 1042, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6dcc896f-c9c', 'q_geo_b320c755-ae1', 'JAMB', 'MAIN', '', '', 2000, 1043, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a4ce5c6-736', 'q_geo_5ac5c249-07f', 'JAMB', 'MAIN', '', '', 2000, 1044, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6eed3ff8-e06', 'q_crs_d822a0cd-49e', 'JAMB', 'MAIN', '', '', 1980, 1045, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84153696-aab', 'q_geo_0876b142-735', 'JAMB', 'MAIN', '', '', 2000, 1046, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8ba34cc5-cb0', 'q_mth_3b0a9350-c17', 'JAMB', 'MAIN', '', '', 2000, 1047, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5f2fefe7-38d', 'q_crs_53d535bc-777', 'JAMB', 'MAIN', '', '', 1980, 1048, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_878cd8ea-356', 'q_geo_9c40cdb5-d99', 'JAMB', 'MAIN', '', '', 2000, 1049, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0957667-b17', 'q_mth_a176f9ed-83e', 'JAMB', 'MAIN', '', '', 2000, 1050, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0956bfc3-46b', 'q_acc_012ce75e-b7e', 'JAMB', 'MAIN', '', '', 1995, 1051, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1e51867d-85f', 'q_gov_967b61da-530', 'JAMB', 'MAIN', '', '', 2002, 1052, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7e6b4374-399', 'q_geo_daac3999-730', 'JAMB', 'MAIN', '', '', 2000, 1053, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_365cc86a-6e0', 'q_geo_efcf3011-6f6', 'JAMB', 'MAIN', '', '', 2000, 1054, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0cf5375f-489', 'q_gov_0a12af68-808', 'JAMB', 'MAIN', '', '', 2002, 1055, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f95d82a-485', 'q_crs_ed5f24b1-ab1', 'JAMB', 'MAIN', '', '', 1980, 1056, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_97beb380-d23', 'q_gov_6f5132c1-532', 'JAMB', 'MAIN', '', '', 2002, 1057, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc116c74-064', 'q_mth_2dfe662f-f72', 'JAMB', 'MAIN', '', '', 2000, 1058, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c9eac95f-af3', 'q_acc_a22434a9-1bf', 'JAMB', 'MAIN', '', '', 1995, 1059, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd098b98-db6', 'q_crs_858e70e6-99a', 'JAMB', 'MAIN', '', '', 1980, 1060, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4c2c8c0-894', 'q_geo_9e4bb8dd-e43', 'JAMB', 'MAIN', '', '', 2000, 1061, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a6085a7b-747', 'q_gov_0f604891-266', 'JAMB', 'MAIN', '', '', 2002, 1062, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c0de632-653', 'q_crs_83b43003-c9f', 'JAMB', 'MAIN', '', '', 1980, 1063, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dca58930-432', 'q_geo_d6580e25-5d2', 'JAMB', 'MAIN', '', '', 2000, 1064, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d14a5d19-f5f', 'q_geo_be555dd4-77a', 'JAMB', 'MAIN', '', '', 2000, 1065, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43aca57d-943', 'q_geo_30d3893e-2ed', 'JAMB', 'MAIN', '', '', 2000, 1066, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f0d561e-b3a', 'q_crs_262cff4d-e43', 'JAMB', 'MAIN', '', '', 1980, 1067, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8e08b1f-f32', 'q_geo_ed6a5f67-42f', 'JAMB', 'MAIN', '', '', 2000, 1068, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14c1de62-7a6', 'q_geo_2f8c9edb-69f', 'JAMB', 'MAIN', '', '', 2000, 1069, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b3a1e91c-4b9', 'q_crs_154d9974-89c', 'JAMB', 'MAIN', '', '', 1980, 1070, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0c1e3b09-bc5', 'q_geo_731695f9-62c', 'JAMB', 'MAIN', '', '', 2000, 1071, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6c980c3-437', 'q_acc_8bcb6a49-41e', 'JAMB', 'MAIN', '', '', 1995, 1072, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_acc_7059c673-6e9', 'ACC', 'OBJ', NULL, NULL, 'Eko Local Government expenditure
+
+Hospital building ---------------------- N200,000
+
+Drugs ---------------------------------- N180,000
+
+Hospital beds and mattresses ------------ N40,000
+
+Doctors&#39; and nurses&#39; salaries ---------- N120,000
+
+Administrative expenses ----------------- N50,000
+
+Recurrent expenditure is', '[{"key":"A","textMd":"N390,000"},{"key":"B","textMd":"N360,000"},{"key":"C","textMd":"N350,000"},{"key":"D","textMd":"N170,000"}]', 'A', 'Recurrent expenditure consists mainly of expenditure on wages, salaries and supplements, purchases of goods and services and consumption of fixed capital (depreciation). Hence we have;
+
+
+
+ 180,000 + 40,000 + 120,000 + 50,000 =390,000', 'acc/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.269Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b724bfaa-1f1', 'q_acc_7059c673-6e9', 'JAMB', 'MAIN', '', '', 1995, 1073, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_655791a8-adf', 'q_geo_2e245c02-99c', 'JAMB', 'MAIN', '', '', 2000, 1074, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d4ced29-578', 'q_geo_ea516fb7-14c', 'JAMB', 'MAIN', '', '', 2000, 1075, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_88426b93-71e', 'q_crs_0c957eec-80b', 'JAMB', 'MAIN', '', '', 1980, 1076, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e69c6b9e-e1d', 'q_mth_c05db81a-b35', 'JAMB', 'MAIN', '', '', 2000, 1077, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90217696-bd4', 'q_acc_a9a8a893-9ef', 'JAMB', 'MAIN', '', '', 1995, 1078, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8f862df-9a1', 'q_geo_0e67bb2c-b22', 'JAMB', 'MAIN', '', '', 2000, 1080, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4fa6e12-187', 'q_geo_70d40cd5-fc8', 'JAMB', 'MAIN', '', '', 2000, 1081, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a3367edf-328', 'q_geo_ad94888c-a24', 'JAMB', 'MAIN', '', '', 2000, 1082, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00ca2fad-0ab', 'q_mth_3e386943-d47', 'JAMB', 'MAIN', '', '', 2000, 1083, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3be8e2dd-a8c', 'q_geo_c580be07-7ac', 'JAMB', 'MAIN', '', '', 2000, 1084, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7911e751-c2f', 'q_geo_7c4791da-73a', 'JAMB', 'MAIN', '', '', 2000, 1085, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_37df6c8c-3a8', 'q_geo_2ae2a9d0-964', 'JAMB', 'MAIN', '', '', 2000, 1086, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_053c2550-d67', 'q_geo_e0b16d09-6ec', 'JAMB', 'MAIN', '', '', 2000, 1087, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_df5b9a19-21a', 'q_geo_0fed763f-5ef', 'JAMB', 'MAIN', '', '', 2000, 1088, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6cdb53c7-bb1', 'q_geo_a1ff611e-19f', 'JAMB', 'MAIN', '', '', 2000, 1089, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_50fbaa88-bf0', 'q_geo_bc29d40f-594', 'JAMB', 'MAIN', '', '', 2000, 1090, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b562dda4-2c0', 'q_crs_69b5e553-6b4', 'JAMB', 'MAIN', '', '', 1980, 1091, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1c39f24-7fe', 'q_geo_ba2f0e45-060', 'JAMB', 'MAIN', '', '', 2000, 1092, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_73d40703-1bb', 'q_geo_4fce322f-198', 'JAMB', 'MAIN', '', '', 2000, 1093, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5c02f3e9-be7', 'q_crs_1d59f923-ec0', 'JAMB', 'MAIN', '', '', 1980, 1094, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc4c1303-31d', 'q_geo_8d41d013-f36', 'JAMB', 'MAIN', '', '', 2000, 1095, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_849d435f-69f', 'q_crs_bbab51c3-b81', 'JAMB', 'MAIN', '', '', 1980, 1096, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0fdd78a4-404', 'q_geo_18eda148-630', 'JAMB', 'MAIN', '', '', 2000, 1098, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fdf17f10-784', 'q_geo_92f25ba6-9f9', 'JAMB', 'MAIN', '', '', 2000, 1099, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_edc1b12e-fdf', 'q_crs_d93e9962-6a1', 'JAMB', 'MAIN', '', '', 1980, 1100, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_3043d105-f1e', 'CRS', 'OBJ', NULL, NULL, 'After the conquest of Canaan by Joshua,the ark was first housed at', '[{"key":"A","textMd":"Jerusalem"},{"key":"B","textMd":"Shechem"},{"key":"C","textMd":"Shiloh"},{"key":"D","textMd":"Gilgal"},{"key":"E","textMd":"Gibeon"}]', 'C', 'After the conquest, Joshua set up the Ark, together with the tabernacle, in Shiloh (Josh. 18). The Ark remained in Shiloh until the battle between the Israelites and the Philistines during the time of Eli.', 'crs/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.271Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_24eda3ce-7ae', 'q_crs_3043d105-f1e', 'JAMB', 'MAIN', '', '', 1980, 1101, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf6fe12b-ae3', 'q_crs_5a7fe605-b3f', 'JAMB', 'MAIN', '', '', 1980, 1102, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_266ff32f-08e', 'q_crs_bef8003c-656', 'JAMB', 'MAIN', '', '', 1980, 1103, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1cbe6217-a4b', 'q_crs_69261285-6b4', 'JAMB', 'MAIN', '', '', 1980, 1104, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a72372f-a18', 'q_crs_8cb49149-de9', 'JAMB', 'MAIN', '', '', 1980, 1105, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_67981653-d1e', 'q_mth_28cb6b76-bec', 'JAMB', 'MAIN', '', '', 2000, 1106, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5645dbe1-112', 'q_mth_1c8f7e77-51a', 'JAMB', 'MAIN', '', '', 2000, 1107, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c88610de-5ca', 'q_crs_831ced03-8b7', 'JAMB', 'MAIN', '', '', 1980, 1108, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_adadfccd-386', 'q_crs_9410ac17-ff3', 'JAMB', 'MAIN', '', '', 1980, 1109, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b130478f-ad1', 'q_mth_47b9b2a6-fa3', 'JAMB', 'MAIN', '', '', 2000, 1110, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f45cd9d0-8e0', 'q_crs_84f65e25-f59', 'JAMB', 'MAIN', '', '', 1980, 1111, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30029d53-35f', 'q_mth_cfd4f53d-ef0', 'JAMB', 'MAIN', '', '', 2000, 1112, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_0e03bd33-8ba', 'CRS', 'OBJ', NULL, NULL, 'Josiah&#39;s reign was popular because of his', '[{"key":"A","textMd":"allies"},{"key":"B","textMd":"victory"},{"key":"C","textMd":"violence"},{"key":"D","textMd":"reforms"},{"key":"E","textMd":"youth"}]', 'D', 'King Josiah is often remembered for his religious reforms. He instituted changes to purify, worship and eliminate idolatry in the kingdom of Judah. Josiah&#39;s reforms included repairing the Temple, rediscovering the Book of the Law, and implementing various measures to eliminate idol worship and ensure the proper worship of God.', 'crs/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.272Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc9a0119-ec2', 'q_crs_0e03bd33-8ba', 'JAMB', 'MAIN', '', '', 1980, 1113, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_80224d47-6a2', 'q_mth_4c43cc34-36f', 'JAMB', 'MAIN', '', '', 2001, 1114, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b63cb62d-1b0', 'q_mth_c2f06df9-597', 'JAMB', 'MAIN', '', '', 2001, 1115, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dace8448-8a6', 'q_crs_883b1843-05f', 'JAMB', 'MAIN', '', '', 1980, 1116, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_63d1c2aa-80b', 'q_crs_80362220-5b2', 'JAMB', 'MAIN', '', '', 1980, 1117, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e48e3dda-f0f', 'q_acc_686bc67f-eab', 'JAMB', 'MAIN', '', '', 1997, 1118, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e06b5343-80e', 'q_acc_41f92f94-0f7', 'JAMB', 'MAIN', '', '', 1997, 1119, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c8249207-028', 'q_mth_701ac905-8e7', 'JAMB', 'MAIN', '', '', 2001, 1120, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71eb0009-be0', 'q_acc_1ea71e9c-817', 'JAMB', 'MAIN', '', '', 1997, 1121, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74036c4c-212', 'q_mth_721796ae-6aa', 'JAMB', 'MAIN', '', '', 2001, 1122, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_028e2bea-808', 'q_acc_2e9ae0dc-e2b', 'JAMB', 'MAIN', '', '', 1997, 1123, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c31bb909-5f2', 'q_acc_5839eb53-986', 'JAMB', 'MAIN', '', '', 1997, 1124, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a075919-e21', 'q_mth_50c12bae-460', 'JAMB', 'MAIN', '', '', 2001, 1126, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7d125aa5-901', 'q_acc_543c196f-e1a', 'JAMB', 'MAIN', '', '', 1997, 1127, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe8c1dda-b92', 'q_acc_f55ace0c-071', 'JAMB', 'MAIN', '', '', 1997, 1128, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71a1cad6-a0d', 'q_mth_b7499420-b09', 'JAMB', 'MAIN', '', '', 2001, 1129, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86070e15-356', 'q_acc_3ac14833-9fd', 'JAMB', 'MAIN', '', '', 1997, 1130, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c6a1649-ef8', 'q_acc_b8495627-216', 'JAMB', 'MAIN', '', '', 1997, 1131, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8bae92d7-61e', 'q_mth_3e78662d-371', 'JAMB', 'MAIN', '', '', 2001, 1132, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6697947c-3b7', 'q_acc_53306d5b-825', 'JAMB', 'MAIN', '', '', 1997, 1133, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ded246b-e04', 'q_mth_d652acac-4e2', 'JAMB', 'MAIN', '', '', 2001, 1134, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8ffd296a-5ce', 'q_acc_de90434d-623', 'JAMB', 'MAIN', '', '', 1997, 1135, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b1a92e9-18d', 'q_acc_e06cac1e-5da', 'JAMB', 'MAIN', '', '', 1997, 1136, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2c5e49c-8ce', 'q_acc_7038c4e2-de1', 'JAMB', 'MAIN', '', '', 1997, 1137, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1bc8993-1bd', 'q_acc_fe9c90e9-76e', 'JAMB', 'MAIN', '', '', 1997, 1138, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_beabf27c-859', 'q_acc_276c3d24-343', 'JAMB', 'MAIN', '', '', 1997, 1139, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1bdf886b-1be', 'q_acc_c0fab25b-78e', 'JAMB', 'MAIN', '', '', 1997, 1140, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_658915c0-243', 'q_acc_b93d9527-8e8', 'JAMB', 'MAIN', '', '', 1997, 1141, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e891f392-46a', 'q_acc_17ef3a2f-d71', 'JAMB', 'MAIN', '', '', 1997, 1142, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_880a8a1d-1c2', 'q_acc_c2ad27c1-107', 'JAMB', 'MAIN', '', '', 1997, 1143, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_042e0209-0f2', 'q_acc_1e3cd93f-045', 'JAMB', 'MAIN', '', '', 1997, 1144, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95f6bbfb-6a7', 'q_acc_5d1bca07-d88', 'JAMB', 'MAIN', '', '', 1997, 1145, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_df3e5fd5-d26', 'q_acc_a1391192-dc4', 'JAMB', 'MAIN', '', '', 1997, 1146, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_018573f0-84a', 'q_acc_9f07ce29-483', 'JAMB', 'MAIN', '', '', 1997, 1147, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_03643ee5-50d', 'q_acc_625e39c8-2ba', 'JAMB', 'MAIN', '', '', 1997, 1148, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d20ca984-8a8', 'q_mth_88d1abe2-ec9', 'JAMB', 'MAIN', '', '', 2001, 1149, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e059bf29-3b4', 'q_mth_3a9d1384-029', 'JAMB', 'MAIN', '', '', 2001, 1151, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66cf93ab-4f8', 'q_mth_178ef421-8b0', 'JAMB', 'MAIN', '', '', 2001, 1152, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc7efb98-050', 'q_mth_b328f7a7-d19', 'JAMB', 'MAIN', '', '', 2001, 1153, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40702e95-12a', 'q_mth_3f7ff1f5-e9e', 'JAMB', 'MAIN', '', '', 2001, 1154, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a7f3541-0bb', 'q_mth_1756f6ea-2d6', 'JAMB', 'MAIN', '', '', 2001, 1155, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb38219c-061', 'q_mth_7c7bce80-945', 'JAMB', 'MAIN', '', '', 2001, 1156, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1203e1d8-0b6', 'q_bio_fe770649-4e2', 'JAMB', 'MAIN', '', '', 1980, 1157, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f38cff5-7b6', 'q_bio_f4f65d15-d32', 'JAMB', 'MAIN', '', '', 1980, 1158, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6801d6f-1b5', 'q_bio_eabea6bf-b29', 'JAMB', 'MAIN', '', '', 1980, 1159, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40886135-cc6', 'q_bio_bed78bf8-046', 'JAMB', 'MAIN', '', '', 1980, 1160, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b01c366-67b', 'q_bio_5f8ba1b5-518', 'JAMB', 'MAIN', '', '', 1980, 1161, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5adbbf8d-6b1', 'q_crs_b998264c-17d', 'JAMB', 'MAIN', '', '', 1980, 1162, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a34d5ad6-081', 'q_crs_65c1e481-547', 'JAMB', 'MAIN', '', '', 1980, 1163, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_535fc7b9-e63', 'q_crs_692e95c2-39e', 'JAMB', 'MAIN', '', '', 1980, 1164, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb6ecb97-708', 'q_crs_60b8894b-3f0', 'JAMB', 'MAIN', '', '', 1980, 1165, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_31f4f0b8-b2f', 'q_crs_3b0d12f0-5e8', 'JAMB', 'MAIN', '', '', 1980, 1166, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_540bda25-5a8', 'q_crs_b357d8e8-445', 'JAMB', 'MAIN', '', '', 1980, 1167, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a7a7fd66-62c', 'q_crs_808c90d0-189', 'JAMB', 'MAIN', '', '', 1980, 1168, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0999afcb-fe5', 'q_crs_002ed752-89a', 'JAMB', 'MAIN', '', '', 1980, 1169, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f7461a1-372', 'q_bio_fe00a54e-6ce', 'JAMB', 'MAIN', '', '', 1980, 1170, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff13aa2c-c70', 'q_crs_4c3b0278-021', 'JAMB', 'MAIN', '', '', 1980, 1171, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a900ed8-173', 'q_bio_bade1393-601', 'JAMB', 'MAIN', '', '', 1980, 1172, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb340f86-419', 'q_crs_efebe2b6-5b3', 'JAMB', 'MAIN', '', '', 1980, 1173, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5569f3f-b9b', 'q_bio_272d87b9-783', 'JAMB', 'MAIN', '', '', 1980, 1174, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_082eb782-b6a', 'q_bio_75422727-72f', 'JAMB', 'MAIN', '', '', 1980, 1175, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9d93512d-703', 'q_bio_ddbbb18d-001', 'JAMB', 'MAIN', '', '', 1980, 1176, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9dddde37-527', 'q_bio_556f84db-64d', 'JAMB', 'MAIN', '', '', 1980, 1177, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c36f8881-062', 'q_crs_cf3c2604-600', 'JAMB', 'MAIN', '', '', 1980, 1178, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_1b354927-12f', 'CRS', 'OBJ', NULL, NULL, 'Th statement &#39;But I say to you that every one who is angry with his brother shall be liable to judgement; whoever insults his brother shall be liable to the council and whoever says&#39; You fool&#39; shall be liable to hell fire&#39; is part of', '[{"key":"A","textMd":"Christ''s Sermon on the Mount"},{"key":"B","textMd":"Christ''s warning to the Pharisees"},{"key":"C","textMd":"Christ''s warning to the Sadducees"},{"key":"D","textMd":"Christ''s warning to his aposties"},{"key":"E","textMd":"Christ''s sermon during the Last Supper"}]', 'A', 'The statement is part of Christ&#39;s Sermon on the Mount, specifically found in the Gospel of Matthew. This sermon is a significant teaching delivered by Jesus and is recorded in Matthew chapters 5 to 7. The statement can be found in Matthew 5:22 (RSV):
+
+
+
+ 22 But I say to you that everyone who is angry with his brother[ a ] shall be liable to judgment; whoever insults[ b ] his brother shall be liable to the council, and whoever says, &lsquo;You fool!&rsquo; shall be liable to the hell[ c ] of fire.
+
+
+
+ In this portion of the Sermon on the Mount, Jesus is addressing not just the external actions but also the internal attitudes of the heart. He emphasizes the importance of not only refraining from murder but also avoiding anger and contemptuous words. The broader context of this passage is about the ethical and moral teachings that Jesus gives to his disciples, teaching them about righteousness and the kingdom of God.', 'crs/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.278Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac569d5b-e6f', 'q_crs_1b354927-12f', 'JAMB', 'MAIN', '', '', 1980, 1179, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_725a950d-4da', 'q_bio_79d5f3d0-af0', 'JAMB', 'MAIN', '', '', 1980, 1180, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f740f3b4-ffd', 'q_crs_c96cb507-6da', 'JAMB', 'MAIN', '', '', 1980, 1181, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6bd5a425-df6', 'q_bio_b084e871-699', 'JAMB', 'MAIN', '', '', 1980, 1182, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_72070d53-52e', 'q_crs_fd893089-d2d', 'JAMB', 'MAIN', '', '', 1980, 1183, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6dfa65f-840', 'q_crs_39275d6c-315', 'JAMB', 'MAIN', '', '', 1980, 1184, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7ec1a9e6-8e5', 'q_crs_96f12f71-33c', 'JAMB', 'MAIN', '', '', 1980, 1185, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf3b34fe-6db', 'q_crs_6227e69f-cdd', 'JAMB', 'MAIN', '', '', 1980, 1186, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f66243bd-ca1', 'q_crs_2fbce36f-8d8', 'JAMB', 'MAIN', '', '', 1980, 1187, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d9c53620-48b', 'q_crs_9b57fb18-680', 'JAMB', 'MAIN', '', '', 1980, 1188, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48cd093a-027', 'q_crs_a932ebbb-4e9', 'JAMB', 'MAIN', '', '', 1980, 1189, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc3080cd-c96', 'q_gov_595b260b-b7b', 'JAMB', 'MAIN', '', '', 2003, 1190, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_acc80d11-b88', 'q_crs_4d8fa4a1-68b', 'JAMB', 'MAIN', '', '', 1980, 1191, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_85e07c34-118', 'q_gov_2d0f544f-af3', 'JAMB', 'MAIN', '', '', 2003, 1192, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa2a6d20-891', 'q_crs_dbe97502-2d6', 'JAMB', 'MAIN', '', '', 1980, 1193, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fd7d48bc-e62', 'q_gov_1f9f5e4c-3cd', 'JAMB', 'MAIN', '', '', 2003, 1194, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f23a283-c39', 'q_gov_3577108a-696', 'JAMB', 'MAIN', '', '', 2003, 1195, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e633277d-b4e', 'q_gov_9edd7aa1-6e7', 'JAMB', 'MAIN', '', '', 2003, 1196, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_730fa139-31e', 'q_gov_421eee01-aa1', 'JAMB', 'MAIN', '', '', 2003, 1197, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9fa0464-312', 'q_crs_ed19bb2f-a91', 'JAMB', 'MAIN', '', '', 1980, 1198, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b9458b64-3b6', 'q_gov_c87ec485-6c1', 'JAMB', 'MAIN', '', '', 2003, 1199, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_efca57ea-5e7', 'q_gov_504455bb-d30', 'JAMB', 'MAIN', '', '', 2003, 1200, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82a5afad-96f', 'q_crs_ee249827-d56', 'JAMB', 'MAIN', '', '', 1980, 1201, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f47b4287-aa5', 'q_gov_a48994d9-435', 'JAMB', 'MAIN', '', '', 2003, 1202, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b659000d-46c', 'q_gov_8d10f175-377', 'JAMB', 'MAIN', '', '', 2003, 1203, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_32244dc8-5e2', 'q_crs_2ccd9f2a-265', 'JAMB', 'MAIN', '', '', 1980, 1204, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d3f45ca4-eb3', 'q_gov_2d2cf7c7-afd', 'JAMB', 'MAIN', '', '', 2003, 1205, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92952f90-5d6', 'q_crs_9b8a3ebe-cae', 'JAMB', 'MAIN', '', '', 1980, 1206, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1eb48867-ef9', 'q_gov_3cdc01b4-f11', 'JAMB', 'MAIN', '', '', 2003, 1208, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ae7275d-546', 'q_gov_7fd7fb97-af9', 'JAMB', 'MAIN', '', '', 2003, 1209, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a323309-6a8', 'q_gov_ca398479-852', 'JAMB', 'MAIN', '', '', 2003, 1210, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_53999a4a-c60', 'q_gov_ade1aeeb-b54', 'JAMB', 'MAIN', '', '', 2003, 1211, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6afd543f-e8e', 'q_crs_3a0ebc87-ab1', 'JAMB', 'MAIN', '', '', 1980, 1212, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4ef9cf3-b1b', 'q_gov_fe98bec2-2cd', 'JAMB', 'MAIN', '', '', 2003, 1213, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55a22512-0a7', 'q_gov_ce977155-487', 'JAMB', 'MAIN', '', '', 2003, 1214, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_145a7055-a8f', 'q_gov_81eba014-303', 'JAMB', 'MAIN', '', '', 2003, 1215, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9df2a1e6-9ca', 'q_gov_8068bfbd-bae', 'JAMB', 'MAIN', '', '', 2003, 1216, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5368a66b-da8', 'q_crs_51507859-f7e', 'JAMB', 'MAIN', '', '', 1981, 1217, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_91ce41c1-5c2', 'q_crs_cbed748b-055', 'JAMB', 'MAIN', '', '', 1981, 1218, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3769aee4-016', 'q_crs_59dd4701-e01', 'JAMB', 'MAIN', '', '', 1981, 1219, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ca32a4cd-a8e', 'q_crs_d1afb460-ed0', 'JAMB', 'MAIN', '', '', 1981, 1220, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c3bcd928-341', 'q_bio_09979aeb-8c7', 'JAMB', 'MAIN', '', '', 1980, 1221, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_72b82258-4b7', 'q_crs_69ffef1b-6bd', 'JAMB', 'MAIN', '', '', 1981, 1222, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_da3f2db2-74f', 'q_crs_2470d12d-a40', 'JAMB', 'MAIN', '', '', 1981, 1223, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1f5e6a26-781', 'q_crs_258efc82-a05', 'JAMB', 'MAIN', '', '', 1981, 1224, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b471d77b-b4f', 'q_crs_9042dbb0-20c', 'JAMB', 'MAIN', '', '', 1981, 1225, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95aca503-7be', 'q_crs_9355b7c0-7b4', 'JAMB', 'MAIN', '', '', 1981, 1226, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e9c4cfc-492', 'q_crs_f49c62c1-7fe', 'JAMB', 'MAIN', '', '', 1981, 1227, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8a248b2-ba4', 'q_crs_abaa958c-15f', 'JAMB', 'MAIN', '', '', 1981, 1228, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4745d9c6-3b6', 'q_crs_a08e3de6-979', 'JAMB', 'MAIN', '', '', 1981, 1229, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_145d370e-175', 'q_crs_f0a39487-72f', 'JAMB', 'MAIN', '', '', 1981, 1230, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4bdd2d01-953', 'q_crs_a27e5167-6a3', 'JAMB', 'MAIN', '', '', 1981, 1231, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f8adf5e-d63', 'q_crs_f95c99ee-896', 'JAMB', 'MAIN', '', '', 1981, 1232, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3b532d08-d27', 'q_crs_468a53af-9e5', 'JAMB', 'MAIN', '', '', 1981, 1233, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c374e7ae-e8a', 'q_crs_52b4f845-b5d', 'JAMB', 'MAIN', '', '', 1981, 1234, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_355886be-bc4', 'q_bio_b0894a56-4e1', 'JAMB', 'MAIN', '', '', 1980, 1235, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0d40547-b4a', 'q_bio_3384f6e3-6c3', 'JAMB', 'MAIN', '', '', 1980, 1236, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c600840-12d', 'q_bio_4c2f4f06-0f9', 'JAMB', 'MAIN', '', '', 1980, 1237, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3cf7fe8a-ed4', 'q_bio_4662c8e1-c6f', 'JAMB', 'MAIN', '', '', 1980, 1238, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dbafe2d1-0dd', 'q_bio_b1973ebf-b2b', 'JAMB', 'MAIN', '', '', 1980, 1239, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52c6f796-149', 'q_bio_de2d90b4-3ff', 'JAMB', 'MAIN', '', '', 1980, 1240, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2de08a57-760', 'q_bio_2eca545f-a4c', 'JAMB', 'MAIN', '', '', 1980, 1241, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66458fa2-6b2', 'q_bio_c07e6d7f-170', 'JAMB', 'MAIN', '', '', 1980, 1242, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_751524bc-d45', 'q_bio_de06dee7-56f', 'JAMB', 'MAIN', '', '', 1980, 1243, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5df3c99-e81', 'q_bio_fb183fd1-da7', 'JAMB', 'MAIN', '', '', 1980, 1244, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_77f20192-ac8', 'q_bio_3692586f-d4b', 'JAMB', 'MAIN', '', '', 1980, 1245, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_61b1ae50-c6c', 'q_bio_d9a62b27-90e', 'JAMB', 'MAIN', '', '', 1980, 1246, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_892c35df-87a', 'q_bio_f6cdca07-a83', 'JAMB', 'MAIN', '', '', 1980, 1247, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82428e1e-a24', 'q_bio_b224a45e-64c', 'JAMB', 'MAIN', '', '', 1981, 1248, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c67d3fbd-ed1', 'q_bio_2785a771-9f8', 'JAMB', 'MAIN', '', '', 1981, 1249, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e06acc4-286', 'q_bio_bd84b5f7-7a5', 'JAMB', 'MAIN', '', '', 1981, 1250, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7ab4101c-908', 'q_bio_dadf51eb-599', 'JAMB', 'MAIN', '', '', 1981, 1251, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4476496e-a56', 'q_bio_84d67477-2f7', 'JAMB', 'MAIN', '', '', 1981, 1252, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_18b12e6f-85d', 'q_bio_611e3eb3-8ba', 'JAMB', 'MAIN', '', '', 1981, 1253, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e99acaa-a39', 'q_bio_dee598ce-9fe', 'JAMB', 'MAIN', '', '', 1981, 1254, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8978adf1-1e7', 'q_bio_089ac2b9-516', 'JAMB', 'MAIN', '', '', 1981, 1255, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52a6592b-3aa', 'q_bio_2950a49f-c86', 'JAMB', 'MAIN', '', '', 1981, 1256, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe255361-384', 'q_bio_c6af8d49-fd4', 'JAMB', 'MAIN', '', '', 1981, 1257, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4b0f2b57-e70', 'q_bio_dfe26093-9d0', 'JAMB', 'MAIN', '', '', 1981, 1258, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_32d0c47c-a4f', 'q_bio_2f925c1f-db4', 'JAMB', 'MAIN', '', '', 1981, 1259, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ced49f5-7fd', 'q_bio_96958111-80d', 'JAMB', 'MAIN', '', '', 1981, 1260, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8eef82d-b86', 'q_bio_f519dd7f-c32', 'JAMB', 'MAIN', '', '', 1981, 1261, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9eeced10-498', 'q_bio_c09c4c10-927', 'JAMB', 'MAIN', '', '', 1981, 1262, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b982a6d1-439', 'q_bio_cb6e4f63-ffd', 'JAMB', 'MAIN', '', '', 1981, 1263, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90793212-f6a', 'q_bio_c69e9a78-5fb', 'JAMB', 'MAIN', '', '', 1981, 1264, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_265ded35-282', 'q_crs_51e077c7-c81', 'JAMB', 'MAIN', '', '', 1981, 1265, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7a23f43d-166', 'q_bio_a36fb790-639', 'JAMB', 'MAIN', '', '', 1981, 1266, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2c2af385-4eb', 'q_bio_71e47e6d-015', 'JAMB', 'MAIN', '', '', 1981, 1267, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4bb0765b-a9d', 'q_crs_dba83c4a-3d5', 'JAMB', 'MAIN', '', '', 1981, 1268, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc15008a-461', 'q_bio_5a699103-a6b', 'JAMB', 'MAIN', '', '', 1981, 1269, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_64cb3cf1-a41', 'q_crs_09c52023-dc8', 'JAMB', 'MAIN', '', '', 1981, 1270, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b32a10c0-87e', 'q_bio_4e1d9f65-8e8', 'JAMB', 'MAIN', '', '', 1981, 1271, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46f4bc92-1d7', 'q_crs_83d95ddb-edb', 'JAMB', 'MAIN', '', '', 1981, 1272, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6369a904-e6d', 'q_crs_a20c798c-fea', 'JAMB', 'MAIN', '', '', 1981, 1273, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d3a044a1-82a', 'q_crs_4aec484a-f7a', 'JAMB', 'MAIN', '', '', 1981, 1274, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a451ee0a-a1d', 'q_crs_9edb7826-4dc', 'JAMB', 'MAIN', '', '', 1981, 1275, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2ee52b44-82d', 'q_crs_ed923716-b58', 'JAMB', 'MAIN', '', '', 1981, 1276, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43a37ba3-c37', 'q_crs_9e2bf7ef-045', 'JAMB', 'MAIN', '', '', 1981, 1277, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5bd60e5-8d2', 'q_crs_49f4e8ec-e1f', 'JAMB', 'MAIN', '', '', 1981, 1278, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4804ed64-58c', 'q_crs_3a82db45-af4', 'JAMB', 'MAIN', '', '', 1981, 1279, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d1a1767-eed', 'q_crs_e810cddd-a9b', 'JAMB', 'MAIN', '', '', 1981, 1280, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0116cc6a-d95', 'q_crs_eb9ec8fe-2f2', 'JAMB', 'MAIN', '', '', 1981, 1281, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ada2fc9d-eed', 'q_crs_20218732-966', 'JAMB', 'MAIN', '', '', 1981, 1282, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5f9cbec7-ba6', 'q_crs_18128aba-263', 'JAMB', 'MAIN', '', '', 1981, 1283, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c203c1be-7ee', 'q_crs_1f1765fc-df2', 'JAMB', 'MAIN', '', '', 1981, 1284, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c67a77b0-b31', 'q_gov_cc6e7cd6-dd3', 'JAMB', 'MAIN', '', '', 2003, 1285, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ef4eadf3-b98', 'q_gov_a3587245-ac4', 'JAMB', 'MAIN', '', '', 2003, 1286, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c90b5dbd-d8d', 'q_gov_3606a304-934', 'JAMB', 'MAIN', '', '', 2003, 1287, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48d1c21e-023', 'q_gov_7f603c57-a34', 'JAMB', 'MAIN', '', '', 2003, 1288, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_084cfa78-05e', 'q_crs_982f4c6c-8dc', 'JAMB', 'MAIN', '', '', 1981, 1289, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_099cb380-fb1', 'q_gov_04a91bb6-056', 'JAMB', 'MAIN', '', '', 2003, 1290, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e0da5bae-0d7', 'q_gov_c04246b5-650', 'JAMB', 'MAIN', '', '', 2003, 1291, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f351f408-0db', 'q_crs_c20c8c82-a37', 'JAMB', 'MAIN', '', '', 1981, 1292, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9fdb00e5-7e6', 'q_gov_8ae185aa-b98', 'JAMB', 'MAIN', '', '', 2003, 1293, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae7347d8-1fb', 'q_gov_7c2fac75-425', 'JAMB', 'MAIN', '', '', 2003, 1294, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_28b66844-1ee', 'q_crs_f4910e0b-622', 'JAMB', 'MAIN', '', '', 1981, 1295, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_10c1fcfc-f8a', 'q_gov_7ad5990b-07c', 'JAMB', 'MAIN', '', '', 2003, 1296, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5b9fdb14-cfb', 'q_gov_93c35bcf-ee7', 'JAMB', 'MAIN', '', '', 2003, 1297, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_79d5a2a1-591', 'q_crs_478be1af-9fb', 'JAMB', 'MAIN', '', '', 1981, 1298, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_25881941-f77', 'q_gov_bdba4bb3-9c4', 'JAMB', 'MAIN', '', '', 2003, 1299, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2bc1800d-b17', 'q_crs_2843408d-699', 'JAMB', 'MAIN', '', '', 1981, 1300, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e0c6adbe-da2', 'q_crs_d05ee359-1b6', 'JAMB', 'MAIN', '', '', 1981, 1301, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3157eadd-6bb', 'q_gov_daf32d4d-039', 'JAMB', 'MAIN', '', '', 2003, 1302, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00d2a3e1-9af', 'q_crs_090584c1-4a5', 'JAMB', 'MAIN', '', '', 1981, 1303, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce05ddd6-56a', 'q_crs_789caa07-30e', 'JAMB', 'MAIN', '', '', 1981, 1304, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_449391ba-85e', 'q_crs_e3bba635-fc5', 'JAMB', 'MAIN', '', '', 1981, 1305, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c25c55bd-4f6', 'q_crs_59dfa84e-ad7', 'JAMB', 'MAIN', '', '', 1981, 1306, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_03258122-44f', 'q_crs_a767c113-767', 'JAMB', 'MAIN', '', '', 1981, 1307, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_45c005b6-f11', 'q_crs_99787fe1-f5e', 'JAMB', 'MAIN', '', '', 1981, 1308, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a820909-e26', 'q_crs_4ac56de0-fd1', 'JAMB', 'MAIN', '', '', 1981, 1309, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_309ab2fc-b37', 'q_crs_7df437ee-6d0', 'JAMB', 'MAIN', '', '', 1981, 1310, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c92ee9c8-2db', 'q_crs_c1382009-3b6', 'JAMB', 'MAIN', '', '', 1981, 1311, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7ffebaf-3e7', 'q_crs_3f60a880-e1a', 'JAMB', 'MAIN', '', '', 1981, 1312, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7f7fb1a-71b', 'q_crs_b2234cda-284', 'JAMB', 'MAIN', '', '', 1982, 1313, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_18ebbf8f-a8b', 'q_crs_eead95ce-1ae', 'JAMB', 'MAIN', '', '', 1982, 1314, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_955e9d6d-762', 'q_crs_2114aad4-cc1', 'JAMB', 'MAIN', '', '', 1982, 1315, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8b9babfb-4e7', 'q_crs_05866f79-8b0', 'JAMB', 'MAIN', '', '', 1982, 1316, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6170030c-274', 'q_crs_ced1bf28-7ac', 'JAMB', 'MAIN', '', '', 1982, 1317, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_affebffc-64e', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+
+
+ As he was a gullible leader, his followers took advantage of him.', '[{"key":"A","textMd":"He was weak and unable to enforce his authority"},{"key":"B","textMd":"He was partial and unfair in dispensing justice"},{"key":"C","textMd":"He was simple minded to a fault"},{"key":"D","textMd":"He was slow to act"},{"key":"E","textMd":"He was lacking in education and experience in everyday affair"}]', 'C', 'someone is said to be gullible when they can be*** easily persuaded to believe something or easily fooled***
+
+
+
+ *synonyms: *credulous &middot; over-trusting &middot; over-trustful &middot; trustful &middot; easily deceived/led &middot; easily taken in &middot; exploitable &middot; dupable &middot; deceivable &middot; impressionable &middot; unsuspecting &middot; unsuspicious &middot;
+
+
+
+ This means that, a gullible person is simple minded to a fault and may end up being taken advantage of if not mindful.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.290Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c3adcffc-31f', 'q_eng_affebffc-64e', 'JAMB', 'MAIN', '', '', 1979, 1318, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_81e4f1e8-a02', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+His summary of the meeting was __brief and to the point__', '[{"key":"A","textMd":"careful"},{"key":"B","textMd":"precise"},{"key":"C","textMd":"accurate"},{"key":"D","textMd":"exact"},{"key":"E","textMd":"crucial"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.291Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7c036e3-0a4', 'q_eng_81e4f1e8-a02', 'JAMB', 'MAIN', '', '', 1979, 1319, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ae8b1a9-8c8', 'q_crs_4a2a88b9-0f2', 'JAMB', 'MAIN', '', '', 1982, 1320, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2af11291-32d', 'q_crs_9e36ad85-a66', 'JAMB', 'MAIN', '', '', 1982, 1321, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb0d5809-09f', 'q_crs_fad15eaa-531', 'JAMB', 'MAIN', '', '', 1982, 1322, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f6331ac8-de5', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+Do you have the same aversion as i do for way film?', '[{"key":"A","textMd":"bitterness"},{"key":"B","textMd":"dislike"},{"key":"C","textMd":"criticism"},{"key":"D","textMd":"indignation"},{"key":"E","textMd":"preference"}]', 'B', 'Aversion simply means a strong dislike for something or someone.
+
+
+
+ The option nearest in meaning from the given options is option B &#39;&#39;dislike&#39;&#39;.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.291Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1a76388c-922', 'q_eng_f6331ac8-de5', 'JAMB', 'MAIN', '', '', 1979, 1323, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_15f0cd88-a01', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+I didn''t think she could be so easily __taken in__ by his pretences', '[{"key":"A","textMd":"flattered"},{"key":"B","textMd":"deceived"},{"key":"C","textMd":"enamoured"},{"key":"D","textMd":"overcome"},{"key":"E","textMd":"blackmailed"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.292Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_361278c7-fcf', 'q_eng_15f0cd88-a01', 'JAMB', 'MAIN', '', '', 1979, 1324, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_d219c798-f40', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+The __ crux of the matter__ is that the president has just become aware of the mismanagement', '[{"key":"A","textMd":"The part of the problem that has just surfaced"},{"key":"B","textMd":"The result of the matter"},{"key":"C","textMd":"The most important aspect of the problem"},{"key":"D","textMd":"The ways to solved the problem"},{"key":"E","textMd":"The moment of crisis"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.292Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_08cf1435-8a7', 'q_eng_d219c798-f40', 'JAMB', 'MAIN', '', '', 1979, 1325, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1d0dafad-e1e', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+The witness was guilty of __swearing to a statement he knew to be false__', '[{"key":"A","textMd":"forgery"},{"key":"B","textMd":"perjury"},{"key":"C","textMd":"libel"},{"key":"D","textMd":"slander"},{"key":"E","textMd":"affidavit"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.293Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b71eaebc-f2b', 'q_eng_1d0dafad-e1e', 'JAMB', 'MAIN', '', '', 1979, 1326, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b1dd4058-d06', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+The story told by the suspect was __difficult to believe__', '[{"key":"A","textMd":"incredulous"},{"key":"B","textMd":"credible"},{"key":"C","textMd":"incredible"},{"key":"D","textMd":"credulous"},{"key":"E","textMd":"ridiculous"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.293Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_feea856b-75d', 'q_eng_b1dd4058-d06', 'JAMB', 'MAIN', '', '', 1979, 1327, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_590da092-ae7', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+Publishers say that __newsprint__ has become more expensive', '[{"key":"A","textMd":"newspaper"},{"key":"B","textMd":"paper for printing"},{"key":"C","textMd":"printers'' salaries and wages"},{"key":"D","textMd":"fines for publishing libels"},{"key":"E","textMd":"publishing news"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.293Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16df5171-7c0', 'q_eng_590da092-ae7', 'JAMB', 'MAIN', '', '', 1979, 1328, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_fdbb58ca-6a8', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+After completing half of the journey, all the travellers could do was trudge along', '[{"key":"A","textMd":"walk lazily"},{"key":"B","textMd":"run briskly"},{"key":"C","textMd":"walk and stop intermittently"},{"key":"D","textMd":"walk wearily"},{"key":"E","textMd":"walk with determination"}]', 'D', 'The phrase "trudge along" suggests a slow, laborious, and weary walking, typically due to exhaustion or fatigue. In this sentence, the travellers have completed half of the journey, and the word "trudge" indicates a tired and heavy way of walking. Option D, "walk wearily," closely is closest in meaning to "trudge along." "Walk wearily" means walking with a sense of tiredness or weariness and is close to the idea that the travellers could only proceed with a certain level of fatigue after completing half of the journey.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.294Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06c97db8-eff', 'q_eng_fdbb58ca-6a8', 'JAMB', 'MAIN', '', '', 1979, 1329, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_65ccc065-191', 'q_crs_b82012e3-58b', 'JAMB', 'MAIN', '', '', 1982, 1330, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89e438f7-dd5', 'q_eng_e2c18d3a-bf6', 'JAMB', 'MAIN', '', '', 1979, 1331, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_de49d080-2d1', 'ENG', 'OBJ', NULL, NULL, '*Choose the option **nearest in meaning** to the underlined words :*
+
+
+
+ Most of his observations were wide of the mark', '[{"key":"A","textMd":"comprehensive"},{"key":"B","textMd":"irrelevant"},{"key":"C","textMd":"pertinent"},{"key":"D","textMd":"came rather late"},{"key":"E","textMd":"unacceptable"}]', 'B', 'In this context, wide of the mark means to be irrelevant, incorrect or inaccurate.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.295Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_284952bc-c50', 'q_eng_de49d080-2d1', 'JAMB', 'MAIN', '', '', 1979, 1332, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_a01a505a-2a9', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+The clerk refused to __answer__ for the mistake made by the manager and his assistants', '[{"key":"A","textMd":"to reply to"},{"key":"B","textMd":"to give an answer"},{"key":"C","textMd":"to explain"},{"key":"D","textMd":"to accept responsibility"},{"key":"E","textMd":"to account for"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.295Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d942f5c-5fa', 'q_eng_a01a505a-2a9', 'JAMB', 'MAIN', '', '', 1979, 1333, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1244e2c4-fe0', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+Good citizens should __take the part__ of a good government when it is being attacked by the foreign press', '[{"key":"A","textMd":"speak in support"},{"key":"B","textMd":"explained the part played"},{"key":"C","textMd":"act like a representative of"},{"key":"D","textMd":"emphasize the progress made by"},{"key":"E","textMd":"outline the virtues of"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.296Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_857cec4b-c06', 'q_eng_1244e2c4-fe0', 'JAMB', 'MAIN', '', '', 1979, 1334, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1c4ecb00-2bd', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+The politicians have a number of peculiarities. The most conspicuous is the way he gesticulates when making a serious point', '[{"key":"A","textMd":"shows anxiety when making a serious point"},{"key":"B","textMd":"breaks down when talking seriously"},{"key":"C","textMd":"uses his hands and arms as a sign"},{"key":"D","textMd":"bows his head in humility to the crowd"},{"key":"E","textMd":"shakes his head from one side to the other"}]', 'C', 'The underlined word is **"gesticulates"**, which means **to make movements with your hands or arms, especially while speaking, usually to emphasise what you are saying**.
+
+
+
+ In the sentence: *The politicians have a number of peculiarities. The most **conspicuous** is the way he **gesticulates** when making a serious point*,
+
+the focus is on how the politician moves his hands or arms while speaking seriously.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.296Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a14dd06-5b7', 'q_eng_1c4ecb00-2bd', 'JAMB', 'MAIN', '', '', 1979, 1335, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f4379dba-7df', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+In spite of the loud music, John soon managed to fall asleep', '[{"key":"A","textMd":"the loud music soon helped John to fall asleep"},{"key":"B","textMd":"John soon fell asleep as a result of the loud music"},{"key":"C","textMd":"the loud music made John despise sleep"},{"key":"D","textMd":"the loud music made John unable to fall asleep"},{"key":"E","textMd":"John soon fell asleep even though the music was loud"}]', 'E', 'Let&rsquo;s focus on the key phrase:
+
+
+
+ 
+ **&ldquo;In spite of the loud music, John soon managed to fall asleep.&rdquo;**
+
+
+ 
+
+ The expression **&ldquo;in spite of&rdquo;** means *despite* or *even though something could have made it difficult*. In this context, it means that** John soon fell asleep even though the music was loud.**', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.296Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_05fa57e4-a44', 'q_eng_f4379dba-7df', 'JAMB', 'MAIN', '', '', 1979, 1336, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_3a4cda5b-97d', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined words :
+
+He heard the __loud noise__ of the huge air-raid siren', '[{"key":"A","textMd":"buzz"},{"key":"B","textMd":"crack"},{"key":"C","textMd":"rumble"},{"key":"D","textMd":"whistle"},{"key":"E","textMd":"wail"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.297Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2df26033-a53', 'q_eng_3a4cda5b-97d', 'JAMB', 'MAIN', '', '', 1979, 1337, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5ddfc236-fc3', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined statement or words:
+
+He has a big heart but he inept at following a witty conversion', '[{"key":"A","textMd":"Large"},{"key":"B","textMd":"huge"},{"key":"C","textMd":"warm"},{"key":"D","textMd":"placid"},{"key":"E","textMd":"fragile"}]', 'C', 'A Big Heart is kind and generous.
+
+Warm connotatively means showing affection and kindness', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.297Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f2aca36-180', 'q_eng_5ddfc236-fc3', 'JAMB', 'MAIN', '', '', 1979, 1338, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2d5fd425-0a1', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined statement or words:
+
+He __took a quick look__ at the poor man, shook his head and took to his heels', '[{"key":"A","textMd":"glanced at"},{"key":"B","textMd":"viewed"},{"key":"C","textMd":"observed"},{"key":"D","textMd":"gazed at"},{"key":"E","textMd":"spied"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.297Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eee928fe-99f', 'q_eng_2d5fd425-0a1', 'JAMB', 'MAIN', '', '', 1979, 1339, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_fc289dc1-a54', 'ENG', 'OBJ', NULL, NULL, 'Choose the option **nearest in meaning** to the underlined statement or words:
+
+One of the stages of the creative process is the __incubation period__. This refer to the period when', '[{"key":"A","textMd":"the idea is firmly fixed through repetition"},{"key":"B","textMd":"the person suddenly comes upon the idea"},{"key":"C","textMd":"the person thinks over the idea"},{"key":"D","textMd":"the idea yields concrete result"},{"key":"E","textMd":"the idea is given up"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.298Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7b62ce7-598', 'q_eng_fc289dc1-a54', 'JAMB', 'MAIN', '', '', 1979, 1340, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_743ed633-dc7', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+The giant hydro-electric project is among the .... of colonial rule in Southern Africa.', '[{"key":"A","textMd":"inheritance"},{"key":"B","textMd":"remnants"},{"key":"C","textMd":"legacies"},{"key":"D","textMd":"evidence"},{"key":"E","textMd":"trappings"}]', 'C', 'The complete sentence would be: "The giant hydro-electric project is among the legacies of colonial rule in Southern Africa."
+
+
+
+ A "legacy" refers to something left behind or inherited from the past, often used in the context of historical or cultural influence. In this case, the hydro-electric project is seen as one of the enduring outcomes or legacies of colonial rule in Southern Africa.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.298Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b7f6bc4-0f7', 'q_eng_743ed633-dc7', 'JAMB', 'MAIN', '', '', 1979, 1341, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8bbb8412-85b', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+During the inaugural address, the president .... the activities of his government for the past four years', '[{"key":"A","textMd":"reiterated"},{"key":"B","textMd":"reviewed"},{"key":"C","textMd":"restated"},{"key":"D","textMd":"recited"},{"key":"E","textMd":"resumed"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.298Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad2d0cbe-08a', 'q_eng_8bbb8412-85b', 'JAMB', 'MAIN', '', '', 1979, 1342, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ec6dd2e0-919', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+the world bank team which visited the land-lock country .... a bleak economic future for it', '[{"key":"A","textMd":"forecast"},{"key":"B","textMd":"thought of"},{"key":"C","textMd":"discovered"},{"key":"D","textMd":"prophesied"},{"key":"E","textMd":"projected"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.299Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_76342538-79d', 'q_eng_ec6dd2e0-919', 'JAMB', 'MAIN', '', '', 1979, 1343, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_cb22c2d3-a26', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+We travelled all night and arrived .... the oyo motor park at six o''clock in the morning', '[{"key":"A","textMd":"by"},{"key":"B","textMd":"inside"},{"key":"C","textMd":"on"},{"key":"D","textMd":"in"},{"key":"E","textMd":"at"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.299Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48fea544-a3b', 'q_eng_cb22c2d3-a26', 'JAMB', 'MAIN', '', '', 1979, 1344, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9b920a7f-a19', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+We ought to stay away .... the robbers come back', '[{"key":"A","textMd":"provided"},{"key":"B","textMd":"should in case"},{"key":"C","textMd":"although"},{"key":"D","textMd":"in case"},{"key":"E","textMd":"since"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.300Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d41a511-40e', 'q_eng_9b920a7f-a19', 'JAMB', 'MAIN', '', '', 1979, 1345, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e401a36-82e', 'q_eng_9b920a7f-a19', 'JAMB', 'MAIN', '', '', 1979, 1346, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_587d6718-953', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+The principal will be going away on leave. In his absence, the vice president will .... the school', '[{"key":"A","textMd":"take over"},{"key":"B","textMd":"carry on"},{"key":"C","textMd":"care for"},{"key":"D","textMd":"look after"},{"key":"E","textMd":"overlook"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.301Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1995ae7-a1a', 'q_eng_587d6718-953', 'JAMB', 'MAIN', '', '', 1979, 1347, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e611d320-4f1', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+The new leader has a good intentions, but he is unable to ....', '[{"key":"A","textMd":"carry them with him"},{"key":"B","textMd":"carry them out"},{"key":"C","textMd":"carry them on"},{"key":"D","textMd":"carry them all"},{"key":"E","textMd":"carry them well"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.301Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5c1ef57f-d1f', 'q_eng_e611d320-4f1', 'JAMB', 'MAIN', '', '', 1979, 1348, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5ebdc4c4-d9c', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+Ikorodu is not far from here, it is only an ....', '[{"key":"A","textMd":"hour of driving"},{"key":"B","textMd":"hour''s drive"},{"key":"C","textMd":"hour by driving"},{"key":"D","textMd":"hour in driving"},{"key":"E","textMd":"hours drive"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.302Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eccbeb68-040', 'q_eng_5ebdc4c4-d9c', 'JAMB', 'MAIN', '', '', 1979, 1349, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8e133124-2eb', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+Do you know if the new teacher .... yet?', '[{"key":"A","textMd":"is arrived"},{"key":"B","textMd":"will be arriving"},{"key":"C","textMd":"has arrived"},{"key":"D","textMd":"had arrived"},{"key":"E","textMd":"has been arriving"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.302Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2ae5de7-701', 'q_eng_8e133124-2eb', 'JAMB', 'MAIN', '', '', 1979, 1350, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9fbd796d-5ab', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence : 
+
+Had he known he .... away', '[{"key":"A","textMd":"will go"},{"key":"B","textMd":"will be going"},{"key":"C","textMd":"would have gone"},{"key":"D","textMd":"may be going"},{"key":"E","textMd":"is going"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.302Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_029e0ee1-374', 'q_eng_9fbd796d-5ab', 'JAMB', 'MAIN', '', '', 1979, 1351, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_7a245f58-bac', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+
+
+ It is time we ....', '[{"key":"A","textMd":"should be going"},{"key":"B","textMd":"ought to go"},{"key":"C","textMd":"are going"},{"key":"D","textMd":"went"},{"key":"E","textMd":"go"}]', 'D', 'Whenever " It&#39;s time/It&#39;s high time" is used in a sentence, the verb that follows must be in the past tense form.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.303Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8fe305bd-be5', 'q_eng_7a245f58-bac', 'JAMB', 'MAIN', '', '', 1979, 1352, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9ee436b0-f62', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+He sent the children out to play .... he might be alone', '[{"key":"A","textMd":"because"},{"key":"B","textMd":"so that"},{"key":"C","textMd":"yet"},{"key":"D","textMd":"since"},{"key":"E","textMd":"while"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.303Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_568d6a89-7f8', 'q_eng_9ee436b0-f62', 'JAMB', 'MAIN', '', '', 1979, 1353, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ebb00223-1d0', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+He played the piano .... an hour or two', '[{"key":"A","textMd":"around"},{"key":"B","textMd":"in about"},{"key":"C","textMd":"during"},{"key":"D","textMd":"while"},{"key":"E","textMd":"for"}]', 'E', 'The choice "for" is used to indicate the duration of an action. In this case, the sentence expresses how long he played the piano. So, "for" is the appropriate preposition to convey the duration of time. The correct sentence would be "He played the piano for an hour or two," meaning he played the piano throughout the duration of one or two hours.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.303Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f3ea252-fa0', 'q_eng_ebb00223-1d0', 'JAMB', 'MAIN', '', '', 1979, 1354, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b13bd11f-d1a', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+The solution to the problem has so far .... the scientist', '[{"key":"A","textMd":"defied"},{"key":"B","textMd":"allured"},{"key":"C","textMd":"eluded"},{"key":"D","textMd":"denied"},{"key":"E","textMd":"avoided"}]', 'C', 'To "elude" means to escape or evade understanding, detection, or grasp. This fits perfectly: the solution has escaped the scientist&rsquo;s understanding **so far**.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.304Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d4ec2ede-884', 'q_eng_b13bd11f-d1a', 'JAMB', 'MAIN', '', '', 1979, 1355, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_abb8295b-416', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+
+
+ The teacher asked if she .... seen her boyfriend recently', '[{"key":"A","textMd":"has"},{"key":"B","textMd":"have"},{"key":"C","textMd":"was"},{"key":"D","textMd":"had"},{"key":"E","textMd":"will have"}]', 'D', 'In this case, the statement above is a reported speech. And it&#39;s not in the present. Since reported speeches have been made before the reporter reported. Hence it&#39;s a past tense already. So &#39;had&#39; is the appropriate answer.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.304Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c078f959-15d', 'q_eng_abb8295b-416', 'JAMB', 'MAIN', '', '', 1979, 1356, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_c730ea55-82a', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+You .... to know better than an illiterate farmer', '[{"key":"A","textMd":"are suppose"},{"key":"B","textMd":"are supposed"},{"key":"C","textMd":"suppose"},{"key":"D","textMd":"have supposed"},{"key":"E","textMd":"are supposing"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.305Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f26fd57-05e', 'q_eng_c730ea55-82a', 'JAMB', 'MAIN', '', '', 1979, 1357, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9f7a3b5a-9ab', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+How will the committee''s decision .... you?', '[{"key":"A","textMd":"influence"},{"key":"B","textMd":"treat"},{"key":"C","textMd":"bore"},{"key":"D","textMd":"harass"},{"key":"E","textMd":"afflict"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.305Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_384b2bc5-492', 'q_eng_9f7a3b5a-9ab', 'JAMB', 'MAIN', '', '', 1979, 1358, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_65628739-861', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+The benefit one gets from watching plays .... comparable to that found in taking a university course in drama', '[{"key":"A","textMd":"is"},{"key":"B","textMd":"was"},{"key":"C","textMd":"were"},{"key":"D","textMd":"are"},{"key":"E","textMd":"being"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.306Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9749fb37-b3f', 'q_eng_65628739-861', 'JAMB', 'MAIN', '', '', 1979, 1359, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_6e6f7efd-d09', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :The candidate looked .... after finishing the examination', '[{"key":"A","textMd":"unhappily"},{"key":"B","textMd":"lazily"},{"key":"C","textMd":"wonderfully"},{"key":"D","textMd":"angrily"},{"key":"E","textMd":"unhappy"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.306Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_34a53969-b36', 'q_eng_6e6f7efd-d09', 'JAMB', 'MAIN', '', '', 1979, 1360, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_d5e67954-a36', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+The boycott of classes last year by under-graduates resulted .... the temporary closure of Nigerian Universities', '[{"key":"A","textMd":"to"},{"key":"B","textMd":"in"},{"key":"C","textMd":"from"},{"key":"D","textMd":"at"},{"key":"E","textMd":"into"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.306Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a75d1ac-981', 'q_eng_d5e67954-a36', 'JAMB', 'MAIN', '', '', 1979, 1361, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ed3a5aa7-b8d', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+The head of state in his new year broadcast to the nation emphasized the need for Nigerians to regard .... as member of the same family', '[{"key":"A","textMd":"themselves"},{"key":"B","textMd":"one another"},{"key":"C","textMd":"each other"},{"key":"D","textMd":"yourselves"},{"key":"E","textMd":"theirselves"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.307Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_492dbaf4-362', 'q_eng_ed3a5aa7-b8d', 'JAMB', 'MAIN', '', '', 1979, 1362, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8a160a3d-e18', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+The executive President honoured the messenger with the Grand Commander of the Niger award .... his industries and meritorious services to the nation', '[{"key":"A","textMd":"on recognition of"},{"key":"B","textMd":"in gratitude for"},{"key":"C","textMd":"in recognition to"},{"key":"D","textMd":"by recognition of"},{"key":"E","textMd":"in recognition of"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.307Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_445f98eb-f8f', 'q_eng_8a160a3d-e18', 'JAMB', 'MAIN', '', '', 1979, 1363, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_18c25518-b82', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+The neighbour&#39;s children always make ... when she is not at home', '[{"key":"A","textMd":"noises"},{"key":"B","textMd":"lots of noise"},{"key":"C","textMd":"plenty of noise"},{"key":"D","textMd":"lots of noise"},{"key":"E","textMd":"a lot of noise"}]', 'E', 'The phrase **"make a lot of noise"** is the most natural and grammatically correct expression in English. You make use of "lots of" and "plenty of" to quantify countable nouns but make use of "a lot of" to quantify uncountable nouns.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.307Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7053dc6-af5', 'q_eng_18c25518-b82', 'JAMB', 'MAIN', '', '', 1979, 1364, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_72c078a0-d44', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+In 1966, the Military .... because of the tragic failure of the civilian politicians', '[{"key":"A","textMd":"took to power"},{"key":"B","textMd":"undertook power"},{"key":"C","textMd":"marched into power"},{"key":"D","textMd":"came to power"},{"key":"E","textMd":"arrived to power"}]', 'D', 'The phrase **"came to power"** is the correct and commonly used expression to describe a group assuming control of a government.
+
+
+
+ Took to" is used when someone **develops a habit or interest** (e.g., "He took to painting"), so it does not fit this context. "Undertook" means to **take on a responsibility or task**, but it is not used to describe a government assuming control. "March into" suggests a military movement but is not idiomatic for assuming leadership.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.307Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_85158d46-7d2', 'q_eng_72c078a0-d44', 'JAMB', 'MAIN', '', '', 1979, 1365, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e1734830-2ee', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+A society .... individuals each of whom has his attributes and distinct characteristics', '[{"key":"A","textMd":"is constituted of"},{"key":"B","textMd":"comprises of"},{"key":"C","textMd":"consists of"},{"key":"D","textMd":"contains of"},{"key":"E","textMd":"is made from"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.307Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_02345b63-b41', 'q_eng_e1734830-2ee', 'JAMB', 'MAIN', '', '', 1979, 1366, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b010bfa2-508', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+Biliaminu sent the expensive present to one Miss Sanda of the United African Organization and not to .... of the Central Bank of Nigeria', '[{"key":"A","textMd":"the Miss Sanda"},{"key":"B","textMd":"Miss Sanda"},{"key":"C","textMd":"a Miss Sanda"},{"key":"D","textMd":"one Miss Sanda"},{"key":"E","textMd":"some Miss Sanda"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.308Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b5983cbd-f2e', 'q_eng_b010bfa2-508', 'JAMB', 'MAIN', '', '', 1979, 1367, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4841bf8b-ba4', 'ENG', 'OBJ', NULL, NULL, 'Choose the word/expression which **best completes each** sentence :
+
+The Land Decree does not concern itself with achieving .... in landed property ownership, since those who already own large estates can keep them for good', '[{"key":"A","textMd":"equality"},{"key":"B","textMd":"balance"},{"key":"C","textMd":"fifty-fifty"},{"key":"D","textMd":"sanity"},{"key":"E","textMd":"efficiency"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.308Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ebb0a791-2ca', 'q_eng_4841bf8b-ba4', 'JAMB', 'MAIN', '', '', 1979, 1368, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b63560c3-e3e', 'q_eng_4988fb52-9f9', 'JAMB', 'MAIN', '', '', 1980, 1369, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5c14390d-2e9', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five option*:
+
+By the end of the next semester he .... his University education', '[{"key":"A","textMd":"would have completed"},{"key":"B","textMd":"will be completing"},{"key":"C","textMd":"shall have completed"},{"key":"D","textMd":"was completing"},{"key":"E","textMd":"must complete"}]', 'A', '&#39;By the time&#39; indicates the time of completion of an action in the future.
+
+
+
+ The auxiliary verb form should be will/shall plus the past participle form of the main verb.
+
+
+
+ Traditionally, &#39;will&#39; is used with the first person pronoun and &#39;shall&#39; is used with the second and third person pronoun', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.310Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b147796e-3b8', 'q_eng_5c14390d-2e9', 'JAMB', 'MAIN', '', '', 1980, 1370, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_96f9f9d8-ae3', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five option*:
+
+In the past his father used to walk but nowadays he .... to work by bicycles', '[{"key":"A","textMd":"was going"},{"key":"B","textMd":"is going"},{"key":"C","textMd":"seldomly goes"},{"key":"D","textMd":"goes"},{"key":"E","textMd":"has gone"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.311Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3dc71adf-686', 'q_eng_96f9f9d8-ae3', 'JAMB', 'MAIN', '', '', 1980, 1371, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_b72edfa0-6a5', 'COM', 'OBJ', NULL, NULL, 'The mode of transportation that is noted for on time dependability and low cost peer unit on gods carried is?', '[{"key":"A","textMd":"pipe line"},{"key":"B","textMd":"air"},{"key":"C","textMd":"rail"},{"key":"D","textMd":"road"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.311Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f49c94cf-ea6', 'q_com_b72edfa0-6a5', 'JAMB', 'MAIN', '', '', 1997, 1372, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7cdfd45f-3c3', 'q_com_533f58ea-30d', 'JAMB', 'MAIN', '', '', 1997, 1373, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_444fa4f1-bd2', 'q_com_84138f77-a9d', 'JAMB', 'MAIN', '', '', 1997, 1374, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_5d487647-bbc', 'CHM', 'OBJ', NULL, NULL, '0.25 mole of hydrogen chloride was dissolved in distilled water and the volume made up of 0.50 dm^{3}. If 15.0 cm^{3} of the solution requires 12.50 cm^{3} of aqueous sodium trioxocarbonate (IV) for neutralization, calculate the concentration of the alkaline solution', '[{"key":"A","textMd":"0.30 mol dm^{3}"},{"key":"B","textMd":"0.40 mol dm^{3}"},{"key":"C","textMd":"0.50 mol dm^{3}"},{"key":"D","textMd":"0.60 mol dm^{3}"}]', 'A', 'M_{1} V_{1} = M_{2} V_{2}
+
+∴ M_{n} V_{n} represent volume and molar concentration of HCL also MyVy represent volume and molar concentration of Na_{2}CO_{3}
+
+M_{n}V_{n} = MyVy
+
+0.25 * 15 = 12.50 * My
+
+My = (0.25 * 15)/12.50
+
+My = 0.3m/dm^{3}', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.311Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb906c5d-65d', 'q_chm_5d487647-bbc', 'JAMB', 'MAIN', '', '', 1999, 1375, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_677c293f-a83', 'q_com_d9f5dee9-c99', 'JAMB', 'MAIN', '', '', 1997, 1376, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_506b95a1-9b5', 'q_com_8743f520-ad2', 'JAMB', 'MAIN', '', '', 1997, 1377, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_6f2e3da6-c68', 'CHM', 'OBJ', NULL, NULL, 'The correct order of increasing oxidation number of the transition metal ions for the compounds K_{2}Cr_{2}O_{7}, V_{2}O_{5} and KMnO_{4} is', '[{"key":"A","textMd":"V_{2}O_{5} < K_{2}Cr_{2}O_{7} < KMnO_{4}"},{"key":"B","textMd":"K_{2}Cr_{2}O_{7} < KMnO_{4} < V_{2}O_{5}"},{"key":"C","textMd":"KMnO_{4} < K_{2}Cr_{2}O_{7} < V_{2}O_{5}"},{"key":"D","textMd":"KMnO_{4} < V_{2}O_{5} < K_{2}Cr_{2}O_{7}"}]', 'A', '', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.311Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc2fd509-fd1', 'q_chm_6f2e3da6-c68', 'JAMB', 'MAIN', '', '', 1999, 1378, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_24242c9f-e6a', 'q_chm_e66296f7-d35', 'JAMB', 'MAIN', '', '', 1999, 1379, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8df94488-af2', 'q_chm_a08d839f-de9', 'JAMB', 'MAIN', '', '', 1999, 1380, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_efac5c8b-1a3', 'COM', 'OBJ', NULL, NULL, 'Use the conversation below to answer the question below;
+
+
+
+ **MUSA**: Taiwo why are you in business?
+
+
+
+**TAIWO**: To optimize profit, provide quality products, and discharge my social responsibilities. What of you, Okon and Kalu
+
+
+
+**OKON**: I am in business to cater to the needs of the consumers at all costs.
+
+
+
+**KALU**: I am in business to make a profit, provided quality products at reasonable prices, and establish a good reputation for myself.
+
+
+
+ 
+
+
+
+ The businessman that may end up not discharging his social responsibility is--------------------', '[{"key":"A","textMd":"Musa"},{"key":"B","textMd":"Okon"},{"key":"C","textMd":"Taiwo"},{"key":"D","textMd":"Kalu"}]', 'D', 'In business, Social Responsibility is the idea that a company should play a positive role in the community and consider the environmental and social impact of business decisions. 
+
+
+
+ From the conversation above, Kalu cares more about making profits and a good name for himself than the needs of the consumer and the environment in which he operates. He is likely to not live up to the social responsibilities he owes the society as a businessman.', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.312Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d934c7f-c3c', 'q_com_efac5c8b-1a3', 'JAMB', 'MAIN', '', '', 1997, 1381, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f7cba2b-fcb', 'q_com_0d98d02f-7a0', 'JAMB', 'MAIN', '', '', 1997, 1383, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_07c7d8f3-32e', 'q_com_63809dc1-941', 'JAMB', 'MAIN', '', '', 1997, 1384, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_bd1a9f6d-858', 'COM', 'OBJ', NULL, NULL, 'When it became necessary to liquidate a company, the frist step to be taken is the appointment of', '[{"key":"A","textMd":"a receiver"},{"key":"B","textMd":"an auditor"},{"key":"C","textMd":"an accountant"},{"key":"D","textMd":"liquidator"}]', 'D', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.313Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c05ea815-d02', 'q_com_bd1a9f6d-858', 'JAMB', 'MAIN', '', '', 1997, 1385, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee9f5e19-7b3', 'q_com_a3b82330-98a', 'JAMB', 'MAIN', '', '', 1997, 1386, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_2086f251-c4d', 'COM', 'OBJ', NULL, NULL, 'One type of investment that have a variable income is', '[{"key":"A","textMd":"debentures"},{"key":"B","textMd":"preferred shares"},{"key":"C","textMd":"government bonds"},{"key":"D","textMd":"ordinary shares"}]', 'D', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.313Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46822d54-de0', 'q_com_2086f251-c4d', 'JAMB', 'MAIN', '', '', 1997, 1387, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0d57fafe-98e', 'q_com_8eb7ad1d-37d', 'JAMB', 'MAIN', '', '', 1997, 1388, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb21f0bc-3fb', 'q_chm_3b37c8f7-4c7', 'JAMB', 'MAIN', '', '', 1999, 1389, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54198e0c-cb5', 'q_com_bd383a5f-891', 'JAMB', 'MAIN', '', '', 1997, 1390, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_688fbcb5-779', 'q_chm_fde4235d-9b4', 'JAMB', 'MAIN', '', '', 1999, 1391, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed82fad8-083', 'q_com_3e8617e7-02e', 'JAMB', 'MAIN', '', '', 1997, 1392, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_87e6d903-cf8', 'q_chm_a1ecce30-b69', 'JAMB', 'MAIN', '', '', 1999, 1393, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_21f33315-63d', 'COM', 'OBJ', NULL, NULL, 'The total amount that a company is allowed to raised according to its memorandum of association is known as', '[{"key":"A","textMd":"issued capital"},{"key":"B","textMd":"authorized capital"},{"key":"C","textMd":"called-up capital"},{"key":"D","textMd":"paid-up capital"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.314Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_feaceb60-f1f', 'q_com_21f33315-63d', 'JAMB', 'MAIN', '', '', 1997, 1394, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3d4b9f3-548', 'q_com_97a9df2f-38a', 'JAMB', 'MAIN', '', '', 1997, 1395, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_a48e95b9-195', 'CHM', 'OBJ', NULL, NULL, '2SO_{2(g)} + O_{2(g)} ↔ 2SO_{3(g)}. In the chemical reaction above, the substance that will increase the rate of production of sulphur (VI) oxide is', '[{"key":"A","textMd":"manganese (IV) oxide"},{"key":"B","textMd":"finely divided iron"},{"key":"C","textMd":"vanadium (V) oxide"},{"key":"D","textMd":"nickel"}]', 'C', '', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.314Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b649960-47c', 'q_chm_a48e95b9-195', 'JAMB', 'MAIN', '', '', 1999, 1396, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f1c6764a-103', 'q_com_3f9304c6-cd2', 'JAMB', 'MAIN', '', '', 1997, 1397, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3762c427-997', 'q_com_2ea36842-9b1', 'JAMB', 'MAIN', '', '', 1997, 1398, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_316981e1-ff6', 'CHM', 'OBJ', NULL, NULL, 'N$_2$O$_4$(g) &harr; 2NO$_2$(g). Increase in total pressure of the equilibrium reaction above will', '[{"key":"A","textMd":"produce more of NO_{2(g)} in the mixture"},{"key":"B","textMd":"convert all of N_{2}O_{4(g)} to NO_{2(g)}"},{"key":"C","textMd":"have no effect on the concentrations of NO_{2(g)}and N_{2}O_{4(g)}"},{"key":"D","textMd":"produce more of N_{2}O_{4(g)} in the mixture"}]', 'D', 'An increase in pressure on a system at equilibrium, according to Le Chatelier&#39;s principle, shifts the equilibrium towards the side with fewer moles of gas to relieve the stress of increased pressure. 
+
+
+
+ In the above reaction, the side with the lesser number of moles of gaseous species is the reactant,N$_2$O$_4$ with 1 mole as against the product side with 2 moles. Hence, an increase in total pressure will favour the side with the lesser number moles. This implies more N$_2$O$_4$ will be produced.', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.314Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1a4dcd69-8bf', 'q_chm_316981e1-ff6', 'JAMB', 'MAIN', '', '', 1999, 1399, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_cfa65ea0-806', 'COM', 'OBJ', NULL, NULL, 'The main aim of selling directly to consumers by manufactures is to', '[{"key":"A","textMd":"dis courage the activities of middlemen"},{"key":"B","textMd":"make contacts with comsumers"},{"key":"C","textMd":"eliminate transportation cost"},{"key":"D","textMd":"maximize the profit margin"}]', 'A', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.314Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b81fc3ad-e2f', 'q_com_cfa65ea0-806', 'JAMB', 'MAIN', '', '', 1997, 1400, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc8c10a3-833', 'q_com_95349b00-054', 'JAMB', 'MAIN', '', '', 1997, 1401, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e65b7251-e9a', 'q_chm_82702f5d-8d3', 'JAMB', 'MAIN', '', '', 1999, 1402, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d133a4d-d67', 'q_com_3e467298-1f6', 'JAMB', 'MAIN', '', '', 1997, 1403, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_965c9478-a38', 'q_com_b567e9d8-bab', 'JAMB', 'MAIN', '', '', 1997, 1404, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_88ca905d-756', 'q_com_72e56885-737', 'JAMB', 'MAIN', '', '', 1997, 1405, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a8c8dc4-e60', 'q_lit_9a9dfa5f-156', 'JAMB', 'MAIN', '', '', 1980, 1406, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc9d0bac-0d0', 'q_com_5fab6e46-1b1', 'JAMB', 'MAIN', '', '', 1997, 1407, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cd94b484-aff', 'q_lit_ae7ebf75-df3', 'JAMB', 'MAIN', '', '', 1980, 1409, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_43497d39-4c9', 'COM', 'OBJ', NULL, NULL, 'The cost that raises from failure to load or unload a ship at the port within a stipulated period is known as', '[{"key":"A","textMd":"excess charges"},{"key":"B","textMd":"demurrage charges"},{"key":"C","textMd":"permium charges"},{"key":"D","textMd":"trade charges"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.315Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fd40bf5a-a5d', 'q_com_43497d39-4c9', 'JAMB', 'MAIN', '', '', 1997, 1410, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_23ba35d2-3fa', 'q_lit_0580122e-05d', 'JAMB', 'MAIN', '', '', 1980, 1411, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b277deb5-f74', 'q_com_0df048ff-9c4', 'JAMB', 'MAIN', '', '', 1997, 1412, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ccd6302-d04', 'q_com_42e561c3-ad2', 'JAMB', 'MAIN', '', '', 1997, 1413, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4644b5b7-5e2', 'q_lit_bb20a35d-397', 'JAMB', 'MAIN', '', '', 1980, 1414, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_8a6995d9-8e1', 'COM', 'OBJ', NULL, NULL, 'A markets where new shares are trade is known', '[{"key":"A","textMd":"primary market"},{"key":"B","textMd":"stock exchange"},{"key":"C","textMd":"secondary markets"},{"key":"D","textMd":"money market"}]', 'A', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.315Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46beb4b7-ae1', 'q_com_8a6995d9-8e1', 'JAMB', 'MAIN', '', '', 1997, 1415, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_3f79df7d-ae6', 'CHM', 'OBJ', NULL, NULL, 'X + Y &rarr; Z. The rate equation for the chemical reaction above is $\frac{-&Delta;x}{&Delta;t}$ = K[X]$^2$[Y].
+
+The overall order of the reaction is?', '[{"key":"A","textMd":"0.0"},{"key":"B","textMd":"1.0"},{"key":"C","textMd":"2.0"},{"key":"D","textMd":"3.0"}]', 'D', 'The overall order of a reaction is the sum of the exponents in the rate law. 
+
+
+
+ The rate equation is $\frac{-&Delta;x}{&Delta;t}$ = K[X]$^2$[Y].
+
+
+
+ The exponent for [X] = 2
+
+
+
+ The exponent for [Y] = 1
+
+
+
+ The overall order is the sum of the exponents = 2 + 1 = 3', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.316Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d515dc8d-011', 'q_chm_3f79df7d-ae6', 'JAMB', 'MAIN', '', '', 1999, 1416, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_6293eff0-7f8', 'LIT', 'OBJ', NULL, NULL, 'There is a devil in me that wants things i cannot get&#39; The speaker in the novel Mine boy&#39; is', '[{"key":"A","textMd":"Lena"},{"key":"B","textMd":"Drunk Liz"},{"key":"C","textMd":"Malsey"},{"key":"D","textMd":"Paddy"},{"key":"E","textMd":"Eliza."}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.316Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5ab7348-4d7', 'q_lit_6293eff0-7f8', 'JAMB', 'MAIN', '', '', 1980, 1417, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_578d75b6-ea5', 'COM', 'OBJ', NULL, NULL, 'When a firm speaker of stock appreciation, it refers to', '[{"key":"A","textMd":"change in the value of its stocks resulting from price movement"},{"key":"B","textMd":"increase in the price of it shared quoted on the stock exchange"},{"key":"C","textMd":"an unexpected increase in the demand of its stock"},{"key":"D","textMd":"the value of its stock in the stock exchange"}]', 'C', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.316Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_009c969b-a05', 'q_com_578d75b6-ea5', 'JAMB', 'MAIN', '', '', 1997, 1418, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_517020f7-87d', 'q_lit_d76679cb-d2d', 'JAMB', 'MAIN', '', '', 1980, 1419, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6450dba-d10', 'q_com_9e86ed4a-6af', 'JAMB', 'MAIN', '', '', 1997, 1420, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_499cd46c-b34', 'q_com_cbdf8ee0-a93', 'JAMB', 'MAIN', '', '', 1997, 1421, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_203e9002-b74', 'q_lit_c69509a7-6a5', 'JAMB', 'MAIN', '', '', 1980, 1422, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f091867-e73', 'q_com_7e2e53df-4fb', 'JAMB', 'MAIN', '', '', 1997, 1423, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_2e7482fb-18c', 'COM', 'OBJ', NULL, NULL, 'When old customers stick to the old place to buy goods and services,it is known as', '[{"key":"A","textMd":"goodwil"},{"key":"B","textMd":"personal factor"},{"key":"C","textMd":"window shopping"},{"key":"D","textMd":"patronage"}]', 'A', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.316Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92e9d9cb-aff', 'q_com_2e7482fb-18c', 'JAMB', 'MAIN', '', '', 1997, 1424, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b949efdd-67d', 'q_lit_87066565-349', 'JAMB', 'MAIN', '', '', 1980, 1425, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a7c5b9b-592', 'q_com_7fc421b8-bfc', 'JAMB', 'MAIN', '', '', 1997, 1426, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_51c8e808-8ab', 'q_chm_ad6c99c0-d74', 'JAMB', 'MAIN', '', '', 1999, 1427, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9612bfc3-c6a', 'q_lit_5e4c377f-b58', 'JAMB', 'MAIN', '', '', 1980, 1428, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e59cf26-47a', 'q_com_d9a07b8b-ee8', 'JAMB', 'MAIN', '', '', 1997, 1429, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_668b4289-7db', 'LIT', 'OBJ', NULL, NULL, 'In the novel The Narrow Parth because Kofi&#39;s father was a headmaster, kofi', '[{"key":"A","textMd":"wore shoe to school"},{"key":"B","textMd":"started school early"},{"key":"C","textMd":"went to school when he liked"},{"key":"D","textMd":"wasn rude to his teachers"},{"key":"E","textMd":"was very popular with the school children"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.317Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_583bc350-9ee', 'q_lit_668b4289-7db', 'JAMB', 'MAIN', '', '', 1980, 1431, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5df55e3d-2f6', 'q_phy_107f678a-dc4', 'JAMB', 'MAIN', '', '', 1999, 1432, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_6d2f8f20-579', 'COM', 'OBJ', NULL, NULL, 'Th overriding objective of the food and drug act in Nigeria is too prevent the', '[{"key":"A","textMd":"importation of food and drug that can be locally manufactured"},{"key":"B","textMd":"consumption of food and drug not tested by the minitries of health"},{"key":"C","textMd":"adulteration of food and drug sold in the country"},{"key":"D","textMd":"manufactures of food and drug from charging excessive prices"}]', 'D', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.318Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66d5e105-d08', 'q_com_6d2f8f20-579', 'JAMB', 'MAIN', '', '', 1997, 1433, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d4a83f81-74f', 'q_lit_69395c45-e81', 'JAMB', 'MAIN', '', '', 1980, 1434, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5c07ca7b-fdc', 'q_phy_1a3747a7-f6d', 'JAMB', 'MAIN', '', '', 2000, 1435, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9474d1d5-2a0', 'q_com_7f089b37-c6f', 'JAMB', 'MAIN', '', '', 1997, 1436, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e926d726-2e6', 'q_lit_a5014d2a-3b7', 'JAMB', 'MAIN', '', '', 1980, 1437, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_3a6e700a-868', 'LIT', 'OBJ', NULL, NULL, 'In As You Like It Orland&#39;s defeat of charles, the Duke&#39;s wrestler made his brother Oliver', '[{"key":"A","textMd":"decide to reconcile with him"},{"key":"B","textMd":"plan to kill him"},{"key":"C","textMd":"hate him more"},{"key":"D","textMd":"ask the servant, Adam to drive him away"},{"key":"E","textMd":"give him his deserved inheritance."}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.318Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19854852-1b7', 'q_lit_3a6e700a-868', 'JAMB', 'MAIN', '', '', 1980, 1438, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6729eea7-294', 'q_com_5cd0a00d-ff3', 'JAMB', 'MAIN', '', '', 1997, 1439, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_da27df3f-8b7', 'q_lit_b6f84a56-0a7', 'JAMB', 'MAIN', '', '', 1980, 1440, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_9f271b54-cb5', 'PHY', 'OBJ', NULL, NULL, 'If the frequency of an emitted x-ray is 1.6 x 10$^{16}$Hz, the accelerating potential is?
+
+[e = 1.6 x 10$^{19}$C, h = 6.63 x 10$^{-34}$Js]', '[{"key":"A","textMd":"6630.0V"},{"key":"B","textMd":"663.0V"},{"key":"C","textMd":"66.3V"},{"key":"D","textMd":"6.6V"}]', 'C', 'Energy imparted by the accelerating system = e x V, where V is the accelerating potential; and this energy is equal to the energy of the X-ray, give by hf
+
+
+
+e x V = hf
+
+&there4; V = hf/e
+
+(6.63 x 10$^{-34}$ x 1.6 x 10$^{16}$)/1.6 x 10$^{-19}$
+
+
+
+= 6.63 x 10 = 66.3V', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.318Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a45490d7-753', 'q_phy_9f271b54-cb5', 'JAMB', 'MAIN', '', '', 2000, 1441, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd9b8d8c-9f3', 'q_com_89d9f6a2-342', 'JAMB', 'MAIN', '', '', 1997, 1442, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40de577a-1f3', 'q_com_2ae1c428-2b6', 'JAMB', 'MAIN', '', '', 1997, 1443, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_bcccb0b0-740', 'LIT', 'OBJ', NULL, NULL, 'To be thus is nothing but to be safely thus our fear in Banqo stick deep. soon after these words, macbeth is dramatically &#39;attended&#39;by', '[{"key":"A","textMd":"Banqo and his son"},{"key":"B","textMd":"two murderers"},{"key":"C","textMd":"lady Macbeth"},{"key":"D","textMd":"lady Macbeth and a servant"},{"key":"E","textMd":"Banqo"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.319Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d60bd065-441', 'q_lit_bcccb0b0-740', 'JAMB', 'MAIN', '', '', 1980, 1444, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e43ffe62-0bc', 'q_com_66e61f6e-25a', 'JAMB', 'MAIN', '', '', 1997, 1445, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7be78927-730', 'q_com_31ffcc7f-9b2', 'JAMB', 'MAIN', '', '', 1997, 1446, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1fd748ec-265', 'q_phy_4255bda1-261', 'JAMB', 'MAIN', '', '', 2000, 1447, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d3ad8c5-03a', 'q_com_6ef16e99-3eb', 'JAMB', 'MAIN', '', '', 1997, 1448, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ec89fdd-608', 'q_com_eb15815b-646', 'JAMB', 'MAIN', '', '', 1997, 1449, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d328ac98-675', 'q_phy_ea61c604-411', 'JAMB', 'MAIN', '', '', 2000, 1450, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_3edbc3aa-6b0', 'COM', 'OBJ', NULL, NULL, 'Sudden technology changes can have the effect of making', '[{"key":"A","textMd":"a company''s management style ineffective"},{"key":"B","textMd":"a company''s product obsolete"},{"key":"C","textMd":"the control menchanism difficult to implement"},{"key":"D","textMd":"the motivational factors in the company difficult to monitor"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.319Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_96b01823-970', 'q_com_3edbc3aa-6b0', 'JAMB', 'MAIN', '', '', 1997, 1451, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6fa7da99-681', 'q_phy_6bfd936a-380', 'JAMB', 'MAIN', '', '', 2000, 1452, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a5f38d1-1e7', 'q_com_94a89063-e06', 'JAMB', 'MAIN', '', '', 1998, 1453, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b4439a2-5aa', 'q_com_de3b17d3-acf', 'JAMB', 'MAIN', '', '', 1998, 1454, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dbe6c6f7-bc9', 'q_com_7f5b0770-97c', 'JAMB', 'MAIN', '', '', 1998, 1455, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_461ec11c-a3d', 'q_com_c5290857-8a9', 'JAMB', 'MAIN', '', '', 1998, 1456, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_2b34f9fb-83a', 'COM', 'OBJ', NULL, NULL, 'Service which are of absolute monopoly can can best be proved by', '[{"key":"A","textMd":"private companies"},{"key":"B","textMd":"limited liability companies"},{"key":"C","textMd":"public companies"},{"key":"D","textMd":"public enterprises"}]', 'D', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.320Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c8a3ac22-66c', 'q_com_2b34f9fb-83a', 'JAMB', 'MAIN', '', '', 1998, 1457, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_9857e812-72f', 'CHM', 'OBJ', NULL, NULL, 'RS_{(aq)} + HF_{(aq)} → RF_{(s)} + HS_{(aq)} 
+
+ΔH = -65.7 kj mol^{(-1)}. 
+
+From the equation above, it can be deduced that', '[{"key":"A","textMd":"the heat content of the reactants is lower than that of the products"},{"key":"B","textMd":"the heat content of the reactants is higher than that of the products"},{"key":"C","textMd":"the reaction is slow"},{"key":"D","textMd":"a large amount of heat is absorbed"}]', 'B', '', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.320Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b43361bd-530', 'q_chm_9857e812-72f', 'JAMB', 'MAIN', '', '', 1999, 1458, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6de1965e-6d2', 'q_com_d9cba5af-2d9', 'JAMB', 'MAIN', '', '', 1998, 1459, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59d32959-05c', 'q_chm_642113a3-7dd', 'JAMB', 'MAIN', '', '', 1999, 1460, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e368b59e-98c', 'q_chm_0568f270-ff4', 'JAMB', 'MAIN', '', '', 1999, 1461, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_c3357b99-c94', 'COM', 'OBJ', NULL, NULL, 'Use the above information below to answer question 7 and 8.
+
+
+ Mr obi is a manager of obi Agricultural Venture.
+
+
+ he makes all the decisions and takes all profits
+
+
+ from the business. H e had agreed with Alhaji Musa
+
+
+ 
+
+It can be deduce from the above that obi AgricultrualVenture is a 
+
+ 
+
+ (a farmer) to pool their resources together and
+
+
+ expand their business.They invited Mr Abayomi
+
+
+ (a cotton grower) to join them. Mr Abayami agreed on the condition that his liability in the new firm will be limited to his investment in it. The thus registered Obi, Musa and Abayaomi''''s Agricultural ventures.', '[{"key":"A","textMd":"A sole proprietorship"},{"key":"B","textMd":"general partnership"},{"key":"C","textMd":"limited partnership"},{"key":"D","textMd":"limited partnership"},{"key":"E","textMd":"joint partnership"}]', 'A', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.321Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4aa935d0-cfa', 'q_com_c3357b99-c94', 'JAMB', 'MAIN', '', '', 1998, 1462, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_17f03343-357', 'q_chm_7aba9f8e-7a7', 'JAMB', 'MAIN', '', '', 1999, 1463, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_b8f91288-ae9', 'COM', 'OBJ', NULL, NULL, 'Which of the statements below is true of Mr Abayomi?', '[{"key":"A","textMd":"He can assign his shares to another without consent of other partners"},{"key":"B","textMd":"He cannot take part in the management of the business"},{"key":"C","textMd":"His actions as a limited partner can bind the firm"},{"key":"D","textMd":"His death will automatically dissolve partnership"}]', 'C', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.321Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5fb320e8-eee', 'q_com_b8f91288-ae9', 'JAMB', 'MAIN', '', '', 1998, 1464, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0db48b94-ab7', 'q_chm_e9437dff-744', 'JAMB', 'MAIN', '', '', 1999, 1465, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_97438634-3f9', 'q_com_5a13d2af-96e', 'JAMB', 'MAIN', '', '', 1998, 1466, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84ff42c4-534', 'q_chm_2319fb76-857', 'JAMB', 'MAIN', '', '', 1999, 1467, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0257bd5-b3f', 'q_com_dcd56d27-715', 'JAMB', 'MAIN', '', '', 1998, 1468, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f627fcc-f2d', 'q_chm_cd0f2e71-7a2', 'JAMB', 'MAIN', '', '', 1999, 1469, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e19b95de-dac', 'q_chm_8dcda218-c14', 'JAMB', 'MAIN', '', '', 1999, 1470, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f900e1a-744', 'q_chm_a219a200-742', 'JAMB', 'MAIN', '', '', 1999, 1471, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4448d049-e90', 'q_chm_cc479780-ebd', 'JAMB', 'MAIN', '', '', 1999, 1472, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a120c72e-f6f', 'q_chm_57d3c004-650', 'JAMB', 'MAIN', '', '', 1999, 1473, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_add9bfae-9f7', 'q_chm_8fd59037-6af', 'JAMB', 'MAIN', '', '', 1999, 1474, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d320b293-111', 'q_chm_a16f41a1-fb3', 'JAMB', 'MAIN', '', '', 1999, 1475, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7e0a3dcb-acc', 'q_chm_ed4eae02-73d', 'JAMB', 'MAIN', '', '', 1999, 1476, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_d466f20a-a3f', 'CHM', 'OBJ', NULL, NULL, 'When excess ethanol is heated to 145^{o}C in the presence of concentrated H_{2}SO_{4}, the product is', '[{"key":"A","textMd":"ethyne"},{"key":"B","textMd":"diethyl sulphate"},{"key":"C","textMd":"diethyl ether"},{"key":"D","textMd":"acetone"}]', 'C', '', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.322Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_18a6afbd-653', 'q_chm_d466f20a-a3f', 'JAMB', 'MAIN', '', '', 1999, 1477, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_08b50996-767', 'q_chm_5d943bd4-5f4', 'JAMB', 'MAIN', '', '', 1999, 1478, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8c55b957-2aa', 'q_chm_c0280c97-b7d', 'JAMB', 'MAIN', '', '', 1999, 1479, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_370cc983-3fd', 'q_chm_6f1b67eb-84e', 'JAMB', 'MAIN', '', '', 1999, 1480, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ecf6d39a-347', 'q_chm_d9c37017-602', 'JAMB', 'MAIN', '', '', 2000, 1481, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1aa2d684-faa', 'q_chm_5d9d6591-7be', 'JAMB', 'MAIN', '', '', 2000, 1482, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b7e2375-7ad', 'q_chm_964655ed-a58', 'JAMB', 'MAIN', '', '', 2000, 1483, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_dad85fb6-6f9', 'CHM', 'OBJ', NULL, NULL, '50 cm^{3} of carbon (II) oxide was exploded with 150 cm^{3} of air containing 20% oxygen by volume. Which of the reactants was in excess?', '[{"key":"A","textMd":"Carbon (II) oxide"},{"key":"B","textMd":"Carbon (IV) oxide"},{"key":"C","textMd":"Oxygen"},{"key":"D","textMd":"Nitrogen"}]', 'C', '2CO + O_{2} → 2CO_{2}
+
+50cm^{3} → 25cm^{3}
+
+20% * 150 = 30cm^{3}
+
+30 cm^{3} is the volume of oxygen available for the reactions. But only 25 cm^{3} is required; therefore O_{2} is in excess', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.323Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f31d8a29-784', 'q_chm_dad85fb6-6f9', 'JAMB', 'MAIN', '', '', 2000, 1484, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9956c38e-88a', 'q_chm_99a5f3f4-1fe', 'JAMB', 'MAIN', '', '', 2000, 1485, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_b25c57d5-39b', 'CHM', 'OBJ', NULL, NULL, 'The ratio of the initial to final pressure of a given mass of gas is 1:1.5. Calculate the final volume of the gas if the initial volume was 300 cm^{3} at the same temperature', '[{"key":"A","textMd":"120 cm^{3}"},{"key":"B","textMd":"200 cm^{3}"},{"key":"C","textMd":"450 cm^{3}"},{"key":"D","textMd":"750 cm^{3}"}]', 'B', 'From P_{1}V_{1} = P_{2}V_{2}
+
+1 * V_{1} = 1.5 * V_{2}
+
+((1 * 300)/1.5) = V_{2}
+
+∴ V_{2} = 200 cm^{3}', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.323Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f9576b10-ad2', 'q_chm_b25c57d5-39b', 'JAMB', 'MAIN', '', '', 2000, 1486, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e16f7a5e-42a', 'q_chm_16999fcb-42b', 'JAMB', 'MAIN', '', '', 2000, 1487, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eea361e1-293', 'q_chm_adb3a185-125', 'JAMB', 'MAIN', '', '', 2000, 1488, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_85216af7-156', 'q_chm_c80a6a16-83b', 'JAMB', 'MAIN', '', '', 2000, 1489, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_bf99941f-9a7', 'CHM', 'OBJ', NULL, NULL, 'The electron configuration of $_{22}X^{2+}$ ion is', '[{"key":"A","textMd":"1s^{2} 2s^{2}2p^{6} 3s^{2} 3p^{6} 4s^{2} 3d^{2}"},{"key":"B","textMd":"1s^{2} 2s^{2}2p^{6} 3s^{2} 3p^{6} 4s^{2} 3d^{1}"},{"key":"C","textMd":"1s^{2} 2s^{2}2p^{6} 3s^{2} 3p^{6}"},{"key":"D","textMd":"1s^{2} 2s^{2}2p^{6} 3s^{2} 3p^{6} 3d^{2}"}]', 'D', '$_{22}X^{2+}$ has 22 electrons but has been ionized to 2+ by giving off 2 electrons. Hence, the ion $_{22}X^{2+}$ has 20 electrons.
+
+
+
+ The electronic configuration = 1s$^2$ 2s$^2$ 2p$^6$ 3s$^2$ 3p$^6$ 3d$^2$ 
+
+
+
+ the general trend for the first-row transition metals is that they lose electrons from their 4s orbitals first before 3d when forming ions. but this is not true for chromium and copper due to stability related to half-filled or completely-filled 3d orbitals', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.323Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dbda0503-a74', 'q_chm_bf99941f-9a7', 'JAMB', 'MAIN', '', '', 2000, 1490, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89fd80ef-9ce', 'q_chm_7641882b-8a1', 'JAMB', 'MAIN', '', '', 2000, 1491, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c224b5a-00c', 'q_chm_07b4aadd-fe2', 'JAMB', 'MAIN', '', '', 2000, 1492, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82e2e6fe-a1a', 'q_chm_2f24070b-307', 'JAMB', 'MAIN', '', '', 2000, 1493, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d9508f31-d12', 'q_chm_07ca0188-369', 'JAMB', 'MAIN', '', '', 2000, 1494, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_006e61c5-d23', 'q_chm_40e2b708-47e', 'JAMB', 'MAIN', '', '', 2000, 1495, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a35591ed-4b3', 'q_chm_d0d69011-898', 'JAMB', 'MAIN', '', '', 2000, 1496, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_29e5f0c3-ee9', 'q_chm_9ce5a851-6ec', 'JAMB', 'MAIN', '', '', 2000, 1497, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_836543c9-7f7', 'q_chm_a8b5f865-a09', 'JAMB', 'MAIN', '', '', 2000, 1498, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52844065-eb9', 'q_chm_5e927bb0-e1f', 'JAMB', 'MAIN', '', '', 2000, 1499, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a50581d-52d', 'q_chm_eba34fb9-d32', 'JAMB', 'MAIN', '', '', 2000, 1500, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b03f3be7-6c7', 'q_phy_f682bfc5-948', 'JAMB', 'MAIN', '', '', 2000, 1501, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ad573c2-24f', 'q_phy_3770b3fb-704', 'JAMB', 'MAIN', '', '', 2000, 1502, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4fa55fde-b6b', 'q_phy_9c611689-11e', 'JAMB', 'MAIN', '', '', 2000, 1503, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86aa1d51-5e7', 'q_phy_bc324b41-b10', 'JAMB', 'MAIN', '', '', 2001, 1504, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0e83a700-fc5', 'q_phy_24e206dd-481', 'JAMB', 'MAIN', '', '', 2001, 1505, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ff0d205-303', 'q_phy_3194fad8-1fa', 'JAMB', 'MAIN', '', '', 2001, 1506, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cee5de9c-758', 'q_phy_a5a8ceb1-66b', 'JAMB', 'MAIN', '', '', 2001, 1507, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_bee549f9-4bc', 'PHY', 'OBJ', NULL, NULL, 'I. The earth is not spherical but elliptical in shape
+
+II. Variation in latitude and longitude
+
+III. Rotation of the earth on its axis
+
+IV. Variation in the density of the earth
+
+
+
+On which combination of the above does the weight of an object vary on the earth&#39;s surface?', '[{"key":"A","textMd":"I, II, III and IV"},{"key":"B","textMd":"III and IV only"},{"key":"C","textMd":"I, II and III only"},{"key":"D","textMd":"I and II only"}]', 'C', 'The three main reasons why the weight of an object varies on the earth&#39;s surface is
+
+- The shape of the earth
+
+- Variation in Longitude and latitude
+
+-Rotation of the earth', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.325Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8f99e06-09d', 'q_phy_bee549f9-4bc', 'JAMB', 'MAIN', '', '', 2001, 1508, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83bdbcaf-2bc', 'q_phy_ec63b7cc-7a9', 'JAMB', 'MAIN', '', '', 2001, 1509, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5f9b08c-ffe', 'q_phy_b363349d-53f', 'JAMB', 'MAIN', '', '', 2001, 1510, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe6992f2-958', 'q_phy_82229584-adf', 'JAMB', 'MAIN', '', '', 2001, 1511, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff2a9c24-30a', 'q_phy_188866f9-98b', 'JAMB', 'MAIN', '', '', 2001, 1512, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6fd0278-454', 'q_phy_9f823abc-762', 'JAMB', 'MAIN', '', '', 2001, 1513, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_9cccf199-7a6', 'COM', 'OBJ', NULL, NULL, 'Which of the following statement is true of preferred stockholders?', '[{"key":"A","textMd":"They have no voting rights at annual general meetings"},{"key":"B","textMd":"They first claim company asset before creditors"},{"key":"C","textMd":"The have first claim to company asset after all debts have been settled"},{"key":"D","textMd":"They share dividends equally with common shareholders"}]', 'A', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.326Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_41b124b9-0e5', 'q_com_9cccf199-7a6', 'JAMB', 'MAIN', '', '', 1998, 1514, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_79761863-913', 'q_mth_1b303f53-0f4', 'JAMB', 'MAIN', '', '', 2001, 1515, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_14fd9ee1-214', 'COM', 'OBJ', NULL, NULL, 'A provision in the charter of a company which gives holders of common stock the first option to purchase additional issues of the firm''s common stock is known the?', '[{"key":"A","textMd":"pre-emptive right"},{"key":"B","textMd":"shareholders right"},{"key":"C","textMd":"ex-dividend right"},{"key":"D","textMd":"over-subscription right"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.326Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ac9d7a1-97e', 'q_com_14fd9ee1-214', 'JAMB', 'MAIN', '', '', 1998, 1516, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_34568edd-298', 'q_mth_7dc96ccd-0f3', 'JAMB', 'MAIN', '', '', 2001, 1518, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f2ecb094-101', 'q_gov_0294acbf-018', 'JAMB', 'MAIN', '', '', 2003, 1519, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90003df5-9c2', 'q_gov_f60df8da-c29', 'JAMB', 'MAIN', '', '', 2003, 1520, 'B');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_22825ccf-ff5', 'q_com_dc98cc46-143', 'stem', 'vault/assets/COM/q_com_dc98cc46-143-0.webp', 300, 175, 'COM exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04bc0d1d-2a6', 'q_com_dc98cc46-143', 'JAMB', 'MAIN', '', '', 1998, 1521, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7ad2c1ce-b21', 'q_gov_a07e9533-677', 'JAMB', 'MAIN', '', '', 2003, 1522, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6baa57cd-2b1', 'q_gov_3ed6530c-45e', 'JAMB', 'MAIN', '', '', 2003, 1523, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c2b5e07-6e7', 'q_gov_e87b6db3-aee', 'JAMB', 'MAIN', '', '', 2003, 1524, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb685554-8f0', 'q_gov_a2e8f954-371', 'JAMB', 'MAIN', '', '', 2003, 1525, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a97968fe-eae', 'q_mth_8dda1715-8f7', 'JAMB', 'MAIN', '', '', 2001, 1526, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b804b5f7-cc1', 'q_gov_cb17c4da-754', 'JAMB', 'MAIN', '', '', 2003, 1527, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_a054a3bb-796', 'CHM', 'OBJ', NULL, NULL, 'HCl(aq) + H$_2$O(l) &rarr; H$_3$O+(aq) + Cl$^-$(aq)
+
+In the reaction above, Cl$^-$(aq) is the', '[{"key":"A","textMd":"conjugate acid"},{"key":"B","textMd":"acid"},{"key":"C","textMd":"conjugate base"},{"key":"D","textMd":"base"}]', 'C', 'In water, HCl produces hydrogen ions (H+) because it is an acid. When HCl donates a proton, the negatively charged chloride ion (Cl-) is left behind. However, the chloride ion (Cl-) is the conjugate base of hydrochloric acid (HCl) because it is left over after HCl donates a proton to water.', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.643Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_51ca9966-8e4', 'q_chm_a054a3bb-796', 'JAMB', 'MAIN', '', '', 2000, 1529, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b13e626d-ccd', 'q_gov_8785b75f-879', 'JAMB', 'MAIN', '', '', 2003, 1530, 'B');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_a75833ae-7cc', 'q_com_393d26fa-4e5', 'stem', 'vault/assets/COM/q_com_393d26fa-4e5-0.webp', 300, 175, 'COM exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_daecdc5c-aca', 'q_com_393d26fa-4e5', 'JAMB', 'MAIN', '', '', 1998, 1531, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_124550cc-a71', 'q_com_81414e18-373', 'JAMB', 'MAIN', '', '', 1998, 1533, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb84a25c-828', 'q_chm_817a9e75-424', 'JAMB', 'MAIN', '', '', 2000, 1534, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f21095e5-e45', 'q_gov_1431c718-8f1', 'JAMB', 'MAIN', '', '', 2003, 1535, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a93ea87e-fcb', 'q_gov_2ca155d3-c59', 'JAMB', 'MAIN', '', '', 2003, 1536, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_f93e30a3-0f7', 'COM', 'OBJ', NULL, NULL, 'If a firm&#39;s turnover is N15,000 and the cost of goods sold is N 10,000 What is the percentage of gross profit on sales?', '[{"key":"A","textMd":"23.3%"},{"key":"B","textMd":"33.3%"},{"key":"C","textMd":"50.0%"},{"key":"D","textMd":"66.6%"}]', 'B', 'Gross Profit =Turnover &minus; Cost of Goods Sold
+
+
+
+ Turnover = N15,000, Cost of Goods Sold = N10,000
+
+
+
+ Gross Profit = Turnover &minus; Cost of Goods Sold = N(15,000 - 10,000) = N5000
+
+
+
+ Percentage of Gross Profit = $\frac{\text{Gross profit}}{\text{Turnover}}$ x 100
+
+
+
+ = $\frac{5000}{15000}$ x 100 = 33.33%', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.903Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ce84a61-361', 'q_com_f93e30a3-0f7', 'JAMB', 'MAIN', '', '', 1998, 1537, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14e63704-2ba', 'q_gov_97b8fb94-de6', 'JAMB', 'MAIN', '', '', 2003, 1538, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4ebf7cad-18f', 'q_gov_313e7c77-110', 'JAMB', 'MAIN', '', '', 2003, 1539, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_682db35e-b7d', 'q_gov_e1918461-8c8', 'JAMB', 'MAIN', '', '', 2003, 1540, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9953c391-af0', 'q_gov_31b7c77c-507', 'JAMB', 'MAIN', '', '', 2003, 1541, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce550002-8d2', 'q_gov_a7f69c28-eb9', 'JAMB', 'MAIN', '', '', 2003, 1542, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_888be073-fcb', 'q_gov_c07435ae-bb8', 'JAMB', 'MAIN', '', '', 2003, 1543, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8341a76-9d3', 'q_gov_901ae0b2-fe9', 'JAMB', 'MAIN', '', '', 2003, 1544, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ffb416a-bfe', 'q_gov_f933dad7-934', 'JAMB', 'MAIN', '', '', 2003, 1545, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee26f8b0-95c', 'q_gov_b75f3a38-913', 'JAMB', 'MAIN', '', '', 2003, 1546, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_99901561-cf9', 'q_com_e2dedccd-e21', 'JAMB', 'MAIN', '', '', 1998, 1548, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1de8edd1-821', 'q_com_a6a96e51-13d', 'JAMB', 'MAIN', '', '', 1998, 1549, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5820ddb9-64f', 'q_chm_68950d7a-45b', 'JAMB', 'MAIN', '', '', 2000, 1550, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_845a49a2-823', 'CHM', 'OBJ', NULL, NULL, 'MnO$_{4(aq)}^{-1}$ + 8H$^+ _{(aq)}$ + Y &rarr; Mn$^{2+} _{(aq)}$ + 4H$_2$O$_{(l)}$
+
+Y in the equation above represents', '[{"key":"A","textMd":"2e^{-}"},{"key":"B","textMd":"3e^{-}"},{"key":"C","textMd":"5e^{-}"},{"key":"D","textMd":"7e^{-}"}]', 'C', 'We want the number of charges on both sides of the equation to be the same. 
+
+
+
+ i.e. number of charges on the reactant side = the number of charges on the product side. 
+
+
+
+ -1 + 8 = 2
+
+
+
+ 7 = 2
+
+
+
+ difference in number of charges = 5, hence Y = 5.', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.904Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_859eafb5-d2f', 'q_chm_845a49a2-823', 'JAMB', 'MAIN', '', '', 2000, 1551, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_f0ec376f-286', 'CHM', 'OBJ', NULL, NULL, '(1/2)Zn2+(aq) + e- &rarr; (1/2) Zn(s)
+
+In the reaction above, calculate the quantity of electricity required to discharge zinc.
+
+[F = 96 500 C mol-1]', '[{"key":"A","textMd":"0.965 x 10_{4}C"},{"key":"B","textMd":"4.820 x 10_{4}C"},{"key":"C","textMd":"9.650 x 10_{4}C"},{"key":"D","textMd":"48.200 x 10_{4}C"}]', 'C', '1 mol &rarr; 96500 x 2
+
+0.5 mol &rarr; X
+
+X = 0.5 x 96500 x 2
+
+= 9.650 x 104C', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.904Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3955c42-e78', 'q_chm_f0ec376f-286', 'JAMB', 'MAIN', '', '', 2000, 1552, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_a21dce50-deb', 'CHM', 'OBJ', NULL, NULL, 'Given that **M** is the mass of substance deposited in an electrolysis and **Q** the quantity of electricity consumed, then Faraday&#39;s law can be written as', '[{"key":"A","textMd":"M = Z/Q"},{"key":"B","textMd":"M = Q/Z"},{"key":"C","textMd":"M = Z/2Q"},{"key":"D","textMd":"M = QZ"}]', 'D', 'Faraday&rsquo;s First Law of Electrolysis states that the mass of a substance deposited at any electrode is directly proportional to the amount of charge passed.
+
+
+
+ Mathematically it can be expressed as follows &ndash; m &prop; Q 
+
+
+
+ Removing the proportionality sign m=ZQ. Therefore, option **D** is the correct answer', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.905Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7c84c928-5bf', 'q_chm_a21dce50-deb', 'JAMB', 'MAIN', '', '', 2000, 1553, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4b0170d-ac1', 'q_chm_34ce265b-4c6', 'JAMB', 'MAIN', '', '', 2000, 1554, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8efee1d3-cb2', 'q_chm_d455c575-d51', 'JAMB', 'MAIN', '', '', 2000, 1555, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_319cf923-db1', 'CHM', 'OBJ', NULL, NULL, 'N2(g) + O2(g) &harr; 2NO(g); &Delta;H = + 180.6 kJ mol-1
+
+In the reaction above, increase in temperature will', '[{"key":"A","textMd":"increase the quantity of N_{2}"},{"key":"B","textMd":"increase in the yield of NO"},{"key":"C","textMd":"decrease the yield of NO"},{"key":"D","textMd":"decrease the quantity of O_{2}"}]', 'B', 'In a chemical system in equilibrium, an increase in temperature for an endothermic reaction (&Delta;H = + 180.6 kJmol-1) will cause the equilibrium position to shift to the right, thereby favouring an increase in the yield of the product i.e NO. On the other hand, a decrease in temperature will cause the equilibrium position to shift to the left, favouring an increase in the yield of the reactants on the LHS. The reverse is the case when it is an exothermic reaction (&Delta;H = -ve). The correct answer is option **B**', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.905Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8ef696a7-aac', 'q_chm_319cf923-db1', 'JAMB', 'MAIN', '', '', 2000, 1556, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_941bbe91-fa7', 'q_chm_80ec628e-b6b', 'JAMB', 'MAIN', '', '', 2000, 1557, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_387c727e-122', 'q_chm_59fce5fc-ef8', 'JAMB', 'MAIN', '', '', 2000, 1558, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_64b6188b-164', 'q_chm_55b9181b-e4e', 'JAMB', 'MAIN', '', '', 2000, 1559, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7038822d-7aa', 'q_chm_7c82e665-9c7', 'JAMB', 'MAIN', '', '', 2000, 1560, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_394e9aee-fab', 'q_chm_67cac285-8af', 'JAMB', 'MAIN', '', '', 2000, 1561, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d1f8b49-edf', 'q_chm_4675e3bd-b3a', 'JAMB', 'MAIN', '', '', 2000, 1562, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b91eab2d-989', 'q_chm_e65d99cb-aea', 'JAMB', 'MAIN', '', '', 2000, 1563, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d964c15-612', 'q_chm_3b7971d3-ebd', 'JAMB', 'MAIN', '', '', 2000, 1564, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_91a40483-62e', 'q_chm_bd638785-199', 'JAMB', 'MAIN', '', '', 2000, 1565, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4da16902-19b', 'q_chm_a13644b6-836', 'JAMB', 'MAIN', '', '', 2000, 1566, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1363a62-379', 'q_chm_43623a77-f8d', 'JAMB', 'MAIN', '', '', 2000, 1567, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e96f961-630', 'q_chm_44352b37-2ab', 'JAMB', 'MAIN', '', '', 2000, 1568, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a3e21ee9-892', 'q_chm_2d2d207a-0a3', 'JAMB', 'MAIN', '', '', 2000, 1569, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee680909-6b5', 'q_chm_87828ce8-d6c', 'JAMB', 'MAIN', '', '', 2000, 1570, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d842975-cda', 'q_chm_4a15ab6d-75c', 'JAMB', 'MAIN', '', '', 2000, 1571, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eba16498-807', 'q_chm_186bdbe9-abf', 'JAMB', 'MAIN', '', '', 2000, 1572, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54f0e889-c0d', 'q_chm_02d7c54d-4d1', 'JAMB', 'MAIN', '', '', 2000, 1573, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b4bdb91-ee7', 'q_chm_92940a12-ac6', 'JAMB', 'MAIN', '', '', 2000, 1574, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c40336a2-d3a', 'q_chm_a1c9f00d-be4', 'JAMB', 'MAIN', '', '', 2001, 1575, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_663f367c-3db', 'q_chm_f7bf173e-554', 'JAMB', 'MAIN', '', '', 2001, 1576, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1fa492cf-71c', 'q_chm_1a79d0fd-442', 'JAMB', 'MAIN', '', '', 2001, 1577, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3af42f63-7f6', 'q_chm_318515d4-768', 'JAMB', 'MAIN', '', '', 2001, 1578, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be8c73ea-0ad', 'q_chm_7724d0dc-372', 'JAMB', 'MAIN', '', '', 2001, 1579, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_0205858a-b77', 'CHM', 'OBJ', NULL, NULL, 'Millikan&#39;s contributions to the development of atomic theory is the determination of', '[{"key":"A","textMd":"charge on electron"},{"key":"B","textMd":"positive rays"},{"key":"C","textMd":"charge to mass ratio"},{"key":"D","textMd":"cathode rays"}]', 'A', 'In 1910, Millikan successfully measured the charge of the electron to be 1.6 x 10$^{-19}$C.
+
+
+
+ Positive rays were discovered by Eugen Goldstein, in 1886.
+
+
+
+ J.J. Thomson discovered the charge-to-mass ratio of an electron in 1897: 
+
+
+
+ Cathode rays were discovered by. *J. J. Thomson*', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.907Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c6bc8c5-4bb', 'q_chm_0205858a-b77', 'JAMB', 'MAIN', '', '', 2001, 1580, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eae3d126-a19', 'q_chm_f886aa70-547', 'JAMB', 'MAIN', '', '', 2001, 1581, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a326a2b-94b', 'q_chm_bc289787-fd9', 'JAMB', 'MAIN', '', '', 2001, 1582, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_b7455af9-c5b', 'COM', 'OBJ', NULL, NULL, 'Enter pot trade is said to have taken place when goods are?', '[{"key":"A","textMd":"held at the port payment of custom duty"},{"key":"B","textMd":"sold in the ship under special regulation"},{"key":"C","textMd":"imported and then re-export"},{"key":"D","textMd":"kept for further processing before sales"}]', 'C', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.907Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a14500b9-d7c', 'q_com_b7455af9-c5b', 'JAMB', 'MAIN', '', '', 1998, 1583, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9296c346-89f', 'q_com_85e1aedb-d60', 'JAMB', 'MAIN', '', '', 1998, 1584, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_4a115be8-b19', 'LIT', 'OBJ', NULL, NULL, '&#39;Thou losest labour
+
+As easy mayst thou the interenchant air with kneel sword impress as make me bleed&#39;
+
+Macbeth contempt from Macduff&#39;s effort in this battle scene arises from', '[{"key":"A","textMd":"the quality of his military uniform"},{"key":"B","textMd":"the fact that he cannot be hurt by mortals"},{"key":"C","textMd":"the fact that the witches has given him charms"},{"key":"D","textMd":"the fact that the witches have made him think no mortal can hurt him"},{"key":"E","textMd":"the fact that he is as light as Air."}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.908Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5aef295-2bc', 'q_lit_4a115be8-b19', 'JAMB', 'MAIN', '', '', 1980, 1585, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c8845a9a-64d', 'q_lit_4472a6dc-466', 'JAMB', 'MAIN', '', '', 1980, 1586, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_ee2457e3-cbc', 'LIT', 'OBJ', NULL, NULL, 'Which of the characters in Abraham&#39;s Mine Boy is notorious for playing with a Knife?', '[{"key":"A","textMd":"xuma"},{"key":"B","textMd":"Leah"},{"key":"C","textMd":"Ma plank"},{"key":"D","textMd":"Dladia"},{"key":"E","textMd":"Joseph."}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.908Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5f67adcb-a4b', 'q_lit_ee2457e3-cbc', 'JAMB', 'MAIN', '', '', 1980, 1587, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_ddf2408c-ee1', 'COM', 'OBJ', NULL, NULL, 'The document with which a manufacturing enterprises releases stock 
+
+Of raw materials to the factory for product is called?', '[{"key":"A","textMd":"stock releases form"},{"key":"B","textMd":"goods received note"},{"key":"C","textMd":"stock issues voucher"},{"key":"D","textMd":"materials release note"}]', 'C', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.908Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc812ec9-18f', 'q_com_ddf2408c-ee1', 'JAMB', 'MAIN', '', '', 1998, 1588, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c5b33e91-195', 'q_com_0f9b1013-3fc', 'JAMB', 'MAIN', '', '', 1998, 1589, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_55f950bd-834', 'COM', 'OBJ', NULL, NULL, 'Insurance companies operate on the principal of indemnity. This means that an insured person or firm collector', '[{"key":"A","textMd":"Only half of the loss suffered"},{"key":"B","textMd":"double the value of the losses suffered"},{"key":"C","textMd":"the total sum of the premium paid prior to the loss"},{"key":"D","textMd":"damage claims equal to the loss suffered."}]', 'D', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.908Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_244cdb18-644', 'q_com_55f950bd-834', 'JAMB', 'MAIN', '', '', 1998, 1590, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_6f4badae-6db', 'LIT', 'OBJ', NULL, NULL, 'The doctors looked at chris johannes.
+
+They were both dead. They kept the place up with their bodies so that we could get out!&#39;a mine boy cried and begin to sob (Mine Boy).
+
+The death of Chris and Johannes is symbolic because', '[{"key":"A","textMd":"it shows how black and white can and ought to make sacrifies for matual benefit"},{"key":"B","textMd":"it lead to the arrest of the miners by the police"},{"key":"C","textMd":"it shows the bad conditions of the mines"},{"key":"D","textMd":"it ios the result of panic"},{"key":"E","textMd":"it keeps xuma out of trouble."}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.908Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a349ddc7-0b9', 'q_lit_6f4badae-6db', 'JAMB', 'MAIN', '', '', 1980, 1591, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db9ab0fb-143', 'q_com_6a808017-047', 'JAMB', 'MAIN', '', '', 1998, 1592, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3a5242e8-26f', 'q_lit_d1c5c1c6-c2f', 'JAMB', 'MAIN', '', '', 1980, 1593, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd869bd7-825', 'q_com_c0e0b1f8-6be', 'JAMB', 'MAIN', '', '', 1998, 1594, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f1deb564-65e', 'q_com_c3db6a0c-938', 'JAMB', 'MAIN', '', '', 1998, 1595, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f48a2ee8-e5b', 'q_lit_8fa7142c-dd2', 'JAMB', 'MAIN', '', '', 1980, 1596, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a5dbcc45-4c7', 'q_gov_d9169515-e2a', 'JAMB', 'MAIN', '', '', 2004, 1597, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_6104b84b-291', 'COM', 'OBJ', NULL, NULL, '(i) Companies must be registered as private limited liability companies. (ii)Companies must not have less than 100 shareholders (iii) No shareholder may have more than 75% of issued shared capital. What of the above are requirements for admission into the second-tier securities market?', '[{"key":"A","textMd":"i and ii only."},{"key":"B","textMd":"i and iii only"},{"key":"C","textMd":"i, ii and iii only"},{"key":"D","textMd":"ii and iii only."}]', 'D', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.909Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_494a53c9-516', 'q_com_6104b84b-291', 'JAMB', 'MAIN', '', '', 1998, 1598, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_c9685a00-509', 'LIT', 'OBJ', NULL, NULL, 'Nani&#39;s sternness and frequent use of the cane', '[{"key":"A","textMd":"was responsible for his transfers"},{"key":"B","textMd":"exacted obedience from his wife"},{"key":"C","textMd":"fiiled his children with fear and pain"},{"key":"D","textMd":"gave him a very good reputation"},{"key":"E","textMd":"made his teacher rebel against him"}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.909Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3877f52f-96f', 'q_lit_c9685a00-509', 'JAMB', 'MAIN', '', '', 1980, 1599, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2821446-33d', 'q_gov_1aabef8c-e99', 'JAMB', 'MAIN', '', '', 2004, 1600, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_5e945e8e-0fa', 'COM', 'OBJ', NULL, NULL, 'An underlined principle in the marketing of goods is that firms should', '[{"key":"A","textMd":"Train their personnel"},{"key":"B","textMd":"be consumers oriented"},{"key":"C","textMd":"advertise the goods"},{"key":"D","textMd":"sell through outlets"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.910Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_258a7264-2f7', 'q_com_5e945e8e-0fa', 'JAMB', 'MAIN', '', '', 1998, 1601, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_27a68def-fff', 'q_gov_0e86ec00-639', 'JAMB', 'MAIN', '', '', 2004, 1602, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62e82e36-445', 'q_gov_8e44d237-bbd', 'JAMB', 'MAIN', '', '', 2004, 1603, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f8250f7e-707', 'q_com_4bb9489c-241', 'JAMB', 'MAIN', '', '', 1998, 1604, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_122548cd-7e7', 'LIT', 'OBJ', NULL, NULL, 'Kongi&#39;s harvest is', '[{"key":"A","textMd":"a political drama"},{"key":"B","textMd":"social comedy"},{"key":"C","textMd":"a play about natural rulers"},{"key":"D","textMd":"a historical tragedy"},{"key":"E","textMd":"a domestic comedy."}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.910Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e68d1a35-815', 'q_lit_122548cd-7e7', 'JAMB', 'MAIN', '', '', 1980, 1605, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52701aef-d17', 'q_gov_ac762c04-ed9', 'JAMB', 'MAIN', '', '', 2004, 1606, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_ae28e7b5-66d', 'COM', 'OBJ', NULL, NULL, 'The oral presentation iv a conversation with one or more prospective buyers for the purpose of making sales is', '[{"key":"A","textMd":"branding of goods"},{"key":"B","textMd":"personal selling"},{"key":"C","textMd":"packaging"},{"key":"D","textMd":"publicity"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.910Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b9101da6-7e3', 'q_com_ae28e7b5-66d', 'JAMB', 'MAIN', '', '', 1998, 1607, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_gov_4c8337f3-31b', 'GOV', 'OBJ', NULL, NULL, 'Nigeria&#39;s relation with black political communities outside Africa is built on', '[{"key":"A","textMd":"shared political aspirations"},{"key":"B","textMd":"expectations of political support from them"},{"key":"C","textMd":"economic considerations"},{"key":"D","textMd":"percieved cultural affinities"}]', 'D', 'This reflects the idea that Nigeria&#39;s diplomatic and political connections with black communities outside of Africa are often based on a sense of shared cultural heritage, history, and identity.', 'gov/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.910Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62998753-7c7', 'q_gov_4c8337f3-31b', 'JAMB', 'MAIN', '', '', 2004, 1608, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a75e1301-e9f', 'q_com_5244bd07-a74', 'JAMB', 'MAIN', '', '', 1998, 1609, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3365fabd-3a5', 'q_gov_7c0b1cfb-d99', 'JAMB', 'MAIN', '', '', 2004, 1610, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f851abfa-00e', 'q_lit_5c8cf146-ef3', 'JAMB', 'MAIN', '', '', 1980, 1611, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d547b665-cbd', 'q_gov_7ea81c00-fe8', 'JAMB', 'MAIN', '', '', 2004, 1612, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_87c95051-a15', 'q_com_e3acd5f3-a36', 'JAMB', 'MAIN', '', '', 1998, 1613, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_75d3aadf-5d7', 'q_lit_298afe30-142', 'JAMB', 'MAIN', '', '', 1980, 1614, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_78ebe9eb-ad9', 'q_lit_b70abfd9-6b7', 'JAMB', 'MAIN', '', '', 1980, 1615, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98087bda-4b2', 'q_gov_e6d6998e-359', 'JAMB', 'MAIN', '', '', 2004, 1616, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f21982d2-3c9', 'q_com_971c6840-52f', 'JAMB', 'MAIN', '', '', 1998, 1617, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_118d116d-6e3', 'q_gov_0eccbf7b-154', 'JAMB', 'MAIN', '', '', 2004, 1618, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_8304f110-aeb', 'LIT', 'OBJ', NULL, NULL, 'In &#39;Ode to a nightingale&#39; Keats celebrates the beauty of', '[{"key":"A","textMd":"a particular immortal Bird"},{"key":"B","textMd":"all nightingales"},{"key":"C","textMd":"artistic expression"},{"key":"D","textMd":"philosophical statement"},{"key":"E","textMd":"the nightingale Ruth heard"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.912Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb1d07a1-b74', 'q_lit_8304f110-aeb', 'JAMB', 'MAIN', '', '', 1980, 1619, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38a4d003-164', 'q_gov_ade2c760-dbe', 'JAMB', 'MAIN', '', '', 2004, 1620, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f97e0bc-fa3', 'q_gov_ff6e9a05-9d3', 'JAMB', 'MAIN', '', '', 2004, 1621, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_3d2cfd70-6a6', 'LIT', 'OBJ', NULL, NULL, 'In Procession I-Hanging Day&#39;, Soyinka writes about', '[{"key":"A","textMd":"what he actually witnessed"},{"key":"B","textMd":"an imaginary event"},{"key":"C","textMd":"what he read about in the pspers"},{"key":"D","textMd":"what the prison wader told him"},{"key":"E","textMd":"what everyone knows."}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.912Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cda9447e-0a6', 'q_lit_3d2cfd70-6a6', 'JAMB', 'MAIN', '', '', 1980, 1622, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_51d7e8c0-d44', 'q_com_8eab67dd-f42', 'JAMB', 'MAIN', '', '', 1998, 1623, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c5023421-2fe', 'q_gov_1acb60f5-c2c', 'JAMB', 'MAIN', '', '', 2004, 1624, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_788712ae-bf9', 'q_com_8a167b0c-105', 'JAMB', 'MAIN', '', '', 1998, 1625, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d9f1bd6d-843', 'q_gov_c294345f-635', 'JAMB', 'MAIN', '', '', 2004, 1626, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_d646db69-820', 'LIT', 'OBJ', NULL, NULL, 'When the Franklin declares in the prologue to his tale that he has &#39;not slept on mount Parnassus&#39; he meant that', '[{"key":"A","textMd":"his bed has always uncomfortable"},{"key":"B","textMd":"he has sleepless nights"},{"key":"C","textMd":"he has no literary pretensions"},{"key":"D","textMd":"he is well-versed in rhetorics"},{"key":"E","textMd":"he is a poor sleeper."}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.912Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e4423bc-f1d', 'q_lit_d646db69-820', 'JAMB', 'MAIN', '', '', 1980, 1627, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40cbb703-607', 'q_com_c74d4d88-fda', 'JAMB', 'MAIN', '', '', 1998, 1628, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2415fc83-91d', 'q_gov_7aaf46cb-887', 'JAMB', 'MAIN', '', '', 2004, 1629, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be8e04aa-5ef', 'q_gov_8bc7263c-b26', 'JAMB', 'MAIN', '', '', 2004, 1630, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_047bd187-351', 'q_com_fcdcff8c-860', 'JAMB', 'MAIN', '', '', 1998, 1631, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_908a5f10-0cd', 'q_gov_b1e3c549-baf', 'JAMB', 'MAIN', '', '', 2004, 1632, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_0dc5082e-1be', 'LIT', 'OBJ', NULL, NULL, '&#39;The Tiger of William Blake is made up of a series of', '[{"key":"A","textMd":"analogies"},{"key":"B","textMd":"rhetorical questions"},{"key":"C","textMd":"apostrophes"},{"key":"D","textMd":"exaggerations"},{"key":"E","textMd":"similes."}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.913Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1a1abd9e-a10', 'q_lit_0dc5082e-1be', 'JAMB', 'MAIN', '', '', 1980, 1633, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8af58c48-c80', 'q_gov_3d94df2e-4ec', 'JAMB', 'MAIN', '', '', 2004, 1634, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2b6a5c00-710', 'q_com_dce02992-f39', 'JAMB', 'MAIN', '', '', 1998, 1635, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c62be910-fe6', 'q_gov_44222af1-3a5', 'JAMB', 'MAIN', '', '', 2004, 1636, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04792d10-af3', 'q_lit_b007562b-4de', 'JAMB', 'MAIN', '', '', 1980, 1637, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_68bc5e21-0a8', 'q_gov_71e67a53-d36', 'JAMB', 'MAIN', '', '', 2004, 1638, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2bf4cf9-ba3', 'q_com_6d22e751-f6d', 'JAMB', 'MAIN', '', '', 1998, 1639, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d530fce1-eca', 'q_com_678b32c6-a69', 'JAMB', 'MAIN', '', '', 1998, 1640, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_85b9a5d8-496', 'q_com_544483ec-22d', 'JAMB', 'MAIN', '', '', 1998, 1641, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7ea6f8c-638', 'q_lit_c6390da5-238', 'JAMB', 'MAIN', '', '', 1980, 1642, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7a03ed45-e77', 'q_gov_bde492e5-997', 'JAMB', 'MAIN', '', '', 2004, 1643, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f95f250e-500', 'q_gov_439b8f44-d40', 'JAMB', 'MAIN', '', '', 2004, 1644, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_44595852-8ea', 'q_gov_086bff1b-e73', 'JAMB', 'MAIN', '', '', 2004, 1645, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_56d299b1-ce0', 'q_com_90e9681a-1c3', 'JAMB', 'MAIN', '', '', 1998, 1646, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb2269d6-7a1', 'q_gov_fa84a1ff-08c', 'JAMB', 'MAIN', '', '', 2004, 1647, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cfebcc09-c44', 'q_com_50fcfde1-fb7', 'JAMB', 'MAIN', '', '', 1998, 1648, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_79b986fd-301', 'q_gov_3a6da221-7eb', 'JAMB', 'MAIN', '', '', 2004, 1649, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad8033e2-73f', 'q_gov_95148199-cba', 'JAMB', 'MAIN', '', '', 2004, 1650, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d943ea26-f7f', 'q_gov_7a910a64-591', 'JAMB', 'MAIN', '', '', 2004, 1651, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ceb28fa8-8d4', 'q_lit_a21b7444-212', 'JAMB', 'MAIN', '', '', 1980, 1652, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_843526f6-056', 'q_gov_290a4dd9-a54', 'JAMB', 'MAIN', '', '', 2004, 1653, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_07891bb1-e5d', 'q_com_07f39cab-f59', 'JAMB', 'MAIN', '', '', 1998, 1654, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83c14d47-f11', 'q_gov_3e881fb6-94f', 'JAMB', 'MAIN', '', '', 2004, 1655, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0b4a010-fd9', 'q_chm_20d4dd75-fd4', 'JAMB', 'MAIN', '', '', 2001, 1656, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6eb52945-c25', 'q_gov_c55b6737-eb5', 'JAMB', 'MAIN', '', '', 2004, 1657, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c81adc8-026', 'q_gov_d5e92600-7b4', 'JAMB', 'MAIN', '', '', 2004, 1658, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_98733dae-0cd', 'LIT', 'OBJ', NULL, NULL, '&#39;Earth has not anything to show more fair.
+
+Dull would he be of soul who could pass by
+
+A sight so touching in its majesty:
+
+This city now doth, like a garment, wear
+
+The beauty of the morning&#39;.
+
+
+
+ It is suggested in this lines that', '[{"key":"A","textMd":"the beauty of the morning gains from the beauty of the city"},{"key":"B","textMd":"the beauty of the city gains from the beauty of the morning"},{"key":"C","textMd":"the beauty of the city and the beauty of the morning are unrelated"},{"key":"D","textMd":"the beauty of the same has nothing to do with either the city or the morning"},{"key":"E","textMd":"there is no beauty on earth"}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.915Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7c9df1b9-ee2', 'q_lit_98733dae-0cd', 'JAMB', 'MAIN', '', '', 1980, 1659, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8dbd0ee1-197', 'q_chm_fd05fc7b-056', 'JAMB', 'MAIN', '', '', 2001, 1660, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ca398a0-d0e', 'q_gov_844bd4c5-294', 'JAMB', 'MAIN', '', '', 2004, 1661, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0612893c-363', 'q_chm_e3ddc6ed-86e', 'JAMB', 'MAIN', '', '', 2001, 1662, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3d8eb63-af5', 'q_gov_cb495677-e34', 'JAMB', 'MAIN', '', '', 2004, 1663, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc8e14f2-5f6', 'q_lit_e1591ee8-0d6', 'JAMB', 'MAIN', '', '', 1980, 1664, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_414dd9cd-601', 'q_chm_a2bffa29-032', 'JAMB', 'MAIN', '', '', 2001, 1665, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab13d6ee-a1b', 'q_gov_b7cfdf5e-ef6', 'JAMB', 'MAIN', '', '', 2004, 1666, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed13620c-2d4', 'q_gov_3fa2e56d-ab0', 'JAMB', 'MAIN', '', '', 2004, 1667, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_49cbaaba-a85', 'LIT', 'OBJ', NULL, NULL, '&#39;And &#39;mid these dancing looks at once and ever it flung up momentarily the sacred river.
+
+Five miles meandering with a mazy motion
+
+Through wood and dale the sacred river ran&#39;.
+
+Line 3 is made memorable by the use of', '[{"key":"A","textMd":"simile"},{"key":"B","textMd":"metaphor"},{"key":"C","textMd":"polysyndeton"},{"key":"D","textMd":"monosyndeton"},{"key":"E","textMd":"alliteration"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.916Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7342a868-e4f', 'q_lit_49cbaaba-a85', 'JAMB', 'MAIN', '', '', 1980, 1668, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f90b7744-6e3', 'q_chm_af9e19af-9c8', 'JAMB', 'MAIN', '', '', 2001, 1669, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b49d15f2-c70', 'q_chm_9cb1430a-ebb', 'JAMB', 'MAIN', '', '', 2001, 1670, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_712ef2b2-4fe', 'LIT', 'OBJ', NULL, NULL, 'The feeling in the poem &#39;Nightfall in Soweto&#39; is one of', '[{"key":"A","textMd":"gratitude"},{"key":"B","textMd":"love"},{"key":"C","textMd":"hate"},{"key":"D","textMd":"joy"},{"key":"E","textMd":"safety"}]', 'C', 'In the poem *"Nightfall in Soweto"* by Oswald Mtshali, the predominant feeling is one of **hate and fear **that is directed toward the violence, oppression and danger associated with apartheid-era Soweto. The poet vividly portrays the terror and hostility of nightfall, which brings violence, murder and oppression.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.917Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c9d35753-f64', 'q_lit_712ef2b2-4fe', 'JAMB', 'MAIN', '', '', 1980, 1671, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38f5f476-c3f', 'q_chm_e71ecec7-936', 'JAMB', 'MAIN', '', '', 2001, 1672, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_462d8125-662', 'q_chm_1b668265-26d', 'JAMB', 'MAIN', '', '', 2001, 1673, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_ad8e3695-5ef', 'LIT', 'OBJ', NULL, NULL, '&#39;She came in silken Drapes&#39; is about the', '[{"key":"A","textMd":"virtures of love"},{"key":"B","textMd":"killing of a coral snake"},{"key":"C","textMd":"danger of false love"},{"key":"D","textMd":"beautiful butterfly"},{"key":"E","textMd":"sleeping leopards."}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.917Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e26a0381-08a', 'q_lit_ad8e3695-5ef', 'JAMB', 'MAIN', '', '', 1980, 1674, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9843b877-502', 'q_chm_c7e3b835-aee', 'JAMB', 'MAIN', '', '', 2001, 1676, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_b4af8970-787', 'LIT', 'OBJ', NULL, NULL, 'In &#39;The Sea Eats Our Land&#39; the word &#39;sea&#39; symbolizes', '[{"key":"A","textMd":"flood"},{"key":"B","textMd":"ancestor"},{"key":"C","textMd":"modernity"},{"key":"D","textMd":"sacrifise"},{"key":"E","textMd":"golden girl"}]', 'C', 'In the context of "The Sea Eats Our Land," the word "sea" is likely used symbolically rather than literally. It symbolises the white men who came into Africa on ships across the sea. The white men brought modernity along with them and the overwhelming force of modernity eroded the traditional ways of life.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.917Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3979ac97-be4', 'q_lit_b4af8970-787', 'JAMB', 'MAIN', '', '', 1980, 1677, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_bf447151-8dc', 'CHM', 'OBJ', NULL, NULL, '**P**(g) + **Q**(g) &harr; **3R**(s) + **S**(g) &Delta;H is negative
+
+Which of the following will increase the yield of **R**?', '[{"key":"A","textMd":"Using a larger close vessel"},{"key":"B","textMd":"Increasing the temperature"},{"key":"C","textMd":"Removing some **S**"},{"key":"D","textMd":"Adding a positive catalyst"}]', 'C', 'Since the reaction is an exothermic reaction, the yield of R will be enabled if temperature is decreased. The only way to increase the yield is by removing some of the S produced, while the reactant are being refilled continuously. Option C is the correct answer', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.917Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_934992da-98d', 'q_chm_bf447151-8dc', 'JAMB', 'MAIN', '', '', 2001, 1678, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_46080ef8-8f7', 'LIT', 'OBJ', NULL, NULL, 'The subject matter of &#39;A Troubadour I Traverse&#39; is', '[{"key":"A","textMd":"suffering and oppression"},{"key":"B","textMd":"laughter and happiness"},{"key":"C","textMd":"singing and merry making"},{"key":"D","textMd":"love for a woman"},{"key":"E","textMd":"long journey"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.917Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2343512-f78', 'q_lit_46080ef8-8f7', 'JAMB', 'MAIN', '', '', 1980, 1679, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a07672e8-153', 'q_chm_a0bac9e4-827', 'JAMB', 'MAIN', '', '', 2001, 1680, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_625b76f6-188', 'q_lit_65a9de87-8c6', 'JAMB', 'MAIN', '', '', 1980, 1681, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_0db471d1-2a1', 'LIT', 'OBJ', NULL, NULL, '&#39;Comes this season of the cassia flower,
+
+And pent passion peers through the bower,
+
+Comes the season, and all labour is fallen
+
+All earthen pitches as china broken&#39;
+
+The rhyme scheme in this passageb from kalu Uka&#39;s &#39;Earth to Earth&#39; is', '[{"key":"A","textMd":"alternative rhymes"},{"key":"B","textMd":"triplets"},{"key":"C","textMd":"couplets"},{"key":"D","textMd":"free verse"},{"key":"E","textMd":"blank verse"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.918Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_36212f30-45b', 'q_lit_0db471d1-2a1', 'JAMB', 'MAIN', '', '', 1980, 1682, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_10df18e3-8d7', 'q_chm_57f8c356-3de', 'JAMB', 'MAIN', '', '', 2001, 1683, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_4f7ab607-011', 'LIT', 'OBJ', NULL, NULL, 'All the images used to describe where the poet always stop in Lenrie Peter&#39;s ; The Fence &#39;are suggestive of the character&#39;s', '[{"key":"A","textMd":"cleverness"},{"key":"B","textMd":"versatility"},{"key":"C","textMd":"moral weakness"},{"key":"D","textMd":"romatic disposition"},{"key":"E","textMd":"evil nature"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.918Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1f81b907-9a1', 'q_lit_4f7ab607-011', 'JAMB', 'MAIN', '', '', 1980, 1684, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_a12f57b2-04f', 'LIT', 'OBJ', NULL, NULL, 'In Gray&#39;s &#39;Elegy&#39; the poor are', '[{"key":"A","textMd":"abused"},{"key":"B","textMd":"accursed"},{"key":"C","textMd":"romanticized"},{"key":"D","textMd":"praised"},{"key":"E","textMd":"admonished"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.918Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9588201f-993', 'q_lit_a12f57b2-04f', 'JAMB', 'MAIN', '', '', 1980, 1685, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb10e48d-b65', 'q_com_72d1370c-a07', 'JAMB', 'MAIN', '', '', 1998, 1686, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_811a3b42-c58', 'q_gov_741b35bf-29c', 'JAMB', 'MAIN', '', '', 2004, 1687, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a7090dc0-6c3', 'q_gov_d9cca5ba-d0b', 'JAMB', 'MAIN', '', '', 2004, 1688, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c1cea939-c8a', 'q_com_e45f51de-a06', 'JAMB', 'MAIN', '', '', 1998, 1689, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b90962de-40e', 'q_lit_2e224d22-e26', 'JAMB', 'MAIN', '', '', 1980, 1690, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d1db9ae-b4e', 'q_gov_a0e7efa1-6ce', 'JAMB', 'MAIN', '', '', 2004, 1691, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_fe40c786-42e', 'CHM', 'OBJ', NULL, NULL, 'What current in amperes will deposit 2.7g of aluminium in 2 hours?
+
+[Al = 27, F = 96 500 C mol-1]', '[{"key":"A","textMd":"32"},{"key":"B","textMd":"8"},{"key":"C","textMd":"4"},{"key":"D","textMd":"16"}]', 'C', 'Al$^{3+}$ + 3e$^-$ &rarr; Al
+
+3 x 96500 &rarr; 27g
+
+I = 3600 x 2 &rarr; 27
+
+I = (2.7/27) x ((3 x 96500)/(3600 x 2))
+
+= 4.025 &asymp; 4', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.918Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b9c9736d-c42', 'q_chm_fe40c786-42e', 'JAMB', 'MAIN', '', '', 2001, 1692, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86a64ac1-b55', 'q_chm_e21a338f-5b5', 'JAMB', 'MAIN', '', '', 2001, 1693, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_145cf2f8-441', 'COM', 'OBJ', NULL, NULL, 'The reduction of import duties among the members countries of ECOWAS is an example of', '[{"key":"A","textMd":"preference duties"},{"key":"B","textMd":"preferential treatment"},{"key":"C","textMd":"preferential tariff"},{"key":"D","textMd":"preferential excise"}]', 'C', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.919Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2c48f7a5-1f8', 'q_com_145cf2f8-441', 'JAMB', 'MAIN', '', '', 1998, 1694, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a3e42854-dd8', 'q_gov_22cba8db-8d9', 'JAMB', 'MAIN', '', '', 2004, 1695, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6a1e923-94b', 'q_com_93dd9052-034', 'JAMB', 'MAIN', '', '', 1998, 1696, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_575457fb-65f', 'q_gov_bb334116-cfc', 'JAMB', 'MAIN', '', '', 2004, 1697, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f19e363-2a0', 'q_gov_bac361c7-995', 'JAMB', 'MAIN', '', '', 2004, 1698, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2f97799-076', 'q_com_0ae89e7e-757', 'JAMB', 'MAIN', '', '', 1999, 1699, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ba7c3379-667', 'q_gov_eb999b08-061', 'JAMB', 'MAIN', '', '', 2004, 1700, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5ff457f-389', 'q_gov_4dd12090-120', 'JAMB', 'MAIN', '', '', 2004, 1701, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_5002643b-a81', 'CHM', 'OBJ', NULL, NULL, 'C(s) + 2S(g) &rarr; CS$_2$(g)
+
+&Delta;H = +89 kJ mol-1
+
+The chemical equation above implies that', '[{"key":"A","textMd":"each of carbon and sulphur has 89 kJ of energy"},{"key":"B","textMd":"both carbon and sulphur contribute 89 kJ of energy"},{"key":"C","textMd":"89 kJ of energy is released"},{"key":"D","textMd":"89 kJ of energy is absorbed"}]', 'D', '**&Delta;H = + 89kJ means it is an endothermic reaction. **However, endothermic reaction is one in which heat is absorbed into the system from the surrounding.', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.919Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1747d0a1-090', 'q_chm_5002643b-a81', 'JAMB', 'MAIN', '', '', 2001, 1702, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7930a4b-c68', 'q_gov_1ed5492c-179', 'JAMB', 'MAIN', '', '', 2004, 1703, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a91d219-c17', 'q_com_8c25b5e4-2d2', 'JAMB', 'MAIN', '', '', 1999, 1704, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_afe95f2c-e6f', 'q_gov_11213a3c-39e', 'JAMB', 'MAIN', '', '', 2004, 1706, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3dd18c5d-da3', 'q_gov_d22f1d09-d22', 'JAMB', 'MAIN', '', '', 2004, 1707, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_746bfed1-a27', 'q_gov_5b9bcea7-290', 'JAMB', 'MAIN', '', '', 2004, 1708, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_473c3135-68f', 'q_gov_7e794335-44c', 'JAMB', 'MAIN', '', '', 2004, 1709, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_977f5730-a05', 'COM', 'OBJ', NULL, NULL, 'Use the information below to answer questions 3 and 4.
+
+Aboki Plc, became the insolvent and decided to wind up to meet the legitimate claims of its creditors.
+
+Babalawee was called in to manage the dissolution.
+
+
+
+after paying the debts of aboki Plc, the balance goes to?', '[{"key":"A","textMd":"Aboki Plc"},{"key":"B","textMd":"Babalawee"},{"key":"C","textMd":"shareholders"},{"key":"D","textMd":"creditors"}]', 'C', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.922Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f5149bf-dbd', 'q_com_977f5730-a05', 'JAMB', 'MAIN', '', '', 1999, 1710, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a834268-602', 'q_gov_b858df5a-7cf', 'JAMB', 'MAIN', '', '', 2004, 1711, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_3ae17ddf-f8f', 'COM', 'OBJ', NULL, NULL, '**Use this information to answer the question below.**
+
+Aboki Plc became insolvent and decided to wind up to meet the legitimate claims of its creditors. Babalawee was called in to manage the dissolution.
+
+
+
+Babalawee is ___________?', '[{"key":"A","textMd":"a claimant"},{"key":"B","textMd":"a manager"},{"key":"C","textMd":"an assessor"},{"key":"D","textMd":"a reciever"}]', 'D', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.923Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4bfe35c7-d00', 'q_com_3ae17ddf-f8f', 'JAMB', 'MAIN', '', '', 1999, 1712, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4657561-cc0', 'q_gov_d03c914f-d09', 'JAMB', 'MAIN', '', '', 2004, 1713, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_8d2654c7-1f6', 'CHM', 'OBJ', NULL, NULL, '2SO$_2$(g) + O$_2$(g) &harr; 2SO$_3$(g)
+
+&Delta;H = -189 kJ mol-1
+
+The equilibrium constant for the reaction above is increased by?', '[{"key":"A","textMd":"decreasing the temperature of the system"},{"key":"B","textMd":"decrease the pressure of the system"},{"key":"C","textMd":"The addition of a catalyst to the system"},{"key":"D","textMd":"Increasing the surface area of the vessel"}]', 'A', 'Decrease in temperature favors in Equilibrium Constant[k] for this exothermic reaction. 
+
+
+
+ The only factor that can affect an equilibrium constant is temperature:
+
+
+
+ 
+ 
+ **Endothermic reactions**
+
+
+
+ Increasing the temperature increases the equilibrium constant, and decreasing the temperature decreases it.
+
+
+ 
+ 
+ **Exothermic reactions**
+
+
+
+ Increasing the temperature decreases the equilibrium constant, and decreasing the temperature increases it. - Option **A**', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.923Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04e6ac2a-dd7', 'q_chm_8d2654c7-1f6', 'JAMB', 'MAIN', '', '', 2001, 1714, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e77cddd0-8d2', 'q_com_7d8d0d1f-abb', 'JAMB', 'MAIN', '', '', 1999, 1715, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_1835aebf-c6d', 'CHM', 'OBJ', NULL, NULL, '3Cu(s) + 8HNO$_3$(aq) &rarr; 3Cu(NO$_3$)$_2$(aq) + 4H$_2$O(l) + 2NO(g)
+
+In the equation above, copper is', '[{"key":"A","textMd":"an electron acceptor"},{"key":"B","textMd":"a base"},{"key":"C","textMd":"an oxidizing agent"},{"key":"D","textMd":"a reducing agent"}]', 'D', 'A reducing agent (also called a reductant or reducer) is an element or compound that loses (or "donates") an electron to another chemical species in a redox chemical reaction. Since the reducing agent is losing electrons, it is said to have been oxidized. In the reaction, Copper is oxidized.', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.923Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00357d2c-4e6', 'q_chm_1835aebf-c6d', 'JAMB', 'MAIN', '', '', 2001, 1716, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1865c2c5-bc3', 'q_com_156bc2e8-e4b', 'JAMB', 'MAIN', '', '', 1999, 1717, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_61386b75-901', 'CHM', 'OBJ', NULL, NULL, 'When &Delta;H is negative, a reaction is said to be', '[{"key":"A","textMd":"ionic"},{"key":"B","textMd":"reversible"},{"key":"C","textMd":"exothermic"},{"key":"D","textMd":"endothermic"}]', 'C', 'When **&Delta; **H is negative, the reaction is said to be exothermic, while it is endothermic when &Delta; H is positive.', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.923Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19019589-5cd', 'q_chm_61386b75-901', 'JAMB', 'MAIN', '', '', 2001, 1718, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0c5f5dce-925', 'q_chm_d44d25cf-017', 'JAMB', 'MAIN', '', '', 2001, 1719, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a9fa948-506', 'q_com_a161b64a-b59', 'JAMB', 'MAIN', '', '', 1999, 1720, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf442379-d70', 'q_com_03112f6c-477', 'JAMB', 'MAIN', '', '', 1999, 1721, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84270843-cfe', 'q_chm_1db98671-1c4', 'JAMB', 'MAIN', '', '', 2001, 1722, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_a773bea7-0f2', 'CHM', 'OBJ', NULL, NULL, 'NH$_3$$_{(g)}$ + HCl$_{(g)}$ &rarr; NH$_4$Cl$_{(s)}$
+
+The entropy change in the system above is', '[{"key":"A","textMd":"negative"},{"key":"B","textMd":"indeterminate"},{"key":"C","textMd":"positive"},{"key":"D","textMd":"zero"}]', 'A', 'Deposition is a thermodynamic process that occurs when a substance changes from a gas to a solid without passing through the liquid phase. This happens due to a decrease in temperature.The entropy change for the transition from gas to solid is **negative** because **solids have lower entropy compared to gases,** **gas particles are more disordered and have a higher rate of motion compared to solids that have closely packed particles.**', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.924Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_01fb9aa0-5b9', 'q_chm_a773bea7-0f2', 'JAMB', 'MAIN', '', '', 2001, 1723, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30f0c957-96a', 'q_chm_c9df832f-2b0', 'JAMB', 'MAIN', '', '', 2001, 1724, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e8c1edf-53d', 'q_chm_32f7424f-f2c', 'JAMB', 'MAIN', '', '', 2001, 1725, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7affd411-974', 'q_chm_afc8d6d7-72b', 'JAMB', 'MAIN', '', '', 2001, 1726, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ed500e8-945', 'q_chm_540b88af-ba2', 'JAMB', 'MAIN', '', '', 2001, 1727, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_048b6ea9-e50', 'q_chm_856fdd10-88f', 'JAMB', 'MAIN', '', '', 2001, 1728, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c164f249-c4a', 'q_chm_2a57e7c7-318', 'JAMB', 'MAIN', '', '', 2001, 1729, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c5b812ee-d2a', 'q_chm_2e6e9efa-4cd', 'JAMB', 'MAIN', '', '', 2001, 1730, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f9649711-6f9', 'q_chm_62a98c1b-f50', 'JAMB', 'MAIN', '', '', 2001, 1731, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a935cf2-8a9', 'q_chm_815af6fd-5da', 'JAMB', 'MAIN', '', '', 2001, 1732, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c74834d0-8f6', 'q_chm_014126bd-07c', 'JAMB', 'MAIN', '', '', 2001, 1733, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_afb40c99-11a', 'q_chm_5e0a9532-c3f', 'JAMB', 'MAIN', '', '', 2001, 1734, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_762d892f-98e', 'q_chm_ec42d608-c98', 'JAMB', 'MAIN', '', '', 2001, 1735, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec9b7f5a-7f3', 'q_chm_02755da7-70c', 'JAMB', 'MAIN', '', '', 2001, 1736, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_28b7d2df-901', 'q_chm_23dc9e55-599', 'JAMB', 'MAIN', '', '', 2001, 1737, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_3bd8f532-5c0', 'CHM', 'OBJ', NULL, NULL, '$C_{12}H_{22}O_{11(s)} + H_2SO_{4(aq)} &rarr; 12C(s) + 11H_2O(l) + H_2SO_{4(aq)}$
+
+In the reaction above, tetraoxosulphate (VI) acid function as', '[{"key":"A","textMd":"A dehydrating agent"},{"key":"B","textMd":"An oxidizing agent"},{"key":"C","textMd":"A reducing agent"},{"key":"D","textMd":"A catalyst"}]', 'A', 'A dehydrating agent is a substance that dries or removes water from a substance.
+
+
+
+so when sulphuric acid with sugar, the sugar is charred by the removal of water, $C_{12}H_{22}O_{11(s)} + H_2SO_{4(aq)} &rarr; 12C(s) + 11H_2O_{(l}) + H_2SO_{4(aq)}$
+
+
+
+ the sulphuric acid is serving as a dehydrating agent.', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.925Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c852b5fd-bf4', 'q_chm_3bd8f532-5c0', 'JAMB', 'MAIN', '', '', 2001, 1738, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_effa7df6-f99', 'q_chm_c943d7a4-2c8', 'JAMB', 'MAIN', '', '', 2001, 1739, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb30a358-16f', 'q_chm_17361cc3-fd3', 'JAMB', 'MAIN', '', '', 2002, 1740, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_702ad8f7-831', 'q_chm_7a4965d0-20e', 'JAMB', 'MAIN', '', '', 2002, 1741, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_011e65c6-f1f', 'q_chm_1bc4d839-17b', 'JAMB', 'MAIN', '', '', 2002, 1742, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5bc4ae9b-2db', 'q_chm_f506fc63-a8a', 'JAMB', 'MAIN', '', '', 2002, 1743, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6fb63d1d-a07', 'q_chm_66d10053-d8a', 'JAMB', 'MAIN', '', '', 2001, 1744, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_9b73e9b6-409', 'CHM', 'OBJ', NULL, NULL, 'In the reaction E+F &harr; G+H, the backward reaction is favoured if the concentration of', '[{"key":"A","textMd":"F is increased"},{"key":"B","textMd":"E is increased"},{"key":"C","textMd":"E is reduced"},{"key":"D","textMd":"G is reduced"}]', 'C', 'Le Chatelier&#39;s principle states that if a **dynamic equilibrium** is disturbed by changing the conditions, the position of equilibrium shifts to counteract the change to reestablish an equilibrium.
+
+
+
+ For the backward reaction to be favoured(LHS) , the concentration of one of the reactants must be reduced. i.e either E or F must be reduced. However, from the option, option C happens to be the one that fits in, as E is the only reactant reduced.', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.926Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3aa0fd5-954', 'q_chm_9b73e9b6-409', 'JAMB', 'MAIN', '', '', 2002, 1745, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2c09469b-b72', 'q_chm_2825632e-135', 'JAMB', 'MAIN', '', '', 2002, 1746, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_856ee78e-347', 'q_chm_a737b44b-a08', 'JAMB', 'MAIN', '', '', 2002, 1747, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_339d5172-492', 'CHM', 'OBJ', NULL, NULL, 'PCl5(g) &harr; PCl3(g) + Cl2(g)
+
+In the reaction above, a decrease in pressure will', '[{"key":"A","textMd":"Decelerate the reaction"},{"key":"B","textMd":"Increase the yield of PCl_{3}"},{"key":"C","textMd":"Increase the yield of PCl_{5}"},{"key":"D","textMd":"Accelerate the reaction"}]', 'B', 'First, calculate the total number of number of moles of gaseous species only, on both sides.
+
+
+
+ i.e 1 mole on the LHS while 2 moles on RHS.
+
+
+
+ An increase in pressure will favour the side with the lesser value of the total number of moles while a decrease in pressure will favour the side with the higher number of moles i.e the RHS. Hence,increasing the yield of PCl$_3$.', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.926Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f8f65198-593', 'q_chm_339d5172-492', 'JAMB', 'MAIN', '', '', 2002, 1748, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_615fe63a-a55', 'q_chm_8396b17c-bf2', 'JAMB', 'MAIN', '', '', 2002, 1749, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1805375d-f37', 'q_chm_42166620-a11', 'JAMB', 'MAIN', '', '', 2002, 1750, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cface2c1-04c', 'q_chm_f8059094-1ec', 'JAMB', 'MAIN', '', '', 2002, 1751, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_2b6d6da6-23f', 'CHM', 'OBJ', NULL, NULL, 'Cu$_2$S(s) + O$_2$(g) &rarr; 2CU(s) + SO$_2$(g)
+
+What is the change in the oxidation number of copper in the reaction above?', '[{"key":"A","textMd":"+1 to 0"},{"key":"B","textMd":"0 to +2"},{"key":"C","textMd":"+2 to +1"},{"key":"D","textMd":"0 to +1"}]', 'A', 'Sulphur atom in Cu$_2$S is - 2. Thus, Cu$_2$S = 0
+
+
+
+ 2Cu + S = 0
+
+
+
+ 2Cu + (-2) = 0
+
+
+
+ 2Cu = 2
+
+
+
+ $\frac{2Cu}{2}$ = $\frac{2}{2}$
+
+
+
+ Cu = +1
+
+
+
+ On the RHS, Cu atom has an oxidation state of 0. Therefore, there is a change in oxidation number of Copper from +1 to 0', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.926Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0529b56d-37e', 'q_chm_2b6d6da6-23f', 'JAMB', 'MAIN', '', '', 2002, 1752, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_baa28c54-618', 'q_chm_c3379474-bd8', 'JAMB', 'MAIN', '', '', 2002, 1753, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_ac925f21-1d5', 'CHM', 'OBJ', NULL, NULL, 'The solubility of a salt of molar mass 101g at 20^{o}C is 0.34 mol dm^{-3}. If 3.40g of the salt is dissolved completely in 250cm^{3} of water in a beaker, the resulting solution is', '[{"key":"A","textMd":"A suspension"},{"key":"B","textMd":"Saturated"},{"key":"C","textMd":"Unsaturated"},{"key":"D","textMd":"Supersaturated"}]', 'C', 'At 20^{o}C 
+
+0.34 mol/dm of the salt dissolve 
+
+= 0.34 * 101 = 34.34gm
+
+Of the salt dissolved.
+
+∴ 34.34gm dissolve is 1,000cm^{3}
+
+If only 250 cm^{3} is the required mass
+
+X = (250/1000) * 34.34
+
+= 8.555gm
+
+If only 3.40gm of the salt dissolved ,the solution is unsaturated', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.927Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1efe6028-be0', 'q_chm_ac925f21-1d5', 'JAMB', 'MAIN', '', '', 2002, 1754, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_36d0f690-ba1', 'q_chm_b908674b-4d3', 'JAMB', 'MAIN', '', '', 2002, 1755, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e82efced-994', 'q_chm_54315483-737', 'JAMB', 'MAIN', '', '', 2002, 1756, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7753543-749', 'q_chm_ff9da85f-442', 'JAMB', 'MAIN', '', '', 2002, 1757, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5108c82a-dcc', 'q_chm_81b28c9e-088', 'JAMB', 'MAIN', '', '', 2002, 1758, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dedc48ca-18a', 'q_chm_e34b4bd2-a20', 'JAMB', 'MAIN', '', '', 2002, 1759, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a8592a0-e96', 'q_chm_a88e7364-596', 'JAMB', 'MAIN', '', '', 2002, 1760, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_eb18bb16-2e1', 'COM', 'OBJ', NULL, NULL, 'An abridged version of a company''s income statement for 11993 contains the following information:
+
+ N 
+
+Turnover 286.5
+
+cost of goods sold 147.5
+
+overhead and other expenses 85.5
+
+Taxes due for the year 26.9
+
+
+
+What was the company''s profit before tax for 1993?', '[{"key":"A","textMd":"26.9 million"},{"key":"B","textMd":"53.5 million"},{"key":"C","textMd":"139.2 million"},{"key":"D","textMd":"286.5 million"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.927Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_132a3dd0-1b5', 'q_com_eb18bb16-2e1', 'JAMB', 'MAIN', '', '', 1999, 1762, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_c8c4ad54-619', 'LIT', 'OBJ', NULL, NULL, 'Anansewa&#39;s grandmother prays that the man who marries Anansewa', '[{"key":"A","textMd":"has respect for others"},{"key":"B","textMd":"is wealthy"},{"key":"C","textMd":"is young"},{"key":"D","textMd":"comes from her own area"},{"key":"E","textMd":"helps the family"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.927Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_078320c4-ea2', 'q_lit_c8c4ad54-619', 'JAMB', 'MAIN', '', '', 1981, 1763, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_bb3cc3ff-717', 'COM', 'OBJ', NULL, NULL, 'A business whose owners enjoys loan facilities on the basis of personal goodwill is a?', '[{"key":"A","textMd":"commercial bank"},{"key":"B","textMd":"thrift society"},{"key":"C","textMd":"co-operative society"},{"key":"D","textMd":"community bank"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.928Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_08a8f289-8e2', 'q_com_bb3cc3ff-717', 'JAMB', 'MAIN', '', '', 1999, 1764, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3670d5de-6a2', 'q_lit_4bafe6c7-701', 'JAMB', 'MAIN', '', '', 1981, 1765, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c6f61844-65d', 'q_lit_fa400531-a82', 'JAMB', 'MAIN', '', '', 1981, 1766, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f05dd167-163', 'q_gov_2e1d5e7c-9c5', 'JAMB', 'MAIN', '', '', 2005, 1767, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0064e78-d92', 'q_lit_b38ae9ca-78b', 'JAMB', 'MAIN', '', '', 1981, 1768, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9931058-187', 'q_lit_6fbf8c7e-a0f', 'JAMB', 'MAIN', '', '', 1981, 1769, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a9e5150-25a', 'q_com_1d35c345-138', 'JAMB', 'MAIN', '', '', 1999, 1770, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86139bee-ded', 'q_gov_4ccd677d-abc', 'JAMB', 'MAIN', '', '', 2005, 1771, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_bc790611-c2a', 'LIT', 'OBJ', NULL, NULL, '&#39;But &#39;t is strange:
+
+And oftentimes, to win us to our harm,
+
+The instrument of darkness tells us truths,
+
+Win us with honest trifles, to betrays in deepest consequences&#39;.
+
+These words were spoken by', '[{"key":"A","textMd":"Banquo"},{"key":"B","textMd":"Macbeth"},{"key":"C","textMd":"Malcolm"},{"key":"D","textMd":"Lady Macbeth"},{"key":"E","textMd":"Macduff."}]', 'A', 'These lines are spoken by **Banquo** in *Macbeth*, **Act 1, Scene 3**. He expresses skepticism about the witches&rsquo; prophecies after they predict that Macbeth will become king. Banquo warns that **evil forces (the "instruments of darkness") often tell partial truths to lure people into making disastrous choices**.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:49.928Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_91021ac5-9a5', 'q_lit_bc790611-c2a', 'JAMB', 'MAIN', '', '', 1981, 1772, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f1da9bda-d16', 'q_lit_b0a16ab0-037', 'JAMB', 'MAIN', '', '', 1981, 1773, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bc4ed813-312', 'q_gov_104a66b6-951', 'JAMB', 'MAIN', '', '', 2005, 1774, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_f2a19d12-7af', 'COM', 'OBJ', NULL, NULL, 'Use the document below to answer question 
+
+
+
+Okon Etim Esin is the?', '[{"key":"A","textMd":"debtor"},{"key":"B","textMd":"creditor"},{"key":"C","textMd":"exporter"},{"key":"D","textMd":"importer"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.194Z');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_248db9cc-707', 'q_com_f2a19d12-7af', 'stem', 'vault/assets/COM/q_com_f2a19d12-7af-0.webp', 300, 164, 'COM exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9974aa0b-968', 'q_com_f2a19d12-7af', 'JAMB', 'MAIN', '', '', 1999, 1775, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_e277b2d0-9cc', 'LIT', 'OBJ', NULL, NULL, '&#39;They have tied me to a stake:I cannot fly, But bear like i must fight the course&#39;.
+
+Macbeth here is represented as', '[{"key":"A","textMd":"confident and arrogant"},{"key":"B","textMd":"pitiable and evil"},{"key":"C","textMd":"pitiable but courageous"},{"key":"D","textMd":"pitiable and fearful"},{"key":"E","textMd":"merry and confident"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.194Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04063e9f-9a8', 'q_lit_e277b2d0-9cc', 'JAMB', 'MAIN', '', '', 1981, 1776, 'C');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_c640d53b-ddc', 'q_com_13fa9d3e-933', 'stem', 'vault/assets/COM/q_com_13fa9d3e-933-0.webp', 300, 164, 'COM exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fce3b883-adf', 'q_com_13fa9d3e-933', 'JAMB', 'MAIN', '', '', 1999, 1777, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e27ebf6-8f4', 'q_gov_bfbe6d9a-f6e', 'JAMB', 'MAIN', '', '', 2005, 1778, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f03d23d9-100', 'q_lit_3e25f13e-98e', 'JAMB', 'MAIN', '', '', 1981, 1779, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_af9a0e4a-2a7', 'q_gov_9fb9a840-bf7', 'JAMB', 'MAIN', '', '', 2005, 1780, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc2cf42a-6aa', 'q_com_6305b0f3-f62', 'JAMB', 'MAIN', '', '', 1999, 1781, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2edb7285-203', 'q_lit_2eda89ec-1b5', 'JAMB', 'MAIN', '', '', 1981, 1782, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bfe0712f-574', 'q_gov_d7ee279e-9ed', 'JAMB', 'MAIN', '', '', 2005, 1783, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0410f701-4ec', 'q_lit_4863f25c-7c8', 'JAMB', 'MAIN', '', '', 1981, 1784, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f56bdc23-255', 'q_gov_5baa5b31-9db', 'JAMB', 'MAIN', '', '', 2005, 1785, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_a5be3382-59b', 'COM', 'OBJ', NULL, NULL, 'Kabir receives two quotations. Ade quotes N 100 less 20% trade discount and 20% cash discount while Benson N100 less 30%trade discount and 10% cash discount. If Kabir wants to take advantage and cash discount, then', '[{"key":"A","textMd":"the material should be supplied by Ade"},{"key":"B","textMd":"the material should be supplied by both of them"},{"key":"C","textMd":"the material should be supplied by Benson"},{"key":"D","textMd":"Benson should be ask to reduce his trade discount"}]', 'A', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.359Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84b7705b-2a7', 'q_com_a5be3382-59b', 'JAMB', 'MAIN', '', '', 1999, 1786, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_3c4e2dee-834', 'LIT', 'OBJ', NULL, NULL, '&#39;Sweet are the uses of adversity
+
+Which like the toad, ugly and venomous,
+
+Wears yet a precious jewel in his head&#39;
+
+The speaker of the above lines from As You Like It&#39; is', '[{"key":"A","textMd":"Jacques"},{"key":"B","textMd":"Orlando"},{"key":"C","textMd":"Adams"},{"key":"D","textMd":"Duke senior"},{"key":"E","textMd":"Le Bosu."}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.359Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_714f8cf5-199', 'q_lit_3c4e2dee-834', 'JAMB', 'MAIN', '', '', 1981, 1787, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_799150dc-4a7', 'q_lit_b210f00e-68a', 'JAMB', 'MAIN', '', '', 1981, 1788, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_7c4f69ed-38e', 'LIT', 'OBJ', NULL, NULL, 'In Kongi&#39;s Harvest, there is a struggle for power between Kongi and', '[{"key":"A","textMd":"Daudo"},{"key":"B","textMd":"Oba Danlola"},{"key":"C","textMd":"Segi''s father"},{"key":"D","textMd":"the Aweri fraternity"},{"key":"E","textMd":"the people"}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.359Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8edfa7bd-ed2', 'q_lit_7c4f69ed-38e', 'JAMB', 'MAIN', '', '', 1981, 1789, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_72bac508-6ff', 'q_com_9ee667b4-fa6', 'JAMB', 'MAIN', '', '', 1999, 1790, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_e7a84195-7ad', 'LIT', 'OBJ', NULL, NULL, 'Part of the meaning of Kongi&#39;s Harvest lies in the fact that Kongi&#39;s final harvest is', '[{"key":"A","textMd":"a big yam"},{"key":"B","textMd":"respect"},{"key":"C","textMd":"disaster"},{"key":"D","textMd":"honour"},{"key":"E","textMd":"fame"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.359Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7110c2ec-54c', 'q_lit_e7a84195-7ad', 'JAMB', 'MAIN', '', '', 1981, 1791, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0dce5585-d72', 'q_gov_9d385647-2b7', 'JAMB', 'MAIN', '', '', 2005, 1792, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_8e6e23f6-577', 'LIT', 'OBJ', NULL, NULL, 'In Kongi&#39;s Harvest, Wole Soyinka dramatizes', '[{"key":"A","textMd":"the fall of a great man"},{"key":"B","textMd":"the rise of a carpenters brigade"},{"key":"C","textMd":"the tragedy of Seyi"},{"key":"D","textMd":"the growth and development of political tyranny"},{"key":"E","textMd":"the distruction of a great African country"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.359Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_691e1c84-3ab', 'q_lit_8e6e23f6-577', 'JAMB', 'MAIN', '', '', 1981, 1793, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_274e0437-9ca', 'q_com_66449220-f52', 'JAMB', 'MAIN', '', '', 1999, 1794, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5c825271-671', 'q_gov_83bac5bb-6a1', 'JAMB', 'MAIN', '', '', 2005, 1795, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6885d2a9-451', 'q_lit_d6f31829-d61', 'JAMB', 'MAIN', '', '', 1981, 1796, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4c66d0c-473', 'q_lit_b6c0f85b-151', 'JAMB', 'MAIN', '', '', 1981, 1797, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3af67c58-a81', 'q_com_72e958a9-a37', 'JAMB', 'MAIN', '', '', 1999, 1798, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c58644d9-536', 'q_lit_d3c4199f-b99', 'JAMB', 'MAIN', '', '', 1981, 1799, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_32768754-88b', 'q_gov_8cf24828-ec6', 'JAMB', 'MAIN', '', '', 2005, 1800, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_f9ad60d3-da5', 'COM', 'OBJ', NULL, NULL, 'The document that indicate instant payment of cash for goods whenever the are delivered is', '[{"key":"A","textMd":"credit note"},{"key":"B","textMd":"proforma invoice"},{"key":"C","textMd":"debit note"},{"key":"D","textMd":"statement of account"}]', 'D', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.360Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ed9c715-b25', 'q_com_f9ad60d3-da5', 'JAMB', 'MAIN', '', '', 1999, 1801, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4e3543b-8aa', 'q_gov_c3cf8154-e1e', 'JAMB', 'MAIN', '', '', 2005, 1802, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4be1011b-f54', 'q_gov_49058acf-0f1', 'JAMB', 'MAIN', '', '', 2005, 1803, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_6b3e6ce5-e6b', 'COM', 'OBJ', NULL, NULL, 'Which of the following document permit an importer to inspect his goods before the arrival of the bill of lading?', '[{"key":"A","textMd":"Bill of sight"},{"key":"B","textMd":"Import invoice"},{"key":"C","textMd":"Consular invoice"},{"key":"D","textMd":"Bill of exchange"}]', 'C', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.360Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de78a494-4e5', 'q_com_6b3e6ce5-e6b', 'JAMB', 'MAIN', '', '', 1999, 1804, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1f5c771f-146', 'q_com_81950f41-e1b', 'JAMB', 'MAIN', '', '', 1999, 1805, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_5e1e9a3a-f2e', 'COM', 'OBJ', NULL, NULL, 'A distinction between Comprehensive insurance and Thrid party Insurance is that the latter covers damages', '[{"key":"A","textMd":"caused by the insured vehicle"},{"key":"B","textMd":"to the insured vehicle"},{"key":"C","textMd":"cause by the other vehicle"},{"key":"D","textMd":"to the driver of insured vehicle"}]', 'A', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.361Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_064b64d9-7cf', 'q_com_5e1e9a3a-f2e', 'JAMB', 'MAIN', '', '', 1999, 1806, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_2b084713-75e', 'COM', 'OBJ', NULL, NULL, 'The rate at which a central bank discount first class bills is called the', '[{"key":"A","textMd":"fixed rate"},{"key":"B","textMd":"bill rate"},{"key":"C","textMd":"bank rate"},{"key":"D","textMd":"interest rate"}]', 'C', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.361Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a05b5757-679', 'q_com_2b084713-75e', 'JAMB', 'MAIN', '', '', 1999, 1807, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83cd530c-9ab', 'q_com_b57f420b-668', 'JAMB', 'MAIN', '', '', 1999, 1808, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_58f31f2b-8c5', 'q_com_7dff60b4-f1a', 'JAMB', 'MAIN', '', '', 1999, 1809, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5dffab0e-c1c', 'q_gov_a8d1cc66-105', 'JAMB', 'MAIN', '', '', 2005, 1810, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_633a25e3-b11', 'q_lit_a7a44610-a50', 'JAMB', 'MAIN', '', '', 1981, 1811, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_29a5f617-6b0', 'COM', 'OBJ', NULL, NULL, 'The three major function unit which the modern computer has are', '[{"key":"A","textMd":"the input the processor and the output units"},{"key":"B","textMd":"the black box, output and input units"},{"key":"C","textMd":"BASIC, COBOL and output uits"},{"key":"D","textMd":"BASIC, the processor and PASCAL"}]', 'A', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.362Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_24cfb48c-1b8', 'q_com_29a5f617-6b0', 'JAMB', 'MAIN', '', '', 1999, 1812, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_690fadc7-816', 'COM', 'OBJ', NULL, NULL, '(i)Foreign investment (ii) Long-term lending (iii) Short-term lending (iv)Foreign exchange (v) Short-term borrowing. Which combination of the above include capital account in international trade?', '[{"key":"A","textMd":"i, iii, and iv"},{"key":"B","textMd":"ii, iii and iv"},{"key":"C","textMd":"ii and v"},{"key":"D","textMd":"i and ii"}]', 'D', 'Foreign investment (i): This involves capital allocation by individuals or entities in foreign assets, such as businesses and securities. It is crucial for economic growth and stability in the host country.
+
+Long-term lending (ii): This refers to loans with maturities over one year, used for financing large projects and infrastructure. It plays a key role in the capital account by providing essential funding for significant investments.', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.362Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a12e9c81-98e', 'q_com_690fadc7-816', 'JAMB', 'MAIN', '', '', 1999, 1813, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_05626068-2f3', 'q_com_148410e8-dc9', 'JAMB', 'MAIN', '', '', 1999, 1814, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74d3b599-530', 'q_gov_f6a7b12c-75c', 'JAMB', 'MAIN', '', '', 2005, 1815, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b4469ab-de1', 'q_com_57b961bd-bbd', 'JAMB', 'MAIN', '', '', 1999, 1816, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1476bf9e-6f5', 'q_gov_7ca8a8f0-5d0', 'JAMB', 'MAIN', '', '', 2005, 1817, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_218cfbd2-b34', 'q_lit_beb2b00d-994', 'JAMB', 'MAIN', '', '', 1981, 1818, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_35fb899a-665', 'q_gov_fcb9dae2-457', 'JAMB', 'MAIN', '', '', 2005, 1819, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e10d9c0-044', 'q_com_08fae62a-b5f', 'JAMB', 'MAIN', '', '', 1999, 1820, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83e409d7-d6d', 'q_com_91dbd63a-fef', 'JAMB', 'MAIN', '', '', 1999, 1821, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2e2fc56c-b7f', 'q_lit_02d92975-983', 'JAMB', 'MAIN', '', '', 1981, 1822, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6f2fa19-f33', 'q_com_f9697c60-e83', 'JAMB', 'MAIN', '', '', 1999, 1823, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3a9c05c2-dc6', 'q_com_3b0ada2e-434', 'JAMB', 'MAIN', '', '', 1999, 1824, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_234bbda2-b84', 'q_lit_f524bda7-60a', 'JAMB', 'MAIN', '', '', 1981, 1825, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0299e286-cc5', 'q_gov_44acb87e-c33', 'JAMB', 'MAIN', '', '', 2005, 1826, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab934146-509', 'q_com_d2977762-a2e', 'JAMB', 'MAIN', '', '', 1999, 1827, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f378b3e-7b7', 'q_lit_59a9bde9-817', 'JAMB', 'MAIN', '', '', 1981, 1828, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_072611a6-a3f', 'q_com_dd5ada74-ec1', 'JAMB', 'MAIN', '', '', 1999, 1829, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_49577809-685', 'q_gov_98da6a45-76c', 'JAMB', 'MAIN', '', '', 2005, 1830, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f50d177-e3c', 'q_gov_65156930-f3a', 'JAMB', 'MAIN', '', '', 2005, 1831, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc17ff31-d84', 'q_lit_90ec8761-b58', 'JAMB', 'MAIN', '', '', 1981, 1832, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_336d0db7-9f1', 'q_com_04e4ec6a-81b', 'JAMB', 'MAIN', '', '', 1999, 1833, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5894fb44-c83', 'q_gov_c92acef9-ac2', 'JAMB', 'MAIN', '', '', 2005, 1834, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_69ee2abd-496', 'q_lit_8a8a7a53-d98', 'JAMB', 'MAIN', '', '', 1981, 1835, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_baeac1b3-125', 'q_gov_e127a4cd-3d4', 'JAMB', 'MAIN', '', '', 2005, 1836, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ed9966a-49a', 'q_com_933457ca-4e6', 'JAMB', 'MAIN', '', '', 1999, 1837, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea70aeb6-b80', 'q_lit_9cd75321-778', 'JAMB', 'MAIN', '', '', 1981, 1838, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e680b29-63f', 'q_lit_efd436db-319', 'JAMB', 'MAIN', '', '', 1981, 1839, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_4c9c2a8c-311', 'COM', 'OBJ', NULL, NULL, 'Q,act as an agent of P, lawfully and reasonably incur the amount of N350 as expenses.If Q comes to P, for payment , this is an instance of P''S duty to', '[{"key":"A","textMd":"remunerate Q"},{"key":"B","textMd":"reply Q"},{"key":"C","textMd":"indemnify Q"},{"key":"D","textMd":"settle Q"}]', 'C', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.365Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4bade6e4-5f2', 'q_com_4c9c2a8c-311', 'JAMB', 'MAIN', '', '', 1999, 1840, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0e88cbd-cd2', 'q_bio_fddb3fd7-d8c', 'JAMB', 'MAIN', '', '', 1981, 1841, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_1b3d451a-201', 'LIT', 'OBJ', NULL, NULL, 'In the early days of the Durrell&#39;s sojourn on the island of Corfu, Gerry&#39;s most constant companion was', '[{"key":"A","textMd":"Christaki"},{"key":"B","textMd":"Roger"},{"key":"C","textMd":"Spiro"},{"key":"D","textMd":"Yani"},{"key":"E","textMd":"Larry"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.365Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb681d22-c0a', 'q_lit_1b3d451a-201', 'JAMB', 'MAIN', '', '', 1981, 1842, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_e12888e6-73f', 'LIT', 'OBJ', NULL, NULL, 'Naipaul&#39;s The Middle Passage is best described as', '[{"key":"A","textMd":"a novel"},{"key":"B","textMd":"a tragic play"},{"key":"C","textMd":"an autobiography"},{"key":"D","textMd":"a satire"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.365Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6238a8c3-78e', 'q_lit_e12888e6-73f', 'JAMB', 'MAIN', '', '', 1981, 1843, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c48c3991-71b', 'q_gov_fbee80d0-987', 'JAMB', 'MAIN', '', '', 2005, 1844, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_099da2f7-ed8', 'q_com_c3134e43-50d', 'JAMB', 'MAIN', '', '', 1999, 1845, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66bf1985-7d6', 'q_bio_87fc3e5f-9a5', 'JAMB', 'MAIN', '', '', 1981, 1846, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_186f5ec4-bb3', 'q_com_d46caf50-ad6', 'JAMB', 'MAIN', '', '', 1999, 1847, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e68ca1fb-3ef', 'q_gov_f4b78a4c-609', 'JAMB', 'MAIN', '', '', 2005, 1848, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_83576f95-a6e', 'LIT', 'OBJ', NULL, NULL, '&#39;For them no more the blazing hearth shall burn or busy housewife ply her evening care: No children run to lisp sire&#39;s return, Or climb his knees the envied kiss to share&#39;.
+
+In these lines from Gray&#39;s &#39;Elegy Written in a country churchyard&#39; the poet is referred to', '[{"key":"A","textMd":"a ployman and the herd"},{"key":"B","textMd":"the rich people of the village"},{"key":"C","textMd":"the congregation of the church"},{"key":"D","textMd":"the politicians"},{"key":"E","textMd":"all those buried in the graveyard"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.366Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2111dc09-07c', 'q_lit_83576f95-a6e', 'JAMB', 'MAIN', '', '', 1981, 1849, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8507029c-d43', 'q_gov_754c8549-3f3', 'JAMB', 'MAIN', '', '', 2005, 1850, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_789d8a67-162', 'q_bio_8e82b437-e20', 'JAMB', 'MAIN', '', '', 1981, 1851, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8ec5b56d-fa0', 'q_gov_602f84a8-ef1', 'JAMB', 'MAIN', '', '', 2005, 1852, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d72900f1-5f1', 'q_lit_e9dacf51-353', 'JAMB', 'MAIN', '', '', 1981, 1853, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3cd5a12a-bc9', 'q_gov_1cdfde2a-156', 'JAMB', 'MAIN', '', '', 2005, 1854, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff622d91-3be', 'q_bio_bafa9e45-955', 'JAMB', 'MAIN', '', '', 1981, 1855, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7bd6f5a1-aec', 'q_com_3af9740a-98b', 'JAMB', 'MAIN', '', '', 1999, 1856, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bbba65c6-192', 'q_gov_7dd062fc-0ec', 'JAMB', 'MAIN', '', '', 2005, 1857, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f9d055da-df4', 'q_bio_73b5335a-033', 'JAMB', 'MAIN', '', '', 1981, 1858, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_424df7b9-777', 'q_com_a654b9cc-b9b', 'JAMB', 'MAIN', '', '', 1999, 1859, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aae04c2d-d4c', 'q_gov_7910da52-81b', 'JAMB', 'MAIN', '', '', 2005, 1860, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1636fa8-191', 'q_bio_9619f7f2-08f', 'JAMB', 'MAIN', '', '', 1981, 1861, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_628524cf-ca2', 'q_gov_c4ec6594-937', 'JAMB', 'MAIN', '', '', 2005, 1862, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b02e9068-ccc', 'q_gov_7308404b-0de', 'JAMB', 'MAIN', '', '', 2005, 1863, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b09c2f14-6e1', 'q_com_75183056-e7e', 'JAMB', 'MAIN', '', '', 1999, 1864, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_afbf2967-7cf', 'q_gov_055ee533-61a', 'JAMB', 'MAIN', '', '', 2005, 1865, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92a321ca-456', 'q_gov_adfd620a-6d2', 'JAMB', 'MAIN', '', '', 2005, 1866, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_8404dd2d-d31', 'LIT', 'OBJ', NULL, NULL, 'The clouds were thickening in the red sky
+
+And night and charmed
+
+A black power into the pounding waves...&#39;
+
+The figure of speech used in these lines from Kwesi
+
+Brew&#39;s &#39;The Sea Eats Our Land&#39;s is', '[{"key":"A","textMd":"oxymoron"},{"key":"B","textMd":"personification"},{"key":"C","textMd":"metaphor"},{"key":"D","textMd":"simile"},{"key":"E","textMd":"synecocdoche."}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.367Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed62a461-87d', 'q_lit_8404dd2d-d31', 'JAMB', 'MAIN', '', '', 1981, 1867, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5547298c-ec0', 'q_gov_f908cecc-277', 'JAMB', 'MAIN', '', '', 2005, 1868, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0bd9a045-8dc', 'q_bio_b139b315-009', 'JAMB', 'MAIN', '', '', 1981, 1869, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_e17d05f5-d08', 'COM', 'OBJ', NULL, NULL, '(i)Money and machines (ii) Materials and Money (iii)Market and Man.
+
+Which combination of the above are basic requirement as business resource?', '[{"key":"A","textMd":"i and ii"},{"key":"B","textMd":"ii and iii"},{"key":"C","textMd":"i and iv"},{"key":"D","textMd":"ii and iv"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.368Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b51a420d-776', 'q_com_e17d05f5-d08', 'JAMB', 'MAIN', '', '', 1999, 1870, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_28988ab0-0b3', 'q_bio_9982eeb2-be6', 'JAMB', 'MAIN', '', '', 1981, 1871, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7c1e7e29-e12', 'q_com_baa0887d-ee8', 'JAMB', 'MAIN', '', '', 1999, 1872, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4674bcea-f1c', 'q_com_b48d3e6b-343', 'JAMB', 'MAIN', '', '', 1999, 1873, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_954e8bcc-1b6', 'q_bio_71297b09-472', 'JAMB', 'MAIN', '', '', 1981, 1874, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d5c7f9dc-d70', 'q_gov_b15b106a-a66', 'JAMB', 'MAIN', '', '', 2005, 1875, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_43d757d0-471', 'LIT', 'OBJ', NULL, NULL, 'In &#39;Salute to the Elephant&#39;, the poet', '[{"key":"A","textMd":"warns about the danger of elephants"},{"key":"B","textMd":"tells the story of Elephants"},{"key":"C","textMd":"describes the attributes of the elephants"},{"key":"D","textMd":"shows where to find elephants"},{"key":"E","textMd":"wants the destructions of elephants"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.368Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8ece7917-9d5', 'q_lit_43d757d0-471', 'JAMB', 'MAIN', '', '', 1981, 1876, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_10b5296c-576', 'q_bio_a69cc8a0-c97', 'JAMB', 'MAIN', '', '', 1981, 1877, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eae30b73-d14', 'q_com_2bd6ca9b-d2e', 'JAMB', 'MAIN', '', '', 1999, 1878, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ba1417b8-ec7', 'q_bio_9d61de14-cbe', 'JAMB', 'MAIN', '', '', 1981, 1879, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_52a63df3-7a9', 'LIT', 'OBJ', NULL, NULL, 'In these lines from Keats &#39;Ode to a Nightingale&#39;
+
+&#39;The heart aches, and a drowsy numbness pains
+
+My sense as though of hemlock I had drunk Or emptied some dull opiate to the drains one minute past and Lethe-wards had sunk&#39;,
+
+the poet uses', '[{"key":"A","textMd":"alternative rhymes"},{"key":"B","textMd":"heroic couplet"},{"key":"C","textMd":"bank verse"},{"key":"D","textMd":"octosyllabic metre"},{"key":"E","textMd":"terza rima."}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.371Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8ffc3ebd-e51', 'q_lit_52a63df3-7a9', 'JAMB', 'MAIN', '', '', 1981, 1880, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d745e39-e07', 'q_com_a88f7569-7c8', 'JAMB', 'MAIN', '', '', 1999, 1881, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_fdd4b4a4-4c2', 'LIT', 'OBJ', NULL, NULL, 'The main idea suggests in Kalu Uka&#39;s poem &#39;Earth To Earth', '[{"key":"A","textMd":"death and burial"},{"key":"B","textMd":"man''s mortality"},{"key":"C","textMd":"the changes in seasons"},{"key":"D","textMd":"the propitiation of ancestors"},{"key":"E","textMd":"the falling od dew-drops."}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.371Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6cfc5e3-833', 'q_lit_fdd4b4a4-4c2', 'JAMB', 'MAIN', '', '', 1981, 1882, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7ed246ea-f3f', 'q_bio_90d68ffb-21f', 'JAMB', 'MAIN', '', '', 1981, 1883, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd1d93c5-49e', 'q_bio_f552926b-6df', 'JAMB', 'MAIN', '', '', 1981, 1884, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f2d2bcd-001', 'q_com_f9821c1e-325', 'JAMB', 'MAIN', '', '', 1999, 1885, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d5eb7e4c-7f2', 'q_gov_93727d36-7a7', 'JAMB', 'MAIN', '', '', 2005, 1886, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ddd0c300-c95', 'q_bio_54862665-c8c', 'JAMB', 'MAIN', '', '', 1981, 1887, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7ed48c52-702', 'q_com_139382f6-73a', 'JAMB', 'MAIN', '', '', 1999, 1888, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_d0f46061-62e', 'LIT', 'OBJ', NULL, NULL, '&#39;&#39;Troubadour, I Traverse all my land exploring all her wide flung parts with zest probing in motion sweeter far than rest her secret thickets with an amorous hand&#39;&#39;.
+
+
+
+The above lines from Brutus &#39;poem&#39; A Troubadour l Traverse&#39;indicate that the poet', '[{"key":"A","textMd":"is a traveller"},{"key":"B","textMd":"an explorer who collect things"},{"key":"C","textMd":"enjoys amorous adventures"},{"key":"D","textMd":"loves a woman"},{"key":"E","textMd":"has a deep-rooted love for his country"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.372Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dac3ce2b-758', 'q_lit_d0f46061-62e', 'JAMB', 'MAIN', '', '', 1981, 1889, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf17b742-344', 'q_bio_4d0195af-f25', 'JAMB', 'MAIN', '', '', 1981, 1890, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9b6a3cb-4d9', 'q_com_7ac40cb0-165', 'JAMB', 'MAIN', '', '', 2000, 1891, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_422b782a-435', 'q_bio_42906b52-f1a', 'JAMB', 'MAIN', '', '', 1981, 1892, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a746e9f-c31', 'q_bio_32de5dee-ace', 'JAMB', 'MAIN', '', '', 1981, 1893, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b51e1a17-bcc', 'q_bio_f02436be-00b', 'JAMB', 'MAIN', '', '', 1981, 1894, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e96d3d9d-ceb', 'q_bio_4441522b-fc4', 'JAMB', 'MAIN', '', '', 1981, 1895, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e700cbb-f20', 'q_com_82afe608-1df', 'JAMB', 'MAIN', '', '', 2000, 1896, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a94a9170-c9a', 'q_bio_4341185c-714', 'JAMB', 'MAIN', '', '', 1981, 1897, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_60e31c18-674', 'q_com_fbddfc09-3e5', 'JAMB', 'MAIN', '', '', 2000, 1898, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a06f96e4-add', 'q_com_e7c9802b-46f', 'JAMB', 'MAIN', '', '', 2000, 1899, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed28a583-30f', 'q_bio_19ecec2d-f7b', 'JAMB', 'MAIN', '', '', 1981, 1900, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_13986fc3-6bf', 'q_com_ab77c12d-70b', 'JAMB', 'MAIN', '', '', 2000, 1901, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_92bc5eef-e71', 'COM', 'OBJ', NULL, NULL, 'The measure of independence available to the individual business unit that come together is the main different between', '[{"key":"A","textMd":"veritcal and horizontal integration"},{"key":"B","textMd":"mergers and acquisition"},{"key":"C","textMd":"consortium and almalgamation"},{"key":"D","textMd":"trust and cartel"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.373Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a60ced4-9cd', 'q_com_92bc5eef-e71', 'JAMB', 'MAIN', '', '', 2000, 1902, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b014615-9be', 'q_com_27517260-450', 'JAMB', 'MAIN', '', '', 2000, 1903, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6102747-d23', 'q_com_af37e496-c68', 'JAMB', 'MAIN', '', '', 2000, 1904, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6ad21d4-016', 'q_com_730366a3-6b4', 'JAMB', 'MAIN', '', '', 2000, 1905, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_1d9168ab-8a2', 'COM', 'OBJ', NULL, NULL, 'Use the information below to answer question 
+
+
+
+What is the total fixed capital?', '[{"key":"A","textMd":"N 570,000"},{"key":"B","textMd":"N 570,000"},{"key":"C","textMd":"N 575,000"},{"key":"D","textMd":"N 675,000"}]', 'C', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.643Z');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_12497239-57c', 'q_com_1d9168ab-8a2', 'stem', 'vault/assets/COM/q_com_1d9168ab-8a2-0.webp', 300, 227, 'COM exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3556fa6a-292', 'q_com_1d9168ab-8a2', 'JAMB', 'MAIN', '', '', 2000, 1906, 'C');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_b2e2db6e-499', 'q_com_53b18324-0b0', 'stem', 'vault/assets/COM/q_com_53b18324-0b0-0.webp', 300, 227, 'COM exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_37c15492-e28', 'q_com_53b18324-0b0', 'JAMB', 'MAIN', '', '', 2000, 1907, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4fcb571-0d3', 'q_com_dcbb2a68-931', 'JAMB', 'MAIN', '', '', 2000, 1908, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6948d9c7-cbe', 'q_bio_31e41eac-e26', 'JAMB', 'MAIN', '', '', 1982, 1909, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59cfd015-3f7', 'q_com_5a63576b-ce4', 'JAMB', 'MAIN', '', '', 2000, 1910, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_899cd0f4-319', 'q_bio_8044f08e-d16', 'JAMB', 'MAIN', '', '', 1982, 1911, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7da612e-624', 'q_bio_89b80325-839', 'JAMB', 'MAIN', '', '', 1982, 1912, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f841c566-ba2', 'q_bio_cfd06c70-a55', 'JAMB', 'MAIN', '', '', 1982, 1913, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e2c5301-06b', 'q_bio_620167a4-b7e', 'JAMB', 'MAIN', '', '', 1982, 1914, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_33f5d1ab-e62', 'q_bio_eadd32cd-2d9', 'JAMB', 'MAIN', '', '', 1982, 1915, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e4fd626-448', 'q_bio_38e1b027-799', 'JAMB', 'MAIN', '', '', 1982, 1916, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d1c56d5-ce5', 'q_bio_467b12ed-f7b', 'JAMB', 'MAIN', '', '', 1982, 1917, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0751bb5-f4e', 'q_bio_0097207b-a29', 'JAMB', 'MAIN', '', '', 1982, 1918, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5690515b-118', 'q_bio_c094cd64-08c', 'JAMB', 'MAIN', '', '', 1982, 1919, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_bio_02dd1a01-db5', 'BIO', 'OBJ', NULL, NULL, 'If a 26 year old blind man married a young one-eyed woman and they had four children, how many of them would be blind like their father?', '[{"key":"A","textMd":"All"},{"key":"B","textMd":"3"},{"key":"C","textMd":"2"},{"key":"D","textMd":"1"},{"key":"E","textMd":"none"}]', 'E', 'Blindness is not necessarily a genetic trait that is passed down from parents to offspring. The fact that the father is blind and the mother is one-eyed does not guarantee that any of the children will be blind.', 'bio/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.900Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e290eb53-6a3', 'q_bio_02dd1a01-db5', 'JAMB', 'MAIN', '', '', 1982, 1920, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b9e15ae7-b1a', 'q_bio_6f61e33e-60f', 'JAMB', 'MAIN', '', '', 1982, 1921, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_924928e9-b93', 'q_bio_cd42d510-75f', 'JAMB', 'MAIN', '', '', 1982, 1922, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3cf9325d-085', 'q_bio_30dacae5-cc3', 'JAMB', 'MAIN', '', '', 1982, 1923, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40a4901d-f7c', 'q_bio_ca99a8e8-716', 'JAMB', 'MAIN', '', '', 1982, 1924, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e0b43325-741', 'q_bio_c8e43333-764', 'JAMB', 'MAIN', '', '', 1982, 1925, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_074c609c-e95', 'q_bio_6d35004a-5c0', 'JAMB', 'MAIN', '', '', 1982, 1926, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9486bcb2-5d1', 'q_bio_4d2d6af4-b0d', 'JAMB', 'MAIN', '', '', 1982, 1927, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_60e30976-a2d', 'q_bio_6d5264b1-6da', 'JAMB', 'MAIN', '', '', 1982, 1928, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9f4b4fda-c23', 'q_bio_b9a346d1-e7c', 'JAMB', 'MAIN', '', '', 1982, 1929, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_12e108c6-08b', 'q_bio_4f1bd3c2-b37', 'JAMB', 'MAIN', '', '', 1982, 1930, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4ab10449-aae', 'q_bio_5cc7e862-197', 'JAMB', 'MAIN', '', '', 1982, 1931, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_26f6e012-af8', 'q_bio_7c6b9181-2e0', 'JAMB', 'MAIN', '', '', 1982, 1932, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2d3b1e8-774', 'q_bio_0f17d117-3ee', 'JAMB', 'MAIN', '', '', 1982, 1933, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ba7f3028-677', 'q_bio_34c99429-42f', 'JAMB', 'MAIN', '', '', 1982, 1934, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_598263a4-6e3', 'q_bio_76a328b9-76a', 'JAMB', 'MAIN', '', '', 1982, 1935, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0d0bfc65-dbd', 'q_bio_595ce52f-d19', 'JAMB', 'MAIN', '', '', 1982, 1936, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eada0711-8bd', 'q_bio_84e8dc73-9ef', 'JAMB', 'MAIN', '', '', 1982, 1937, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_21a2c435-610', 'q_bio_11c9a441-f45', 'JAMB', 'MAIN', '', '', 1982, 1938, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_85d0b675-598', 'q_eng_e80b0cbd-006', 'JAMB', 'MAIN', '', '', 1980, 1939, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_78e6428a-307', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*
+
+Olukayode .... as a mechanic when he was young, but now he is a driver', '[{"key":"A","textMd":"had been working"},{"key":"B","textMd":"used to work"},{"key":"C","textMd":"would work"},{"key":"D","textMd":"would have worked"},{"key":"E","textMd":"had worked"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.901Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8111ca0-471', 'q_eng_78e6428a-307', 'JAMB', 'MAIN', '', '', 1980, 1940, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_0f28ca75-96c', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*
+
+...., it might not look such a rosy proposition.', '[{"key":"A","textMd":"From his viewing proposal"},{"key":"B","textMd":"when he views the proposal"},{"key":"C","textMd":"Having viewed the proposal"},{"key":"D","textMd":"From his point of view"},{"key":"E","textMd":"From his seesing it"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.902Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_05eaee9e-e2c', 'q_eng_0f28ca75-96c', 'JAMB', 'MAIN', '', '', 1980, 1941, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9b1e7384-de1', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*
+
+If we went to any European country .... Britain, we should need a substantial amount of money to pay our way', '[{"key":"A","textMd":"like"},{"key":"B","textMd":"let us say"},{"key":"C","textMd":"as an example"},{"key":"D","textMd":"like say"},{"key":"E","textMd":"if we say"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.902Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15578016-447', 'q_eng_9b1e7384-de1', 'JAMB', 'MAIN', '', '', 1980, 1942, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4ef5de5d-94d', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*
+
+The horse is a winner, ....', '[{"key":"A","textMd":"you can take that from me"},{"key":"B","textMd":"you can say i say so"},{"key":"C","textMd":"you can take my word for it"},{"key":"D","textMd":"it is my word against theirs"},{"key":"E","textMd":"you may or may not believe it"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.902Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_122a2364-529', 'q_eng_4ef5de5d-94d', 'JAMB', 'MAIN', '', '', 1980, 1943, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_cf117bad-dd2', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*
+
+If he had entered the room, i .... him', '[{"key":"A","textMd":"saw"},{"key":"B","textMd":"had seen"},{"key":"C","textMd":"would have seen"},{"key":"D","textMd":"may see"},{"key":"E","textMd":"will see"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.903Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8c9325d-5ac', 'q_eng_cf117bad-dd2', 'JAMB', 'MAIN', '', '', 1980, 1944, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_d981c41f-d56', 'LIT', 'OBJ', NULL, NULL, 'The night is significant in &#39;Nightfall in Soweto&#39; because', '[{"key":"A","textMd":"people stay in their houses"},{"key":"B","textMd":"crimes are committed at night"},{"key":"C","textMd":"the people can rest their tired bones at night"},{"key":"D","textMd":"black people are persecuted even in their own homes at night"},{"key":"E","textMd":"night brings alot of enjoyment"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.903Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aee53111-30e', 'q_lit_d981c41f-d56', 'JAMB', 'MAIN', '', '', 1981, 1945, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_07ac7835-755', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*
+
+You should show some consideration .... the feelings of others', '[{"key":"A","textMd":"with"},{"key":"B","textMd":"about"},{"key":"C","textMd":"by"},{"key":"D","textMd":"to"},{"key":"E","textMd":"for"}]', 'E', 'The correct collocation is **"show consideration for"** &ndash; this is the standard and idiomatic way to express being thoughtful or mindful of someone else&#39;s feelings or needs. So the sentence becomes: **You should show some consideration *for* the feelings of others.**', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.903Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_654eada4-b44', 'q_eng_07ac7835-755', 'JAMB', 'MAIN', '', '', 1980, 1946, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_ea71b533-b7d', 'LIT', 'OBJ', NULL, NULL, 'The word &#39;Fence&#39; in peter&#39;s poem &#39;The Fence&#39;symbolizes', '[{"key":"A","textMd":"racial prejudice"},{"key":"B","textMd":"falsehood"},{"key":"C","textMd":"truth"},{"key":"D","textMd":"moral indecision"},{"key":"E","textMd":"social classes."}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.903Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_da301ff2-e90', 'q_lit_ea71b533-b7d', 'JAMB', 'MAIN', '', '', 1981, 1947, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2e8dbe16-6e2', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*
+
+The old car .... several times this year', '[{"key":"A","textMd":"was repaired"},{"key":"B","textMd":"has been repaired"},{"key":"C","textMd":"had been repaired"},{"key":"D","textMd":"has repaired"},{"key":"E","textMd":"was being repaired"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.904Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5795f66-9ad', 'q_eng_2e8dbe16-6e2', 'JAMB', 'MAIN', '', '', 1980, 1948, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_c1ea9c9c-da3', 'ENG', 'OBJ', NULL, NULL, '*Choose the word or phrase **closest in meaning** to the underlined word*:
+
+His __penury__ gave him a lifetime of hunger', '[{"key":"A","textMd":"avariciousness"},{"key":"B","textMd":"affluence"},{"key":"C","textMd":"poverty"},{"key":"D","textMd":"penny pinching"},{"key":"E","textMd":"greed"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.904Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_faae3b42-241', 'q_eng_c1ea9c9c-da3', 'JAMB', 'MAIN', '', '', 1980, 1949, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b643f72f-db1', 'ENG', 'OBJ', NULL, NULL, '*Choose the word or phrase **closest in meaning** to the underlined word*:
+
+The bible''s __prodigal__ son became quite wealth eventually', '[{"key":"A","textMd":"prestigious"},{"key":"B","textMd":"phlegmatic"},{"key":"C","textMd":"errant"},{"key":"D","textMd":"pecuniary"},{"key":"E","textMd":"extravagant"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.904Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c283619-b63', 'q_eng_b643f72f-db1', 'JAMB', 'MAIN', '', '', 1980, 1950, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_958c6f23-ae9', 'ENG', 'OBJ', NULL, NULL, '*Choose the word or phrase **closest in meaning** to the underlined word*:
+
+Don''t eat just any __innocuous__ looking mushroom you see around', '[{"key":"A","textMd":"harmful"},{"key":"B","textMd":"harmless"},{"key":"C","textMd":"innocent"},{"key":"D","textMd":"immunized"},{"key":"E","textMd":"conspicuous"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.904Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f99b8de-de5', 'q_eng_958c6f23-ae9', 'JAMB', 'MAIN', '', '', 1980, 1951, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_7f2375a9-c10', 'ENG', 'OBJ', NULL, NULL, '*Choose the word or phrase **closest in meaning** to the underlined word*:
+
+Colossal means', '[{"key":"A","textMd":"a greek column"},{"key":"B","textMd":"gigantic"},{"key":"C","textMd":"something which has lost too much fluid"},{"key":"D","textMd":"a calamity"},{"key":"E","textMd":"the sale of colos"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.905Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_408294b7-8d5', 'q_eng_7f2375a9-c10', 'JAMB', 'MAIN', '', '', 1980, 1952, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9459ca18-c66', 'ENG', 'OBJ', NULL, NULL, '*Choose the **best option** to fill the gaps in the following sentences*:
+
+The prices .... are too high for us', '[{"key":"A","textMd":"you lent me"},{"key":"B","textMd":"you quoted"},{"key":"C","textMd":"you attended"},{"key":"D","textMd":"you gave me"},{"key":"E","textMd":"you want to buy"}]', 'B', 'Quoted in this context means to give someone the estimated price of a job or service. It correctly fills in the gap.
+
+
+
+ The prices you quoted are too high for us', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.905Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fad2d386-4c4', 'q_eng_9459ca18-c66', 'JAMB', 'MAIN', '', '', 1980, 1953, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8b1cc5df-000', 'ENG', 'OBJ', NULL, NULL, '*Choose the **best option** to fill the gaps in the following sentences*:
+
+The method .... does not give the expected results.', '[{"key":"A","textMd":"you recommended"},{"key":"B","textMd":"you visited"},{"key":"C","textMd":"you told"},{"key":"D","textMd":"you sent me"},{"key":"E","textMd":"you wanted"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.905Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59d86f9f-89c', 'q_eng_8b1cc5df-000', 'JAMB', 'MAIN', '', '', 1980, 1954, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b9b4ec79-570', 'ENG', 'OBJ', NULL, NULL, '*Choose the **best option** to fill the gaps in the following sentences*:
+
+Oxygen is necessary to life. Nothing can live without it. It was .... a century ago', '[{"key":"A","textMd":"invented"},{"key":"B","textMd":"found out"},{"key":"C","textMd":"discovered"},{"key":"D","textMd":"learnt"},{"key":"E","textMd":"extracted"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.905Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_169f9bd3-8df', 'q_eng_b9b4ec79-570', 'JAMB', 'MAIN', '', '', 1980, 1955, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8bc5f80b-040', 'ENG', 'OBJ', NULL, NULL, '*Choose the **best option** to fill the gaps in the following sentences*:
+
+Why does a flamingo stand on one leg? Because if it lifted the other one, it would ....', '[{"key":"A","textMd":"go down"},{"key":"B","textMd":"let down"},{"key":"C","textMd":"fall down"},{"key":"D","textMd":"come down"},{"key":"E","textMd":"get down"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.905Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_406a42ce-977', 'q_eng_8bc5f80b-040', 'JAMB', 'MAIN', '', '', 1980, 1956, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_11e322e5-1d9', 'ENG', 'OBJ', NULL, NULL, '*Choose the **best option** to fill the gaps in the following sentences*:
+
+I am travelling by the 6:30 train tomorrow morning. Will you .... me ....?', '[{"key":"A","textMd":"see/off"},{"key":"B","textMd":"look/up"},{"key":"C","textMd":"take/down"},{"key":"D","textMd":"see/to"},{"key":"E","textMd":"put/up"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.906Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_133e7217-561', 'q_eng_11e322e5-1d9', 'JAMB', 'MAIN', '', '', 1980, 1957, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_802cb208-611', 'ENG', 'OBJ', NULL, NULL, '*Choose the **best option** to fill the gaps in the following sentences*:
+
+I am a student and .... Musa. I left for the university, and .... Musa', '[{"key":"A","textMd":"was, does"},{"key":"B","textMd":"so is, so did"},{"key":"C","textMd":"so was, so does"},{"key":"D","textMd":"he is , he did"},{"key":"E","textMd":"so he is, so he went"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.906Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d97483b-c9e', 'q_eng_802cb208-611', 'JAMB', 'MAIN', '', '', 1980, 1958, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2c2bc89c-548', 'ENG', 'OBJ', NULL, NULL, '*Choose the **best option** to fill the gaps in the following sentences*:
+
+You have been absent from classes for four months. How can you .... for the lost time', '[{"key":"A","textMd":"make in"},{"key":"B","textMd":"make up"},{"key":"C","textMd":"make off"},{"key":"D","textMd":"make out"},{"key":"E","textMd":"make over"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.906Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b7d51b9-7e2', 'q_eng_2c2bc89c-548', 'JAMB', 'MAIN', '', '', 1980, 1959, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_66fa6c73-d6e', 'ENG', 'OBJ', NULL, NULL, '*Choose the **best option** to fill the gaps in the following sentences*:
+
+I am afraid you cannot use this telephone; it is ....', '[{"key":"A","textMd":"out of order"},{"key":"B","textMd":"in order"},{"key":"C","textMd":"for order"},{"key":"D","textMd":"at order"},{"key":"E","textMd":"with order"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.907Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b196cc9-77f', 'q_eng_66fa6c73-d6e', 'JAMB', 'MAIN', '', '', 1980, 1960, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8caccc4c-504', 'ENG', 'OBJ', NULL, NULL, '*Choose the **best option** to fill the gaps in the following sentences*:
+
+You should make an ..... to improve the situation', '[{"key":"A","textMd":"effect"},{"key":"B","textMd":"efficiency"},{"key":"C","textMd":"effectiveness"},{"key":"D","textMd":"effort"},{"key":"E","textMd":"effectualness"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.907Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8779c9b9-9fc', 'q_eng_8caccc4c-504', 'JAMB', 'MAIN', '', '', 1980, 1961, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4962535e-7d7', 'ENG', 'OBJ', NULL, NULL, 'From the options lettered A-D, select the option that best fills the gap(s) in the sentence below:
+
+
+
+ Must you always .... lies? Why don&#39;t you .... the truth for once', '[{"key":"A","textMd":"speak"},{"key":"B","textMd":"say"},{"key":"C","textMd":"talk"},{"key":"D","textMd":"tell"},{"key":"E","textMd":"utter"}]', 'D', '**"Must you always tell lies? Why don&#39;t you tell the truth for once?**', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.907Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7584d562-dca', 'q_eng_4962535e-7d7', 'JAMB', 'MAIN', '', '', 1980, 1962, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ba70e3db-b4e', 'q_eng_449e6c22-ece', 'JAMB', 'MAIN', '', '', 1980, 1963, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_0d6b6a3f-f51', 'ENG', 'OBJ', NULL, NULL, '*complete the sentences with the **correct options** from the list below*:
+
+They said that ....about 20 candidates for the job of a shorthand typist', '[{"key":"A","textMd":"they were"},{"key":"B","textMd":"it will be"},{"key":"C","textMd":"there were"},{"key":"D","textMd":"it was"},{"key":"E","textMd":"there are"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.907Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7448cc50-2bd', 'q_eng_0d6b6a3f-f51', 'JAMB', 'MAIN', '', '', 1980, 1964, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_84170bde-633', 'ENG', 'OBJ', NULL, NULL, '*complete the sentences with the **correct options** from the list below*:
+
+He told me to go on .... till seven', '[{"key":"A","textMd":"to work"},{"key":"B","textMd":"worked"},{"key":"C","textMd":"works"},{"key":"D","textMd":"working"},{"key":"E","textMd":"work"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.908Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_960830b0-18e', 'q_eng_84170bde-633', 'JAMB', 'MAIN', '', '', 1980, 1965, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b55ff671-032', 'ENG', 'OBJ', NULL, NULL, '*complete the sentences with the **correct options** from the list below*:
+
+Many goods .... tape recorders and cameras find a ready market in every country', '[{"key":"A","textMd":"like"},{"key":"B","textMd":"such a"},{"key":"C","textMd":"such as"},{"key":"D","textMd":"such"},{"key":"E","textMd":"as"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.908Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1747e2ea-a5a', 'q_eng_b55ff671-032', 'JAMB', 'MAIN', '', '', 1980, 1966, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_6e81fe1f-9f1', 'ENG', 'OBJ', NULL, NULL, '*complete the sentences with the **correct options** from the list below*:
+
+He acts .... he were a general manager', '[{"key":"A","textMd":"as"},{"key":"B","textMd":"if"},{"key":"C","textMd":"as if"},{"key":"D","textMd":"so as"},{"key":"E","textMd":"that"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.908Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc190023-bb0', 'q_eng_6e81fe1f-9f1', 'JAMB', 'MAIN', '', '', 1980, 1967, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_3a6b4d4a-4ff', 'ENG', 'OBJ', NULL, NULL, '*complete the sentences with the **correct options** from the list below*:
+
+Could i ring him up? I''d rather you ....', '[{"key":"A","textMd":"visit him"},{"key":"B","textMd":"visited him"},{"key":"C","textMd":"would visit him"},{"key":"D","textMd":"visiting him"},{"key":"E","textMd":"will visit him"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.908Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_25205754-ea9', 'q_eng_3a6b4d4a-4ff', 'JAMB', 'MAIN', '', '', 1980, 1968, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_3a9f4242-bd6', 'ENG', 'OBJ', NULL, NULL, '*complete the sentences with the **correct options** from the list below*:
+
+Don''t study on the examination day? What did he tell you? He told me .... on the examination day', '[{"key":"A","textMd":"no studying"},{"key":"B","textMd":"don''t study"},{"key":"C","textMd":"not study"},{"key":"D","textMd":"not to study"},{"key":"E","textMd":"to not study"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.909Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9d78bbe6-5ff', 'q_eng_3a9f4242-bd6', 'JAMB', 'MAIN', '', '', 1980, 1969, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_c026c34b-e59', 'ENG', 'OBJ', NULL, NULL, '*complete the sentences with the **correct options** from the list below*:
+
+I .... to gain admission to the college for the past three years', '[{"key":"A","textMd":"have been trying"},{"key":"B","textMd":"tried"},{"key":"C","textMd":"am trying"},{"key":"D","textMd":"was trying"},{"key":"E","textMd":"try"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.909Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8203d294-4ef', 'q_eng_c026c34b-e59', 'JAMB', 'MAIN', '', '', 1980, 1970, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_63b41e0a-65d', 'q_eng_ba6cf5b6-1fd', 'JAMB', 'MAIN', '', '', 1980, 1971, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_037d9cd4-58d', 'LIT', 'OBJ', NULL, NULL, 'In Rubadiri&#39;s &#39;Stanley meets Mutesa&#39; Mtu Mweupe Karibu means', '[{"key":"A","textMd":"whiteman, you are a man of excellent calibre"},{"key":"B","textMd":"whiteman stay in peace with us"},{"key":"C","textMd":"whiteman, you are welcome"},{"key":"D","textMd":"whiteman go back to your country"},{"key":"E","textMd":"whiteman here are cables for you"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.909Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e70cf0ce-815', 'q_lit_037d9cd4-58d', 'JAMB', 'MAIN', '', '', 1981, 1972, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_68998500-710', 'LIT', 'OBJ', NULL, NULL, 'In Lord Tennyson&#39;s &#39;Ulysses&#39;the phrase &#39;happy lsles&#39; refers to', '[{"key":"A","textMd":"the abode of the dead"},{"key":"B","textMd":"the palace of Achilles"},{"key":"C","textMd":"the abode of the Gods"},{"key":"D","textMd":"the ringing plants of windy Troy"},{"key":"E","textMd":"the land of the idle king."}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.909Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_098290ff-0ef', 'q_lit_68998500-710', 'JAMB', 'MAIN', '', '', 1981, 1973, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_1885a1cc-573', 'LIT', 'OBJ', NULL, NULL, 'S.T. Colerige&#39;s &#39;Khan&#39; is a poem about', '[{"key":"A","textMd":"a dream world"},{"key":"B","textMd":"the world of demon lovers"},{"key":"C","textMd":"the river Alph"},{"key":"D","textMd":"a sunless sea"},{"key":"E","textMd":"sunny spots of greenery."}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.909Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c421a954-f12', 'q_lit_1885a1cc-573', 'JAMB', 'MAIN', '', '', 1981, 1974, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_14272a53-19e', 'LIT', 'OBJ', NULL, NULL, '&#39;The Myth of the Bagre&#39; is an example of', '[{"key":"A","textMd":"a dream world"},{"key":"B","textMd":"a narrative poem of initiation"},{"key":"C","textMd":"a poem in praise of manly prowess"},{"key":"D","textMd":"a poem recited at marriage festivals"},{"key":"E","textMd":"a poem sacred to the memory of ancestors"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.909Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee8ab21a-2eb', 'q_lit_14272a53-19e', 'JAMB', 'MAIN', '', '', 1981, 1975, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4163999-a3f', 'q_com_e9ac0444-bb6', 'JAMB', 'MAIN', '', '', 2000, 1976, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f24a4c53-a37', 'q_lit_b2075241-00d', 'JAMB', 'MAIN', '', '', 1981, 1977, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54d85fa2-ecf', 'q_com_e3a9f47b-2ca', 'JAMB', 'MAIN', '', '', 2000, 1978, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c62fa57c-ba7', 'q_com_ce2f5605-0a7', 'JAMB', 'MAIN', '', '', 2000, 1979, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b87cdc22-8c0', 'q_com_395079f4-5f8', 'JAMB', 'MAIN', '', '', 2000, 1980, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4de01a0a-6a0', 'q_lit_31f599b7-aab', 'JAMB', 'MAIN', '', '', 1981, 1981, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_efd29476-374', 'q_com_bf3985b0-4f0', 'JAMB', 'MAIN', '', '', 2000, 1982, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_1d3aedf5-605', 'LIT', 'OBJ', NULL, NULL, 'Which of the following characters was assassinated by an unknown assailant in &#39;Mine Boy&#39;', '[{"key":"A","textMd":"Daddy"},{"key":"B","textMd":"Ma plank"},{"key":"C","textMd":"Dladla"},{"key":"D","textMd":"chris"},{"key":"E","textMd":"Johannes"}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.910Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6275520-e46', 'q_lit_1d3aedf5-605', 'JAMB', 'MAIN', '', '', 1981, 1983, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_302158b7-5de', 'q_com_41356231-517', 'JAMB', 'MAIN', '', '', 2000, 1984, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_4e43cc1f-44c', 'COM', 'OBJ', NULL, NULL, 'Mr Olatude took up a fire insurance on a property valued at N1000 and the amount insured is N 800. If the insurance was taking with the clause &lsquo;with average &lsquo;, What is the amount to be paid by the insurance company?', '[{"key":"A","textMd":"N320"},{"key":"B","textMd":"N420"},{"key":"C","textMd":"N460"},{"key":"D","textMd":"N560"}]', 'A', 'GIVEN: Property value = N1000, Amount insured = N800, Loss = N1000
+
+
+
+ Ratio of insurance coverage = $\frac{800}{1000}$ = 0.8
+
+
+
+ Amount payable = loss x ratio = 400 x 0.8 = N320
+
+
+
+ NOTE: the clause "average"', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.910Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a963c7c1-ae2', 'q_com_4e43cc1f-44c', 'JAMB', 'MAIN', '', '', 2000, 1985, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_6257d302-cc6', 'LIT', 'OBJ', NULL, NULL, 'Peter Abraham&#39;s Mine Boy can be described as a', '[{"key":"A","textMd":"regional novel"},{"key":"B","textMd":"detective novel"},{"key":"C","textMd":"romatic novel"},{"key":"D","textMd":"novel of social critism"},{"key":"E","textMd":"historical novel."}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.910Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a7226ed9-ee9', 'q_lit_6257d302-cc6', 'JAMB', 'MAIN', '', '', 1981, 1986, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7d591c28-29b', 'q_com_565ca38f-91e', 'JAMB', 'MAIN', '', '', 2000, 1987, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f8b85bbd-8c6', 'q_lit_19ab725c-7e0', 'JAMB', 'MAIN', '', '', 1981, 1988, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_82410362-fb5', 'LIT', 'OBJ', NULL, NULL, 'When Kofi&#39;s grandparents in The Narrow Path learnt that Nani wanted to marry Edzi, they', '[{"key":"A","textMd":"did not approve"},{"key":"B","textMd":"made her change her religion"},{"key":"C","textMd":"congratulated him"},{"key":"D","textMd":"welcomed Edzi with open arms"},{"key":"E","textMd":"disowned him"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.911Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0d11a7fe-157', 'q_lit_82410362-fb5', 'JAMB', 'MAIN', '', '', 1981, 1989, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0518d64c-2ca', 'q_com_257f2c2e-948', 'JAMB', 'MAIN', '', '', 2000, 1990, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_28d38489-8c2', 'q_com_b5824c0d-806', 'JAMB', 'MAIN', '', '', 2000, 1991, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_857c32ef-893', 'LIT', 'OBJ', NULL, NULL, 'Because he was transferred often, Kofi&#39;s father in &#39;The Narrow Path&#39;', '[{"key":"A","textMd":"made a lot of money"},{"key":"B","textMd":"became a very famous headmaster"},{"key":"C","textMd":"love travelling a great deal"},{"key":"D","textMd":"could not train his children properly"},{"key":"E","textMd":"could save no money to build himself a house at home."}]', 'E', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.911Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54e52ee8-93b', 'q_lit_857c32ef-893', 'JAMB', 'MAIN', '', '', 1981, 1992, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48f89003-307', 'q_com_9dc9159e-79e', 'JAMB', 'MAIN', '', '', 2000, 1993, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_2d3c930f-5be', 'LIT', 'OBJ', NULL, NULL, 'Wordsworth&#39;s &#39;The World is Too Much With Us&#39; is a', '[{"key":"A","textMd":"sonnet"},{"key":"B","textMd":"epic"},{"key":"C","textMd":"couplet"},{"key":"D","textMd":"quartrain"},{"key":"E","textMd":"tercet."}]', 'A', 'William Wordsworth&#39;s *"The World is Too Much With Us"* is a **sonnet**. A sonnet is a 14-line poem written in iambic pentameter, typically with a specific rhyme scheme. This poem follows the structure of a **Petrarchan sonnet**, consisting of an **octave** (eight lines) and a **sestet** (six lines), with a rhyme scheme of **ABBAABBA** for the octave and **CDCDCD** for the sestet.
+
+
+
+ The poem critiques the materialism of the modern world and laments humanity&#39;s disconnection from nature.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.911Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46b9e9c0-786', 'q_lit_2d3c930f-5be', 'JAMB', 'MAIN', '', '', 1982, 1994, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_79b0513e-9c8', 'q_com_c53c5db6-7c8', 'JAMB', 'MAIN', '', '', 2000, 1995, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_57753aa4-ad3', 'LIT', 'OBJ', NULL, NULL, '&#39;The Thane of Cawdor lives: why do you dress me in borrowed robes?
+
+Macbeth is putting this question to', '[{"key":"A","textMd":"Banquo"},{"key":"B","textMd":"the witches"},{"key":"C","textMd":"hid servant"},{"key":"D","textMd":"Ross and Angus"},{"key":"E","textMd":"Lady Macbeth."}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.911Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_58591248-2ab', 'q_lit_57753aa4-ad3', 'JAMB', 'MAIN', '', '', 1982, 1996, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1873f1e6-08e', 'q_com_4206b671-0bb', 'JAMB', 'MAIN', '', '', 2000, 1997, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_b2958aee-0c3', 'LIT', 'OBJ', NULL, NULL, 'The grave procession in Soyinka&#39;&#39;s &#39;&#39;procession l-Hanging day&#39;&#39; is meant to suggest in the entire poem', '[{"key":"A","textMd":"the people in the procession are going to the grave"},{"key":"B","textMd":"the people are moving slowly in order to avoid the sunny spots"},{"key":"C","textMd":"the people in the procession are solemn"},{"key":"D","textMd":"the people in the procession are solemn and are going to the grave"},{"key":"E","textMd":"the people walk soundlessly."}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.911Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a6453097-e2a', 'q_lit_b2958aee-0c3', 'JAMB', 'MAIN', '', '', 1982, 1998, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c8c40f4-964', 'q_com_04ac35aa-456', 'JAMB', 'MAIN', '', '', 2000, 1999, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_44a501a3-9cc', 'LIT', 'OBJ', NULL, NULL, 'The dominant attitude in T.S. Eliot&#39;s &#39;Journey of the magi&#39;s is', '[{"key":"A","textMd":"dissatisfaction"},{"key":"B","textMd":"total satisfaction"},{"key":"C","textMd":"ambivalence"},{"key":"D","textMd":"disgust"},{"key":"E","textMd":"pessimism."}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:27:50.912Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_313d50ea-cd6', 'q_lit_44a501a3-9cc', 'JAMB', 'MAIN', '', '', 1982, 2000, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0e7e6c9f-d12', 'q_com_d7f16bde-1e2', 'JAMB', 'MAIN', '', '', 2000, 2001, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71add381-26d', 'q_com_715f2c66-095', 'JAMB', 'MAIN', '', '', 2000, 2002, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_b00299e6-cab', 'COM', 'OBJ', NULL, NULL, 'The chart above represent the?', '[{"key":"A","textMd":"product mix relationship"},{"key":"B","textMd":"marketing mix relationship"},{"key":"C","textMd":"promotion mix elationship"},{"key":"D","textMd":"advertising mix relationship"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.077Z');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_f6b4c1e4-41d', 'q_com_b00299e6-cab', 'stem', 'vault/assets/COM/q_com_b00299e6-cab-0.webp', 300, 100, 'COM exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9809315c-6a4', 'q_com_b00299e6-cab', 'JAMB', 'MAIN', '', '', 2000, 2003, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d5f45be9-1f5', 'q_com_c811d9a8-b31', 'JAMB', 'MAIN', '', '', 2000, 2004, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b181e4a5-7c8', 'q_phy_58fc0e74-895', 'JAMB', 'MAIN', '', '', 2001, 2005, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f0cfa38f-8e7', 'q_com_a3e75004-87e', 'JAMB', 'MAIN', '', '', 2000, 2006, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dea5b1d3-114', 'q_com_10da24c2-1ef', 'JAMB', 'MAIN', '', '', 2000, 2007, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f76f1feb-7ba', 'q_com_44b5e376-3b5', 'JAMB', 'MAIN', '', '', 2000, 2008, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0866336-44b', 'q_com_6680ea31-a9d', 'JAMB', 'MAIN', '', '', 2000, 2009, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f32d215-926', 'q_phy_f8718d15-7be', 'JAMB', 'MAIN', '', '', 2001, 2010, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c7cb4a8-8db', 'q_com_cf5a7d61-bf8', 'JAMB', 'MAIN', '', '', 2000, 2011, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a95e86d-a0d', 'q_com_546c1f15-0d0', 'JAMB', 'MAIN', '', '', 2000, 2012, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ca5b161-fea', 'q_com_c55a79e1-506', 'JAMB', 'MAIN', '', '', 2000, 2013, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_81ba1480-39b', 'q_com_ae73eac8-04a', 'JAMB', 'MAIN', '', '', 2000, 2014, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_718afa1c-993', 'q_phy_ccd788ec-443', 'JAMB', 'MAIN', '', '', 2001, 2015, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b4467d9c-23a', 'q_com_43308926-59a', 'JAMB', 'MAIN', '', '', 2000, 2016, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc12c37b-ee3', 'q_com_13a5cdea-913', 'JAMB', 'MAIN', '', '', 2000, 2017, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_113fffb8-d5f', 'q_com_44b37033-fd7', 'JAMB', 'MAIN', '', '', 2000, 2018, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6867cc76-8f7', 'q_com_b0c63326-b19', 'JAMB', 'MAIN', '', '', 2000, 2019, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_dc10e3a4-5d1', 'ENG', 'OBJ', NULL, NULL, '* Complete the sentences with the **correct options** from the list below*:
+
+
+He reported to his manager that he .... overseas', '[{"key":"A","textMd":"had never been"},{"key":"B","textMd":"never was"},{"key":"C","textMd":"has never been"},{"key":"D","textMd":"is never"},{"key":"E","textMd":"will never be"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.079Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92966c7f-ec0', 'q_eng_dc10e3a4-5d1', 'JAMB', 'MAIN', '', '', 1980, 2020, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_bf5073cd-65f', 'ENG', 'OBJ', NULL, NULL, '* Complete the sentences with the **correct options** from the list below*:
+
+Shall we go to the union meeting? No thank you, i do not feel like .... anywhere', '[{"key":"A","textMd":"go"},{"key":"B","textMd":"going"},{"key":"C","textMd":"to go"},{"key":"D","textMd":"to have gone"},{"key":"E","textMd":"went"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.079Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40fb84e4-d24', 'q_eng_bf5073cd-65f', 'JAMB', 'MAIN', '', '', 1980, 2021, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6aae349f-161', 'q_com_c5fc593b-126', 'JAMB', 'MAIN', '', '', 2000, 2022, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2ea72ce7-847', 'ENG', 'OBJ', NULL, NULL, '* Complete the sentences with the **correct options** from the list below*:
+
+Will they sign any contracts at the Fair? They will not only sign the contracts but a lot of goods .... as well', '[{"key":"A","textMd":"will buy"},{"key":"B","textMd":"to buy"},{"key":"C","textMd":"they buy"},{"key":"D","textMd":"they bought"},{"key":"E","textMd":"will be bought"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.079Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7c555f34-7ea', 'q_eng_2ea72ce7-847', 'JAMB', 'MAIN', '', '', 1980, 2023, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62c857c3-c4d', 'q_com_ae68f745-677', 'JAMB', 'MAIN', '', '', 2000, 2024, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_01e46a85-b8a', 'ENG', 'OBJ', NULL, NULL, '* Complete the sentences with the **correct options** from the list below*:
+
+I started writing this test at 8 : 00 a.m It is 10 : 00 a.m now. By 11 : 00 a.m. I .... it for three hours', '[{"key":"A","textMd":"shall be writing"},{"key":"B","textMd":"have been writing"},{"key":"C","textMd":"shall have been writing"},{"key":"D","textMd":"am writing"},{"key":"E","textMd":"was writing"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.080Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_31d74263-e11', 'q_eng_01e46a85-b8a', 'JAMB', 'MAIN', '', '', 1980, 2025, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5adf0ca3-f42', 'ENG', 'OBJ', NULL, NULL, '* Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+Writing for newspaper is exciting and lucrative especially when one is a __freelance__ journalist', '[{"key":"A","textMd":"a forthright"},{"key":"B","textMd":"an eloquent"},{"key":"C","textMd":"an unattached"},{"key":"D","textMd":"a political"},{"key":"E","textMd":"a convincing"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.080Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ccf67cfe-5cc', 'q_eng_5adf0ca3-f42', 'JAMB', 'MAIN', '', '', 1980, 2026, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_115dc1aa-cb0', 'q_com_0b51b34a-31c', 'JAMB', 'MAIN', '', '', 2000, 2027, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a96f836f-32a', 'q_com_af1713c1-e79', 'JAMB', 'MAIN', '', '', 2000, 2028, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_70abdb46-350', 'q_com_d6102344-82f', 'JAMB', 'MAIN', '', '', 2000, 2029, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ed1d15d1-302', 'ENG', 'OBJ', NULL, NULL, '* Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+He has never been a good mediator, even in minor family disputes, because in most cases his views are always __jaundiced__', '[{"key":"A","textMd":"coloured"},{"key":"B","textMd":"sick"},{"key":"C","textMd":"suspicious"},{"key":"D","textMd":"unscrupulous"},{"key":"E","textMd":"prejudiced"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.081Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e87888fb-a8d', 'q_eng_ed1d15d1-302', 'JAMB', 'MAIN', '', '', 1980, 2030, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b02a6ad-c96', 'q_com_20fff3a5-505', 'JAMB', 'MAIN', '', '', 2000, 2031, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f0052329-af1', 'q_com_5e8e83da-27e', 'JAMB', 'MAIN', '', '', 2001, 2032, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_dbc2a669-026', 'ENG', 'OBJ', NULL, NULL, '* Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+After the wife had covered her misdeeds by prevaricating on several occasions, the poor husband accused her __point blank__ of adultery', '[{"key":"A","textMd":"bluntly"},{"key":"B","textMd":"pointedly"},{"key":"C","textMd":"emphatically"},{"key":"D","textMd":"unreservedly"},{"key":"E","textMd":"unmistakingly"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.081Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_378c6d40-681', 'q_eng_dbc2a669-026', 'JAMB', 'MAIN', '', '', 1980, 2033, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0099173-879', 'q_com_5a72f20d-bf0', 'JAMB', 'MAIN', '', '', 2001, 2034, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_869b5ef5-bb7', 'q_com_e2728dec-21d', 'JAMB', 'MAIN', '', '', 2001, 2035, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7029a3af-418', 'q_com_d5e78fa5-8ef', 'JAMB', 'MAIN', '', '', 2001, 2036, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_27b5af21-05d', 'q_com_f8d34f40-bab', 'JAMB', 'MAIN', '', '', 2001, 2037, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb3f137a-faa', 'q_com_30d0a81b-02a', 'JAMB', 'MAIN', '', '', 2001, 2038, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ef4ef787-9b4', 'ENG', 'OBJ', NULL, NULL, '* Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+The vote of thanks which was elaborately moved by the social secretary __did not ring true__ particularly as the fund raising had been a big failure', '[{"key":"A","textMd":"was all lies"},{"key":"B","textMd":"was not honest"},{"key":"C","textMd":"was inaudible"},{"key":"D","textMd":"was not genuine"},{"key":"E","textMd":"was distorted"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.084Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_984a5780-56c', 'q_eng_ef4ef787-9b4', 'JAMB', 'MAIN', '', '', 1980, 2039, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5eb72c41-17b', 'q_com_ae4fc34c-316', 'JAMB', 'MAIN', '', '', 2001, 2040, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a26d55f9-375', 'q_com_a5b398c8-e19', 'JAMB', 'MAIN', '', '', 2001, 2041, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b89116c-93d', 'q_com_384f1bc3-984', 'JAMB', 'MAIN', '', '', 2001, 2042, 'C');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_e96f5dc4-9bd', 'q_com_cdafe8ad-f09', 'stem', 'vault/assets/COM/q_com_cdafe8ad-f09-0.webp', 300, 161, 'COM exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86919178-3be', 'q_com_cdafe8ad-f09', 'JAMB', 'MAIN', '', '', 2001, 2043, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fd7f6d1a-496', 'q_com_4a86eba9-f97', 'JAMB', 'MAIN', '', '', 2001, 2044, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_091ac580-76f', 'q_com_4237db86-8e6', 'JAMB', 'MAIN', '', '', 2001, 2045, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8cf53161-509', 'q_com_dd8089c5-347', 'JAMB', 'MAIN', '', '', 2001, 2046, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_12db9c57-5ec', 'ENG', 'OBJ', NULL, NULL, '*Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+I listened with rapt attention as he never suspected that i knew he was telling me a cock and bull story', '[{"key":"A","textMd":"a story about a cock"},{"key":"B","textMd":"a story about bull"},{"key":"C","textMd":"an incredible story"},{"key":"D","textMd":"an interesting"},{"key":"E","textMd":"an eye witness story"}]', 'C', 'The phrase "a cock and bull story" refers to a story that is fanciful, unlikely or implausible. It is a story that is made up or exaggerated to deceive. Contrary to popular belief, something "incredible" does not necessarily mean something amazing but something impossible or difficult to believe.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.364Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84490fa6-418', 'q_eng_12db9c57-5ec', 'JAMB', 'MAIN', '', '', 1980, 2047, 'C');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_50b992ff-b75', 'q_com_f4dbc581-5e2', 'stem', 'vault/assets/COM/q_com_f4dbc581-5e2-0.webp', 300, 161, 'COM exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_155f99f2-39b', 'q_com_f4dbc581-5e2', 'JAMB', 'MAIN', '', '', 2001, 2049, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9ce8f69b-1df', 'ENG', 'OBJ', NULL, NULL, '*Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+
+
+ When a man is immune to an illness, he is', '[{"key":"A","textMd":"opposed to it"},{"key":"B","textMd":"attached to it"},{"key":"C","textMd":"hated by it"},{"key":"D","textMd":"protected against it"},{"key":"E","textMd":"addicted to it"}]', 'D', 'Being immune means to have a high degree of resistance to a disease or something.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.645Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aedb8cce-30e', 'q_eng_9ce8f69b-1df', 'JAMB', 'MAIN', '', '', 1980, 2050, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_627ba4fc-fe4', 'ENG', 'OBJ', NULL, NULL, '* Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+The two boxers were neck and neck up till the sixth round but in the seventh and final round, the bigger one __lost ground__', '[{"key":"A","textMd":"could no longer stand on his feet"},{"key":"B","textMd":"failed to maintain his position"},{"key":"C","textMd":"was beaten"},{"key":"D","textMd":"became dizzy"},{"key":"E","textMd":"became a punching bag"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.645Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_571d4a07-b3b', 'q_eng_627ba4fc-fe4', 'JAMB', 'MAIN', '', '', 1980, 2051, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1632aa93-eba', 'ENG', 'OBJ', NULL, NULL, '* Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+While the mother and father were arguing furiously their small-boy sat patiently __taking in__ everything they said', '[{"key":"A","textMd":"absorbing"},{"key":"B","textMd":"accommodating"},{"key":"C","textMd":"embracing"},{"key":"D","textMd":"accepting"},{"key":"E","textMd":"noting"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.646Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_160ff8fa-d85', 'q_eng_1632aa93-eba', 'JAMB', 'MAIN', '', '', 1980, 2052, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_94aeba99-9f1', 'ENG', 'OBJ', NULL, NULL, '* Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+For a priest to be successful, he should, from time to time __review __ his actions', '[{"key":"A","textMd":"inspect"},{"key":"B","textMd":"examine"},{"key":"C","textMd":"stare at"},{"key":"D","textMd":"visualize"},{"key":"E","textMd":"conceptualized"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.646Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6647d1cf-263', 'q_eng_94aeba99-9f1', 'JAMB', 'MAIN', '', '', 1980, 2053, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2dbb291-c7d', 'q_com_34cdd45b-6c3', 'JAMB', 'MAIN', '', '', 2001, 2054, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_a1f2af7f-330', 'ENG', 'OBJ', NULL, NULL, '* Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+In some parts of our society, people are __ostracized__ purely on the basis of their parentage', '[{"key":"A","textMd":"hated"},{"key":"B","textMd":"disrespected"},{"key":"C","textMd":"shut off form others"},{"key":"D","textMd":"locked up"},{"key":"E","textMd":"abandoned"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.646Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_05fe5df9-32c', 'q_eng_a1f2af7f-330', 'JAMB', 'MAIN', '', '', 1980, 2055, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a11b4add-4f6', 'q_com_55973fbc-148', 'JAMB', 'MAIN', '', '', 2001, 2056, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_52445376-44f', 'ENG', 'OBJ', NULL, NULL, '* Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+Sitting majestically on his throne is the Oba of Benin __flanked__ by some of his wives', '[{"key":"A","textMd":"surrounded"},{"key":"B","textMd":"supported"},{"key":"C","textMd":"guarded"},{"key":"D","textMd":"protected"},{"key":"E","textMd":"neglected"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.647Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_61e4c875-fda', 'q_eng_52445376-44f', 'JAMB', 'MAIN', '', '', 1980, 2057, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f409063-c2b', 'q_com_cdec0a20-6e8', 'JAMB', 'MAIN', '', '', 2001, 2058, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2aec4068-0dc', 'ENG', 'OBJ', NULL, NULL, '* Choosing the word or phrase from A to E which has the **same meaning** as the underlined word or words in each sentence*:
+
+In civilized society, it is __unseemly__ to emit a loud belch at the end of a meal', '[{"key":"A","textMd":"noisy"},{"key":"B","textMd":"annoying"},{"key":"C","textMd":"stupid"},{"key":"D","textMd":"outrageous"},{"key":"E","textMd":"impolite"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.647Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6a4b06f9-72b', 'q_eng_2aec4068-0dc', 'JAMB', 'MAIN', '', '', 1980, 2059, 'E');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a28135c6-518', 'q_com_bfb9eb50-250', 'JAMB', 'MAIN', '', '', 2001, 2060, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ea84ab10-50c', 'ENG', 'OBJ', NULL, NULL, '*Choosing the **appropriate option** to fill the gap in the following sentences*:
+
+As a result of the injury sustained on the football field, Segun was .... with a broken leg for months', '[{"key":"A","textMd":"laid down"},{"key":"B","textMd":"laid out"},{"key":"C","textMd":"laid on"},{"key":"D","textMd":"laid up"},{"key":"E","textMd":"laid off"}]', 'D', 'laid up - ill and usually confined; Example = "laid up with a bad cold".', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.648Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8acf5ecd-ed9', 'q_eng_ea84ab10-50c', 'JAMB', 'MAIN', '', '', 1980, 2061, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ede03f39-44d', 'q_com_4fb045be-c4d', 'JAMB', 'MAIN', '', '', 2001, 2062, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b87a2e03-035', 'ENG', 'OBJ', NULL, NULL, '*Choosing the **appropriate option** to fill the gap in the following sentences*:
+
+the principal was able to establish a functional language laboratory for school because he acted .... the advice of experts on the subject', '[{"key":"A","textMd":"through"},{"key":"B","textMd":"at"},{"key":"C","textMd":"from"},{"key":"D","textMd":"on"},{"key":"E","textMd":"by"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.648Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_57297d7f-0c0', 'q_eng_b87a2e03-035', 'JAMB', 'MAIN', '', '', 1980, 2063, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_53d99e95-d45', 'ENG', 'OBJ', NULL, NULL, '*Choosing the **appropriate option** to fill the gap in the following sentences*:
+
+Dume .... in Abraka for three years when i met her', '[{"key":"A","textMd":"lived"},{"key":"B","textMd":"had lived"},{"key":"C","textMd":"would have lived"},{"key":"D","textMd":"was living"},{"key":"E","textMd":"was lived"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.648Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_544d5858-20b', 'q_eng_53d99e95-d45', 'JAMB', 'MAIN', '', '', 1980, 2064, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_a87e021f-760', 'ENG', 'OBJ', NULL, NULL, '*Choosing the **appropriate option** to fill the gap in the following sentences*:
+
+If i were the Head of the English Department in my school, i .... make oral English a compulsory subject', '[{"key":"A","textMd":"would"},{"key":"B","textMd":"could"},{"key":"C","textMd":"should"},{"key":"D","textMd":"might"},{"key":"E","textMd":"had"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.649Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b7ec0c67-ca2', 'q_eng_a87e021f-760', 'JAMB', 'MAIN', '', '', 1980, 2065, 'A');
+INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, content_hash, created_at) VALUES ('pas_b23c4e52287eec860798b077', 'COM', 'comprehension', NULL, 'Use the information below to answer the question that follows
+
+
+
+Mr Awala is a retailer of a single product. he sells at the standard price. He gives a trade discount of 5%, a quantity discount of 3% for a volume above 1000 units and a cash discount of 2/10 net 30. the existing selling price of the product is N100 per units. Mr Bacus purchased 1500 units of the product on credit and promised to pay Mr. Awala in cash in the first 10 days after purchase.', 'b23c4e52287eec860798b077', '2026-12-29T16:27:51.649Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14a39789-3fb', 'q_com_db6dd847-469', 'JAMB', 'MAIN', '', '', 2001, 2066, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_206f40c6-013', 'COM', 'OBJ', 'pas_b23c4e52287eec860798b077', NULL, 'If Mr. Bacus fulfills his promise, he will be entitled to a cash discount of?', '[{"key":"A","textMd":"N2,760"},{"key":"B","textMd":"N3,000"},{"key":"C","textMd":"6,500"},{"key":"D","textMd":"9,500"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.649Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f80f4848-cd3', 'q_com_206f40c6-013', 'JAMB', 'MAIN', '', '', 2001, 2067, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_81aefad7-301', 'q_com_01c1d764-cf6', 'JAMB', 'MAIN', '', '', 2001, 2068, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3103e15d-9c1', 'q_com_e31a51b2-a4d', 'JAMB', 'MAIN', '', '', 2001, 2069, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4ee510b-d70', 'q_com_d8566651-2dc', 'JAMB', 'MAIN', '', '', 2001, 2070, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b18ed815-cef', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+If Remi perform poorly in her forthcoming examination,then either her mother or i .... to blame', '[{"key":"A","textMd":"must"},{"key":"B","textMd":"has"},{"key":"C","textMd":"will be"},{"key":"D","textMd":"are"},{"key":"E","textMd":"am"}]', 'E', 'Subject-verb agreement Rule 3. The verb in an or, either/or, or neither/nor sentence agrees with the noun or pronoun closest to it.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.649Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_190a376a-5d0', 'q_eng_b18ed815-cef', 'JAMB', 'MAIN', '', '', 1980, 2071, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_a2b574ce-2fd', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+
+I was able to .... Olu my book because he promised to return it the following day', '[{"key":"A","textMd":"borrow"},{"key":"B","textMd":"give"},{"key":"C","textMd":"lend"},{"key":"D","textMd":"lease"},{"key":"E","textMd":"secure"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.650Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1497f571-fbb', 'q_eng_a2b574ce-2fd', 'JAMB', 'MAIN', '', '', 1980, 2072, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b78e051b-4a7', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+You cannot have a vague idea of the content of this comprehension text unless you first .... the whole passage for few minutes, said the teacher to his pupils', '[{"key":"A","textMd":"digest"},{"key":"B","textMd":"decipher"},{"key":"C","textMd":"skim through"},{"key":"D","textMd":"chew through"},{"key":"E","textMd":"master"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.650Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_99446b48-973', 'q_eng_b78e051b-4a7', 'JAMB', 'MAIN', '', '', 1980, 2073, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e00a0141-3df', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+The prefect came to the class five minutes after the lesson ....', '[{"key":"A","textMd":"has started"},{"key":"B","textMd":"had started"},{"key":"C","textMd":"have started"},{"key":"D","textMd":"is started"},{"key":"E","textMd":"has been started"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.650Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7c69069c-c53', 'q_eng_e00a0141-3df', 'JAMB', 'MAIN', '', '', 1980, 2074, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_a44e7fc5-b4a', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+Bimbo sings beautifully .... ?', '[{"key":"A","textMd":"isn''t it"},{"key":"B","textMd":"doesn''t she"},{"key":"C","textMd":"isn''t she"},{"key":"D","textMd":"does she"},{"key":"E","textMd":"is she"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.650Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66d31023-625', 'q_eng_a44e7fc5-b4a', 'JAMB', 'MAIN', '', '', 1980, 2075, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_adb21882-baa', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+we couldn''t find the official who was to act as our guide ...., he has left before we arrived', '[{"key":"A","textMd":"Moreover"},{"key":"B","textMd":"Actually"},{"key":"C","textMd":"Nevertheless"},{"key":"D","textMd":"However"},{"key":"E","textMd":"Even"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.651Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9bb6e41d-fe5', 'q_eng_adb21882-baa', 'JAMB', 'MAIN', '', '', 1980, 2076, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f664f04f-838', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+No sooner had the examination ended .... the students started vacating the halls of residence', '[{"key":"A","textMd":"when"},{"key":"B","textMd":"that"},{"key":"C","textMd":"than"},{"key":"D","textMd":"before"},{"key":"E","textMd":"and"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.651Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee21c3ca-cf9', 'q_eng_f664f04f-838', 'JAMB', 'MAIN', '', '', 1980, 2077, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2d7a3d17-c97', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+Ogedengbe kept goal for his club team because there wasn''t .... to do it', '[{"key":"A","textMd":"nobody else"},{"key":"B","textMd":"any other body"},{"key":"C","textMd":"any other body"},{"key":"D","textMd":"no other body"},{"key":"E","textMd":"anybody else"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.651Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6027eac-91c', 'q_eng_2d7a3d17-c97', 'JAMB', 'MAIN', '', '', 1980, 2078, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ab16944b-492', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+Grace must be allergic .... smoke because any time she sits by someone who is smoking, she sneezes', '[{"key":"A","textMd":"to"},{"key":"B","textMd":"from"},{"key":"C","textMd":"for"},{"key":"D","textMd":"with"},{"key":"E","textMd":"by"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.652Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b360b3bd-532', 'q_eng_ab16944b-492', 'JAMB', 'MAIN', '', '', 1980, 2079, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4db152a1-cdf', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+Now that i realize the full extent of your ... i am afraid it will be impossible for me to ever trust you again', '[{"key":"A","textMd":"dubiousness"},{"key":"B","textMd":"corruption"},{"key":"C","textMd":"deceptiveness"},{"key":"D","textMd":"duplicity"},{"key":"E","textMd":"inconsistency"}]', 'D', '**Duplicity** refers to **deceitfulness or double-dealing**, which fits the context of someone realising the **extent of another person&#39;s dishonesty** and concluding that trust is no longer possible.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.652Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_99b0b05c-eb6', 'q_eng_4db152a1-cdf', 'JAMB', 'MAIN', '', '', 1980, 2080, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8d1902e4-a39', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+Legislators must be trained to .... the truth', '[{"key":"A","textMd":"disguise"},{"key":"B","textMd":"discern"},{"key":"C","textMd":"digest"},{"key":"D","textMd":"disturb"},{"key":"E","textMd":"distort"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.652Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2f0706c-805', 'q_eng_8d1902e4-a39', 'JAMB', 'MAIN', '', '', 1980, 2081, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_76d1fe48-6af', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+He must be a good student because he is a .... reader', '[{"key":"A","textMd":"romanesque"},{"key":"B","textMd":"veracious"},{"key":"C","textMd":"voracious"},{"key":"D","textMd":"mendacious"},{"key":"E","textMd":"sarcastic"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.653Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6fbeb4ed-0b0', 'q_eng_76d1fe48-6af', 'JAMB', 'MAIN', '', '', 1980, 2082, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b47601de-720', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+It is very difficult to capture the subtle ..... of words when translated from one language to another', '[{"key":"A","textMd":"essence"},{"key":"B","textMd":"denotations"},{"key":"C","textMd":"connotations"},{"key":"D","textMd":"inflexions"},{"key":"E","textMd":"insults"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.653Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab1fc5f8-51b', 'q_eng_b47601de-720', 'JAMB', 'MAIN', '', '', 1980, 2083, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_3836ce2b-853', 'ENG', 'OBJ', NULL, NULL, '*Choose the **appropriate option ** to fill the gap in the following sentences*:
+
+As it holds true that, unless you train your body you cannot be an athlete, so also unless you train your .... you cannot be a ....', '[{"key":"A","textMd":"kicking - footballer"},{"key":"B","textMd":"voice - choirmaster"},{"key":"C","textMd":"mind - scholar"},{"key":"D","textMd":"courage - hero"},{"key":"E","textMd":"arms - swimmer"}]', 'C', 'The sentence presents a logical analogy: just as physical training is necessary to become an athlete, another type of training is required for a different role. **Just as an athlete trains the body, a scholar must train the mind. **This maintains the logical structure of the analogy.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.653Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_81367174-28c', 'q_eng_3836ce2b-853', 'JAMB', 'MAIN', '', '', 1980, 2084, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_a9057633-e5e', 'ENG', 'OBJ', NULL, NULL, '*Choose the **correct word** to fill the space in the following sentences*:
+
+The meeting starts .... two o''clock. Please be punctual', '[{"key":"A","textMd":"about"},{"key":"B","textMd":"in"},{"key":"C","textMd":"on"},{"key":"D","textMd":"at"},{"key":"E","textMd":"around"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.653Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f2173cc2-c69', 'q_eng_a9057633-e5e', 'JAMB', 'MAIN', '', '', 1980, 2085, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e5c238e1-12f', 'ENG', 'OBJ', NULL, NULL, '*Choose the **correct word** to fill the space in the following sentences*:
+
+Every time you pay a bill you must insist .... being given a receipt', '[{"key":"A","textMd":"in"},{"key":"B","textMd":"from"},{"key":"C","textMd":"on"},{"key":"D","textMd":"by"},{"key":"E","textMd":"onto"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.654Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7e97d72a-f4c', 'q_eng_e5c238e1-12f', 'JAMB', 'MAIN', '', '', 1980, 2086, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1879dc87-466', 'ENG', 'OBJ', NULL, NULL, '*Choose the **correct word** to fill the space in the following sentences*:
+
+The elections .... the Senate were held in July', '[{"key":"A","textMd":"into"},{"key":"B","textMd":"of"},{"key":"C","textMd":"from"},{"key":"D","textMd":"onto"},{"key":"E","textMd":"on"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.654Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_016b2363-766', 'q_eng_1879dc87-466', 'JAMB', 'MAIN', '', '', 1980, 2087, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_c3c34bd4-7e8', 'ENG', 'OBJ', NULL, NULL, '*Choose the **correct word** to fill the space in the following sentences*:
+
+There is a filling station .... the corner, to your right', '[{"key":"A","textMd":"about"},{"key":"B","textMd":"by"},{"key":"C","textMd":"from"},{"key":"D","textMd":"around"},{"key":"E","textMd":"to"}]', 'B', 'The completed sentence would be: "There is a filling station by the corner, to your right."
+
+
+
+ This usage of "by" indicates that the filling station is located near the corner, specifically to the right when facing it.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.654Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_22ecd80d-235', 'q_eng_c3c34bd4-7e8', 'JAMB', 'MAIN', '', '', 1980, 2088, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_48098ce6-438', 'ENG', 'OBJ', NULL, NULL, '*Choose the **correct word** to fill the space in the following sentences*:
+
+It is difficult these days to get a seat .... the plane in spite of a confirmed booking', '[{"key":"A","textMd":"inside"},{"key":"B","textMd":"in"},{"key":"C","textMd":"on"},{"key":"D","textMd":"upon"},{"key":"E","textMd":"into"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.655Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_496db5be-0d2', 'q_eng_48098ce6-438', 'JAMB', 'MAIN', '', '', 1980, 2089, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ee0afa3a-281', 'ENG', 'OBJ', NULL, NULL, '*Choose the **correct word** to fill the space in the following sentences*:
+
+He travelled to Jos .... train when he came last', '[{"key":"A","textMd":"by"},{"key":"B","textMd":"in"},{"key":"C","textMd":"on"},{"key":"D","textMd":"inside"},{"key":"E","textMd":"through"}]', 'A', 'The word **"by"** is used to indicate the **mode of transport** or **means of traveling**, such as:
+
+
+
+ 
+ 
+ by train
+
+
+ 
+ 
+ by car
+
+
+ 
+ 
+ by bus', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.655Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d290f7e1-363', 'q_eng_ee0afa3a-281', 'JAMB', 'MAIN', '', '', 1980, 2090, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_167568a7-8ad', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+For their part in the unsuccessful .... the mutineers were court - martialled', '[{"key":"A","textMd":"coopes"},{"key":"B","textMd":"coupes"},{"key":"C","textMd":"coupe"},{"key":"D","textMd":"coup"},{"key":"E","textMd":"coupse"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.655Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a72adaf-3c3', 'q_eng_167568a7-8ad', 'JAMB', 'MAIN', '', '', 1981, 2091, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ab456f15-227', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+The Chairman ruled the impertinent speaker .....', '[{"key":"A","textMd":"according to order"},{"key":"B","textMd":"out of order"},{"key":"C","textMd":"contrary to order"},{"key":"D","textMd":"disorderly"},{"key":"E","textMd":"correctly"}]', 'B', 'The phrase **"out of order"** is commonly used in formal settings, particularly in meetings or parliamentary procedures, to indicate that someone&#39;s remarks or behaviour are inappropriate, disruptive, or against the rules. In this context, the chairman is declaring that the speaker&#39;s comments or actions are unacceptable.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.655Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92332f7d-e74', 'q_eng_ab456f15-227', 'JAMB', 'MAIN', '', '', 1981, 2092, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_65fea300-300', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+Your approach to the problem is different .... ours', '[{"key":"A","textMd":"as"},{"key":"B","textMd":"like"},{"key":"C","textMd":"from"},{"key":"D","textMd":"because of"},{"key":"E","textMd":"to"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.656Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7fa125f-09b', 'q_eng_65fea300-300', 'JAMB', 'MAIN', '', '', 1981, 2093, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_91f3d814-e0f', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+The way to stop some frivolous publications is to .... the press', '[{"key":"A","textMd":"gag"},{"key":"B","textMd":"shackle"},{"key":"C","textMd":"fetter"},{"key":"D","textMd":"handcuff"},{"key":"E","textMd":"bind"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.656Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_078baae6-25a', 'q_eng_91f3d814-e0f', 'JAMB', 'MAIN', '', '', 1981, 2094, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b4273d49-48e', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+They .... our donation with thanks', '[{"key":"A","textMd":"recieved"},{"key":"B","textMd":"recived"},{"key":"C","textMd":"received"},{"key":"D","textMd":"receved"},{"key":"E","textMd":"receipt"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.656Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4958a1e-027', 'q_eng_b4273d49-48e', 'JAMB', 'MAIN', '', '', 1981, 2095, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_32ece884-85c', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+You surely want .... in your tea don''t you?', '[{"key":"A","textMd":"all milk"},{"key":"B","textMd":"a milk"},{"key":"C","textMd":"some milk"},{"key":"D","textMd":"every milk"},{"key":"E","textMd":"any milk"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.657Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6942070-9b7', 'q_eng_32ece884-85c', 'JAMB', 'MAIN', '', '', 1981, 2096, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_588b1233-17f', 'q_eng_3200c504-aa2', 'JAMB', 'MAIN', '', '', 1981, 2097, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_644607eb-ef3', 'q_eng_7ee1f58d-c98', 'JAMB', 'MAIN', '', '', 1981, 2098, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_c9f886f1-b2b', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+It is time we .... this irresponsible member', '[{"key":"A","textMd":"expel"},{"key":"B","textMd":"are to expel"},{"key":"C","textMd":"will expel"},{"key":"D","textMd":"are expelling"},{"key":"E","textMd":"expelled"}]', 'E', 'One of the rules in English language states that, when the phrase &#39;it is time&#39;, &#39;it is high time&#39;, or it is about time&#39; is used in a sentence, the verb that follows must be in the past form.
+
+
+
+ It is used to say it is time to do something that should have been done a long time ago
+
+
+
+ For instance, a statement reads; It&#39;s high time we made (not make) some changes around here. The verb &#39;made&#39; is in its past tense. Therefore option E &#39;expelled&#39; is the correct option, because the verb is in its past tense and correctly fills in the gap.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.657Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9574ef44-378', 'q_eng_c9f886f1-b2b', 'JAMB', 'MAIN', '', '', 1981, 2099, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_7d83bec2-346', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+Had he known in advanced, he ....', '[{"key":"A","textMd":"should prepare for the interview"},{"key":"B","textMd":"was going to prepare for the interview"},{"key":"C","textMd":"would have prepared for the interview"},{"key":"D","textMd":"will have been preparing for the interview"},{"key":"E","textMd":"may be preparing for the interview"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.657Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0c458936-f28', 'q_eng_7d83bec2-346', 'JAMB', 'MAIN', '', '', 1981, 2100, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_94d46b63-c45', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+He was reported .... the policeman', '[{"key":"A","textMd":"to be assualting"},{"key":"B","textMd":"to assault"},{"key":"C","textMd":"assualting"},{"key":"D","textMd":"to have assualted"},{"key":"E","textMd":"to have been assaulted"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.658Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b49c4dea-0cb', 'q_eng_94d46b63-c45', 'JAMB', 'MAIN', '', '', 1981, 2101, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_464ebe6d-f13', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+Peter''s .... a cold upsets our plans', '[{"key":"A","textMd":"catches"},{"key":"B","textMd":"will catch"},{"key":"C","textMd":"to catch"},{"key":"D","textMd":"to have caught"},{"key":"E","textMd":"catching"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.658Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f6b10e6-e3a', 'q_eng_464ebe6d-f13', 'JAMB', 'MAIN', '', '', 1981, 2102, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_21966004-9c9', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+Although he was invited .... he was not welcome.', '[{"key":"A","textMd":"but"},{"key":"B","textMd":"yet"},{"key":"C","textMd":"so"},{"key":"D","textMd":"since"},{"key":"E","textMd":"because"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.658Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c87ba142-6d1', 'q_eng_21966004-9c9', 'JAMB', 'MAIN', '', '', 1981, 2103, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f411c776-2f3', 'q_eng_a85f9602-22f', 'JAMB', 'MAIN', '', '', 1981, 2104, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_dc289bf2-bd9', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+They tried to cash in .... the people''s ignorance', '[{"key":"A","textMd":"under"},{"key":"B","textMd":"against"},{"key":"C","textMd":"about"},{"key":"D","textMd":"with"},{"key":"E","textMd":"on"}]', 'E', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.659Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b35a9beb-7ea', 'q_eng_dc289bf2-bd9', 'JAMB', 'MAIN', '', '', 1981, 2105, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_6161ef19-94b', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+A pioneer, he .... the institution from his own resources', '[{"key":"A","textMd":"found and funded"},{"key":"B","textMd":"founded and funded"},{"key":"C","textMd":"was finding and funding"},{"key":"D","textMd":"had found and funded"},{"key":"E","textMd":"was founded and funding"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.659Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e0b6b724-191', 'q_eng_6161ef19-94b', 'JAMB', 'MAIN', '', '', 1981, 2106, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_cc753fbd-2d5', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+He passed so well .... he was awarded a scholarship', '[{"key":"A","textMd":"since"},{"key":"B","textMd":"because"},{"key":"C","textMd":"that"},{"key":"D","textMd":"while"},{"key":"E","textMd":"thus"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.659Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eca8e599-b99', 'q_eng_cc753fbd-2d5', 'JAMB', 'MAIN', '', '', 1981, 2107, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ec8c19bf-8c3', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+Government should prevent smugglers .... their contraband', '[{"key":"A","textMd":"to sell"},{"key":"B","textMd":"to be selling"},{"key":"C","textMd":"from selling"},{"key":"D","textMd":"having sold"},{"key":"E","textMd":"to selling"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.659Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e26b2e80-a32', 'q_eng_ec8c19bf-8c3', 'JAMB', 'MAIN', '', '', 1981, 2108, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4e5ba511-7ae', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+I told him .... he had no chance', '[{"key":"A","textMd":"quite by frankness"},{"key":"B","textMd":"quite frankly"},{"key":"C","textMd":"quite in frankness"},{"key":"D","textMd":"quite being frank"},{"key":"E","textMd":"quite to be frank"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.660Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_12eb3ca1-85b', 'q_eng_4e5ba511-7ae', 'JAMB', 'MAIN', '', '', 1981, 2109, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_80b1b7bd-ac0', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+He looked .... everyone in authority as an enemy', '[{"key":"A","textMd":"on"},{"key":"B","textMd":"at"},{"key":"C","textMd":"in"},{"key":"D","textMd":"about"},{"key":"E","textMd":"against"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.660Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c685329-140', 'q_eng_80b1b7bd-ac0', 'JAMB', 'MAIN', '', '', 1981, 2110, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_fbb08bfe-fb4', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+As .... of you that can come are welcome', '[{"key":"A","textMd":"each"},{"key":"B","textMd":"any"},{"key":"C","textMd":"many"},{"key":"D","textMd":"more"},{"key":"E","textMd":"most"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.660Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ccc55937-8bb', 'q_eng_fbb08bfe-fb4', 'JAMB', 'MAIN', '', '', 1981, 2111, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_74a56c0c-c8c', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+He bade them .... to his house', '[{"key":"A","textMd":"welcomed"},{"key":"B","textMd":"are welcome"},{"key":"C","textMd":"to be welcome"},{"key":"D","textMd":"to have been welcome"},{"key":"E","textMd":"welcome"}]', 'E', 'The verb **"bade"** (past tense of *bid*) is used in older or more formal English to mean "invited" or "greeted". It is followed directly by the **bare infinitive** (the base form of a verb without &ldquo;to&rdquo;), or in this case, an **adjective** acting as a complement.
+
+
+
+ **"Welcome"** in this sentence functions as an **adjective**, not a verb. It describes the state in which they were received. Saying *"He bade them welcome"* is idiomatic and grammatically correct.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.660Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4446659d-26b', 'q_eng_74a56c0c-c8c', 'JAMB', 'MAIN', '', '', 1981, 2112, 'E');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9774bd6d-e62', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+If .... one day we would talk about it for weeks', '[{"key":"A","textMd":"a lion was coming into this room"},{"key":"B","textMd":"a lion was coming into tis room"},{"key":"C","textMd":"a lion came into this room"},{"key":"D","textMd":"a lion is coming into this room"},{"key":"E","textMd":"a lion is going to come into this room"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.661Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83a3938c-f7c', 'q_eng_9774bd6d-e62', 'JAMB', 'MAIN', '', '', 1981, 2113, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_c8c36517-711', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+Excuse me, do you mind .... i smoke?', '[{"key":"A","textMd":"because"},{"key":"B","textMd":"if"},{"key":"C","textMd":"since"},{"key":"D","textMd":"while"},{"key":"E","textMd":"against"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.661Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b3c06b50-09a', 'q_eng_c8c36517-711', 'JAMB', 'MAIN', '', '', 1981, 2114, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_bf7c55a3-5ee', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+The house will look all the better .... this new coat of paint', '[{"key":"A","textMd":"for"},{"key":"B","textMd":"under"},{"key":"C","textMd":"against"},{"key":"D","textMd":"upon"},{"key":"E","textMd":"over"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.661Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54f87f59-8c3', 'q_eng_bf7c55a3-5ee', 'JAMB', 'MAIN', '', '', 1981, 2115, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f37a6281-27c', 'ENG', 'OBJ', NULL, NULL, '*Fill in the blank spaces in the following sentences making use of the best of the five options*:
+
+Without .... words he accused him directly of treachery', '[{"key":"A","textMd":"amending"},{"key":"B","textMd":"modifying"},{"key":"C","textMd":"mixing"},{"key":"D","textMd":"mincing"},{"key":"E","textMd":"meaning"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.662Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6d32382a-dd9', 'q_eng_f37a6281-27c', 'JAMB', 'MAIN', '', '', 1981, 2116, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40d27e98-d27', 'q_mth_173563ba-e06', 'JAMB', 'MAIN', '', '', 2001, 2121, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_18391316-979', 'q_mth_209e6bbd-978', 'JAMB', 'MAIN', '', '', 2001, 2122, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_7f2324d8-c0f', 'MTH', 'OBJ', NULL, NULL, 'A cylindrical tank has a capacity of 3080 m^{3}. What is the depth of the tank if the diameter of its base is 14 m?
+
+
+
+(Take pi = 22/7)', '[{"key":"A","textMd":"23 m"},{"key":"B","textMd":"25 m"},{"key":"C","textMd":"20 m"},{"key":"D","textMd":"22 m"}]', 'C', 'Capacity = 3080 m^{3}
+
+Base diameter = 14 m, thus radius = 7 m.
+
+
+
+Volume of cylinder = capacity of cylinder = πr^{2}h. = 3080
+
+22/7 x 7^{2} x h = 3080
+
+h = 3080/(22x7)
+
+h = 20 m', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.662Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae98a186-1b1', 'q_mth_7f2324d8-c0f', 'JAMB', 'MAIN', '', '', 2001, 2123, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_51b3a716-56f', 'q_mth_82e4e0d2-0c9', 'JAMB', 'MAIN', '', '', 2001, 2124, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0adfb44e-68a', 'q_mth_fc2a4e4b-160', 'JAMB', 'MAIN', '', '', 2001, 2125, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6fcb536-7b8', 'q_mth_8d79d1c5-fb1', 'JAMB', 'MAIN', '', '', 2001, 2126, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0cd8c62d-8ef', 'q_mth_f5f0f344-138', 'JAMB', 'MAIN', '', '', 2001, 2127, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0034cc1c-272', 'q_mth_21793416-09b', 'JAMB', 'MAIN', '', '', 2001, 2128, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_24e16b74-bbb', 'q_chm_4b174b19-7c1', 'JAMB', 'MAIN', '', '', 2002, 2129, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac0f7e4a-f03', 'q_chm_fd349a2a-69b', 'JAMB', 'MAIN', '', '', 2002, 2130, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_45fe6b5e-bfa', 'q_chm_7f59be7c-5f1', 'JAMB', 'MAIN', '', '', 2002, 2131, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ab3d3ab-51d', 'q_chm_8de5d2fa-6e9', 'JAMB', 'MAIN', '', '', 2002, 2132, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ac84390-39d', 'q_chm_690408f0-7b5', 'JAMB', 'MAIN', '', '', 2002, 2133, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3624d67f-624', 'q_chm_4a16bc87-f89', 'JAMB', 'MAIN', '', '', 2002, 2134, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_68b840c0-fd5', 'q_chm_4c4cbbe3-490', 'JAMB', 'MAIN', '', '', 2002, 2135, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f391e8b3-16b', 'q_chm_22b20fe6-189', 'JAMB', 'MAIN', '', '', 2002, 2136, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_133f225a-c51', 'q_chm_7f463eab-27c', 'JAMB', 'MAIN', '', '', 2002, 2137, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_41ea7ee7-445', 'q_chm_82b52eaa-dc1', 'JAMB', 'MAIN', '', '', 2002, 2138, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe2468ee-41c', 'q_chm_96dd6a63-dd8', 'JAMB', 'MAIN', '', '', 2002, 2139, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aaebf4c1-6f6', 'q_chm_cb5e6686-e9d', 'JAMB', 'MAIN', '', '', 2002, 2140, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_11219243-197', 'q_chm_d46dc994-fad', 'JAMB', 'MAIN', '', '', 2002, 2141, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7d3ec9d7-a88', 'q_chm_a7a815f4-7b6', 'JAMB', 'MAIN', '', '', 2002, 2142, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4b112bce-3a6', 'q_chm_b3221c04-a3c', 'JAMB', 'MAIN', '', '', 2002, 2143, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f68928a1-e11', 'q_chm_d27a9fd3-af4', 'JAMB', 'MAIN', '', '', 2002, 2144, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_9aba78bd-c4b', 'CHM', 'OBJ', NULL, NULL, 'A rock sample was added to cold dilute HNO3. The gas evolved was passed into a solution of acidified K2Cr2O7 and the solution turned green. The sample contains', '[{"key":"A","textMd":"Cl^{-}"},{"key":"B","textMd":"NO_{3}^{-}"},{"key":"C","textMd":"SO_{3}^{2-}"},{"key":"D","textMd":"SO_{4}^{2-}"}]', 'C', 'Sulphur dioxide reacts with potassium dichromate and sulphuric acid to produce potassium sulphqqqqqqqqqqqqqqqate, chromium(III) sulfate and water and the solution turns from **orange to green**.', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.666Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bfcb681c-7be', 'q_chm_9aba78bd-c4b', 'JAMB', 'MAIN', '', '', 2002, 2145, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_251df00d-edb', 'q_chm_4a12c0da-83c', 'JAMB', 'MAIN', '', '', 2002, 2146, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7755e3a-47d', 'q_chm_dbf7f4b7-4a7', 'JAMB', 'MAIN', '', '', 2002, 2147, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_7dcdf70d-bd7', 'CHM', 'OBJ', NULL, NULL, 'A fixed mass of gas has a volume of 92$cm^3$ at 3&ordm;C. What will be its volume at 18&ordm;C if the pressure remains constant?', '[{"key":"A","textMd":"15.3cm^{3}"},{"key":"B","textMd":"87.3cm^{3}"},{"key":"C","textMd":"552.0cm^{3}"},{"key":"D","textMd":"97.0cm^{3}"}]', 'D', 'According to Charle&#39;s law,
+
+
+
+ $\frac{V_1}{T_1}$ =$\frac{V_2}{T_2}$
+
+T$_1$ = 3+273 = 276K and T$_2$ = 18 + 273 = 291K
+
+&there4; $\frac{92}{276}$ = $\frac{V_2}{291}$
+
+V$_2$ = $\frac{92}{291}$ X 276
+
+ = 97.0$cm^3$', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:27:51.666Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a6c8a644-f04', 'q_chm_7dcdf70d-bd7', 'JAMB', 'MAIN', '', '', 2002, 2148, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c65ce91b-418', 'q_chm_a0a600d0-b9a', 'JAMB', 'MAIN', '', '', 2002, 2149, 'A');
