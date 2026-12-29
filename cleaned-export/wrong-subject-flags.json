@@ -678,6 +678,324 @@
     "stemPreview": "Which of the following is a regulatory body of the financial system?"
   },
   {
+    "id": "q_chm_50f66c9f-c11",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing solubility curve diagram and merged next question text",
+    "stemPreview": "Use the solubility curves below to answer this question. The solubility curves of four substances are shown above. Which of the four substan"
+  },
+  {
+    "id": "q_chm_e7199a75-e90",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: exam booklet question paper type meta-question",
+    "stemPreview": "Which Question Paper Type of Chemistry as indicated above is given to you?"
+  },
+  {
+    "id": "q_chm_44d89838-ea1",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: exam booklet question paper type meta-question",
+    "stemPreview": "Which Question Paper Type of Chemistry is given to you?"
+  },
+  {
+    "id": "q_chm_17a0e03c-5c9",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing ΔH value in stem",
+    "stemPreview": "H2(g) + Br2(g) → 2BHr(g) The reaction above is carried out at 250C. If Δ H is kJ mol-1 and Δ S is -106J mol-1K-1 the reaction will"
+  },
+  {
+    "id": "q_chm_f43081df-aed",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: OCR-garbled stem (\"One heating\")",
+    "stemPreview": "One heating may be produced by shaking a detergent solution with"
+  },
+  {
+    "id": "q_chm_5ba1a1c9-1e6",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing question sentence",
+    "stemPreview": "ZnO(s) + CO (g) → Zn(s) + CO2 (g)."
+  },
+  {
+    "id": "q_chm_0510e19f-672",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing question sentence",
+    "stemPreview": "N2O4(g) ⇌ 2NO2(g)"
+  },
+  {
+    "id": "q_chm_32e18cfb-eb2",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "Mathematics: area of a circle",
+    "stemPreview": "The area of a circle with radius 7 cm is: (π = 22/7)"
+  },
+  {
+    "id": "q_chm_d7d62f89-63e",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "Physics: speed = distance/time",
+    "stemPreview": "A body moves 100 m in 20 s. Its speed is:"
+  },
+  {
+    "id": "q_chm_c130c502-3ad",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "Use of English: plural form of analysis",
+    "stemPreview": "The plural of 'analysis' is:"
+  },
+  {
+    "id": "q_chm_deed66f5-f85",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "Physics: friction opposes motion",
+    "stemPreview": "The force that opposes motion between surfaces is:"
+  },
+  {
+    "id": "q_chm_7e09a426-0b7",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "Physics - photoelectric effect",
+    "stemPreview": "An X-ray experiment measures the frequency ν of a photon ejected from a metal surface when irradiated with light of frequency f. According t"
+  },
+  {
+    "id": "q_chm_f4dde10c-a5d",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "Physics - photoelectric effect",
+    "stemPreview": "A photoelectron experiment uses X-rays of energy 1250 eV to eject electrons from a metal whose work function is 4.5 eV. What is the maximum "
+  },
+  {
+    "id": "q_chm_522d7a08-55c",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "Physics: fundamental physical quantities",
+    "stemPreview": "Which of the following physical quantities is classified as a fundamental quantity?"
+  },
+  {
+    "id": "q_chm_7b78b5c0-22f",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "Physics: derived physical quantities",
+    "stemPreview": "Which of the following physical quantities is a derived quantity?"
+  },
+  {
+    "id": "q_chm_464a69d5-246",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "Geography: solar system / planets (not Chemistry)",
+    "stemPreview": "The planet with the highest number of moon is ____________"
+  },
+  {
+    "id": "q_chm_9ba9b27f-ba7",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing structure diagram showing dotted lines",
+    "stemPreview": "Which type of bond is represented by the dotted lines in the following structure?"
+  },
+  {
+    "id": "q_chm_cc174898-5a6",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing gas collection set-up diagram",
+    "stemPreview": "Which of the following gases can be collected by the set-up illustrated below?"
+  },
+  {
+    "id": "q_chm_c3f05a7f-591",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing reaction equation for X and Y",
+    "stemPreview": "Consider the reaction represented by the following equation: X and Y respectively are"
+  },
+  {
+    "id": "q_chm_71849fa5-536",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: truncated ordering options (missing comparison operators and remaining elements)",
+    "stemPreview": "Which of the following arrangements is order of increasing metallic property?"
+  },
+  {
+    "id": "q_chm_93c40ab6-aaf",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing options",
+    "stemPreview": "Which of the following organic compounds would react with sodium trioxocarbonate (IV) to liberate carbon(IV)oxide?"
+  },
+  {
+    "id": "q_chm_3f53f3ea-ba1",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing solubility curve graph",
+    "stemPreview": "Which of the following deductions could be correctly made from the graph?"
+  },
+  {
+    "id": "q_chm_e1146536-384",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing energy profile graph",
+    "stemPreview": "Use the following graph to answer this question The activation energy for the reaction is"
+  },
+  {
+    "id": "q_chm_31158ce7-3f4",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing energy profile graph",
+    "stemPreview": "Use the following graph to answer this question The type of reaction represented by the graph is"
+  },
+  {
+    "id": "q_chm_69e141f7-96e",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing organic compound structures",
+    "stemPreview": "Consider the following structures of organic compounds: Which of the following statements about the structure is not correct?"
+  },
+  {
+    "id": "q_chm_cab499fc-060",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing experimental set-up diagram",
+    "stemPreview": "The following set-up can be used to demonstrate"
+  },
+  {
+    "id": "q_chm_fed731cb-98d",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing experimental set-up options/diagrams",
+    "stemPreview": "In which of the following experimental set-ups would be rate of evolution of hydrogen gas be fastest ?"
+  },
+  {
+    "id": "q_chm_fa4cb27e-560",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: corrupted options (missing comparison operators and truncated formulas)",
+    "stemPreview": "The boiling points of HF, H 2 O and NH 3 increase in the order of"
+  },
+  {
+    "id": "q_chm_6073c01d-ba7",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: corrupted options B and C (missing comparison operators and symbols)",
+    "stemPreview": "Which of the following arrangements shows increasing order of reactivity of the halogens?"
+  },
+  {
+    "id": "q_chm_1218fe63-0af",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing solubility curve sketch",
+    "stemPreview": "Consider the following sketch of the solubility curve of some substance At what temperature does the solubility of KNO 3 equal that of -NaNO"
+  },
+  {
+    "id": "q_chm_10b272f6-0dc",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing compound structure diagram",
+    "stemPreview": "The number of shared pair of electrons in the compound below is"
+  },
+  {
+    "id": "q_chm_bad56ec1-de5",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing compound structure diagram",
+    "stemPreview": "The IUPAC name of the compound represented by the structure below is"
+  },
+  {
+    "id": "q_chm_9bd3817a-cc5",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing compound formula/structure diagram",
+    "stemPreview": "what is he relative molecular mass of the compound below? [H = 1, C = 12.0, O = 16.0]"
+  },
+  {
+    "id": "q_chm_b81a53c3-a2a",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing alkanol structure diagram",
+    "stemPreview": "The alkanol represented by the structure below is"
+  },
+  {
+    "id": "q_chm_ccb12620-592",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing reaction rate graphs I-IV",
+    "stemPreview": "which of the graphs illustrates the variation of the rate of evolution of a gas from a given length of magnesium ribbon(y-axis) with increas"
+  },
+  {
+    "id": "q_chm_a7ddcb16-a84",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing pH graphs I-IV",
+    "stemPreview": "Which of the graphs illustrates the variation of the pH of a given volume of strong acid solution (y-axis)?"
+  },
+  {
+    "id": "q_chm_b1c19fea-4b4",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing solubility graphs I-IV",
+    "stemPreview": "Which of the graphs illustrates variation of the solubility of a salt in water (y-axis) with increase in temperature (x-axis) if the dissolu"
+  },
+  {
+    "id": "q_chm_d453ff98-ffc",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing organic compound structure diagram",
+    "stemPreview": "How many carbon atoms does the parent chain contain?"
+  },
+  {
+    "id": "q_chm_9ddec808-c8e",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing energy profile diagram",
+    "stemPreview": "The activation energy of the reaction is"
+  },
+  {
+    "id": "q_chm_727d8ceb-52c",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing energy profile diagram",
+    "stemPreview": "The enthalpy change of the reaction is"
+  },
+  {
+    "id": "q_chm_24043d10-003",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: truncated comparison operators in options B and D",
+    "stemPreview": "The isotopes of neon are represented by the symbols 20 x Ne , 21 y Ne and 22 z Ne, the relationship between x,y, and is"
+  },
+  {
+    "id": "q_chm_cb0dfdcf-9ba",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing structure diagram showing dotted lines",
+    "stemPreview": "Which type of bond is represented the dotted lines in the following structure?"
+  },
+  {
+    "id": "q_chm_ee3432ce-24b",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing change-of-state sketch for Stage X",
+    "stemPreview": "Consider the changes in state of matter as represented in the sketch. Stage**X **representstheprocess of"
+  },
+  {
+    "id": "q_chm_6e5f68ae-19a",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing energy profile diagram showing X",
+    "stemPreview": "Consider the following energy profile diagram: X represents"
+  },
+  {
+    "id": "q_chm_0fd64b0f-4d7",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing solubility curve graph",
+    "stemPreview": "Which of the following deduction could be **correctly **made from the graph?"
+  },
+  {
+    "id": "q_chm_911aa03c-efe",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing energy profile graph",
+    "stemPreview": "Use the following graph to answer questions **36** and **37**. The activation energy for the reaction is"
+  },
+  {
+    "id": "q_chm_739d94e7-f27",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing energy profile graph",
+    "stemPreview": "Use the following graph to answer questions **36** and **37**. The type of reactionrepresentedby the graph is"
+  },
+  {
+    "id": "q_chm_a01b52be-8ed",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing organic compound structures",
+    "stemPreview": "Consider the following structures of organic compounds: which of the following statements about the structure is **not **correct? They"
+  },
+  {
+    "id": "q_chm_f9f3514a-8f0",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing energy profile diagram for exothermic reaction",
+    "stemPreview": "Consider the following energy profile diagram of exothermic reaction: The enthalpy change, \"H is"
+  },
+  {
+    "id": "q_chm_24c88fd3-a6e",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing solubility curve sketch",
+    "stemPreview": "Consider the following sketch of the solubility curve of some substances. At what temperaturedoes the solubilityof KNO$_{3}$ equal that of -"
+  },
+  {
+    "id": "q_chm_b376519a-998",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: corrupted chemical formula options (missing letters/subscripts)",
+    "stemPreview": "Whichof the following formula cannotbe empirical formula?"
+  },
+  {
+    "id": "q_chm_575cd839-6b0",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing reactant/formula names in stem",
+    "stemPreview": "Whenis added to $_{3}$ solution, crystals of silver forms on surface. This indicates that is"
+  },
+  {
+    "id": "q_chm_d114c813-9e0",
+    "currentSubjectCode": "CHM",
+    "wrongSubject": "BROKEN: missing compound structure diagram",
+    "stemPreview": "The total number of *shared pair of electrons *in the compounds below is"
+  },
+  {
     "id": "q_civ_aa4b4678-b7d",
     "currentSubjectCode": "CIV",
     "wrongSubject": "Broken: multiple correct options (both A and C are advantages of constitutional democracy)",
