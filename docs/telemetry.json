@@ -1,37 +1,38 @@
 {
-  "updatedAt": "2026-12-29T18:50:59.086Z",
+  "updatedAt": "2026-12-29T18:57:52.008Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 446470,
-    "withAnswerKey": 400005,
-    "keyConflicts": 63763,
+    "canonicalQuestions": 493906,
+    "withAnswerKey": 447441,
+    "keyConflicts": 66265,
     "missingKey": 46465,
-    "totalAppearances": 772744,
-    "deduplicatedClonesSaved": 326274,
+    "totalAppearances": 828828,
+    "deduplicatedClonesSaved": 334922,
     "passages": 1315,
     "diagramAssets": 5333,
-    "sqlBatchFiles": 125
+    "sqlBatchFiles": 136
   },
   "byExamBody": {
     "JAMB": 422394,
-    "WAEC": 145576,
+    "WAEC": 145726,
     "NECO": 31697,
     "POST_UTME": 1726,
+    "MMLU": 127786,
     "BECE": 1570,
     "SCIQ": 13679,
     "ARC": 23708,
-    "MMLU": 107100,
     "USMLE": 11451,
-    "SAT": 13843
+    "SAT": 13843,
+    "GMAT_GRE": 35248
   },
   "bySubject": [
     {
       "subjectCode": "ISC",
-      "canonical": 89083,
-      "withAnswerKey": 87268,
+      "canonical": 90288,
+      "withAnswerKey": 88473,
       "keyConflicts": 0,
-      "appearances": 125559
+      "appearances": 131496
     },
     {
       "subjectCode": "ENG",
@@ -41,60 +42,67 @@
       "appearances": 88160
     },
     {
-      "subjectCode": "BIO",
-      "canonical": 42068,
-      "withAnswerKey": 39663,
+      "subjectCode": "MTH",
+      "canonical": 67412,
+      "withAnswerKey": 62752,
       "keyConflicts": 0,
-      "appearances": 70369
+      "appearances": 86357
     },
     {
-      "subjectCode": "MTH",
-      "canonical": 32100,
-      "withAnswerKey": 27440,
+      "subjectCode": "BIO",
+      "canonical": 43898,
+      "withAnswerKey": 41493,
       "keyConflicts": 0,
-      "appearances": 50006
+      "appearances": 72488
     },
     {
       "subjectCode": "GOV",
-      "canonical": 20669,
-      "withAnswerKey": 18028,
+      "canonical": 22908,
+      "withAnswerKey": 20267,
       "keyConflicts": 0,
-      "appearances": 49558
+      "appearances": 52253
     },
     {
       "subjectCode": "PHY",
-      "canonical": 30112,
-      "withAnswerKey": 27149,
+      "canonical": 30771,
+      "withAnswerKey": 27808,
       "keyConflicts": 0,
-      "appearances": 47491
-    },
-    {
-      "subjectCode": "CRS",
-      "canonical": 19383,
-      "withAnswerKey": 17805,
-      "keyConflicts": 0,
-      "appearances": 46886
+      "appearances": 48387
     },
     {
       "subjectCode": "CHM",
-      "canonical": 27654,
-      "withAnswerKey": 24727,
+      "canonical": 27946,
+      "withAnswerKey": 25019,
       "keyConflicts": 0,
-      "appearances": 46829
+      "appearances": 47172
+    },
+    {
+      "subjectCode": "CRS",
+      "canonical": 19578,
+      "withAnswerKey": 18000,
+      "keyConflicts": 0,
+      "appearances": 47081
     },
     {
       "subjectCode": "ECO",
-      "canonical": 17895,
-      "withAnswerKey": 16054,
+      "canonical": 18296,
+      "withAnswerKey": 16455,
       "keyConflicts": 0,
-      "appearances": 41791
+      "appearances": 42497
     },
     {
       "subjectCode": "GEO",
-      "canonical": 14286,
-      "withAnswerKey": 12276,
+      "canonical": 14511,
+      "withAnswerKey": 12501,
       "keyConflicts": 0,
-      "appearances": 33326
+      "appearances": 33601
+    },
+    {
+      "subjectCode": "COM",
+      "canonical": 15368,
+      "withAnswerKey": 12851,
+      "keyConflicts": 0,
+      "appearances": 32825
     },
     {
       "subjectCode": "LIT",
@@ -104,18 +112,11 @@
       "appearances": 32726
     },
     {
-      "subjectCode": "COM",
-      "canonical": 15020,
-      "withAnswerKey": 12503,
-      "keyConflicts": 0,
-      "appearances": 32326
-    },
-    {
       "subjectCode": "ACC",
-      "canonical": 13570,
-      "withAnswerKey": 12766,
+      "canonical": 13888,
+      "withAnswerKey": 13084,
       "keyConflicts": 0,
-      "appearances": 26456
+      "appearances": 26774
     },
     {
       "subjectCode": "AGR",
@@ -126,10 +127,10 @@
     },
     {
       "subjectCode": "HIS",
-      "canonical": 3998,
-      "withAnswerKey": 3947,
+      "canonical": 4627,
+      "withAnswerKey": 4576,
       "keyConflicts": 0,
-      "appearances": 11283
+      "appearances": 12334
     },
     {
       "subjectCode": "IRS",
@@ -140,10 +141,17 @@
     },
     {
       "subjectCode": "CSC",
-      "canonical": 5358,
-      "withAnswerKey": 4901,
+      "canonical": 5705,
+      "withAnswerKey": 5248,
       "keyConflicts": 0,
-      "appearances": 6578
+      "appearances": 7052
+    },
+    {
+      "subjectCode": "SOC",
+      "canonical": 5770,
+      "withAnswerKey": 4491,
+      "keyConflicts": 0,
+      "appearances": 6630
     },
     {
       "subjectCode": "CIV",
@@ -174,25 +182,18 @@
       "appearances": 3136
     },
     {
+      "subjectCode": "FUR_MTH",
+      "canonical": 1565,
+      "withAnswerKey": 1002,
+      "keyConflicts": 0,
+      "appearances": 2922
+    },
+    {
       "subjectCode": "IGB",
       "canonical": 591,
       "withAnswerKey": 590,
       "keyConflicts": 0,
       "appearances": 2878
-    },
-    {
-      "subjectCode": "FUR_MTH",
-      "canonical": 1335,
-      "withAnswerKey": 772,
-      "keyConflicts": 0,
-      "appearances": 2690
-    },
-    {
-      "subjectCode": "SOC",
-      "canonical": 2564,
-      "withAnswerKey": 1285,
-      "keyConflicts": 0,
-      "appearances": 2637
     },
     {
       "subjectCode": "YOR",
@@ -1271,10 +1272,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 8,
+      "nextPage": 9,
       "totalHarvested": 18,
       "status": "active",
-      "updatedAt": "2026-12-29T18:50:09.590Z"
+      "updatedAt": "2026-12-29T18:56:03.357Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -7565,10 +7566,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 4,
-      "totalHarvested": 59,
+      "nextPage": 5,
+      "totalHarvested": 79,
       "status": "active",
-      "updatedAt": "2026-12-29T18:50:16.505Z"
+      "updatedAt": "2026-12-29T18:56:10.737Z"
     },
     {
       "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
@@ -8451,10 +8452,10 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "MMLU",
-      "nextPage": 20,
-      "totalHarvested": 94998,
-      "status": "active",
-      "updatedAt": "2026-12-29T18:50:09.068Z"
+      "nextPage": 21,
+      "totalHarvested": 99830,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:55:42.064Z"
     },
     {
       "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/government/topics/nigerian-politics/military-rule-and-democracy.questions.json",
@@ -8465,9 +8466,109 @@
       "totalHarvested": 3,
       "status": "completed",
       "updatedAt": "2026-12-29T18:50:23.603Z"
+    },
+    {
+      "cursorKey": "global:mmlu:all:dev:1",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "MMLU",
+      "nextPage": 2,
+      "totalHarvested": 285,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:55:46.792Z"
+    },
+    {
+      "cursorKey": "global:mmlu:all:test:2",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "MMLU",
+      "nextPage": 4,
+      "totalHarvested": 14038,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:55:51.905Z"
+    },
+    {
+      "cursorKey": "global:mmlu:all:validation:3",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "MMLU",
+      "nextPage": 2,
+      "totalHarvested": 1531,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:55:52.714Z"
+    },
+    {
+      "cursorKey": "global-ds:mmlu:__ALL__",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "MMLU",
+      "nextPage": 1,
+      "totalHarvested": 4,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:55:52.717Z"
+    },
+    {
+      "cursorKey": "global:aqua-rat:raw:test:0",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "GMAT_GRE",
+      "nextPage": 2,
+      "totalHarvested": 254,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:55:52.926Z"
+    },
+    {
+      "cursorKey": "global:aqua-rat:raw:train:1",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "GMAT_GRE",
+      "nextPage": 8,
+      "totalHarvested": 34994,
+      "status": "active",
+      "updatedAt": "2026-12-29T18:56:02.969Z"
+    },
+    {
+      "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-geography-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "GEO",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:56:18.134Z"
+    },
+    {
+      "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-government-p5.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:56:18.425Z"
+    },
+    {
+      "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-government-p4.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-29T18:56:18.541Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52590310268_1",
+      "source": "all",
+      "itemsFetched": 56084,
+      "newCanonical": 47436,
+      "clonesLinked": 8648,
+      "keyConflicts": 2502,
+      "status": "continuing",
+      "timestamp": "2026-12-29T18:57:45.390Z"
+    },
     {
       "runId": "gh_52589172097_1",
       "source": "all",
@@ -8707,16 +8808,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-29T11:56:22.188Z"
-    },
-    {
-      "runId": "gh_52514578245_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T11:53:18.386Z"
     }
   ]
 }

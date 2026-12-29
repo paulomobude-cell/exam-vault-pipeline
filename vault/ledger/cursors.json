@@ -1011,10 +1011,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 8,
+    "nextPage": 9,
     "totalHarvested": 18,
     "status": "active",
-    "updatedAt": "2026-12-29T18:50:09.590Z"
+    "updatedAt": "2026-12-29T18:56:03.357Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -7305,10 +7305,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 4,
-    "totalHarvested": 59,
+    "nextPage": 5,
+    "totalHarvested": 79,
     "status": "active",
-    "updatedAt": "2026-12-29T18:50:16.505Z"
+    "updatedAt": "2026-12-29T18:56:10.737Z"
   },
   {
     "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
@@ -8191,10 +8191,10 @@
     "source": "global-exams",
     "subjectCode": "MULTI",
     "examBody": "MMLU",
-    "nextPage": 20,
-    "totalHarvested": 94998,
-    "status": "active",
-    "updatedAt": "2026-12-29T18:50:09.068Z"
+    "nextPage": 21,
+    "totalHarvested": 99830,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:55:42.064Z"
   },
   {
     "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/government/topics/nigerian-politics/military-rule-and-democracy.questions.json",
@@ -8205,5 +8205,95 @@
     "totalHarvested": 3,
     "status": "completed",
     "updatedAt": "2026-12-29T18:50:23.603Z"
+  },
+  {
+    "cursorKey": "global:mmlu:all:dev:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 285,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:55:46.792Z"
+  },
+  {
+    "cursorKey": "global:mmlu:all:test:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 4,
+    "totalHarvested": 14038,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:55:51.905Z"
+  },
+  {
+    "cursorKey": "global:mmlu:all:validation:3",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 1531,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:55:52.714Z"
+  },
+  {
+    "cursorKey": "global-ds:mmlu:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 1,
+    "totalHarvested": 4,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:55:52.717Z"
+  },
+  {
+    "cursorKey": "global:aqua-rat:raw:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "GMAT_GRE",
+    "nextPage": 2,
+    "totalHarvested": 254,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:55:52.926Z"
+  },
+  {
+    "cursorKey": "global:aqua-rat:raw:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "GMAT_GRE",
+    "nextPage": 8,
+    "totalHarvested": 34994,
+    "status": "active",
+    "updatedAt": "2026-12-29T18:56:02.969Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-geography-p3.json",
+    "source": "github-datasets",
+    "subjectCode": "GEO",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:56:18.134Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-government-p5.json",
+    "source": "github-datasets",
+    "subjectCode": "GOV",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:56:18.425Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-government-p4.json",
+    "source": "github-datasets",
+    "subjectCode": "GOV",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-29T18:56:18.541Z"
   }
 ]
