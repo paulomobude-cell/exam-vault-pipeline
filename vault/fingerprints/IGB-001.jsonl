@@ -318,3 +318,8 @@
 {"canonicalId":"q_igb_48913dbc-c6c","exactHash":"607b42fc9b9d15d71109df75aaa9f00b","simhashHex":"cc8128828400a000","numericSig":"N:[]|NEG:[]","tokens":["mmad","means"],"answerKey":"C"}
 {"canonicalId":"q_igb_de02f4ac-3d7","exactHash":"327c1237de013c1d6783eaf0e02bb439","simhashHex":"d4dff2b6b7eb1085","numericSig":"N:[]|NEG:[]","tokens":["the_verb","verb_ga","ga_in","in_igbo","igbo_means"],"answerKey":"B"}
 {"canonicalId":"q_igb_09548440-e49","exactHash":"24c4d2a055f8f18b6cde180e07151df3","simhashHex":"c4932401041c2084","numericSig":"N:[]|NEG:[]","tokens":["ama","means"],"answerKey":"A"}
+{"canonicalId":"q_igb_0e6146c7-283","exactHash":"a936e4a99c9224522e0aaae6e5cfea1e","simhashHex":"40d006208bd9229f","numericSig":"N:[]|NEG:[]","tokens":["nke_dampta","dampta_na","na_nd"],"answerKey":"D"}
+{"canonicalId":"q_igb_9892aecd-1f4","exactHash":"e7262c9c4bca5ca340819e1a53e05842","simhashHex":"381180851588a520","numericSig":"N:[]|NEG:[]","tokens":["igbo","syllable"],"answerKey":"B"}
+{"canonicalId":"q_igb_8759192c-7cf","exactHash":"653c26e3e0d86c8e5c8a964933dfb47d","simhashHex":"048236af2f603a71","numericSig":"N:[]|NEG:[]","tokens":["olu_ike","ike_oliike","oliike_mmaat"],"answerKey":"A"}
+{"canonicalId":"q_igb_c9481d56-003","exactHash":"9ca6bce29908d9c80e705f5898da00e6","simhashHex":"ab1cc6686e90a0cf","numericSig":"N:[]|NEG:[]","tokens":["nke_damkpi","damkpi_na","na_nd"],"answerKey":"D"}
+{"canonicalId":"q_igb_33bc9a14-f66","exactHash":"a19116810b51ee9aca248d714aaf65bf","simhashHex":"1b90575044a8a2a5","numericSig":"N:[]|NEG:[]","tokens":["nke_nwere","nwere_ike","ike_na","na_ngwcha","ngwcha_mkprokwu","mkprokwu_na","na_nd"],"answerKey":"B"}
