@@ -1,37 +1,37 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-29T11:16:37.170Z`
+* **Last Heartbeat:** `2026-12-29T11:21:51.541Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **243,597** |
-| **Questions with Published Answer Key** | **215,044** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **434,119** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **190,522** |
+| **Unique Canonical Questions (`vault/questions/`)** | **245,884** |
+| **Questions with Published Answer Key** | **217,324** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **437,835** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **191,951** |
 | **Shared Passages (`vault/passages/`)** | **939** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **465** |
-| **Portable SQL Batch Files (`vault/sql-batches/`)** | **58** |
+| **Portable SQL Batch Files (`vault/sql-batches/`)** | **59** |
 
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME |
 | ---: | ---: | ---: | ---: |
-| 320,337 | 84,917 | 27,456 | 1,409 |
+| 323,760 | 85,031 | 27,635 | 1,409 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
-| **ENG** | 33,228 | 25,317 | 48,795 |
-| **BIO** | 17,792 | 15,904 | 37,855 |
+| **ENG** | 33,686 | 25,775 | 49,276 |
+| **BIO** | 18,192 | 16,304 | 38,455 |
 | **CRS** | 16,952 | 16,142 | 37,364 |
-| **GOV** | 17,335 | 15,366 | 36,599 |
-| **ECO** | 15,034 | 13,767 | 32,664 |
-| **CHM** | 18,599 | 16,349 | 30,323 |
-| **PHY** | 19,897 | 17,631 | 30,246 |
-| **MTH** | 21,335 | 18,413 | 30,215 |
-| **GEO** | 12,412 | 11,240 | 26,214 |
+| **GOV** | 17,378 | 15,409 | 37,199 |
+| **ECO** | 15,292 | 14,025 | 33,024 |
+| **PHY** | 20,382 | 18,116 | 30,846 |
+| **MTH** | 21,661 | 18,733 | 30,754 |
+| **CHM** | 18,800 | 16,550 | 30,547 |
+| **GEO** | 12,528 | 11,355 | 26,526 |
 | **LIT** | 13,425 | 12,220 | 24,297 |
 | **COM** | 12,429 | 10,497 | 23,605 |
 | **ACC** | 12,178 | 11,654 | 20,801 |
