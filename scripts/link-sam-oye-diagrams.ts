@@ -23,7 +23,9 @@ interface CachedWebpDiagram {
 }
 
 const IMAGE_TAG_REGEX =
-  /(?:^|\/)(j|w|n)?(bio|biol|biology|geo|geog|geography|phy|phys|chem|chm|mth|math)_(\d{4})_qus_(\d+)(?:\.(jpg|jpeg|png|gif|webp))?$/i;
+  /(?:^|\/)(j|w|n)?(bio|biol|biology|geo|geog|geography|phy|phys|physics|chem|chm|chemistry|mth|math|maths|mathematics)_(\d{4})_qus_(\d+)(?:\.(jpg|jpeg|png|gif|webp))?$/i;
+
+const EXTENDED_DIAGRAM_SUBJECTS = new Set(["BIO", "GEO", "PHY", "CHM", "MTH"]);
 
 function parseImageTagName(tagOrPath: string): {
   subjectCode: string;
@@ -41,6 +43,7 @@ function parseImageTagName(tagOrPath: string): {
   const examYear = Number(m[3]);
   const questionNumber = Number(m[4]);
   if (!subjectCode || !examYear || !questionNumber) return null;
+  if (!EXTENDED_DIAGRAM_SUBJECTS.has(subjectCode)) return null;
 
   return {
     subjectCode,
@@ -49,6 +52,28 @@ function parseImageTagName(tagOrPath: string): {
     questionNumber,
     hasExtension: Boolean(m[5]),
   };
+}
+
+function parseLooseImageFilename(relPath: string): {
+  subjectCode: string;
+  examBody: ExamBody;
+  examYear: number;
+  questionNumber: number;
+} | null {
+  const base = relPath.split("/").pop() ?? "";
+  const m = base.match(
+    /^(j|w|n)?(bio|biol|biology|geo|geog|geography|phy|phys|physics|chem|chm|chemistry|mth|math|maths|mathematics)[-_]?(\d{4})[-_]?q(?:us|uestion)?[-_]?(\d+)\.(?:jpg|jpeg|png|gif|webp)$/i
+  );
+  if (!m) return null;
+  const prefix = (m[1] ?? "").toLowerCase();
+  const examBody: ExamBody = prefix === "j" ? "JAMB" : prefix === "n" ? "NECO" : "WAEC";
+  const subjectCode = inferSubjectFromIdentifier(m[2]);
+  const examYear = Number(m[3]);
+  const questionNumber = Number(m[4]);
+  if (!subjectCode || !EXTENDED_DIAGRAM_SUBJECTS.has(subjectCode) || !examYear || !questionNumber) {
+    return null;
+  }
+  return { subjectCode, examBody, examYear, questionNumber };
 }
 
 async function readJsonl<T>(filePath: string): Promise<T[]> {
@@ -65,24 +90,28 @@ async function readJsonl<T>(filePath: string): Promise<T[]> {
 function looksLikeHtmlRedirectBuffer(buf: Buffer): boolean {
   if (buf.length < 120) return true;
   const head = buf.subarray(0, 96).toString("utf8").trimStart().toLowerCase();
-  return head.startsWith("<!doctype") || head.startsWith("<html") || head.startsWith("<head") || head.startsWith("<script");
+  return (
+    head.startsWith("<!doctype") ||
+    head.startsWith("<html") ||
+    head.startsWith("<head") ||
+    head.startsWith("<script")
+  );
 }
 
 /**
- * Deterministically links historical Biology & Geography diagrams from `sam-oye/questions`:
- *  1. Direct repo images (`images/jbio_1991_qus_1.jpg`, `images/wbio_2018_qus_48.jpg`, etc.) via `raw.githubusercontent.com`.
- *  2. All 58 `*pix_url.txt` sidecars (`jgeo_2002_qus_4.jpg`, `wgeo_2016_qus_35.jpg`, `wbio_1988_qus_3.jpg`, etc.)
- *     with automatic Internet Archive Wayback raw-binary (`2023id_` / `2020id_`) fallback if `nigerianscholars.com` redirects.
- *  3. Deduplicates shared diagrams by URL hash (`vault/assets/{SUBJ}/diag_<hash>.webp`) so multi-question maps store once.
+ * Deterministically links historical BIO, GEO, PHY, CHM, and MTH diagrams from `sam-oye/questions`:
+ *  1. Direct repo images (`images/*_qus_*.jpg`, `*.png`, `*.webp`, plus loose filename variants) via `raw.githubusercontent.com`.
+ *  2. All `*pix_url.txt` and image-URL sidecars across BIO, GEO, PHY, CHM, and MTH with Wayback `2023id_` raw-binary fallback.
+ *  3. Deduplicates shared diagrams by URL hash (`vault/assets/{SUBJ}/diag_<hash>.webp`).
  */
 export async function linkSamOyeDiagrams(options: { maxWallClockMs?: number } = {}): Promise<{
   questionsLinked: number;
   uniqueWebpsSaved: number;
 }> {
-  const deadlineMs = Date.now() + (options.maxWallClockMs ?? 120_000);
+  const deadlineMs = Date.now() + (options.maxWallClockMs ?? 150_000);
   const headers: Record<string, string> = {
     Accept: "application/vnd.github+json",
-    "User-Agent": "ExamVaultDiagramLinker/3.8",
+    "User-Agent": "ExamVaultDiagramLinker/3.9",
   };
   if (process.env.GH_TOKEN) {
     headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
@@ -114,6 +143,7 @@ export async function linkSamOyeDiagrams(options: { maxWallClockMs?: number } = 
     url: string,
     prepend = false
   ) => {
+    if (!EXTENDED_DIAGRAM_SUBJECTS.has(subjectCode)) return;
     const key = `${subjectCode}|${examBody}|${examYear}|${questionNumber}`;
     const cur = mapByKey.get(key) ?? {
       subjectCode,
@@ -129,11 +159,14 @@ export async function linkSamOyeDiagrams(options: { maxWallClockMs?: number } = 
     mapByKey.set(key, cur);
   };
 
-  // 1. Direct raw GitHub image blobs (`images/jbio_*.jpg`, `images/wbio_*.jpg`, `images/bio_*.png`)
+  // 1. Direct raw GitHub image blobs across BIO, GEO, PHY, CHM, and MTH
   for (const node of treeNodes) {
     if (node.type !== "blob") continue;
     if (node.path.startsWith("not needed/")) continue;
-    const parsed = parseImageTagName(node.path);
+    const parsed = parseImageTagName(node.path) ?? (() => {
+      const loose = parseLooseImageFilename(node.path);
+      return loose ? { ...loose, hasExtension: true } : null;
+    })();
     if (!parsed) continue;
 
     const encoded = node.path
@@ -151,14 +184,19 @@ export async function linkSamOyeDiagrams(options: { maxWallClockMs?: number } = 
     );
   }
 
-  // 2. All `*pix_url.txt` sidecars across Geography & Biology
-  const pixTxtPaths = treeNodes
-    .filter((n) => n.type === "blob" && /pix_url\.txt$/i.test(n.path) && (n.size ?? 10) > 4)
+  // 2. All `*pix_url.txt` and URL sidecar files across BIO, GEO, PHY, CHM, and MTH
+  const sidecarPaths = treeNodes
+    .filter(
+      (n) =>
+        n.type === "blob" &&
+        /(?:pix_url|img_url|image_url|diagrams?)\.txt$/i.test(n.path) &&
+        (n.size ?? 10) > 4
+    )
     .map((n) => n.path);
 
   const sidecarLimit = pLimit(14);
   await Promise.all(
-    pixTxtPaths.map((relPath) =>
+    sidecarPaths.map((relPath) =>
       sidecarLimit(async () => {
         if (Date.now() >= deadlineMs) return;
         const encoded = relPath
@@ -175,7 +213,10 @@ export async function linkSamOyeDiagrams(options: { maxWallClockMs?: number } = 
           while ((pm = pairRegex.exec(body)) !== null) {
             const srcUrl = pm[1].trim();
             const tagName = pm[2].trim();
-            const parsed = parseImageTagName(tagName);
+            const parsed = parseImageTagName(tagName) ?? (() => {
+              const loose = parseLooseImageFilename(tagName);
+              return loose ? { ...loose, hasExtension: true } : null;
+            })();
             if (!parsed) continue;
 
             upsertCandidate(parsed.subjectCode, parsed.examBody, parsed.examYear, parsed.questionNumber, srcUrl, false);
@@ -207,11 +248,13 @@ export async function linkSamOyeDiagrams(options: { maxWallClockMs?: number } = 
   let uniqueWebpsSaved = 0;
   let questionsLinked = 0;
 
-  // Separate concurrency limiters so fast raw.githubusercontent.com never waits on Wayback Machine
   const ghImgLimit = pLimit(16);
   const extImgLimit = pLimit(6);
 
-  const resolveOrDownloadWebp = (subjectCode: string, candidateUrls: string[]): Promise<CachedWebpDiagram | null> => {
+  const resolveOrDownloadWebp = (
+    subjectCode: string,
+    candidateUrls: string[]
+  ): Promise<CachedWebpDiagram | null> => {
     const cacheKey = `${subjectCode}|${candidateUrls[0]}`;
     const existingPromise = webpCacheByPrimaryKey.get(cacheKey);
     if (existingPromise) return existingPromise;
@@ -249,14 +292,13 @@ export async function linkSamOyeDiagrams(options: { maxWallClockMs?: number } = 
         if (Date.now() >= deadlineMs) break;
         const isNsDirect = /^https?:\/\/(?:www\.)?nigerianscholars\.com\//i.test(url);
         if (isNsDirect && nsDirectDeadStrikes >= 3) {
-          // Skip straight to Wayback `2023id_` URL once nigerianscholars direct redirect is confirmed
           continue;
         }
 
         try {
           const res = await fetch(url, {
             headers: {
-              "User-Agent": "Mozilla/5.0 (compatible; ExamVaultDiagramArchiver/3.8)",
+              "User-Agent": "Mozilla/5.0 (compatible; ExamVaultDiagramArchiver/3.9)",
               Accept: "image/avif,image/webp,image/apng,image/*,*/*;q=0.8",
             },
             signal: AbortSignal.timeout(url.includes("web.archive.org") ? 11_000 : 7_500),
@@ -305,9 +347,7 @@ export async function linkSamOyeDiagrams(options: { maxWallClockMs?: number } = 
     const questions = await readJsonl<CanonicalQuestionRecord>(qPath);
     const qById = new Map(questions.map((q) => [q.id, q]));
 
-    // Map each canonical question needing a diagram to its highest-priority DiagramSourceCandidates
     const targetDiagByQuestionId = new Map<string, DiagramSourceCandidates>();
-    // Sort appearances so sam-oye appearances bind first
     const sortedApps = [...apps].sort((a, b) => {
       const aSam = (a.sourceId ?? "").includes("sam-oye") ? 0 : 1;
       const bSam = (b.sourceId ?? "").includes("sam-oye") ? 0 : 1;
@@ -329,7 +369,6 @@ export async function linkSamOyeDiagrams(options: { maxWallClockMs?: number } = 
 
     if (targetDiagByQuestionId.size === 0) continue;
 
-    // Prioritize GitHub-hosted raw images first so all fast local-repo diagrams complete before external archive fetches
     const entries = Array.from(targetDiagByQuestionId.entries()).sort((a, b) => {
       const aGh = a[1].urls[0].includes("raw.githubusercontent.com") ? 0 : 1;
       const bGh = b[1].urls[0].includes("raw.githubusercontent.com") ? 0 : 1;
