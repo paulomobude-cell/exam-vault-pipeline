@@ -1,20 +1,29 @@
 {
-  "auditedAt": "2026-12-29T19:03:48.551Z",
-  "totalCanonicalQuestions": 546111,
-  "captureVerified": 537060,
-  "missingDiagram": 1718,
+  "auditedAt": "2026-12-29T19:13:56.196Z",
+  "totalCanonicalQuestions": 594861,
+  "captureVerified": 585406,
+  "missingDiagram": 1720,
   "missingPassage": 252,
-  "ocrCorrupted": 6683,
-  "incompleteOptions": 398,
+  "ocrCorrupted": 7077,
+  "incompleteOptions": 406,
   "bySubject": [
     {
       "subjectCode": "MTH",
-      "total": 119617,
-      "captureVerified": 116819,
-      "missingDiagram": 402,
+      "total": 126921,
+      "captureVerified": 123911,
+      "missingDiagram": 403,
       "missingPassage": 1,
-      "ocrCorrupted": 2330,
-      "incompleteOptions": 65
+      "ocrCorrupted": 2537,
+      "incompleteOptions": 69
+    },
+    {
+      "subjectCode": "ENG",
+      "total": 101607,
+      "captureVerified": 100872,
+      "missingDiagram": 33,
+      "missingPassage": 199,
+      "ocrCorrupted": 229,
+      "incompleteOptions": 274
     },
     {
       "subjectCode": "ISC",
@@ -24,15 +33,6 @@
       "missingPassage": 2,
       "ocrCorrupted": 3182,
       "incompleteOptions": 13
-    },
-    {
-      "subjectCode": "ENG",
-      "total": 60293,
-      "captureVerified": 59750,
-      "missingDiagram": 32,
-      "missingPassage": 199,
-      "ocrCorrupted": 42,
-      "incompleteOptions": 270
     },
     {
       "subjectCode": "BIO",
@@ -63,8 +63,8 @@
     },
     {
       "subjectCode": "GOV",
-      "total": 22908,
-      "captureVerified": 22548,
+      "total": 22918,
+      "captureVerified": 22558,
       "missingDiagram": 3,
       "missingPassage": 2,
       "ocrCorrupted": 355,
@@ -279,8 +279,8 @@
     },
     {
       "subjectCode": "HMG",
-      "total": 389,
-      "captureVerified": 389,
+      "total": 511,
+      "captureVerified": 511,
       "missingDiagram": 0,
       "missingPassage": 0,
       "ocrCorrupted": 0,

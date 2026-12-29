@@ -1,28 +1,28 @@
 # 🔎 Capture Completeness Audit (Answer-Key Agnostic)
 
-* **Audited At:** `2026-12-29T19:03:48.551Z`
+* **Audited At:** `2026-12-29T19:13:56.196Z`
 * **Policy:** Answer keys and explanations are **not** required. Questions are audited strictly on stem integrity, option completeness, OCR health, and attached diagram/passage presence.
 
 ## Summary
 | Metric | Count |
 | :--- | ---: |
-| **Total Canonical Questions** | **546,111** |
-| **Capture Verified (Self-Contained)** | **537,060** |
-| **Missing Diagram (needs WebP asset)** | 1,718 |
+| **Total Canonical Questions** | **594,861** |
+| **Capture Verified (Self-Contained)** | **585,406** |
+| **Missing Diagram (needs WebP asset)** | 1,720 |
 | **Missing Passage (needs context)** | 252 |
-| **OCR Corrupted** | 6,683 |
-| **Incomplete Options** | 398 |
+| **OCR Corrupted** | 7,077 |
+| **Incomplete Options** | 406 |
 
 ## By Subject
 | Subject | Total | Capture Verified | Missing Diagram | Missing Passage | OCR Corrupted | Incomplete Options |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **MTH** | 119,617 | 116,819 | 402 | 1 | 2,330 | 65 |
+| **MTH** | 126,921 | 123,911 | 403 | 1 | 2,537 | 69 |
+| **ENG** | 101,607 | 100,872 | 33 | 199 | 229 | 274 |
 | **ISC** | 90,288 | 86,912 | 179 | 2 | 3,182 | 13 |
-| **ENG** | 60,293 | 59,750 | 32 | 199 | 42 | 270 |
 | **BIO** | 43,898 | 43,634 | 226 | 0 | 7 | 31 |
 | **PHY** | 30,771 | 30,492 | 263 | 0 | 12 | 4 |
 | **CHM** | 27,946 | 27,730 | 107 | 0 | 109 | 0 |
-| **GOV** | 22,908 | 22,548 | 3 | 2 | 355 | 0 |
+| **GOV** | 22,918 | 22,558 | 3 | 2 | 355 | 0 |
 | **CRS** | 19,578 | 19,576 | 2 | 0 | 0 | 0 |
 | **ECO** | 18,296 | 18,022 | 108 | 0 | 165 | 1 |
 | **LIT** | 17,582 | 17,433 | 94 | 45 | 4 | 6 |
@@ -46,6 +46,6 @@
 | **IGB** | 591 | 590 | 0 | 0 | 0 | 1 |
 | **HAU** | 528 | 528 | 0 | 0 | 0 | 0 |
 | **ARB** | 521 | 521 | 0 | 0 | 0 | 0 |
-| **HMG** | 389 | 389 | 0 | 0 | 0 | 0 |
+| **HMG** | 511 | 511 | 0 | 0 | 0 | 0 |
 | **MUS** | 236 | 233 | 0 | 2 | 1 | 0 |
 | **TDR** | 120 | 119 | 1 | 0 | 0 | 0 |

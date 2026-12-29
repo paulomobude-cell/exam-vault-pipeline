@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T19:03:54.489Z",
+  "updatedAt": "2026-12-29T19:14:01.081Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 546111,
-    "withAnswerKey": 499646,
-    "keyConflicts": 66561,
-    "missingKey": 46465,
-    "totalAppearances": 883819,
-    "deduplicatedClonesSaved": 337708,
-    "passages": 1315,
+    "canonicalQuestions": 594861,
+    "withAnswerKey": 548393,
+    "keyConflicts": 72726,
+    "missingKey": 46468,
+    "totalAppearances": 941877,
+    "deduplicatedClonesSaved": 347016,
+    "passages": 16182,
     "diagramAssets": 5333,
-    "sqlBatchFiles": 147
+    "sqlBatchFiles": 163
   },
   "byExamBody": {
-    "JAMB": 422394,
+    "JAMB": 422804,
     "WAEC": 145726,
     "NECO": 31697,
     "POST_UTME": 1726,
@@ -24,15 +24,23 @@
     "ARC": 23708,
     "USMLE": 11451,
     "SAT": 13843,
-    "GMAT_GRE": 90239
+    "RACE": 49929,
+    "GMAT_GRE": 97958
   },
   "bySubject": [
     {
       "subjectCode": "MTH",
-      "canonical": 119617,
-      "withAnswerKey": 114957,
+      "canonical": 126921,
+      "withAnswerKey": 122261,
       "keyConflicts": 0,
-      "appearances": 141348
+      "appearances": 149067
+    },
+    {
+      "subjectCode": "ENG",
+      "canonical": 101607,
+      "withAnswerKey": 90180,
+      "keyConflicts": 0,
+      "appearances": 138089
     },
     {
       "subjectCode": "ISC",
@@ -40,13 +48,6 @@
       "withAnswerKey": 88473,
       "keyConflicts": 0,
       "appearances": 131496
-    },
-    {
-      "subjectCode": "ENG",
-      "canonical": 60293,
-      "withAnswerKey": 48866,
-      "keyConflicts": 0,
-      "appearances": 88160
     },
     {
       "subjectCode": "BIO",
@@ -57,10 +58,10 @@
     },
     {
       "subjectCode": "GOV",
-      "canonical": 22908,
-      "withAnswerKey": 20267,
+      "canonical": 22918,
+      "withAnswerKey": 20277,
       "keyConflicts": 0,
-      "appearances": 52253
+      "appearances": 52263
     },
     {
       "subjectCode": "PHY",
@@ -246,10 +247,10 @@
     },
     {
       "subjectCode": "HMG",
-      "canonical": 389,
-      "withAnswerKey": 349,
+      "canonical": 511,
+      "withAnswerKey": 468,
       "keyConflicts": 0,
-      "appearances": 434
+      "appearances": 834
     },
     {
       "subjectCode": "TDR",
@@ -1272,10 +1273,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 9,
-      "totalHarvested": 18,
+      "nextPage": 10,
+      "totalHarvested": 20,
       "status": "active",
-      "updatedAt": "2026-12-29T18:56:03.357Z"
+      "updatedAt": "2026-12-29T19:13:02.612Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -8390,12 +8391,12 @@
       "source": "public-classroom",
       "subjectCode": "ARB",
       "examBody": "WAEC",
-      "nextPage": 23,
-      "totalHarvested": 110,
-      "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-29T19:08:59.079Z",
-      "updatedAt": "2026-12-29T18:38:59.079Z"
+      "nextPage": 24,
+      "totalHarvested": 117,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-29T19:13:21.493Z"
     },
     {
       "cursorKey": "global-ds:medqa-usmle:__ALL__",
@@ -8522,10 +8523,10 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "GMAT_GRE",
-      "nextPage": 19,
-      "totalHarvested": 89985,
-      "status": "active",
-      "updatedAt": "2026-12-29T19:02:59.105Z"
+      "nextPage": 21,
+      "totalHarvested": 97450,
+      "status": "completed",
+      "updatedAt": "2026-12-29T19:12:47.808Z"
     },
     {
       "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-geography-p3.json",
@@ -8556,9 +8557,91 @@
       "totalHarvested": 50,
       "status": "completed",
       "updatedAt": "2026-12-29T18:56:18.541Z"
+    },
+    {
+      "cursorKey": "global:aqua-rat:raw:validation:2",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "GMAT_GRE",
+      "nextPage": 2,
+      "totalHarvested": 254,
+      "status": "completed",
+      "updatedAt": "2026-12-29T19:12:48.010Z"
+    },
+    {
+      "cursorKey": "global-ds:aqua-rat:__ALL__",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "GMAT_GRE",
+      "nextPage": 1,
+      "totalHarvested": 3,
+      "status": "completed",
+      "updatedAt": "2026-12-29T19:12:48.011Z"
+    },
+    {
+      "cursorKey": "global:race:all:test:0",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "RACE",
+      "nextPage": 2,
+      "totalHarvested": 4933,
+      "status": "completed",
+      "updatedAt": "2026-12-29T19:12:49.946Z"
+    },
+    {
+      "cursorKey": "global:race:all:train:1",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "RACE",
+      "nextPage": 10,
+      "totalHarvested": 44996,
+      "status": "active",
+      "updatedAt": "2026-12-29T19:13:01.505Z"
+    },
+    {
+      "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/government/topics/nigeria-and-the-world/nigerian-foreign-policy.questions.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 5,
+      "status": "completed",
+      "updatedAt": "2026-12-29T19:13:09.831Z"
+    },
+    {
+      "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/government/topics/nigerian-government/pre-colonial-political-systems.questions.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 5,
+      "status": "completed",
+      "updatedAt": "2026-12-29T19:13:10.176Z"
+    },
+    {
+      "cursorKey": "classroom-api-v2:home-economics:full",
+      "source": "public-classroom",
+      "subjectCode": "HMG",
+      "examBody": "WAEC",
+      "nextPage": 95,
+      "totalHarvested": 470,
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-29T19:43:42.997Z",
+      "updatedAt": "2026-12-29T19:13:42.997Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52592518510_1",
+      "source": "all",
+      "itemsFetched": 58135,
+      "newCanonical": 48750,
+      "clonesLinked": 9308,
+      "keyConflicts": 6165,
+      "status": "continuing",
+      "timestamp": "2026-12-29T19:13:56.203Z"
+    },
     {
       "runId": "gh_52591502977_1",
       "source": "all",
@@ -8798,16 +8881,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-29T12:06:05.928Z"
-    },
-    {
-      "runId": "gh_52515533011_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T11:59:14.338Z"
     }
   ]
 }

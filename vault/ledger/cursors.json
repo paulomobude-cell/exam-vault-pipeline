@@ -1011,10 +1011,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 9,
-    "totalHarvested": 18,
+    "nextPage": 10,
+    "totalHarvested": 20,
     "status": "active",
-    "updatedAt": "2026-12-29T18:56:03.357Z"
+    "updatedAt": "2026-12-29T19:13:02.612Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:scripts/seed-data/batch-04-ecogov-waec.json",
@@ -8129,12 +8129,12 @@
     "source": "public-classroom",
     "subjectCode": "ARB",
     "examBody": "WAEC",
-    "nextPage": 23,
-    "totalHarvested": 110,
-    "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-29T19:08:59.079Z",
-    "updatedAt": "2026-12-29T18:38:59.079Z"
+    "nextPage": 24,
+    "totalHarvested": 117,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-29T19:13:21.493Z"
   },
   {
     "cursorKey": "global-ds:medqa-usmle:__ALL__",
@@ -8261,10 +8261,10 @@
     "source": "global-exams",
     "subjectCode": "MULTI",
     "examBody": "GMAT_GRE",
-    "nextPage": 19,
-    "totalHarvested": 89985,
-    "status": "active",
-    "updatedAt": "2026-12-29T19:02:59.105Z"
+    "nextPage": 21,
+    "totalHarvested": 97450,
+    "status": "completed",
+    "updatedAt": "2026-12-29T19:12:47.808Z"
   },
   {
     "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-geography-p3.json",
@@ -8295,5 +8295,77 @@
     "totalHarvested": 50,
     "status": "completed",
     "updatedAt": "2026-12-29T18:56:18.541Z"
+  },
+  {
+    "cursorKey": "global:aqua-rat:raw:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "GMAT_GRE",
+    "nextPage": 2,
+    "totalHarvested": 254,
+    "status": "completed",
+    "updatedAt": "2026-12-29T19:12:48.010Z"
+  },
+  {
+    "cursorKey": "global-ds:aqua-rat:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "GMAT_GRE",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T19:12:48.011Z"
+  },
+  {
+    "cursorKey": "global:race:all:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 2,
+    "totalHarvested": 4933,
+    "status": "completed",
+    "updatedAt": "2026-12-29T19:12:49.946Z"
+  },
+  {
+    "cursorKey": "global:race:all:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 10,
+    "totalHarvested": 44996,
+    "status": "active",
+    "updatedAt": "2026-12-29T19:13:01.505Z"
+  },
+  {
+    "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/government/topics/nigeria-and-the-world/nigerian-foreign-policy.questions.json",
+    "source": "github-datasets",
+    "subjectCode": "GOV",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 5,
+    "status": "completed",
+    "updatedAt": "2026-12-29T19:13:09.831Z"
+  },
+  {
+    "cursorKey": "gh-search:acexode/mindspark-v0:app-web/content/subjects/government/topics/nigerian-government/pre-colonial-political-systems.questions.json",
+    "source": "github-datasets",
+    "subjectCode": "GOV",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 5,
+    "status": "completed",
+    "updatedAt": "2026-12-29T19:13:10.176Z"
+  },
+  {
+    "cursorKey": "classroom-api-v2:home-economics:full",
+    "source": "public-classroom",
+    "subjectCode": "HMG",
+    "examBody": "WAEC",
+    "nextPage": 95,
+    "totalHarvested": 470,
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-29T19:43:42.997Z",
+    "updatedAt": "2026-12-29T19:13:42.997Z"
   }
 ]
