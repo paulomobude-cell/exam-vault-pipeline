@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 31737,
-    "remainingToLabel": 41929,
+    "manuallyLabeled": 36445,
+    "remainingToLabel": 37221,
     "batchFiles": 52,
-    "wrongSubjectFlags": 347
+    "wrongSubjectFlags": 355
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -99,13 +99,13 @@
       "subjectCode": "CRS",
       "netNewQuestions": 4708,
       "skippedAlreadyInEduprep": 2083,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 4708,
       "batchFiles": [
         "batches/CRS-batch-001.json",
         "batches/CRS-batch-002.json",
         "batches/CRS-batch-003.json"
       ],
-      "remainingToLabel": 4708
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "GOV",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T14:06:13.256720+00:00"
+  "updatedAt": "2026-12-29T14:12:40.249858+00:00"
 }

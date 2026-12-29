@@ -1062,6 +1062,54 @@
     "stemPreview": "Which of the following is not one of the aims of indigenization? To"
   },
   {
+    "id": "q_crs_9afc72e6-114",
+    "currentSubjectCode": "CRS",
+    "wrongSubject": "BROKEN: stem/options corrupted and shifted",
+    "stemPreview": "“What is this conversation which you are holding with each other ...” Jesus made the statement above to"
+  },
+  {
+    "id": "q_crs_8dfd2c7c-bb1",
+    "currentSubjectCode": "CRS",
+    "wrongSubject": "BROKEN: option A repeats stem, correct answer missing",
+    "stemPreview": "According to Paul’s teaching in Galatians, Christian become sons of God by"
+  },
+  {
+    "id": "q_crs_bb0999ed-189",
+    "currentSubjectCode": "CRS",
+    "wrongSubject": "BROKEN: options duplicated from previous question, correct answer missing",
+    "stemPreview": "During Jesus’ trial, some people discovered that Peter was Jesus’ fellower because of his"
+  },
+  {
+    "id": "q_crs_2f8a46c8-c0c",
+    "currentSubjectCode": "CRS",
+    "wrongSubject": "BROKEN: truncated stem, question incomplete",
+    "stemPreview": "According to Joseph’s interpretation to Pharaoh’s dreams;"
+  },
+  {
+    "id": "q_crs_8889d2e9-e4e",
+    "currentSubjectCode": "CRS",
+    "wrongSubject": "BROKEN: stem truncated (OCR spillover into next question)",
+    "stemPreview": "The purpose of Joshua’s add"
+  },
+  {
+    "id": "q_crs_b79ab05b-74c",
+    "currentSubjectCode": "CRS",
+    "wrongSubject": "BROKEN: stem truncated and options C/D duplicated",
+    "stemPreview": "Solomon told Hiram, King of Tyre, that he had decided to"
+  },
+  {
+    "id": "q_crs_ec77ad6b-084",
+    "currentSubjectCode": "CRS",
+    "wrongSubject": "BROKEN: stem replaced by stray option from next question (real question was Solomon's request)",
+    "stemPreview": "slay Ishbosheth. Saul’s successor."
+  },
+  {
+    "id": "q_crs_685f2320-c36",
+    "currentSubjectCode": "CRS",
+    "wrongSubject": "BROKEN: truncated stem missing rest of question",
+    "stemPreview": "The Israelites' murmurings in the wilderness of"
+  },
+  {
     "id": "q_csc_29d30ddf-76a",
     "currentSubjectCode": "CSC",
     "wrongSubject": "Broken: missing HTML tag name in stem",
