@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:02:23.224Z",
+  "updatedAt": "2026-12-29T08:08:31.071Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -1850,9 +1850,29 @@
       "totalHarvested": 0,
       "status": "active",
       "updatedAt": "2026-12-29T07:46:40.346Z"
+    },
+    {
+      "cursorKey": "wayback:myschool-eco",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "MULTI",
+      "nextPage": 2,
+      "totalHarvested": 0,
+      "status": "active",
+      "updatedAt": "2026-12-29T08:08:28.867Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52478034056_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-29T08:08:30.200Z"
+    },
     {
       "runId": "gh_52476995116_1",
       "source": "all",
