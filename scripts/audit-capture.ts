@@ -116,7 +116,7 @@ export function classifyQuestionCapture(
   }
 
   if (q.paperType === "OBJ") {
-    if (opts.length < 2) return "incomplete_options";
+    if (opts.length < 4) return "incomplete_options";
     // Case-sensitive uniqueness preserves valid Biology genotypes (TT/Tt/tt) and English stress options (PHO-to/Pho-TO).
     const normOpts = opts.map((o) => o.textMd.replace(/\s+/g, " ").trim());
     const uniqueOpts = new Set(normOpts);

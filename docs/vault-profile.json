@@ -1,0 +1,921 @@
+{
+  "generatedAt": "2026-12-29T09:00:37.839Z",
+  "totals": {
+    "canonicalQuestions": 94706,
+    "appearances": 129960,
+    "withAnswer": 80123,
+    "withoutAnswer": 14583,
+    "withExplanation": 29687,
+    "withPassageId": 1396,
+    "longInlinePassageCandidates": 1502,
+    "withAssets": 861,
+    "paperTypeCounts": {
+      "OBJ": 92819,
+      "THEORY": 1887
+    },
+    "keyStatusCounts": {
+      "verified": 80123,
+      "unverified": 14583
+    },
+    "difficultyCounts": {
+      "2": 94706
+    },
+    "optionLenCounts": {
+      "0": 1887,
+      "4": 84878,
+      "5": 7941
+    }
+  },
+  "slugStats": {
+    "empty": 0,
+    "generic": 27221,
+    "trailingHyphen": 0,
+    "overlongGt50": 0,
+    "clean": 67485
+  },
+  "noiseStats": {
+    "rawHtmlTag": 2,
+    "htmlEntity": 0,
+    "mojibakeOrControl": 0,
+    "boilerplateWatermark": 1,
+    "redundantOptionPrefix": 0,
+    "leadingQuestionNumber": 7,
+    "excessiveWhitespace": 0,
+    "leadingStrayPunct": 0
+  },
+  "yearStats": {
+    "totalApp": 129960,
+    "validYear": 76657,
+    "zeroYear": 53303,
+    "outOfRangeYear": 0,
+    "zeroYearRecoverableFromSourceId": 0,
+    "zeroQnum": 0,
+    "bySourceZeroYear": {
+      "gh-tree:mystudyos1": 39620,
+      "gh:ThinkRight": 3744,
+      "passnownow:45492": 4,
+      "gh-tree:Knowzoneai": 9110,
+      "gh-tree:Ossuary": 480,
+      "passnownow:22526": 5,
+      "passnownow:23219": 5,
+      "passnownow:22206": 5,
+      "passnownow:22442": 5,
+      "passnownow:22805": 5,
+      "passnownow:21934": 5,
+      "passnownow:23313": 5,
+      "passnownow:7052": 4,
+      "passnownow:23667": 5,
+      "passnownow:24161": 5,
+      "passnownow:21836": 5,
+      "passnownow:44198": 2,
+      "passnownow:24084": 5,
+      "passnownow:23862": 2,
+      "passnownow:23201": 5,
+      "passnownow:22895": 5,
+      "passnownow:24620": 5,
+      "passnownow:24417": 5,
+      "passnownow:22103": 5,
+      "passnownow:24222": 5,
+      "passnownow:23946": 5,
+      "passnownow:23734": 5,
+      "passnownow:23428": 5,
+      "passnownow:41159": 3,
+      "passnownow:38113": 4,
+      "passnownow:41052": 4,
+      "passnownow:41100": 5,
+      "passnownow:40921": 4,
+      "passnownow:42932": 4,
+      "passnownow:44505": 5,
+      "passnownow:44837": 2,
+      "passnownow:49572": 4,
+      "passnownow:47775": 4,
+      "passnownow:47558": 3,
+      "passnownow:38971": 3,
+      "passnownow:42822": 3,
+      "passnownow:44392": 4,
+      "passnownow:47165": 4,
+      "passnownow:40905": 5,
+      "passnownow:42434": 5,
+      "passnownow:42063": 5,
+      "passnownow:50450": 3,
+      "passnownow:49487": 5,
+      "passnownow:36597": 3,
+      "passnownow:46995": 4,
+      "passnownow:43394": 9,
+      "passnownow:46768": 2,
+      "passnownow:42936": 5,
+      "passnownow:41888": 5,
+      "passnownow:36524": 5,
+      "passnownow:49998": 5,
+      "passnownow:49801": 4,
+      "passnownow:49003": 5,
+      "passnownow:48210": 5,
+      "passnownow:47630": 5,
+      "passnownow:46854": 1,
+      "passnownow:40979": 5,
+      "passnownow:43617": 4,
+      "passnownow:42267": 4,
+      "passnownow:41472": 1,
+      "passnownow:42075": 4,
+      "passnownow:22524": 5,
+      "passnownow:24339": 3,
+      "passnownow:24411": 5,
+      "passnownow:23809": 4,
+      "passnownow:22788": 3,
+      "passnownow:23069": 1,
+      "passnownow:24295": 5,
+      "passnownow:24215": 5,
+      "passnownow:23752": 1,
+      "passnownow:23489": 2,
+      "passnownow:6471": 5,
+      "passnownow:23703": 4,
+      "passnownow:23074": 3,
+      "passnownow:22643": 2,
+      "passnownow:23379": 5,
+      "passnownow:22301": 3,
+      "passnownow:23182": 3,
+      "passnownow:22138": 5,
+      "passnownow:24207": 5,
+      "passnownow:24125": 3,
+      "passnownow:24042": 2,
+      "passnownow:23765": 5,
+      "passnownow:23552": 3
+    },
+    "byBodyValid": {
+      "JAMB": 42004,
+      "WAEC": 32470,
+      "NECO": 2158,
+      "POST_UTME": 25
+    },
+    "byBodyZero": {
+      "JAMB": 19425,
+      "NECO": 17798,
+      "WAEC": 16080
+    }
+  },
+  "keyAudit": {
+    "multiAppQuestions": 24191,
+    "conflictingPrintedAnswers": 3066,
+    "unverifiedRecoverableFromApps": 2106,
+    "invalidObjAnswerKey": 0,
+    "sampleConflicts": [
+      {
+        "id": "q_acc_6c1eede8-3a5",
+        "subj": "ACC",
+        "verified": "B",
+        "printedSet": [
+          "B",
+          "C"
+        ],
+        "stem": "Ordinary shares are also known as"
+      },
+      {
+        "id": "q_acc_87b92638-4db",
+        "subj": "ACC",
+        "verified": "B",
+        "printedSet": [
+          "B",
+          "D"
+        ],
+        "stem": "Fiyinfoluwa Motors bought three Toyota Hilux vans on cash at the cost of ₦6,000,000 on debiting the vehicle account, the"
+      },
+      {
+        "id": "q_acc_ea63e432-c23",
+        "subj": "ACC",
+        "verified": "B",
+        "printedSet": [
+          "B",
+          "C"
+        ],
+        "stem": "The value of the sales ledger control account is derived from the summation of the"
+      },
+      {
+        "id": "q_acc_4460ea33-ff4",
+        "subj": "ACC",
+        "verified": "A",
+        "printedSet": [
+          "A",
+          "B"
+        ],
+        "stem": "In trial balance, income and liabilities are"
+      },
+      {
+        "id": "q_acc_c31b47b7-a53",
+        "subj": "ACC",
+        "verified": "A",
+        "printedSet": [
+          "A",
+          "D"
+        ],
+        "stem": "A suspense account is used to"
+      },
+      {
+        "id": "q_acc_b307d111-2bf",
+        "subj": "ACC",
+        "verified": "B",
+        "printedSet": [
+          "B",
+          "D"
+        ],
+        "stem": "I. The amount of the imprest is the same from one organization to another. II. At the end of a fixed period, the petty c"
+      },
+      {
+        "id": "q_acc_f79ca6d2-ef4",
+        "subj": "ACC",
+        "verified": "B",
+        "printedSet": [
+          "B",
+          "D"
+        ],
+        "stem": "Which method of pricing can be used satisfactorily in either rising or falling price situation?"
+      },
+      {
+        "id": "q_acc_50537744-526",
+        "subj": "ACC",
+        "verified": "A",
+        "printedSet": [
+          "A",
+          "D"
+        ],
+        "stem": "The double entry principle states that"
+      },
+      {
+        "id": "q_acc_6483e99d-5db",
+        "subj": "ACC",
+        "verified": "D",
+        "printedSet": [
+          "D",
+          "B"
+        ],
+        "stem": "Which of the following is a nominal account?"
+      },
+      {
+        "id": "q_acc_8d2e4c60-9d6",
+        "subj": "ACC",
+        "verified": "D",
+        "printedSet": [
+          "D",
+          "B"
+        ],
+        "stem": "Which of the following is a book of original entry?"
+      }
+    ]
+  },
+  "dedupeStats": {
+    "withinSubjectLooseExactGroups": 448,
+    "withinSubjectLooseExactExtraRows": 468,
+    "withinSubjectSimhashPairs": 1919,
+    "crossSubjectExactGroups": 176,
+    "crossSubjectExactExtraRows": 184,
+    "crossSubjectTopPairs": {
+      "ACC+COM": 7,
+      "ACC+ECO": 3,
+      "ACC+CSC": 2,
+      "ACC+COM+ECO": 1,
+      "AGR+GEO": 10,
+      "AGR+ECO": 5,
+      "AGR+BIO": 9,
+      "BIO+CHM": 1,
+      "BIO+ENG": 1,
+      "BIO+GEO": 12,
+      "BIO+ECO+GEO": 2,
+      "BIO+CHM+ECO+PHY": 1,
+      "CHM+PHY": 7,
+      "CHM+GEO": 1,
+      "CIV+PHE": 1,
+      "CIV+PHY": 1,
+      "CIV+GOV": 1,
+      "COM+ECO": 28,
+      "COM+CSC": 1,
+      "COM+MKT": 7,
+      "COM+GEO+PHY": 1,
+      "COM+GOV": 1,
+      "COM+GEO": 4,
+      "COM+GEO+GOV": 1,
+      "CSC+DPR": 21,
+      "ECO+GEO": 5,
+      "ECO+GEO+GOV": 1,
+      "ECO+MKT": 1,
+      "ECO+GOV": 4,
+      "ECO+HIS": 1,
+      "ECO+MTH": 1,
+      "FDN+PHE": 1,
+      "FUR_MTH+MTH": 2,
+      "GEO+PHE": 1,
+      "GEO+GOV": 23,
+      "GEO+PHY": 2,
+      "GOV+HIS": 3,
+      "HIS+IRS": 1,
+      "MTH+PHY": 1
+    },
+    "sampleWithinLoose": [
+      {
+        "subj": "ACC",
+        "ids": [
+          "q_acc_faabaaa1-fbd",
+          "q_acc_b3e61fdb-c2e"
+        ],
+        "stem": "Which of the following is a long term liability"
+      },
+      {
+        "subj": "ACC",
+        "ids": [
+          "q_acc_dd1694fc-c81",
+          "q_acc_a46b4e0b-74f"
+        ],
+        "stem": "The straight-line method of depreciation charges..."
+      },
+      {
+        "subj": "AGR",
+        "ids": [
+          "q_agr_a06bc5d2-479",
+          "q_agr_12a479e3-a31"
+        ],
+        "stem": "The C-horizon in a soil profile consists mainly of"
+      },
+      {
+        "subj": "AGR",
+        "ids": [
+          "q_agr_aa6ff6a2-a15",
+          "q_agr_72e147fc-2b5",
+          "q_agr_7fdcfac3-412",
+          "q_agr_49f790dc-ea4"
+        ],
+        "stem": "The gestation period of a cow is approximately:"
+      },
+      {
+        "subj": "BIO",
+        "ids": [
+          "q_bio_efa367c6-46f",
+          "q_bio_b27f52be-d32"
+        ],
+        "stem": "The equation for aerobic respiration is:"
+      },
+      {
+        "subj": "BIO",
+        "ids": [
+          "q_bio_292f8ec9-1b8",
+          "q_bio_87fc3e5f-9a5"
+        ],
+        "stem": "A person whose blood can be donated to all other people, must have the blood group"
+      },
+      {
+        "subj": "BIO",
+        "ids": [
+          "q_bio_b72ac613-e8f",
+          "q_bio_bfd3e945-1be"
+        ],
+        "stem": "Agglutination occurs in blood transfusion when the"
+      },
+      {
+        "subj": "BIO",
+        "ids": [
+          "q_bio_9bddbd36-da8",
+          "q_bio_1ef4300f-40d"
+        ],
+        "stem": "The feeding relationship among a set of members of a community is referred to as"
+      },
+      {
+        "subj": "BIO",
+        "ids": [
+          "q_bio_bfcd6679-26f",
+          "q_bio_907f2fe3-fab"
+        ],
+        "stem": "The sequence of the one way gaseous exchange mechanism in a fish is"
+      },
+      {
+        "subj": "BIO",
+        "ids": [
+          "q_bio_e35a0cfe-657",
+          "q_bio_7853a94d-2a6"
+        ],
+        "stem": "Which of the following groups of environmental factors are density dependent?"
+      }
+    ],
+    "sampleWithinSimhash": [
+      {
+        "subj": "ACC",
+        "idA": "q_acc_10b7c339-a85",
+        "idB": "q_acc_085e3c3d-275",
+        "dist": 4,
+        "jac": 0.86,
+        "stemA": "Which of the following is a factory overhead?",
+        "stemB": "Which of the following is a factory overhead expense?"
+      },
+      {
+        "subj": "ACC",
+        "idA": "q_acc_3f309e5a-1de",
+        "idB": "q_acc_43a92d79-f36",
+        "dist": 3,
+        "jac": 0.85,
+        "stemA": "The amount paid by a new partner on admission as a compensation for the reputation built up by old p",
+        "stemB": "The amount paid by the new partner on admission as a compensation for the reputation built up by old"
+      },
+      {
+        "subj": "ACC",
+        "idA": "q_acc_df3f1a71-feb",
+        "idB": "q_acc_56295642-173",
+        "dist": 4,
+        "jac": 0.8,
+        "stemA": "Purchase of a fixed asset on credit is recorded in the...",
+        "stemB": "Sale of a fixed asset on credit is recorded in the..."
+      },
+      {
+        "subj": "ACC",
+        "idA": "q_acc_a993708c-d8d",
+        "idB": "q_acc_2c38e193-59c",
+        "dist": 5,
+        "jac": 0.73,
+        "stemA": "The electronic transfer of funds from one bank account to another is known as...",
+        "stemB": "The electronic transfer of money from one bank account to another is known as..."
+      },
+      {
+        "subj": "ACC",
+        "idA": "q_acc_13073be7-22d",
+        "idB": "q_acc_6a9a2526-dc8",
+        "dist": 6,
+        "jac": 0.76,
+        "stemA": "Which of the following items is classified as a current asset in the balance sheet of a club?",
+        "stemB": "Which of the following items is classified as a current liability in the balance sheet of a club?"
+      },
+      {
+        "subj": "AGR",
+        "idA": "q_agr_15aa3f6d-6e8",
+        "idB": "q_agr_780dcc4e-552",
+        "dist": 6,
+        "jac": 0.83,
+        "stemA": "Which of the following is a function of the digestive system in farm animals?",
+        "stemB": "Which of the following is a function of the skeletal system in farm animals?"
+      },
+      {
+        "subj": "AGR",
+        "idA": "q_agr_eaa82815-5b6",
+        "idB": "q_agr_6033d210-f9b",
+        "dist": 4,
+        "jac": 0.83,
+        "stemA": "Which of the following is a government policy aimed at promoting agricultural exports?",
+        "stemB": "Which of the following is a government policy aimed at promoting agricultural mechanization?"
+      },
+      {
+        "subj": "AGR",
+        "idA": "q_agr_c61b098e-133",
+        "idB": "q_agr_118faebf-c4c",
+        "dist": 5,
+        "jac": 0.82,
+        "stemA": "Which of the following is an example of a modified storage root?",
+        "stemB": "Which of the following is an example of a modified storage stem?"
+      },
+      {
+        "subj": "AGR",
+        "idA": "q_agr_f711d8b2-64d",
+        "idB": "q_agr_95e09f0b-35a",
+        "dist": 4,
+        "jac": 0.78,
+        "stemA": "Which of the following is a method of pasture improvement?",
+        "stemB": "Which of the following is a method of pasture conservation?"
+      },
+      {
+        "subj": "AGR",
+        "idA": "q_agr_dd486567-c08",
+        "idB": "q_agr_7e2b913f-5bd",
+        "dist": 5,
+        "jac": 1,
+        "stemA": "Which of the following is a function of the placenta?",
+        "stemB": "Which of the following is a function of the liver?"
+      },
+      {
+        "subj": "AGR",
+        "idA": "q_agr_fcee69d2-12f",
+        "idB": "q_agr_236988f1-482",
+        "dist": 5,
+        "jac": 0.82,
+        "stemA": "Which of the following is a source of energy in animal feed?",
+        "stemB": "Which of the following is a source of energy in animal feeds?"
+      },
+      {
+        "subj": "AGR",
+        "idA": "q_agr_cb4f52c6-b2a",
+        "idB": "q_agr_dc057033-4d3",
+        "dist": 5,
+        "jac": 0.78,
+        "stemA": "A chemical method of weed control involves the use of",
+        "stemB": "A biological method of weed control involves the use of"
+      }
+    ],
+    "sampleCrossSubject": [
+      {
+        "subjects": [
+          "ACC",
+          "COM"
+        ],
+        "ids": [
+          "q_acc_1187d2e8-f78",
+          "q_com_1decf2da-7e4"
+        ],
+        "stem": "What is the cost of goods sold?"
+      },
+      {
+        "subjects": [
+          "ACC",
+          "COM"
+        ],
+        "ids": [
+          "q_acc_606483a2-2ff",
+          "q_com_88829220-4a7"
+        ],
+        "stem": "Working capital is calculated as..."
+      },
+      {
+        "subjects": [
+          "ACC",
+          "ECO"
+        ],
+        "ids": [
+          "q_acc_98eda8a9-733",
+          "q_eco_5a8f633d-575",
+          "q_eco_aca5354a-110"
+        ],
+        "stem": "A limited liability company is owned by..."
+      },
+      {
+        "subjects": [
+          "ACC",
+          "ECO"
+        ],
+        "ids": [
+          "q_acc_dcb05c08-ea0",
+          "q_eco_b4ec88ac-5fc"
+        ],
+        "stem": "Which of the following is an example of a fixed cost?"
+      },
+      {
+        "subjects": [
+          "ACC",
+          "ECO"
+        ],
+        "ids": [
+          "q_acc_1799cfc9-742",
+          "q_eco_ce90048b-83c"
+        ],
+        "stem": "Which of the following is an example of an indirect tax?"
+      },
+      {
+        "subjects": [
+          "ACC",
+          "COM"
+        ],
+        "ids": [
+          "q_acc_bdf53ba0-0dd",
+          "q_com_92f45774-39c"
+        ],
+        "stem": "Gross profit is calculated as"
+      },
+      {
+        "subjects": [
+          "ACC",
+          "COM"
+        ],
+        "ids": [
+          "q_acc_91816a6e-20c",
+          "q_com_a08878fe-eb0"
+        ],
+        "stem": "A partnership is dissolved when"
+      },
+      {
+        "subjects": [
+          "ACC",
+          "COM"
+        ],
+        "ids": [
+          "q_acc_5844a493-6db",
+          "q_com_c525076b-075"
+        ],
+        "stem": "A public limited company has the abbreviation"
+      },
+      {
+        "subjects": [
+          "ACC",
+          "CSC"
+        ],
+        "ids": [
+          "q_acc_401db609-5a0",
+          "q_csc_208983d3-4e3"
+        ],
+        "stem": "Which of the following is an example of computer hardware?"
+      },
+      {
+        "subjects": [
+          "ACC",
+          "CSC"
+        ],
+        "ids": [
+          "q_acc_a1ff4c80-9a7",
+          "q_csc_c6053076-d02"
+        ],
+        "stem": "Which of the following is an example of computer software?"
+      }
+    ]
+  },
+  "bySubject": [
+    {
+      "subject": "ENG",
+      "questions": 13401,
+      "appearances": 16346,
+      "answerPct": 69.6,
+      "explanationPct": 30.9,
+      "yearPct": 74.3,
+      "cleanSlugPct": 50.9,
+      "noiseAny": 0,
+      "looseDupExtra": 37,
+      "simhashNearPairs": 1648
+    },
+    {
+      "subject": "BIO",
+      "questions": 9328,
+      "appearances": 15021,
+      "answerPct": 89.2,
+      "explanationPct": 31.9,
+      "yearPct": 72.7,
+      "cleanSlugPct": 80.1,
+      "noiseAny": 1,
+      "looseDupExtra": 58,
+      "simhashNearPairs": 62
+    },
+    {
+      "subject": "ECO",
+      "questions": 7715,
+      "appearances": 12991,
+      "answerPct": 91.4,
+      "explanationPct": 30.2,
+      "yearPct": 74.3,
+      "cleanSlugPct": 43.7,
+      "noiseAny": 1,
+      "looseDupExtra": 56,
+      "simhashNearPairs": 19
+    },
+    {
+      "subject": "GOV",
+      "questions": 7696,
+      "appearances": 14068,
+      "answerPct": 85,
+      "explanationPct": 29.8,
+      "yearPct": 74.6,
+      "cleanSlugPct": 68.1,
+      "noiseAny": 0,
+      "looseDupExtra": 80,
+      "simhashNearPairs": 20
+    },
+    {
+      "subject": "CRS",
+      "questions": 6791,
+      "appearances": 11835,
+      "answerPct": 94.9,
+      "explanationPct": 18.7,
+      "yearPct": 77.1,
+      "cleanSlugPct": 37.9,
+      "noiseAny": 0,
+      "looseDupExtra": 29,
+      "simhashNearPairs": 24
+    },
+    {
+      "subject": "MTH",
+      "questions": 6687,
+      "appearances": 6956,
+      "answerPct": 84.3,
+      "explanationPct": 51.6,
+      "yearPct": 45,
+      "cleanSlugPct": 92.7,
+      "noiseAny": 8,
+      "looseDupExtra": 49,
+      "simhashNearPairs": 1
+    },
+    {
+      "subject": "GEO",
+      "questions": 6420,
+      "appearances": 11497,
+      "answerPct": 83.3,
+      "explanationPct": 25.2,
+      "yearPct": 77,
+      "cleanSlugPct": 44.9,
+      "noiseAny": 0,
+      "looseDupExtra": 41,
+      "simhashNearPairs": 15
+    },
+    {
+      "subject": "CHM",
+      "questions": 5706,
+      "appearances": 6446,
+      "answerPct": 86.7,
+      "explanationPct": 44.4,
+      "yearPct": 40.4,
+      "cleanSlugPct": 95.9,
+      "noiseAny": 0,
+      "looseDupExtra": 75,
+      "simhashNearPairs": 15
+    },
+    {
+      "subject": "PHY",
+      "questions": 5516,
+      "appearances": 5861,
+      "answerPct": 84.2,
+      "explanationPct": 41.2,
+      "yearPct": 46.2,
+      "cleanSlugPct": 97.8,
+      "noiseAny": 0,
+      "looseDupExtra": 20,
+      "simhashNearPairs": 12
+    },
+    {
+      "subject": "LIT",
+      "questions": 4559,
+      "appearances": 5022,
+      "answerPct": 85.6,
+      "explanationPct": 36.7,
+      "yearPct": 28.7,
+      "cleanSlugPct": 98.2,
+      "noiseAny": 0,
+      "looseDupExtra": 1,
+      "simhashNearPairs": 57
+    },
+    {
+      "subject": "COM",
+      "questions": 4530,
+      "appearances": 5018,
+      "answerPct": 72.8,
+      "explanationPct": 43.5,
+      "yearPct": 43.7,
+      "cleanSlugPct": 72.4,
+      "noiseAny": 0,
+      "looseDupExtra": 11,
+      "simhashNearPairs": 10
+    },
+    {
+      "subject": "AGR",
+      "questions": 4045,
+      "appearances": 4227,
+      "answerPct": 79.3,
+      "explanationPct": 9.2,
+      "yearPct": 21.2,
+      "cleanSlugPct": 93.8,
+      "noiseAny": 0,
+      "looseDupExtra": 4,
+      "simhashNearPairs": 10
+    },
+    {
+      "subject": "ACC",
+      "questions": 3767,
+      "appearances": 3888,
+      "answerPct": 100,
+      "explanationPct": 41.9,
+      "yearPct": 40.8,
+      "cleanSlugPct": 60.9,
+      "noiseAny": 0,
+      "looseDupExtra": 2,
+      "simhashNearPairs": 5
+    },
+    {
+      "subject": "CSC",
+      "questions": 1967,
+      "appearances": 2092,
+      "answerPct": 93.4,
+      "explanationPct": 13.6,
+      "yearPct": 6.2,
+      "cleanSlugPct": 97.4,
+      "noiseAny": 0,
+      "looseDupExtra": 0,
+      "simhashNearPairs": 8
+    },
+    {
+      "subject": "CIV",
+      "questions": 1590,
+      "appearances": 1954,
+      "answerPct": 72,
+      "explanationPct": 11.2,
+      "yearPct": 19.6,
+      "cleanSlugPct": 87.8,
+      "noiseAny": 0,
+      "looseDupExtra": 1,
+      "simhashNearPairs": 7
+    },
+    {
+      "subject": "IRS",
+      "questions": 845,
+      "appearances": 1071,
+      "answerPct": 100,
+      "explanationPct": 38.3,
+      "yearPct": 0,
+      "cleanSlugPct": 100,
+      "noiseAny": 0,
+      "looseDupExtra": 1,
+      "simhashNearPairs": 0
+    },
+    {
+      "subject": "ART",
+      "questions": 798,
+      "appearances": 799,
+      "answerPct": 100,
+      "explanationPct": 0,
+      "yearPct": 0,
+      "cleanSlugPct": 100,
+      "noiseAny": 0,
+      "looseDupExtra": 0,
+      "simhashNearPairs": 0
+    },
+    {
+      "subject": "FDN",
+      "questions": 771,
+      "appearances": 800,
+      "answerPct": 100,
+      "explanationPct": 0,
+      "yearPct": 0,
+      "cleanSlugPct": 100,
+      "noiseAny": 0,
+      "looseDupExtra": 0,
+      "simhashNearPairs": 0
+    },
+    {
+      "subject": "PHE",
+      "questions": 742,
+      "appearances": 800,
+      "answerPct": 100,
+      "explanationPct": 0,
+      "yearPct": 0,
+      "cleanSlugPct": 100,
+      "noiseAny": 0,
+      "looseDupExtra": 2,
+      "simhashNearPairs": 3
+    },
+    {
+      "subject": "MKT",
+      "questions": 674,
+      "appearances": 776,
+      "answerPct": 59.2,
+      "explanationPct": 0,
+      "yearPct": 35.6,
+      "cleanSlugPct": 86.4,
+      "noiseAny": 0,
+      "looseDupExtra": 0,
+      "simhashNearPairs": 1
+    },
+    {
+      "subject": "HIS",
+      "questions": 578,
+      "appearances": 866,
+      "answerPct": 100,
+      "explanationPct": 63.3,
+      "yearPct": 0,
+      "cleanSlugPct": 100,
+      "noiseAny": 0,
+      "looseDupExtra": 0,
+      "simhashNearPairs": 1
+    },
+    {
+      "subject": "DPR",
+      "questions": 283,
+      "appearances": 500,
+      "answerPct": 100,
+      "explanationPct": 0,
+      "yearPct": 0,
+      "cleanSlugPct": 100,
+      "noiseAny": 0,
+      "looseDupExtra": 1,
+      "simhashNearPairs": 1
+    },
+    {
+      "subject": "FRE",
+      "questions": 208,
+      "appearances": 554,
+      "answerPct": 100,
+      "explanationPct": 13.9,
+      "yearPct": 10.5,
+      "cleanSlugPct": 100,
+      "noiseAny": 0,
+      "looseDupExtra": 0,
+      "simhashNearPairs": 0
+    },
+    {
+      "subject": "YOR",
+      "questions": 48,
+      "appearances": 500,
+      "answerPct": 100,
+      "explanationPct": 0,
+      "yearPct": 0,
+      "cleanSlugPct": 100,
+      "noiseAny": 0,
+      "looseDupExtra": 0,
+      "simhashNearPairs": 0
+    },
+    {
+      "subject": "FUR_MTH",
+      "questions": 41,
+      "appearances": 72,
+      "answerPct": 100,
+      "explanationPct": 100,
+      "yearPct": 100,
+      "cleanSlugPct": 100,
+      "noiseAny": 0,
+      "looseDupExtra": 0,
+      "simhashNearPairs": 0
+    }
+  ]
+}

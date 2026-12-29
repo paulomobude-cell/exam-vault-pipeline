@@ -180,7 +180,7 @@ async function rerouteMisplacedPhysicsFromBiology(): Promise<{
   return { movedAppearances, migratedNewPhyQuestions, mergedIntoExistingPhy };
 }
 
-async function rebuildSqlBatchesFromSanitizedVault(): Promise<number> {
+export async function rebuildSqlBatchesFromSanitizedVault(): Promise<number> {
   const sqlDir = path.resolve("vault/sql-batches");
   await fs.mkdir(sqlDir, { recursive: true });
 
