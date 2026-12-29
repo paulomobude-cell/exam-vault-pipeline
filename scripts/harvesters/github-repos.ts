@@ -103,7 +103,7 @@ const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
     excludedPathRegex: /plab/i,
   },
   {
-    cursorKeyPrefix: "gh-tree:aloc-official-sql",
+    cursorKeyPrefix: "gh-tree:aloc-official-sql-v2",
     owner: "Seunope",
     repo: "aloc-endpoints",
     branch: "master",
@@ -545,6 +545,8 @@ export function normalizeArbitraryJsonItem(
     const rawAns =
       src.correct_option ??
       src.correctOption ??
+      src.CorrectOption ??
+      src.correctOptionId ??
       src.correctAnswer ??
       src.correct_answer ??
       src.key ??
@@ -1127,6 +1129,7 @@ function parseMysqlInsertDump(sqlText: string): any[] {
         if (tableSubject && !rowObj.subject) {
           rowObj.subject = tableSubject;
         }
+        rowObj.id = `${tbl}_${rowObj.id ?? out.length}`;
         out.push(rowObj);
       }
     }
