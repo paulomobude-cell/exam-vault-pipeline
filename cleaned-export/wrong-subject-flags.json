@@ -1,5 +1,683 @@
 [
   {
+    "id": "q_acc_68b2d89b-e06",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: stem/options mismatch (folio vs branch accounts)",
+    "stemPreview": "The folio in the ledger is used for referencing purposes. It helps in cross-referencing between the ledger and the journal, making it easier"
+  },
+  {
+    "id": "q_acc_d19ccd99-e23",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for prime cost",
+    "stemPreview": "The prime cost is"
+  },
+  {
+    "id": "q_acc_8fc10f69-5e9",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for raw materials consumed",
+    "stemPreview": "The cost of raw materials consumed is"
+  },
+  {
+    "id": "q_acc_efb6c453-de4",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for revenue expenditure",
+    "stemPreview": "The amount of revenue expenditure for 1995 was"
+  },
+  {
+    "id": "q_acc_753f1652-e07",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for total expenditure",
+    "stemPreview": "The total expenditure for the period is"
+  },
+  {
+    "id": "q_acc_80f63367-677",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for ending balance",
+    "stemPreview": "The balance at the end of the period is"
+  },
+  {
+    "id": "q_acc_e52348b3-292",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing Roman numeral statements I-IV",
+    "stemPreview": "Which of the following -is -correct about the imprest system?"
+  },
+  {
+    "id": "q_acc_e5c90f3e-6eb",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for annual depreciation",
+    "stemPreview": "The annual depreciation is"
+  },
+  {
+    "id": "q_acc_224003be-289",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for accumulated depreciation",
+    "stemPreview": "The accumulated depreciation as at 31/12/2013 is"
+  },
+  {
+    "id": "q_acc_f15ee768-da2",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: corrupted options (text leaked into instruction)",
+    "stemPreview": "The balance unearned rent account for Jones Co. as at 31st Dec. is 1,200. If Jones Co tailed to record the adjusting entry for 600 of rent e"
+  },
+  {
+    "id": "q_acc_09189732-6be",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: merged two unrelated question stems",
+    "stemPreview": "If a business pays for only 11 months rent during a financial year, what accounting term is given to the outstanding term is given to the ou"
+  },
+  {
+    "id": "q_acc_922793fa-904",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for capital expenditure",
+    "stemPreview": "Capital expenditure for the year was"
+  },
+  {
+    "id": "q_acc_2b92813e-d9b",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for recurrent expenditure",
+    "stemPreview": "The amount of recurrent expenditure was"
+  },
+  {
+    "id": "q_acc_edde064e-792",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for total amount paid",
+    "stemPreview": "Find the total amount paid."
+  },
+  {
+    "id": "q_acc_f4f85c8c-24f",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for cash discount",
+    "stemPreview": "Calculate the cash discount."
+  },
+  {
+    "id": "q_acc_fd5cd6db-2a5",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for stock units",
+    "stemPreview": "How many units were on hand as at July 30?"
+  },
+  {
+    "id": "q_acc_1187d2e8-f78",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for cost of goods sold",
+    "stemPreview": "What is the cost of goods sold?"
+  },
+  {
+    "id": "q_acc_a6ec9d50-60b",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for FIFO stock valuation",
+    "stemPreview": "Using FIFO method, what is the value of the closing stock?"
+  },
+  {
+    "id": "q_acc_5cff74bd-b3b",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for gross profit",
+    "stemPreview": "Determine the gross profit"
+  },
+  {
+    "id": "q_acc_5c06a3a2-38a",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for share premium",
+    "stemPreview": "The share premium account would be"
+  },
+  {
+    "id": "q_acc_6ad8d69e-e71",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for capital expenditure",
+    "stemPreview": "The amount of capital expenditure for 1995 was"
+  },
+  {
+    "id": "q_acc_a34e19ae-f87",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for goods sent to branch",
+    "stemPreview": "The value of goods sent to branch is"
+  },
+  {
+    "id": "q_acc_20c152c8-0a9",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for share call",
+    "stemPreview": "What would be the total amount received on second call?"
+  },
+  {
+    "id": "q_acc_eff59bf6-71a",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for share application",
+    "stemPreview": "The total amount of money received on application was"
+  },
+  {
+    "id": "q_acc_ba7f6953-c7a",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for working capital",
+    "stemPreview": "Determine the working capital."
+  },
+  {
+    "id": "q_acc_dcfd7100-aee",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for departmental lighting charge",
+    "stemPreview": "The lighting charge to be apportioned to Zema is"
+  },
+  {
+    "id": "q_acc_3550ab94-3e2",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for departmental salary",
+    "stemPreview": "Find the salary charged to Zera product."
+  },
+  {
+    "id": "q_acc_67799258-a91",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for bank reconciliation",
+    "stemPreview": "Calculate the balance in the bank statement"
+  },
+  {
+    "id": "q_acc_d1fba18e-6bf",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for adjusted cash book",
+    "stemPreview": "What is the adjusted cash book balance?"
+  },
+  {
+    "id": "q_acc_caab4397-e06",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for sundry expenses",
+    "stemPreview": "How much is sundry expenses?"
+  },
+  {
+    "id": "q_acc_3ea3e6db-6a6",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for trial balance",
+    "stemPreview": "The total of the trial balance is"
+  },
+  {
+    "id": "q_acc_8affbe79-9ab",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for profit and loss balance",
+    "stemPreview": "The balance of profit and loss account will be"
+  },
+  {
+    "id": "q_acc_144eab5c-bf8",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for raw materials consumed",
+    "stemPreview": "Cost of raw materials consumed is"
+  },
+  {
+    "id": "q_acc_5d8f5a58-914",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for cost of goods manufactured",
+    "stemPreview": "Cost of goods manufactured is"
+  },
+  {
+    "id": "q_acc_0f8ffd5c-e6f",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for accumulated fund",
+    "stemPreview": "The accumulated fund is"
+  },
+  {
+    "id": "q_acc_5e7accac-221",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "BROKEN: missing data table/information for purchases ledger control account",
+    "stemPreview": "At the year end, the purchases ledger showed a debit balance of N 108. The total on the debit side of the purchases ledger control account w"
+  },
+  {
+    "id": "q_acc_de871ffb-408",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The financial system is fundamentally comprised of financial institutions, financial markets, and what else?"
+  },
+  {
+    "id": "q_acc_04b63f19-429",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The primary function of a financial intermediary is to do what in the economy?"
+  },
+  {
+    "id": "q_acc_d988df35-c72",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The market where short-term financial instruments are traded is correctly referred to as the what?"
+  },
+  {
+    "id": "q_acc_b14e0e33-dec",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following financial instruments is primarily traded in the money market?"
+  },
+  {
+    "id": "q_acc_bfdf2db6-a83",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The market that provides medium and long-term funds for capital projects is the what?"
+  },
+  {
+    "id": "q_acc_bdb7f247-683",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The primary apex regulatory body of the Nigerian capital market is the what?"
+  },
+  {
+    "id": "q_acc_09599607-a4e",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The primary regulatory body responsible for the control of the Nigerian money market is the what?"
+  },
+  {
+    "id": "q_acc_99300f38-8ac",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which financial market provides a mechanism for the transfer of risk from individuals to institutions?"
+  },
+  {
+    "id": "q_acc_0a5e23d9-588",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The market where new securities are issued for the first time is called the what?"
+  },
+  {
+    "id": "q_acc_ce9477d9-5b2",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The market where existing securities are bought and sold by investors is called the what?"
+  },
+  {
+    "id": "q_acc_3f05c89e-da8",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "When a company sells its existing shares to the general public through an issuing house, this method is called a what?"
+  },
+  {
+    "id": "q_acc_3280f374-007",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "When a newly incorporated company invites the public to subscribe to its shares directly, this method is called a what?"
+  },
+  {
+    "id": "q_acc_22dcebe4-5f3",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "An issue of shares offered specifically to the existing shareholders of a company is known as a what?"
+  },
+  {
+    "id": "q_acc_228f87af-837",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The sale of shares by a company to a selected group of institutional investors is called a what?"
+  },
+  {
+    "id": "q_acc_f5e0d4ca-167",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The formal document issued by a company inviting the public to subscribe to its shares is called a what?"
+  },
+  {
+    "id": "q_acc_b5837c36-dd5",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A major benefit of the capital market to an individual investor is the provision of the what?"
+  },
+  {
+    "id": "q_acc_6ad41321-0cc",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The primary benefit of the capital market to the government is the ability to do what?"
+  },
+  {
+    "id": "q_acc_c8682576-986",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The major benefit of a well-functioning capital market to the national economy is the what?"
+  },
+  {
+    "id": "q_acc_44ad858a-317",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A primary benefit of accessing the capital market for an individual company is the what?"
+  },
+  {
+    "id": "q_acc_531c4197-1ba",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A primary reason for regulating the financial markets is to do what?"
+  },
+  {
+    "id": "q_acc_d295c685-6a3",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A regulatory system where the market participants establish their own rules of conduct is known as the what?"
+  },
+  {
+    "id": "q_acc_c2fe772f-eda",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following is a primary characteristic of money market instruments?"
+  },
+  {
+    "id": "q_acc_3b8181a5-536",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following is a primary characteristic of capital market instruments?"
+  },
+  {
+    "id": "q_acc_babac348-cea",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "In the financial system, the economic units that have excess funds to lend are called the what?"
+  },
+  {
+    "id": "q_acc_4cf4c316-73e",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "In the financial system, the economic units that require funds to finance investments are called the what?"
+  },
+  {
+    "id": "q_acc_770543f6-602",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The apex bank of a country, responsible for monetary policy and currency issuance, is the what?"
+  },
+  {
+    "id": "q_acc_5616c0b1-ef4",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following institutions is classified as a financial intermediary?"
+  },
+  {
+    "id": "q_acc_1f8342d5-70e",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The stock exchange is a classic example of which type of financial market?"
+  },
+  {
+    "id": "q_acc_609b0b8a-0ac",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Commercial papers and treasury bills are classic examples of which type of financial instrument?"
+  },
+  {
+    "id": "q_acc_04138ac0-3ec",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Debentures and long-term government bonds are properly classified as what?"
+  },
+  {
+    "id": "q_acc_86a96244-cd9",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "An ordinary share is fundamentally classified as what type of financial instrument?"
+  },
+  {
+    "id": "q_acc_f2592997-821",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following institutions is primarily responsible for providing insurance services?"
+  },
+  {
+    "id": "q_acc_e9bb1b0e-d0a",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The secondary market is crucial to the financial system because it provides the element of what?"
+  },
+  {
+    "id": "q_acc_da288f77-293",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A prospectus must legally be issued by a company before it undertakes a what?"
+  },
+  {
+    "id": "q_acc_e9bfe36b-b7d",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A major feature of the money market is that the instruments traded have what?"
+  },
+  {
+    "id": "q_acc_90bc83ed-a43",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A major feature of the capital market is that the instruments traded have what?"
+  },
+  {
+    "id": "q_acc_9a738576-3cc",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "When a company uses the rights issue method, the shares are offered to the what?"
+  },
+  {
+    "id": "q_acc_ad352959-c85",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A private placement is characterized by the sale of shares to the what?"
+  },
+  {
+    "id": "q_acc_7fe51360-b06",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "An offer for sale is typically used by an existing company to do what with its shares?"
+  },
+  {
+    "id": "q_acc_942f8ba2-ece",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The economic function of mobilizing domestic savings into productive investments is performed by the what?"
+  },
+  {
+    "id": "q_acc_3197f160-716",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The primary role of the primary market in the financial system is the what?"
+  },
+  {
+    "id": "q_acc_9078aef2-a9f",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The main function of the secondary market in the financial system is the what?"
+  },
+  {
+    "id": "q_acc_0d076f1d-2b6",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The National Insurance Commission is responsible for regulating which sector of the financial system?"
+  },
+  {
+    "id": "q_acc_70f1fe56-dc0",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A financial institution that acts as an intermediary between the surplus and deficit units is essentially doing what?"
+  },
+  {
+    "id": "q_acc_79f55814-292",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A major requirement for a company to access the capital market is the preparation of the what?"
+  },
+  {
+    "id": "q_acc_1b2953f9-816",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The element of the financial system that facilitates the exchange of financial assets is called the what?"
+  },
+  {
+    "id": "q_acc_e28e52b0-054",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The primary objective of regulating the financial system is to ensure the what?"
+  },
+  {
+    "id": "q_acc_86708991-61e",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following is a standard type of regulatory approach in the financial system?"
+  },
+  {
+    "id": "q_acc_51a9c75a-50c",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The presence of financial intermediaries in the economy primarily helps to reduce the what?"
+  },
+  {
+    "id": "q_acc_12031335-ad0",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The financial system consists of all EXCEPT"
+  },
+  {
+    "id": "q_acc_e515cf62-4e9",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The money market deals in"
+  },
+  {
+    "id": "q_acc_0be4901f-5c9",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The capital market deals in"
+  },
+  {
+    "id": "q_acc_4f48e18f-b96",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The insurance market deals with"
+  },
+  {
+    "id": "q_acc_f9ff1072-7e9",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A method of raising funds from the capital market is"
+  },
+  {
+    "id": "q_acc_d2aab338-166",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Private placement involves selling shares to"
+  },
+  {
+    "id": "q_acc_ba4a18f2-a80",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The benefit of the capital market to investors is"
+  },
+  {
+    "id": "q_acc_e882928f-02b",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The benefit of the capital market to government is"
+  },
+  {
+    "id": "q_acc_010ea808-cd5",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The benefit of the capital market to the economy is"
+  },
+  {
+    "id": "q_acc_2cbf5adc-4fe",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The benefit of the capital market to an individual company is"
+  },
+  {
+    "id": "q_acc_eda8bf80-a74",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following is a requirement for accessing the capital market?"
+  },
+  {
+    "id": "q_acc_067c282e-6f7",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The capital market is regulated to"
+  },
+  {
+    "id": "q_acc_4854f9e3-ba8",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A feature of the money market is"
+  },
+  {
+    "id": "q_acc_4a4e791e-dbf",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A feature of the capital market is"
+  },
+  {
+    "id": "q_acc_6e9d5e4b-4c8",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Offer for subscription involves"
+  },
+  {
+    "id": "q_acc_432ce58e-80e",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The main function of the insurance market is to"
+  },
+  {
+    "id": "q_acc_261e1099-c8b",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following is a component of the financial system?"
+  },
+  {
+    "id": "q_acc_89a0b309-587",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The capital market helps to mobilize"
+  },
+  {
+    "id": "q_acc_5b396910-b10",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Reasons for regulating the financial system include all EXCEPT"
+  },
+  {
+    "id": "q_acc_f08328bc-c93",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The money market is a market for"
+  },
+  {
+    "id": "q_acc_a14e5dfc-1db",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following is a money market instrument?"
+  },
+  {
+    "id": "q_acc_b7b7dbd7-67f",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following is a capital market instrument?"
+  },
+  {
+    "id": "q_acc_608dcc80-d97",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "A stock exchange is part of the"
+  },
+  {
+    "id": "q_acc_c7813f68-4d2",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The process of buying and selling shares on the stock exchange is called"
+  },
+  {
+    "id": "q_acc_42c3837b-fbe",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "An investor who buys shares expects to receive"
+  },
+  {
+    "id": "q_acc_f8dff3c2-3b0",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "The insurance market helps businesses to"
+  },
+  {
+    "id": "q_acc_7e5c9a87-82e",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following is a feature of the capital market?"
+  },
+  {
+    "id": "q_acc_23b303b7-d67",
+    "currentSubjectCode": "ACC",
+    "wrongSubject": "Belongs to Economics (Financial Institutions)",
+    "stemPreview": "Which of the following is a regulatory body of the financial system?"
+  },
+  {
     "id": "q_civ_aa4b4678-b7d",
     "currentSubjectCode": "CIV",
     "wrongSubject": "Broken: multiple correct options (both A and C are advantages of constitutional democracy)",

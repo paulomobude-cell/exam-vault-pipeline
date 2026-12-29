@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 8522,
-    "remainingToLabel": 65144,
+    "manuallyLabeled": 11374,
+    "remainingToLabel": 62292,
     "batchFiles": 52,
-    "wrongSubjectFlags": 44
+    "wrongSubjectFlags": 157
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -169,12 +169,12 @@
       "subjectCode": "ACC",
       "netNewQuestions": 2852,
       "skippedAlreadyInEduprep": 915,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 2852,
       "batchFiles": [
         "batches/ACC-batch-001.json",
         "batches/ACC-batch-002.json"
       ],
-      "remainingToLabel": 2852
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "CSC",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T13:33:54.620321+00:00"
+  "updatedAt": "2026-12-29T13:40:18.134402+00:00"
 }
