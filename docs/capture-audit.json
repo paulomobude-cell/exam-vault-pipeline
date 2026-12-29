@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-29T20:20:28.722Z",
-  "totalCanonicalQuestions": 870280,
-  "captureVerified": 859987,
+  "auditedAt": "2026-12-29T22:57:05.209Z",
+  "totalCanonicalQuestions": 870331,
+  "captureVerified": 860038,
   "missingDiagram": 2257,
   "missingPassage": 259,
   "ocrCorrupted": 7249,
@@ -9,8 +9,8 @@
   "bySubject": [
     {
       "subjectCode": "BIO",
-      "total": 184279,
-      "captureVerified": 183809,
+      "total": 184287,
+      "captureVerified": 183817,
       "missingDiagram": 333,
       "missingPassage": 5,
       "ocrCorrupted": 15,
@@ -45,8 +45,8 @@
     },
     {
       "subjectCode": "CHM",
-      "total": 69332,
-      "captureVerified": 68985,
+      "total": 69371,
+      "captureVerified": 69024,
       "missingDiagram": 222,
       "missingPassage": 1,
       "ocrCorrupted": 115,
@@ -90,8 +90,8 @@
     },
     {
       "subjectCode": "ECO",
-      "total": 18357,
-      "captureVerified": 18083,
+      "total": 18361,
+      "captureVerified": 18087,
       "missingDiagram": 108,
       "missingPassage": 0,
       "ocrCorrupted": 165,

@@ -6317,10 +6317,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T17:34:13.290Z"
+    "updatedAt": "2026-12-29T22:56:13.400Z"
   },
   {
     "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6329,10 +6329,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T17:34:13.291Z"
+    "updatedAt": "2026-12-29T22:56:14.657Z"
   },
   {
     "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7181,10 +7181,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T17:34:13.291Z"
+    "updatedAt": "2026-12-29T22:56:15.915Z"
   },
   {
     "cursorKey": "classroom-api:english-language:y2026",
@@ -8465,12 +8465,12 @@
     "source": "public-classroom",
     "subjectCode": "HAU",
     "examBody": "WAEC",
-    "nextPage": 95,
-    "totalHarvested": 470,
-    "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-29T20:28:03.830Z",
-    "updatedAt": "2026-12-29T19:58:03.830Z"
+    "nextPage": 96,
+    "totalHarvested": 480,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-29T22:56:08.388Z"
   },
   {
     "cursorKey": "global:medmcqa:default:validation:2",
@@ -8531,5 +8531,77 @@
     "totalHarvested": 3,
     "status": "completed",
     "updatedAt": "2026-12-29T20:05:47.627Z"
+  },
+  {
+    "cursorKey": "classroom-api-v2:technical-drawing:full",
+    "source": "public-classroom",
+    "subjectCode": "TDR",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-29T22:56:09.649Z"
+  },
+  {
+    "cursorKey": "classroom-api-v2:food-and-nutrition:full",
+    "source": "public-classroom",
+    "subjectCode": "FDN",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-29T22:56:10.919Z"
+  },
+  {
+    "cursorKey": "classroom-api-v2:home-management:full",
+    "source": "public-classroom",
+    "subjectCode": "HMG",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-29T22:56:12.143Z"
+  },
+  {
+    "cursorKey": "classroom-api:chemistry:y2026",
+    "source": "public-classroom",
+    "subjectCode": "CHM",
+    "examBody": "JAMB",
+    "nextPage": 24,
+    "totalHarvested": 117,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-29T22:56:22.721Z"
+  },
+  {
+    "cursorKey": "classroom-api:biology:y2026",
+    "source": "public-classroom",
+    "subjectCode": "BIO",
+    "examBody": "JAMB",
+    "nextPage": 19,
+    "totalHarvested": 91,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-29T22:56:32.229Z"
+  },
+  {
+    "cursorKey": "classroom-api:economics:y2026",
+    "source": "public-classroom",
+    "subjectCode": "ECO",
+    "examBody": "JAMB",
+    "nextPage": 11,
+    "totalHarvested": 50,
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-29T23:26:35.548Z",
+    "updatedAt": "2026-12-29T22:56:35.548Z"
   }
 ]
