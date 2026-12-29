@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "3.0.0-wave2-pre-label",
+  "schemaVersion": "3.1.0-wave2-clean-pre-label",
   "isolatedFromHarvester": true,
   "targetExamBodies": [
     "JAMB",
@@ -8,22 +8,24 @@
     "WAEC"
   ],
   "totals": {
-    "netNewObjQuestions": 162253,
+    "netNewObjQuestions": 161446,
     "netNewTheoryPracticalQuestions": 7744,
-    "totalNetNewWave2": 169997,
+    "totalNetNewWave2": 169190,
     "batchFiles": 102,
     "passagesLinked": 318,
     "missingPassageRefs": 0,
     "quarantinedInvalid": 354,
-    "withAssets": 2607,
-    "yearZero": 103518
+    "withAssets": 2604,
+    "yearZero": 103518,
+    "brokenQuarantined": 807,
+    "fixedDuplicateExtraOptions": 73
   },
   "subjects": [
     {
       "subjectCode": "ENG",
-      "objQuestions": 20342,
+      "objQuestions": 20303,
       "theoryPracticalQuestions": 1097,
-      "totalNetNew": 21439,
+      "totalNetNew": 21400,
       "batchFiles": [
         "batches/ENG-batch-001.json",
         "batches/ENG-batch-002.json",
@@ -36,13 +38,14 @@
         "batches/ENG-batch-009.json",
         "batches/ENG-batch-010.json",
         "batches/ENG-batch-011.json"
-      ]
+      ],
+      "brokenQuarantined": 39
     },
     {
       "subjectCode": "PHY",
-      "objQuestions": 16800,
+      "objQuestions": 16666,
       "theoryPracticalQuestions": 780,
-      "totalNetNew": 17580,
+      "totalNetNew": 17446,
       "batchFiles": [
         "batches/PHY-batch-001.json",
         "batches/PHY-batch-002.json",
@@ -53,13 +56,14 @@
         "batches/PHY-batch-007.json",
         "batches/PHY-batch-008.json",
         "batches/PHY-batch-009.json"
-      ]
+      ],
+      "brokenQuarantined": 134
     },
     {
       "subjectCode": "MTH",
-      "objQuestions": 16611,
+      "objQuestions": 16244,
       "theoryPracticalQuestions": 759,
-      "totalNetNew": 17370,
+      "totalNetNew": 17003,
       "batchFiles": [
         "batches/MTH-batch-001.json",
         "batches/MTH-batch-002.json",
@@ -70,13 +74,14 @@
         "batches/MTH-batch-007.json",
         "batches/MTH-batch-008.json",
         "batches/MTH-batch-009.json"
-      ]
+      ],
+      "brokenQuarantined": 367
     },
     {
       "subjectCode": "CHM",
-      "objQuestions": 13006,
+      "objQuestions": 12966,
       "theoryPracticalQuestions": 666,
-      "totalNetNew": 13672,
+      "totalNetNew": 13632,
       "batchFiles": [
         "batches/CHM-batch-001.json",
         "batches/CHM-batch-002.json",
@@ -85,13 +90,14 @@
         "batches/CHM-batch-005.json",
         "batches/CHM-batch-006.json",
         "batches/CHM-batch-007.json"
-      ]
+      ],
+      "brokenQuarantined": 40
     },
     {
       "subjectCode": "BIO",
-      "objQuestions": 12243,
+      "objQuestions": 12200,
       "theoryPracticalQuestions": 518,
-      "totalNetNew": 12761,
+      "totalNetNew": 12718,
       "batchFiles": [
         "batches/BIO-batch-001.json",
         "batches/BIO-batch-002.json",
@@ -100,7 +106,8 @@
         "batches/BIO-batch-005.json",
         "batches/BIO-batch-006.json",
         "batches/BIO-batch-007.json"
-      ]
+      ],
+      "brokenQuarantined": 43
     },
     {
       "subjectCode": "CRS",
@@ -114,123 +121,134 @@
         "batches/CRS-batch-004.json",
         "batches/CRS-batch-005.json",
         "batches/CRS-batch-006.json"
-      ]
+      ],
+      "brokenQuarantined": 0
     },
     {
       "subjectCode": "GOV",
-      "objQuestions": 9871,
+      "objQuestions": 9870,
       "theoryPracticalQuestions": 190,
-      "totalNetNew": 10061,
+      "totalNetNew": 10060,
       "batchFiles": [
         "batches/GOV-batch-001.json",
         "batches/GOV-batch-002.json",
         "batches/GOV-batch-003.json",
         "batches/GOV-batch-004.json",
         "batches/GOV-batch-005.json"
-      ]
+      ],
+      "brokenQuarantined": 1
     },
     {
       "subjectCode": "LIT",
-      "objQuestions": 8203,
+      "objQuestions": 8196,
       "theoryPracticalQuestions": 1050,
-      "totalNetNew": 9253,
+      "totalNetNew": 9246,
       "batchFiles": [
         "batches/LIT-batch-001.json",
         "batches/LIT-batch-002.json",
         "batches/LIT-batch-003.json",
         "batches/LIT-batch-004.json",
         "batches/LIT-batch-005.json"
-      ]
+      ],
+      "brokenQuarantined": 7
     },
     {
       "subjectCode": "COM",
-      "objQuestions": 7759,
+      "objQuestions": 7750,
       "theoryPracticalQuestions": 408,
-      "totalNetNew": 8167,
+      "totalNetNew": 8158,
       "batchFiles": [
         "batches/COM-batch-001.json",
         "batches/COM-batch-002.json",
         "batches/COM-batch-003.json",
         "batches/COM-batch-004.json"
-      ]
+      ],
+      "brokenQuarantined": 9
     },
     {
       "subjectCode": "ECO",
-      "objQuestions": 7918,
+      "objQuestions": 7867,
       "theoryPracticalQuestions": 103,
-      "totalNetNew": 8021,
+      "totalNetNew": 7970,
       "batchFiles": [
         "batches/ECO-batch-001.json",
         "batches/ECO-batch-002.json",
         "batches/ECO-batch-003.json",
         "batches/ECO-batch-004.json"
-      ]
+      ],
+      "brokenQuarantined": 51
     },
     {
       "subjectCode": "ACC",
-      "objQuestions": 7673,
+      "objQuestions": 7670,
       "theoryPracticalQuestions": 78,
-      "totalNetNew": 7751,
+      "totalNetNew": 7748,
       "batchFiles": [
         "batches/ACC-batch-001.json",
         "batches/ACC-batch-002.json",
         "batches/ACC-batch-003.json",
         "batches/ACC-batch-004.json"
-      ]
+      ],
+      "brokenQuarantined": 3
     },
     {
       "subjectCode": "GEO",
-      "objQuestions": 6633,
+      "objQuestions": 6592,
       "theoryPracticalQuestions": 281,
-      "totalNetNew": 6914,
+      "totalNetNew": 6873,
       "batchFiles": [
         "batches/GEO-batch-001.json",
         "batches/GEO-batch-002.json",
         "batches/GEO-batch-003.json",
         "batches/GEO-batch-004.json"
-      ]
+      ],
+      "brokenQuarantined": 41
     },
     {
       "subjectCode": "IRS",
-      "objQuestions": 5442,
+      "objQuestions": 5436,
       "theoryPracticalQuestions": 124,
-      "totalNetNew": 5566,
+      "totalNetNew": 5560,
       "batchFiles": [
         "batches/IRS-batch-001.json",
         "batches/IRS-batch-002.json",
         "batches/IRS-batch-003.json"
-      ]
+      ],
+      "brokenQuarantined": 6
     },
     {
       "subjectCode": "AGR",
-      "objQuestions": 4963,
+      "objQuestions": 4935,
       "theoryPracticalQuestions": 574,
-      "totalNetNew": 5537,
+      "totalNetNew": 5509,
       "batchFiles": [
         "batches/AGR-batch-001.json",
         "batches/AGR-batch-002.json",
         "batches/AGR-batch-003.json"
-      ]
+      ],
+      "brokenQuarantined": 28
     },
     {
       "subjectCode": "CIV",
-      "objQuestions": 2127,
+      "objQuestions": 2124,
       "theoryPracticalQuestions": 111,
-      "totalNetNew": 2238,
+      "totalNetNew": 2235,
       "batchFiles": [
         "batches/CIV-batch-001.json",
         "batches/CIV-batch-002.json"
-      ]
+      ],
+      "brokenQuarantined": 3
     },
     {
       "subjectCode": "CSC",
-      "objQuestions": 2155,
+      "objQuestions": 2150,
       "theoryPracticalQuestions": 75,
-      "totalNetNew": 2230,
+      "totalNetNew": 2225,
       "batchFiles": [
         "batches/CSC-batch-001.json",
         "batches/CSC-batch-002.json"
-      ]
+      ],
+      "brokenQuarantined": 5
     },
     {
       "subjectCode": "HIS",
@@ -240,34 +258,38 @@
       "batchFiles": [
         "batches/HIS-batch-001.json",
         "batches/HIS-batch-002.json"
-      ]
+      ],
+      "brokenQuarantined": 0
     },
     {
       "subjectCode": "FUR_MTH",
-      "objQuestions": 904,
+      "objQuestions": 896,
       "theoryPracticalQuestions": 320,
-      "totalNetNew": 1224,
+      "totalNetNew": 1216,
       "batchFiles": [
         "batches/FUR_MTH-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 8
     },
     {
       "subjectCode": "YOR",
-      "objQuestions": 1163,
+      "objQuestions": 1159,
       "theoryPracticalQuestions": 8,
-      "totalNetNew": 1171,
+      "totalNetNew": 1167,
       "batchFiles": [
         "batches/YOR-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 4
     },
     {
       "subjectCode": "ART",
-      "objQuestions": 1137,
+      "objQuestions": 1135,
       "theoryPracticalQuestions": 0,
-      "totalNetNew": 1137,
+      "totalNetNew": 1135,
       "batchFiles": [
         "batches/ART-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 2
     },
     {
       "subjectCode": "FDN",
@@ -276,7 +298,8 @@
       "totalNetNew": 596,
       "batchFiles": [
         "batches/FDN-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 0
     },
     {
       "subjectCode": "SOC",
@@ -285,25 +308,28 @@
       "totalNetNew": 589,
       "batchFiles": [
         "batches/SOC-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 0
     },
     {
       "subjectCode": "FRE",
-      "objQuestions": 566,
+      "objQuestions": 563,
       "theoryPracticalQuestions": 0,
-      "totalNetNew": 566,
+      "totalNetNew": 563,
       "batchFiles": [
         "batches/FRE-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 3
     },
     {
       "subjectCode": "DPR",
-      "objQuestions": 461,
+      "objQuestions": 459,
       "theoryPracticalQuestions": 57,
-      "totalNetNew": 518,
+      "totalNetNew": 516,
       "batchFiles": [
         "batches/DPR-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 2
     },
     {
       "subjectCode": "ARB",
@@ -312,34 +338,38 @@
       "totalNetNew": 505,
       "batchFiles": [
         "batches/ARB-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 0
     },
     {
       "subjectCode": "ISC",
-      "objQuestions": 448,
+      "objQuestions": 442,
       "theoryPracticalQuestions": 0,
-      "totalNetNew": 448,
+      "totalNetNew": 442,
       "batchFiles": [
         "batches/ISC-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 6
     },
     {
       "subjectCode": "IGB",
-      "objQuestions": 364,
+      "objQuestions": 362,
       "theoryPracticalQuestions": 0,
-      "totalNetNew": 364,
+      "totalNetNew": 362,
       "batchFiles": [
         "batches/IGB-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 2
     },
     {
       "subjectCode": "PHE",
-      "objQuestions": 345,
+      "objQuestions": 344,
       "theoryPracticalQuestions": 0,
-      "totalNetNew": 345,
+      "totalNetNew": 344,
       "batchFiles": [
         "batches/PHE-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 1
     },
     {
       "subjectCode": "HAU",
@@ -348,7 +378,8 @@
       "totalNetNew": 288,
       "batchFiles": [
         "batches/HAU-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 0
     },
     {
       "subjectCode": "MKT",
@@ -357,25 +388,28 @@
       "totalNetNew": 227,
       "batchFiles": [
         "batches/MKT-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 0
     },
     {
       "subjectCode": "HMG",
-      "objQuestions": 204,
+      "objQuestions": 203,
       "theoryPracticalQuestions": 1,
-      "totalNetNew": 205,
+      "totalNetNew": 204,
       "batchFiles": [
         "batches/HMG-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 1
     },
     {
       "subjectCode": "MUS",
-      "objQuestions": 192,
+      "objQuestions": 191,
       "theoryPracticalQuestions": 0,
-      "totalNetNew": 192,
+      "totalNetNew": 191,
       "batchFiles": [
         "batches/MUS-batch-001.json"
-      ]
+      ],
+      "brokenQuarantined": 1
     }
   ]
 }

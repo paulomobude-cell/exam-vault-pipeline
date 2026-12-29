@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "3.0.0-wave2-pre-label",
+  "schemaVersion": "3.1.0-wave2-clean-pre-label",
   "targetExamBodies": [
     "JAMB",
     "NECO",
@@ -67,5 +67,11 @@
     "gh-disc:Ernieblaze/rsu-post-utme-practice": 1917,
     "acadmate:jamb": 1667,
     "schoolngr:life-changer": 1479
+  },
+  "gapClosure": {
+    "missingDiagramNoAssetQuarantined": 615,
+    "duplicateOptionsLt4UniqueQuarantined": 192,
+    "duplicateExtraOptionsFixedTo4Plus": 73,
+    "finalCleanObj": 161446
   }
 }

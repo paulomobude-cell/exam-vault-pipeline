@@ -11,8 +11,9 @@ Machine-readable registry: [`processed-export-ledger.json`](./processed-export-l
 - **Wave 2 (`cleaned-export-v2/`, v3.0.0-wave2-pre-label):**
   - Scope: **`JAMB`, `WAEC`, `NECO`, `POST_UTME` only.**
   - Year + position-aware deduplication performed against Wave 1, internally across vault mirrors, and against live `eduprep-db` (`119,049` rows, read-only). Same-stem questions from **different years** were kept as net-new.
-  - **`162,253`** net-new OBJ questions staged in `cleaned-export-v2/batches/*.json` (pending manual `eduprepTaxonomy` labeling).
+  - **`161,446`** net-new OBJ questions staged in `cleaned-export-v2/batches/*.json` (`0` missing-diagram refs, `0` case-sensitive duplicate options, `73` extra dup options fixed; pending manual `eduprepTaxonomy` labeling).
   - **`7,744`** net-new Theory/Practical questions in `cleaned-export-v2/theory/theory-questions.json`.
+  - **`807`** broken items (`615` missing diagram/map + `192` dup options `<4` unique) quarantined in `cleaned-export-v2/broken-quarantine.json`.
   - **`354`** invalid items (short stem / OBJ `<4` options) quarantined in `cleaned-export-v2/quarantine-invalid.json`.
 
 ## Excluded From Export (Keep Collecting in `vault/`)
