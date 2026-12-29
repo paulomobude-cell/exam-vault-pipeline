@@ -456,6 +456,12 @@
     "stemPreview": "Who was the first Abbasid Caliph?"
   },
   {
+    "id": "q_art_4602f255-5a7",
+    "currentSubjectCode": "ART",
+    "wrongSubject": "BROKEN: garbled author/year; refers to C.P. Snow's Two Cultures (not Art)",
+    "stemPreview": "Ben Claude used the term \"environment\" in his book, \"The Two Cultures and the Scientific Revolution\" in what year?"
+  },
+  {
     "id": "q_dpr_af72504b-032",
     "currentSubjectCode": "DPR",
     "wrongSubject": "BROKEN: missing question sentence (only figure instruction)",
@@ -1294,6 +1300,882 @@
     "currentSubjectCode": "FDN",
     "wrongSubject": "BROKEN: correct answer \"lemon\" missing from options",
     "stemPreview": "Le citron in English means"
+  },
+  {
+    "id": "q_fre_35037c17-973",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing main clause before 'anglais?'",
+    "stemPreview": "For each question, choose from the options lettered A-E, the most appropriate one to complete the sentence anglais?"
+  },
+  {
+    "id": "q_fre_3540472e-bed",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "Ce qui est commun aux deux types d'opération est"
+  },
+  {
+    "id": "q_fre_83d1c930-c9b",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "Au moment de l'histoire, les parents de l'auteur"
+  },
+  {
+    "id": "q_fre_7ddddd64-64c",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "Quelle est la population des pêcheurs français?"
+  },
+  {
+    "id": "q_fre_0653ed93-764",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "D'après le texte, beaucoup de Français..."
+  },
+  {
+    "id": "q_fre_27e738be-9bc",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "Selon le texte, l'auteur était un enfant"
+  },
+  {
+    "id": "q_fre_41a2214d-ae9",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "\"La tumeur est enlevée avec un certain degree de securité auxorgans importants\" C'est-à -dire:"
+  },
+  {
+    "id": "q_fre_82b6d739-7d7",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "La radiothérapie est une technique ...dans le traitement du cancer du sein"
+  },
+  {
+    "id": "q_fre_e51c393b-0ea",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "L'auteur préférait travailler à la ferme avec son grand-pà re parce qu'il"
+  },
+  {
+    "id": "q_fre_3d8532ab-286",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "Les joueurs de boules et de pétanque sont trés nombreux"
+  },
+  {
+    "id": "q_fre_e2b69949-c5c",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "Ammuku était un coureur de jupons, c'est à dire qu'il"
+  },
+  {
+    "id": "q_fre_379d5f1b-d02",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "Amuku n'écoutait pas les conseils des parents"
+  },
+  {
+    "id": "q_fre_f11d187c-ef9",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "Le pére d' Amuku s'est enrichi à cause de sa"
+  },
+  {
+    "id": "q_fre_b4328938-4ad",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing phonetic symbol between //",
+    "stemPreview": "Le son// se trouve &agrave; la fin du mot"
+  },
+  {
+    "id": "q_fre_8d5b81b6-0d5",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "Quel était le désir d'Amuku? C'etait ..."
+  },
+  {
+    "id": "q_fre_99ec0276-38d",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "L'examen médical avait pour but de voir"
+  },
+  {
+    "id": "q_fre_d855f344-eb5",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "Le deuxiéme type de traitement peut"
+  },
+  {
+    "id": "q_fre_1c3118cb-1a5",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "L'opération partielle permet de"
+  },
+  {
+    "id": "q_fre_e42afefd-2fe",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "BROKEN: missing reading passage",
+    "stemPreview": "L'auteur était gà té surtout"
+  },
+  {
+    "id": "q_fur_mth_4c33dbec-9ec",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "In the diagram above, forces P, Q and 50N are acting on a body at M. If the system is in equilibrium, calculate, in terms of $\\theta$, the m"
+  },
+  {
+    "id": "q_fur_mth_04772f9b-1dd",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Forces 50N and 80N act on a body as shown in the diagram. Find, correct to the nearest whole number, the horizontal component of the resulta"
+  },
+  {
+    "id": "q_fur_mth_ef736ad5-71d",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Forces of magnitude 8N and 5N act on a body as shown above. Calculate, correct to 2 dp, the angle that the resultant makes with the horizont"
+  },
+  {
+    "id": "q_fur_mth_648bd5dd-7e5",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "The diagram above is a velocity- time graph of a moving object. Calculate the distance travelled when the acceleration is zero."
+  },
+  {
+    "id": "q_fur_mth_6e3a9ec8-a4b",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Forces of magnitude 8N and 5N act on a body as shown above. Calculate, correct to 2 d.p , the resultant force acting at O."
+  },
+  {
+    "id": "q_fur_mth_85605e10-080",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle of mass 40 kg is kept on a smooth plane inclined at an angle of 30&ordm; to the horizontal by a force up the plane. find, correct"
+  },
+  {
+    "id": "q_fur_mth_d6fc980f-927",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle is acted upon by forces F = (10N, 060&ordm;), P = (15N, 120&ordm;) and Q = (12N, 200&ordm;). Express the force that will keep the"
+  },
+  {
+    "id": "q_fur_mth_64f89528-7bc",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A lift moving upwards with a uniform acceleration of 5$ms^{-2}$ carries a body of mass p kg. If the reaction on the floor is 480 N, find the"
+  },
+  {
+    "id": "q_fur_mth_511d1b06-8d7",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A force of 32 N is applied to an object of mass m kg which is at rest on a smooth horizontal surface. If the acceleration produced is 8$ms^{"
+  },
+  {
+    "id": "q_fur_mth_9f1106fb-2d5",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Forces 90N and 120N act in the directions 120° and 240° respectively. Find the resultant of these forces."
+  },
+  {
+    "id": "q_fur_mth_fe941402-e66",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Given that r = (10 N , 200&ordm;) and n = (16 N , 020&ordm;), find (3r - 2n)."
+  },
+  {
+    "id": "q_fur_mth_dd91ab6a-5e9",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: stem says 4pi/2 but options match 4pi/5 (144 deg)",
+    "stemPreview": "Express $\\frac{4&pi;}{2}$ radians in degrees."
+  },
+  {
+    "id": "q_fur_mth_e4199d13-78b",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body of mass 10kg moving with a velocity of 5$ms^{-1}$ collides with another body of mass 15kg moving in the same direction as the first w"
+  },
+  {
+    "id": "q_fur_mth_562acf27-170",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Two bodies of masses 8 kg and 5 kg travelling in the same direction with speeds x m/s and 2 m/s respectively collide. If after collision, th"
+  },
+  {
+    "id": "q_fur_mth_98a26568-92a",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "The initial velocity of an object is $u = \\begin{pmatrix} -5 \\\\ 3 \\end{pmatrix} ms^{-1}$. If the acceleration of the object is $a = \\begin{p"
+  },
+  {
+    "id": "q_fur_mth_4b971449-e9b",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Two bodies of masses 3kg and 5kg moving with velocities 2 m/s and V m/s respectively in opposite directions collide. If they move together a"
+  },
+  {
+    "id": "q_fur_mth_1e2e1a6c-63c",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "The initial and final velocities of an object of mass 5 kg are $u = \\begin{pmatrix} 1 \\\\ 3 \\end{pmatrix}$ and $v = \\begin{pmatrix} 4 \\\\ 7 \\e"
+  },
+  {
+    "id": "q_fur_mth_a4f61815-ccb",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "The distance s metres of a particle from a fixed point at time t seconds is given by $s = 7 + pt^{3} + t^{2}$, where p is a constant. If the"
+  },
+  {
+    "id": "q_fur_mth_b22f6be5-c33",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle starts from rest and moves in a straight line such that its velocity, v, at time t seconds is given by $v = (3t^{2} - 2t) ms^{-1}"
+  },
+  {
+    "id": "q_fur_mth_4b5c96bd-2dd",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle starts from rest and moves in a straight line such that its acceleration after t seconds is given by $a = (3t - 2) ms^{-2}$. Find"
+  },
+  {
+    "id": "q_fur_mth_e04b24b7-75c",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle starts from rest and moves in a straight line such that its velocity, v, at time t seconds is given by $v = (3t^{2} - 2t) ms^{-1}"
+  },
+  {
+    "id": "q_fur_mth_52233297-dba",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle starts from rest and moves in a straight line such that its velocity, V ms$^{-1}$, at time t second is given by V = 3t$^2$ - 6t. "
+  },
+  {
+    "id": "q_fur_mth_309daee9-e63",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "The distance(s) in metres covered by a particle in motion at any time, t seconds, is given by S =120t - 16t$^2$. Find in metres, the distanc"
+  },
+  {
+    "id": "q_fur_mth_2c0acc73-3b0",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "ABCD is a square. Forces of magnitude 14N, 4N, 2N and $2\\sqrt{2} N$ act along the sides AB, BC, CD and DA respectively. Find in Newtons, the"
+  },
+  {
+    "id": "q_fur_mth_325cb2a0-3e4",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body of mass 15kg is placed on a smooth plane which is inclined at 60° to the horizontal. If the box is at rest,\ncalculate the normal reac"
+  },
+  {
+    "id": "q_fur_mth_6c808bc7-aca",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A 24N force acts on a body such that it changes its velocity from 5m/s to 9m/s in 2 secs.If the body is travelling in a straight line, calcu"
+  },
+  {
+    "id": "q_fur_mth_2a340ad2-e7a",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Two particles are fired together along a smooth horizontal surface with velocities 4 m/s and 5 m/s. If they move at 60° to each other, find "
+  },
+  {
+    "id": "q_fur_mth_67c43317-ec9",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle is projected vertically upwards from a height 45 metres above the ground with a velocity of 40 m/s. How long does it take it to h"
+  },
+  {
+    "id": "q_fur_mth_51af3f60-095",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "An object is thrown vertically upwards from the top of a cliff with a velocity of $25ms^{-1}$. Find the time, in seconds, when it is 20 metr"
+  },
+  {
+    "id": "q_fur_mth_06e44de8-d2b",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A stone is thrown vertically upward and distance, S metres after t seconds is given by S = 12t + $\\frac{5}{2t^2}$ - t$^3$.\nCalculate the dis"
+  },
+  {
+    "id": "q_fur_mth_dbfcc48f-e0b",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A man of mass 80kg stands in a lift. If the lift moves upwards with acceleration 0.5$ms^{-2}$, calculate the reaction from the floor of the "
+  },
+  {
+    "id": "q_fur_mth_6733064f-0a8",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle starts from rest and moves in a straight line such that its acceleration after t secs is given by $a = (3t - 2) ms^{-2}$. Find th"
+  },
+  {
+    "id": "q_fur_mth_142e12c6-97a",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "The velocity $v ms^{-1}$ of a particle moving in a straight line is given by $v = 3t^{2} - 2t + 1$ at time t secs. Find the acceleration of "
+  },
+  {
+    "id": "q_fur_mth_0a697356-fac",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A mass of 75kg is placed on a lift. Find the force exerted by the floor of the lift on the mass when the lift is moving up with constant vel"
+  },
+  {
+    "id": "q_fur_mth_a9dac63a-f71",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A stone was dropped from the top of a building 40m high. Find, correct to one decimal place, the time it took the stone to reach the ground."
+  },
+  {
+    "id": "q_fur_mth_19513cce-d80",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A stone is thrown vertically upward and distance, S metres after t seconds is given by S = 12t + $\\frac{5}{2t^2}$ - t$^3$.\nCalculate the max"
+  },
+  {
+    "id": "q_fur_mth_920b56e0-63d",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle is projected vertically upwards with a speed of 40 m/s. At what times will it be 35m above its point of projection? $\\text{Take g"
+  },
+  {
+    "id": "q_fur_mth_f1508851-6e7",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A force of 200N acting on a body of mass 20kg initially at rest causes it to move a distance of 320m along a straight line for t secs. Find "
+  },
+  {
+    "id": "q_fur_mth_c531c91b-3f9",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Three forces $F_{1} = (8 N, 300°), F_{2} = (6 N, 090°)$ and $F_{3} = (4 N, 180°)$ act on a particle. Find the vertical component of the resu"
+  },
+  {
+    "id": "q_fur_mth_06da7806-3da",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body of mass 28g, initially at rest is acted upon by a force, F Newtons. If it attains a velocity of $5.4ms^{-1}$ in 18 seconds, find the "
+  },
+  {
+    "id": "q_fur_mth_590bb5f6-4c0",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A force of 30 N acts at an angle of 60° on a body of mass 6 kg initially at rest on a smooth horizontal plane. Find the distance covered in "
+  },
+  {
+    "id": "q_fur_mth_5bfc630d-f28",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A stone is projected vertically with a speed of 10 m/s from a point 8 metres above the ground. Find the maximum height reached. $[g = 10 ms^"
+  },
+  {
+    "id": "q_fur_mth_521bc9de-042",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle of mass 2.5 kg is moving at a speed of 12 m/s. If a force of magnitude 10 N acts against it, find how long it takes to come to re"
+  },
+  {
+    "id": "q_fur_mth_688b5ac0-b3d",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle starts from rest and moves through a distance $S = 12t^{2} - 2t^{3}$ metres in time t seconds. Find its acceleration in 1 second."
+  },
+  {
+    "id": "q_fur_mth_26981b42-233",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body starts from rest and moves in a straight line with uniform acceleration of $5 ms^{-2}$. How far, in metres, does it go in 10 seconds?"
+  },
+  {
+    "id": "q_fur_mth_63e2812e-8a2",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Given that F = 3i - 12j, R = 7i + 5j and N = pi + qj are forces acting on a body, if the body is in equilibrium. find the values of p and q."
+  },
+  {
+    "id": "q_fur_mth_44b18c80-cac",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle is acted upon by two forces 6N and 3N inclined at an angle of 120° to each other. Find the magnitude of the resultant force."
+  },
+  {
+    "id": "q_fur_mth_5b299155-6f6",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A force 10N acts in the direction 060° and another force 6N acts in the direction 330°. Find the y component of their resultant force."
+  },
+  {
+    "id": "q_fur_mth_fbe29389-c7f",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Two forces (2i - 5j)N and (-3i + 4j)N act on a body of mass 5kg. Find in $ms^{-2}$, the magnitude of the acceleration of the body."
+  },
+  {
+    "id": "q_fur_mth_6fd27e1e-875",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A stone is thrown vertically upwards and its height at any time t seconds is $h = 45t - 9t^{2}$. Find the maximum height reached."
+  },
+  {
+    "id": "q_fur_mth_9bc5a3ef-61d",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Two forces $F_{1} = (7i + 8j)N$ and $F_{2} = (3i + 4j)N$ act on a particle. Find the magnitude and direction of $F_{1} - F_{2}$."
+  },
+  {
+    "id": "q_fur_mth_60c57170-90e",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body of mass 25kg changes its speed from 15m/s to 35m/s in 5 seconds by the action of an applied force F. Find the value of F."
+  },
+  {
+    "id": "q_fur_mth_d0f17c48-64f",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body is acted upon by two forces $F_{1} = (5 N, 060°)$ and $F_{2} = (10 N, 180°)$. Find the magnitude of the resultant force."
+  },
+  {
+    "id": "q_fur_mth_4548aba2-5cd",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Forces $F_{1} = (8N, 030°)$ and $F_{2} = (10N, 150°)$ act on a particle. Find the horizontal component of the resultant force."
+  },
+  {
+    "id": "q_fur_mth_4ddb73eb-d75",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Two forces, each of magnitude 16 N, are inclined to each other at an angle of 60°. Calculate the magnitude of their resultant."
+  },
+  {
+    "id": "q_fur_mth_c5d6c16d-f28",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle accelerates at 12$ms^{-2}$ and travels a distance of 250m in 6 seconds. Find the initial velocity of the particle."
+  },
+  {
+    "id": "q_fur_mth_0a122889-3e3",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A ball is thrown vertically upwards with a velocity of 15$ms^{-1}$. Calculate the maximum height reached. $[g = 10ms^{-2}]$"
+  },
+  {
+    "id": "q_fur_mth_2b679116-089",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body is acted upon by forces $F_{1} = (10 N, 090°)$ and $F_{2} = (6 N, 180°)$. Find the magnitude of the resultant force."
+  },
+  {
+    "id": "q_fur_mth_f50406c0-33a",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A ball falls from a height of 18m above the ground. Find the speed with which the ball hits the ground. $[g = 10ms^{-2}]$"
+  },
+  {
+    "id": "q_fur_mth_a63e1e17-3f9",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Three forces, F$_1$ (8N, 030°), F\\(_\\2) (10N, 150° ) and F\\(_\\3) ( KN, 240° )are in equilibrium. Find the value of N"
+  },
+  {
+    "id": "q_fur_mth_129cdf37-602",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "The distance s in metres covered by a particle in t seconds is $s = \\frac{3}{2}t^{2} - 3t$. Find its acceleration."
+  },
+  {
+    "id": "q_fur_mth_86f6c477-596",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Find the unit vector in the direction opposite to the resultant of forces. F$_1$ = (-2i - 3j) and F$_2$ = (5i - j)"
+  },
+  {
+    "id": "q_fur_mth_04ad18ab-0d0",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A force F acts on a body of mass 12kg increases its speed from 5 m/s to 35 m/s in 5 seconds. Find the value of F."
+  },
+  {
+    "id": "q_fur_mth_6dfe9a99-c4a",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Two forces 10N and 6N act in the directions 060° and 330° respectively. Find the x- component of their resultant."
+  },
+  {
+    "id": "q_fur_mth_1938b6a9-397",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Two forces 10N and 15N act on an object at an angle of 120° to each other. Find the magnitude of the resultant."
+  },
+  {
+    "id": "q_fur_mth_79d7d30c-f12",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body is kept at rest by three forces $F_{1} = (10N, 030°), F_{2} = (10N, 150°)$ and $F_{3}$. Find $F_{3}$."
+  },
+  {
+    "id": "q_fur_mth_85a00732-eb1",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: stem says 1 >= x >= 6 (typo for 1 <= x <= 6)",
+    "stemPreview": "Given that P = {x : 1 $\\geq$ x $\\geq$ 6} and Q = {x : 2 < x < 10}. Where x are integers, find n(p $\\cap$ Q)"
+  },
+  {
+    "id": "q_fur_mth_266d30a8-3ec",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: contradictory stem f(3)=6 and f(3)=0",
+    "stemPreview": "A function f defined by f : x -> x$^2$ + px + q is such that f(3) = 6 and f(3) = 0. Find the value of q."
+  },
+  {
+    "id": "q_fur_mth_766111f9-073",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Two forces $F_{1} = (10N, 020°)$ and $F_{2} = (7N, 200°)$ act on a particle. Find the resultant force."
+  },
+  {
+    "id": "q_fur_mth_5e2ec421-441",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A stone is dropped from a height of 45m. Find the time it takes to hit the ground. $[g = 10 ms^{-2}]$"
+  },
+  {
+    "id": "q_fur_mth_81d496c2-2bc",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A 35 N force acts on a body of mass 5 kg for 2 seconds. Calculate the change in momentum of the body."
+  },
+  {
+    "id": "q_fur_mth_ed0c5348-485",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A force (10i + 4j)N acts on a body of mass 2kg which is at rest. Find the velocity after 3 seconds."
+  },
+  {
+    "id": "q_fur_mth_9718b76f-f6d",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing force direction angles in stem",
+    "stemPreview": "Forces 90N and 120N act in the directions and respectively. Find the resultant of these forces."
+  },
+  {
+    "id": "q_fur_mth_c130f536-6a7",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Find the angle between forces of magnitude 7N and 4N if their resultant has a magnitude of 9N."
+  },
+  {
+    "id": "q_fur_mth_f2704c42-243",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Express the force F = (8 N, 150°) in the form (a i + b j) where a and b are constants."
+  },
+  {
+    "id": "q_fur_mth_7fd9f78d-7d9",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing exponent on binomial (1 + x/2)",
+    "stemPreview": "Determine the coefficient of x$^3$ in the binomial expansion of ( 1 + $\\frac{1}{2}$x)"
+  },
+  {
+    "id": "q_fur_mth_c1b2573b-1d1",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A force of 230N acts in its direction 065$^o$. Find its horizontal component."
+  },
+  {
+    "id": "q_fur_mth_aac27600-c91",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing value of constant p",
+    "stemPreview": "A polynomial is defined by $f(x + 1) = x^{3} + px^{2} - 4x + 2$, find f(2)."
+  },
+  {
+    "id": "q_fur_mth_3ff5052e-0ae",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing angle after cos",
+    "stemPreview": "Evaluate \\(\\cos leaving the answer in surd form."
+  },
+  {
+    "id": "q_fur_mth_30692670-e7a",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing question/expression to evaluate",
+    "stemPreview": "g(x) = 2x + 3 and f(x) = 3x$^2$ - 2x + 4"
+  },
+  {
+    "id": "q_fur_mth_f68933e6-9fb",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Express (14N, 240°) as a column vector."
+  },
+  {
+    "id": "q_fur_mth_3708384f-31d",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: integral limits 0 to 0 (typo for 0 to 9)",
+    "stemPreview": "Evaluate $\\int^0_0 \\sqrt{x} dx$"
+  },
+  {
+    "id": "q_fur_mth_5048dd35-e2a",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body of mass 80 kg moving with a velocity of 25 ) ms$^{-1}$ collides with another moving in the opposite direction at 10 ms$^{-1}$. After "
+  },
+  {
+    "id": "q_fur_mth_32eb3297-4b4",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A uniform beam, PQ. is 100 m long and weighs 35 N. It is placed on a support at a point 40 cm from P. If weights of 54 N and FN are attached"
+  },
+  {
+    "id": "q_fur_mth_309a1470-185",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle of mass 40 kg is kept on a smooth plane inclined at an angle of 30º to the horizontal by a force up the plane. find, correct to o"
+  },
+  {
+    "id": "q_fur_mth_4692c82d-029",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle is acted upon by the forces $F_1=\\begin{pmatrix}7\\\\3\\end{pmatrix}N$, $F_2=\\begin{pmatrix}3\\\\-1\\end{pmatrix}N$ and $F_3=\\begin{pma"
+  },
+  {
+    "id": "q_fur_mth_3ac79b59-acc",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A uniform beam PQ of length 80 cm and weight 60 N rests on a support at X where | PX | = 30 cm. If the body is kept in equilibrium by a mass"
+  },
+  {
+    "id": "q_fur_mth_ea5cfd72-993",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body of mass 18kg moving with velocity 4ms-1 collides with another body of mass 6kg moving in the opposite direction with velocity 10ms-1."
+  },
+  {
+    "id": "q_fur_mth_ce03ce30-8a0",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle is acted upon by forces F = (10N, 060º), P = (15N, 120º) and Q = (12N, 200º). Express the force that will keep the particle in eq"
+  },
+  {
+    "id": "q_fur_mth_76aa6a0b-224",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "ABCD is a square force of magnitude 14N, 4N, 2N, and 2$\\sqrt{2}$N act along the sides AB, BC, CD, and DA, respectively. Find in Newton, the "
+  },
+  {
+    "id": "q_fur_mth_5335f2a7-eb0",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle of mass 3kg moving along a straight line under the action of a F N, covers a line distance, d, at time, t, such that d = t$^2$ + "
+  },
+  {
+    "id": "q_fur_mth_e82ceb09-38b",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A force of 32 newtons is applied to an object of mass m kg, which is at rest on a smooth horizontal surface. if acceleration produced is 8ms"
+  },
+  {
+    "id": "q_fur_mth_065576cb-1db",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A lift moving with a uniform acceleration of 5 ms$^{-2}$ carries a body of mass p kg. If the reaction on the floor is 480N, find the value o"
+  },
+  {
+    "id": "q_fur_mth_bddf57ee-6cb",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A force of 32N is applied to an object of mass mkg, which is at rest on a smooth horizontal surface. If the acceleration produced is 8ms$^{-"
+  },
+  {
+    "id": "q_fur_mth_6a36fcac-320",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle began to move at $27 ms^{-1}$ along a straight line with constant retardation of $9 ms^{-2}$. Calculate the time it took the part"
+  },
+  {
+    "id": "q_fur_mth_092fec00-178",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing statements I, II, III",
+    "stemPreview": "An operation (*) is defined on the set T = {-1, 0, ...., 5} by x * y = x + y - xy. Which of the following operation(s) will give an image th"
+  },
+  {
+    "id": "q_fur_mth_5f6dc478-54f",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "The velocity of a body of mass 4.56 kg increases from $(10 ms^{-1}, 060^o) to (50 ms ^{-1}, 060^o)$ in 16 seconds . Calculate the magnitude "
+  },
+  {
+    "id": "q_fur_mth_f5f8f387-ca0",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "The distance S metres moved by a body in t seconds is given by $S = 5t^3 - \\frac{19}{2} t^2 + 6t - 4$. Calculate the acceleration of the bod"
+  },
+  {
+    "id": "q_fur_mth_2e4c85eb-099",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle is projected vertically upward from a height 45 metres above the ground with a velocity of 40m/s. How long does it takes to hit t"
+  },
+  {
+    "id": "q_fur_mth_bb649538-a07",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle of mass 2.5kg is moving at a speed of 12 ms$^{-1}$. If a force of magnitude 10N acts against it, find how long it takes to come t"
+  },
+  {
+    "id": "q_fur_mth_aef40c1d-357",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing marks frequency table",
+    "stemPreview": "The table above shows the distribution of marks scored by students in a test. How many candidates scored above the median score?"
+  },
+  {
+    "id": "q_fur_mth_ab40df9e-3df",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "The velocity, V, of a particle after t seconds, is $V = 3t^{2} + 2t - 1$. Find the acceleration of the particle after 2 seconds."
+  },
+  {
+    "id": "q_fur_mth_e626ddd7-8b9",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body of mass 42 kg increases its speed from 15 ms$^{-1}$ to 43 ms$^{-1}$ in 12 seconds. Find the force acting on the body."
+  },
+  {
+    "id": "q_fur_mth_c64a47af-04d",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing question clause for stone motion",
+    "stemPreview": "A stone is thrown vertically upward and distance, S metres after t seconds is given by S = 12t + $\\frac{5}{2t^2}$ - t$^3$."
+  },
+  {
+    "id": "q_fur_mth_8c40a2ec-4ac",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A body of mass 15kg is placed on a smooth plane which is inclined at 60° to the horizontal. If the box is at rest,"
+  },
+  {
+    "id": "q_fur_mth_9d2fd2c6-37e",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle of mass 4 kg at rest is acted upon by forces $(2i-3j)$ and $(-6i+11j)$. Find its velocity in 5 seconds."
+  },
+  {
+    "id": "q_fur_mth_39d19d44-9fd",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing die toss frequency table",
+    "stemPreview": "Given the table above as the results of tossing a fair die 150 times. Find the probability of obtaining a 5."
+  },
+  {
+    "id": "q_fur_mth_006b432f-0d2",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle moving with a velocity of 5m/s accelerates at 2m/s$^2$. Find the distance it covers in 4 seconds."
+  },
+  {
+    "id": "q_fur_mth_3d4fbf0e-75b",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "A particle starts from rest accelerates at 4ms$^{-2}$. Find the distance covered after 4 seconds."
+  },
+  {
+    "id": "q_fur_mth_7865a096-2c4",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing ranks table and question",
+    "stemPreview": "The marks scored by 4 students in Mathematics and Physics are ranked as shown in the table below"
+  },
+  {
+    "id": "q_fur_mth_2e314630-2a9",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing hunters distance table and question",
+    "stemPreview": "The table shows the distribution of the distance (in km) covered by 40 hunters while hunting."
+  },
+  {
+    "id": "q_fur_mth_32f4416d-e04",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing die toss frequency table",
+    "stemPreview": "Given the table above as the result of tossing a fair die 150 times, find the mode."
+  },
+  {
+    "id": "q_fur_mth_1a44728a-4d8",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: truncated question stem",
+    "stemPreview": "If α and β are roots of x$^2$ + mx - n = 0, where m and n are constants, form the"
+  },
+  {
+    "id": "q_fur_mth_65e020a7-8ef",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing question clause for forces",
+    "stemPreview": "Two forces, each of magnitude 16N, are inclined to each other at an angle of 60º"
+  },
+  {
+    "id": "q_fur_mth_d44a80e8-0cc",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Find the magnitude of the resultant of the forces P(12 N, 35°) and R(8 N, 210°)."
+  },
+  {
+    "id": "q_fur_mth_cbe40c5d-9d2",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing marks distribution table and question",
+    "stemPreview": "The table shows the distribution of marks obtained by some students in a test"
+  },
+  {
+    "id": "q_fur_mth_c2b75b50-b3e",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing die toss frequency table and question",
+    "stemPreview": "A fair die is tossed 60 times and the results are recorded in the table"
+  },
+  {
+    "id": "q_fur_mth_f7b509b9-6b8",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "Physics (mechanics)",
+    "stemPreview": "Given that r = (10 N , 200º) and n = (16 N , 020º), find (3r - 2n)."
+  },
+  {
+    "id": "q_fur_mth_182586a6-89c",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing binary operation definition",
+    "stemPreview": "A binary operation * is defined on the set of real numbers, R, by"
+  },
+  {
+    "id": "q_fur_mth_4b1e7c75-729",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing Cayley operation table",
+    "stemPreview": "The table shows the operation * on the set {x, y, z, w}."
+  },
+  {
+    "id": "q_fur_mth_c5262386-3dd",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing marks frequency table and question",
+    "stemPreview": "The table shows the mark obtained by students in a test."
+  },
+  {
+    "id": "q_fur_mth_0fbab5d7-620",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: stem says 4pi/2 but options match 4pi/5 (144 deg)",
+    "stemPreview": "Express $\\frac{4π}{2}$ radians in degrees."
+  },
+  {
+    "id": "q_fur_mth_74bec070-c74",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: operator + instead of division sign",
+    "stemPreview": "Simplify 8$^n$ x 2$^{2n}$ + 4$^{3n}$"
+  },
+  {
+    "id": "q_fur_mth_674ba88e-227",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing logic statements",
+    "stemPreview": "Consider the following statements:"
+  },
+  {
+    "id": "q_fur_mth_7b0e07a1-ac5",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing logic statement",
+    "stemPreview": "Consider the following statement:"
+  },
+  {
+    "id": "q_fur_mth_82b37b10-c8d",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing logic statements",
+    "stemPreview": "Consider the statements:"
+  },
+  {
+    "id": "q_fur_mth_e99a375c-fa0",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "BROKEN: missing logic statements",
+    "stemPreview": "Given the statements:"
   },
   {
     "id": "q_hau_00c26c51-b01",
@@ -2440,5 +3322,593 @@
     "currentSubjectCode": "PHE",
     "wrongSubject": "Government/History: Nigerian nationalism (Herbert Macaulay), not PHE",
     "stemPreview": "Who is considered as the founder of Nigerian Nationalism?"
+  },
+  {
+    "id": "q_yor_2703af05-9a6",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Nínú ìlà 14-15, ohun ti akéwì sọ nípa Táyé àti Kẹ́hìndé ni pé"
+  },
+  {
+    "id": "q_yor_0305c467-d2d",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ẹsùn tí ilè-ẹjọ̀ fi kan Olùjọkẹ́ àti àwọn ẹmẹ̀wà rẹ̀ ni"
+  },
+  {
+    "id": "q_yor_523376e0-a47",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Àwọn òbí Olújọkẹ́ dágunlá ìpè alàgbà Bọ́lọ́mọpé nítorí"
+  },
+  {
+    "id": "q_yor_d8de33d2-6ba",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ìdí ti akéwì fi ní ká bórí sọ ká máà bẹ́nìkan sọ ni pé"
+  },
+  {
+    "id": "q_yor_86f33f53-578",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ibi tí Olújọkẹ́ àti àwọn ọ̀rẹ́ rẹ̀ parí ayé wọn sí ni"
+  },
+  {
+    "id": "q_yor_1965b8e3-eea",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Nígbà tí wọ́n parí ètùtù, Rẹ́nikẹ́ finú ṣoyún lẹ́yìn"
+  },
+  {
+    "id": "q_yor_606dfae7-7a6",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Kí ni ó fà á ti baba Fọ́láṣadé fi kórìíra Babárìndé?"
+  },
+  {
+    "id": "q_yor_de6484a9-636",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ohun ti ó mú irè oko ọba tà ju ti ará ìlú lọ ni pé"
+  },
+  {
+    "id": "q_yor_32298d06-cbe",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ohun tó jẹ́ olúborí ìdùnnú àwọn òbí Kọ́ládé ni pe"
+  },
+  {
+    "id": "q_yor_f05ed93d-68e",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Nínú àyọkà yìí, 'fẹ́ra wọn níṣu lọ́kà' túmọ̀ sí"
+  },
+  {
+    "id": "q_yor_e57e1877-63f",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ohun tí ó ń fa ìjà láàárín Àjàyi àti Àdùkẹ́ ni"
+  },
+  {
+    "id": "q_yor_760c6750-ad8",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ẹni tí ó sọ ọ̀nà àbáyọ si ìṣòro Kọ́ládé ni"
+  },
+  {
+    "id": "q_yor_155af8a5-d7d",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ohun tó mú àyípadà burúkú bá Atáyéwá ni pé"
+  },
+  {
+    "id": "q_yor_5e600b96-b8b",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Fọláṣadé gbé ẹ̀dùn-ọkàn wọlékọ nítorí pé"
+  },
+  {
+    "id": "q_yor_31942403-9ff",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Àwọn tí òǹkọ̀wé fi wé sinnimá àdúgbò ni"
+  },
+  {
+    "id": "q_yor_b15e6e11-3fd",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Nínú àyọkà yìí, 'wàrà ǹ ṣe ṣà' túmọ̀ sí"
+  },
+  {
+    "id": "q_yor_a4cbf4e2-e11",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ọdún mélòó ni bàbá Wálé fi wà láìníṣẹ́?"
+  },
+  {
+    "id": "q_yor_40fcabbe-4a5",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Irù ènìyàn wo ni àwọn olùpe àpèjẹ jẹ́?"
+  },
+  {
+    "id": "q_yor_6bc5d186-49e",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ẹ̀kọ́ pàtàkì tí àyọkà yìí kọ́ni ni pé"
+  },
+  {
+    "id": "q_yor_73fdd46e-6d2",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ẹ̀dùn ọkàn àwọn ará ìlú Ẹ̀yìn-Ọ̀la ni"
+  },
+  {
+    "id": "q_yor_ac1ee1f3-0d4",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ohun tí ó mú oríire bá bàbá Wálé ni"
+  },
+  {
+    "id": "q_yor_1374cc48-1c8",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ohun tì ó fa ìyà fún bàbá Wálé ni"
+  },
+  {
+    "id": "q_yor_d2274261-8c1",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Kí ni ó fún Ọba Fadérera lólìkí?"
+  },
+  {
+    "id": "q_yor_e73280c6-36c",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Asọ̀tàn fi Ọba Fadérera hàn bíi"
+  },
+  {
+    "id": "q_yor_bc2b926d-6c4",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ìtumọ̀ ráúráú nínú àyọkà yìí ni"
+  },
+  {
+    "id": "q_yor_bbdf17df-55d",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: factually invalid options (Yoruba has no plural suffix)",
+    "stemPreview": "The plural marker in Yoruba is"
+  },
+  {
+    "id": "q_yor_af0f5f5e-97a",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Àdùkẹ́ kò rí ọmọ bi nítorí pé"
+  },
+  {
+    "id": "q_yor_166a4f7c-56f",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ìtumọ̀ kádàrá nínú ewì yìí ni"
+  },
+  {
+    "id": "q_yor_9ba8c1a0-a32",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Kókó inú ewì yìí ni pé"
+  },
+  {
+    "id": "q_yor_5f59fe52-27d",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "[Àyọkà nípa ìjà fún òmìnira Nàìjíríà]\nÀwọn aṣáájú Nàìjíríà kó ipa pàtàkì nínú ìjà fún òmìnira. Wọ́n dá ẹgbẹ́ òṣèlú sílẹ̀, wọ́n kọ̀wé sínú àw"
+  },
+  {
+    "id": "q_yor_06c6c9f9-599",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "[ÀYỌKÀ KANNA NÍNÚ ÌBÉÈRÈ 46]\nKí ni ìdí pàtàkì tí ìjọba Gẹ̀ẹ́sì fi sọ́kan Protectorate of Northern Nigeria àti Protectorate of Southern Niger"
+  },
+  {
+    "id": "q_yor_9ab0738d-616",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "K&iacute; ni won fi şe &agrave;lej&ograve; b&agrave;b&aacute; &agrave;gb&agrave; n&iacute;gb&agrave; t&iacute; &oacute; w&aacute; t&uacute;f"
+  },
+  {
+    "id": "q_yor_e9956d4c-a70",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "&Agrave;Won woni &oacute; m&aacute;a ń ra &agrave;w&ograve;r&aacute;n n&iacute; egb&eacute;l&eacute;gb&egrave; n&aacute;ir&agrave;?"
+  },
+  {
+    "id": "q_yor_7c74f593-fb0",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "N&iacute;bo ni Ol&uacute;r&oacute;nb&iacute; r&ograve; p&eacute; &agrave;won Ugb&oacute; ti pa D&eacute;l&agrave;j&agrave;?"
+  },
+  {
+    "id": "q_yor_19dd76a8-658",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "[Àyọkà nípa ìṣọ̀kan Nàìjíríà]\nKí ni ọ̀kan lára àwọn ìṣòro tí ìṣọ̀kan ọdún 1914 mú wá gẹ́gẹ́ bí àkótán náà?"
+  },
+  {
+    "id": "q_yor_89316d34-5eb",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ta ni &oacute; j&eacute;ri&iacute; s&iacute; ow&oacute; t&iacute; Ad&uacute; gb&eacute; f&uacute;n Dėjo?"
+  },
+  {
+    "id": "q_yor_28822eef-0b0",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "[Àyọkà nípa ìjà fún òmìnira Nàìjíríà]\nTa ni di Prime Minister àkọ́kọ́ ti Nàìjíríà lẹ́yìn òmìnira?"
+  },
+  {
+    "id": "q_yor_54e1cfa4-440",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Eni t&iacute; okorin k&igrave; n&iacute; Omo k&agrave;l&aacute; ogun n&iacute;n&uacute; ogun\" ni"
+  },
+  {
+    "id": "q_yor_6c1aad41-747",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "[ÀYỌKÀ KANNA NÍNÚ ÌBÉÈRÈ 46]\nTa ni Gómìnà tó darapọ̀ Àríwá àti Gúúsù Nàìjíríà ní ọdún 1914?"
+  },
+  {
+    "id": "q_yor_3a3d1ca2-991",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ta ni olùkọ̀ tí ó kọ́ àwọn ọmọ rẹ̀ pé kí wọ́n má ṣe fọwọ́ kan ohun tí kò jẹ́ tiwọn?"
+  },
+  {
+    "id": "q_yor_452d6642-a66",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "[ÀYỌKÀ KANNA NÍNÚ ÌBÉÈRÈ 72]\nOhun tí ó mú irè oko ọba tà ju ti ará ìlú lọ ni pé"
+  },
+  {
+    "id": "q_yor_a49a19fd-5d9",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "[ÀYỌKÀ KANNA NÍNÚ ÌBÉÈRÈ 72]\nOhun tó jẹ́ ẹ̀dùn ọkàn àwọn ará ìlú Ẹ̀yìn-Ọlá ni"
+  },
+  {
+    "id": "q_yor_759ac3c5-d6b",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Lóòótọ́, kí ni ìtumọ̀ ọ̀rọ̀ “òmìnira” gẹ́gẹ́ bí a ṣe lò ó nínú àkótán náà?"
+  },
+  {
+    "id": "q_yor_d49fe75b-455",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Àjọṣepọ̀ àwọn ọ̀rẹ́ mẹ́rin inú àkàyé òkè yìí jẹ́ ___ fún Tolú àti Dàpọ̀."
+  },
+  {
+    "id": "q_yor_84f42fe0-378",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ta ni olùkọ̀ tí ó kọ́ àwọn ọmọ rẹ̀ pé kí wọ́n má ṣe jẹun lọ́wọ́ àlejò?"
+  },
+  {
+    "id": "q_yor_094c1d5f-b9e",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Èwo nínú àwọn nǹkan wọ̀nyí ni àwọn ọ̀rẹ́ mẹ́rin wọ̀nyí kì í ṣe papọ̀?"
+  },
+  {
+    "id": "q_yor_9158b0b1-1cf",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Kín ni igi ọ̀gẹ̀dẹ̀ fi yàtọ̀ sí àwọn igi yòókù? Igi ọ̀gẹ̀dẹ̀ máa ń"
+  },
+  {
+    "id": "q_yor_f1145937-6d9",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Kín ni ó ṣe àkóbá fún èsì ìdánwò àṣejáde àwọn ọ̀rẹ́ mẹ́rin wọ̀nyí?"
+  },
+  {
+    "id": "q_yor_df941de8-cd6",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ta ni ak&eacute;wi so p&eacute; &oacute; mojů &ograve;k&iacute;ti?"
+  },
+  {
+    "id": "q_yor_9fe9313c-a84",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Èwo tún ni Yorùbá fẹ́ràn yàtọ̀ sí àwọn oúnjẹ tí òǹkọ̀wé mẹ́nu bà?"
+  },
+  {
+    "id": "q_yor_592c5203-47f",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "LoKí ni ìtumo ọ̀rọ̀ \"òmìnira\" gégé bí a șe lò ó nínú àkótán náà?"
+  },
+  {
+    "id": "q_yor_158a685f-841",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "[ÀYỌKÀ KANNA NÍNÚ ÌBÉÈRÈ 72]\nÌtumọ̀ “ráúráú” nínú àyọkà yìí ni"
+  },
+  {
+    "id": "q_yor_8f3f2f42-0a8",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "LoKi ni itumo oro \"ominira\" gege bi a se lo o ninu akotan naa?"
+  },
+  {
+    "id": "q_yor_becba29a-bb0",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "\"Gbogbo ayé ló ti rò ó pin\". Ta ni \"ó\" tóka sí ninú àyokà yii?"
+  },
+  {
+    "id": "q_yor_dd6da4e8-4e3",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "asks for French translation of number",
+    "stemPreview": "Mo nílò ìwé mẹ́ta. Kí ni orúkọ nọ́ńbà 'mẹ́ta' ní èdè Faransé?"
+  },
+  {
+    "id": "q_yor_6e5a9c54-0b3",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "[ÀYỌKÀ KANNA NÍNÚ ÌBÉÈRÈ 72]\nÀsọtàn fi Ọba Fadérera hàn bíi"
+  },
+  {
+    "id": "q_yor_6d319444-314",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage",
+    "stemPreview": "Ta ni olùkọ̀ tí ó kọ́ àwọn ọmọ rẹ̀ pé kí wọ́n má ṣe purọ́?"
+  },
+  {
+    "id": "q_yor_ed6626a5-a67",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Ta ni ó dé bá Táyé àti Adéọlá níbi tí wọ́n ti ń sọ̀rọ̀?"
+  },
+  {
+    "id": "q_yor_849e8329-38a",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Bádéjo pinnu láti tộ ằwọn omọ rệ nl èkó-iwe nitorí pé?"
+  },
+  {
+    "id": "q_yor_ef82bec8-cfb",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Ki ni ànfààní tỉ ó şe pàtàkì jù lára işèlè- işé yii?"
+  },
+  {
+    "id": "q_yor_b53c089e-c5a",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Bí aago mélòó ni awakọ̀ tóó sọ pé òun kò lè lọ mọ́?"
+  },
+  {
+    "id": "q_yor_ab1ac59c-530",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Ta ni Adió bere lọ́wọ́ rẹ pé \"ṣé ó fẹ́ pa òun ni?\""
+  },
+  {
+    "id": "q_yor_024cb7a0-0fa",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Ta ni kò sí lára àwọn ọ̀rẹ́ mẹ́rin inú àkàyé yìí?"
+  },
+  {
+    "id": "q_yor_ed3898f5-494",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Ta ni Diwúrà pè ní \"ojú kan èpà, oju kan erèé\"?"
+  },
+  {
+    "id": "q_yor_da7ff7eb-48d",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: incomplete/ambiguous stem",
+    "stemPreview": "&Egrave;wo ni k&ograve; t&ograve;n&agrave;? ni"
+  },
+  {
+    "id": "q_yor_8acf825e-604",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/text context",
+    "stemPreview": "Ta ni agb&aacute;ra ń pa b&iacute; ot&iacute;?"
+  },
+  {
+    "id": "q_yor_ca1b637e-061",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Ṣeun fẹ́ẹ́ yẹra fún ẹni tí ó jí rí nítorí"
+  },
+  {
+    "id": "q_yor_ea61911f-27e",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Àkọlé tí ó bá àyọkà yìí mu jù lọ ni"
+  },
+  {
+    "id": "q_yor_5d343709-f31",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Ṣeun gbà pé òun ti ṣì rìn nítorí pé"
+  },
+  {
+    "id": "q_yor_c7772e42-452",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Àkọlé wo ni ó bá àkàyé yìí mu jùlọ?"
+  },
+  {
+    "id": "q_yor_8299113b-177",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Akolé ti ó bả àyokà yii mu jùlo ni?"
+  },
+  {
+    "id": "q_yor_0077d19d-566",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Àkolé tí ó bá àyọkà yiỉ mu jùlo ni."
+  },
+  {
+    "id": "q_yor_3335e340-d49",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing English source text",
+    "stemPreview": "ÌTÚMỌ̀ ÈDÈ: Tumo Geesi yi si Yoruba"
+  },
+  {
+    "id": "q_yor_69498b69-351",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "2. Eka mélòó ni ó wà nílé-isé náà?"
+  },
+  {
+    "id": "q_yor_1ada9009-98b",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Åkolė tŕ ó bá àyòká yii mu jùlo ni"
+  },
+  {
+    "id": "q_yor_9aeba4d4-732",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Ọ̀nà ibò ni ilé alàgbà Elújoba wà?"
+  },
+  {
+    "id": "q_yor_da49d980-e54",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Ibo ni Dékúnlé ti pàdé Fadékémi?"
+  },
+  {
+    "id": "q_yor_b243878e-c76",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "İmòràn tí a fún Şàngó ni pé kí ó"
+  },
+  {
+    "id": "q_yor_2f06808b-f61",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Kí íṣe tó bo lọ́wọ́ rẹ, Adió jẹ́"
+  },
+  {
+    "id": "q_yor_b3970bc1-c37",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Àwọn wo ni ọ̀rẹ́ méjì àkọ́kọ́?"
+  },
+  {
+    "id": "q_yor_e0bb039d-a5e",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Ta ni ó fé İyábò fún Olálérè?"
+  },
+  {
+    "id": "q_yor_36ba9c83-0f5",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Ohun tí ó je Adéagbo lógún ni"
+  },
+  {
+    "id": "q_yor_9ae3e72b-d3e",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage context",
+    "stemPreview": "Traka nínú àyòká yií túmo sí"
+  },
+  {
+    "id": "q_yor_80ddc530-05d",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Işệ wo ni Fadékémi kókó se?"
+  },
+  {
+    "id": "q_yor_673ddc2e-973",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "— ni àbúrò bàbá Fadékémi."
+  },
+  {
+    "id": "q_yor_65f21f0e-e7c",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Akóbí idíle yíí ni ó di."
+  },
+  {
+    "id": "q_yor_95786f93-cb5",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "— ni àbígbèyin Iyábo."
+  },
+  {
+    "id": "q_yor_ef3ec11d-3f3",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Bàbá Adió ni ó"
+  },
+  {
+    "id": "q_yor_37653719-7c7",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Olálérè ni ?."
+  },
+  {
+    "id": "q_yor_3e97074d-41e",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Adépitàn ni ó"
+  },
+  {
+    "id": "q_yor_27bddce3-4be",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Foláhànmí jé?"
+  },
+  {
+    "id": "q_yor_8132b315-75d",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Ibòdi ni ?"
+  },
+  {
+    "id": "q_yor_44a006c3-e90",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Kí ni won fi şe àlejò bàbá àgbà nígbà tí ó wá túf?"
+  },
+  {
+    "id": "q_yor_8b7b1aca-fae",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Níbo ni Olúrónbí rò pé àwon Ugbó ti pa Délàjà?"
+  },
+  {
+    "id": "q_yor_0dd9c8e2-a1d",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Ta ni ó jérií sí owó tí Adú gbé fún Dėjo?"
+  },
+  {
+    "id": "q_yor_6cf572c8-9ef",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Báwo ni Adékànńbí şe jé sí bàbá Şínà?"
+  },
+  {
+    "id": "q_yor_834c2d83-25c",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Ta ni wón fe fi joyè alápatà Oko?"
+  },
+  {
+    "id": "q_yor_8c5efa20-869",
+    "currentSubjectCode": "YOR",
+    "wrongSubject": "BROKEN: missing passage/story context",
+    "stemPreview": "Kí ni Edun àti Àáyá jí?"
   }
 ]
