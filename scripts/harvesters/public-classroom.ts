@@ -212,15 +212,23 @@ async function scrapeClassroomListingPage(
     return { items: [], hasNextPage: false, blocked: false };
   }
 
+  const fetchDetails = process.env.FETCH_CLASSROOM_DETAILS === "true";
   const limit = pLimit(2);
   const items = (
     await Promise.all(
       rawCards.map((c) =>
         limit(async () => {
-          await new Promise((r) => setTimeout(r, requestDelayMs + Math.floor(Math.random() * 250)));
-          const detail = c.detailUrl
-            ? await fetchQuestionDetail(c.detailUrl)
-            : { answerKey: null, explanationMd: null, passageText: null, extraImages: [] };
+          let detail: {
+            answerKey: string | null;
+            explanationMd: string | null;
+            passageText: string | null;
+            extraImages: string[];
+          } = { answerKey: null, explanationMd: null, passageText: null, extraImages: [] };
+
+          if (fetchDetails && c.detailUrl) {
+            await new Promise((r) => setTimeout(r, requestDelayMs + Math.floor(Math.random() * 250)));
+            detail = await fetchQuestionDetail(c.detailUrl);
+          }
 
           if (detail.answerKey && /^[A-E]$/.test(detail.answerKey) && c.options.length < 2) {
             return null;
