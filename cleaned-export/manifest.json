@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 1149,
-    "remainingToLabel": 72517,
+    "manuallyLabeled": 4972,
+    "remainingToLabel": 68694,
     "batchFiles": 52,
-    "wrongSubjectFlags": 3
+    "wrongSubjectFlags": 7
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -200,51 +200,51 @@
       "subjectCode": "IRS",
       "netNewQuestions": 843,
       "skippedAlreadyInEduprep": 2,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 843,
       "batchFiles": [
         "batches/IRS-batch-001.json"
       ],
-      "remainingToLabel": 843
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "ART",
       "netNewQuestions": 798,
       "skippedAlreadyInEduprep": 0,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 798,
       "batchFiles": [
         "batches/ART-batch-001.json"
       ],
-      "remainingToLabel": 798
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "FDN",
       "netNewQuestions": 771,
       "skippedAlreadyInEduprep": 0,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 771,
       "batchFiles": [
         "batches/FDN-batch-001.json"
       ],
-      "remainingToLabel": 771
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "PHE",
       "netNewQuestions": 741,
       "skippedAlreadyInEduprep": 1,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 741,
       "batchFiles": [
         "batches/PHE-batch-001.json"
       ],
-      "remainingToLabel": 741
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "MKT",
       "netNewQuestions": 670,
       "skippedAlreadyInEduprep": 4,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 670,
       "batchFiles": [
         "batches/MKT-batch-001.json"
       ],
-      "remainingToLabel": 670
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "HIS",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T09:47:28.077006+00:00"
+  "updatedAt": "2026-12-29T10:02:44.872024+00:00"
 }

@@ -1,5 +1,11 @@
 [
   {
+    "id": "q_fdn_286bc56f-6d3",
+    "currentSubjectCode": "FDN",
+    "wrongSubject": "Broken: stem asks what the baseline recipe is called, but correct option D repeats the stem verbatim instead of naming the term (control)",
+    "stemPreview": "In experimental cookery, what is the standard recipe used as a baseline for comparison called?"
+  },
+  {
     "id": "q_fre_fb097a95-0f9",
     "currentSubjectCode": "FRE",
     "wrongSubject": "broken: mismatched stem ('Nous ___ deux enfants') with options/explanation from féminin de chanteur",
@@ -16,5 +22,23 @@
     "currentSubjectCode": "FUR_MTH",
     "wrongSubject": "PHY (Mechanics: Moments & Units)",
     "stemPreview": "The moment of a force about a point is measured in:"
+  },
+  {
+    "id": "q_mkt_d1886ad2-c17",
+    "currentSubjectCode": "MKT",
+    "wrongSubject": "broken: truncated stem missing 'product is' ('The amount of money charged for a ____________')",
+    "stemPreview": "The amount of money charged for a ____________"
+  },
+  {
+    "id": "q_phe_d1293b9a-6de",
+    "currentSubjectCode": "PHE",
+    "wrongSubject": "Broken question: all four options are factually correct",
+    "stemPreview": "Which of the following nutritional deficiency conditions is correctly matched with its cause?"
+  },
+  {
+    "id": "q_phe_7a4dc0ee-2f9",
+    "currentSubjectCode": "PHE",
+    "wrongSubject": "Broken question: all four options are factually correct",
+    "stemPreview": "Which of the following eye defects is correctly matched with its description?"
   }
 ]
