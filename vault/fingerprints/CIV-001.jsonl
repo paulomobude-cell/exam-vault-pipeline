@@ -3372,3 +3372,4 @@
 {"canonicalId":"q_civ_8540d201-251","exactHash":"bc42e2ebe3ceebcfbb4af624cfe2d0ef","simhashHex":"974075abfc7298d0","numericSig":"N:[]|NEG:[]","tokens":["environmental_sanitation","sanitation_is","is_important","important_because","because_it"],"answerKey":"A"}
 {"canonicalId":"q_civ_18b2720e-5b0","exactHash":"8db291bb79b76d2cb92977e2cd363b9f","simhashHex":"8bd0a37fcfb06423","numericSig":"N:[]|NEG:[]","tokens":["whistle-blower_is","is_person","person_who"],"answerKey":"A"}
 {"canonicalId":"q_civ_2662653b-b9f","exactHash":"d5238762ebf379a64b6cdc8dd54bd0c0","simhashHex":"4c0f71156a40160a","numericSig":"N:[]|NEG:[]","tokens":["national_integration","integration_is","is_strengthened","strengthened_by"],"answerKey":"A"}
+{"canonicalId":"q_civ_498baa3c-2c1","exactHash":"3e31e7cf5258099c1dc1bcf21cea9a7b","simhashHex":"5df499f94cf5d74c","numericSig":"N:[]|NEG:[]","tokens":["the","diagram","symbolises"],"answerKey":"B"}
