@@ -13,7 +13,11 @@ export type ExamBody =
   | "SCIENCEQA"
   | "SCIQ"
   | "ARC"
-  | "SAT";
+  | "SAT"
+  | "LSAT"
+  | "OLYMPIAD"
+  | "AP"
+  | "A_LEVEL";
 
 export type HarvesterSource =
   | "public-classroom"
