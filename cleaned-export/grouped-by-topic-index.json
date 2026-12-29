@@ -1,34 +1,32 @@
 {
-  "generatedFrom": "manual_review labels in cleaned-export/batches/*.json",
-  "schemaVersion": "2.0.0-net-new-manual",
+  "generatedFrom": "manual_review labels in cleaned-export/batches/*.json (clean only; broken quarantined)",
+  "schemaVersion": "2.1.0-net-new-clean",
   "totals": {
-    "netNewQuestions": 73666,
-    "manuallyLabeled": 73666,
-    "wrongSubjectFlags": 1378,
-    "crossSubjectFlags": 234,
-    "brokenFlags": 1144
+    "cleanReadyQuestions": 72522,
+    "brokenQuarantined": 1144,
+    "crossSubjectRehomed": 234
   },
   "byEduprepSubject": [
     {
       "subjectId": "cmuygfeog0000zqrjn92b9g8s",
       "slug": "use-of-english",
       "name": "Use of English",
-      "count": 10580,
+      "count": 10456,
       "topics": [
         {
           "topicId": "cmve6bttx00ez2qqabv4gu2ny",
           "title": "Lexis and Structure",
-          "count": 6627
+          "count": 6597
         },
         {
           "topicId": "cmve6btsq00ed2qqac3ei8asu",
           "title": "Comprehension and Summary",
-          "count": 2976
+          "count": 2887
         },
         {
           "topicId": "cmve6btut00ff2qqaerfkcjz8",
           "title": "Oral Forms",
-          "count": 977
+          "count": 972
         }
       ]
     },
@@ -36,87 +34,87 @@
       "subjectId": "cmuygfi460004zqrjkmhd7xmh",
       "slug": "biology",
       "name": "Biology",
-      "count": 6486,
+      "count": 6358,
       "topics": [
         {
           "topicId": "cmve6bv2v01212qqaf2vns5gh",
           "title": "Nutrition",
-          "count": 787
+          "count": 778
         },
         {
           "topicId": "cmve6bv5o013p2qqaysa6f63w",
           "title": "Co-ordination and control",
-          "count": 539
+          "count": 537
         },
         {
           "topicId": "cmve6bv3a012b2qqahormed85",
           "title": "Transport",
-          "count": 512
+          "count": 505
         },
         {
           "topicId": "cmve6bv1101112qqafa33ktfb",
           "title": "Living organisms",
-          "count": 463
+          "count": 455
         },
         {
           "topicId": "cmve6bv9h01612qqatdfpk7pr",
           "title": "Heredity",
-          "count": 458
+          "count": 454
         },
         {
           "topicId": "cmve6bv1h01192qqa5gda317u",
           "title": "Evolution among living organisms",
-          "count": 445
+          "count": 434
         },
         {
           "topicId": "cmve6bv3o012l2qqab29iupgy",
           "title": "Respiration",
-          "count": 418
-        },
-        {
-          "topicId": "cmve6bv4y013b2qqa1ztpe0do",
-          "title": "Reproduction",
-          "count": 382
+          "count": 415
         },
         {
           "topicId": "cmve6bv4n01332qqadky0jjp7",
           "title": "Support and movement",
-          "count": 374
+          "count": 369
+        },
+        {
+          "topicId": "cmve6bv4y013b2qqa1ztpe0do",
+          "title": "Reproduction",
+          "count": 365
         },
         {
           "topicId": "cmve6bv3z012v2qqap8q0bf75",
           "title": "Excretion",
-          "count": 363
+          "count": 356
         },
         {
           "topicId": "cmve6bv8f01592qqakmsn9oyn",
           "title": "Humans and Environment",
-          "count": 328
+          "count": 318
         },
         {
           "topicId": "cmve6bv2c011p2qqabizboi0y",
           "title": "Structural/functional and behavioural adaptations of organisms",
-          "count": 283
+          "count": 272
         },
         {
           "topicId": "cmve6bv6b01432qqaqyznl4zv",
           "title": "Symbiotic interactions of plants and animals",
-          "count": 252
+          "count": 248
         },
         {
           "topicId": "cmve6bv8u015p2qqafn7di4ls",
           "title": "Variation in population",
-          "count": 150
-        },
-        {
-          "topicId": "cmve6bv2o011x2qqa8nwqfl3f",
-          "title": "Internal structure of a flowering plant",
-          "count": 119
+          "count": 146
         },
         {
           "topicId": "cmve6bv7m014r2qqacxq16xri",
           "title": "The Ecology of Populations",
-          "count": 114
+          "count": 113
+        },
+        {
+          "topicId": "cmve6bv2o011x2qqa8nwqfl3f",
+          "title": "Internal structure of a flowering plant",
+          "count": 113
         },
         {
           "topicId": "cmve6bvah016n2qqal45uizq1",
@@ -126,17 +124,17 @@
         {
           "topicId": "cmve6bv5c013j2qqauj1bq9o6",
           "title": "Growth",
-          "count": 84
-        },
-        {
-          "topicId": "cmve6bv63013z2qqawhjlp7nu",
-          "title": "Factors affecting the distribution of Organisms",
-          "count": 83
+          "count": 79
         },
         {
           "topicId": "cmve6bv8001512qqaqwzpfqxh",
           "title": "SOIL",
-          "count": 81
+          "count": 77
+        },
+        {
+          "topicId": "cmve6bv63013z2qqawhjlp7nu",
+          "title": "Factors affecting the distribution of Organisms",
+          "count": 76
         },
         {
           "topicId": "cmve6bvaq016v2qqa6ohllt7v",
@@ -146,12 +144,12 @@
         {
           "topicId": "cmve6bv6i01492qqamar4n6vi",
           "title": "Natural Habitats",
-          "count": 48
+          "count": 47
         },
         {
           "topicId": "cmve6bv75014f2qqabzkdj3xn",
           "title": "Local (Nigerian) Biomes",
-          "count": 32
+          "count": 30
         },
         {
           "topicId": "cmve6bva7016h2qqamxq1vbdv",
@@ -164,27 +162,27 @@
       "subjectId": "cmve6bylo02mg2qqa4jnsdhhg",
       "slug": "government",
       "name": "Government",
-      "count": 6180,
+      "count": 6148,
       "topics": [
         {
           "topicId": "cmve6bypx02o02qqar6mvfofe",
           "title": "Citizenship",
-          "count": 814
+          "count": 800
         },
         {
           "topicId": "cmve6bym102mm2qqamct5gp89",
           "title": "Basic Concepts of Government",
-          "count": 650
+          "count": 645
         },
         {
           "topicId": "cmve6bz3102ta2qqa79g7mo0y",
           "title": "International Organizations",
-          "count": 395
+          "count": 394
         },
         {
           "topicId": "cmve6byms02my2qqaf79ufia0",
           "title": "Arms of Government",
-          "count": 303
+          "count": 300
         },
         {
           "topicId": "cmve6byr902oc2qqai7zp3v4j",
@@ -199,17 +197,17 @@
         {
           "topicId": "cmve6byoz02ns2qqabgstoa06",
           "title": "Principles of Democratic Government",
-          "count": 244
-        },
-        {
-          "topicId": "cmve6byot02no2qqaqcjfy4ua",
-          "title": "Constitution",
-          "count": 223
+          "count": 241
         },
         {
           "topicId": "cmve6byvv02ps2qqa41vn8hg7",
           "title": "Process of Decolonization",
           "count": 223
+        },
+        {
+          "topicId": "cmve6byot02no2qqaqcjfy4ua",
+          "title": "Constitution",
+          "count": 222
         },
         {
           "topicId": "cmve6bz0e02s02qqacy2a164u",
@@ -237,14 +235,14 @@
           "count": 168
         },
         {
-          "topicId": "cmve6bysv02os2qqawg4ke6vo",
-          "title": "Pressure Groups",
-          "count": 161
-        },
-        {
           "topicId": "cmve6byz002r62qqaijwhuqj1",
           "title": "The Structure and Workings of Nigerian Federalism",
           "count": 161
+        },
+        {
+          "topicId": "cmve6bysv02os2qqawg4ke6vo",
+          "title": "Pressure Groups",
+          "count": 160
         },
         {
           "topicId": "cmve6bywk02q42qqasgy8d09t",
@@ -269,7 +267,7 @@
         {
           "topicId": "cmve6byu502p42qqa5ghgu2r5",
           "title": "The Civil Service/Public Service",
-          "count": 119
+          "count": 117
         },
         {
           "topicId": "cmve6bz0z02sc2qqanfupki2i",
@@ -284,7 +282,7 @@
         {
           "topicId": "cmve6bz2h02sw2qqa0ls0qym3",
           "title": "Nigeria in International Organizations",
-          "count": 94
+          "count": 93
         },
         {
           "topicId": "cmve6byy802qw2qqaefrmcziy",
@@ -309,7 +307,7 @@
         {
           "topicId": "cmve6byzh02rg2qqa6absp6g3",
           "title": "Public Corporations and Parastatals",
-          "count": 70
+          "count": 69
         },
         {
           "topicId": "cmve6bylt02mi2qqamq7u6yiw",
@@ -337,52 +335,52 @@
       "subjectId": "cmuygffp80001zqrjf9pm6nom",
       "slug": "mathematics",
       "name": "Mathematics",
-      "count": 5462,
+      "count": 5291,
       "topics": [
         {
           "topicId": "cmve6btxo00h72qqa1feectzu",
           "title": "Polynomials",
-          "count": 684
+          "count": 674
         },
         {
           "topicId": "cmve6btwo00gh2qqay7sd1l7o",
           "title": "Indices, Logarithms and Surds",
-          "count": 517
+          "count": 515
         },
         {
           "topicId": "cmve6bu2h00iz2qqaooegy0wy",
           "title": "Mensuration",
-          "count": 481
-        },
-        {
-          "topicId": "cmve6bu1300ip2qqaj7qb45bj",
-          "title": "Euclidean Geometry",
-          "count": 392
+          "count": 471
         },
         {
           "topicId": "cmve6bu4500jp2qqawt8ddkv6",
           "title": "Trigonometry",
-          "count": 386
+          "count": 378
         },
         {
           "topicId": "cmve6btvy00fz2qqa3yi3vhah",
           "title": "Fractions, Decimals, Approximations and Percentages",
-          "count": 352
+          "count": 346
+        },
+        {
+          "topicId": "cmve6bu1300ip2qqaj7qb45bj",
+          "title": "Euclidean Geometry",
+          "count": 315
         },
         {
           "topicId": "cmve6bu3g00jf2qqa50zaw7i0",
           "title": "Coordinate Geometry",
-          "count": 305
+          "count": 301
         },
         {
           "topicId": "cmve6bu6a00kr2qqaz9r87bh0",
           "title": "Measures of Location",
-          "count": 244
+          "count": 230
         },
         {
           "topicId": "cmve6btxb00gz2qqa0sry0k1m",
           "title": "Sets",
-          "count": 234
+          "count": 228
         },
         {
           "topicId": "cmve6btva00fr2qqatmbvl3mu",
@@ -392,7 +390,7 @@
         {
           "topicId": "cmve6bu7b00l72qqadzqzmui5",
           "title": "Probability",
-          "count": 201
+          "count": 197
         },
         {
           "topicId": "cmve6bu5g00kf2qqa7no9k8v9",
@@ -407,7 +405,7 @@
         {
           "topicId": "cmve6bu4z00k32qqa74nyma26",
           "title": "Differentiation",
-          "count": 183
+          "count": 182
         },
         {
           "topicId": "cmve6bu0700ih2qqa87fj8rn7",
@@ -417,17 +415,17 @@
         {
           "topicId": "cmve6btyb00hn2qqa368jh96h",
           "title": "Variation",
-          "count": 150
+          "count": 149
         },
         {
           "topicId": "cmve6btz000hz2qqa1q3qvrlw",
           "title": "Inequalities",
-          "count": 148
+          "count": 134
         },
         {
           "topicId": "cmve6bu6q00kx2qqal8oe2mpa",
           "title": "Measures of Dispersion: range, mean deviation, variance and standard deviation.",
-          "count": 104
+          "count": 102
         },
         {
           "topicId": "cmve6bu5700k92qqan4ratya7",
@@ -435,14 +433,14 @@
           "count": 81
         },
         {
-          "topicId": "cmve6bu5p00kl2qqaz6ha27jn",
-          "title": "Representation of data",
-          "count": 73
-        },
-        {
           "topicId": "cmve6btzn00ib2qqa86jscrqf",
           "title": "Binary Operations",
           "count": 70
+        },
+        {
+          "topicId": "cmve6bu5p00kl2qqaz6ha27jn",
+          "title": "Representation of data",
+          "count": 61
         },
         {
           "topicId": "cmve6bu7200l12qqa7tdro36y",
@@ -460,22 +458,17 @@
       "subjectId": "cmve6bxhw025x2qqax0d9k7i7",
       "slug": "economics",
       "name": "Economics",
-      "count": 4991,
+      "count": 4932,
       "topics": [
         {
           "topicId": "cmve6bxjv026l2qqax05svrbl",
           "title": "The Theory of Demand",
-          "count": 363
+          "count": 361
         },
         {
           "topicId": "cmve6bxi3025z2qqa6slybpqy",
           "title": "Economics as a science",
-          "count": 309
-        },
-        {
-          "topicId": "cmve6bxnv028j2qqa3xslj34w",
-          "title": "Market Structures",
-          "count": 298
+          "count": 306
         },
         {
           "topicId": "cmve6bxq0029l2qqau493ulbr",
@@ -483,44 +476,44 @@
           "count": 297
         },
         {
+          "topicId": "cmve6bxnv028j2qqa3xslj34w",
+          "title": "Market Structures",
+          "count": 292
+        },
+        {
           "topicId": "cmve6bxmj027r2qqa4n966wy2",
           "title": "The Theory of Production",
-          "count": 290
+          "count": 286
         },
         {
           "topicId": "cmve6bxvg02cn2qqapftg02oo",
           "title": "International Trade",
-          "count": 275
+          "count": 272
         },
         {
           "topicId": "cmve6bxn702872qqan9dufjfz",
           "title": "Theory of Costs and Revenue",
-          "count": 260
+          "count": 256
         },
         {
           "topicId": "cmve6bxm0027f2qqa4pr0dgw0",
           "title": "The Theory of Price Determination",
-          "count": 257
-        },
-        {
-          "topicId": "cmve6bxoo028r2qqaid97hdxs",
-          "title": "National Income",
-          "count": 252
+          "count": 253
         },
         {
           "topicId": "cmve6bxr302a12qqax88qytln",
           "title": "Public Finance",
-          "count": 248
+          "count": 246
+        },
+        {
+          "topicId": "cmve6bxoo028r2qqaid97hdxs",
+          "title": "National Income",
+          "count": 244
         },
         {
           "topicId": "cmve6bxpd02972qqa867y739d",
           "title": "Money and Inflation",
-          "count": 240
-        },
-        {
-          "topicId": "cmve6bxjc026f2qqaks5f9gyk",
-          "title": "Methods and Tools of Economic Analysis",
-          "count": 202
+          "count": 239
         },
         {
           "topicId": "cmve6bxwc02d12qqaq2r1qcp7",
@@ -528,14 +521,14 @@
           "count": 199
         },
         {
-          "topicId": "cmve6bxl102772qqa0mxvjccb",
-          "title": "The Theory of Supply",
-          "count": 187
+          "topicId": "cmve6bxjc026f2qqaks5f9gyk",
+          "title": "Methods and Tools of Economic Analysis",
+          "count": 194
         },
         {
-          "topicId": "cmve6bxkb026v2qqaiq80ikq0",
-          "title": "The Theory of Consumer Behaviour",
-          "count": 172
+          "topicId": "cmve6bxl102772qqa0mxvjccb",
+          "title": "The Theory of Supply",
+          "count": 182
         },
         {
           "topicId": "cmve6bxiq02672qqaii86jqvp",
@@ -543,9 +536,14 @@
           "count": 168
         },
         {
+          "topicId": "cmve6bxkb026v2qqaiq80ikq0",
+          "title": "The Theory of Consumer Behaviour",
+          "count": 167
+        },
+        {
           "topicId": "cmve6bxrv02aj2qqamug9lia5",
           "title": "Economic Growth and Development",
-          "count": 157
+          "count": 155
         },
         {
           "topicId": "cmve6bxug02bx2qqapscvlcbx",
@@ -570,12 +568,12 @@
         {
           "topicId": "cmve6bxuz02cb2qqakc8btrw8",
           "title": "Population",
-          "count": 134
+          "count": 133
         },
         {
           "topicId": "cmve6bxtr02bj2qqaia5fvky2",
           "title": "Natural Resources and the Nigerian",
-          "count": 102
+          "count": 101
         }
       ]
     },
@@ -583,32 +581,32 @@
       "subjectId": "cmuygfhfp0003zqrjh2d70ltt",
       "slug": "chemistry",
       "name": "Chemistry",
-      "count": 4960,
+      "count": 4916,
       "topics": [
         {
           "topicId": "cmve6burt00w52qqavio9jjqo",
           "title": "Atomic Structure and Bonding",
-          "count": 850
+          "count": 843
         },
         {
           "topicId": "cmve6buze01052qqakggcelx3",
           "title": "Organic Compounds",
-          "count": 577
+          "count": 570
         },
         {
           "topicId": "cmve6butn00x32qqaofuhmax0",
           "title": "Acids, Bases and Salts",
-          "count": 455
+          "count": 454
         },
         {
           "topicId": "cmve6bur600vr2qqa0es74dxz",
           "title": "Chemical Combination",
-          "count": 413
+          "count": 411
         },
         {
           "topicId": "cmve6bure00vv2qqaf9hul4t6",
           "title": "Kinetic Theory of Matter and Gas",
-          "count": 402
+          "count": 400
         },
         {
           "topicId": "cmve6but000wr2qqawmig0etp",
@@ -618,17 +616,17 @@
         {
           "topicId": "cmve6buqp00vf2qqafvk3l6ha",
           "title": "Separation of Mixtures and Purification of Chemical Substances",
-          "count": 299
+          "count": 296
         },
         {
           "topicId": "cmve6busl00wj2qqajw847vux",
           "title": "Solubility",
-          "count": 280
+          "count": 274
         },
         {
           "topicId": "cmve6buua00xf2qqaqqeopi8u",
           "title": "Oxidation and Reduction - Redox",
-          "count": 268
+          "count": 266
         },
         {
           "topicId": "cmve6buut00xt2qqaxukzxuxo",
@@ -638,27 +636,27 @@
         {
           "topicId": "cmve6buvo00y52qqa60i11u0m",
           "title": "Energy Changes",
-          "count": 195
+          "count": 190
         },
         {
           "topicId": "cmve6bux200yt2qqazoffcxoo",
           "title": "Non-metals and their Compounds",
-          "count": 169
+          "count": 168
         },
         {
           "topicId": "cmve6buyb00zf2qqa5bwxdkp2",
           "title": "Metals and their Compounds",
-          "count": 157
+          "count": 156
         },
         {
           "topicId": "cmve6buwv00yp2qqabl7q4jtb",
           "title": "Chemical Equilibra",
-          "count": 124
+          "count": 123
         },
         {
           "topicId": "cmve6buwb00yd2qqaoagoh12f",
           "title": "Rates of Chemical Reaction",
-          "count": 117
+          "count": 111
         },
         {
           "topicId": "cmve6buse00wf2qqa7w5n1yef",
@@ -673,143 +671,15 @@
       ]
     },
     {
-      "subjectId": "cmve6bwcg01p02qqae4vvdvmo",
-      "slug": "geography",
-      "name": "Geography",
-      "count": 4835,
-      "topics": [
-        {
-          "topicId": "cmw979ita0094dnqm97pb7d0d",
-          "title": "Selected economic activities",
-          "count": 473
-        },
-        {
-          "topicId": "cmw979ihs005cdnqm5ufqmdad",
-          "title": "The earth's crust",
-          "count": 460
-        },
-        {
-          "topicId": "cmw979ilf006gdnqmiegi3byo",
-          "title": "Weather and climate",
-          "count": 436
-        },
-        {
-          "topicId": "cmw979iha0054dnqmowy8uy21",
-          "title": "The earth as a planet",
-          "count": 366
-        },
-        {
-          "topicId": "cmw979iub009idnqmqa96e4dd",
-          "title": "Broad outline of Nigeria",
-          "count": 346
-        },
-        {
-          "topicId": "cmw979iks0066dnqmgh8uvsdp",
-          "title": "Water bodies",
-          "count": 325
-        },
-        {
-          "topicId": "cmw979ir3008ednqmb5jp84y9",
-          "title": "Population",
-          "count": 256
-        },
-        {
-          "topicId": "cmw979idw0048dnqm6ykz07r5",
-          "title": "Map reading and interpretation",
-          "count": 250
-        },
-        {
-          "topicId": "cmw979irv008qdnqmbwiqw8eb",
-          "title": "Settlement",
-          "count": 243
-        },
-        {
-          "topicId": "cmw979iv7009udnqmhcxqwpyz",
-          "title": "Economic and human geography of Nigeria",
-          "count": 235
-        },
-        {
-          "topicId": "cmw979icg003ydnqm08fx1vd7",
-          "title": "Scale and measurement",
-          "count": 213
-        },
-        {
-          "topicId": "cmw979ipd007wdnqmmogaey9y",
-          "title": "Environmental hazards",
-          "count": 190
-        },
-        {
-          "topicId": "cmw979inb0076dnqmjkq4efkd",
-          "title": "Soils",
-          "count": 145
-        },
-        {
-          "topicId": "cmw979ijq005wdnqmuxa7ir4y",
-          "title": "Denudation processes in the tropics",
-          "count": 140
-        },
-        {
-          "topicId": "cmw979iem004gdnqmzmre9ved",
-          "title": "Interpretation of statistical data, maps and diagrams",
-          "count": 124
-        },
-        {
-          "topicId": "cmw979imc006wdnqmy55b8zhm",
-          "title": "Vegetation",
-          "count": 120
-        },
-        {
-          "topicId": "cmw979iob007idnqmnm4je4cv",
-          "title": "Environmental resources",
-          "count": 104
-        },
-        {
-          "topicId": "cmw979ivw00a6dnqmf2ce0xop",
-          "title": "ECOWAS",
-          "count": 89
-        },
-        {
-          "topicId": "cmw979iik005mdnqmad8yh68r",
-          "title": "Volcanism and earthquakes",
-          "count": 74
-        },
-        {
-          "topicId": "cmw979iop007odnqmkd3sh3sz",
-          "title": "Environmental interaction",
-          "count": 62
-        },
-        {
-          "topicId": "cmw979iq90084dnqmkq7suusw",
-          "title": "Environmental conservation",
-          "count": 52
-        },
-        {
-          "topicId": "cmw979ige004udnqm0legw969",
-          "title": "Geographic Information System (GIS)",
-          "count": 48
-        },
-        {
-          "topicId": "cmw979if7004kdnqmzqx4empn",
-          "title": "Elementary surveying",
-          "count": 47
-        },
-        {
-          "topicId": "cmw979ibx003udnqm1hhgbdqs",
-          "title": "Maps",
-          "count": 37
-        }
-      ]
-    },
-    {
       "subjectId": "cmve6bzt303512qqa2avb1pqo",
       "slug": "christian-religious-studies",
       "name": "Christian Religious Studies",
-      "count": 4708,
+      "count": 4700,
       "topics": [
         {
           "topicId": "cmve6bzu5035h2qqalqhtlz4i",
           "title": "Leadership Qualities",
-          "count": 319
+          "count": 317
         },
         {
           "topicId": "cmve6bzv103672qqa4bass3be",
@@ -817,19 +687,19 @@
           "count": 210
         },
         {
-          "topicId": "cmve6c06z03aj2qqay3zd34gr",
-          "title": "The trials and the death of Jesus",
-          "count": 188
-        },
-        {
           "topicId": "cmve6c0ik03dr2qqaxbhjft6p",
           "title": "Christian living in the community",
           "count": 188
         },
         {
+          "topicId": "cmve6c06z03aj2qqay3zd34gr",
+          "title": "The trials and the death of Jesus",
+          "count": 187
+        },
+        {
           "topicId": "cmve6bzw6036z2qqankgg1m7t",
           "title": "Decision - Making",
-          "count": 177
+          "count": 175
         },
         {
           "topicId": "cmve6bzz803832qqav2ojr0qd",
@@ -904,7 +774,7 @@
         {
           "topicId": "cmve6c07n03ar2qqaqli17ezb",
           "title": "Resurrection, appearances and ascension of Jesus",
-          "count": 116
+          "count": 115
         },
         {
           "topicId": "cmve6bztp03572qqar7fugbqp",
@@ -934,7 +804,7 @@
         {
           "topicId": "cmve6bzuj035r2qqa79sbuj2r",
           "title": "Divine Providence, Guidance and Protection",
-          "count": 89
+          "count": 88
         },
         {
           "topicId": "cmve6bzxp037h2qqa6r21k94a",
@@ -1019,7 +889,7 @@
         {
           "topicId": "cmve6c0ej03cl2qqazeswgkww",
           "title": "Christians as joint heirs with Christ",
-          "count": 33
+          "count": 32
         },
         {
           "topicId": "cmve6c0g003d12qqavnsh8rvb",
@@ -1072,22 +942,22 @@
       "subjectId": "cmve6bxww02dc2qqad0wwmf8e",
       "slug": "commerce",
       "name": "Commerce",
-      "count": 4486,
+      "count": 4477,
       "topics": [
         {
           "topicId": "cmve6bxz102ec2qqakyp5odxx",
           "title": "Aids-to-trade",
-          "count": 1108
+          "count": 1107
         },
         {
           "topicId": "cmve6by6m02g62qqahu7tb88y",
           "title": "Elements of Marketing",
-          "count": 613
+          "count": 612
         },
         {
           "topicId": "cmve6bxxx02dq2qqagll1jf9y",
           "title": "Trade",
-          "count": 568
+          "count": 567
         },
         {
           "topicId": "cmve6by3u02fc2qqawc2zaqui",
@@ -1097,12 +967,12 @@
         {
           "topicId": "cmve6bxyc02e22qqaquf5s1sk",
           "title": "Purchase and Sale of Goods",
-          "count": 327
+          "count": 326
         },
         {
           "topicId": "cmve6by4o02fi2qqaqf6ysr7g",
           "title": "Financing Business",
-          "count": 255
+          "count": 253
         },
         {
           "topicId": "cmve6by7902gc2qqaryv8ttls",
@@ -1112,7 +982,7 @@
         {
           "topicId": "cmve6bxxl02dm2qqa911o09xt",
           "title": "Production",
-          "count": 191
+          "count": 189
         },
         {
           "topicId": "cmve6by5y02fw2qqao1iphe7y",
@@ -1132,7 +1002,7 @@
         {
           "topicId": "cmve6by7y02go2qqadjsp0h6g",
           "title": "Business Environment and Social",
-          "count": 123
+          "count": 122
         },
         {
           "topicId": "cmve6bxxb02di2qqaw9zn0jz1",
@@ -1157,40 +1027,168 @@
       ]
     },
     {
+      "subjectId": "cmve6bwcg01p02qqae4vvdvmo",
+      "slug": "geography",
+      "name": "Geography",
+      "count": 4436,
+      "topics": [
+        {
+          "topicId": "cmw979ita0094dnqm97pb7d0d",
+          "title": "Selected economic activities",
+          "count": 459
+        },
+        {
+          "topicId": "cmw979ihs005cdnqm5ufqmdad",
+          "title": "The earth's crust",
+          "count": 442
+        },
+        {
+          "topicId": "cmw979ilf006gdnqmiegi3byo",
+          "title": "Weather and climate",
+          "count": 425
+        },
+        {
+          "topicId": "cmw979iha0054dnqmowy8uy21",
+          "title": "The earth as a planet",
+          "count": 365
+        },
+        {
+          "topicId": "cmw979iub009idnqmqa96e4dd",
+          "title": "Broad outline of Nigeria",
+          "count": 327
+        },
+        {
+          "topicId": "cmw979iks0066dnqmgh8uvsdp",
+          "title": "Water bodies",
+          "count": 309
+        },
+        {
+          "topicId": "cmw979ir3008ednqmb5jp84y9",
+          "title": "Population",
+          "count": 252
+        },
+        {
+          "topicId": "cmw979irv008qdnqmbwiqw8eb",
+          "title": "Settlement",
+          "count": 241
+        },
+        {
+          "topicId": "cmw979iv7009udnqmhcxqwpyz",
+          "title": "Economic and human geography of Nigeria",
+          "count": 230
+        },
+        {
+          "topicId": "cmw979ipd007wdnqmmogaey9y",
+          "title": "Environmental hazards",
+          "count": 187
+        },
+        {
+          "topicId": "cmw979icg003ydnqm08fx1vd7",
+          "title": "Scale and measurement",
+          "count": 148
+        },
+        {
+          "topicId": "cmw979inb0076dnqmjkq4efkd",
+          "title": "Soils",
+          "count": 141
+        },
+        {
+          "topicId": "cmw979ijq005wdnqmuxa7ir4y",
+          "title": "Denudation processes in the tropics",
+          "count": 137
+        },
+        {
+          "topicId": "cmw979imc006wdnqmy55b8zhm",
+          "title": "Vegetation",
+          "count": 117
+        },
+        {
+          "topicId": "cmw979iob007idnqmnm4je4cv",
+          "title": "Environmental resources",
+          "count": 98
+        },
+        {
+          "topicId": "cmw979ivw00a6dnqmf2ce0xop",
+          "title": "ECOWAS",
+          "count": 88
+        },
+        {
+          "topicId": "cmw979idw0048dnqm6ykz07r5",
+          "title": "Map reading and interpretation",
+          "count": 83
+        },
+        {
+          "topicId": "cmw979iik005mdnqmad8yh68r",
+          "title": "Volcanism and earthquakes",
+          "count": 74
+        },
+        {
+          "topicId": "cmw979iem004gdnqmzmre9ved",
+          "title": "Interpretation of statistical data, maps and diagrams",
+          "count": 71
+        },
+        {
+          "topicId": "cmw979iop007odnqmkd3sh3sz",
+          "title": "Environmental interaction",
+          "count": 62
+        },
+        {
+          "topicId": "cmw979iq90084dnqmkq7suusw",
+          "title": "Environmental conservation",
+          "count": 52
+        },
+        {
+          "topicId": "cmw979ige004udnqm0legw969",
+          "title": "Geographic Information System (GIS)",
+          "count": 48
+        },
+        {
+          "topicId": "cmw979if7004kdnqmzqx4empn",
+          "title": "Elementary surveying",
+          "count": 46
+        },
+        {
+          "topicId": "cmw979ibx003udnqm1hhgbdqs",
+          "title": "Maps",
+          "count": 34
+        }
+      ]
+    },
+    {
       "subjectId": "cmuygfgqp0002zqrjjv4dzb0e",
       "slug": "physics",
       "name": "Physics",
-      "count": 4471,
+      "count": 4435,
       "topics": [
         {
           "topicId": "cmve6bu8n00m12qqad8dg976l",
           "title": "Motion",
-          "count": 538
+          "count": 530
         },
         {
           "topicId": "cmve6bui800qx2qqask2qmhvh",
           "title": "Waves",
-          "count": 291
+          "count": 288
         },
         {
           "topicId": "cmve6bupk00ux2qqatxobu70k",
           "title": "Elementary Modern Physics",
-          "count": 257
+          "count": 254
         },
         {
           "topicId": "cmve6buc000o32qqao108wl61",
           "title": "Work, Energy and Power",
-          "count": 233
+          "count": 231
         },
         {
           "topicId": "cmve6buk200s32qqaywkcvnqv",
           "title": "Refraction of Light Through at Plane and Curved Surfaces",
-          "count": 183
+          "count": 182
         },
         {
           "topicId": "cmve6bumk00tb2qqa99ltjy7s",
           "title": "Current Electricity",
-          "count": 163
+          "count": 161
         },
         {
           "topicId": "cmve6bugp00q32qqav54uqra2",
@@ -1200,7 +1198,7 @@
         {
           "topicId": "cmve6bu7t00ld2qqaz950frmw",
           "title": "Measurements and Units",
-          "count": 138
+          "count": 137
         },
         {
           "topicId": "cmve6bu8f00lv2qqaskuyz6i2",
@@ -1208,19 +1206,19 @@
           "count": 134
         },
         {
-          "topicId": "cmve6bud900op2qqahffx1h1v",
-          "title": "Simple Machines",
-          "count": 128
-        },
-        {
           "topicId": "cmve6budy00ox2qqaf79vw35h",
           "title": "Pressure",
-          "count": 127
+          "count": 126
+        },
+        {
+          "topicId": "cmve6bud900op2qqahffx1h1v",
+          "title": "Simple Machines",
+          "count": 125
         },
         {
           "topicId": "cmve6buj100rh2qqayo65qw5v",
           "title": "Characteristics of Sound Waves",
-          "count": 120
+          "count": 119
         },
         {
           "topicId": "cmve6buo100u12qqazy4y32d2",
@@ -1240,17 +1238,17 @@
         {
           "topicId": "cmve6buat00nf2qqa39szdy7v",
           "title": "Equilibrium of Forces",
-          "count": 102
-        },
-        {
-          "topicId": "cmve6bumw00th2qqahnetjqov",
-          "title": "Electrical Energy and Power",
-          "count": 96
+          "count": 98
         },
         {
           "topicId": "cmve6bujm00rx2qqahq84oeck",
           "title": "Reflection of Light at Plane and Curved",
           "count": 96
+        },
+        {
+          "topicId": "cmve6bumw00th2qqahnetjqov",
+          "title": "Electrical Energy and Power",
+          "count": 95
         },
         {
           "topicId": "cmve6buak00n92qqa5nbxw2r3",
@@ -1270,17 +1268,17 @@
         {
           "topicId": "cmve6buf700pj2qqa7j7ds1gk",
           "title": "Quantity of Heat",
-          "count": 89
+          "count": 88
         },
         {
           "topicId": "cmve6bufe00pn2qqaa1crvywp",
           "title": "Change of State",
-          "count": 88
+          "count": 87
         },
         {
           "topicId": "cmve6buhr00qr2qqaci4npy9o",
           "title": "Heat Transfer",
-          "count": 86
+          "count": 85
         },
         {
           "topicId": "cmve6bul800sl2qqaeq7bsdxi",
@@ -1288,14 +1286,14 @@
           "count": 83
         },
         {
-          "topicId": "cmve6bulz00t12qqa6ek7cvnc",
-          "title": "Capacitors",
-          "count": 80
-        },
-        {
           "topicId": "cmve6bubq00nx2qqa4viinr4f",
           "title": "Friction",
           "count": 79
+        },
+        {
+          "topicId": "cmve6bulz00t12qqa6ek7cvnc",
+          "title": "Capacitors",
+          "count": 78
         },
         {
           "topicId": "cmve6bug600pt2qqa5t8hts94",
@@ -1338,13 +1336,13 @@
           "count": 57
         },
         {
-          "topicId": "cmve6bupz00v52qqa32b4wbtw",
-          "title": "Introductory Electronics",
-          "count": 22
-        },
-        {
           "topicId": "cmve6buj900rn2qqai9dzm4nk",
           "title": "Light Energy",
+          "count": 21
+        },
+        {
+          "topicId": "cmve6bupz00v52qqa32b4wbtw",
+          "title": "Introductory Electronics",
           "count": 21
         },
         {
@@ -1368,22 +1366,22 @@
       "subjectId": "cmve6bz4702tn2qqasnn5vix1",
       "slug": "literature-in-english",
       "name": "Literature in English",
-      "count": 4016,
+      "count": 3929,
       "topics": [
         {
           "topicId": "cmve6bz5q02u72qqax5bgxrdp",
           "title": "Poetry",
-          "count": 1393
+          "count": 1367
         },
         {
           "topicId": "cmve6bz5102tz2qqafdagt31z",
           "title": "Prose",
-          "count": 1060
+          "count": 1056
         },
         {
           "topicId": "cmve6bz4d02tp2qqa70uu9pr9",
           "title": "Drama",
-          "count": 1001
+          "count": 967
         },
         {
           "topicId": "cmve6bz6i02uf2qqabzxa8adf",
@@ -1393,7 +1391,7 @@
         {
           "topicId": "cmve6bz6r02uj2qqamtfffd6c",
           "title": "Literary Appreciation",
-          "count": 259
+          "count": 236
         }
       ]
     },
@@ -1624,22 +1622,22 @@
       "subjectId": "cmve6by8j02gr2qqaduwly9gs",
       "slug": "principles-of-accounts",
       "name": "Principles of Accounts",
-      "count": 2779,
+      "count": 2743,
       "topics": [
         {
           "topicId": "cmve6byci02ih2qqarwxwn2py",
           "title": "Final Accounts of a Sole",
-          "count": 464
+          "count": 457
         },
         {
           "topicId": "cmve6by9d02h72qqayfdwvmg5",
           "title": "Principles of Double Entry",
-          "count": 309
+          "count": 306
         },
         {
           "topicId": "cmve6byj502lb2qqacirbi78q",
           "title": "Introduction to Company Accounts",
-          "count": 267
+          "count": 263
         },
         {
           "topicId": "cmve6by8m02gt2qqa75bxihnl",
@@ -1649,12 +1647,12 @@
         {
           "topicId": "cmve6byk402ln2qqarmjecmz1",
           "title": "Public Sector Accounting",
-          "count": 195
+          "count": 191
         },
         {
           "topicId": "cmve6byes02jh2qqac0klc10p",
           "title": "Manufacturing Accounts",
-          "count": 172
+          "count": 168
         },
         {
           "topicId": "cmve6bye302j52qqad41bqu81",
@@ -1664,7 +1662,7 @@
         {
           "topicId": "cmve6byfe02jr2qqapxorf5lq",
           "title": "Accounts of Not-For-Profit-Making",
-          "count": 145
+          "count": 142
         },
         {
           "topicId": "cmve6byih02kx2qqaip2sm6ox",
@@ -1674,7 +1672,7 @@
         {
           "topicId": "cmve6bydp02ix2qqa449owx5u",
           "title": "Control Accounts",
-          "count": 129
+          "count": 128
         },
         {
           "topicId": "cmve6bykw02m52qqa0wrj8w2z",
@@ -1684,12 +1682,12 @@
         {
           "topicId": "cmve6bybr02i52qqakuq3axl8",
           "title": "Bank Transactions and Reconciliation",
-          "count": 112
+          "count": 110
         },
         {
           "topicId": "cmve6byax02hx2qqauy2e68lz",
           "title": "Cash Book",
-          "count": 106
+          "count": 103
         },
         {
           "topicId": "cmve6byhr02kn2qqaivtylq0x",
@@ -1699,17 +1697,17 @@
         {
           "topicId": "cmve6bygk02kb2qqaryiyg19y",
           "title": "Branch Accounts",
-          "count": 80
+          "count": 79
         },
         {
           "topicId": "cmve6byg302k12qqapgp04k6y",
           "title": "Departmental Accounts",
-          "count": 77
+          "count": 75
         },
         {
           "topicId": "cmve6byd902ip2qqagwoxvdyj",
           "title": "Stock Valuation",
-          "count": 19
+          "count": 17
         },
         {
           "topicId": "cmve6byad02hn2qqaw8dxaxgh",
@@ -1722,12 +1720,12 @@
       "subjectId": "cmve6bvts01gt2qqadpwdolsk",
       "slug": "computer-studies",
       "name": "Computer Studies",
-      "count": 2255,
+      "count": 2248,
       "topics": [
         {
           "topicId": "cmve6bvuh01hd2qqa5cwt962w",
           "title": "Overview of Computing Systems",
-          "count": 538
+          "count": 536
         },
         {
           "topicId": "cmve6bvvp01i92qqa384ofhl0",
@@ -1737,7 +1735,7 @@
         {
           "topicId": "cmve6bvv501hx2qqa974qidx0",
           "title": "Word Processing package",
-          "count": 126
+          "count": 124
         },
         {
           "topicId": "cmve6bvuv01hp2qqa36bfwthc",
@@ -1802,7 +1800,7 @@
         {
           "topicId": "cmve6bw4p01n12qqa71tlrwpp",
           "title": "Programming Language Structure",
-          "count": 55
+          "count": 54
         },
         {
           "topicId": "cmve6bw3e01mj2qqa8dhu5390",
@@ -1865,13 +1863,13 @@
           "count": 21
         },
         {
-          "topicId": "cmve6bvxo01jd2qqa2ho521tq",
-          "title": "Web Design Package",
-          "count": 17
-        },
-        {
           "topicId": "cmve6bw5s01nl2qqa03oltmsv",
           "title": "System Development Life Cycle (SDLC)",
+          "count": 15
+        },
+        {
+          "topicId": "cmve6bvxo01jd2qqa2ho521tq",
+          "title": "Web Design Package",
           "count": 15
         },
         {
@@ -2086,7 +2084,7 @@
       "subjectId": "cmve6bwhf01q12qqaqeglj3mq",
       "slug": "home-economics",
       "name": "Home Economics",
-      "count": 771,
+      "count": 770,
       "topics": [
         {
           "topicId": "cmve6bwsg01vt2qqa3cmxxkx4",
@@ -2126,7 +2124,7 @@
         {
           "topicId": "cmve6bwra01v52qqad64zogod",
           "title": "Scientific methods in Foods and Nutrition",
-          "count": 42
+          "count": 41
         },
         {
           "topicId": "cmve6bwqm01uv2qqa6frixf0y",
@@ -2154,7 +2152,7 @@
       "subjectId": "cmve6bwvs01xq2qqa4as4b230",
       "slug": "physical-and-health-education",
       "name": "Physical and Health Education",
-      "count": 742,
+      "count": 740,
       "topics": [
         {
           "topicId": "cmve6bxdz024e2qqaeo0lvmah",
@@ -2204,7 +2202,7 @@
         {
           "topicId": "cmve6bx2301yu2qqaxzrl8esu",
           "title": "Nervous System and Sense organs",
-          "count": 30
+          "count": 29
         },
         {
           "topicId": "cmve6bxgd025i2qqajtnvw3hz",
@@ -2214,7 +2212,7 @@
         {
           "topicId": "cmw979izc00audnqmu6xk1jjg",
           "title": "Nutrition",
-          "count": 24
+          "count": 23
         },
         {
           "topicId": "cmw979j2s00bcdnqmvmck2el4",
@@ -2475,7 +2473,7 @@
       "subjectId": "cmve6c1sn03un2qqa1rwyyl6n",
       "slug": "french",
       "name": "French",
-      "count": 206,
+      "count": 205,
       "topics": [
         {
           "topicId": "cmve6c1sx03ut2qqawbcba5me",
@@ -2485,7 +2483,7 @@
         {
           "topicId": "cmw992mfm00463c6ffnxw4iys",
           "title": "Structure of written French: basic processes in language structure",
-          "count": 40
+          "count": 39
         },
         {
           "topicId": "cmw992mh9004i3c6fescra80a",
