@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 14809,
-    "remainingToLabel": 58857,
+    "manuallyLabeled": 18638,
+    "remainingToLabel": 55028,
     "batchFiles": 52,
-    "wrongSubjectFlags": 157
+    "wrongSubjectFlags": 190
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -147,12 +147,12 @@
       "subjectCode": "COM",
       "netNewQuestions": 3829,
       "skippedAlreadyInEduprep": 701,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 3829,
       "batchFiles": [
         "batches/COM-batch-001.json",
         "batches/COM-batch-002.json"
       ],
-      "remainingToLabel": 3829
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "AGR",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T13:44:08.300000+00:00"
+  "updatedAt": "2026-12-29T13:49:08.952990+00:00"
 }

@@ -864,6 +864,204 @@
     "stemPreview": "The total number of people occupying a particular place at a particular time is census"
   },
   {
+    "id": "q_com_6279efe5-766",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies (ICT video conferencing tools)",
+    "stemPreview": "Video conferencing tools are examples of ICT used mainly for"
+  },
+  {
+    "id": "q_com_eb238233-e11",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies (computer access password/security)",
+    "stemPreview": "To meet security requirement before gaining access to data, a computer operator supplies"
+  },
+  {
+    "id": "q_com_fa9fff33-1ed",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies (application software: CorelDraw/AutoCAD/database/WordPerfect)",
+    "stemPreview": "The type of computer application software used mainly for management information is"
+  },
+  {
+    "id": "q_com_b2ecfd7d-cc6",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Principles of Accounts (trading, profit & loss account treatment of carriage outward)",
+    "stemPreview": "In trading, profit and loss account, carriage outward is"
+  },
+  {
+    "id": "q_com_17d1f412-d7e",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies (computer hardware components)",
+    "stemPreview": "The physical components of a computer system refers to the"
+  },
+  {
+    "id": "q_com_4a768ee6-d9f",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies (HTML mark-up language)",
+    "stemPreview": "A predominant mark-up language for web pages is"
+  },
+  {
+    "id": "q_com_0a9cc895-e16",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies (intranet vs extranet)",
+    "stemPreview": "Intranet differs from extranet in that the former"
+  },
+  {
+    "id": "q_com_bdb19bfe-d54",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "BROKEN: truncated question stem (missing what software generates)",
+    "stemPreview": "Which software program can be used to generate"
+  },
+  {
+    "id": "q_com_46f9087c-6b2",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies (characteristics of electronic computers)",
+    "stemPreview": "Electronic computers differ from human beings in that they process data and minimize errors in a"
+  },
+  {
+    "id": "q_com_b38a0467-293",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "BROKEN: missing diagram (asks what v represents)",
+    "stemPreview": "What does v represent?"
+  },
+  {
+    "id": "q_com_0cf862f2-350",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "BROKEN: missing diagram (asks what iv represents in branches)",
+    "stemPreview": "As the branches indicate, iv is"
+  },
+  {
+    "id": "q_com_5091e748-4a0",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies (classification of computers)",
+    "stemPreview": "Which of the following best describes the classification of computers?"
+  },
+  {
+    "id": "q_com_5cb7d9d5-8b2",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies (types of computers in offices)",
+    "stemPreview": "The type of computer commonly found in offices is"
+  },
+  {
+    "id": "q_com_502b4e29-5d6",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies (computer output unit)",
+    "stemPreview": "The unit through which results of a processed data are displayed is the"
+  },
+  {
+    "id": "q_com_9b65627b-e1c",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "BROKEN: missing scenario/figures for Mr. N fire insurance calculation",
+    "stemPreview": "If Mr. N takes a fire insurance policy with average clause, his compensation will be"
+  },
+  {
+    "id": "q_com_12ccb908-249",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies (classification of digital computers)",
+    "stemPreview": "Digital computer is divided into"
+  },
+  {
+    "id": "q_com_6e672481-3a1",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Economics (direct tax / public finance)",
+    "stemPreview": "Which of these is a direct tax?"
+  },
+  {
+    "id": "q_com_03aa7514-3c5",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Economics (ceteris paribus)",
+    "stemPreview": "The term 'ceteris paribus' in economics means:"
+  },
+  {
+    "id": "q_com_6db8c4d6-37d",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Economics (demand and supply price determination)",
+    "stemPreview": "When demand rises and supply is constant, price will:"
+  },
+  {
+    "id": "q_com_c6115d69-c99",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Economics (perfect competition market structure)",
+    "stemPreview": "A market where there are many sellers of identical products is:"
+  },
+  {
+    "id": "q_com_d4017729-7df",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Economics (law of demand)",
+    "stemPreview": "The law of demand states that as price rises, quantity demanded:"
+  },
+  {
+    "id": "q_com_002f28fb-1d8",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Economics: unemployment rate calculation",
+    "stemPreview": "In a community in Ekiti State, 8,000 people are employed and 2,000 people are unemployed but actively looking for work. What is the unemploy"
+  },
+  {
+    "id": "q_com_4096fab9-e5e",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Principles of Accounts: business entity accounting principle",
+    "stemPreview": "Chinelo sets up a small bakery in Owerri and hires family members to help. She keeps personal and business receipts in the same notebook and"
+  },
+  {
+    "id": "q_com_86861992-377",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Accounting concept (going concern), belongs to Principles of Accounts",
+    "stemPreview": "The going concern concept assumes that a business will?"
+  },
+  {
+    "id": "q_com_1decf2da-7e4",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "BROKEN: missing trading account/data for cost of goods sold",
+    "stemPreview": "What is the cost of goods sold?"
+  },
+  {
+    "id": "q_com_2ae92614-aec",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "BROKEN: missing data/table for Amura Ajita rate of turnover",
+    "stemPreview": "What is the rate of turnover of Amura Ajita’s business?"
+  },
+  {
+    "id": "q_com_c75ac627-82b",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Economics question (inferior/Giffen good demand behavior)",
+    "stemPreview": "lf the price of a good falls and the demand for that good also fall, then that good is ____________"
+  },
+  {
+    "id": "q_com_306e7a5a-6af",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Economics question (definition of national income)",
+    "stemPreview": "National income is"
+  },
+  {
+    "id": "q_com_96bb7e6b-715",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Computer Studies question (disadvantage of mainframe computer)",
+    "stemPreview": "A major disadvantage of the mainframe computer is its ____________"
+  },
+  {
+    "id": "q_com_a14602d1-779",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "Principles of Accounts question (balance sheet)",
+    "stemPreview": "Which of the following shows the financial position of a business on a given date?"
+  },
+  {
+    "id": "q_com_97c1a8c1-812",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "BROKEN: options do not match stem (communication options for department stores question)",
+    "stemPreview": "UTC, kingsway Stores and Leventis Stores are typical examples of?"
+  },
+  {
+    "id": "q_com_2ad31dce-2b3",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "BROKEN: missing invoiced amount in stem",
+    "stemPreview": "A parcel of shoes valued at N2,000 only. Which of the following would be used by the seller to correct this error?"
+  },
+  {
+    "id": "q_com_57df637b-66a",
+    "currentSubjectCode": "COM",
+    "wrongSubject": "BROKEN: options D and E belong to next reinsurance question",
+    "stemPreview": "Which of the following is not one of the aims of indigenization? To"
+  },
+  {
     "id": "q_csc_29d30ddf-76a",
     "currentSubjectCode": "CSC",
     "wrongSubject": "Broken: missing HTML tag name in stem",
