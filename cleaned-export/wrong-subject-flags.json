@@ -678,6 +678,870 @@
     "stemPreview": "Which of the following is a regulatory body of the financial system?"
   },
   {
+    "id": "q_bio_d33a688f-19e",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: two questions merged by OCR",
+    "stemPreview": "7.56 If the Fl generation allows for self-poll'nation, what will be the genotypic ratio of the offspring? c Ouestion log The resemblance of "
+  },
+  {
+    "id": "q_bio_6b73d227-a14",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing parental cross context",
+    "stemPreview": "What is the phenotype of the offspring produced in Fl ? 3.13"
+  },
+  {
+    "id": "q_bio_079fc902-d55",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing cell diagram",
+    "stemPreview": "Which of the labelled parts of the cell contains ribonucleic acid?"
+  },
+  {
+    "id": "q_bio_10a4a1fe-619",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing cell diagram",
+    "stemPreview": "Which structure is known as the powerhouse of the cell?"
+  },
+  {
+    "id": "q_bio_9ec65714-808",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing cell diagram",
+    "stemPreview": "Which of the following structures is associated with aerobic respiration?"
+  },
+  {
+    "id": "q_bio_f5a0837a-234",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing cell diagram",
+    "stemPreview": "The organelle responsible for heredity is"
+  },
+  {
+    "id": "q_bio_0235859d-b26",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing organism diagram",
+    "stemPreview": "The organism above is? 75.0"
+  },
+  {
+    "id": "q_bio_9322a494-6d5",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Agricultural Science: crop disease (Tikka on groundnut)",
+    "stemPreview": "Tikka disease is related with the crop:"
+  },
+  {
+    "id": "q_bio_8332f6c5-fa3",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing/garbled biome rainfall table",
+    "stemPreview": "45 32 30 15 300 2.200 800 RainlåJl 300 2,200 800 use the table to answer the questiom Which of the zones is likely to be a desert?"
+  },
+  {
+    "id": "q_bio_16e6d59a-ca7",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing organism diagram",
+    "stemPreview": "•a: 391 a The above organism can be classified under which phylum in the animal kingdom"
+  },
+  {
+    "id": "q_bio_fee9c67a-9a5",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing chick egg diagram",
+    "stemPreview": "5 6 Which parts provides food for the developing chick?"
+  },
+  {
+    "id": "q_bio_69498081-7dd",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram of represented organisms I-IV",
+    "stemPreview": "23.9 Used for 15m Which of the organisms represented are notable agricultural pests?"
+  },
+  {
+    "id": "q_bio_02e3cd9b-6a5",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram of beak structure",
+    "stemPreview": "Copy link Download Offline App The beak structure of the organism is best adapted for?"
+  },
+  {
+    "id": "q_bio_6ef2fd0a-d5f",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram referring to iii",
+    "stemPreview": "The adult form of iii is a vector of 87.0 11"
+  },
+  {
+    "id": "q_bio_34876420-6aa",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing graph showing interaction of P. caudatum over time",
+    "stemPreview": "The type of interaction shown is referred to as P. caudatum Time(days)"
+  },
+  {
+    "id": "q_bio_16646ceb-875",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram referring to organism IV",
+    "stemPreview": "An economic importance of the organism represented by IV is that 87.0 11"
+  },
+  {
+    "id": "q_bio_7686d87d-105",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing graph/table of organism growth vs temperature",
+    "stemPreview": "The optimum temperature for the growth of the organism is"
+  },
+  {
+    "id": "q_bio_cb753362-4ea",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram referring to part labeled IV",
+    "stemPreview": "The part labeled IV is responsible for"
+  },
+  {
+    "id": "q_bio_d1904eee-f28",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram of animals",
+    "stemPreview": "The type of protective adaptation exhibited by the animals is"
+  },
+  {
+    "id": "q_bio_22dc4535-573",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing table of humidity zones",
+    "stemPreview": "45 32 30 15 Use the table below to answer the question. High relative humidity will be expected in Zones"
+  },
+  {
+    "id": "q_bio_7e6bb1c7-923",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing correct option Heart (Liver duplicated)",
+    "stemPreview": "The organ situated in the pericardial cavity of a mammal is the"
+  },
+  {
+    "id": "q_bio_8ece4691-9fd",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram illustrating variation",
+    "stemPreview": "The variation illustrated is"
+  },
+  {
+    "id": "q_bio_d4fa1023-0f4",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram of organism above",
+    "stemPreview": "76.0 pum y' Jl Candidates • Schools - Centres • Resellers The organism above can be found in"
+  },
+  {
+    "id": "q_bio_a1d0d03d-06e",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram/list of vertebrates I-IV",
+    "stemPreview": "the order of evolutionary adlvancement to the above vertebrates is"
+  },
+  {
+    "id": "q_bio_ef640b04-13f",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Use of English synonym question",
+    "stemPreview": "Choose the word nearest in meaning to 'abundant':"
+  },
+  {
+    "id": "q_bio_7321b19c-cda",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Use of English spelling question",
+    "stemPreview": "Choose the correctly spelt word:"
+  },
+  {
+    "id": "q_bio_c00abeb5-985",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Mathematics radical/square root evaluation",
+    "stemPreview": "If a = 3 and b = 4, find √(a² + b²)."
+  },
+  {
+    "id": "q_bio_b1ff63d3-420",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Mathematics mean calculation",
+    "stemPreview": "Find the mean of 4, 8, 12, 16."
+  },
+  {
+    "id": "q_bio_bce285c6-fda",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Use of English pronoun/word class question",
+    "stemPreview": "Choose the word that is a pronoun:"
+  },
+  {
+    "id": "q_bio_1fafb41c-3d6",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Physics: natural sources of energy",
+    "stemPreview": "Which of the following is NOT a natural source of energy ?"
+  },
+  {
+    "id": "q_bio_a822587e-401",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Geography: layers of the atmosphere",
+    "stemPreview": "Which division is NOT part of the atmosphere?"
+  },
+  {
+    "id": "q_bio_6e8a37fa-47c",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Physics: modes of heat transfer",
+    "stemPreview": "The sun rays reach the earth’s surface by ____________"
+  },
+  {
+    "id": "q_bio_bac5018b-00d",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Agricultural Science: crop diseases",
+    "stemPreview": "Stunted growth and reduced yield in cassava plant is as a result of a disease called ____________"
+  },
+  {
+    "id": "q_bio_a340a96b-ed8",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Agricultural Science: crop classification",
+    "stemPreview": "Cotton is an example of a/an crop"
+  },
+  {
+    "id": "q_bio_502de9a1-6fa",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Agricultural Science: crop pests",
+    "stemPreview": "Mealy bugs are pests of ____________"
+  },
+  {
+    "id": "q_bio_190d9129-a7f",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Agricultural Science: cropping systems",
+    "stemPreview": "The practice of growing more than one type of crop on the same plot of land is called ____________"
+  },
+  {
+    "id": "q_bio_10a66fcd-f70",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Physics: sources of light energy",
+    "stemPreview": "An example of a natural source of light energy is ____________"
+  },
+  {
+    "id": "q_bio_b00c43f8-5c9",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "Agricultural Science: crop diseases",
+    "stemPreview": "Which of the following crop diseases is caused by a fungus?"
+  },
+  {
+    "id": "q_bio_6b1d70ba-714",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing glycolysis equation",
+    "stemPreview": "The equation below represents the process of glycolysis X in the equation represents"
+  },
+  {
+    "id": "q_bio_e45cc1a2-3c2",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing bird beak diagrams",
+    "stemPreview": "Study the diagrams below carefully and use them to answer this qusetion. What is the likely food of the bird in I?"
+  },
+  {
+    "id": "q_bio_8508de4c-4ea",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing bird beak diagrams",
+    "stemPreview": "Study the diagrams below carefully and use them to answer this qusetion. The food of the bird in II is"
+  },
+  {
+    "id": "q_bio_881c8c0a-24b",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing referenced substance list I-V",
+    "stemPreview": "Which of the substance constitute domestic waste?"
+  },
+  {
+    "id": "q_bio_cd21e12a-c2a",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagrams",
+    "stemPreview": "Study the diagrams below and answer this question. Which of the following statements about the diagrams is correct ?"
+  },
+  {
+    "id": "q_bio_e56ba181-1e3",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagrams",
+    "stemPreview": "Study the diagrams below and answer this question. A decrease in the number of II will result in"
+  },
+  {
+    "id": "q_bio_458d964f-cdc",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing dentition diagram",
+    "stemPreview": "The diagrams below are illustrations of the dentition of an organism. Study them and answer this question. The dentition belongs to a"
+  },
+  {
+    "id": "q_bio_b898b972-420",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing experimental set-up diagram",
+    "stemPreview": "The diagrams below are illustration of an experimental set-up to demonstrate a type of tropic response in plants. Study them and answer ques"
+  },
+  {
+    "id": "q_bio_6f326236-3c6",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing root system diagrams",
+    "stemPreview": "The classes of plants the root systems in diagrams I and II below represent respectively are"
+  },
+  {
+    "id": "q_bio_2e51de0e-d15",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing pyramid of energy diagram",
+    "stemPreview": "In the pyramid of energy illustrated below, the organism with the least amount of transferred energy is"
+  },
+  {
+    "id": "q_bio_fdaaf527-431",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing plant diagram",
+    "stemPreview": "The plant is a"
+  },
+  {
+    "id": "q_bio_12276bf8-8cf",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing potometer set-up diagram",
+    "stemPreview": "The set-up directly measures"
+  },
+  {
+    "id": "q_bio_60592794-2c2",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing potometer set-up diagram",
+    "stemPreview": "The set-up can measure comparatively the rate of"
+  },
+  {
+    "id": "q_bio_5095fc57-09f",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing organ diagram",
+    "stemPreview": "Which is the ma function of the organ ?"
+  },
+  {
+    "id": "q_bio_85d9d14f-8ed",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing experimental set-up diagram",
+    "stemPreview": "The lime water in container C turned milky because"
+  },
+  {
+    "id": "q_bio_be889d45-8a4",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled heart diagram",
+    "stemPreview": "Why is the part labelled 5 thicker than 6?"
+  },
+  {
+    "id": "q_bio_a19e442e-7ef",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled heart diagram",
+    "stemPreview": "Which of the labelled parts is the venga caval opening?"
+  },
+  {
+    "id": "q_bio_2b6ca533-4b1",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled seed diagram",
+    "stemPreview": "The testa"
+  },
+  {
+    "id": "q_bio_f5a9d344-787",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled seed diagram",
+    "stemPreview": "Reserved food materials is"
+  },
+  {
+    "id": "q_bio_ba17d7bb-ac9",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled ovule diagram",
+    "stemPreview": "The correct figured sequence for the following labeled parts (stigma, ovary wall, embryo sac, integument and micropyle) is"
+  },
+  {
+    "id": "q_bio_b4022450-a9c",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled ovule diagram",
+    "stemPreview": "Which of the structure becomes the seed coat after fertilization?"
+  },
+  {
+    "id": "q_bio_abc5f2e3-58b",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled plant tissue diagram",
+    "stemPreview": "The main function of 6 is to"
+  },
+  {
+    "id": "q_bio_5568ec57-e8e",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled plant tissue diagram",
+    "stemPreview": "The main function of 4 is to"
+  },
+  {
+    "id": "q_bio_561ba9e3-290",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled egg diagram",
+    "stemPreview": "The young chick is formed from"
+  },
+  {
+    "id": "q_bio_be0036ed-19f",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled egg diagram",
+    "stemPreview": "Which parts provide food for the developing chick?"
+  },
+  {
+    "id": "q_bio_0055c77e-95b",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled kidney diagram",
+    "stemPreview": "Bowman's capsule is located in the part labeled"
+  },
+  {
+    "id": "q_bio_a3854214-d01",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled nephron diagram",
+    "stemPreview": "Re-absorption of useful materials takes place in the part labelled"
+  },
+  {
+    "id": "q_bio_cfbba682-9cc",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled maize diagram",
+    "stemPreview": "Which of the labelled parts will develop into a new maize plant?"
+  },
+  {
+    "id": "q_bio_aebd1543-6dc",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled maize diagram",
+    "stemPreview": "The structure labelled 1 is the"
+  },
+  {
+    "id": "q_bio_11a83df6-28c",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled maize diagram",
+    "stemPreview": "The main function of the structure labelled 2 is to"
+  },
+  {
+    "id": "q_bio_5b748f1d-437",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "First aid for snake bite belongs in Physical and Health Education",
+    "stemPreview": "If a person is bitten by a snake on the leg, it is advisable for him to"
+  },
+  {
+    "id": "q_bio_a50c6285-afe",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing flower diagram",
+    "stemPreview": "The flower shown above is"
+  },
+  {
+    "id": "q_bio_b33e7e95-a07",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing table/diagram for plants R-U",
+    "stemPreview": "Which of the plants is likely to have broad leaves and thin cuticle"
+  },
+  {
+    "id": "q_bio_d4da305b-2ad",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing table/diagram for plants R-U",
+    "stemPreview": "Which of the plants is likely to be desert species?"
+  },
+  {
+    "id": "q_bio_1bf5fffd-5f4",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing parasite life cycle diagram",
+    "stemPreview": "At what stage in this cycle can man be infected?"
+  },
+  {
+    "id": "q_bio_89519d0c-776",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing parasite life cycle diagram",
+    "stemPreview": "Which stage is found in the muscle of an infected pig?"
+  },
+  {
+    "id": "q_bio_ee803e15-3ba",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing habitats diagram/table",
+    "stemPreview": "In which of the habitats will plants show xeromorphic features most prominently?"
+  },
+  {
+    "id": "q_bio_22b328b7-0b0",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing ecological profile diagram",
+    "stemPreview": "Which ecological factor exerts the greatest influence on the structure of the profiles?"
+  },
+  {
+    "id": "q_bio_c677f3e1-7e1",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled jaw/dentition diagram",
+    "stemPreview": "Which of the structure is the molar?"
+  },
+  {
+    "id": "q_bio_7f940eb1-32c",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled jaw/dentition diagram",
+    "stemPreview": "What is the function of 3?"
+  },
+  {
+    "id": "q_bio_d00f8ef0-8e0",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled skeleton/joint diagram",
+    "stemPreview": "The type of joint at the point labelled 5 is the"
+  },
+  {
+    "id": "q_bio_63fd1e8f-0e9",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled skeleton/joint diagram",
+    "stemPreview": "Which of the labelled bone is the ulna?"
+  },
+  {
+    "id": "q_bio_af98e10f-82e",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled skeleton/joint diagram",
+    "stemPreview": "What is the name of the structure labelled 2?"
+  },
+  {
+    "id": "q_bio_26fe0779-1f6",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled arthropod diagram",
+    "stemPreview": "Which of the labelled parts is used for feeling?"
+  },
+  {
+    "id": "q_bio_27df8ccc-03c",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled arthropod diagram",
+    "stemPreview": "The structure labelled 2 is the"
+  },
+  {
+    "id": "q_bio_7908054d-894",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing labelled cell diagram",
+    "stemPreview": "Which structure is known as the power house of the cell?"
+  },
+  {
+    "id": "q_bio_bc72eaa9-02e",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "Use the list of ecological constituents below to answer the question below"
+  },
+  {
+    "id": "q_bio_41812bfe-c84",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "Use the list of ecological constituents below to answer the question below"
+  },
+  {
+    "id": "q_bio_441b5406-55d",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "Use the list of biomes below to answer the question below"
+  },
+  {
+    "id": "q_bio_8df1d9c3-977",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "Ecological ZoneTemperature (oC)Rainfall (mm)I45300II322000III302200IV15800"
+  },
+  {
+    "id": "q_bio_0d482c0b-638",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/missing question and options",
+    "stemPreview": "Ecological Zone Temperature (oC) Rainfall (mm)"
+  },
+  {
+    "id": "q_bio_a64ffbca-f45",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "I. Rattus rattus II. Agama agama III. Bufo regularis IV. tilipia zilli"
+  },
+  {
+    "id": "q_bio_83f9c62f-261",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "Mass of crucible = 10g"
+  },
+  {
+    "id": "q_bio_90fcbae9-d19",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "I. Onchocerciasis"
+  },
+  {
+    "id": "q_bio_187cbac0-4cf",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "I. Stomata → Spirogyro II. Alveoli → Earthworm III. Malpighian tubule → Mammal IV. Contractile vacuole → Protozoa."
+  },
+  {
+    "id": "q_bio_cd2d81f7-f6f",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "I. Adoption of appropriate nocturnal habits ll. Burrowing lll. Adjusting their internal body temperature. IV Possession of many sweat pores."
+  },
+  {
+    "id": "q_bio_47fb082f-b04",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "Use the following information to answer the question below."
+  },
+  {
+    "id": "q_bio_caab1bca-57d",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/missing question and options",
+    "stemPreview": "In an experiment to determine the percentage of humus and water in a soil sample, the following results were obtained"
+  },
+  {
+    "id": "q_bio_96dd28ab-ee8",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "Use the diagram below to answer the question that follow:"
+  },
+  {
+    "id": "q_bio_1f03f22b-b4c",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "I. High birth rate and high immigration rate"
+  },
+  {
+    "id": "q_bio_e51d35cd-853",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/missing options",
+    "stemPreview": "I. Rattus rattus. Il. Agama agama III. Bufo regularis IV. Tilapia zillii"
+  },
+  {
+    "id": "q_bio_532d50ae-9dd",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/missing question and options",
+    "stemPreview": "Mass of a crucible = 10g,"
+  },
+  {
+    "id": "q_bio_28b71728-551",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "I. Stomata --> Spirogyra"
+  },
+  {
+    "id": "q_bio_77026313-791",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted/truncated options",
+    "stemPreview": "Most fishes do not sink in water because of the presences of:"
+  },
+  {
+    "id": "q_bio_f3ffb1a8-abc",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing numbered list I-V of pollutants",
+    "stemPreview": "The atmosphere can be polluted by"
+  },
+  {
+    "id": "q_bio_15dc53f0-2e7",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing numbered list I-V of domestic waste",
+    "stemPreview": "Which of the substances constitute domestic waste?"
+  },
+  {
+    "id": "q_bio_57a48531-517",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing procedure steps I-II for food test",
+    "stemPreview": "Why did the student add the dilute hydrochloric acid to the sugar solution in step II? To"
+  },
+  {
+    "id": "q_bio_098e288f-885",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing procedure steps I-II for food test",
+    "stemPreview": "What is the importance of step II in the testing process? To"
+  },
+  {
+    "id": "q_bio_93a1bf46-ba1",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing passage about patients X and Y blood transfusion",
+    "stemPreview": "Patients X and Y were likely transferred with blood of genotype"
+  },
+  {
+    "id": "q_bio_7caddb5d-28d",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing passage about patient X symptom",
+    "stemPreview": "What should the hospital have done to prevent patient X from showing the symptom described above? Patient X should have"
+  },
+  {
+    "id": "q_bio_a41fab73-738",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram/list of plants I-V",
+    "stemPreview": "The plants best adapted for life in the desert are"
+  },
+  {
+    "id": "q_bio_00f3eac0-a93",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram/list I-V",
+    "stemPreview": "The rate of transportation will be highest In"
+  },
+  {
+    "id": "q_bio_84ea60f6-b94",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing mitosis diagram",
+    "stemPreview": "This stage of mitosis is characterized by the"
+  },
+  {
+    "id": "q_bio_d608e007-0db",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing breathing mechanism diagrams I and II",
+    "stemPreview": "The set-up in diagrams I and II illustrate breathing mechanisms in mammals\n(a) Name the structures in mammals that are equivalent in functio"
+  },
+  {
+    "id": "q_bio_490a8c32-60a",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing excretory structure diagram A-D",
+    "stemPreview": "(a) Name the parts labelled A, B, C and D\n(b) What is the significance of the relative size of B and C?\n(c) Name the structures in: (i) Amoe"
+  },
+  {
+    "id": "q_bio_439a4c76-0d3",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing practical specimens A and B",
+    "stemPreview": "(a) identify specimens A and B (b) (i) Name the group or class of animals to which each specimen belongs (ii) State the location of specimen"
+  },
+  {
+    "id": "q_bio_c82dec47-3d5",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing alimentary canal diagrams I and II",
+    "stemPreview": "Diagram 1 is a drawing showing the alimentary canal of a mammal. Study the diagram carefully\n(a) Name the structure labelled A to J\n(b) What"
+  },
+  {
+    "id": "q_bio_7916cfd1-cc4",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing ecosystem diagram",
+    "stemPreview": "What phenomenon in ecosystem does the diagram illustrate?"
+  },
+  {
+    "id": "q_bio_7a33556a-16a",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing eye diagram",
+    "stemPreview": "The light - sensitive layer is labelled"
+  },
+  {
+    "id": "q_bio_223bcba2-2fd",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing practical specimens A, B, C",
+    "stemPreview": "You are provided with specimens A, B and C (a) identify specimens A, B and C without reason.\n(b) Make a labelled drawing 6-8 cm long of the "
+  },
+  {
+    "id": "q_bio_0d528b86-7d8",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing practical specimens D, E, F",
+    "stemPreview": "Specimen D:\n(a) identify specimen D without giving reason\n(b) (i) State two observable features of specimen D which indicate its mode of nut"
+  },
+  {
+    "id": "q_bio_e2664857-6be",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing reproductive diagram",
+    "stemPreview": "The gamete is produced in the structure labelled"
+  },
+  {
+    "id": "q_bio_e4f08572-b1b",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing vertebra diagram",
+    "stemPreview": "What type of vertebra is represented in the diagram?"
+  },
+  {
+    "id": "q_bio_4e32cd42-6f3",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: truncated question stem",
+    "stemPreview": "(a) List three features which are essential for cross-pollination to take place (b) State three characteristics"
+  },
+  {
+    "id": "q_bio_e702bbdd-cf9",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing practical specimens A-D",
+    "stemPreview": "Study specimens A,B, C and D carefully (a) ldentify specimens A and B without reason (b) Name the organism responsible for the damage observ"
+  },
+  {
+    "id": "q_bio_b01abe45-5a3",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing practical specimens E-H",
+    "stemPreview": "(a) ldentify specimens E, F, G and H without reason (b) Name one excretory organ found in each o specimens E, F, G and H (c) (i) State the h"
+  },
+  {
+    "id": "q_bio_2825e637-b1c",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing practical specimens I and J",
+    "stemPreview": "Specimens I and J are cross-sections of two plants whose cut ends were dipped in red ink or eosin (red dye) for at least 6 hours (a) Observe"
+  },
+  {
+    "id": "q_bio_1b87b5ad-072",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing root system diagrams I and II",
+    "stemPreview": "The classes of plants the root systems in diagrams I and II above represent respectively are______________"
+  },
+  {
+    "id": "q_bio_3e9c676c-000",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing longitudinal section of flower diagram",
+    "stemPreview": "The diagram aboveis an illustration of the longitudinal section of a flower. Study it and answer this question\nWhich part of the flower is r"
+  },
+  {
+    "id": "q_bio_921d4554-a91",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing flower diagram I-VI",
+    "stemPreview": "The essential parts of the flower are labelled_______"
+  },
+  {
+    "id": "q_bio_51638f00-914",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing pyramid of energy diagram",
+    "stemPreview": "In the pyramid of energy illustrated above, the organism with the least amount of transferred energy is___________"
+  },
+  {
+    "id": "q_bio_184f54ce-b79",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing diagram/description of process",
+    "stemPreview": "The process is called_______"
+  },
+  {
+    "id": "q_bio_f07ff74f-157",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing potometer experimental set-up diagram",
+    "stemPreview": "The diagram is an illustration of an experimental set-up. Study it and answer the question.\nThe set-up directly measures"
+  },
+  {
+    "id": "q_bio_cfde2f80-7a6",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing fruit section diagrams X and Y",
+    "stemPreview": "The diagrams below are illustrations of different sections of a particular fruit. Study them and answer questions2 and 3\nThe sections in X a"
+  },
+  {
+    "id": "q_bio_a2b87be1-d7b",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing fruit section diagrams X and Y",
+    "stemPreview": "The diagrams below are illustrations of different sections of a particular fruit. Study them and answer questions2 and 3\nThe fruit that has "
+  },
+  {
+    "id": "q_bio_874a2575-f30",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing domestic fowl comb diagrams",
+    "stemPreview": "The diagrams above are illustrations of types of comb found in domestic fowl. Study them and answer this question.\nThe types of comb show ?"
+  },
+  {
+    "id": "q_bio_57025d52-ce4",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing domestic fowl comb diagrams",
+    "stemPreview": "The diagrams above are illustrations of types of comb found in domestic fowl. Study them and answer this question.\nWhichfactor is most likel"
+  },
+  {
+    "id": "q_bio_e20e3e58-e21",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing practical specimens L and M",
+    "stemPreview": "Study specimens L and M and answer questions 4(a) to 4(e).\nSpecimen L:\nSpecimen M:\n(a) Classify each of specimens L and M into its: (i) Phyl"
+  },
+  {
+    "id": "q_bio_ba810b9d-6f5",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing transverse section diagrams X and Y",
+    "stemPreview": "Diagrams X and Y above are illustrations of transverse sections of a part of plants. study them and answer this question\nwhich of the follow"
+  },
+  {
+    "id": "q_bio_03533761-048",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing transverse section diagrams X and Y",
+    "stemPreview": "Diagrams X and Y aboveare illustrations of transverse sections of a part of plants, Study them and answer this question.\nThe part responsibl"
+  },
+  {
+    "id": "q_bio_390445ab-442",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing transverse section diagrams X and Y",
+    "stemPreview": "Diagrams X and Y aboveare illustrations of transverse sections of a part of plants, Study them and answer this question.\nThe part labelled I"
+  },
+  {
+    "id": "q_bio_d46f078c-4f9",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted OCR table mixed into options",
+    "stemPreview": "The table below indicates the result of an experiment during which grains of different colours in two maize cobs were counted"
+  },
+  {
+    "id": "q_bio_7a8daf44-78f",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing eye diagram referencing I-VII",
+    "stemPreview": "Which of the following structures are adjusted in focusing the image of a"
+  },
+  {
+    "id": "q_bio_ca6ed8f3-486",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing female reproductive system diagram I-VI",
+    "stemPreview": "Which of the following indicates the direction of the movement of a sperm"
+  },
+  {
+    "id": "q_bio_d63acdd1-c55",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: missing leaf diagram referencing I-VI",
+    "stemPreview": "Which of the labelled structures in the diagram are involved with the entry"
+  },
+  {
+    "id": "q_bio_e216de04-44e",
+    "currentSubjectCode": "BIO",
+    "wrongSubject": "BROKEN: corrupted OCR duplicate of q_bio_d4632154-f6c",
+    "stemPreview": "In an experiment to estimate the volume of air in a soil sample using a measuring cylinder, it was found that:"
+  },
+  {
     "id": "q_chm_50f66c9f-c11",
     "currentSubjectCode": "CHM",
     "wrongSubject": "BROKEN: missing solubility curve diagram and merged next question text",

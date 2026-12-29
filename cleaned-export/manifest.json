@@ -11,10 +11,10 @@
     "theoryQuestions": 1887,
     "appearances": 90454,
     "passages": 673,
-    "manuallyLabeled": 56591,
-    "remainingToLabel": 17075,
+    "manuallyLabeled": 63090,
+    "remainingToLabel": 10576,
     "batchFiles": 52,
-    "wrongSubjectFlags": 1109
+    "wrongSubjectFlags": 1253
   },
   "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
@@ -38,14 +38,14 @@
       "subjectCode": "BIO",
       "netNewQuestions": 6499,
       "skippedAlreadyInEduprep": 2829,
-      "manuallyLabeled": 0,
+      "manuallyLabeled": 6499,
       "batchFiles": [
         "batches/BIO-batch-001.json",
         "batches/BIO-batch-002.json",
         "batches/BIO-batch-003.json",
         "batches/BIO-batch-004.json"
       ],
-      "remainingToLabel": 6499
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "MTH",
@@ -297,5 +297,5 @@
       "remainingToLabel": 0
     }
   ],
-  "updatedAt": "2026-12-29T14:36:20.765064+00:00"
+  "updatedAt": "2026-12-29T14:41:57.215212+00:00"
 }
