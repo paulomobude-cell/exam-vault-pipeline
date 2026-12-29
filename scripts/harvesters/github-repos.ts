@@ -20,6 +20,12 @@ interface GithubTreeRepoTarget {
   isPythonDictLiteral?: boolean;
 }
 
+interface GithubSearchCandidate {
+  fullName: string;
+  defaultBranch: string;
+  path: string;
+}
+
 const SEED_GITHUB_FILES: DirectGithubJsonSource[] = [
   { cursorKey: "gh:ThinkRight:english", rawUrl: "https://raw.githubusercontent.com/Fuhad912/ThinkRight/main/data/english.json", defaultSubject: "ENG", defaultExam: "JAMB" },
   { cursorKey: "gh:ThinkRight:mathematics", rawUrl: "https://raw.githubusercontent.com/Fuhad912/ThinkRight/main/data/mathematics.json", defaultSubject: "MTH", defaultExam: "JAMB" },
@@ -134,6 +140,12 @@ const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
   },
 ];
 
+const GITHUB_DISCOVERY_QUERIES = [
+  "jamb waec questions json filename:*.json",
+  "neco post-utme past questions json",
+  "wassce cbt questions options json",
+];
+
 function sanitizeLatexOcrArtifacts(str: string): string {
   return str
     .replace(/\\?extbf\{([^{}]*)\}/g, "**$1**")
@@ -245,10 +257,6 @@ export function inferMetaFromIdentifier(varName: string): { subject: string; exa
   return { subject, exam, year };
 }
 
-/**
- * Unwraps nested `update` patch records (e.g. `sam-oye`'s `wques2010bioupdate.json`)
- * and normalizes questions WITHOUT dropping them over missing, mismatched, or bad answer keys.
- */
 export function normalizeArbitraryJsonItem(
   item: any,
   sourcePrefix: string,
@@ -258,7 +266,15 @@ export function normalizeArbitraryJsonItem(
 ): RawHarvestedQuestion | null {
   if (!item || typeof item !== "object") return null;
 
-  const src = item.update && typeof item.update === "object" ? { ...item.update, ...item, question: item.update.question ?? item.question, options: item.update.options ?? item.options } : item;
+  const src =
+    item.update && typeof item.update === "object"
+      ? {
+          ...item.update,
+          ...item,
+          question: item.update.question ?? item.question,
+          options: item.update.options ?? item.options,
+        }
+      : item;
 
   const rawStem = sanitizeLatexOcrArtifacts(
     String(
@@ -354,8 +370,6 @@ export function normalizeArbitraryJsonItem(
     }
   }
 
-  // Answer-agnostic gate: only drop blank-option shells (<2 options when options were provided).
-  // Never drop a good question over a missing or mismatched answerKey — blank out bogus keys instead.
   const hadRawOptionsField =
     rawOpts !== null ||
     ["optionA", "optionB", "optionC", "optionD", "a", "b", "c", "d"].some((k) => k in src);
@@ -451,11 +465,6 @@ function extractQuestionArrayFromJson(
   return { items: [] };
 }
 
-/**
- * Supports BOTH single-level Python dicts (`'options': {'a': '...'}`) AND two-level nested
- * dicts (e.g. `sam-oye`'s `ques.py` where `'question': {'text': '...'}` or `'options': {'a': {'text': '...'}}`),
- * using a fast line-based/depth-tracked extractor so 1.52 MB `ques.py` parses cleanly.
- */
 function parsePythonQuestionDicts(pySource: string): any[] {
   const out: any[] = [];
   const lines = pySource.split(/\r?\n/);
@@ -502,7 +511,6 @@ function parsePythonQuestionDicts(pySource: string): any[] {
     }
   };
 
-  // Chunk into ~250-line windows to keep regex scanning bounded and fast
   const step = 250;
   for (let i = 0; i < lines.length; i += step) {
     scanChunk(lines.slice(i, i + step + 25).join("\n"));
@@ -623,7 +631,7 @@ function inferMetaFromRepoPath(filePath: string): { subject: string; exam: strin
 async function fetchGithubRepoTreeFiles(target: GithubTreeRepoTarget): Promise<string[]> {
   const headers: Record<string, string> = {
     Accept: "application/vnd.github+json",
-    "User-Agent": "ExamVaultHarvester/3.9",
+    "User-Agent": "ExamVaultHarvester/3.10",
   };
   if (process.env.GH_TOKEN) {
     headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
@@ -650,6 +658,53 @@ async function fetchGithubRepoTreeFiles(target: GithubTreeRepoTarget): Promise<s
 
   console.warn(`[GitHubTree] Could not list ${target.owner}/${target.repo} on main or master.`);
   return [];
+}
+
+async function discoverPublicGithubQuestionFiles(
+  completedKeys: Set<string>,
+  deadlineEpochMs: number
+): Promise<GithubSearchCandidate[]> {
+  const headers: Record<string, string> = {
+    Accept: "application/vnd.github+json",
+    "User-Agent": "ExamVaultHarvester/3.10",
+  };
+  if (process.env.GH_TOKEN) {
+    headers.Authorization = `Bearer ${process.env.GH_TOKEN}`;
+  }
+
+  const discovered: GithubSearchCandidate[] = [];
+  const seen = new Set<string>();
+
+  for (const q of GITHUB_DISCOVERY_QUERIES) {
+    if (Date.now() >= deadlineEpochMs) break;
+    const url = `https://api.github.com/search/code?q=${encodeURIComponent(q)}&per_page=30`;
+    try {
+      const res = await fetch(url, { headers, signal: AbortSignal.timeout(15_000) });
+      if (!res.ok) continue;
+      const body = (await res.json()) as {
+        items?: Array<{
+          path?: string;
+          repository?: { full_name?: string; default_branch?: string };
+        }>;
+      };
+      for (const item of body.items ?? []) {
+        const fullName = item.repository?.full_name ?? "";
+        const relPath = item.path ?? "";
+        if (!fullName || !relPath || !relPath.toLowerCase().endsWith(".json")) continue;
+        const cursorKey = `gh-search:${fullName}:${relPath}`;
+        if (completedKeys.has(cursorKey) || seen.has(cursorKey)) continue;
+        seen.add(cursorKey);
+        discovered.push({
+          fullName,
+          defaultBranch: item.repository?.default_branch || "main",
+          path: relPath,
+        });
+      }
+    } catch {
+      // Ignore rate-limit or transient search errors
+    }
+  }
+  return discovered;
 }
 
 export async function harvestGithubDatasets(
@@ -708,9 +763,6 @@ export async function harvestGithubDatasets(
         status: "completed",
         updatedAt: new Date().toISOString(),
       });
-      console.log(
-        `[GitHubDataset] ${src.cursorKey}: ${normalized.length} parsed (+${stats.newCanonical} new, ${stats.clonesLinked} clones)`
-      );
     } catch (err) {
       console.warn(`[GitHubDataset] Failed ${src.cursorKey}:`, err);
     }
@@ -718,7 +770,6 @@ export async function harvestGithubDatasets(
 
   if (!completedKeys.has(SAM_OYE_ALL_QUES_PY_CURSOR) && Date.now() < deadlineEpochMs) {
     try {
-      console.log("[GitHubDataset] Fetching variable-scoped sam-oye master ques.py bundle (1.52 MB)...");
       const res = await fetch(SAM_OYE_ALL_QUES_PY_URL, { signal: AbortSignal.timeout(35_000) });
       if (res.ok) {
         const pyText = await res.text();
@@ -783,7 +834,6 @@ export async function harvestGithubDatasets(
         if (!res.ok) continue;
         const text = await res.text();
         const inferred = inferMetaFromRepoPath(relPath);
-
         const normalized: RawHarvestedQuestion[] = [];
 
         if (target.isPythonDictLiteral) {
@@ -841,10 +891,6 @@ export async function harvestGithubDatasets(
           status: "completed",
           updatedAt: new Date().toISOString(),
         });
-
-        console.log(
-          `[GitHubTree] ${target.repo}/${relPath}: ${normalized.length} parsed (+${stats.newCanonical} new, ${stats.clonesLinked} clones)`
-        );
       } catch (err) {
         console.warn(`[GitHubTree] Skipping malformed file ${target.repo}/${relPath}:`, err);
       }
@@ -861,6 +907,60 @@ export async function harvestGithubDatasets(
         status: "completed",
         updatedAt: new Date().toISOString(),
       });
+    }
+  }
+
+  // 4. Continuous public GitHub code-search discovery for new JAMB/WAEC/NECO/POST-UTME banks
+  const discovered = await discoverPublicGithubQuestionFiles(completedKeys, deadlineEpochMs);
+  for (const cand of discovered) {
+    if (Date.now() >= deadlineEpochMs) {
+      hasMoreWork = true;
+      break;
+    }
+    const cursorKey = `gh-search:${cand.fullName}:${cand.path}`;
+    const encodedPath = cand.path
+      .split("/")
+      .map((seg) => encodeURIComponent(seg))
+      .join("/");
+    const rawUrl = `https://raw.githubusercontent.com/${cand.fullName}/${cand.defaultBranch}/${encodedPath}`;
+    try {
+      const res = await fetch(rawUrl, { signal: AbortSignal.timeout(20_000) });
+      if (!res.ok) continue;
+      const parsed = await res.json();
+      const { items, topExam, topSubject, topYear } = extractQuestionArrayFromJson(parsed);
+      if (items.length === 0) continue;
+      const inferred = inferMetaFromRepoPath(cand.path);
+      const normalized: RawHarvestedQuestion[] = [];
+      items.forEach((item, idx) => {
+        const enriched = (topYear || inferred.year) && !item.year ? { ...item, year: topYear || inferred.year } : item;
+        const q = normalizeArbitraryJsonItem(
+          enriched,
+          cursorKey,
+          idx,
+          topSubject ?? inferred.subject,
+          topExam ?? inferred.exam
+        );
+        if (q) normalized.push(q);
+      });
+      if (normalized.length === 0) continue;
+      const stats = await ingestor.ingestBatch(normalized);
+      fetched += normalized.length;
+      newCanonical += stats.newCanonical;
+      clonesLinked += stats.clonesLinked;
+      keyConflicts += stats.keyConflicts;
+      completedKeys.add(cursorKey);
+      await upsertCursor({
+        cursorKey,
+        source: "github-datasets",
+        subjectCode: inferred.subject,
+        examBody: inferred.exam,
+        nextPage: 1,
+        totalHarvested: normalized.length,
+        status: "completed",
+        updatedAt: new Date().toISOString(),
+      });
+    } catch {
+      // Skip non-question or malformed JSON matches
     }
   }
 

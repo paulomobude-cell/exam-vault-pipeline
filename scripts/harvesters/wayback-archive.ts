@@ -6,8 +6,9 @@ import { loadCursors, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
 /**
  * Internet Archive Wayback Machine CDX Harvester (Zero-Key, Zero-Proxy):
- * Pulls archived `myschool.ng/classroom/*` and `nigerianscholars.com/past-questions/*` snapshots
- * directly via `web.archive.org/cdx/search/cdx` inside GitHub Actions when live WAF blocks relays.
+ * Expands beyond myschool.ng/classroom/* to also scan nigerianscholars.com,
+ * passnownow.com, assure.ng, and myschoolgist.com snapshots with multi-page CDX
+ * pagination and subject-aware matching.
  */
 const WAYBACK_PREFIX_STREAMS = [
   { key: "wayback:myschool-eng", prefix: "myschool.ng/classroom/english-language*", subjectCode: "ENG" },
@@ -18,6 +19,16 @@ const WAYBACK_PREFIX_STREAMS = [
   { key: "wayback:myschool-eco", prefix: "myschool.ng/classroom/economics*", subjectCode: "ECO" },
   { key: "wayback:myschool-gov", prefix: "myschool.ng/classroom/government*", subjectCode: "GOV" },
   { key: "wayback:myschool-geo", prefix: "myschool.ng/classroom/geography*", subjectCode: "GEO" },
+  { key: "wayback:myschool-lit", prefix: "myschool.ng/classroom/literature-in-english*", subjectCode: "LIT" },
+  { key: "wayback:myschool-com", prefix: "myschool.ng/classroom/commerce*", subjectCode: "COM" },
+  { key: "wayback:myschool-acc", prefix: "myschool.ng/classroom/accounts-principles-of-accounts*", subjectCode: "ACC" },
+  { key: "wayback:myschool-crs", prefix: "myschool.ng/classroom/christian-religious-knowledge-crk*", subjectCode: "CRS" },
+  { key: "wayback:myschool-agr", prefix: "myschool.ng/classroom/agricultural-science*", subjectCode: "AGR" },
+  { key: "wayback:myschool-civ", prefix: "myschool.ng/classroom/civic-education*", subjectCode: "CIV" },
+  { key: "wayback:nigerianscholars-pq", prefix: "nigerianscholars.com/past-questions*", subjectCode: "MULTI" },
+  { key: "wayback:passnownow-ssce", prefix: "passnownow.com/classwork-series-and-exercise*", subjectCode: "MULTI" },
+  { key: "wayback:assure-ng", prefix: "assure.ng/*practice-test*", subjectCode: "MULTI" },
+  { key: "wayback:myschoolgist-pq", prefix: "myschoolgist.com/*past-questions*", subjectCode: "MULTI" },
 ];
 
 export async function harvestWaybackArchive(
@@ -25,7 +36,7 @@ export async function harvestWaybackArchive(
   options: { maxPagesThisRun: number; deadlineEpochMs: number }
 ) {
   const cursors = await loadCursors();
-  const completed = new Set(cursors.filter((c) => c.status === "completed").map((c) => c.cursorKey));
+  const cursorMap = new Map(cursors.map((c) => [c.cursorKey, c]));
 
   let pagesCrawled = 0;
   let fetched = 0;
@@ -35,23 +46,39 @@ export async function harvestWaybackArchive(
   let hasMoreWork = false;
 
   for (const stream of WAYBACK_PREFIX_STREAMS) {
-    if (completed.has(stream.key)) continue;
+    const existing = cursorMap.get(stream.key);
+    if (existing?.status === "completed") continue;
     if (pagesCrawled >= options.maxPagesThisRun || Date.now() >= options.deadlineEpochMs) {
       hasMoreWork = true;
       break;
     }
 
-    const cdxUrl = `https://web.archive.org/cdx/search/cdx?url=${encodeURIComponent(stream.prefix)}&output=json&fl=timestamp,original&filter=statuscode:200&collapse=urlkey&limit=18`;
+    const offset = Math.max(0, ((existing?.nextPage ?? 1) - 1) * 40);
+    const cdxUrl = `https://web.archive.org/cdx/search/cdx?url=${encodeURIComponent(stream.prefix)}&output=json&fl=timestamp,original&filter=statuscode:200&collapse=urlkey&limit=40&offset=${offset}`;
     let rows: string[][] = [];
     try {
       const res = await fetch(cdxUrl, {
-        headers: { "User-Agent": "ExamVaultWaybackHarvester/3.9" },
-        signal: AbortSignal.timeout(15_000),
+        headers: { "User-Agent": "ExamVaultWaybackHarvester/3.10" },
+        signal: AbortSignal.timeout(18_000),
       });
       if (!res.ok) continue;
       const parsed = (await res.json()) as string[][];
       rows = parsed.slice(1);
     } catch {
+      continue;
+    }
+
+    if (rows.length === 0) {
+      await upsertCursor({
+        cursorKey: stream.key,
+        source: "github-datasets",
+        subjectCode: stream.subjectCode,
+        examBody: "MULTI",
+        nextPage: (existing?.nextPage ?? 1),
+        totalHarvested: existing?.totalHarvested ?? 0,
+        status: "completed",
+        updatedAt: new Date().toISOString(),
+      });
       continue;
     }
 
@@ -64,7 +91,7 @@ export async function harvestWaybackArchive(
       const replayUrl = `https://web.archive.org/web/${ts}id_/${origUrl}`;
       try {
         const res = await fetch(replayUrl, {
-          headers: { "User-Agent": "ExamVaultWaybackHarvester/3.9" },
+          headers: { "User-Agent": "ExamVaultWaybackHarvester/3.10" },
           signal: AbortSignal.timeout(12_000),
         });
         pagesCrawled++;
@@ -85,13 +112,17 @@ export async function harvestWaybackArchive(
           });
           if (stem.length >= 6 && options.length >= 2) {
             const { examBody } = normalizeExamBody(origUrl);
+            const inferredSubj =
+              stream.subjectCode !== "MULTI"
+                ? stream.subjectCode
+                : normalizeSubjectCode(origUrl) || "ENG";
             batch.push({
-              sourceId: `wayback:${stream.subjectCode}:${ts}:${idx}`,
+              sourceId: `wayback:${inferredSubj}:${ts}:${idx}`,
               sourceUrl: origUrl,
               examBody,
               examYear: 0,
               questionNumber: idx + 1,
-              subjectCode: normalizeSubjectCode(stream.subjectCode) || stream.subjectCode,
+              subjectCode: inferredSubj,
               paperType: "OBJ",
               stemMd: stem,
               options,
@@ -103,9 +134,13 @@ export async function harvestWaybackArchive(
 
         if (cards.length === 0) {
           const title = ($("title").text() || stream.subjectCode).trim();
-          const body = $("article, .entry-content").first().html() ?? "";
+          const body = $("article, .entry-content, .post-content").first().html() ?? "";
           if (body) {
-            batch.push(...extractMcqsFromHtmlArticle(title, body, origUrl, `wayback:${ts}`, "JAMB"));
+            const extracted = extractMcqsFromHtmlArticle(title, body, origUrl, `wayback:${ts}`, "JAMB");
+            for (const q of extracted) {
+              if (stream.subjectCode !== "MULTI") q.subjectCode = stream.subjectCode;
+              batch.push(q);
+            }
           }
         }
       } catch {
@@ -119,16 +154,19 @@ export async function harvestWaybackArchive(
     clonesLinked += stats.clonesLinked;
     keyConflicts += stats.keyConflicts;
 
+    const nextPage = (existing?.nextPage ?? 1) + 1;
+    const isExhausted = rows.length < 25;
     await upsertCursor({
       cursorKey: stream.key,
       source: "github-datasets",
       subjectCode: stream.subjectCode,
       examBody: "MULTI",
-      nextPage: 1,
-      totalHarvested: batch.length,
-      status: "completed",
+      nextPage,
+      totalHarvested: (existing?.totalHarvested ?? 0) + batch.length,
+      status: isExhausted ? "completed" : "active",
       updatedAt: new Date().toISOString(),
     });
+    if (!isExhausted) hasMoreWork = true;
   }
 
   return { pagesCrawled, fetched, newCanonical, clonesLinked, keyConflicts, hasMoreWork };
