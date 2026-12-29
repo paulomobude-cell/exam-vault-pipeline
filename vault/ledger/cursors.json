@@ -8423,10 +8423,10 @@
     "source": "global-exams",
     "subjectCode": "MULTI",
     "examBody": "NEET",
-    "nextPage": 33,
-    "totalHarvested": 159966,
-    "status": "active",
-    "updatedAt": "2026-12-29T19:54:01.694Z"
+    "nextPage": 38,
+    "totalHarvested": 182780,
+    "status": "completed",
+    "updatedAt": "2026-12-29T20:05:04.648Z"
   },
   {
     "cursorKey": "gh-code-search:jamb-question-options",
@@ -8471,5 +8471,65 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-29T20:28:03.830Z",
     "updatedAt": "2026-12-29T19:58:03.830Z"
+  },
+  {
+    "cursorKey": "global:medmcqa:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "NEET",
+    "nextPage": 2,
+    "totalHarvested": 4181,
+    "status": "completed",
+    "updatedAt": "2026-12-29T20:05:06.907Z"
+  },
+  {
+    "cursorKey": "global-ds:medmcqa:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "NEET",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T20:05:06.911Z"
+  },
+  {
+    "cursorKey": "global:scienceqa:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIENCEQA",
+    "nextPage": 2,
+    "totalHarvested": 4241,
+    "status": "completed",
+    "updatedAt": "2026-12-29T20:05:20.661Z"
+  },
+  {
+    "cursorKey": "global:scienceqa:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIENCEQA",
+    "nextPage": 4,
+    "totalHarvested": 12726,
+    "status": "completed",
+    "updatedAt": "2026-12-29T20:05:40.576Z"
+  },
+  {
+    "cursorKey": "global:scienceqa:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIENCEQA",
+    "nextPage": 2,
+    "totalHarvested": 4241,
+    "status": "completed",
+    "updatedAt": "2026-12-29T20:05:47.620Z"
+  },
+  {
+    "cursorKey": "global-ds:scienceqa:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIENCEQA",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T20:05:47.627Z"
   }
 ]

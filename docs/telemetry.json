@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T19:58:34.540Z",
+  "updatedAt": "2026-12-29T20:07:19.609Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 837658,
-    "withAnswerKey": 727719,
-    "keyConflicts": 81738,
+    "canonicalQuestions": 870280,
+    "withAnswerKey": 760341,
+    "keyConflicts": 88994,
     "missingKey": 109939,
-    "totalAppearances": 1215258,
-    "deduplicatedClonesSaved": 377600,
-    "passages": 29241,
+    "totalAppearances": 1263461,
+    "deduplicatedClonesSaved": 393181,
+    "passages": 31523,
     "diagramAssets": 5333,
-    "sqlBatchFiles": 223
+    "sqlBatchFiles": 232
   },
   "byExamBody": {
     "JAMB": 423204,
@@ -23,7 +23,8 @@
     "SCIQ": 13679,
     "ARC": 23708,
     "USMLE": 11451,
-    "NEET": 217163,
+    "NEET": 244158,
+    "SCIENCEQA": 21208,
     "SAT": 13843,
     "RACE": 97658,
     "GMAT_GRE": 97958,
@@ -32,17 +33,17 @@
   "bySubject": [
     {
       "subjectCode": "BIO",
-      "canonical": 166334,
-      "withAnswerKey": 148752,
+      "canonical": 184279,
+      "withAnswerKey": 166697,
       "keyConflicts": 0,
-      "appearances": 209160
+      "appearances": 231692
     },
     {
       "subjectCode": "ENG",
-      "canonical": 139627,
-      "withAnswerKey": 128200,
+      "canonical": 142916,
+      "withAnswerKey": 131489,
       "keyConflicts": 0,
-      "appearances": 185818
+      "appearances": 191189
     },
     {
       "subjectCode": "MTH",
@@ -53,31 +54,31 @@
     },
     {
       "subjectCode": "ISC",
-      "canonical": 90288,
-      "withAnswerKey": 88473,
+      "canonical": 95165,
+      "withAnswerKey": 93350,
       "keyConflicts": 0,
-      "appearances": 131496
+      "appearances": 140564
     },
     {
       "subjectCode": "CHM",
-      "canonical": 66397,
-      "withAnswerKey": 41835,
+      "canonical": 69332,
+      "withAnswerKey": 44770,
       "keyConflicts": 0,
-      "appearances": 88595
+      "appearances": 92708
     },
     {
       "subjectCode": "PHY",
-      "canonical": 49323,
-      "withAnswerKey": 27808,
+      "canonical": 50149,
+      "withAnswerKey": 28634,
       "keyConflicts": 0,
-      "appearances": 67573
+      "appearances": 69736
     },
     {
       "subjectCode": "GOV",
-      "canonical": 22918,
-      "withAnswerKey": 20277,
+      "canonical": 22968,
+      "withAnswerKey": 20327,
       "keyConflicts": 0,
-      "appearances": 52263
+      "appearances": 52326
     },
     {
       "subjectCode": "CRS",
@@ -88,17 +89,17 @@
     },
     {
       "subjectCode": "ECO",
-      "canonical": 18296,
-      "withAnswerKey": 16455,
+      "canonical": 18357,
+      "withAnswerKey": 16516,
       "keyConflicts": 0,
-      "appearances": 42497
+      "appearances": 42558
     },
     {
       "subjectCode": "GEO",
-      "canonical": 14511,
-      "withAnswerKey": 12501,
+      "canonical": 14892,
+      "withAnswerKey": 12882,
       "keyConflicts": 0,
-      "appearances": 33601
+      "appearances": 35492
     },
     {
       "subjectCode": "COM",
@@ -123,10 +124,10 @@
     },
     {
       "subjectCode": "PHE",
-      "canonical": 18927,
-      "withAnswerKey": 18547,
+      "canonical": 21168,
+      "withAnswerKey": 20788,
       "keyConflicts": 0,
-      "appearances": 21954
+      "appearances": 24877
     },
     {
       "subjectCode": "AGR",
@@ -137,10 +138,10 @@
     },
     {
       "subjectCode": "HIS",
-      "canonical": 4627,
-      "withAnswerKey": 4576,
+      "canonical": 4644,
+      "withAnswerKey": 4593,
       "keyConflicts": 0,
-      "appearances": 12334
+      "appearances": 12352
     },
     {
       "subjectCode": "IRS",
@@ -8687,10 +8688,10 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "NEET",
-      "nextPage": 33,
-      "totalHarvested": 159966,
-      "status": "active",
-      "updatedAt": "2026-12-29T19:54:01.694Z"
+      "nextPage": 38,
+      "totalHarvested": 182780,
+      "status": "completed",
+      "updatedAt": "2026-12-29T20:05:04.648Z"
     },
     {
       "cursorKey": "gh-code-search:jamb-question-options",
@@ -8735,9 +8736,79 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-29T20:28:03.830Z",
       "updatedAt": "2026-12-29T19:58:03.830Z"
+    },
+    {
+      "cursorKey": "global:medmcqa:default:validation:2",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "NEET",
+      "nextPage": 2,
+      "totalHarvested": 4181,
+      "status": "completed",
+      "updatedAt": "2026-12-29T20:05:06.907Z"
+    },
+    {
+      "cursorKey": "global-ds:medmcqa:__ALL__",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "NEET",
+      "nextPage": 1,
+      "totalHarvested": 3,
+      "status": "completed",
+      "updatedAt": "2026-12-29T20:05:06.911Z"
+    },
+    {
+      "cursorKey": "global:scienceqa:default:test:0",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "SCIENCEQA",
+      "nextPage": 2,
+      "totalHarvested": 4241,
+      "status": "completed",
+      "updatedAt": "2026-12-29T20:05:20.661Z"
+    },
+    {
+      "cursorKey": "global:scienceqa:default:train:1",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "SCIENCEQA",
+      "nextPage": 4,
+      "totalHarvested": 12726,
+      "status": "completed",
+      "updatedAt": "2026-12-29T20:05:40.576Z"
+    },
+    {
+      "cursorKey": "global:scienceqa:default:validation:2",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "SCIENCEQA",
+      "nextPage": 2,
+      "totalHarvested": 4241,
+      "status": "completed",
+      "updatedAt": "2026-12-29T20:05:47.620Z"
+    },
+    {
+      "cursorKey": "global-ds:scienceqa:__ALL__",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "SCIENCEQA",
+      "nextPage": 1,
+      "totalHarvested": 3,
+      "status": "completed",
+      "updatedAt": "2026-12-29T20:05:47.627Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52602155564_1",
+      "source": "all",
+      "itemsFetched": 48203,
+      "newCanonical": 32622,
+      "clonesLinked": 15581,
+      "keyConflicts": 7256,
+      "status": "continuing",
+      "timestamp": "2026-12-29T20:07:06.011Z"
+    },
     {
       "runId": "gh_52600404611_1",
       "source": "all",
@@ -8977,16 +9048,6 @@
       "keyConflicts": 4179,
       "status": "continuing",
       "timestamp": "2026-12-29T16:38:30.673Z"
-    },
-    {
-      "runId": "gh_52561575789_1",
-      "source": "all",
-      "itemsFetched": 19731,
-      "newCanonical": 11870,
-      "clonesLinked": 7861,
-      "keyConflicts": 1435,
-      "status": "continuing",
-      "timestamp": "2026-12-29T16:24:13.856Z"
     }
   ]
 }
