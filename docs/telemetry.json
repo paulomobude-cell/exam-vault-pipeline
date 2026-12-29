@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T11:37:18.357Z",
+  "updatedAt": "2026-12-29T11:40:43.477Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 248030,
-    "withAnswerKey": 219463,
-    "keyConflicts": 26282,
+    "canonicalQuestions": 248567,
+    "withAnswerKey": 220000,
+    "keyConflicts": 26304,
     "missingKey": 28567,
-    "totalAppearances": 441008,
-    "deduplicatedClonesSaved": 192978,
+    "totalAppearances": 441608,
+    "deduplicatedClonesSaved": 193041,
     "passages": 939,
     "diagramAssets": 465,
-    "sqlBatchFiles": 59
+    "sqlBatchFiles": 60
   },
   "byExamBody": {
-    "JAMB": 326933,
+    "JAMB": 327533,
     "WAEC": 85031,
     "NECO": 27635,
     "POST_UTME": 1409
@@ -22,10 +22,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 35207,
-      "withAnswerKey": 27296,
+      "canonical": 35744,
+      "withAnswerKey": 27833,
       "keyConflicts": 0,
-      "appearances": 51676
+      "appearances": 52276
     },
     {
       "subjectCode": "BIO",
@@ -3335,10 +3335,10 @@
       "source": "schoolngr",
       "subjectCode": "ENG",
       "examBody": "MULTI",
-      "nextPage": 1545,
-      "totalHarvested": 7356,
+      "nextPage": 1665,
+      "totalHarvested": 7956,
       "status": "active",
-      "updatedAt": "2026-12-29T11:37:12.359Z"
+      "updatedAt": "2026-12-29T11:40:38.824Z"
     },
     {
       "cursorKey": "schoolngr:mathematics",
@@ -6013,6 +6013,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52512515245_1",
+      "source": "all",
+      "itemsFetched": 600,
+      "newCanonical": 537,
+      "clonesLinked": 63,
+      "keyConflicts": 22,
+      "status": "continuing",
+      "timestamp": "2026-12-29T11:40:41.392Z"
+    },
+    {
       "runId": "gh_52511943274_1",
       "source": "all",
       "itemsFetched": 600,
@@ -6251,16 +6261,6 @@
       "keyConflicts": 4600,
       "status": "continuing",
       "timestamp": "2026-12-29T09:29:25.106Z"
-    },
-    {
-      "runId": "gh_52480406849_1",
-      "source": "all",
-      "itemsFetched": 50,
-      "newCanonical": 50,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T08:38:33.022Z"
     }
   ]
 }
