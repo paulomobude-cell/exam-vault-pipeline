@@ -2139,10 +2139,10 @@
     "examBody": "POST_UTME",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-29T12:35:16.034Z",
-    "updatedAt": "2026-12-29T13:41:53.505Z"
+    "status": "asn_quarantined",
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-30T13:58:46.147Z",
+    "updatedAt": "2026-12-29T13:58:46.147Z"
   },
   {
     "cursorKey": "gh-disc-repo:nasiru4177/My_project:__ALL__",
@@ -5809,10 +5809,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 3,
-    "totalHarvested": 13,
-    "status": "active",
-    "updatedAt": "2026-12-29T13:53:32.882Z"
+    "nextPage": 4,
+    "totalHarvested": 16,
+    "status": "completed",
+    "updatedAt": "2026-12-29T13:58:19.225Z"
   },
   {
     "cursorKey": "gh-repo-search:waec-questions-stars",
@@ -5849,10 +5849,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 3,
-    "totalHarvested": 3,
-    "status": "active",
-    "updatedAt": "2026-12-29T13:53:38.618Z"
+    "nextPage": 4,
+    "totalHarvested": 5,
+    "status": "completed",
+    "updatedAt": "2026-12-29T13:58:21.120Z"
   },
   {
     "cursorKey": "gh-repo-search:nigeria-cbt-stars",
@@ -5869,10 +5869,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 3,
-    "totalHarvested": 7,
-    "status": "active",
-    "updatedAt": "2026-12-29T13:53:42.699Z"
+    "nextPage": 4,
+    "totalHarvested": 9,
+    "status": "completed",
+    "updatedAt": "2026-12-29T13:58:23.041Z"
   },
   {
     "cursorKey": "gh-repo-search:waec-questions-best",
@@ -6309,10 +6309,10 @@
     "source": "schoolngr",
     "subjectCode": "ENG",
     "examBody": "POST_UTME",
-    "nextPage": 241,
-    "totalHarvested": 1199,
-    "status": "active",
-    "updatedAt": "2026-12-29T13:54:21.071Z"
+    "nextPage": 253,
+    "totalHarvested": 1253,
+    "status": "completed",
+    "updatedAt": "2026-12-29T13:58:46.021Z"
   },
   {
     "cursorKey": "schoolngr:post-utme/mathematics",
@@ -6653,5 +6653,75 @@
     "totalHarvested": 0,
     "status": "completed",
     "updatedAt": "2026-12-29T13:53:59.845Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Aliyubarde97/Pathway:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T13:58:24.795Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:wayanaomi/Basira:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T13:58:25.866Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Smartsambiz/snapsolveai:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T13:58:26.591Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:StudyBond/studybond-backend:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T13:58:28.137Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Crypto001-ai/shrink:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T13:58:28.457Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:emmzyrice-messi/emmzy-intellectical-ai:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T13:58:28.854Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:inalegwufriday0701-tech/Exambridge-:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 23,
+    "status": "completed",
+    "updatedAt": "2026-12-29T13:58:32.537Z"
   }
 ]

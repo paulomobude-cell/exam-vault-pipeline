@@ -323,3 +323,4 @@
 {"canonicalId":"q_hau_4fd5efd4-97f","exactHash":"5b0e87e19eafd050103f6d9c42028e56","simhashHex":"0cb739c7c45ceb95","numericSig":"N:[]|NEG:[]","tokens":["in","kake","means"],"answerKey":"C"}
 {"canonicalId":"q_hau_69923b2f-63a","exactHash":"b4d1d3d8ac54d63851bdea7bc23b4182","simhashHex":"be3c72a1fcb38066","numericSig":"N:[]|NEG:[]","tokens":["the_verb","verb_gida","gida_means"],"answerKey":"C"}
 {"canonicalId":"q_hau_d331c78c-60b","exactHash":"4374469479df5fb06ba1a0c1af063d72","simhashHex":"8012258442108104","numericSig":"N:[]|NEG:[]","tokens":["ashe","means"],"answerKey":"A"}
+{"canonicalId":"q_hau_4fb4cda2-918","exactHash":"268c76541a7c09a303153dd887f11d49","simhashHex":"082fcd7f9ae4ffa2","numericSig":"N:[]|NEG:[]","tokens":["which_hausa","hausa_expression","expression_means","means_thank","thank_you"],"answerKey":"B"}

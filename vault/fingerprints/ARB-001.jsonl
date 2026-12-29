@@ -502,3 +502,4 @@
 {"canonicalId":"q_arb_dc8ef667-c45","exactHash":"3ae662dba32e9231807251311e11453b","simhashHex":"889009c746748501","numericSig":"N:[]|NEG:[]","tokens":["shukran","means"],"answerKey":"C"}
 {"canonicalId":"q_arb_cf4a2c7c-f7a","exactHash":"2e7882112df43be777ea19aa8a661241","simhashHex":"2b013e49440c7be0","numericSig":"N:[]|NEG:[]","tokens":["the_present","present_tense","tense_verb","verb_study","study_in","in_arabic","arabic_is"],"answerKey":"C"}
 {"canonicalId":"q_arb_8ceab4f7-1c4","exactHash":"50c0cf336f9abeb1a364c69bd4fbb5ce","simhashHex":"b92e9739cc12bda5","numericSig":"N:[]|NEG:[]","tokens":["which_season","season_is","is_sayf","sayf_in","in_arabic"],"answerKey":"C"}
+{"canonicalId":"q_arb_c84f7ab1-171","exactHash":"51cff0b0ab10427bad511e7e5aec81d3","simhashHex":"61746c184e615b12","numericSig":"N:[]|NEG:[]","tokens":["which_arabic","arabic_word","word_is","is_common","common_greeting","greeting_meaning","meaning_peace"],"answerKey":"A"}

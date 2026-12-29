@@ -323,3 +323,4 @@
 {"canonicalId":"q_igb_8759192c-7cf","exactHash":"653c26e3e0d86c8e5c8a964933dfb47d","simhashHex":"048236af2f603a71","numericSig":"N:[]|NEG:[]","tokens":["olu_ike","ike_oliike","oliike_mmaat"],"answerKey":"A"}
 {"canonicalId":"q_igb_c9481d56-003","exactHash":"9ca6bce29908d9c80e705f5898da00e6","simhashHex":"ab1cc6686e90a0cf","numericSig":"N:[]|NEG:[]","tokens":["nke_damkpi","damkpi_na","na_nd"],"answerKey":"D"}
 {"canonicalId":"q_igb_33bc9a14-f66","exactHash":"a19116810b51ee9aca248d714aaf65bf","simhashHex":"1b90575044a8a2a5","numericSig":"N:[]|NEG:[]","tokens":["nke_nwere","nwere_ike","ike_na","na_ngwcha","ngwcha_mkprokwu","mkprokwu_na","na_nd"],"answerKey":"B"}
+{"canonicalId":"q_igb_c360f7c0-4cf","exactHash":"96fc02ef7d6688894e6cec0767f456f9","simhashHex":"d8a9e90a79b3a5c0","numericSig":"N:[]|NEG:[]","tokens":["which_igbo","igbo_word","word_is","is_commonly","commonly_used","used_for","for_thank","thank_you"],"answerKey":"B"}
