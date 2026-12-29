@@ -1,6 +1,6 @@
 # 🔎 Capture Completeness Audit (Answer-Key Agnostic)
 
-* **Audited At:** `2026-12-29T23:05:38.540Z`
+* **Audited At:** `2026-12-29T23:16:20.091Z`
 * **Policy:** Answer keys and explanations are **not** required. Questions are audited strictly on stem integrity, option completeness, OCR health, and attached diagram/passage presence.
 
 ## Summary
