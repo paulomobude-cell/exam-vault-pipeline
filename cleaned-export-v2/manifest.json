@@ -19,9 +19,9 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 14106,
-    "remainingToLabelObj": 147340,
-    "wrongSubjectFlags": 770
+    "manuallyLabeledObj": 19041,
+    "remainingToLabelObj": 142405,
+    "wrongSubjectFlags": 810
   },
   "subjects": [
     {
@@ -256,8 +256,8 @@
         "batches/AGR-batch-003.json"
       ],
       "brokenQuarantined": 28,
-      "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 4935
+      "manuallyLabeledObj": 4935,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "CIV",
@@ -479,5 +479,5 @@
       "remainingToLabelObj": 0
     }
   ],
-  "updatedAt": "2026-12-29T23:49:22.087360+00:00"
+  "updatedAt": "2026-12-29T23:58:38.899768+00:00"
 }

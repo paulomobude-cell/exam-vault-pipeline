@@ -1,5 +1,245 @@
 [
   {
+    "id": "q_agr_f5b8bd19-26e",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: all options exceed stated total income of N1,544,200",
+    "stemPreview": "The pie chart above illustrates the record of sales of a livestock farmer. Study it carefully and use it to answer this question.\n\n\r\n\r\n If t"
+  },
+  {
+    "id": "q_agr_d0a139fa-969",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "Biology: pure aquatic ecology trophic transfer efficiency",
+    "stemPreview": "A lake produces 10,000 kJ per square metre of net primary production in a year, and the fish harvest that can be taken from the third trophi"
+  },
+  {
+    "id": "q_agr_03cd8411-067",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "Biology: pure ecology pyramid of numbers",
+    "stemPreview": "An ecologist draws a pyramid of numbers for a woodland with 500 trees, 10,000 insects, 200 insect-eating birds and 20 hawks, and notes that "
+  },
+  {
+    "id": "q_agr_6c68c5e8-135",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing curve diagram referenced in stem",
+    "stemPreview": "Use the curve below to answer this question.\nAt what point is it advisable for the farmer to stop further addition of input?"
+  },
+  {
+    "id": "q_agr_f616d9d3-7c3",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing flower diagram showing part labelled Z",
+    "stemPreview": "After fertilisation, the part labelled Z in the flower diagram develops into the"
+  },
+  {
+    "id": "q_agr_46664e2c-6e5",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing Punnett square/diagram showing offspring marked ?",
+    "stemPreview": "If T is dominant for tallness, the offspring marked ? will be"
+  },
+  {
+    "id": "q_agr_e232cdba-0d3",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing soil profile diagram showing layer labelled R",
+    "stemPreview": "The layer labelled R in the soil profile is mainly made up of"
+  },
+  {
+    "id": "q_agr_d64e37a2-4b8",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing soil profile diagram showing layer labelled P",
+    "stemPreview": "In the soil profile shown, the layer labelled P is rich in"
+  },
+  {
+    "id": "q_agr_072f6d95-586",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing flower diagram",
+    "stemPreview": "The part labelled Y in the flower diagram produces"
+  },
+  {
+    "id": "q_agr_3f572de3-ed6",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing flower diagram",
+    "stemPreview": "The part labelled X in the flower diagram is the"
+  },
+  {
+    "id": "q_agr_07cf3278-0db",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: truncated stem missing upper particle size bound",
+    "stemPreview": "The type of soil with a particle size of 0.02 to"
+  },
+  {
+    "id": "q_agr_3be2edd5-328",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing soil profile diagram",
+    "stemPreview": "The layer labelled S in the soil profile is the"
+  },
+  {
+    "id": "q_agr_7679bf9b-129",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: nonsense meta question ('Which subject is given to you?')",
+    "stemPreview": "Which subject is given to you?"
+  },
+  {
+    "id": "q_agr_4b8eb691-22d",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing supply table",
+    "stemPreview": "Use the information provided in the table above to answer this question Calculate the percentage change in the total quantity supplied if th"
+  },
+  {
+    "id": "q_agr_790716ef-ca6",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing organ diagram",
+    "stemPreview": "The background below illustrates an organ of a farm animal. Use it to answer the question below.\n\nThis synthesis of milk occurs in the part "
+  },
+  {
+    "id": "q_agr_f2d063af-575",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing organ diagram",
+    "stemPreview": "The background below illustrates an organ of a farm animal. Use it to answer the question below.\n\nThe part labeled **III **is the?"
+  },
+  {
+    "id": "q_agr_1f6ecec3-540",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing machinery diagram",
+    "stemPreview": "<b>Study and answer this question below</b>\n \nA periodic maintenance activity carried out on the illustrated farm machinery is?"
+  },
+  {
+    "id": "q_agr_c4e07616-46c",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing tapeworm diagram",
+    "stemPreview": "A part of a tapeworm is illustrated below. Use it to answer questions** 24 to 26**.\n\nThe part of the tapeworm illustrated is"
+  },
+  {
+    "id": "q_agr_2788ae11-85c",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing tapeworm diagram",
+    "stemPreview": "A part of a tapeworm is illustrated below. Use it to answer questions 22 24.\n\nThe part of the tapeworm illustrated is"
+  },
+  {
+    "id": "q_agr_4d454138-c60",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing illustration of poultry management practice",
+    "stemPreview": "The illustrated management practice is usually carried out in chicks from day old to"
+  },
+  {
+    "id": "q_agr_e5177181-934",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: options do not match stem (asks for machinery to sow seeds and apply fertilizer)",
+    "stemPreview": "The farm machinery used to sow seeds and apply fertilizer at the same time is"
+  },
+  {
+    "id": "q_agr_253476dc-2df",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing depreciation rate or useful life needed to calculate salvage value",
+    "stemPreview": "A farmer purchased a sprayer for N5,000. What is the salvage value?"
+  },
+  {
+    "id": "q_agr_6dba6006-55c",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: truncated stem (missing vector or transmission mode)",
+    "stemPreview": "Which of the following diseases of sheep is transmitted"
+  },
+  {
+    "id": "q_agr_576148cb-1a9",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing image of farm tool",
+    "stemPreview": "Identify the farm tool shown in the image below."
+  },
+  {
+    "id": "q_agr_98971d69-0f1",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing implement cost, salvage value, and useful life needed to calculate annual depreciation",
+    "stemPreview": "The annual depreciation of the implement is"
+  },
+  {
+    "id": "q_agr_5facc5a3-66a",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing diagram showing part labeled I",
+    "stemPreview": "The part labeled I is made of"
+  },
+  {
+    "id": "q_agr_71d487ca-e48",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing question sentence (only gives soil organic matter data)",
+    "stemPreview": "In an experiment determine the percentage of organic matter in a soil sample, the following data was collected; weight of over-dried soil be"
+  },
+  {
+    "id": "q_agr_ade953d0-00c",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing question sentence (only gives soil porosity data)",
+    "stemPreview": "Use the information below to answer this question. In an experiment on soil porosity, the following results were obtained: Volume of dry soi"
+  },
+  {
+    "id": "q_agr_9a64b458-c4f",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing table and question sentence",
+    "stemPreview": "The data for feed consumption and weight gain of our four farm animals labelled P,Q,R and S are shown below."
+  },
+  {
+    "id": "q_agr_cedd872c-79f",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing supply schedule table and question sentence",
+    "stemPreview": "The table below illustrates the supply schedule of maize. Use it to answer this question."
+  },
+  {
+    "id": "q_agr_1a9f5465-b02",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing demand schedule",
+    "stemPreview": "What is the price elasticity of demand of the commodity from the demand schedule above?"
+  },
+  {
+    "id": "q_agr_00829984-36c",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing demand schedule",
+    "stemPreview": "From the demand schedule, what is the percentage change in in quantity demanded?"
+  },
+  {
+    "id": "q_agr_143a244d-dab",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing illustration of fertilizer bag",
+    "stemPreview": "Determine the quantity of potassium in the illustrated bag of fertilizer"
+  },
+  {
+    "id": "q_agr_3155e083-62f",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing demand schedule",
+    "stemPreview": "From the demand schedule above, what is the percentage change in price?"
+  },
+  {
+    "id": "q_agr_3845fee4-1f7",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing illustration of poultry management practice",
+    "stemPreview": "The illustrated management is usually carried on chicks from day old to"
+  },
+  {
+    "id": "q_agr_a911bac7-385",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing statements I, II, III",
+    "stemPreview": "Which of the following statements about threshing of rice are true?"
+  },
+  {
+    "id": "q_agr_cb714b07-eda",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing list of characteristics",
+    "stemPreview": "Which factor of production has the following characteristics?"
+  },
+  {
+    "id": "q_agr_50f8e5d0-400",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: missing table and question sentence",
+    "stemPreview": "Study the table below and use it to answer the question"
+  },
+  {
+    "id": "q_agr_87b6acdb-e87",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: truncated stem and missing supply table",
+    "stemPreview": "quantity supplied (kg)"
+  },
+  {
+    "id": "q_agr_56fa1e92-7f0",
+    "currentSubjectCode": "AGR",
+    "wrongSubject": "BROKEN: truncated stem and missing table",
+    "stemPreview": "Price of fruit"
+  },
+  {
     "id": "q_arb_7152620c-dd5",
     "currentSubjectCode": "ARB",
     "wrongSubject": "Islamic Studies - title of Caliph Umar ibn al-Khattab (al-Farooq)",
