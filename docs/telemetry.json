@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T06:20:39.807Z",
-  "lastRunStatus": "standby_cooldown",
-  "lastSource": "github-datasets",
+  "updatedAt": "2026-12-29T07:29:13.880Z",
+  "lastRunStatus": "continuing",
+  "lastSource": "all",
   "totals": {
     "canonicalQuestions": 95899,
     "withAnswerKey": 80742,
@@ -1820,9 +1820,29 @@
       "totalHarvested": 0,
       "status": "completed",
       "updatedAt": "2026-12-29T06:20:38.274Z"
+    },
+    {
+      "cursorKey": "wayback:myschool-gov",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "MULTI",
+      "nextPage": 2,
+      "totalHarvested": 0,
+      "status": "active",
+      "updatedAt": "2026-12-29T07:29:12.528Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52472405015_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-29T07:29:13.327Z"
+    },
     {
       "runId": "gh_52462801600_1",
       "source": "github-datasets",
