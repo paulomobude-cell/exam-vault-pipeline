@@ -13,8 +13,9 @@ import { loadCursors, saveCursors } from "./lib/git-vault.js";
 import { loadRuntimeConfigSync } from "./lib/http.js";
 import { buildAndWritePublicTelemetry } from "./3-build-telemetry.js";
 import { linkSamOyeDiagrams } from "./link-sam-oye-diagrams.js";
+import { linkCampusGuideDiagrams } from "./link-campusguide-diagrams.js";
 
-export const TARGET_CLEAN_REVISION = "3.8.0-clean-diagrams-phy";
+export const TARGET_CLEAN_REVISION = "3.9.0-capture-gaps-closed";
 
 const BANNED_SOURCE_PREFIXES = ["gh-tree:Rila-JAMB-CBT:", "nigerianscholars:"];
 const MAX_SQL_BATCH_BYTES = 5 * 1024 * 1024;
@@ -385,15 +386,17 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
     await saveCursors(keptCursors);
   }
 
-  // 7. Deterministically link sam-oye Biology & Geography diagrams as WebP assets before rebuilding SQL batches
+  // 7. Deterministically link CampusGuide & sam-oye diagrams as WebP assets before rebuilding SQL batches
+  const cgDiagStats = await linkCampusGuideDiagrams({ maxWallClockMs: 110_000 });
   const diagStats = await linkSamOyeDiagrams({ maxWallClockMs: 110_000 });
+  const totalDiagLinked = cgDiagStats.questionsLinked + diagStats.questionsLinked;
 
   // 8. Rebuild clean 5 MB SQL batch files with updated PHY/BIO shards, purged blank-option Qs, and new question_assets
   const sqlBatchesRebuilt = await rebuildSqlBatchesFromSanitizedVault();
 
   cfg.cleanRevision = TARGET_CLEAN_REVISION;
   cfg.updatedAt = new Date().toISOString();
-  cfg.lastTuningAction = `Sanitized v3.8 (${rerouteStats.movedAppearances} BIO->PHY rerouted, -${purgedQuestions} blank-option/incomplete Qs, +${diagStats.questionsLinked} WebP diagrams linked, ${sqlBatchesRebuilt} SQL batches rebuilt).`;
+  cfg.lastTuningAction = `Sanitized v3.9 (${rerouteStats.movedAppearances} BIO->PHY rerouted, -${purgedQuestions} blank-option/incomplete Qs, +${totalDiagLinked} WebP diagrams linked, ${sqlBatchesRebuilt} SQL batches rebuilt).`;
   const cfgPath = path.resolve("vault/ledger/runtime-config.json");
   await fs.mkdir(path.dirname(cfgPath), { recursive: true });
   await fs.writeFile(cfgPath, JSON.stringify(cfg, null, 2) + "\n", "utf8");
@@ -403,7 +406,7 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
   }
 
   console.log(
-    `[CleanVault] Complete (${TARGET_CLEAN_REVISION}): rerouted ${rerouteStats.movedAppearances} BIO->PHY, purged ${purgedQuestions} broken Qs / ${purgedAppearances} appearances, linked ${diagStats.questionsLinked} WebP diagrams, rebuilt ${sqlBatchesRebuilt} SQL batches.`
+    `[CleanVault] Complete (${TARGET_CLEAN_REVISION}): rerouted ${rerouteStats.movedAppearances} BIO->PHY, purged ${purgedQuestions} broken Qs / ${purgedAppearances} appearances, linked ${totalDiagLinked} WebP diagrams, rebuilt ${sqlBatchesRebuilt} SQL batches.`
   );
 
   return {
@@ -412,7 +415,7 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
     purgedAppearances,
     purgedQuestions,
     purgedFingerprints,
-    diagramsLinked: diagStats.questionsLinked,
+    diagramsLinked: totalDiagLinked,
     sqlBatchesRebuilt,
   };
 }

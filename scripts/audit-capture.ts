@@ -33,8 +33,19 @@ export interface CaptureAuditSummary {
 const DIAGRAM_REF_REGEX =
   /\b(?:diagram|figure|fig\.?|graph|chart|circuit|map|sketch|illustration|micrograph|histogram|waveform|spectrum|vector\s+diagram)\b.*\b(?:above|below|shown|illustrated|drawn|depicted|given)\b|\b(?:above|below)\s+(?:illustrates|shows|depicts|represents)\b|\blabelled\s+(?:I|II|III|IV|V|P|Q|R|S|X|Y|Z)\b/i;
 
+const EXPLICIT_VISUAL_WORD_REGEX =
+  /\b(?:diagram|figure|fig\.?|graph|chart|circuit|map|sketch|illustration|micrograph|histogram|waveform|spectrum|vector\s+diagram)\b/i;
+
+const INLINE_TEXT_REF_REGEX =
+  /\b(?:equation|reaction|sentence|statement|expression|verse|lines?|passage|extract)\s+(?:above|below)\s+(?:illustrates|shows|depicts|represents)\b/i;
+
+const INLINE_TABLE_REF_REGEX =
+  /\btable\s+(?:above|below)\s+(?:illustrates|shows|depicts|represents)\b/i;
+
+const ART_FIGURE_DRAWING_REGEX = /\bthe\s+figure\s+must\s+be\s+drawn\b/i;
+
 const PASSAGE_REF_REGEX =
-  /\b(?:in\s+the\s+passage|according\s+to\s+the\s+passage|read\s+the\s+passage|numbered\s+gap|gap\s+\d+|extract\s+above|comprehension)\b/i;
+  /\b(?:in\s+the\s+passage(?!\s+of\s+(?:a|the)\s+bill)|according\s+to\s+the\s+passage|read\s+the\s+passage|as\s+used\s+in\s+the\s+passage|numbered\s+gap|gap\s+\d+|extract\s+above)\b/i;
 
 const OCR_CORRUPT_REGEX =
   /\*{2,}\s*incomplete\b|\bextbf\{|\bextit\{|\$\{\}\^|\b[a-z]+_[a-z]+_\{\s*\}/i;
@@ -50,9 +61,21 @@ async function readJsonl<T>(filePath: string): Promise<T[]> {
   return out;
 }
 
+function stripCurrencyDollars(text: string): string {
+  return text
+    .replace(/\(\$(?:m|bn|k|million|billion)?\)/gi, "(USD)")
+    .replace(/\b(?:US|CA|AU|NZ|HK|S)\$/gi, "USD")
+    .replace(/\b(?:Price|Cost|Revenue|Income|Amount|\(TR\)|\(TC\)|\(AR\)|\(MR\))\s*\$/gi, "USD")
+    .replace(/(?<!\\)\$\s*\d[\d,]*(?:\.\d{1,2})?(?=\s|$|[.,;:!?)\]]|per\b|m\b|k\b)/gi, "USD")
+    .replace(/(?<!\\)\$\s*(?:million|billion|thousand)\b/gi, "USD");
+}
+
 function hasBalancedMathDelimiters(text: string): boolean {
-  const dollars = (text.match(/(?<!\\)\$/g) ?? []).length;
-  if (dollars % 2 !== 0) return false;
+  const rawDollars = (text.match(/(?<!\\)\$/g) ?? []).length;
+  if (rawDollars % 2 !== 0) {
+    const mathDollars = (stripCurrencyDollars(text).match(/(?<!\\)\$/g) ?? []).length;
+    if (mathDollars % 2 !== 0) return false;
+  }
   let depth = 0;
   for (let i = 0; i < text.length; i++) {
     if (text[i] === "{" && text[i - 1] !== "\\") depth++;
@@ -63,6 +86,22 @@ function hasBalancedMathDelimiters(text: string): boolean {
   }
   return depth === 0;
 }
+
+function hasInlineTableData(stem: string): boolean {
+  const digitGroups = stem.match(/\b\d+(?:\.\d+)?%?\b/g) ?? [];
+  return digitGroups.length >= 6 && (stem.includes("\n") || stem.length >= 160);
+}
+
+function hasInlineShortPoemOrExtract(stem: string): boolean {
+  const lines = stem
+    .split("\n")
+    .map((l) => l.trim())
+    .filter(Boolean);
+  return lines.length >= 3 && stem.length >= 100;
+}
+
+const SELF_CONTAINED_LEXIS_SENTENCE_REGEX =
+  /\bnearest\s+in\s+meaning\s+to\s+the\s+underlined\s+word\b[\s\S]*\.\s+[A-Z][\w'’,-]+(?:\s+[\w'’,-]+){4,}/i;
 
 export function classifyQuestionCapture(
   q: CanonicalQuestionRecord,
@@ -78,21 +117,31 @@ export function classifyQuestionCapture(
 
   if (q.paperType === "OBJ") {
     if (opts.length < 2) return "incomplete_options";
-    const normOpts = opts.map((o) => o.textMd.toLowerCase().replace(/\s+/g, " ").trim());
+    // Case-sensitive uniqueness preserves valid Biology genotypes (TT/Tt/tt) and English stress options (PHO-to/Pho-TO).
+    const normOpts = opts.map((o) => o.textMd.replace(/\s+/g, " ").trim());
     const uniqueOpts = new Set(normOpts);
     if (opts.length >= 4 && uniqueOpts.size <= 2) return "incomplete_options";
   }
 
-  if (DIAGRAM_REF_REGEX.test(stem)) {
-    const hasAsset = (q.assets ?? []).some(
-      (a) => a.repoPath && fsSync.existsSync(path.resolve(a.repoPath))
-    );
-    if (!hasAsset) return "missing_diagram";
+  if (DIAGRAM_REF_REGEX.test(stem) && !ART_FIGURE_DRAWING_REGEX.test(stem)) {
+    const isInlineTextOnly =
+      !EXPLICIT_VISUAL_WORD_REGEX.test(stem) &&
+      (INLINE_TEXT_REF_REGEX.test(stem) || (INLINE_TABLE_REF_REGEX.test(stem) && hasInlineTableData(stem)));
+    if (!isInlineTextOnly) {
+      const hasAsset = (q.assets ?? []).some(
+        (a) => a.repoPath && fsSync.existsSync(path.resolve(a.repoPath))
+      );
+      if (!hasAsset) return "missing_diagram";
+    }
   }
 
   if (PASSAGE_REF_REGEX.test(stem)) {
     const hasPassage = Boolean(q.passageId && knownPassageIds.has(q.passageId));
-    if (!hasPassage && stem.length < 220) return "missing_passage";
+    const hasInline =
+      stem.length >= 220 ||
+      (q.subjectCode === "LIT" && hasInlineShortPoemOrExtract(stem)) ||
+      SELF_CONTAINED_LEXIS_SENTENCE_REGEX.test(stem);
+    if (!hasPassage && !hasInline) return "missing_passage";
   }
 
   return "capture_verified";

@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-29T08:08:31.071Z",
-  "lastRunStatus": "continuing",
-  "lastSource": "all",
+  "updatedAt": "2026-12-29T08:37:40.898Z",
+  "lastRunStatus": "healthy",
+  "lastSource": "audit-capture",
   "totals": {
-    "canonicalQuestions": 95899,
-    "withAnswerKey": 80742,
+    "canonicalQuestions": 95375,
+    "withAnswerKey": 80375,
     "keyConflicts": 4992,
-    "missingKey": 15157,
-    "totalAppearances": 130865,
-    "deduplicatedClonesSaved": 34966,
-    "passages": 481,
-    "diagramAssets": 463,
+    "missingKey": 15000,
+    "totalAppearances": 130053,
+    "deduplicatedClonesSaved": 34678,
+    "passages": 482,
+    "diagramAssets": 868,
     "sqlBatchFiles": 21
   },
   "byExamBody": {
-    "JAMB": 61768,
-    "WAEC": 49054,
-    "NECO": 20018,
+    "JAMB": 61487,
+    "WAEC": 48584,
+    "NECO": 19957,
     "POST_UTME": 25
   },
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 13809,
-      "withAnswerKey": 9402,
+      "canonical": 13744,
+      "withAnswerKey": 9344,
       "keyConflicts": 0,
-      "appearances": 16424
+      "appearances": 16348
     },
     {
       "subjectCode": "BIO",
-      "canonical": 9497,
-      "withAnswerKey": 8450,
+      "canonical": 9391,
+      "withAnswerKey": 8358,
       "keyConflicts": 0,
-      "appearances": 15233
+      "appearances": 15082
     },
     {
       "subjectCode": "GOV",
@@ -43,10 +43,10 @@
     },
     {
       "subjectCode": "ECO",
-      "canonical": 7834,
-      "withAnswerKey": 7152,
+      "canonical": 7753,
+      "withAnswerKey": 7085,
       "keyConflicts": 0,
-      "appearances": 13157
+      "appearances": 12994
     },
     {
       "subjectCode": "CRS",
@@ -57,38 +57,38 @@
     },
     {
       "subjectCode": "GEO",
-      "canonical": 6604,
-      "withAnswerKey": 5452,
+      "canonical": 6450,
+      "withAnswerKey": 5375,
       "keyConflicts": 0,
-      "appearances": 11798
+      "appearances": 11499
     },
     {
       "subjectCode": "MTH",
-      "canonical": 6748,
-      "withAnswerKey": 5657,
+      "canonical": 6708,
+      "withAnswerKey": 5650,
       "keyConflicts": 0,
-      "appearances": 6998
+      "appearances": 6958
     },
     {
       "subjectCode": "CHM",
-      "canonical": 5761,
-      "withAnswerKey": 4968,
+      "canonical": 5757,
+      "withAnswerKey": 4964,
       "keyConflicts": 0,
-      "appearances": 6457
+      "appearances": 6452
     },
     {
       "subjectCode": "PHY",
-      "canonical": 5586,
-      "withAnswerKey": 4700,
+      "canonical": 5520,
+      "withAnswerKey": 4643,
       "keyConflicts": 0,
-      "appearances": 5930
+      "appearances": 5863
     },
     {
       "subjectCode": "LIT",
-      "canonical": 4565,
-      "withAnswerKey": 3908,
+      "canonical": 4561,
+      "withAnswerKey": 3904,
       "keyConflicts": 0,
-      "appearances": 5027
+      "appearances": 5023
     },
     {
       "subjectCode": "COM",
@@ -113,17 +113,17 @@
     },
     {
       "subjectCode": "CSC",
-      "canonical": 1971,
+      "canonical": 1969,
       "withAnswerKey": 1838,
       "keyConflicts": 0,
-      "appearances": 2095
+      "appearances": 2093
     },
     {
       "subjectCode": "CIV",
-      "canonical": 1599,
+      "canonical": 1598,
       "withAnswerKey": 1145,
       "keyConflicts": 0,
-      "appearances": 1962
+      "appearances": 1961
     },
     {
       "subjectCode": "IRS",
@@ -169,10 +169,10 @@
     },
     {
       "subjectCode": "FRE",
-      "canonical": 209,
-      "withAnswerKey": 209,
+      "canonical": 208,
+      "withAnswerKey": 208,
       "keyConflicts": 0,
-      "appearances": 558
+      "appearances": 554
     },
     {
       "subjectCode": "DPR",

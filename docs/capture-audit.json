@@ -1,119 +1,119 @@
 {
-  "auditedAt": "2026-12-29T08:08:30.185Z",
-  "totalCanonicalQuestions": 95899,
-  "captureVerified": 94704,
-  "missingDiagram": 678,
-  "missingPassage": 73,
-  "ocrCorrupted": 277,
-  "incompleteOptions": 167,
+  "auditedAt": "2026-12-29T08:37:39.167Z",
+  "totalCanonicalQuestions": 95375,
+  "captureVerified": 95375,
+  "missingDiagram": 0,
+  "missingPassage": 0,
+  "ocrCorrupted": 0,
+  "incompleteOptions": 0,
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "total": 13809,
-      "captureVerified": 13581,
-      "missingDiagram": 7,
-      "missingPassage": 68,
-      "ocrCorrupted": 3,
-      "incompleteOptions": 150
+      "total": 13744,
+      "captureVerified": 13744,
+      "missingDiagram": 0,
+      "missingPassage": 0,
+      "ocrCorrupted": 0,
+      "incompleteOptions": 0
     },
     {
       "subjectCode": "BIO",
-      "total": 9497,
-      "captureVerified": 9373,
-      "missingDiagram": 113,
+      "total": 9391,
+      "captureVerified": 9391,
+      "missingDiagram": 0,
       "missingPassage": 0,
       "ocrCorrupted": 0,
-      "incompleteOptions": 11
-    },
-    {
-      "subjectCode": "ECO",
-      "total": 7834,
-      "captureVerified": 7703,
-      "missingDiagram": 98,
-      "missingPassage": 0,
-      "ocrCorrupted": 32,
-      "incompleteOptions": 1
+      "incompleteOptions": 0
     },
     {
       "subjectCode": "GOV",
       "total": 7773,
-      "captureVerified": 7772,
+      "captureVerified": 7773,
       "missingDiagram": 0,
-      "missingPassage": 1,
+      "missingPassage": 0,
+      "ocrCorrupted": 0,
+      "incompleteOptions": 0
+    },
+    {
+      "subjectCode": "ECO",
+      "total": 7753,
+      "captureVerified": 7753,
+      "missingDiagram": 0,
+      "missingPassage": 0,
       "ocrCorrupted": 0,
       "incompleteOptions": 0
     },
     {
       "subjectCode": "CRS",
       "total": 6814,
-      "captureVerified": 6813,
-      "missingDiagram": 1,
+      "captureVerified": 6814,
+      "missingDiagram": 0,
       "missingPassage": 0,
       "ocrCorrupted": 0,
       "incompleteOptions": 0
     },
     {
       "subjectCode": "MTH",
-      "total": 6748,
-      "captureVerified": 6442,
-      "missingDiagram": 154,
+      "total": 6708,
+      "captureVerified": 6708,
+      "missingDiagram": 0,
       "missingPassage": 0,
-      "ocrCorrupted": 151,
-      "incompleteOptions": 1
+      "ocrCorrupted": 0,
+      "incompleteOptions": 0
     },
     {
       "subjectCode": "GEO",
-      "total": 6604,
-      "captureVerified": 6449,
-      "missingDiagram": 155,
+      "total": 6450,
+      "captureVerified": 6450,
+      "missingDiagram": 0,
       "missingPassage": 0,
       "ocrCorrupted": 0,
       "incompleteOptions": 0
     },
     {
       "subjectCode": "CHM",
-      "total": 5761,
-      "captureVerified": 5663,
-      "missingDiagram": 16,
+      "total": 5757,
+      "captureVerified": 5757,
+      "missingDiagram": 0,
       "missingPassage": 0,
-      "ocrCorrupted": 82,
+      "ocrCorrupted": 0,
       "incompleteOptions": 0
     },
     {
       "subjectCode": "PHY",
-      "total": 5586,
-      "captureVerified": 5453,
-      "missingDiagram": 127,
+      "total": 5520,
+      "captureVerified": 5520,
+      "missingDiagram": 0,
       "missingPassage": 0,
-      "ocrCorrupted": 4,
-      "incompleteOptions": 2
+      "ocrCorrupted": 0,
+      "incompleteOptions": 0
     },
     {
       "subjectCode": "LIT",
-      "total": 4565,
-      "captureVerified": 4558,
-      "missingDiagram": 3,
-      "missingPassage": 4,
+      "total": 4561,
+      "captureVerified": 4561,
+      "missingDiagram": 0,
+      "missingPassage": 0,
       "ocrCorrupted": 0,
       "incompleteOptions": 0
     },
     {
       "subjectCode": "COM",
       "total": 4534,
-      "captureVerified": 4529,
+      "captureVerified": 4534,
       "missingDiagram": 0,
       "missingPassage": 0,
-      "ocrCorrupted": 5,
+      "ocrCorrupted": 0,
       "incompleteOptions": 0
     },
     {
       "subjectCode": "AGR",
       "total": 4045,
-      "captureVerified": 4044,
+      "captureVerified": 4045,
       "missingDiagram": 0,
       "missingPassage": 0,
       "ocrCorrupted": 0,
-      "incompleteOptions": 1
+      "incompleteOptions": 0
     },
     {
       "subjectCode": "ACC",
@@ -126,18 +126,18 @@
     },
     {
       "subjectCode": "CSC",
-      "total": 1971,
+      "total": 1969,
       "captureVerified": 1969,
-      "missingDiagram": 2,
+      "missingDiagram": 0,
       "missingPassage": 0,
       "ocrCorrupted": 0,
       "incompleteOptions": 0
     },
     {
       "subjectCode": "CIV",
-      "total": 1599,
+      "total": 1598,
       "captureVerified": 1598,
-      "missingDiagram": 1,
+      "missingDiagram": 0,
       "missingPassage": 0,
       "ocrCorrupted": 0,
       "incompleteOptions": 0
@@ -154,8 +154,8 @@
     {
       "subjectCode": "ART",
       "total": 798,
-      "captureVerified": 797,
-      "missingDiagram": 1,
+      "captureVerified": 798,
+      "missingDiagram": 0,
       "missingPassage": 0,
       "ocrCorrupted": 0,
       "incompleteOptions": 0
@@ -207,12 +207,12 @@
     },
     {
       "subjectCode": "FRE",
-      "total": 209,
+      "total": 208,
       "captureVerified": 208,
       "missingDiagram": 0,
       "missingPassage": 0,
       "ocrCorrupted": 0,
-      "incompleteOptions": 1
+      "incompleteOptions": 0
     },
     {
       "subjectCode": "YOR",

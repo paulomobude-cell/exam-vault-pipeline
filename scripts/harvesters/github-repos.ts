@@ -146,13 +146,10 @@ const GITHUB_DISCOVERY_QUERIES = [
   "wassce cbt questions options json",
 ];
 
+import { repairOcrAndLatex } from "../repair-capture-gaps.js";
+
 function sanitizeLatexOcrArtifacts(str: string): string {
-  return str
-    .replace(/\\?extbf\{([^{}]*)\}/g, "**$1**")
-    .replace(/\\?extit\{([^{}]*)\}/g, "*$1*")
-    .replace(/\$\\?o\s*\$/g, "→")
-    .replace(/\uFFFD/g, "")
-    .trim();
+  return repairOcrAndLatex(str).trim();
 }
 
 export function inferSubjectFromIdentifier(rawIdent: string): string {

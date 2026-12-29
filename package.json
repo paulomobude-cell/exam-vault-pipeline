@@ -8,6 +8,8 @@
   "scripts": {
     "hunt-proxies": "tsx -e \"import('./scripts/lib/proxy-hunter.js').then(m => m.huntAndValidateFreeProxies({ forceRefresh: true }))\"",
     "link-diagrams": "tsx scripts/link-sam-oye-diagrams.ts",
+    "link-campusguide": "tsx scripts/link-campusguide-diagrams.ts",
+    "repair-gaps": "tsx scripts/repair-capture-gaps.ts",
     "audit": "tsx scripts/audit-capture.ts",
     "clean": "tsx scripts/clean-vault.ts --force",
     "autotune": "tsx scripts/hourly-autotune.ts",
