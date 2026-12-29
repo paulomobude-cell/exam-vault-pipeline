@@ -1,12 +1,21 @@
 {
-  "auditedAt": "2026-12-29T18:57:45.382Z",
-  "totalCanonicalQuestions": 493906,
-  "captureVerified": 486175,
-  "missingDiagram": 1679,
-  "missingPassage": 251,
-  "ocrCorrupted": 5431,
-  "incompleteOptions": 370,
+  "auditedAt": "2026-12-29T19:03:48.551Z",
+  "totalCanonicalQuestions": 546111,
+  "captureVerified": 537060,
+  "missingDiagram": 1718,
+  "missingPassage": 252,
+  "ocrCorrupted": 6683,
+  "incompleteOptions": 398,
   "bySubject": [
+    {
+      "subjectCode": "MTH",
+      "total": 119617,
+      "captureVerified": 116819,
+      "missingDiagram": 402,
+      "missingPassage": 1,
+      "ocrCorrupted": 2330,
+      "incompleteOptions": 65
+    },
     {
       "subjectCode": "ISC",
       "total": 90288,
@@ -15,15 +24,6 @@
       "missingPassage": 2,
       "ocrCorrupted": 3182,
       "incompleteOptions": 13
-    },
-    {
-      "subjectCode": "MTH",
-      "total": 67412,
-      "captureVerified": 65934,
-      "missingDiagram": 363,
-      "missingPassage": 0,
-      "ocrCorrupted": 1078,
-      "incompleteOptions": 37
     },
     {
       "subjectCode": "ENG",

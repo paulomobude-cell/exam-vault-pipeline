@@ -8261,10 +8261,10 @@
     "source": "global-exams",
     "subjectCode": "MULTI",
     "examBody": "GMAT_GRE",
-    "nextPage": 8,
-    "totalHarvested": 34994,
+    "nextPage": 19,
+    "totalHarvested": 89985,
     "status": "active",
-    "updatedAt": "2026-12-29T18:56:02.969Z"
+    "updatedAt": "2026-12-29T19:02:59.105Z"
   },
   {
     "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-geography-p3.json",

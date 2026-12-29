@@ -1,31 +1,31 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-29T18:57:52.008Z`
+* **Last Heartbeat:** `2026-12-29T19:03:54.489Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **493,906** |
-| **Questions with Published Answer Key** | **447,441** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **828,828** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **334,922** |
+| **Unique Canonical Questions (`vault/questions/`)** | **546,111** |
+| **Questions with Published Answer Key** | **499,646** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **883,819** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **337,708** |
 | **Shared Passages (`vault/passages/`)** | **1,315** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **5,333** |
-| **Portable SQL Batch Files (`vault/sql-batches/`)** | **136** |
+| **Portable SQL Batch Files (`vault/sql-batches/`)** | **147** |
 
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME | BECE | MMLU | GMAT-GRE | ARC | SAT | SCIQ | USMLE |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 422,394 | 145,726 | 31,697 | 1,726 | 1,570 | 127,786 | 35,248 | 23,708 | 13,843 | 13,679 | 11,451 |
+| 422,394 | 145,726 | 31,697 | 1,726 | 1,570 | 127,786 | 90,239 | 23,708 | 13,843 | 13,679 | 11,451 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
+| **MTH** | 119,617 | 114,957 | 141,348 |
 | **ISC** | 90,288 | 88,473 | 131,496 |
 | **ENG** | 60,293 | 48,866 | 88,160 |
-| **MTH** | 67,412 | 62,752 | 86,357 |
 | **BIO** | 43,898 | 41,493 | 72,488 |
 | **GOV** | 22,908 | 20,267 | 52,253 |
 | **PHY** | 30,771 | 27,808 | 48,387 |

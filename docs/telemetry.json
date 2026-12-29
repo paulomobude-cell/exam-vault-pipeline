@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-29T18:57:52.008Z",
+  "updatedAt": "2026-12-29T19:03:54.489Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 493906,
-    "withAnswerKey": 447441,
-    "keyConflicts": 66265,
+    "canonicalQuestions": 546111,
+    "withAnswerKey": 499646,
+    "keyConflicts": 66561,
     "missingKey": 46465,
-    "totalAppearances": 828828,
-    "deduplicatedClonesSaved": 334922,
+    "totalAppearances": 883819,
+    "deduplicatedClonesSaved": 337708,
     "passages": 1315,
     "diagramAssets": 5333,
-    "sqlBatchFiles": 136
+    "sqlBatchFiles": 147
   },
   "byExamBody": {
     "JAMB": 422394,
@@ -24,9 +24,16 @@
     "ARC": 23708,
     "USMLE": 11451,
     "SAT": 13843,
-    "GMAT_GRE": 35248
+    "GMAT_GRE": 90239
   },
   "bySubject": [
+    {
+      "subjectCode": "MTH",
+      "canonical": 119617,
+      "withAnswerKey": 114957,
+      "keyConflicts": 0,
+      "appearances": 141348
+    },
     {
       "subjectCode": "ISC",
       "canonical": 90288,
@@ -40,13 +47,6 @@
       "withAnswerKey": 48866,
       "keyConflicts": 0,
       "appearances": 88160
-    },
-    {
-      "subjectCode": "MTH",
-      "canonical": 67412,
-      "withAnswerKey": 62752,
-      "keyConflicts": 0,
-      "appearances": 86357
     },
     {
       "subjectCode": "BIO",
@@ -8522,10 +8522,10 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "GMAT_GRE",
-      "nextPage": 8,
-      "totalHarvested": 34994,
+      "nextPage": 19,
+      "totalHarvested": 89985,
       "status": "active",
-      "updatedAt": "2026-12-29T18:56:02.969Z"
+      "updatedAt": "2026-12-29T19:02:59.105Z"
     },
     {
       "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/waec-geography-p3.json",
@@ -8559,6 +8559,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52591502977_1",
+      "source": "all",
+      "itemsFetched": 54991,
+      "newCanonical": 52205,
+      "clonesLinked": 2786,
+      "keyConflicts": 296,
+      "status": "continuing",
+      "timestamp": "2026-12-29T19:03:48.559Z"
+    },
     {
       "runId": "gh_52590310268_1",
       "source": "all",
@@ -8798,16 +8808,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-29T11:59:14.338Z"
-    },
-    {
-      "runId": "gh_52515053521_1",
-      "source": "all",
-      "itemsFetched": 60,
-      "newCanonical": 60,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T11:56:22.188Z"
     }
   ]
 }
