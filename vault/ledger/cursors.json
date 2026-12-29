@@ -6317,10 +6317,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T17:30:45.446Z"
+    "updatedAt": "2026-12-29T17:34:13.290Z"
   },
   {
     "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6329,10 +6329,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T17:30:46.793Z"
+    "updatedAt": "2026-12-29T17:34:13.291Z"
   },
   {
     "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7181,10 +7181,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T17:30:48.136Z"
+    "updatedAt": "2026-12-29T17:34:13.291Z"
   },
   {
     "cursorKey": "classroom-api:english-language:y2026",

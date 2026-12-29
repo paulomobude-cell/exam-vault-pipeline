@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:31:04.799Z",
+  "updatedAt": "2026-12-29T17:34:54.604Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -6564,10 +6564,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-29T17:30:45.446Z"
+      "updatedAt": "2026-12-29T17:34:13.290Z"
     },
     {
       "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6576,10 +6576,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-29T17:30:46.793Z"
+      "updatedAt": "2026-12-29T17:34:13.291Z"
     },
     {
       "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7428,10 +7428,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-29T17:30:48.136Z"
+      "updatedAt": "2026-12-29T17:34:13.291Z"
     },
     {
       "cursorKey": "classroom-api:english-language:y2026",
@@ -7922,6 +7922,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52575737145_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-29T17:34:52.498Z"
+    },
+    {
       "runId": "gh_52574978227_1",
       "source": "all",
       "itemsFetched": 196,
@@ -8160,16 +8170,6 @@
       "keyConflicts": 22,
       "status": "continuing",
       "timestamp": "2026-12-29T11:40:41.392Z"
-    },
-    {
-      "runId": "gh_52511943274_1",
-      "source": "all",
-      "itemsFetched": 600,
-      "newCanonical": 500,
-      "clonesLinked": 100,
-      "keyConflicts": 44,
-      "status": "continuing",
-      "timestamp": "2026-12-29T11:37:15.489Z"
     }
   ]
 }
