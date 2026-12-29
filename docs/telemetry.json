@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T11:26:15.473Z",
+  "updatedAt": "2026-12-29T11:30:18.144Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 246773,
-    "withAnswerKey": 218206,
-    "keyConflicts": 26143,
+    "canonicalQuestions": 247043,
+    "withAnswerKey": 218476,
+    "keyConflicts": 26228,
     "missingKey": 28567,
-    "totalAppearances": 439205,
-    "deduplicatedClonesSaved": 192432,
+    "totalAppearances": 439808,
+    "deduplicatedClonesSaved": 192765,
     "passages": 939,
     "diagramAssets": 465,
     "sqlBatchFiles": 59
   },
   "byExamBody": {
-    "JAMB": 325130,
+    "JAMB": 325733,
     "WAEC": 85031,
     "NECO": 27635,
     "POST_UTME": 1409
@@ -22,10 +22,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 33953,
-      "withAnswerKey": 26042,
+      "canonical": 34220,
+      "withAnswerKey": 26309,
       "keyConflicts": 0,
-      "appearances": 49876
+      "appearances": 50476
     },
     {
       "subjectCode": "BIO",
@@ -57,10 +57,10 @@
     },
     {
       "subjectCode": "MTH",
-      "canonical": 22089,
-      "withAnswerKey": 19154,
+      "canonical": 22092,
+      "withAnswerKey": 19157,
       "keyConflicts": 0,
-      "appearances": 31277
+      "appearances": 31280
     },
     {
       "subjectCode": "PHY",
@@ -3335,20 +3335,20 @@
       "source": "schoolngr",
       "subjectCode": "ENG",
       "examBody": "MULTI",
-      "nextPage": 1185,
-      "totalHarvested": 5556,
+      "nextPage": 1305,
+      "totalHarvested": 6156,
       "status": "active",
-      "updatedAt": "2026-12-29T11:25:47.862Z"
+      "updatedAt": "2026-12-29T11:30:12.426Z"
     },
     {
       "cursorKey": "schoolngr:mathematics",
       "source": "schoolngr",
       "subjectCode": "MTH",
       "examBody": "MULTI",
-      "nextPage": 1201,
-      "totalHarvested": 5381,
-      "status": "active",
-      "updatedAt": "2026-12-29T11:26:04.652Z"
+      "nextPage": 1203,
+      "totalHarvested": 5384,
+      "status": "completed",
+      "updatedAt": "2026-12-29T11:30:13.403Z"
     },
     {
       "cursorKey": "schoolngr:physics",
@@ -6013,6 +6013,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52510770604_1",
+      "source": "all",
+      "itemsFetched": 603,
+      "newCanonical": 270,
+      "clonesLinked": 333,
+      "keyConflicts": 85,
+      "status": "continuing",
+      "timestamp": "2026-12-29T11:30:15.998Z"
+    },
+    {
       "runId": "gh_52510072906_1",
       "source": "all",
       "itemsFetched": 1370,
@@ -6251,16 +6261,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-29T08:08:30.200Z"
-    },
-    {
-      "runId": "gh_52476995116_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T08:02:22.372Z"
     }
   ]
 }
