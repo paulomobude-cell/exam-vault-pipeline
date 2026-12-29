@@ -1,5 +1,36 @@
 [
   {
+    "timestamp": "2026-12-29T05:26:33.898Z",
+    "changes": [
+      "Hunted 11 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode).",
+      "Unlocked 81 cooled-down cursor(s) & rotated UA to #1."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-29T05:26:33.898Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 1,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "myschoolgist",
+        "assure",
+        "public-classroom",
+        "passnownow"
+      ],
+      "lastTuningAction": "Hunted 11 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode). | Unlocked 81 cooled-down cursor(s) & rotated UA to #1."
+    }
+  },
+  {
     "timestamp": "2026-12-29T00:20:51.882Z",
     "changes": [
       "Hunted 12 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across geonode,monosans,proxyscrape-v4).",
