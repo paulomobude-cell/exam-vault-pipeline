@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-29T16:55:14.120Z",
+  "updatedAt": "2026-12-29T17:00:10.916Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 311832,
-    "withAnswerKey": 268948,
-    "keyConflicts": 36065,
+    "canonicalQuestions": 311979,
+    "withAnswerKey": 269095,
+    "keyConflicts": 36074,
     "missingKey": 42884,
-    "totalAppearances": 599016,
-    "deduplicatedClonesSaved": 287184,
+    "totalAppearances": 599219,
+    "deduplicatedClonesSaved": 287240,
     "passages": 1315,
-    "diagramAssets": 5330,
+    "diagramAssets": 5331,
     "sqlBatchFiles": 78
   },
   "byExamBody": {
-    "JAMB": 421624,
+    "JAMB": 421827,
     "WAEC": 143993,
     "NECO": 31673,
     "POST_UTME": 1726
@@ -22,10 +22,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 46609,
-      "withAnswerKey": 36532,
+      "canonical": 46728,
+      "withAnswerKey": 36651,
       "keyConflicts": 0,
-      "appearances": 73908
+      "appearances": 74066
     },
     {
       "subjectCode": "BIO",
@@ -43,10 +43,10 @@
     },
     {
       "subjectCode": "MTH",
-      "canonical": 30263,
-      "withAnswerKey": 25802,
+      "canonical": 30291,
+      "withAnswerKey": 25830,
       "keyConflicts": 0,
-      "appearances": 47762
+      "appearances": 47807
     },
     {
       "subjectCode": "CRS",
@@ -6564,10 +6564,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-29T16:27:42.346Z"
+      "updatedAt": "2026-12-29T16:59:49.563Z"
     },
     {
       "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6576,10 +6576,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-29T16:27:42.346Z"
+      "updatedAt": "2026-12-29T16:59:51.066Z"
     },
     {
       "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -6656,10 +6656,10 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 4,
-      "totalHarvested": 0,
+      "nextPage": 5,
+      "totalHarvested": 7,
       "status": "active",
-      "updatedAt": "2026-12-29T16:54:32.368Z"
+      "updatedAt": "2026-12-29T16:58:06.856Z"
     },
     {
       "cursorKey": "gh-repo-search:waec-physics",
@@ -7350,9 +7350,125 @@
       "totalHarvested": 5300,
       "status": "completed",
       "updatedAt": "2026-12-29T16:54:43.677Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:xiaochy/JAMB:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T16:58:42.164Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:AlexOla-NG/EnoverLabs-SmartLearning:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T16:58:42.496Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:salisu14/jamb:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T16:58:43.081Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Group-4-Stage-4/JAMB-Task:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T16:58:43.342Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:akintola4/jamb:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T16:58:44.360Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:zibvh/roost:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T16:58:44.608Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:hemmyhtec/CBTWebApp:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T16:58:44.970Z"
+    },
+    {
+      "cursorKey": "classroom-api:home-management:y2026",
+      "source": "public-classroom",
+      "subjectCode": "HMG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-29T16:59:52.592Z"
+    },
+    {
+      "cursorKey": "classroom-api:english-language:y2026",
+      "source": "public-classroom",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 32,
+      "totalHarvested": 158,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-29T16:59:56.628Z"
+    },
+    {
+      "cursorKey": "classroom-api:mathematics:y2026",
+      "source": "public-classroom",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 10,
+      "totalHarvested": 45,
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-29T17:29:59.058Z",
+      "updatedAt": "2026-12-29T16:59:59.058Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52569075635_1",
+      "source": "all",
+      "itemsFetched": 203,
+      "newCanonical": 147,
+      "clonesLinked": 56,
+      "keyConflicts": 9,
+      "status": "continuing",
+      "timestamp": "2026-12-29T17:00:07.537Z"
+    },
     {
       "runId": "gh_52568381507_1",
       "source": "all",
@@ -7592,16 +7708,6 @@
       "keyConflicts": 489,
       "status": "continuing",
       "timestamp": "2026-12-29T11:10:54.608Z"
-    },
-    {
-      "runId": "gh_52506334754_1",
-      "source": "all",
-      "itemsFetched": 6140,
-      "newCanonical": 2770,
-      "clonesLinked": 3370,
-      "keyConflicts": 478,
-      "status": "continuing",
-      "timestamp": "2026-12-29T11:04:58.442Z"
     }
   ]
 }

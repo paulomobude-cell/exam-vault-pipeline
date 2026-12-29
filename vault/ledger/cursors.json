@@ -6317,10 +6317,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T16:27:42.346Z"
+    "updatedAt": "2026-12-29T16:59:49.563Z"
   },
   {
     "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6329,10 +6329,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T16:27:42.346Z"
+    "updatedAt": "2026-12-29T16:59:51.066Z"
   },
   {
     "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -6409,10 +6409,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 4,
-    "totalHarvested": 0,
+    "nextPage": 5,
+    "totalHarvested": 7,
     "status": "active",
-    "updatedAt": "2026-12-29T16:54:32.368Z"
+    "updatedAt": "2026-12-29T16:58:06.856Z"
   },
   {
     "cursorKey": "gh-repo-search:waec-physics",
@@ -7103,5 +7103,111 @@
     "totalHarvested": 5300,
     "status": "completed",
     "updatedAt": "2026-12-29T16:54:43.677Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:xiaochy/JAMB:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:58:42.164Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:AlexOla-NG/EnoverLabs-SmartLearning:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:58:42.496Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:salisu14/jamb:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:58:43.081Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:Group-4-Stage-4/JAMB-Task:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:58:43.342Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:akintola4/jamb:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:58:44.360Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:zibvh/roost:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:58:44.608Z"
+  },
+  {
+    "cursorKey": "gh-disc-repo:hemmyhtec/CBTWebApp:__ALL__",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "updatedAt": "2026-12-29T16:58:44.970Z"
+  },
+  {
+    "cursorKey": "classroom-api:home-management:y2026",
+    "source": "public-classroom",
+    "subjectCode": "HMG",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-29T16:59:52.592Z"
+  },
+  {
+    "cursorKey": "classroom-api:english-language:y2026",
+    "source": "public-classroom",
+    "subjectCode": "ENG",
+    "examBody": "JAMB",
+    "nextPage": 32,
+    "totalHarvested": 158,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-29T16:59:56.628Z"
+  },
+  {
+    "cursorKey": "classroom-api:mathematics:y2026",
+    "source": "public-classroom",
+    "subjectCode": "MTH",
+    "examBody": "JAMB",
+    "nextPage": 10,
+    "totalHarvested": 45,
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-29T17:29:59.058Z",
+    "updatedAt": "2026-12-29T16:59:59.058Z"
   }
 ]
