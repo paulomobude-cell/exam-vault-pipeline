@@ -1,115 +1,122 @@
 {
-  "updatedAt": "2026-12-29T08:55:27.410Z",
-  "lastRunStatus": "healthy",
-  "lastSource": "audit-capture",
+  "updatedAt": "2026-12-29T09:29:25.972Z",
+  "lastRunStatus": "continuing",
+  "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 95899,
-    "withAnswerKey": 80742,
-    "keyConflicts": 4992,
-    "missingKey": 15157,
-    "totalAppearances": 130865,
-    "deduplicatedClonesSaved": 34966,
-    "passages": 481,
+    "canonicalQuestions": 121799,
+    "withAnswerKey": 103020,
+    "keyConflicts": 9592,
+    "missingKey": 18779,
+    "totalAppearances": 195656,
+    "deduplicatedClonesSaved": 73857,
+    "passages": 537,
     "diagramAssets": 463,
-    "sqlBatchFiles": 21
+    "sqlBatchFiles": 29
   },
   "byExamBody": {
-    "JAMB": 61768,
-    "WAEC": 49054,
+    "JAMB": 125669,
+    "WAEC": 49944,
     "NECO": 20018,
     "POST_UTME": 25
   },
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 13809,
-      "withAnswerKey": 9402,
+      "canonical": 17474,
+      "withAnswerKey": 11507,
       "keyConflicts": 0,
-      "appearances": 16424
+      "appearances": 24497
     },
     {
       "subjectCode": "BIO",
-      "canonical": 9497,
-      "withAnswerKey": 8450,
+      "canonical": 10660,
+      "withAnswerKey": 9613,
       "keyConflicts": 0,
-      "appearances": 15233
-    },
-    {
-      "subjectCode": "GOV",
-      "canonical": 7773,
-      "withAnswerKey": 6617,
-      "keyConflicts": 0,
-      "appearances": 14068
+      "appearances": 20306
     },
     {
       "subjectCode": "ECO",
-      "canonical": 7834,
-      "withAnswerKey": 7152,
+      "canonical": 8873,
+      "withAnswerKey": 8191,
       "keyConflicts": 0,
-      "appearances": 13157
+      "appearances": 18003
     },
     {
       "subjectCode": "CRS",
-      "canonical": 6814,
-      "withAnswerKey": 6466,
+      "canonical": 8326,
+      "withAnswerKey": 7978,
       "keyConflicts": 0,
-      "appearances": 11835
+      "appearances": 17146
     },
     {
       "subjectCode": "GEO",
-      "canonical": 6604,
-      "withAnswerKey": 5452,
+      "canonical": 8149,
+      "withAnswerKey": 6997,
       "keyConflicts": 0,
-      "appearances": 11798
+      "appearances": 16131
+    },
+    {
+      "subjectCode": "GOV",
+      "canonical": 9582,
+      "withAnswerKey": 8426,
+      "keyConflicts": 0,
+      "appearances": 15965
     },
     {
       "subjectCode": "MTH",
-      "canonical": 6748,
-      "withAnswerKey": 5657,
+      "canonical": 9619,
+      "withAnswerKey": 7699,
       "keyConflicts": 0,
-      "appearances": 6998
-    },
-    {
-      "subjectCode": "CHM",
-      "canonical": 5761,
-      "withAnswerKey": 4968,
-      "keyConflicts": 0,
-      "appearances": 6457
+      "appearances": 13807
     },
     {
       "subjectCode": "PHY",
-      "canonical": 5586,
-      "withAnswerKey": 4700,
+      "canonical": 8830,
+      "withAnswerKey": 7343,
       "keyConflicts": 0,
-      "appearances": 5930
+      "appearances": 12633
     },
     {
-      "subjectCode": "LIT",
-      "canonical": 4565,
-      "withAnswerKey": 3908,
+      "subjectCode": "CHM",
+      "canonical": 7933,
+      "withAnswerKey": 6508,
       "keyConflicts": 0,
-      "appearances": 5027
+      "appearances": 12333
     },
     {
       "subjectCode": "COM",
-      "canonical": 4534,
-      "withAnswerKey": 3299,
+      "canonical": 5689,
+      "withAnswerKey": 4454,
       "keyConflicts": 0,
-      "appearances": 5022
-    },
-    {
-      "subjectCode": "AGR",
-      "canonical": 4045,
-      "withAnswerKey": 3206,
-      "keyConflicts": 0,
-      "appearances": 4227
+      "appearances": 8763
     },
     {
       "subjectCode": "ACC",
-      "canonical": 3767,
-      "withAnswerKey": 3767,
+      "canonical": 5029,
+      "withAnswerKey": 5029,
       "keyConflicts": 0,
-      "appearances": 3888
+      "appearances": 8519
+    },
+    {
+      "subjectCode": "LIT",
+      "canonical": 5844,
+      "withAnswerKey": 5187,
+      "keyConflicts": 0,
+      "appearances": 7752
+    },
+    {
+      "subjectCode": "AGR",
+      "canonical": 6180,
+      "withAnswerKey": 5341,
+      "keyConflicts": 0,
+      "appearances": 7702
+    },
+    {
+      "subjectCode": "CIV",
+      "canonical": 2194,
+      "withAnswerKey": 1740,
+      "keyConflicts": 0,
+      "appearances": 2706
     },
     {
       "subjectCode": "CSC",
@@ -119,18 +126,11 @@
       "appearances": 2095
     },
     {
-      "subjectCode": "CIV",
-      "canonical": 1599,
-      "withAnswerKey": 1145,
-      "keyConflicts": 0,
-      "appearances": 1962
-    },
-    {
       "subjectCode": "IRS",
-      "canonical": 845,
-      "withAnswerKey": 845,
+      "canonical": 1299,
+      "withAnswerKey": 1299,
       "keyConflicts": 0,
-      "appearances": 1071
+      "appearances": 1625
     },
     {
       "subjectCode": "HIS",
@@ -654,10 +654,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:34:51.278Z",
-      "updatedAt": "2026-12-29T05:34:51.278Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "assure:neco",
@@ -666,10 +666,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:35:14.751Z",
-      "updatedAt": "2026-12-29T05:35:14.751Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "assure:jamb",
@@ -700,10 +700,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.281Z",
-      "updatedAt": "2026-12-29T05:41:52.281Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:ENG:waec",
@@ -712,10 +712,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.282Z",
-      "updatedAt": "2026-12-29T05:41:52.282Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:ENG:neco",
@@ -724,10 +724,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.282Z",
-      "updatedAt": "2026-12-29T05:41:52.282Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:ENG:post-utme",
@@ -736,10 +736,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.283Z",
-      "updatedAt": "2026-12-29T05:41:52.283Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:MTH:jamb",
@@ -748,10 +748,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.283Z",
-      "updatedAt": "2026-12-29T05:41:52.283Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:MTH:waec",
@@ -760,10 +760,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.284Z",
-      "updatedAt": "2026-12-29T05:41:52.284Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:MTH:neco",
@@ -772,10 +772,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.285Z",
-      "updatedAt": "2026-12-29T05:41:52.285Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:MTH:post-utme",
@@ -784,10 +784,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.285Z",
-      "updatedAt": "2026-12-29T05:41:52.285Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:PHY:jamb",
@@ -796,10 +796,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.286Z",
-      "updatedAt": "2026-12-29T05:41:52.286Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:PHY:waec",
@@ -808,10 +808,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.286Z",
-      "updatedAt": "2026-12-29T05:41:52.286Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:PHY:neco",
@@ -820,10 +820,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.287Z",
-      "updatedAt": "2026-12-29T05:41:52.287Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:PHY:post-utme",
@@ -832,10 +832,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.287Z",
-      "updatedAt": "2026-12-29T05:41:52.287Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CHM:jamb",
@@ -844,10 +844,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.288Z",
-      "updatedAt": "2026-12-29T05:41:52.288Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CHM:waec",
@@ -856,10 +856,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.288Z",
-      "updatedAt": "2026-12-29T05:41:52.288Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CHM:neco",
@@ -868,10 +868,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.289Z",
-      "updatedAt": "2026-12-29T05:41:52.289Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CHM:post-utme",
@@ -880,10 +880,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.289Z",
-      "updatedAt": "2026-12-29T05:41:52.289Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:BIO:jamb",
@@ -892,10 +892,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.290Z",
-      "updatedAt": "2026-12-29T05:41:52.290Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:BIO:waec",
@@ -904,10 +904,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.290Z",
-      "updatedAt": "2026-12-29T05:41:52.290Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:BIO:neco",
@@ -916,10 +916,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.291Z",
-      "updatedAt": "2026-12-29T05:41:52.291Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:BIO:post-utme",
@@ -928,10 +928,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.291Z",
-      "updatedAt": "2026-12-29T05:41:52.291Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:ECO:jamb",
@@ -940,10 +940,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.292Z",
-      "updatedAt": "2026-12-29T05:41:52.292Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:ECO:waec",
@@ -952,10 +952,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.292Z",
-      "updatedAt": "2026-12-29T05:41:52.292Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:ECO:neco",
@@ -964,10 +964,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.293Z",
-      "updatedAt": "2026-12-29T05:41:52.293Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:ECO:post-utme",
@@ -976,10 +976,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.293Z",
-      "updatedAt": "2026-12-29T05:41:52.293Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:GOV:jamb",
@@ -988,10 +988,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.294Z",
-      "updatedAt": "2026-12-29T05:41:52.294Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:GOV:waec",
@@ -1000,10 +1000,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.294Z",
-      "updatedAt": "2026-12-29T05:41:52.294Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:GOV:neco",
@@ -1012,10 +1012,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.295Z",
-      "updatedAt": "2026-12-29T05:41:52.295Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:GOV:post-utme",
@@ -1024,10 +1024,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.295Z",
-      "updatedAt": "2026-12-29T05:41:52.295Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:LIT:jamb",
@@ -1036,10 +1036,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.296Z",
-      "updatedAt": "2026-12-29T05:41:52.296Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:LIT:waec",
@@ -1048,10 +1048,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.296Z",
-      "updatedAt": "2026-12-29T05:41:52.296Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:LIT:neco",
@@ -1060,10 +1060,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.297Z",
-      "updatedAt": "2026-12-29T05:41:52.297Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:LIT:post-utme",
@@ -1072,10 +1072,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.297Z",
-      "updatedAt": "2026-12-29T05:41:52.297Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:COM:jamb",
@@ -1084,10 +1084,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.298Z",
-      "updatedAt": "2026-12-29T05:41:52.298Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:COM:waec",
@@ -1096,10 +1096,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.299Z",
-      "updatedAt": "2026-12-29T05:41:52.299Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:COM:neco",
@@ -1108,10 +1108,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.299Z",
-      "updatedAt": "2026-12-29T05:41:52.299Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:COM:post-utme",
@@ -1120,10 +1120,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.300Z",
-      "updatedAt": "2026-12-29T05:41:52.300Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:ACC:jamb",
@@ -1132,10 +1132,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.300Z",
-      "updatedAt": "2026-12-29T05:41:52.300Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:ACC:waec",
@@ -1144,10 +1144,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.301Z",
-      "updatedAt": "2026-12-29T05:41:52.301Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:ACC:neco",
@@ -1156,10 +1156,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.301Z",
-      "updatedAt": "2026-12-29T05:41:52.301Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:ACC:post-utme",
@@ -1168,10 +1168,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.302Z",
-      "updatedAt": "2026-12-29T05:41:52.302Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CRS:jamb",
@@ -1180,10 +1180,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.302Z",
-      "updatedAt": "2026-12-29T05:41:52.302Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CRS:waec",
@@ -1192,10 +1192,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.303Z",
-      "updatedAt": "2026-12-29T05:41:52.303Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CRS:neco",
@@ -1204,10 +1204,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.303Z",
-      "updatedAt": "2026-12-29T05:41:52.303Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CRS:post-utme",
@@ -1216,10 +1216,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.304Z",
-      "updatedAt": "2026-12-29T05:41:52.304Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:AGR:jamb",
@@ -1228,10 +1228,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.304Z",
-      "updatedAt": "2026-12-29T05:41:52.304Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:AGR:waec",
@@ -1240,10 +1240,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.305Z",
-      "updatedAt": "2026-12-29T05:41:52.305Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:AGR:neco",
@@ -1252,10 +1252,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.305Z",
-      "updatedAt": "2026-12-29T05:41:52.305Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:AGR:post-utme",
@@ -1264,10 +1264,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.306Z",
-      "updatedAt": "2026-12-29T05:41:52.306Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:GEO:jamb",
@@ -1276,10 +1276,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.307Z",
-      "updatedAt": "2026-12-29T05:41:52.307Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:GEO:waec",
@@ -1288,10 +1288,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.307Z",
-      "updatedAt": "2026-12-29T05:41:52.307Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:GEO:neco",
@@ -1300,10 +1300,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.308Z",
-      "updatedAt": "2026-12-29T05:41:52.308Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:GEO:post-utme",
@@ -1312,10 +1312,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.308Z",
-      "updatedAt": "2026-12-29T05:41:52.308Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CIV:jamb",
@@ -1324,10 +1324,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.309Z",
-      "updatedAt": "2026-12-29T05:41:52.309Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CIV:waec",
@@ -1336,10 +1336,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.309Z",
-      "updatedAt": "2026-12-29T05:41:52.309Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CIV:neco",
@@ -1348,10 +1348,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.309Z",
-      "updatedAt": "2026-12-29T05:41:52.309Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CIV:post-utme",
@@ -1360,10 +1360,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.310Z",
-      "updatedAt": "2026-12-29T05:41:52.310Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:FUR_MTH:jamb",
@@ -1372,10 +1372,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.311Z",
-      "updatedAt": "2026-12-29T05:41:52.311Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:FUR_MTH:waec",
@@ -1384,10 +1384,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.311Z",
-      "updatedAt": "2026-12-29T05:41:52.311Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:FUR_MTH:neco",
@@ -1396,10 +1396,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.311Z",
-      "updatedAt": "2026-12-29T05:41:52.311Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:FUR_MTH:post-utme",
@@ -1408,10 +1408,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.314Z",
-      "updatedAt": "2026-12-29T05:41:52.314Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:IRS:jamb",
@@ -1420,10 +1420,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.314Z",
-      "updatedAt": "2026-12-29T05:41:52.314Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:IRS:waec",
@@ -1432,10 +1432,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.315Z",
-      "updatedAt": "2026-12-29T05:41:52.315Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:IRS:neco",
@@ -1444,10 +1444,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.315Z",
-      "updatedAt": "2026-12-29T05:41:52.315Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:IRS:post-utme",
@@ -1456,10 +1456,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.316Z",
-      "updatedAt": "2026-12-29T05:41:52.316Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:HIS:jamb",
@@ -1468,10 +1468,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.316Z",
-      "updatedAt": "2026-12-29T05:41:52.316Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:HIS:waec",
@@ -1480,10 +1480,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.317Z",
-      "updatedAt": "2026-12-29T05:41:52.317Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:HIS:neco",
@@ -1492,10 +1492,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.317Z",
-      "updatedAt": "2026-12-29T05:41:52.317Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:HIS:post-utme",
@@ -1504,10 +1504,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.318Z",
-      "updatedAt": "2026-12-29T05:41:52.318Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CSC:jamb",
@@ -1516,10 +1516,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.318Z",
-      "updatedAt": "2026-12-29T05:41:52.318Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CSC:waec",
@@ -1528,10 +1528,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.319Z",
-      "updatedAt": "2026-12-29T05:41:52.319Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CSC:neco",
@@ -1540,10 +1540,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.319Z",
-      "updatedAt": "2026-12-29T05:41:52.319Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:CSC:post-utme",
@@ -1552,10 +1552,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.320Z",
-      "updatedAt": "2026-12-29T05:41:52.320Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:DPR:jamb",
@@ -1564,10 +1564,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.320Z",
-      "updatedAt": "2026-12-29T05:41:52.320Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:DPR:waec",
@@ -1576,10 +1576,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.321Z",
-      "updatedAt": "2026-12-29T05:41:52.321Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:DPR:neco",
@@ -1588,10 +1588,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.321Z",
-      "updatedAt": "2026-12-29T05:41:52.321Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "classroom:DPR:post-utme",
@@ -1600,10 +1600,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:41:52.322Z",
-      "updatedAt": "2026-12-29T05:41:52.322Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "gh-tree:mystudyos1:__ALL__",
@@ -1662,10 +1662,10 @@
       "examBody": "POST_UTME",
       "nextPage": 2,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:32:27.699Z",
-      "updatedAt": "2026-12-29T05:32:27.699Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "myschoolgist:jamb-questions",
@@ -1674,10 +1674,10 @@
       "examBody": "JAMB",
       "nextPage": 2,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:33:30.882Z",
-      "updatedAt": "2026-12-29T05:33:30.882Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "myschoolgist:waec-questions",
@@ -1686,10 +1686,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "asn_quarantined",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-29T13:34:33.845Z",
-      "updatedAt": "2026-12-29T05:34:33.845Z"
+      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
+      "updatedAt": "2026-12-29T09:26:12.705Z"
     },
     {
       "cursorKey": "gh-tree:sam-oye-json:__ALL__",
@@ -1861,9 +1861,583 @@
       "totalHarvested": 0,
       "status": "active",
       "updatedAt": "2026-12-29T08:08:28.867Z"
+    },
+    {
+      "cursorKey": "gh:ThinkRight:jamb-insider",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:26:13.724Z"
+    },
+    {
+      "cursorKey": "gh:Base10:waec-questions",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 288,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:26:15.247Z"
+    },
+    {
+      "cursorKey": "gh:veetech:examPaperJamb",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:26:15.406Z"
+    },
+    {
+      "cursorKey": "gh:veetech:examPaper",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:26:15.551Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-acc.json",
+      "source": "github-datasets",
+      "subjectCode": "ACC",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 4631,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:26:20.395Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-agr.json",
+      "source": "github-datasets",
+      "subjectCode": "AGR",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 3475,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:26:31.556Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-bio.json",
+      "source": "github-datasets",
+      "subjectCode": "BIO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 5014,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:26:42.815Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-chem.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 4643,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:26:49.105Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-civ.json",
+      "source": "github-datasets",
+      "subjectCode": "CIV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 744,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:26:50.533Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-com.json",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 3741,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:26:57.307Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-crs.json",
+      "source": "github-datasets",
+      "subjectCode": "CRS",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 5311,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:27:07.563Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-eco.json",
+      "source": "github-datasets",
+      "subjectCode": "ECO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 4846,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:27:15.880Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-eng.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 5890,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:27:37.915Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-geo.json",
+      "source": "github-datasets",
+      "subjectCode": "GEO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 4333,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:27:47.496Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-gov.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 1897,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:27:57.946Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-irs.json",
+      "source": "github-datasets",
+      "subjectCode": "IRS",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 554,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:27:58.848Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-lhm.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:27:58.962Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-lit-marriage-of-anansewa.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 52,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:27:59.277Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-lit.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 2673,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:04.967Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-math.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 5167,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:08.071Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-phy.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 5614,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:15.924Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-w2w.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:16.077Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-waec-eng.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 288,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:18.755Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:questions-waec-math.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 200,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:19.209Z"
+    },
+    {
+      "cursorKey": "gh-tree:calix02-UTME-HOST:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 59073,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:19.210Z"
+    },
+    {
+      "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_chemistry_jamb.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 20,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:19.714Z"
+    },
+    {
+      "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_chemistry_waec.json",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 55,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:20.053Z"
+    },
+    {
+      "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_english_jamb.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:20.740Z"
+    },
+    {
+      "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_english_waec.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 34,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:21.215Z"
+    },
+    {
+      "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_math_jamb.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:21.432Z"
+    },
+    {
+      "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_physics_jamb.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 20,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:21.604Z"
+    },
+    {
+      "cursorKey": "gh-tree:SheriffMudasir-exam-ai:assets/data/mock_physics_waec.json",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 25,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:21.793Z"
+    },
+    {
+      "cursorKey": "gh-tree:SheriffMudasir-exam-ai:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 254,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:21.794Z"
+    },
+    {
+      "cursorKey": "gh-tree:lahan-jamb-js:src/scraper/past-questions/chemistry.min.js",
+      "source": "github-datasets",
+      "subjectCode": "CHM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 1108,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:23.972Z"
+    },
+    {
+      "cursorKey": "gh-tree:lahan-jamb-js:src/scraper/past-questions/english.min.js",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 1735,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:40.919Z"
+    },
+    {
+      "cursorKey": "gh-tree:lahan-jamb-js:src/scraper/past-questions/mathematics.min.js",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 1339,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:42.111Z"
+    },
+    {
+      "cursorKey": "gh-tree:lahan-jamb-js:src/scraper/past-questions/physics.min.js",
+      "source": "github-datasets",
+      "subjectCode": "PHY",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 994,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:43.625Z"
+    },
+    {
+      "cursorKey": "gh-tree:lahan-jamb-js:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 5176,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:43.626Z"
+    },
+    {
+      "cursorKey": "gh-tree:GbotemiB-waec-neco:data/YOR/2010/2010.csv",
+      "source": "github-datasets",
+      "subjectCode": "YOR",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:44.110Z"
+    },
+    {
+      "cursorKey": "gh-tree:GbotemiB-waec-neco:data/YOR/2011/2011.csv",
+      "source": "github-datasets",
+      "subjectCode": "YOR",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:44.209Z"
+    },
+    {
+      "cursorKey": "gh-tree:GbotemiB-waec-neco:data/YOR/2012/2012.csv",
+      "source": "github-datasets",
+      "subjectCode": "YOR",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:44.302Z"
+    },
+    {
+      "cursorKey": "gh-tree:GbotemiB-waec-neco:data/YOR/2013/2013.csv",
+      "source": "github-datasets",
+      "subjectCode": "YOR",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:44.394Z"
+    },
+    {
+      "cursorKey": "gh-tree:GbotemiB-waec-neco:data/igbo_questions/IGBO.csv",
+      "source": "github-datasets",
+      "subjectCode": "IGB",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:44.502Z"
+    },
+    {
+      "cursorKey": "gh-tree:GbotemiB-waec-neco:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:44.503Z"
+    },
+    {
+      "cursorKey": "gh-repo-search:jamb-past-questions",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "active",
+      "updatedAt": "2026-12-29T09:28:45.398Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Meentv/Meen-Prep:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:46.806Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:ogunmuyiwajonathan/jamb-utme-prep-offline:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:47.818Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Oluwaseyidev/jamb-site:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:48.141Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:ajibolamusbaudeen9-lgtm/Ajibs-Academy-:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:48.386Z"
+    },
+    {
+      "cursorKey": "gh-disc-repo:Feranmi-Oyedare/JambEval:__ALL__",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "updatedAt": "2026-12-29T09:28:49.512Z"
+    },
+    {
+      "cursorKey": "wp-portal:flashlearners:jamb",
+      "source": "wp-portals",
+      "subjectCode": "MULTI",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-29T09:59:18.685Z",
+      "updatedAt": "2026-12-29T09:29:18.685Z"
+    },
+    {
+      "cursorKey": "wp-portal:classnotes:waec",
+      "source": "wp-portals",
+      "subjectCode": "MULTI",
+      "examBody": "WAEC",
+      "nextPage": 2,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "zeroYieldPages": 1,
+      "updatedAt": "2026-12-29T09:29:20.860Z"
+    },
+    {
+      "cursorKey": "wp-portal:classnotes:jamb",
+      "source": "wp-portals",
+      "subjectCode": "MULTI",
+      "examBody": "JAMB",
+      "nextPage": 2,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "zeroYieldPages": 1,
+      "updatedAt": "2026-12-29T09:29:21.274Z"
+    },
+    {
+      "cursorKey": "wp-portal:awajis:waec",
+      "source": "wp-portals",
+      "subjectCode": "MULTI",
+      "examBody": "WAEC",
+      "nextPage": 2,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "zeroYieldPages": 1,
+      "updatedAt": "2026-12-29T09:29:22.603Z"
+    },
+    {
+      "cursorKey": "wp-portal:awajis:jamb",
+      "source": "wp-portals",
+      "subjectCode": "MULTI",
+      "examBody": "JAMB",
+      "nextPage": 3,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "zeroYieldPages": 2,
+      "updatedAt": "2026-12-29T09:29:23.920Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52490759619_1",
+      "source": "all",
+      "itemsFetched": 64791,
+      "newCanonical": 25900,
+      "clonesLinked": 38891,
+      "keyConflicts": 4600,
+      "status": "continuing",
+      "timestamp": "2026-12-29T09:29:25.106Z"
+    },
     {
       "runId": "gh_52480406849_1",
       "source": "all",
@@ -2103,16 +2677,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-28T14:44:16.946Z"
-    },
-    {
-      "runId": "gh_52314635261_1",
-      "source": "all",
-      "itemsFetched": 29556,
-      "newCanonical": 28857,
-      "clonesLinked": 699,
-      "keyConflicts": 131,
-      "status": "continuing",
-      "timestamp": "2026-12-28T14:28:53.087Z"
     }
   ]
 }
