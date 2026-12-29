@@ -19,9 +19,9 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 7805,
-    "remainingToLabelObj": 153641,
-    "wrongSubjectFlags": 652
+    "manuallyLabeledObj": 14106,
+    "remainingToLabelObj": 147340,
+    "wrongSubjectFlags": 770
   },
   "subjects": [
     {
@@ -269,8 +269,8 @@
         "batches/CIV-batch-002.json"
       ],
       "brokenQuarantined": 3,
-      "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 2124
+      "manuallyLabeledObj": 2124,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "CSC",
@@ -282,8 +282,8 @@
         "batches/CSC-batch-002.json"
       ],
       "brokenQuarantined": 5,
-      "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 2150
+      "manuallyLabeledObj": 2150,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "HIS",
@@ -295,8 +295,8 @@
         "batches/HIS-batch-002.json"
       ],
       "brokenQuarantined": 0,
-      "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 2027
+      "manuallyLabeledObj": 2027,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "FUR_MTH",
@@ -479,5 +479,5 @@
       "remainingToLabelObj": 0
     }
   ],
-  "updatedAt": "2026-12-29T23:45:09.110890+00:00"
+  "updatedAt": "2026-12-29T23:49:22.087360+00:00"
 }
