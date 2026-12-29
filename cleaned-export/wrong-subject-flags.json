@@ -1,0 +1,20 @@
+[
+  {
+    "id": "q_fre_fb097a95-0f9",
+    "currentSubjectCode": "FRE",
+    "wrongSubject": "broken: mismatched stem ('Nous ___ deux enfants') with options/explanation from féminin de chanteur",
+    "stemPreview": "Complétez : « Nous ___ deux enfants. »"
+  },
+  {
+    "id": "q_fur_mth_1a9d9098-53d",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "PHY (Mechanics: Momentum & Velocity)",
+    "stemPreview": "A body of mass 5 kg has momentum 20 kg·m/s. Its velocity is:"
+  },
+  {
+    "id": "q_fur_mth_ba14cec4-b64",
+    "currentSubjectCode": "FUR_MTH",
+    "wrongSubject": "PHY (Mechanics: Moments & Units)",
+    "stemPreview": "The moment of a force about a point is measured in:"
+  }
+]

@@ -1,316 +1,301 @@
 {
-  "schemaVersion": "1.1.0",
-  "exportedAt": "2026-12-29T09:15:58.782Z",
+  "schemaVersion": "2.0.0-net-new-manual",
+  "exportedAt": "2026-12-29T09:40:33.089363+00:00",
   "isolatedFromHarvester": true,
-  "batchSizeLimit": 2000,
+  "eduprepDbReadOnlyDedupe": true,
   "totals": {
-    "questions": 94706,
-    "objQuestions": 92819,
+    "cleanVaultQuestions": 94706,
+    "deduplicatedAgainstEduprepDb": 21040,
+    "netNewQuestions": 73666,
+    "objQuestions": 71779,
     "theoryQuestions": 1887,
-    "appearances": 129960,
+    "appearances": 90454,
     "passages": 673,
-    "questionsWithDiagrams": 861,
-    "questionsWithPassages": 2630,
-    "batchFiles": 61
+    "manuallyLabeled": 1149,
+    "remainingToLabel": 72517,
+    "batchFiles": 52,
+    "wrongSubjectFlags": 3
   },
+  "eduprepTaxonomySnapshotFile": "eduprep-taxonomy-snapshot.json",
   "passagesFile": "passages.json",
   "subjects": [
     {
       "subjectCode": "ENG",
-      "questions": 13401,
-      "obj": 13140,
-      "theory": 261,
-      "appearances": 16346,
+      "netNewQuestions": 10576,
+      "skippedAlreadyInEduprep": 2825,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/ENG-batch-001.json",
         "batches/ENG-batch-002.json",
         "batches/ENG-batch-003.json",
         "batches/ENG-batch-004.json",
         "batches/ENG-batch-005.json",
-        "batches/ENG-batch-006.json",
-        "batches/ENG-batch-007.json"
-      ]
+        "batches/ENG-batch-006.json"
+      ],
+      "remainingToLabel": 10576
     },
     {
       "subjectCode": "BIO",
-      "questions": 9328,
-      "obj": 9219,
-      "theory": 109,
-      "appearances": 15021,
+      "netNewQuestions": 6499,
+      "skippedAlreadyInEduprep": 2829,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/BIO-batch-001.json",
         "batches/BIO-batch-002.json",
         "batches/BIO-batch-003.json",
-        "batches/BIO-batch-004.json",
-        "batches/BIO-batch-005.json"
-      ]
-    },
-    {
-      "subjectCode": "ECO",
-      "questions": 7715,
-      "obj": 7377,
-      "theory": 338,
-      "appearances": 12991,
-      "batchFiles": [
-        "batches/ECO-batch-001.json",
-        "batches/ECO-batch-002.json",
-        "batches/ECO-batch-003.json",
-        "batches/ECO-batch-004.json"
-      ]
-    },
-    {
-      "subjectCode": "GOV",
-      "questions": 7696,
-      "obj": 7355,
-      "theory": 341,
-      "appearances": 14068,
-      "batchFiles": [
-        "batches/GOV-batch-001.json",
-        "batches/GOV-batch-002.json",
-        "batches/GOV-batch-003.json",
-        "batches/GOV-batch-004.json"
-      ]
-    },
-    {
-      "subjectCode": "CRS",
-      "questions": 6791,
-      "obj": 6443,
-      "theory": 348,
-      "appearances": 11835,
-      "batchFiles": [
-        "batches/CRS-batch-001.json",
-        "batches/CRS-batch-002.json",
-        "batches/CRS-batch-003.json",
-        "batches/CRS-batch-004.json"
-      ]
+        "batches/BIO-batch-004.json"
+      ],
+      "remainingToLabel": 6499
     },
     {
       "subjectCode": "MTH",
-      "questions": 6687,
-      "obj": 6648,
-      "theory": 39,
-      "appearances": 6956,
+      "netNewQuestions": 5420,
+      "skippedAlreadyInEduprep": 1267,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/MTH-batch-001.json",
         "batches/MTH-batch-002.json",
-        "batches/MTH-batch-003.json",
-        "batches/MTH-batch-004.json"
-      ]
-    },
-    {
-      "subjectCode": "GEO",
-      "questions": 6420,
-      "obj": 5980,
-      "theory": 440,
-      "appearances": 11497,
-      "batchFiles": [
-        "batches/GEO-batch-001.json",
-        "batches/GEO-batch-002.json",
-        "batches/GEO-batch-003.json",
-        "batches/GEO-batch-004.json"
-      ]
+        "batches/MTH-batch-003.json"
+      ],
+      "remainingToLabel": 5420
     },
     {
       "subjectCode": "CHM",
-      "questions": 5706,
-      "obj": 5703,
-      "theory": 3,
-      "appearances": 6446,
+      "netNewQuestions": 4966,
+      "skippedAlreadyInEduprep": 740,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/CHM-batch-001.json",
         "batches/CHM-batch-002.json",
         "batches/CHM-batch-003.json"
-      ]
+      ],
+      "remainingToLabel": 4966
+    },
+    {
+      "subjectCode": "ECO",
+      "netNewQuestions": 4885,
+      "skippedAlreadyInEduprep": 2830,
+      "manuallyLabeled": 0,
+      "batchFiles": [
+        "batches/ECO-batch-001.json",
+        "batches/ECO-batch-002.json",
+        "batches/ECO-batch-003.json"
+      ],
+      "remainingToLabel": 4885
+    },
+    {
+      "subjectCode": "GEO",
+      "netNewQuestions": 4875,
+      "skippedAlreadyInEduprep": 1545,
+      "manuallyLabeled": 0,
+      "batchFiles": [
+        "batches/GEO-batch-001.json",
+        "batches/GEO-batch-002.json",
+        "batches/GEO-batch-003.json"
+      ],
+      "remainingToLabel": 4875
+    },
+    {
+      "subjectCode": "CRS",
+      "netNewQuestions": 4708,
+      "skippedAlreadyInEduprep": 2083,
+      "manuallyLabeled": 0,
+      "batchFiles": [
+        "batches/CRS-batch-001.json",
+        "batches/CRS-batch-002.json",
+        "batches/CRS-batch-003.json"
+      ],
+      "remainingToLabel": 4708
+    },
+    {
+      "subjectCode": "GOV",
+      "netNewQuestions": 4617,
+      "skippedAlreadyInEduprep": 3079,
+      "manuallyLabeled": 0,
+      "batchFiles": [
+        "batches/GOV-batch-001.json",
+        "batches/GOV-batch-002.json",
+        "batches/GOV-batch-003.json"
+      ],
+      "remainingToLabel": 4617
     },
     {
       "subjectCode": "PHY",
-      "questions": 5516,
-      "obj": 5509,
-      "theory": 7,
-      "appearances": 5861,
+      "netNewQuestions": 4467,
+      "skippedAlreadyInEduprep": 1049,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/PHY-batch-001.json",
         "batches/PHY-batch-002.json",
         "batches/PHY-batch-003.json"
-      ]
+      ],
+      "remainingToLabel": 4467
     },
     {
       "subjectCode": "LIT",
-      "questions": 4559,
-      "obj": 4558,
-      "theory": 1,
-      "appearances": 5022,
+      "netNewQuestions": 4015,
+      "skippedAlreadyInEduprep": 544,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/LIT-batch-001.json",
         "batches/LIT-batch-002.json",
         "batches/LIT-batch-003.json"
-      ]
+      ],
+      "remainingToLabel": 4015
     },
     {
       "subjectCode": "COM",
-      "questions": 4530,
-      "obj": 4530,
-      "theory": 0,
-      "appearances": 5018,
+      "netNewQuestions": 3829,
+      "skippedAlreadyInEduprep": 701,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/COM-batch-001.json",
-        "batches/COM-batch-002.json",
-        "batches/COM-batch-003.json"
-      ]
+        "batches/COM-batch-002.json"
+      ],
+      "remainingToLabel": 3829
     },
     {
       "subjectCode": "AGR",
-      "questions": 4045,
-      "obj": 4045,
-      "theory": 0,
-      "appearances": 4227,
+      "netNewQuestions": 3435,
+      "skippedAlreadyInEduprep": 610,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/AGR-batch-001.json",
-        "batches/AGR-batch-002.json",
-        "batches/AGR-batch-003.json"
-      ]
+        "batches/AGR-batch-002.json"
+      ],
+      "remainingToLabel": 3435
     },
     {
       "subjectCode": "ACC",
-      "questions": 3767,
-      "obj": 3767,
-      "theory": 0,
-      "appearances": 3888,
+      "netNewQuestions": 2852,
+      "skippedAlreadyInEduprep": 915,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/ACC-batch-001.json",
         "batches/ACC-batch-002.json"
-      ]
+      ],
+      "remainingToLabel": 2852
     },
     {
       "subjectCode": "CSC",
-      "questions": 1967,
-      "obj": 1967,
-      "theory": 0,
-      "appearances": 2092,
+      "netNewQuestions": 1961,
+      "skippedAlreadyInEduprep": 6,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/CSC-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 1961
     },
     {
       "subjectCode": "CIV",
-      "questions": 1590,
-      "obj": 1590,
-      "theory": 0,
-      "appearances": 1954,
+      "netNewQuestions": 1589,
+      "skippedAlreadyInEduprep": 1,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/CIV-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 1589
     },
     {
       "subjectCode": "IRS",
-      "questions": 845,
-      "obj": 845,
-      "theory": 0,
-      "appearances": 1071,
+      "netNewQuestions": 843,
+      "skippedAlreadyInEduprep": 2,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/IRS-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 843
     },
     {
       "subjectCode": "ART",
-      "questions": 798,
-      "obj": 798,
-      "theory": 0,
-      "appearances": 799,
+      "netNewQuestions": 798,
+      "skippedAlreadyInEduprep": 0,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/ART-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 798
     },
     {
       "subjectCode": "FDN",
-      "questions": 771,
-      "obj": 771,
-      "theory": 0,
-      "appearances": 800,
+      "netNewQuestions": 771,
+      "skippedAlreadyInEduprep": 0,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/FDN-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 771
     },
     {
       "subjectCode": "PHE",
-      "questions": 742,
-      "obj": 742,
-      "theory": 0,
-      "appearances": 800,
+      "netNewQuestions": 741,
+      "skippedAlreadyInEduprep": 1,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/PHE-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 741
     },
     {
       "subjectCode": "MKT",
-      "questions": 674,
-      "obj": 674,
-      "theory": 0,
-      "appearances": 776,
+      "netNewQuestions": 670,
+      "skippedAlreadyInEduprep": 4,
+      "manuallyLabeled": 0,
       "batchFiles": [
         "batches/MKT-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 670
     },
     {
       "subjectCode": "HIS",
-      "questions": 578,
-      "obj": 578,
-      "theory": 0,
-      "appearances": 866,
+      "netNewQuestions": 573,
+      "skippedAlreadyInEduprep": 5,
+      "manuallyLabeled": 573,
       "batchFiles": [
         "batches/HIS-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "DPR",
-      "questions": 283,
-      "obj": 283,
-      "theory": 0,
-      "appearances": 500,
+      "netNewQuestions": 281,
+      "skippedAlreadyInEduprep": 2,
+      "manuallyLabeled": 281,
       "batchFiles": [
         "batches/DPR-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "FRE",
-      "questions": 208,
-      "obj": 208,
-      "theory": 0,
-      "appearances": 554,
+      "netNewQuestions": 206,
+      "skippedAlreadyInEduprep": 2,
+      "manuallyLabeled": 206,
       "batchFiles": [
         "batches/FRE-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "YOR",
-      "questions": 48,
-      "obj": 48,
-      "theory": 0,
-      "appearances": 500,
+      "netNewQuestions": 48,
+      "skippedAlreadyInEduprep": 0,
+      "manuallyLabeled": 48,
       "batchFiles": [
         "batches/YOR-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 0
     },
     {
       "subjectCode": "FUR_MTH",
-      "questions": 41,
-      "obj": 41,
-      "theory": 0,
-      "appearances": 72,
+      "netNewQuestions": 41,
+      "skippedAlreadyInEduprep": 0,
+      "manuallyLabeled": 41,
       "batchFiles": [
         "batches/FUR_MTH-batch-001.json"
-      ]
+      ],
+      "remainingToLabel": 0
     }
   ],
-  "eduprepTaxonomy": {
-    "snapshotFile": "eduprep-taxonomy-snapshot.json",
-    "groupedIndexFile": "grouped-by-topic-index.json",
-    "database": "eduprep-db",
-    "databaseId": "35d298f7-b712-4c48-89fc-cf7cf7e94459",
-    "totalQuestionsMapped": 94706,
-    "exactEduprepMatches": 17701,
-    "classifierMatches": 77005,
-    "holdoutTopicAccuracyPct": 78.1,
-    "holdoutSubTopicAccuracyPct": 64.6
-  }
+  "updatedAt": "2026-12-29T09:47:28.077006+00:00"
 }
