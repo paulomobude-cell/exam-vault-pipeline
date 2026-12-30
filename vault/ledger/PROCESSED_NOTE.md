@@ -18,8 +18,9 @@ Machine-readable registry: [`processed-export-ledger.json`](./processed-export-l
 
 - **Wave 3 (`cleaned-export-v3/`, 4.0.0-wave3-clean-pre-label):**
   - Scope: **`JAMB`, `WAEC`, `NECO`, `POST_UTME` only** (BECE held back).
-  - Built from the `71,362` Nigeria-only verified vault questions that were NOT in Wave 1/2 clean exports, filtered first against all `241,712` Wave 1+2 clean questions, then cleaned only net-new survivors.
-  - **`25,435`** net-new OBJ questions staged in `cleaned-export-v3/batches/*.json`; **`341`** net-new Theory/Practical in `cleaned-export-v3/theory/theory-questions.json` (pending manual `eduprepTaxonomy` labeling).
+  - Built from the `71,362` Nigeria-only verified vault questions that were NOT in Wave 1/2 clean exports, filtered first against all `241,712` Wave 1+2 clean questions, then filtered against the read-only live `eduprep-db` snapshot (`snapshots/eduprep-live-2026-12-30.jsonl.gz`, 119,049 rows: 46,508 public + 68,591 Wave 1 pool + 3,942 rejected + 8 other private), then cleaned only net-new survivors.
+  - Live `eduprep-db` overlap removed: **25,111** same-year duplicates (`23,241` exact stem+year + `1,870` near-duplicate); `9` same-stem different-year rows kept as net-new.
+  - **`883`** net-new OBJ questions staged in `cleaned-export-v3/batches/*.json`; **`11`** net-new Theory/Practical in `cleaned-export-v3/theory/theory-questions.json` (pending manual `eduprepTaxonomy` labeling).
   - `1,859` already-quarantined Wave 1/2 rows and `1,550` BECE-only items excluded.
 
 ## Excluded From Export (Keep Collecting in `vault/`)
