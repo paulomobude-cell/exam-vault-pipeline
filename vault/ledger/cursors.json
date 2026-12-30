@@ -9538,13 +9538,12 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 3,
+    "nextPage": 4,
     "totalHarvested": 2,
-    "lastError": "code_search_http_429",
-    "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-30T20:07:01.416Z",
-    "updatedAt": "2026-12-30T18:07:01.416Z"
+    "status": "active",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T20:11:53.931Z"
   },
   {
     "cursorKey": "wayback:myschool-phy",
@@ -11014,22 +11013,21 @@
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T20:05:44.319Z",
-    "updatedAt": "2026-12-30T19:35:44.319Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-30T22:12:00.652Z",
+    "updatedAt": "2026-12-30T20:12:00.652Z"
   },
   {
     "cursorKey": "classroom-archive:waec-theory:commerce",
     "source": "public-classroom",
     "subjectCode": "COM",
     "examBody": "WAEC",
-    "nextPage": 59,
-    "totalHarvested": 290,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T20:09:48.879Z",
-    "updatedAt": "2026-12-30T19:39:48.879Z"
+    "nextPage": 74,
+    "totalHarvested": 366,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T20:12:39.541Z"
   },
   {
     "cursorKey": "wayback:myschool-crs",
@@ -11112,5 +11110,92 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-30T20:34:57.491Z",
     "updatedAt": "2026-12-30T20:04:57.491Z"
+  },
+  {
+    "cursorKey": "wayback:myschool-civ",
+    "source": "github-datasets",
+    "subjectCode": "CIV",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "zeroYieldPages": 0,
+    "gapStrikes": 0,
+    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T20:42:22.220Z",
+    "updatedAt": "2026-12-30T20:12:22.220Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-theory:geography",
+    "source": "public-classroom",
+    "subjectCode": "GEO",
+    "examBody": "WAEC",
+    "nextPage": 110,
+    "totalHarvested": 546,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T20:14:31.083Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-theory:civic-education",
+    "source": "public-classroom",
+    "subjectCode": "CIV",
+    "examBody": "WAEC",
+    "nextPage": 24,
+    "totalHarvested": 120,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T20:14:55.383Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-theory:further-mathematics",
+    "source": "public-classroom",
+    "subjectCode": "FUR_MTH",
+    "examBody": "WAEC",
+    "nextPage": 68,
+    "totalHarvested": 336,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T20:16:04.260Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-theory:islamic-religious-knowledge-irk",
+    "source": "public-classroom",
+    "subjectCode": "IRS",
+    "examBody": "WAEC",
+    "nextPage": 27,
+    "totalHarvested": 132,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T20:16:34.255Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-theory:history",
+    "source": "public-classroom",
+    "subjectCode": "HIS",
+    "examBody": "WAEC",
+    "nextPage": 2,
+    "totalHarvested": 10,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T20:16:38.545Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-theory:computer-studies",
+    "source": "public-classroom",
+    "subjectCode": "CSC",
+    "examBody": "WAEC",
+    "nextPage": 4,
+    "totalHarvested": 15,
+    "status": "active",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T20:16:42.305Z"
   }
 ]

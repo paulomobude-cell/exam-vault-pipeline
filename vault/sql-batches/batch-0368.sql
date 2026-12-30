@@ -11213,3 +11213,1806 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b104254-074', 'q_crs_3f048740-8a7', 'WAEC', 'MAIN', '', '', 2015, 50925, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6a26da1c-258', 'q_crs_35496324-01a', 'WAEC', 'MAIN', '', '', 2015, 50926, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19b07796-e8f', 'q_crs_cccf738c-29b', 'WAEC', 'MAIN', '', '', 2015, 50928, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_67ae6b1f-076', 'q_com_0a892e72-617', 'WAEC', 'MAIN', '', '', 2018, 56137, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ba6b4436-ec8', 'q_com_1eb0c8b0-3a7', 'WAEC', 'MAIN', '', '', 2018, 56138, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_77162d7c-d68', 'q_com_2ca7556e-225', 'WAEC', 'MAIN', '', '', 2017, 56140, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a15d787b-8ca', 'q_com_43a3b800-c49', 'WAEC', 'MAIN', '', '', 2017, 56141, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8b06449d-2e5', 'q_com_0d81f51d-3ab', 'WAEC', 'MAIN', '', '', 2017, 56142, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c04cb8c2-1b2', 'q_com_ccae6209-50d', 'WAEC', 'MAIN', '', '', 2017, 56144, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c50f4de7-ab5', 'q_com_6734caf6-543', 'WAEC', 'MAIN', '', '', 2017, 56145, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_17b3d94a-923', 'q_com_4222ad33-2bd', 'WAEC', 'MAIN', '', '', 2017, 56147, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1e4ade93-43a', 'q_com_3d6f1a14-5b6', 'WAEC', 'MAIN', '', '', 2017, 56148, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3752e3c4-de3', 'q_com_332f6df4-f36', 'WAEC', 'MAIN', '', '', 2017, 56149, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c875f61d-d7e', 'q_com_bfb14733-fe4', 'WAEC', 'MAIN', '', '', 2016, 56150, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_679e80a2-253', 'q_com_6c6f7d5a-bd6', 'WAEC', 'MAIN', '', '', 2016, 56151, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98455e8c-bb2', 'q_com_e3ba6662-2c9', 'WAEC', 'MAIN', '', '', 2016, 56153, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c9260f8-474', 'q_com_cb165d39-520', 'WAEC', 'MAIN', '', '', 2016, 56154, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b30b8b0-c4f', 'q_com_7b6d9537-613', 'WAEC', 'MAIN', '', '', 2016, 56155, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00448cb4-8b4', 'q_com_6ce1f036-1df', 'WAEC', 'MAIN', '', '', 2016, 56156, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f9d2136-0f2', 'q_com_d88b445b-a0b', 'WAEC', 'MAIN', '', '', 2016, 56157, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9bd7db8a-015', 'q_com_20d6b67a-902', 'WAEC', 'MAIN', '', '', 2015, 56158, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4b2b9bd3-f0d', 'q_com_95627d0d-dcf', 'WAEC', 'MAIN', '', '', 2014, 56159, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e6c7705-060', 'q_com_1e448770-fb9', 'WAEC', 'MAIN', '', '', 2014, 56161, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_42306422-9c7', 'q_com_7048baa3-c33', 'WAEC', 'MAIN', '', '', 2013, 56163, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_578bb1fa-4e8', 'q_com_1e7c9644-4aa', 'WAEC', 'MAIN', '', '', 2020, 58579, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e92f77bc-62f', 'q_com_6a0a7fbf-c85', 'WAEC', 'MAIN', '', '', 2020, 58583, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_88ccc130-777', 'q_com_37550bf1-d0a', 'WAEC', 'MAIN', '', '', 2020, 58584, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_df20c699-249', 'q_com_b722613c-eab', 'WAEC', 'MAIN', '', '', 2020, 58585, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_57472e9f-b21', 'q_com_9f51407a-704', 'WAEC', 'MAIN', '', '', 2020, 58586, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1507a971-82c', 'q_com_12fe124b-6fe', 'WAEC', 'MAIN', '', '', 2020, 58587, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bfeee075-d4a', 'q_com_cebc4f8b-fd7', 'WAEC', 'MAIN', '', '', 2020, 58614, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0706504-4ef', 'q_com_99f579a2-e10', 'WAEC', 'MAIN', '', '', 2020, 58621, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_68ddc3fb-333', 'q_com_7f481c58-a42', 'WAEC', 'MAIN', '', '', 2019, 58645, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ef77ef20-2e2', 'q_com_688bab26-e0e', 'WAEC', 'MAIN', '', '', 2019, 58650, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_65cd95ba-015', 'q_com_773f7237-068', 'WAEC', 'MAIN', '', '', 2019, 58655, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d8e4b96-e03', 'q_com_95aefa68-d3a', 'WAEC', 'MAIN', '', '', 2019, 58661, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16e081b3-22c', 'q_com_0c818937-61d', 'WAEC', 'MAIN', '', '', 2019, 58666, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff991df9-989', 'q_com_8f68c1e5-ef2', 'WAEC', 'MAIN', '', '', 2019, 58669, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db929d95-886', 'q_com_c61e77f0-58f', 'WAEC', 'MAIN', '', '', 2019, 58674, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_963293d9-a06', 'q_com_9dd5b48f-827', 'WAEC', 'MAIN', '', '', 2019, 58696, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_93eeac1a-7ab', 'q_com_e1ffa83a-8c8', 'WAEC', 'MAIN', '', '', 2021, 62021, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e68d58e-c6e', 'q_com_684bac99-760', 'WAEC', 'MAIN', '', '', 2021, 62029, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a5a855f-6df', 'q_com_42a61250-4b0', 'WAEC', 'MAIN', '', '', 2021, 62087, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d54f3c4c-b02', 'q_com_cfbbf809-3ab', 'WAEC', 'MAIN', '', '', 2021, 62090, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62b6b24b-16e', 'q_com_9fe2aa7c-0f2', 'WAEC', 'MAIN', '', '', 2021, 62094, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c98993d6-62f', 'q_com_5375ab50-b6c', 'WAEC', 'MAIN', '', '', 2021, 62102, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e178dd41-3b6', 'q_com_55765358-3fd', 'WAEC', 'MAIN', '', '', 2021, 62103, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8608473-68a', 'q_com_897a76e7-1e4', 'WAEC', 'MAIN', '', '', 2021, 62109, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c1a461c-a0b', 'q_com_6c89dfc1-471', 'WAEC', 'MAIN', '', '', 2022, 63491, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7bfc78ee-809', 'q_com_584767aa-d7d', 'WAEC', 'MAIN', '', '', 2022, 63497, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1674ef93-114', 'q_com_149c3d24-bc7', 'WAEC', 'MAIN', '', '', 2022, 63516, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ac66ca3-6d7', 'q_com_0d876811-5bf', 'WAEC', 'MAIN', '', '', 2022, 63535, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc80b02d-13f', 'q_com_cdd8cac9-806', 'WAEC', 'MAIN', '', '', 2022, 63546, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6d81463c-6ee', 'q_com_dd24096f-3b1', 'WAEC', 'MAIN', '', '', 2022, 63569, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be2996d0-882', 'q_com_6cbf2b24-4bd', 'WAEC', 'MAIN', '', '', 2022, 63668, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_946b6557-dac', 'q_com_f96e27aa-58e', 'WAEC', 'MAIN', '', '', 2023, 69395, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_163780ad-22f', 'q_com_1c5529e6-27a', 'WAEC', 'MAIN', '', '', 2023, 69396, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae26d1f2-5e5', 'q_com_7853120c-1b0', 'WAEC', 'MAIN', '', '', 2023, 69397, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30524020-e50', 'q_com_4f6bb500-c73', 'WAEC', 'MAIN', '', '', 2023, 69399, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_60eade91-afa', 'q_com_b0d65842-71f', 'WAEC', 'MAIN', '', '', 2023, 69400, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aff36e74-ccc', 'q_com_5c96a21b-d78', 'WAEC', 'MAIN', '', '', 2023, 69405, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ebb80d7-490', 'q_com_b245c98a-8f0', 'WAEC', 'MAIN', '', '', 2023, 69408, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf301ea2-a70', 'q_com_603fb861-cd1', 'WAEC', 'MAIN', '', '', 2023, 69411, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_26e66aa1-da3', 'q_com_28d7fea4-1ed', 'WAEC', 'MAIN', '', '', 2024, 73009, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0b9597d-20c', 'q_com_5b3d1fae-48c', 'WAEC', 'MAIN', '', '', 2024, 73010, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc1f6eae-31e', 'q_com_fb07d47c-ada', 'WAEC', 'MAIN', '', '', 2024, 73011, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_18fc39b4-0bb', 'q_com_c4d2fd88-67d', 'WAEC', 'MAIN', '', '', 2024, 73012, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6f9e2ad-1b8', 'q_com_537193cc-af4', 'WAEC', 'MAIN', '', '', 2024, 73013, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3843716d-25e', 'q_com_a8d4bb12-12a', 'WAEC', 'MAIN', '', '', 2024, 73014, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9fc22997-68b', 'q_com_2e60e164-32f', 'WAEC', 'MAIN', '', '', 2024, 73015, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c8f8906d-51e', 'q_com_511117be-1d9', 'WAEC', 'MAIN', '', '', 2024, 73016, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c882c39-552', 'q_com_e1ffa83a-8c8', 'WAEC', 'MAIN', '', '', 2025, 77569, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_56e0152f-8a2', 'COM', 'THEORY', NULL, NULL, '(i) Differentiate between the following pairs of terms:
+
+- Interest and profit 
+
+
+
+ (ii) Differentiate between the following pairs of terms:
+
+- Share and debenture
+
+
+
+ (iii) Differentiate between the following pairs of terms:
+
+Ordinary share and preference share
+
+
+
+ (iv) Differentiate between the following pairs of terms:
+
+- Cummulative preference share and participating preference share
+
+
+
+ (v) Differentiate between the following pairs of terms:
+
+- Cum div and ex div', '[]', '', '', 'com/general', 2, 'unverified', 'historical', '2026-12-30T20:12:39.534Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_710d7a7e-d1a', 'q_com_56e0152f-8a2', 'WAEC', 'MAIN', '', '', 2025, 77570, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_dc5564e1-a81', 'COM', 'THEORY', NULL, NULL, '(a) State four function of money
+
+
+
+ (bi) Explain how the following operators function on a stock exchange
+
+- Bull
+
+
+
+ (bii) Explain how the following operators function on a stock exchange
+
+- Jobber
+
+
+
+ (biii) Explain how the following operators function on a stock exchange
+
+- Broker
+
+
+
+ (iv) Explain how the following operators function on a stock exchange
+
+- Stag', '[]', '', '', 'com/general', 2, 'unverified', 'historical', '2026-12-30T20:12:39.534Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_051b43b3-154', 'q_com_dc5564e1-a81', 'WAEC', 'MAIN', '', '', 2025, 77571, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_e8cbcd99-e17', 'COM', 'THEORY', NULL, NULL, '(a) List five means of payment in home trade
+
+
+
+ (b) Explain to a seller of motor vehicles, five ways computers could be useful in his business', '[]', '', '', 'com/general', 2, 'unverified', 'historical', '2026-12-30T20:12:39.535Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8c298498-851', 'q_com_e8cbcd99-e17', 'WAEC', 'MAIN', '', '', 2025, 77572, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_61776b2b-bec', 'COM', 'THEORY', NULL, NULL, '(a) What is entreport trade?
+
+
+
+ (bi) Differentiate between a bill of lading and a consignment note
+
+
+
+ (bii) Explain the use of bill of sight in foreign trade
+
+
+
+ (c) State five reasons for the criticism against advertising', '[]', '', '', 'com/general', 2, 'unverified', 'historical', '2026-12-30T20:12:39.535Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc55a80a-2e3', 'q_com_61776b2b-bec', 'WAEC', 'MAIN', '', '', 2025, 77573, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_d0fee585-a68', 'COM', 'THEORY', NULL, NULL, '(ai) Madam Fana, the human resources manager of Baku limited, is due to start her annual leave. She wishes to assign one of
+
+her assistants to perform her duties in her absence.
+
+- Identify and explain the organizational principle on which Madam Fana has based her decision
+
+
+
+ (aii) Madam Fana, the human resources manager of Baku limited, is due to start her annual leave. She wishes to assign one
+
+of her assistants to perform her duties in her absence.
+
+- State four duties of Madam Fana in Baku limited
+
+
+
+ (bi) Explain the following management functions:
+
+
+
+ (bii) Explain the following management functions:
+
+
+
+ - Organizing
+
+
+
+ (biii) Explain the following management functions:
+
+- Directing
+
+
+
+ (iv) Explain the following management functions:
+
+- Controlling', '[]', '', '', 'com/general', 2, 'unverified', 'historical', '2026-12-30T20:12:39.536Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_faabd759-891', 'q_com_d0fee585-a68', 'WAEC', 'MAIN', '', '', 2025, 77574, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_a770eb85-3fd', 'COM', 'THEORY', NULL, NULL, '(a) What is economic grouping?
+
+
+
+ (bi) State three objectives of each of the following organizations:
+
+- Lake Chad Basin Commission
+
+
+
+ (bii) State three objectives of each of the following organizations:
+
+- ECOWAS
+
+
+
+ (biii) State three objectives of each of the following organizations:
+
+- Niger Basin Commission', '[]', '', '', 'com/general', 2, 'unverified', 'historical', '2026-12-30T20:12:39.538Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5e6eb9c-056', 'q_com_a770eb85-3fd', 'WAEC', 'MAIN', '', '', 2025, 77575, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_0cc4551d-c18', 'COM', 'THEORY', NULL, NULL, '(ai) Explain the following types of capital
+
+- Authorized capital
+
+
+
+ (aii) Explain the following types of capital
+
+
+
+ (bi) The following records were extracted from the books of Bandin and Bachur Partnership as at March 31st, 2020
+
+
+
+ 
+ 
+ 
+ 
+ D 
+ 
+ 
+ Equipment 
+ 150000 
+ 
+ 
+ Cash at bank 
+ 25000 
+ 
+ 
+ Creditors 
+ 120000 
+ 
+ 
+ Debtors 
+ 150000 
+ 
+ 
+ Stock as at 1/03/20 
+ 30000 
+ 
+ 
+ Motor Van 
+ 300000 
+ 
+ 
+ Fixtures and fittings 
+ 40000 
+ 
+ 
+ Overdraft 
+ 45000 
+ 
+ 
+ Stock as at 31/03/20 
+ 25000 
+ 
+ 
+ 
+
+ calculate:
+
+
+
+ - fixed assets;
+
+
+
+ (bii) The following records were extracted from the books of Bandin and Bachur Partnership as at March 31st, 2020
+
+
+
+ 
+ 
+ 
+ 
+ D 
+ 
+ 
+ Equipment 
+ 150000 
+ 
+ 
+ Cash at bank 
+ 25000 
+ 
+ 
+ Creditors 
+ 120000 
+ 
+ 
+ Debtors 
+ 150000 
+ 
+ 
+ Stock as at 1/03/20 
+ 30000 
+ 
+ 
+ Motor Van 
+ 300000 
+ 
+ 
+ Fixtures and fittings 
+ 40000 
+ 
+ 
+ Overdraft 
+ 45000 
+ 
+ 
+ Stock as at 31/03/20 
+ 25000 
+ 
+ 
+ 
+
+ calculate:
+
+
+
+ - current liabilities;
+
+
+
+ (biii) The following records were extracted from the books of Bandin and Bachur Partnership as at March 31st, 2020
+
+
+
+ 
+ 
+ 
+ 
+ D 
+ 
+ 
+ Equipment 
+ 150000 
+ 
+ 
+ Cash at bank 
+ 25000 
+ 
+ 
+ Creditors 
+ 120000 
+ 
+ 
+ Debtors 
+ 150000 
+ 
+ 
+ Stock as at 1/03/20 
+ 30000 
+ 
+ 
+ Motor Van 
+ 300000 
+ 
+ 
+ Fixtures and fittings 
+ 40000 
+ 
+ 
+ Overdraft 
+ 45000 
+ 
+ 
+ Stock as at 31/03/20 
+ 25000 
+ 
+ 
+ 
+
+ calculate:
+
+
+
+ - current assets;
+
+
+
+ (iv) The following records were extracted from the books of Bandin and Bachur Partnership as at March 31st, 2020
+
+
+
+ 
+ 
+ 
+ 
+ D 
+ 
+ 
+ Equipment 
+ 150000 
+ 
+ 
+ Cash at bank 
+ 25000 
+ 
+ 
+ Creditors 
+ 120000 
+ 
+ 
+ Debtors 
+ 150000 
+ 
+ 
+ Stock as at 1/03/20 
+ 30000 
+ 
+ 
+ Motor Van 
+ 300000 
+ 
+ 
+ Fixtures and fittings 
+ 40000 
+ 
+ 
+ Overdraft 
+ 45000 
+ 
+ 
+ Stock as at 31/03/20 
+ 25000 
+ 
+ 
+ 
+
+ calculate:
+
+
+
+ - Working capital;
+
+
+
+ (v) The following records were extracted from the books of Bandin and Bachur Partnership as at March 31st, 2020
+
+
+
+ 
+ 
+ 
+ 
+ D 
+ 
+ 
+ Equipment 
+ 150000 
+ 
+ 
+ Cash at bank 
+ 25000 
+ 
+ 
+ Creditors 
+ 120000 
+ 
+ 
+ Debtors 
+ 150000 
+ 
+ 
+ Stock as at 1/03/20 
+ 30000 
+ 
+ 
+ Motor Van 
+ 300000 
+ 
+ 
+ Fixtures and fittings 
+ 40000 
+ 
+ 
+ Overdraft 
+ 45000 
+ 
+ 
+ Stock as at 31/03/20 
+ 25000 
+ 
+ 
+ 
+
+ calculate:
+
+
+
+ - Average stock;', '[]', '', '', 'com/general', 2, 'unverified', 'historical', '2026-12-30T20:12:39.539Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38b3e662-9ca', 'q_com_0cc4551d-c18', 'WAEC', 'MAIN', '', '', 2025, 77576, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2335e7b8-e40', 'q_geo_ff59dd80-d70', 'WAEC', 'MAIN', '', '', 2018, 53134, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3cf3a7d9-b0f', 'q_geo_e873ee4e-2cb', 'WAEC', 'MAIN', '', '', 2018, 53135, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_682e28b8-01c', 'q_geo_46f6b318-3de', 'WAEC', 'MAIN', '', '', 2018, 53136, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6471aff-6fd', 'q_geo_538728c1-f5c', 'WAEC', 'MAIN', '', '', 2018, 53137, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6cd1aa4-09f', 'q_geo_3485aef5-fc9', 'WAEC', 'MAIN', '', '', 2018, 53141, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7d016109-732', 'q_geo_f2674ab8-673', 'WAEC', 'MAIN', '', '', 1988, 53142, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86af253b-513', 'q_geo_c32372ce-f41', 'WAEC', 'MAIN', '', '', 1988, 53143, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0b5a5e4-c59', 'q_geo_bfedfb89-5b4', 'WAEC', 'MAIN', '', '', 1988, 53144, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_df0d4a13-f9f', 'q_geo_aed006a7-0cc', 'WAEC', 'MAIN', '', '', 1988, 53145, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0aa8a69-4da', 'q_geo_9d8d6c69-d20', 'WAEC', 'MAIN', '', '', 2018, 53146, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c0f91f5-cf8', 'q_geo_1749e554-830', 'WAEC', 'MAIN', '', '', 1988, 53147, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f798e7a-63c', 'q_geo_ab152fd1-c64', 'WAEC', 'MAIN', '', '', 1988, 53148, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_864b665e-fd7', 'q_geo_6ae282f1-d2e', 'WAEC', 'MAIN', '', '', 1988, 53149, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a2faecec-b12', 'q_geo_22151484-cf8', 'WAEC', 'MAIN', '', '', 1988, 53150, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c9693c66-fc8', 'q_geo_ca370fe8-253', 'WAEC', 'MAIN', '', '', 1988, 53151, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_44bbf95e-fd5', 'q_geo_04e9f88e-c2b', 'WAEC', 'MAIN', '', '', 1988, 53152, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fa9b097f-770', 'q_geo_5e873147-f66', 'WAEC', 'MAIN', '', '', 1988, 53159, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83c151c2-c1d', 'q_geo_66661119-003', 'WAEC', 'MAIN', '', '', 1988, 53166, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74caf21e-817', 'q_geo_3220eb70-d66', 'WAEC', 'MAIN', '', '', 1988, 53170, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9d9a63f3-840', 'q_geo_1214c13f-4df', 'WAEC', 'MAIN', '', '', 1988, 53173, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fabf7ad2-451', 'q_geo_b2115a2f-2ee', 'WAEC', 'MAIN', '', '', 1988, 53177, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_179ad516-108', 'q_geo_32ddb6e4-745', 'WAEC', 'MAIN', '', '', 1988, 53179, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_baf69b75-2e9', 'q_geo_eea04620-cba', 'WAEC', 'MAIN', '', '', 1988, 53187, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_016f47b8-ed3', 'q_geo_9b51adcf-549', 'WAEC', 'MAIN', '', '', 1988, 53188, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d456e3ca-1cc', 'q_geo_81fdb5ea-64c', 'WAEC', 'MAIN', '', '', 1988, 53189, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_795a8a7e-7e2', 'q_geo_b0bda8a2-a71', 'WAEC', 'MAIN', '', '', 1988, 53190, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1677ec70-2cb', 'q_geo_02a628f0-fb8', 'WAEC', 'MAIN', '', '', 1988, 53192, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_23e1d9e3-28a', 'q_geo_5bb7dba4-4e2', 'WAEC', 'MAIN', '', '', 1989, 53194, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00753c96-945', 'q_geo_16e29933-1f4', 'WAEC', 'MAIN', '', '', 1989, 53196, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_115332f7-7de', 'q_geo_6657c814-f70', 'WAEC', 'MAIN', '', '', 1989, 53198, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0aa3b5d2-389', 'q_geo_07d79f9b-c9e', 'WAEC', 'MAIN', '', '', 1989, 53199, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d5b1ff84-acc', 'q_geo_15e9e769-fa7', 'WAEC', 'MAIN', '', '', 1989, 53200, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4560e9c9-e11', 'q_geo_6bfb9850-612', 'WAEC', 'MAIN', '', '', 1989, 53201, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_259f4917-67a', 'q_geo_94f7a7a2-976', 'WAEC', 'MAIN', '', '', 1989, 53202, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2e253af1-c5a', 'q_geo_f6895808-22f', 'WAEC', 'MAIN', '', '', 1989, 53203, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e5cde1d-eb7', 'q_geo_b86a07a5-8c3', 'WAEC', 'MAIN', '', '', 1989, 53204, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0af42229-519', 'q_geo_816dbc7a-33e', 'WAEC', 'MAIN', '', '', 1989, 53205, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f8ef182-8e9', 'q_geo_04382ecd-fbf', 'WAEC', 'MAIN', '', '', 1989, 53206, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0455265-f59', 'q_geo_c55d562d-659', 'WAEC', 'MAIN', '', '', 1989, 53208, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_edc080c0-3a2', 'q_geo_32b84af9-af3', 'WAEC', 'MAIN', '', '', 1989, 53209, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb16dc83-010', 'q_geo_b02d926e-f2e', 'WAEC', 'MAIN', '', '', 1989, 53211, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_28153543-bcf', 'q_geo_5a6159b1-cea', 'WAEC', 'MAIN', '', '', 1989, 53213, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a908835c-81d', 'q_geo_992cf615-a38', 'WAEC', 'MAIN', '', '', 1989, 53216, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eec67486-656', 'q_geo_927666d5-1c2', 'WAEC', 'MAIN', '', '', 1989, 53221, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8b8b8e3-f0c', 'q_geo_403d2dae-4b2', 'WAEC', 'MAIN', '', '', 1989, 53222, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1be1f11b-8c8', 'q_geo_5da12570-9c2', 'WAEC', 'MAIN', '', '', 1989, 53224, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0babfe8-e77', 'q_geo_fb0411ec-8d2', 'WAEC', 'MAIN', '', '', 1989, 53225, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d2d0015-16a', 'q_geo_023cee08-2df', 'WAEC', 'MAIN', '', '', 1989, 53232, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_581bdf6e-05f', 'q_geo_3a173e39-617', 'WAEC', 'MAIN', '', '', 1990, 53260, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a4b4605c-8b0', 'q_geo_c6c1385d-e2c', 'WAEC', 'MAIN', '', '', 1990, 53262, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62e763bd-e6a', 'q_geo_e4c2fb5a-a6e', 'WAEC', 'MAIN', '', '', 1990, 53264, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bec9d81b-03c', 'q_geo_9098e830-ed3', 'WAEC', 'MAIN', '', '', 1990, 53266, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_054679fe-f55', 'q_geo_15136487-d92', 'WAEC', 'MAIN', '', '', 1990, 53268, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_50ed4611-d4a', 'q_geo_bbf1a3c2-5e3', 'WAEC', 'MAIN', '', '', 1990, 53269, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9876b978-5d3', 'q_geo_4b8b95ca-646', 'WAEC', 'MAIN', '', '', 1990, 53276, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fd784217-22a', 'q_geo_ddcb4557-f72', 'WAEC', 'MAIN', '', '', 1990, 53278, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7750a052-8bb', 'q_geo_4b9144c4-f0f', 'WAEC', 'MAIN', '', '', 1990, 53280, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fdff9d1f-e5b', 'q_geo_b0664559-32f', 'WAEC', 'MAIN', '', '', 1990, 53285, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e7626cf-c01', 'q_geo_3985cf3b-ab3', 'WAEC', 'MAIN', '', '', 1990, 53288, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f815f28-df5', 'q_geo_7f608a50-2bc', 'WAEC', 'MAIN', '', '', 1990, 53289, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e05013b3-32c', 'q_geo_2040fb65-d3e', 'WAEC', 'MAIN', '', '', 1990, 53292, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_af1934f2-636', 'q_geo_1e152e85-cbd', 'WAEC', 'MAIN', '', '', 1990, 53294, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bea93714-9fa', 'q_geo_b5e167be-2dc', 'WAEC', 'MAIN', '', '', 1990, 53296, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_233aafac-ec2', 'q_geo_d36a399e-d33', 'WAEC', 'MAIN', '', '', 1990, 53302, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_385f09a4-671', 'q_geo_56f36792-d24', 'WAEC', 'MAIN', '', '', 1990, 53304, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5889de93-0ac', 'q_geo_365b5a69-f3e', 'WAEC', 'MAIN', '', '', 1990, 53306, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2e30b6a9-3a2', 'q_geo_c0c15cc1-621', 'WAEC', 'MAIN', '', '', 1990, 53307, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38389aa7-7cd', 'q_geo_54d064ac-d25', 'WAEC', 'MAIN', '', '', 1990, 53309, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_44f7c758-847', 'q_geo_cb56db77-7e7', 'WAEC', 'MAIN', '', '', 1990, 53310, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_153e256d-233', 'q_geo_6029cdb6-d8f', 'WAEC', 'MAIN', '', '', 1991, 53316, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac5b22d9-b8e', 'q_geo_400de139-64d', 'WAEC', 'MAIN', '', '', 1991, 53317, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be83cadf-4f5', 'q_geo_02e6a0d8-bb9', 'WAEC', 'MAIN', '', '', 1991, 53320, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d48c9b0-391', 'q_geo_59920731-e22', 'WAEC', 'MAIN', '', '', 1991, 53326, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8bc8b339-907', 'q_geo_ab76cf68-726', 'WAEC', 'MAIN', '', '', 1991, 53332, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3319c217-a2e', 'q_geo_d8ebb0f7-63c', 'WAEC', 'MAIN', '', '', 1991, 53351, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d552ccc-487', 'q_geo_53952bf2-e50', 'WAEC', 'MAIN', '', '', 1991, 53354, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea409087-36b', 'q_geo_8325ab2b-8ec', 'WAEC', 'MAIN', '', '', 1991, 53357, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dfc3925c-da9', 'q_geo_3c4895b7-681', 'WAEC', 'MAIN', '', '', 1991, 53358, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb4e60eb-9e7', 'q_geo_a75c45e2-09e', 'WAEC', 'MAIN', '', '', 1991, 53363, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86cf9ac1-0ae', 'q_geo_71b6cf22-702', 'WAEC', 'MAIN', '', '', 1991, 53366, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_598749eb-af9', 'q_geo_74ee14af-a3f', 'WAEC', 'MAIN', '', '', 1991, 53367, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2e6ce00d-247', 'q_geo_48081f62-217', 'WAEC', 'MAIN', '', '', 1991, 53368, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ecee507-79f', 'q_geo_90589e92-770', 'WAEC', 'MAIN', '', '', 1991, 53369, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed3c5baa-d85', 'q_geo_386460b4-787', 'WAEC', 'MAIN', '', '', 1991, 53375, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f1f0b96d-73c', 'q_geo_977f707a-192', 'WAEC', 'MAIN', '', '', 1991, 53376, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f977e61-131', 'q_geo_65ff13cc-31d', 'WAEC', 'MAIN', '', '', 1991, 53377, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_17ae39df-17d', 'q_geo_93be21e6-bde', 'WAEC', 'MAIN', '', '', 1991, 53379, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b34402da-848', 'q_geo_1395e4cb-8c1', 'WAEC', 'MAIN', '', '', 1991, 53380, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7dd4ecd-9b1', 'q_geo_5f9ea1ad-2c1', 'WAEC', 'MAIN', '', '', 1991, 53381, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5794d331-f72', 'q_geo_c391da27-8e9', 'WAEC', 'MAIN', '', '', 1991, 53382, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e905a12a-d8b', 'q_geo_7d8025bb-36b', 'WAEC', 'MAIN', '', '', 1992, 53389, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b951b158-68b', 'q_geo_a630527c-64e', 'WAEC', 'MAIN', '', '', 1992, 53391, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d72c71a8-88c', 'q_geo_7067b702-773', 'WAEC', 'MAIN', '', '', 1992, 53392, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d60909d8-2e0', 'q_geo_6362b6c7-49a', 'WAEC', 'MAIN', '', '', 1992, 53393, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1adda28-d59', 'q_geo_a405dd43-851', 'WAEC', 'MAIN', '', '', 1992, 53394, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6661c04-ae4', 'q_geo_fae57891-927', 'WAEC', 'MAIN', '', '', 1992, 53396, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c3977246-8c6', 'q_geo_fb6c48e3-d3e', 'WAEC', 'MAIN', '', '', 1992, 53397, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3b6d01b2-261', 'q_geo_f5a62d82-ffd', 'WAEC', 'MAIN', '', '', 1992, 53398, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e8fe2468-309', 'q_geo_a86ed9c0-299', 'WAEC', 'MAIN', '', '', 1992, 53400, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_135a911c-9c8', 'q_geo_25dcc061-ba0', 'WAEC', 'MAIN', '', '', 1992, 53401, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_76fffc66-cd1', 'q_geo_2808ce2e-206', 'WAEC', 'MAIN', '', '', 1992, 53403, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_96f44589-676', 'q_geo_14732059-27c', 'WAEC', 'MAIN', '', '', 1992, 53404, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_367bad2a-4be', 'q_geo_955dc044-594', 'WAEC', 'MAIN', '', '', 1992, 53405, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_20074f2d-826', 'q_geo_12a9cbe9-cd4', 'WAEC', 'MAIN', '', '', 1992, 53406, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5763d4b9-dc7', 'q_geo_dc6eb76a-92e', 'WAEC', 'MAIN', '', '', 1992, 53409, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8452f26b-a08', 'q_geo_f15f9252-8e0', 'WAEC', 'MAIN', '', '', 1992, 53415, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_60fabba5-587', 'q_geo_ef469523-381', 'WAEC', 'MAIN', '', '', 1992, 53418, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_579404c9-585', 'q_geo_0f77175a-8d0', 'WAEC', 'MAIN', '', '', 1992, 53420, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b90a5fad-5ac', 'q_geo_5a7ff8a3-afc', 'WAEC', 'MAIN', '', '', 1992, 53450, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d606c587-68a', 'q_geo_054327b3-76f', 'WAEC', 'MAIN', '', '', 1992, 53454, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8b5407c2-cdb', 'q_geo_3f029fb1-a31', 'WAEC', 'MAIN', '', '', 1993, 53463, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e600355-d84', 'q_geo_ba32c440-31f', 'WAEC', 'MAIN', '', '', 1993, 53465, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7a32abdd-538', 'q_geo_9a203657-a86', 'WAEC', 'MAIN', '', '', 1993, 53467, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_649f6154-128', 'q_geo_18e15f34-9c2', 'WAEC', 'MAIN', '', '', 1993, 53468, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce28a6c7-77c', 'q_geo_7334ab48-aad', 'WAEC', 'MAIN', '', '', 1993, 53469, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d8e0150-aa5', 'q_geo_5c8c9a66-8a1', 'WAEC', 'MAIN', '', '', 1993, 53470, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d735c1e6-542', 'q_geo_94bb2381-ca4', 'WAEC', 'MAIN', '', '', 1993, 53473, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1e091b91-4ee', 'q_geo_42135f65-170', 'WAEC', 'MAIN', '', '', 1993, 53474, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_78419b28-62b', 'q_geo_ef40d4e8-492', 'WAEC', 'MAIN', '', '', 1993, 53475, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4be5ed11-6a0', 'q_geo_5f6a603f-4d0', 'WAEC', 'MAIN', '', '', 1993, 53476, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf71bd2b-cac', 'q_geo_ebd4a1f0-9b9', 'WAEC', 'MAIN', '', '', 1993, 53478, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6951171-d39', 'q_geo_255120ac-451', 'WAEC', 'MAIN', '', '', 1993, 53479, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed559fe5-b49', 'q_geo_c4f36f74-2aa', 'WAEC', 'MAIN', '', '', 1993, 53481, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_47414e46-453', 'q_geo_eac74e3e-320', 'WAEC', 'MAIN', '', '', 1993, 53485, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7480cd3f-12a', 'q_geo_cea9c576-327', 'WAEC', 'MAIN', '', '', 1993, 53492, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ad7e68b-7e1', 'q_geo_efdb3594-146', 'WAEC', 'MAIN', '', '', 1993, 53494, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_776e2890-c79', 'q_geo_692ef028-e85', 'WAEC', 'MAIN', '', '', 1993, 53495, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fbc541f8-89e', 'q_geo_ba474611-e1d', 'WAEC', 'MAIN', '', '', 1993, 53496, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_087f47de-1fa', 'q_geo_29838de2-140', 'WAEC', 'MAIN', '', '', 1993, 53497, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66fe1e14-929', 'q_geo_ab762245-151', 'WAEC', 'MAIN', '', '', 1993, 53499, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_97271973-78f', 'q_geo_383312ba-e8a', 'WAEC', 'MAIN', '', '', 1993, 53500, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b592b01a-2e3', 'q_geo_bf88fe57-8cb', 'WAEC', 'MAIN', '', '', 1994, 53506, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4bbb9762-dd6', 'q_geo_81f268ee-083', 'WAEC', 'MAIN', '', '', 1994, 53509, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1065bb6d-79e', 'q_geo_cd11f1e4-f71', 'WAEC', 'MAIN', '', '', 1994, 53510, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9cb97289-eec', 'q_geo_b4721784-724', 'WAEC', 'MAIN', '', '', 1994, 53512, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe209d90-6b3', 'q_geo_a3e37946-a9a', 'WAEC', 'MAIN', '', '', 1994, 53514, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_444f415f-af1', 'q_geo_46d17c71-ad6', 'WAEC', 'MAIN', '', '', 1994, 53515, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb1225f3-523', 'q_geo_f579003d-48b', 'WAEC', 'MAIN', '', '', 1994, 53516, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9f30d4ed-ad9', 'q_geo_e4be4b25-959', 'WAEC', 'MAIN', '', '', 1994, 53517, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_190cca77-700', 'q_geo_a2b614ac-ac2', 'WAEC', 'MAIN', '', '', 1994, 53518, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_311d3762-d75', 'q_geo_b9e1ebc9-441', 'WAEC', 'MAIN', '', '', 1994, 53519, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e96a6e4-3db', 'q_geo_76e46ed8-44c', 'WAEC', 'MAIN', '', '', 1994, 53520, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ce904e3-805', 'q_geo_949d40d5-ee3', 'WAEC', 'MAIN', '', '', 2017, 53521, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82b1c154-49c', 'q_geo_feb2fad5-84b', 'WAEC', 'MAIN', '', '', 1994, 53522, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0de372a0-408', 'q_geo_983ad943-f0f', 'WAEC', 'MAIN', '', '', 1994, 53523, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c9a0eb7-25e', 'q_geo_098c9851-422', 'WAEC', 'MAIN', '', '', 1994, 53524, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2288f078-689', 'q_geo_89f5b747-6c8', 'WAEC', 'MAIN', '', '', 1994, 53525, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1f341595-eb2', 'q_geo_0c84e9b6-d6a', 'WAEC', 'MAIN', '', '', 1994, 53526, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e80c980c-34d', 'q_geo_3f4bc522-ee2', 'WAEC', 'MAIN', '', '', 1994, 53527, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_76d55aaa-461', 'q_geo_844ca522-176', 'WAEC', 'MAIN', '', '', 2017, 53528, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90ed6185-2ad', 'q_geo_8dee2f9d-8ad', 'WAEC', 'MAIN', '', '', 1994, 53529, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7063805e-ab5', 'q_geo_827e6c48-b00', 'WAEC', 'MAIN', '', '', 2017, 53530, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4b958e4-a2e', 'q_geo_ed4bf882-258', 'WAEC', 'MAIN', '', '', 1995, 53540, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_67a45cfa-7a0', 'q_geo_c0f1a865-9eb', 'WAEC', 'MAIN', '', '', 1995, 53544, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1cf16044-efc', 'q_geo_dc56788e-0b0', 'WAEC', 'MAIN', '', '', 2017, 53546, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8c261ea-1c6', 'q_geo_75915eb8-a94', 'WAEC', 'MAIN', '', '', 1995, 53547, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cd183043-86d', 'q_geo_d2e16366-d25', 'WAEC', 'MAIN', '', '', 1995, 53556, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ebedfc9a-8e5', 'q_geo_d088a3f8-7a0', 'WAEC', 'MAIN', '', '', 1995, 53557, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0de8e223-f90', 'q_geo_e8bc87ba-4a1', 'WAEC', 'MAIN', '', '', 2017, 53558, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f887159b-93a', 'q_geo_54cbb857-0bd', 'WAEC', 'MAIN', '', '', 1995, 53559, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_42b61fbf-fab', 'q_geo_59a9a06b-f8d', 'WAEC', 'MAIN', '', '', 1995, 53563, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_904e75bc-d2e', 'q_geo_d3a2dc23-e43', 'WAEC', 'MAIN', '', '', 1995, 53564, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_828b5705-760', 'q_geo_77709d2d-eca', 'WAEC', 'MAIN', '', '', 1995, 53565, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3196a93d-7c6', 'q_geo_421466a7-2f6', 'WAEC', 'MAIN', '', '', 1995, 53566, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d3ccb9be-dad', 'q_geo_b895d2e6-e6d', 'WAEC', 'MAIN', '', '', 1995, 53567, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_47592132-4c9', 'q_geo_9e739a3d-f32', 'WAEC', 'MAIN', '', '', 1995, 53568, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a40b9787-ab8', 'q_geo_31486814-ffb', 'WAEC', 'MAIN', '', '', 2017, 53569, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54ecc4af-916', 'q_geo_45373304-46d', 'WAEC', 'MAIN', '', '', 1995, 53570, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_69802f03-f66', 'q_geo_79f3c130-662', 'WAEC', 'MAIN', '', '', 1995, 53572, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb400f3d-32f', 'q_geo_021d2ecc-c26', 'WAEC', 'MAIN', '', '', 1995, 53573, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c4a3ad9-e76', 'q_geo_1adcfbac-d0e', 'WAEC', 'MAIN', '', '', 1995, 53579, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d15ed504-b47', 'q_geo_c5de45df-5b6', 'WAEC', 'MAIN', '', '', 1995, 53585, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_79d6b0d9-d7c', 'q_geo_7b3a7821-72a', 'WAEC', 'MAIN', '', '', 1995, 53586, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86dfd3c5-1bf', 'q_geo_64ecbe62-997', 'WAEC', 'MAIN', '', '', 1995, 53587, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_20c85a27-2c3', 'q_geo_cd5a5e8d-8a9', 'WAEC', 'MAIN', '', '', 1995, 53588, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8eea896d-6f3', 'q_geo_fe09e939-869', 'WAEC', 'MAIN', '', '', 1995, 53590, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e468d162-418', 'q_geo_c5a93543-777', 'WAEC', 'MAIN', '', '', 1996, 53592, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9fffe03c-605', 'q_geo_4b412f7b-7c9', 'WAEC', 'MAIN', '', '', 1996, 53593, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2987fd1f-e59', 'q_geo_493b2e93-b4f', 'WAEC', 'MAIN', '', '', 2016, 53595, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8caaaacb-e19', 'q_geo_b24ac1e5-f8a', 'WAEC', 'MAIN', '', '', 1996, 53596, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_11041d75-697', 'q_geo_05ad2069-0c5', 'WAEC', 'MAIN', '', '', 1996, 53597, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe39ccbe-2a0', 'q_geo_9e7e3ac7-44b', 'WAEC', 'MAIN', '', '', 1996, 53598, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c9b4162-159', 'q_geo_9e7f5bb0-886', 'WAEC', 'MAIN', '', '', 1996, 53599, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_88ce65a6-0cf', 'q_geo_15bbcb8e-677', 'WAEC', 'MAIN', '', '', 1996, 53600, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06958251-754', 'q_geo_d63140ce-68b', 'WAEC', 'MAIN', '', '', 1996, 53601, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e000689c-194', 'q_geo_5de5c089-407', 'WAEC', 'MAIN', '', '', 2016, 53602, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cac1f446-e8c', 'q_geo_d409ade8-254', 'WAEC', 'MAIN', '', '', 1996, 53604, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2775e0e7-051', 'q_geo_8e2954ff-fb8', 'WAEC', 'MAIN', '', '', 1996, 53606, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3702575d-05b', 'q_geo_244fddaa-b2b', 'WAEC', 'MAIN', '', '', 1996, 53607, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e15337d6-ed6', 'q_geo_e00f95c5-95e', 'WAEC', 'MAIN', '', '', 1996, 53608, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6138d987-ebb', 'q_geo_1d7123f5-f39', 'WAEC', 'MAIN', '', '', 1996, 53609, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_68069de6-fa3', 'q_geo_9cdf0a6b-fc7', 'WAEC', 'MAIN', '', '', 1996, 53610, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6167fc50-71b', 'q_geo_53a24983-26f', 'WAEC', 'MAIN', '', '', 1996, 53611, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2363862-1a5', 'q_geo_99feaa4f-3bb', 'WAEC', 'MAIN', '', '', 1996, 53612, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_72fd75d2-361', 'q_geo_5db0fe48-3af', 'WAEC', 'MAIN', '', '', 2016, 53613, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55cf54f9-48e', 'q_geo_90846f58-90b', 'WAEC', 'MAIN', '', '', 1996, 53614, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1a5dfd4-d50', 'q_geo_5ef9779f-dc7', 'WAEC', 'MAIN', '', '', 1996, 53615, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fa3272ba-185', 'q_geo_fbec7321-b27', 'WAEC', 'MAIN', '', '', 1996, 53616, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c1982bbe-4f0', 'q_geo_2ee70994-771', 'WAEC', 'MAIN', '', '', 1996, 53617, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_02044b9d-480', 'q_geo_65b2e29e-c45', 'WAEC', 'MAIN', '', '', 1996, 53618, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59abdb9a-67f', 'q_geo_0f22914b-e39', 'WAEC', 'MAIN', '', '', 2016, 53621, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6306b0d-56f', 'q_geo_e577be4a-b4e', 'WAEC', 'MAIN', '', '', 1997, 53623, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e651375d-768', 'q_geo_58c5f452-302', 'WAEC', 'MAIN', '', '', 1997, 53624, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_24948abb-fa2', 'q_geo_b881140b-635', 'WAEC', 'MAIN', '', '', 1997, 53626, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1e2575d0-d97', 'q_geo_bbe81fd4-577', 'WAEC', 'MAIN', '', '', 1997, 53627, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_749ca113-291', 'q_geo_7d567405-104', 'WAEC', 'MAIN', '', '', 2016, 53629, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6393c6fd-d0f', 'q_geo_9bcc2cd0-819', 'WAEC', 'MAIN', '', '', 1997, 53630, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6dd347d5-844', 'q_geo_3fda9f17-52f', 'WAEC', 'MAIN', '', '', 2016, 53631, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_355d979c-041', 'q_geo_1b64f85f-e02', 'WAEC', 'MAIN', '', '', 1997, 53632, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43f4d9f3-d39', 'q_geo_8511390b-6d4', 'WAEC', 'MAIN', '', '', 1997, 53633, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dfbd94db-aaa', 'q_geo_359bfd3e-1cc', 'WAEC', 'MAIN', '', '', 1997, 53634, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7a56416b-0a0', 'q_geo_5f62c07d-943', 'WAEC', 'MAIN', '', '', 1997, 53653, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5d8b604-2e2', 'q_geo_d92c1241-227', 'WAEC', 'MAIN', '', '', 1997, 53654, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7d621b6-e02', 'q_geo_052f58c8-388', 'WAEC', 'MAIN', '', '', 1997, 53655, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_96e1dae7-0c3', 'q_geo_0dd85415-37c', 'WAEC', 'MAIN', '', '', 1997, 53656, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ac08f2b-36d', 'q_geo_021fd0bb-918', 'WAEC', 'MAIN', '', '', 1997, 53657, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d3a1c1b5-c98', 'q_geo_f94560d0-7f2', 'WAEC', 'MAIN', '', '', 1997, 53659, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4f6a46e-c44', 'q_geo_23e1eff0-9a1', 'WAEC', 'MAIN', '', '', 1997, 53660, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b358de1d-f46', 'q_geo_9c240eb4-48f', 'WAEC', 'MAIN', '', '', 1997, 53661, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1f8287f1-019', 'q_geo_14dd31b5-8bb', 'WAEC', 'MAIN', '', '', 1997, 53662, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_70e045e7-cc3', 'q_geo_1647bb3e-b2e', 'WAEC', 'MAIN', '', '', 1997, 53663, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aad566c5-f1d', 'q_geo_d8ed867a-4f4', 'WAEC', 'MAIN', '', '', 1997, 53664, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_087d9889-611', 'q_geo_42c06abb-3ea', 'WAEC', 'MAIN', '', '', 1997, 53665, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_860d9c9d-2f9', 'q_geo_c9873d27-01f', 'WAEC', 'MAIN', '', '', 1997, 53666, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e20452dc-0f5', 'q_geo_c89f0bfa-b03', 'WAEC', 'MAIN', '', '', 1998, 53668, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8859565f-96b', 'q_geo_88f7e103-3bd', 'WAEC', 'MAIN', '', '', 1998, 53669, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_23b14590-57d', 'q_geo_837f6c41-420', 'WAEC', 'MAIN', '', '', 1998, 53670, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3e216d6-9b2', 'q_geo_bcc5ece6-55f', 'WAEC', 'MAIN', '', '', 1998, 53672, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec342edd-796', 'q_geo_69809b54-276', 'WAEC', 'MAIN', '', '', 1998, 53673, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5090a31a-08b', 'q_geo_cd84d248-6cb', 'WAEC', 'MAIN', '', '', 1998, 53674, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4e90c8c-146', 'q_geo_7c2e9f96-d37', 'WAEC', 'MAIN', '', '', 1998, 53675, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74ea2444-eae', 'q_geo_73b165a6-429', 'WAEC', 'MAIN', '', '', 2015, 53676, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ebbf93ef-7b0', 'q_geo_26d6487c-3f7', 'WAEC', 'MAIN', '', '', 1998, 53677, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec9189f3-36f', 'q_geo_efc4cf5c-605', 'WAEC', 'MAIN', '', '', 2015, 53678, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9938c359-d8b', 'q_geo_24340d5e-ab5', 'WAEC', 'MAIN', '', '', 2015, 53680, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7cab893-5ab', 'q_geo_3f2b11ee-857', 'WAEC', 'MAIN', '', '', 1998, 53681, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_754914f5-2b8', 'q_geo_b8852236-ab0', 'WAEC', 'MAIN', '', '', 2015, 53683, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb14d697-748', 'q_geo_29a82c67-4b7', 'WAEC', 'MAIN', '', '', 2015, 53684, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b7e991ee-e5e', 'q_geo_9dc99e49-1fa', 'WAEC', 'MAIN', '', '', 2015, 53685, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_64a6faef-67c', 'q_geo_7cf97548-eb5', 'WAEC', 'MAIN', '', '', 1998, 53686, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_76f7c818-de0', 'q_geo_8a0cf210-c02', 'WAEC', 'MAIN', '', '', 1998, 53688, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5cb8bc46-461', 'q_geo_1b4b95b8-332', 'WAEC', 'MAIN', '', '', 1998, 53689, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38556a1a-789', 'q_geo_64de74d6-e1a', 'WAEC', 'MAIN', '', '', 1998, 53690, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_123490ee-8e3', 'q_geo_ab1ef2f8-869', 'WAEC', 'MAIN', '', '', 1998, 53691, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b896ab5b-732', 'q_geo_cf42c0db-bd7', 'WAEC', 'MAIN', '', '', 1998, 53692, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_75ecd9e3-2fe', 'q_geo_fc246512-c9f', 'WAEC', 'MAIN', '', '', 1998, 53694, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_745224a8-c2c', 'q_geo_3c483d8f-5c0', 'WAEC', 'MAIN', '', '', 1998, 53695, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d4bea7f7-9f8', 'q_geo_6a5485c1-e4b', 'WAEC', 'MAIN', '', '', 1998, 53697, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c5f813da-53f', 'q_geo_ae72de16-c33', 'WAEC', 'MAIN', '', '', 1998, 53698, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cd528a99-9c1', 'q_geo_64967fde-4a5', 'WAEC', 'MAIN', '', '', 1998, 53699, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_943e6eba-183', 'q_geo_4a0f49e9-583', 'WAEC', 'MAIN', '', '', 1998, 53700, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5deb10a3-0ef', 'q_geo_c62d7861-6cf', 'WAEC', 'MAIN', '', '', 1999, 53707, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5cbce7f3-7ff', 'q_geo_f6cab0c7-c1f', 'WAEC', 'MAIN', '', '', 1999, 53708, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f55cc6a-d0b', 'q_geo_4532500b-b22', 'WAEC', 'MAIN', '', '', 1999, 53709, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3a727ec-895', 'q_geo_8a56911a-268', 'WAEC', 'MAIN', '', '', 1999, 53710, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe822cda-37e', 'q_geo_d06e7a5d-ff7', 'WAEC', 'MAIN', '', '', 1999, 53711, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0d3effcf-021', 'q_geo_fa92090a-358', 'WAEC', 'MAIN', '', '', 1999, 53712, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04f2181e-164', 'q_geo_994ac4ac-4aa', 'WAEC', 'MAIN', '', '', 1999, 53715, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c589a4a-835', 'q_geo_57d424fa-6df', 'WAEC', 'MAIN', '', '', 1999, 53716, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5b54b57d-553', 'q_geo_aca376ff-d62', 'WAEC', 'MAIN', '', '', 1999, 53718, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac0f8e0e-f63', 'q_geo_73dc301c-41c', 'WAEC', 'MAIN', '', '', 1999, 53719, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b920160a-c07', 'q_geo_f08a7745-38b', 'WAEC', 'MAIN', '', '', 1999, 53721, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a50e8f04-394', 'q_geo_7e0f5f67-a3e', 'WAEC', 'MAIN', '', '', 1999, 53728, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_10bc6924-1b3', 'q_geo_9ddfac39-cba', 'WAEC', 'MAIN', '', '', 1999, 53731, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2367b15d-65f', 'q_geo_34398216-732', 'WAEC', 'MAIN', '', '', 1999, 53732, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ddcc68e9-845', 'q_geo_d2c02735-72f', 'WAEC', 'MAIN', '', '', 1999, 53733, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bdebcb7b-85c', 'q_geo_fe15c06b-dcc', 'WAEC', 'MAIN', '', '', 1999, 53734, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce46d013-890', 'q_geo_e2c6344d-ff5', 'WAEC', 'MAIN', '', '', 1999, 53735, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8aad7168-d3d', 'q_geo_2f4d7c84-658', 'WAEC', 'MAIN', '', '', 2000, 53742, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52a95199-35b', 'q_geo_f8425a1e-07a', 'WAEC', 'MAIN', '', '', 2000, 53743, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9f9f43fc-4b3', 'q_geo_03456166-aba', 'WAEC', 'MAIN', '', '', 2000, 53745, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6294417f-570', 'q_geo_6c11c12a-0b3', 'WAEC', 'MAIN', '', '', 2000, 53746, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46893837-541', 'q_geo_da144813-7da', 'WAEC', 'MAIN', '', '', 2000, 53748, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5201c23a-82e', 'q_geo_fc4dfec2-e45', 'WAEC', 'MAIN', '', '', 2000, 53749, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ca46d8b5-cbb', 'q_geo_a9e731e1-2ec', 'WAEC', 'MAIN', '', '', 2000, 53750, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38533f20-bc0', 'q_geo_1c534ded-2c4', 'WAEC', 'MAIN', '', '', 2000, 53751, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_211ce3bc-e38', 'q_geo_8ebdcfb9-9f1', 'WAEC', 'MAIN', '', '', 2000, 53752, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea427af3-e9b', 'q_geo_755460e1-d90', 'WAEC', 'MAIN', '', '', 2014, 53753, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_88fa19f0-d5b', 'q_geo_098491bc-cd8', 'WAEC', 'MAIN', '', '', 2000, 53754, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3a937211-0e8', 'q_geo_40ef277d-b9e', 'WAEC', 'MAIN', '', '', 2000, 53755, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_215d50af-985', 'q_geo_70e8ba7f-dfc', 'WAEC', 'MAIN', '', '', 2000, 53756, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_05a90cce-83f', 'q_geo_e9e2de97-b5a', 'WAEC', 'MAIN', '', '', 2000, 53757, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6add872f-af8', 'q_geo_913add6e-3b8', 'WAEC', 'MAIN', '', '', 2000, 53759, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_017711b9-36b', 'q_geo_d0e5b89a-b8a', 'WAEC', 'MAIN', '', '', 2000, 53760, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e0f8e882-ccd', 'q_geo_16d58c21-83a', 'WAEC', 'MAIN', '', '', 2000, 53761, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f2d3b78-e05', 'q_geo_fef188d7-034', 'WAEC', 'MAIN', '', '', 2000, 53762, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83176f7e-9f0', 'q_geo_07b47804-8f2', 'WAEC', 'MAIN', '', '', 2000, 53763, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_acf40737-250', 'q_geo_40ea52dd-943', 'WAEC', 'MAIN', '', '', 2014, 53764, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d4e7f8a-285', 'q_geo_48cf7fd2-294', 'WAEC', 'MAIN', '', '', 2001, 53771, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_abc02f5c-ca5', 'q_geo_ef85543d-2b5', 'WAEC', 'MAIN', '', '', 2001, 53774, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc977205-8af', 'q_geo_2078fcad-f1e', 'WAEC', 'MAIN', '', '', 2014, 53775, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_08b1acea-396', 'q_geo_a8f59266-e6d', 'WAEC', 'MAIN', '', '', 2001, 53776, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb307b81-92b', 'q_geo_253400b2-e85', 'WAEC', 'MAIN', '', '', 2001, 53777, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6a8b44e5-1f8', 'q_geo_1975ad39-208', 'WAEC', 'MAIN', '', '', 2001, 53778, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_36849a68-9f9', 'q_geo_d9602e09-c8c', 'WAEC', 'MAIN', '', '', 2014, 53779, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3917d901-192', 'q_geo_f3e35bb5-068', 'WAEC', 'MAIN', '', '', 2001, 53780, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1fe6b4ba-06d', 'q_geo_15adadcc-282', 'WAEC', 'MAIN', '', '', 2001, 53781, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_754ef592-295', 'q_geo_c40b9ea1-8a3', 'WAEC', 'MAIN', '', '', 2001, 53782, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_70fd7039-c37', 'q_geo_7a84ca7d-0bc', 'WAEC', 'MAIN', '', '', 2014, 53783, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_97669003-459', 'q_geo_d2e8f015-40b', 'WAEC', 'MAIN', '', '', 2001, 53784, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_793213ca-dce', 'q_geo_3b9666fe-f1e', 'WAEC', 'MAIN', '', '', 2001, 53785, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be87bb33-13f', 'q_geo_0f85217b-541', 'WAEC', 'MAIN', '', '', 2001, 53786, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be60492a-513', 'q_geo_11eb1d50-e8e', 'WAEC', 'MAIN', '', '', 2014, 53787, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dda3b023-d46', 'q_geo_17fc8356-941', 'WAEC', 'MAIN', '', '', 2001, 53788, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be6795e4-73a', 'q_geo_27d3101d-aa4', 'WAEC', 'MAIN', '', '', 2001, 53790, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fd13a67c-e02', 'q_geo_75accbcf-e27', 'WAEC', 'MAIN', '', '', 2001, 53793, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7ec451fe-248', 'q_geo_648eb1d1-6b6', 'WAEC', 'MAIN', '', '', 2001, 53794, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a05c2b5-7f4', 'q_geo_01fe4e72-a11', 'WAEC', 'MAIN', '', '', 2001, 53796, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_159b573f-294', 'q_geo_6bb4eb4b-e54', 'WAEC', 'MAIN', '', '', 2001, 53797, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_36b91812-69a', 'q_geo_208dc9e4-f7d', 'WAEC', 'MAIN', '', '', 2002, 53798, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7e6fdb3e-a6c', 'q_geo_161413c8-672', 'WAEC', 'MAIN', '', '', 2002, 53800, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b9fe8b72-3bf', 'q_geo_6995e70f-0d0', 'WAEC', 'MAIN', '', '', 2002, 53801, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7da6b789-939', 'q_geo_a96c4cf5-e80', 'WAEC', 'MAIN', '', '', 2002, 53802, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0c76368c-e46', 'q_geo_7df97958-7e2', 'WAEC', 'MAIN', '', '', 2013, 53803, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_063787dd-6ee', 'q_geo_3a4648d5-0ca', 'WAEC', 'MAIN', '', '', 2013, 53804, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a96b7afd-fd4', 'q_geo_ab084906-c1e', 'WAEC', 'MAIN', '', '', 2002, 53805, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed96a444-45d', 'q_geo_51be6685-3d4', 'WAEC', 'MAIN', '', '', 2002, 53807, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6b4bf83f-6a4', 'q_geo_e49de75b-50f', 'WAEC', 'MAIN', '', '', 2002, 53808, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e62be14-009', 'q_geo_83278a73-7e6', 'WAEC', 'MAIN', '', '', 2002, 53809, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_47b6c79a-e8b', 'q_geo_c1896b22-075', 'WAEC', 'MAIN', '', '', 2002, 53810, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ef289fc-2ef', 'q_geo_b71767d6-721', 'WAEC', 'MAIN', '', '', 2002, 53811, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_70262125-c53', 'q_geo_2a66fa2e-338', 'WAEC', 'MAIN', '', '', 2002, 53812, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4b64b3b3-aa9', 'q_geo_75275f83-7e9', 'WAEC', 'MAIN', '', '', 2002, 53814, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c16dc96-0a5', 'q_geo_b8289bf5-262', 'WAEC', 'MAIN', '', '', 2002, 53815, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_936c81b7-ceb', 'q_geo_6a5c19b1-670', 'WAEC', 'MAIN', '', '', 2002, 53816, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d48a000d-036', 'q_geo_bb107289-57a', 'WAEC', 'MAIN', '', '', 2002, 53817, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8269a67f-75d', 'q_geo_f1907142-e9c', 'WAEC', 'MAIN', '', '', 2002, 53818, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_01c62eb3-6eb', 'q_geo_703dc25f-97c', 'WAEC', 'MAIN', '', '', 2002, 53820, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2dc69255-b73', 'q_geo_122bfbb3-8b4', 'WAEC', 'MAIN', '', '', 2003, 53836, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b1d0f843-051', 'q_geo_47f50830-d96', 'WAEC', 'MAIN', '', '', 2003, 53837, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d58f1b4-a31', 'q_geo_a5db9820-567', 'WAEC', 'MAIN', '', '', 2003, 53839, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90fc729b-69a', 'q_geo_64d79bc3-87a', 'WAEC', 'MAIN', '', '', 2003, 53841, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_45c9a351-db8', 'q_geo_a0b98e5a-976', 'WAEC', 'MAIN', '', '', 2003, 53843, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_221cdc02-bb7', 'q_geo_cf205673-eec', 'WAEC', 'MAIN', '', '', 2003, 53845, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad687006-bd5', 'q_geo_3d9fc681-438', 'WAEC', 'MAIN', '', '', 2003, 53846, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_09929d37-d95', 'q_geo_68de1623-bd3', 'WAEC', 'MAIN', '', '', 2003, 53849, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0ae402f-8ee', 'q_geo_be22f837-96d', 'WAEC', 'MAIN', '', '', 2013, 53851, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_65c65d7a-a07', 'q_geo_3f85d964-823', 'WAEC', 'MAIN', '', '', 2003, 53852, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_57112db3-77c', 'q_geo_196182f0-d94', 'WAEC', 'MAIN', '', '', 2003, 53853, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8651020c-721', 'q_geo_0dde6eac-137', 'WAEC', 'MAIN', '', '', 2003, 53854, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6fe07da5-640', 'q_geo_f79675ce-ca6', 'WAEC', 'MAIN', '', '', 2003, 53855, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_49a4c884-386', 'q_geo_89609b53-7ee', 'WAEC', 'MAIN', '', '', 2013, 53857, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_37481ce3-acf', 'q_geo_a8c03efa-0d8', 'WAEC', 'MAIN', '', '', 2003, 53858, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_94921926-e31', 'q_geo_8383361c-36c', 'WAEC', 'MAIN', '', '', 2003, 53860, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cbd91723-38e', 'q_geo_f1f9f4b6-cec', 'WAEC', 'MAIN', '', '', 2013, 53861, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e42cf0fa-9cb', 'q_geo_7ad74477-fef', 'WAEC', 'MAIN', '', '', 2003, 53864, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d0226d0-103', 'q_geo_21d9aba7-fa4', 'WAEC', 'MAIN', '', '', 2003, 53866, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6a26640-b51', 'q_geo_0cc57a75-48d', 'WAEC', 'MAIN', '', '', 2013, 53867, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9015ac61-579', 'q_geo_646a893d-ff1', 'WAEC', 'MAIN', '', '', 2003, 53871, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b21dc599-a41', 'q_geo_c9572a05-ed1', 'WAEC', 'MAIN', '', '', 2013, 53875, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_334e86d2-d81', 'q_geo_20cb77bb-5f8', 'WAEC', 'MAIN', '', '', 2004, 53878, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_242fc290-5a9', 'q_geo_88b633ab-28a', 'WAEC', 'MAIN', '', '', 2013, 53879, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc46c5ee-011', 'q_geo_b4acc729-e35', 'WAEC', 'MAIN', '', '', 2004, 53881, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bec76173-8d1', 'q_geo_6269a10f-162', 'WAEC', 'MAIN', '', '', 2013, 53883, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06a9d546-938', 'q_geo_e27e951f-4f6', 'WAEC', 'MAIN', '', '', 2004, 53884, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b109bd53-683', 'q_geo_8ec9b021-950', 'WAEC', 'MAIN', '', '', 2004, 53885, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8732cf6a-32f', 'q_geo_8026d565-376', 'WAEC', 'MAIN', '', '', 2004, 53886, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_368c40c2-7a3', 'q_geo_92740358-eb6', 'WAEC', 'MAIN', '', '', 2004, 53887, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83454efe-726', 'q_geo_4ec18675-0a2', 'WAEC', 'MAIN', '', '', 2004, 53888, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_50f0869e-777', 'q_geo_a3e4bb66-a36', 'WAEC', 'MAIN', '', '', 2004, 53889, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dcacb742-107', 'q_geo_76dc21ae-a99', 'WAEC', 'MAIN', '', '', 2004, 53890, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ec61ee4-024', 'q_geo_078811df-d7f', 'WAEC', 'MAIN', '', '', 2004, 53892, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc2ffd52-7f7', 'q_geo_3356ad39-80c', 'WAEC', 'MAIN', '', '', 2004, 53893, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f4b7276-1a7', 'q_geo_40d3475f-158', 'WAEC', 'MAIN', '', '', 2004, 53895, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46038bec-fb5', 'q_geo_aeaef3a5-368', 'WAEC', 'MAIN', '', '', 2004, 53896, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db391156-811', 'q_geo_2d267e44-1ff', 'WAEC', 'MAIN', '', '', 2004, 53897, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_23ff77fd-d44', 'q_geo_73b7b77f-dc7', 'WAEC', 'MAIN', '', '', 2004, 53898, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15a12245-53d', 'q_geo_8d4fdf1a-462', 'WAEC', 'MAIN', '', '', 2004, 53899, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ed7faf7-20a', 'q_geo_0415a07f-fc8', 'WAEC', 'MAIN', '', '', 2004, 53900, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_20c237f5-a37', 'q_geo_8b8df75f-fb5', 'WAEC', 'MAIN', '', '', 2005, 53906, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cd679632-69f', 'q_geo_5e7c6707-2b3', 'WAEC', 'MAIN', '', '', 2005, 53907, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e8bdf35-d6d', 'q_geo_8041b099-4c3', 'WAEC', 'MAIN', '', '', 2005, 53908, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00134e2f-cfe', 'q_geo_ad5b57dc-d81', 'WAEC', 'MAIN', '', '', 2005, 53909, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_58c5760f-f15', 'q_geo_acebcb6f-36e', 'WAEC', 'MAIN', '', '', 2005, 53910, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7ea21ad-97a', 'q_geo_aff2b2f5-dd0', 'WAEC', 'MAIN', '', '', 2005, 53911, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_273e2a26-205', 'q_geo_4c12801f-55d', 'WAEC', 'MAIN', '', '', 2005, 53912, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b78a6299-5a3', 'q_geo_56e63087-fb4', 'WAEC', 'MAIN', '', '', 2005, 53914, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee134b05-a5c', 'q_geo_060668c8-814', 'WAEC', 'MAIN', '', '', 2005, 53915, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_70f02c54-df7', 'q_geo_1122d433-6c6', 'WAEC', 'MAIN', '', '', 2005, 53917, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2163b259-263', 'q_geo_5f8a1ce1-502', 'WAEC', 'MAIN', '', '', 2005, 53919, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b04ffaaf-c79', 'q_geo_e6488173-476', 'WAEC', 'MAIN', '', '', 2005, 53921, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cad82fe8-604', 'q_geo_c948400f-b27', 'WAEC', 'MAIN', '', '', 2005, 53922, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_21d8e153-4e9', 'q_geo_487eade9-795', 'WAEC', 'MAIN', '', '', 2005, 53923, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48c159e8-5c6', 'q_geo_91543eef-f6f', 'WAEC', 'MAIN', '', '', 2005, 53924, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7bc06096-34e', 'q_geo_89ef5f33-73d', 'WAEC', 'MAIN', '', '', 2005, 53925, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_187e9cdd-2b9', 'q_geo_c2924882-bb4', 'WAEC', 'MAIN', '', '', 2005, 53926, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dbb3338f-411', 'q_geo_46e760e0-3ab', 'WAEC', 'MAIN', '', '', 2006, 53927, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2b10c558-eef', 'q_geo_b89a8c0b-832', 'WAEC', 'MAIN', '', '', 2006, 53928, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4f93b2f4-119', 'q_geo_82e93f00-072', 'WAEC', 'MAIN', '', '', 2006, 53930, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fba73fbf-42d', 'q_geo_0db92523-98e', 'WAEC', 'MAIN', '', '', 2006, 53932, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7c6b09ff-184', 'q_geo_1a1cdc78-04d', 'WAEC', 'MAIN', '', '', 2006, 53933, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed8b9526-768', 'q_geo_4d627a16-fd4', 'WAEC', 'MAIN', '', '', 2006, 53935, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e528e328-145', 'q_geo_a0f27af5-871', 'WAEC', 'MAIN', '', '', 2006, 53937, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8ad8211-5ac', 'q_geo_505af226-022', 'WAEC', 'MAIN', '', '', 2006, 53938, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf015d9c-a75', 'q_geo_30bde0c4-dd9', 'WAEC', 'MAIN', '', '', 2006, 53939, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9f1f5e82-0cb', 'q_geo_1937b6ec-788', 'WAEC', 'MAIN', '', '', 2006, 53940, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd624e14-a50', 'q_geo_4dcda807-361', 'WAEC', 'MAIN', '', '', 2006, 53942, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3bfff367-324', 'q_geo_db43e6fb-e8c', 'WAEC', 'MAIN', '', '', 2006, 53943, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_01a188cb-c4f', 'q_geo_b3998b7f-82f', 'WAEC', 'MAIN', '', '', 2006, 53944, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90f534c2-09a', 'q_geo_63f6c1e1-3d2', 'WAEC', 'MAIN', '', '', 2006, 53945, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_974ddc05-539', 'q_geo_25927fbd-30e', 'WAEC', 'MAIN', '', '', 2006, 53946, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f73b0d17-1b6', 'q_geo_6af69d1f-bc8', 'WAEC', 'MAIN', '', '', 2006, 53947, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b544385c-fa7', 'q_geo_6694f1c8-0d8', 'WAEC', 'MAIN', '', '', 2007, 53965, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d5b0dd43-4b7', 'q_geo_25a818d2-ded', 'WAEC', 'MAIN', '', '', 2007, 53966, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16688c43-7e9', 'q_geo_26793d37-a87', 'WAEC', 'MAIN', '', '', 2007, 53967, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14e7ede1-1f3', 'q_geo_f8b5d95d-ee4', 'WAEC', 'MAIN', '', '', 2007, 53968, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9c9b02a-b16', 'q_geo_cfb7bdf9-eb8', 'WAEC', 'MAIN', '', '', 2007, 53970, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c872e5fb-cb8', 'q_geo_9b08c657-33e', 'WAEC', 'MAIN', '', '', 2007, 53971, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cd1f72e2-c4b', 'q_geo_29b9acc4-f86', 'WAEC', 'MAIN', '', '', 2007, 53972, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_337ab63a-b51', 'q_geo_95d56d5d-bfc', 'WAEC', 'MAIN', '', '', 2007, 53973, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6a5e78e5-01e', 'q_geo_4da16213-a22', 'WAEC', 'MAIN', '', '', 2007, 53974, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4669a6ff-aa5', 'q_geo_3b3ea5a4-b09', 'WAEC', 'MAIN', '', '', 2007, 53975, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8ab6e9d1-3c4', 'q_geo_43e15597-94b', 'WAEC', 'MAIN', '', '', 2007, 53976, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15e8414a-631', 'q_geo_fb71b8ed-5c0', 'WAEC', 'MAIN', '', '', 2007, 53978, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_80e518d0-5b7', 'q_geo_2e5bdb74-4bb', 'WAEC', 'MAIN', '', '', 2012, 53979, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b02621bb-8de', 'q_geo_17f2542f-061', 'WAEC', 'MAIN', '', '', 2007, 53980, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_09ecb4df-659', 'q_geo_aa929bc6-f23', 'WAEC', 'MAIN', '', '', 2007, 53982, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ecbdf6bc-bcb', 'q_geo_a170dc34-fae', 'WAEC', 'MAIN', '', '', 2012, 53983, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_093c59ac-b87', 'q_geo_0228cbcd-8d8', 'WAEC', 'MAIN', '', '', 2007, 53984, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_64b3ae75-264', 'q_geo_63b7c1bd-203', 'WAEC', 'MAIN', '', '', 2012, 53985, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1edbc099-b3e', 'q_geo_32e0bae3-a74', 'WAEC', 'MAIN', '', '', 2012, 53986, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_18a24a01-6a5', 'q_geo_f141a933-762', 'WAEC', 'MAIN', '', '', 2007, 53987, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fa79e00b-805', 'q_geo_376b4453-43a', 'WAEC', 'MAIN', '', '', 2007, 53988, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3e6c7e8-242', 'q_geo_460e0da1-a30', 'WAEC', 'MAIN', '', '', 2012, 53989, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98436544-058', 'q_geo_c6ff7f11-7ba', 'WAEC', 'MAIN', '', '', 2012, 53990, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b9eb4368-7ed', 'q_geo_93a770ec-bae', 'WAEC', 'MAIN', '', '', 2008, 53991, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_21c5cde6-333', 'q_geo_326e1b61-029', 'WAEC', 'MAIN', '', '', 2008, 53993, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_577d6cc1-40a', 'q_geo_008f8c8c-5ec', 'WAEC', 'MAIN', '', '', 2008, 53994, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f37e12de-9ec', 'q_geo_d558915e-461', 'WAEC', 'MAIN', '', '', 2012, 53995, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_23a1ad88-f04', 'q_geo_164c6a78-12b', 'WAEC', 'MAIN', '', '', 2012, 53996, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_020f7784-92a', 'q_geo_d8d4eab9-fdd', 'WAEC', 'MAIN', '', '', 2008, 53998, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_372de6aa-e5d', 'q_geo_f7b0c4f8-bfb', 'WAEC', 'MAIN', '', '', 2012, 53999, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eae765e4-27b', 'q_geo_caa2f002-114', 'WAEC', 'MAIN', '', '', 2008, 54000, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_60a6f59e-a6e', 'q_geo_e72cd384-42e', 'WAEC', 'MAIN', '', '', 2008, 54001, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4af565e1-c2c', 'q_geo_b22c549b-b61', 'WAEC', 'MAIN', '', '', 2008, 54002, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_73f1247a-aca', 'q_geo_8c34a335-b3f', 'WAEC', 'MAIN', '', '', 2008, 54003, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb292903-135', 'q_geo_8d7a98fe-435', 'WAEC', 'MAIN', '', '', 2008, 54004, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de6b213d-578', 'q_geo_d9750786-955', 'WAEC', 'MAIN', '', '', 2008, 54005, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed46081c-de6', 'q_geo_a05c4751-a59', 'WAEC', 'MAIN', '', '', 2008, 54006, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_51e3fa9a-a78', 'q_geo_17dc051b-691', 'WAEC', 'MAIN', '', '', 2008, 54007, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4f5e8b18-44c', 'q_geo_565a3be2-617', 'WAEC', 'MAIN', '', '', 2008, 54008, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f880dcfa-87d', 'q_geo_fd4dbe58-b80', 'WAEC', 'MAIN', '', '', 2008, 54009, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_67e26e7d-80a', 'q_geo_d06d5fac-5ff', 'WAEC', 'MAIN', '', '', 2008, 54010, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_018a0cf4-60a', 'q_geo_899dc2eb-6ce', 'WAEC', 'MAIN', '', '', 2008, 54012, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e7a82caa-85d', 'q_geo_58f66c19-6a5', 'WAEC', 'MAIN', '', '', 2008, 54013, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a9cf900-d3d', 'q_geo_cd8b1256-d7a', 'WAEC', 'MAIN', '', '', 2009, 54019, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_205a583e-1cd', 'q_geo_20e1d966-daf', 'WAEC', 'MAIN', '', '', 2009, 54020, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_24ac8995-9e2', 'q_geo_20fb1d83-eff', 'WAEC', 'MAIN', '', '', 2009, 54021, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7afded27-480', 'q_geo_a5c65abc-c0c', 'WAEC', 'MAIN', '', '', 2009, 54024, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_58756520-1b9', 'q_geo_3d6c4bc1-b8f', 'WAEC', 'MAIN', '', '', 2009, 54026, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c6e6d113-301', 'q_geo_fdc06356-6ab', 'WAEC', 'MAIN', '', '', 2009, 54027, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad2f3b47-095', 'q_geo_4fb57172-1d6', 'WAEC', 'MAIN', '', '', 2009, 54030, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c6b0e59f-327', 'q_geo_c2bbbd97-014', 'WAEC', 'MAIN', '', '', 2009, 54031, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b84e5491-54b', 'q_geo_317a0522-df9', 'WAEC', 'MAIN', '', '', 2009, 54034, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a13487a1-7e1', 'q_geo_1d451802-348', 'WAEC', 'MAIN', '', '', 2009, 54035, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7fecb81e-27f', 'q_geo_a6047f27-85e', 'WAEC', 'MAIN', '', '', 2009, 54036, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_667131b8-c3e', 'q_geo_6dbe83a9-156', 'WAEC', 'MAIN', '', '', 2009, 54037, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_63aeac8b-a6e', 'q_geo_8ecdadaa-dcd', 'WAEC', 'MAIN', '', '', 2009, 54039, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86e1494e-7fd', 'q_geo_070ffc45-0b9', 'WAEC', 'MAIN', '', '', 2009, 54041, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_35bf50db-ac5', 'q_geo_0582a377-fdb', 'WAEC', 'MAIN', '', '', 2009, 54043, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c545a62f-ac3', 'q_geo_6d9965b2-fd5', 'WAEC', 'MAIN', '', '', 2009, 54045, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ec4f08b-be0', 'q_geo_91890254-347', 'WAEC', 'MAIN', '', '', 2009, 54046, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_41dcad83-e3c', 'q_geo_4953af9c-7fd', 'WAEC', 'MAIN', '', '', 2010, 54048, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38099b02-f26', 'q_geo_6c3fc7b5-ee0', 'WAEC', 'MAIN', '', '', 2010, 54049, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c516b35-6b3', 'q_geo_ec99ec20-08b', 'WAEC', 'MAIN', '', '', 2010, 54050, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a214e190-4ce', 'q_geo_85308fbb-634', 'WAEC', 'MAIN', '', '', 2011, 54051, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_56eab0d4-764', 'q_geo_ee2822ce-8a9', 'WAEC', 'MAIN', '', '', 2010, 54052, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb4e9548-7bb', 'q_geo_8cbe03e2-5e9', 'WAEC', 'MAIN', '', '', 2010, 54053, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c64d098d-f44', 'q_geo_a2b86d69-db8', 'WAEC', 'MAIN', '', '', 2010, 54054, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46847898-afa', 'q_geo_faa3a3bd-04d', 'WAEC', 'MAIN', '', '', 2010, 54055, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_756f2b13-610', 'q_geo_c4bbc78b-2d3', 'WAEC', 'MAIN', '', '', 2010, 54056, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_366307bc-907', 'q_geo_613268d0-f6c', 'WAEC', 'MAIN', '', '', 2010, 54057, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d1a4ed6-dd4', 'q_geo_896a3819-e82', 'WAEC', 'MAIN', '', '', 2010, 54058, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a8f53bd-bc5', 'q_geo_4abb32f1-926', 'WAEC', 'MAIN', '', '', 2010, 54059, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_96277889-546', 'q_geo_5359a118-7f3', 'WAEC', 'MAIN', '', '', 2010, 54060, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b80bdf5-6a5', 'q_geo_21251d24-9a0', 'WAEC', 'MAIN', '', '', 2011, 54061, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d789c293-0ba', 'q_geo_55964376-6ec', 'WAEC', 'MAIN', '', '', 2010, 54062, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0cf504c8-11f', 'q_geo_84e1e527-17e', 'WAEC', 'MAIN', '', '', 2011, 54063, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a6656357-636', 'q_geo_fec899f4-5d8', 'WAEC', 'MAIN', '', '', 2010, 54064, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f8e07736-23b', 'q_geo_f77d4c2a-a23', 'WAEC', 'MAIN', '', '', 2010, 54066, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_837b615c-187', 'q_geo_72ac286a-421', 'WAEC', 'MAIN', '', '', 2011, 54067, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b24b0222-481', 'q_geo_37bb9508-541', 'WAEC', 'MAIN', '', '', 2010, 54068, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_efd20b61-ba0', 'q_geo_8f2710e0-217', 'WAEC', 'MAIN', '', '', 2010, 54069, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_39732667-ac2', 'q_geo_c21ae4be-b7e', 'WAEC', 'MAIN', '', '', 2011, 54070, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_41f2a023-ec1', 'q_geo_d48db985-428', 'WAEC', 'MAIN', '', '', 2011, 54072, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1725e37-068', 'q_geo_e87f1a33-d20', 'WAEC', 'MAIN', '', '', 2011, 54073, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7cc28a00-f1f', 'q_geo_bfd8f211-0da', 'WAEC', 'MAIN', '', '', 2011, 54074, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_57334ef3-0ee', 'q_geo_77872d69-14f', 'WAEC', 'MAIN', '', '', 2011, 54075, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ecdacd41-2b2', 'q_geo_b604cf75-ad3', 'WAEC', 'MAIN', '', '', 2018, 56113, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3a740e4e-8e5', 'q_geo_0957419d-3cf', 'WAEC', 'MAIN', '', '', 2018, 56122, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2af4071-682', 'q_geo_5db0fe48-3af', 'WAEC', 'MAIN', '', '', 2018, 56128, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_61a73467-b54', 'q_geo_c30eb802-e7f', 'WAEC', 'MAIN', '', '', 2018, 56133, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_459b5bfb-cfa', 'q_geo_e6e47fa3-7d5', 'WAEC', 'MAIN', '', '', 2018, 56183, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_22f5334e-cc0', 'q_geo_811576e6-af2', 'WAEC', 'MAIN', '', '', 2018, 56184, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b9e953b1-9dd', 'q_geo_f827e98e-5ad', 'WAEC', 'MAIN', '', '', 2018, 56227, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_02a318eb-a42', 'q_geo_ed201fa8-cd8', 'WAEC', 'MAIN', '', '', 2018, 56236, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bc2a3a51-d9e', 'q_geo_c8a2208d-bfd', 'WAEC', 'MAIN', '', '', 2018, 56264, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f5af832-83b', 'q_geo_1a632a4c-652', 'WAEC', 'MAIN', '', '', 2018, 56265, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_88dc37e3-ac5', 'q_geo_30513bee-490', 'WAEC', 'MAIN', '', '', 2018, 56267, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e837b09-384', 'q_geo_e176ec44-255', 'WAEC', 'MAIN', '', '', 2018, 56268, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc399c93-ac5', 'q_geo_769919ba-19b', 'WAEC', 'MAIN', '', '', 2015, 56314, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5f84bc42-658', 'q_geo_437fc41d-8de', 'WAEC', 'MAIN', '', '', 2015, 56315, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ea95da1-f6c', 'q_geo_03ceaa65-35d', 'WAEC', 'MAIN', '', '', 2015, 56316, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ec79779-8bd', 'q_geo_4ec3baea-b8b', 'WAEC', 'MAIN', '', '', 2015, 56317, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_34e73bae-d89', 'q_geo_067a41d1-4f6', 'WAEC', 'MAIN', '', '', 2019, 58357, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_67dc3250-9f0', 'q_geo_f8f52708-f7b', 'WAEC', 'MAIN', '', '', 2019, 58369, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb572328-478', 'q_geo_130b50c7-fd7', 'WAEC', 'MAIN', '', '', 2019, 58375, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0dc80eac-bdc', 'q_geo_062c25ca-9f8', 'WAEC', 'MAIN', '', '', 2019, 58391, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59219784-c7d', 'q_geo_f7a8d0c5-c61', 'WAEC', 'MAIN', '', '', 2019, 58404, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5c2cf062-a45', 'q_geo_0ac4c51a-304', 'WAEC', 'MAIN', '', '', 2019, 58414, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a9466fc9-285', 'q_geo_718588a1-d15', 'WAEC', 'MAIN', '', '', 2020, 58608, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_655c99c9-dbe', 'q_geo_9ea91f76-ef1', 'WAEC', 'MAIN', '', '', 2020, 58610, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_68d29345-2ba', 'q_geo_1eae2c44-a4a', 'WAEC', 'MAIN', '', '', 2020, 58616, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_069bd1a2-a70', 'q_geo_854d9f0a-eef', 'WAEC', 'MAIN', '', '', 2020, 58617, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_524fd60a-fa8', 'q_geo_582732f6-a00', 'WAEC', 'MAIN', '', '', 2020, 58618, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e1c1b75-3e2', 'q_geo_44fcc601-998', 'WAEC', 'MAIN', '', '', 2020, 58620, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7d665c07-195', 'q_geo_bae23d17-4d3', 'WAEC', 'MAIN', '', '', 2021, 61187, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a9431902-e53', 'q_geo_32d97762-34e', 'WAEC', 'MAIN', '', '', 2021, 61204, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_37f72999-a54', 'q_geo_cf570f97-131', 'WAEC', 'MAIN', '', '', 2021, 61206, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c6913352-988', 'q_geo_0a1f9659-4a7', 'WAEC', 'MAIN', '', '', 2021, 61280, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00cb88de-366', 'q_geo_b80f8934-497', 'WAEC', 'MAIN', '', '', 2021, 61295, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_70bcb849-5f5', 'q_geo_def9772e-d2b', 'WAEC', 'MAIN', '', '', 2021, 61313, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1f2bf78-b6f', 'q_geo_76a0ca07-20a', 'WAEC', 'MAIN', '', '', 2022, 64083, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b7bb089c-10c', 'q_geo_1c0f9a46-543', 'WAEC', 'MAIN', '', '', 2022, 64084, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f99b88e-0a4', 'q_geo_8e420991-596', 'WAEC', 'MAIN', '', '', 2022, 64085, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_05e072f0-936', 'q_geo_9b78f321-745', 'WAEC', 'MAIN', '', '', 2022, 64086, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a064b976-b98', 'q_geo_d0603dd2-faa', 'WAEC', 'MAIN', '', '', 2022, 64087, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e81858f7-bb8', 'q_geo_ac7525a6-2f3', 'WAEC', 'MAIN', '', '', 2022, 64833, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_03fe718a-c0a', 'q_geo_cde7024f-233', 'WAEC', 'MAIN', '', '', 2023, 69087, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_807a68a5-5b9', 'q_geo_01c1c680-daf', 'WAEC', 'MAIN', '', '', 2023, 69092, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a630550d-64e', 'q_geo_adceeacd-826', 'WAEC', 'MAIN', '', '', 2023, 69093, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_377375bf-074', 'q_geo_32821ed4-37f', 'WAEC', 'MAIN', '', '', 2023, 69094, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8789915b-45a', 'q_geo_7fbe6dfe-ce3', 'WAEC', 'MAIN', '', '', 2023, 69099, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fdd97961-977', 'q_geo_effc025e-cc3', 'WAEC', 'MAIN', '', '', 2023, 69103, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b7e0a130-674', 'q_geo_6d17ca3c-2d5', 'WAEC', 'MAIN', '', '', 2024, 72865, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2cc4c7c-f8e', 'q_geo_a3648fc2-a91', 'WAEC', 'MAIN', '', '', 2024, 72867, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c86d70ec-52b', 'q_geo_6152784d-1f9', 'WAEC', 'MAIN', '', '', 2024, 72871, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_280d98e3-dba', 'q_geo_704d8fe4-8d6', 'WAEC', 'MAIN', '', '', 2024, 72882, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6011a5cf-567', 'q_geo_a02dc36d-69f', 'WAEC', 'MAIN', '', '', 2024, 72890, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_feff17c3-03e', 'q_geo_596f1b37-2cf', 'WAEC', 'MAIN', '', '', 2024, 72892, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc142737-4ff', 'q_geo_6570e620-b4f', 'WAEC', 'MAIN', '', '', 2024, 72894, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c9e84dc6-51c', 'q_geo_f7284b7a-9ad', 'WAEC', 'MAIN', '', '', 2024, 72895, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed6a148c-d6e', 'q_geo_3dbe961e-208', 'WAEC', 'MAIN', '', '', 2024, 72897, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71247427-4a9', 'q_geo_b26c1bda-c63', 'WAEC', 'MAIN', '', '', 2024, 72898, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92fed825-266', 'q_geo_51753f83-538', 'WAEC', 'MAIN', '', '', 2024, 72899, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b825c53f-3b4', 'q_geo_3b39cc70-34c', 'WAEC', 'MAIN', '', '', 2024, 72900, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9be63db5-914', 'q_fur_mth_24bb89cf-711', 'WAEC', 'MAIN', '', '', 2006, 52004, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52c1c3b6-942', 'q_fur_mth_e08fe335-54f', 'WAEC', 'MAIN', '', '', 2006, 52010, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00c83114-794', 'q_fur_mth_4a96fec7-d0d', 'WAEC', 'MAIN', '', '', 2006, 52020, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f347bd6-66d', 'q_fur_mth_003cc234-474', 'WAEC', 'MAIN', '', '', 2006, 52021, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1bee2515-ecf', 'q_fur_mth_faa9ad64-d13', 'WAEC', 'MAIN', '', '', 2006, 52022, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_532c3bef-8d1', 'q_fur_mth_6e1d6776-718', 'WAEC', 'MAIN', '', '', 2006, 52029, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_69a1ecf8-4ac', 'q_fur_mth_d517b420-8c9', 'WAEC', 'MAIN', '', '', 2006, 52033, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06275697-68c', 'q_fur_mth_f0659838-f19', 'WAEC', 'MAIN', '', '', 2006, 52034, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6b43fa97-fd5', 'q_fur_mth_be05c103-3c3', 'WAEC', 'MAIN', '', '', 2006, 52036, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f0a39560-f98', 'q_fur_mth_39fbc257-668', 'WAEC', 'MAIN', '', '', 2006, 52047, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4cbbed56-80f', 'q_fur_mth_d1878816-d72', 'WAEC', 'MAIN', '', '', 2006, 52065, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_351c9cb9-0af', 'q_fur_mth_8a3e2482-bd3', 'WAEC', 'MAIN', '', '', 2006, 52080, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7e0a4b31-845', 'q_fur_mth_fedf6c36-d26', 'WAEC', 'MAIN', '', '', 2006, 52082, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a2dd763-c3f', 'q_fur_mth_142acb65-ab1', 'WAEC', 'MAIN', '', '', 2006, 52087, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1fca8b40-382', 'q_fur_mth_3ecc801d-93d', 'WAEC', 'MAIN', '', '', 2006, 52089, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_77be96a3-5c7', 'q_fur_mth_0ebb2d91-297', 'WAEC', 'MAIN', '', '', 2006, 52096, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4b72fd4-b71', 'q_fur_mth_ba763ac1-f6e', 'WAEC', 'MAIN', '', '', 2006, 52106, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a83b3621-8be', 'q_fur_mth_887f11e8-bc3', 'WAEC', 'MAIN', '', '', 2007, 52132, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4bf6c76-2f8', 'q_fur_mth_f09edd79-ed2', 'WAEC', 'MAIN', '', '', 2007, 52135, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95d73cb0-a62', 'q_fur_mth_e9caa364-922', 'WAEC', 'MAIN', '', '', 2007, 52152, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6dd809b9-631', 'q_fur_mth_a4a1c4a9-568', 'WAEC', 'MAIN', '', '', 2007, 52161, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_448ba9b6-b06', 'q_fur_mth_b357734a-625', 'WAEC', 'MAIN', '', '', 2007, 52162, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2b162a1-35f', 'q_fur_mth_debe0caa-8ef', 'WAEC', 'MAIN', '', '', 2007, 52165, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b3ce8869-aab', 'q_fur_mth_f6562f9c-6ae', 'WAEC', 'MAIN', '', '', 2007, 52170, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_414dd068-36d', 'q_fur_mth_41a7f9e0-a44', 'WAEC', 'MAIN', '', '', 2007, 52171, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_abab2ef6-843', 'q_fur_mth_4263c684-0b6', 'WAEC', 'MAIN', '', '', 2007, 52173, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_85c913a9-9cf', 'q_fur_mth_7c193dff-8cd', 'WAEC', 'MAIN', '', '', 2007, 52174, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2260d79-b11', 'q_fur_mth_12a03582-cc9', 'WAEC', 'MAIN', '', '', 2007, 52176, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b67e015-020', 'q_fur_mth_809a98b2-e4c', 'WAEC', 'MAIN', '', '', 2007, 52192, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b1a346a-cfc', 'q_fur_mth_29c1d65f-a7f', 'WAEC', 'MAIN', '', '', 2007, 52200, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c842ce64-fe1', 'q_fur_mth_a59dc7ea-90b', 'WAEC', 'MAIN', '', '', 2007, 52218, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f96cfeb8-f6e', 'q_fur_mth_6a773298-642', 'WAEC', 'MAIN', '', '', 2007, 52226, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_94e3c516-dd0', 'q_fur_mth_5c6012b7-4fd', 'WAEC', 'MAIN', '', '', 2007, 52231, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4bf76043-a02', 'q_fur_mth_347c7cd8-e95', 'WAEC', 'MAIN', '', '', 2018, 53531, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0835082-0fe', 'q_fur_mth_ecd98d3b-6f2', 'WAEC', 'MAIN', '', '', 2018, 53532, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_44f2ead2-ae5', 'q_fur_mth_b2e2b3b8-706', 'WAEC', 'MAIN', '', '', 2018, 53533, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92af2c39-45e', 'q_fur_mth_1aec0d63-d57', 'WAEC', 'MAIN', '', '', 2018, 53534, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c5be10fc-b7b', 'q_fur_mth_fe9edb8c-70b', 'WAEC', 'MAIN', '', '', 2018, 53541, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_762ea9aa-813', 'q_fur_mth_5a7ae738-f68', 'WAEC', 'MAIN', '', '', 2018, 53542, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e740d72-663', 'q_fur_mth_2a9e9821-b75', 'WAEC', 'MAIN', '', '', 2018, 53543, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7333ad2-3b3', 'q_fur_mth_4f7b78ed-ff8', 'WAEC', 'MAIN', '', '', 2018, 53545, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_015ee544-545', 'q_fur_mth_3ffd1603-e6d', 'WAEC', 'MAIN', '', '', 2018, 53562, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_adf53d6a-585', 'q_fur_mth_31b9f0e4-c5d', 'WAEC', 'MAIN', '', '', 2018, 53571, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_394fe487-47f', 'q_fur_mth_b0312730-1a3', 'WAEC', 'MAIN', '', '', 2018, 53583, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7bf86ad-932', 'q_fur_mth_b4189478-072', 'WAEC', 'MAIN', '', '', 2018, 53591, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a442618-295', 'q_fur_mth_abd170bd-071', 'WAEC', 'MAIN', '', '', 2018, 53594, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bebd145f-d9f', 'q_fur_mth_3736d572-501', 'WAEC', 'MAIN', '', '', 2018, 53605, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ffa502de-5b7', 'q_fur_mth_0396361a-e50', 'WAEC', 'MAIN', '', '', 2018, 53619, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a35aa96-519', 'q_fur_mth_c463117c-4de', 'WAEC', 'MAIN', '', '', 2017, 53620, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3bb2aa15-9c8', 'q_fur_mth_3a40c7dc-888', 'WAEC', 'MAIN', '', '', 2017, 53622, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_763015c5-086', 'q_fur_mth_5edf2fd8-e98', 'WAEC', 'MAIN', '', '', 2017, 53625, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad72b70e-b82', 'q_fur_mth_fc7460a1-6c5', 'WAEC', 'MAIN', '', '', 2017, 53628, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e272e69e-307', 'q_fur_mth_07673e65-ba9', 'WAEC', 'MAIN', '', '', 2017, 53651, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a086e2f6-a0a', 'q_fur_mth_27763022-033', 'WAEC', 'MAIN', '', '', 2017, 53652, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b67fa13f-55a', 'q_fur_mth_e1bb5ac5-df6', 'WAEC', 'MAIN', '', '', 2017, 53658, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e3df45c-30a', 'q_fur_mth_251e1039-3f8', 'WAEC', 'MAIN', '', '', 2017, 53667, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66dbc12c-b66', 'q_fur_mth_d79185f6-7e6', 'WAEC', 'MAIN', '', '', 2017, 53671, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15f32e05-617', 'q_fur_mth_76407582-6cb', 'WAEC', 'MAIN', '', '', 2017, 53679, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_87a4f107-4a5', 'q_fur_mth_629a32f4-fb2', 'WAEC', 'MAIN', '', '', 2017, 53682, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62828002-466', 'q_fur_mth_61751e9d-d64', 'WAEC', 'MAIN', '', '', 2017, 53687, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce65b376-ad8', 'q_fur_mth_a470dcc3-46a', 'WAEC', 'MAIN', '', '', 2017, 53693, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8cb0c104-d22', 'q_fur_mth_7e385734-fb0', 'WAEC', 'MAIN', '', '', 2017, 53696, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b279997c-51b', 'q_fur_mth_90dedd2c-75c', 'WAEC', 'MAIN', '', '', 2017, 53701, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_338df527-3c8', 'q_fur_mth_bdd848d1-027', 'WAEC', 'MAIN', '', '', 2016, 53702, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_971eba78-9de', 'q_fur_mth_843dd92e-a44', 'WAEC', 'MAIN', '', '', 2016, 53703, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf45b67b-d72', 'q_fur_mth_621eaa4f-6ac', 'WAEC', 'MAIN', '', '', 2016, 53704, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_57758d00-d2f', 'q_fur_mth_13265a7c-88b', 'WAEC', 'MAIN', '', '', 2016, 53705, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1e656cd-a3b', 'q_fur_mth_5426ae68-bd4', 'WAEC', 'MAIN', '', '', 2016, 53706, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7282dda-bed', 'q_fur_mth_71f69391-890', 'WAEC', 'MAIN', '', '', 2016, 53713, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_236fa468-b30', 'q_fur_mth_c3a3afe8-1c8', 'WAEC', 'MAIN', '', '', 2016, 53717, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_772b58e2-d5e', 'q_fur_mth_d91f2c2c-6b1', 'WAEC', 'MAIN', '', '', 2016, 53739, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_852584b8-5f3', 'q_fur_mth_f3c98bc2-d07', 'WAEC', 'MAIN', '', '', 2016, 53744, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9edacfbc-722', 'q_fur_mth_2886d893-d0b', 'WAEC', 'MAIN', '', '', 2016, 53747, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_691f7fef-fdb', 'q_fur_mth_6bdbc792-9f9', 'WAEC', 'MAIN', '', '', 2016, 53758, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_32e131b8-006', 'q_fur_mth_9d32b86e-338', 'WAEC', 'MAIN', '', '', 2016, 53765, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_25b36d8c-f82', 'q_fur_mth_3515cf00-283', 'WAEC', 'MAIN', '', '', 2016, 53766, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_166b1b85-276', 'q_fur_mth_0535decb-d12', 'WAEC', 'MAIN', '', '', 2016, 53767, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd8a26a4-86d', 'q_fur_mth_6c4501a9-4f1', 'WAEC', 'MAIN', '', '', 2016, 53768, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15118753-d71', 'q_fur_mth_b9aea8fc-077', 'WAEC', 'MAIN', '', '', 2015, 53769, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ba5e722-23c', 'q_fur_mth_cab6e3c6-9bf', 'WAEC', 'MAIN', '', '', 2015, 53770, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7843d6c-1f0', 'q_fur_mth_a2d5c07c-6e8', 'WAEC', 'MAIN', '', '', 2015, 53772, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_108b1a9a-32c', 'q_fur_mth_6693fd94-6c3', 'WAEC', 'MAIN', '', '', 2015, 53789, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c19a18f-055', 'q_fur_mth_fe7726d1-deb', 'WAEC', 'MAIN', '', '', 2015, 53791, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd20ce80-45e', 'q_fur_mth_a3fc85e8-880', 'WAEC', 'MAIN', '', '', 2015, 53792, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_661663ca-e84', 'q_fur_mth_cd33d754-5b4', 'WAEC', 'MAIN', '', '', 2015, 53795, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a2806d28-e0e', 'q_fur_mth_dd2fe341-aea', 'WAEC', 'MAIN', '', '', 2015, 53799, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d96f76d-ed1', 'q_fur_mth_6a9dd61f-915', 'WAEC', 'MAIN', '', '', 2015, 53806, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b40c2a63-0d7', 'q_fur_mth_c49f22b8-8a7', 'WAEC', 'MAIN', '', '', 2015, 53819, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0c63702-b90', 'q_fur_mth_9c64691a-88d', 'WAEC', 'MAIN', '', '', 2015, 53830, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82634775-22e', 'q_fur_mth_47a4e9f3-de7', 'WAEC', 'MAIN', '', '', 2015, 53831, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3070e8ed-588', 'q_fur_mth_5a19617a-c6c', 'WAEC', 'MAIN', '', '', 2015, 53834, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89460092-653', 'q_fur_mth_c9440798-4cc', 'WAEC', 'MAIN', '', '', 2015, 53842, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ab57e07-c3b', 'q_fur_mth_5eeb6a71-f0d', 'WAEC', 'MAIN', '', '', 2015, 53844, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43906866-bb6', 'q_fur_mth_01f0a303-b56', 'WAEC', 'MAIN', '', '', 2014, 53847, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a2ba0f6-7e3', 'q_fur_mth_370590cd-665', 'WAEC', 'MAIN', '', '', 2014, 53850, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_76b16a0d-296', 'q_fur_mth_e176161f-af0', 'WAEC', 'MAIN', '', '', 2014, 53856, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_37cd12b1-01a', 'q_fur_mth_9bebe32a-d69', 'WAEC', 'MAIN', '', '', 2014, 53859, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_53b659f5-d23', 'q_fur_mth_13d25f2f-bbe', 'WAEC', 'MAIN', '', '', 2014, 53877, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8637fc16-1a0', 'q_fur_mth_0817ddd7-d20', 'WAEC', 'MAIN', '', '', 2014, 53880, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea38752e-1eb', 'q_fur_mth_11038d91-4f8', 'WAEC', 'MAIN', '', '', 2014, 53882, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_391db185-432', 'q_fur_mth_89772225-168', 'WAEC', 'MAIN', '', '', 2014, 53891, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a841307c-45e', 'q_fur_mth_e5d77db0-c1a', 'WAEC', 'MAIN', '', '', 2014, 53894, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3383f60e-416', 'q_fur_mth_43364ef2-f58', 'WAEC', 'MAIN', '', '', 2014, 53901, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a7dc8089-274', 'q_fur_mth_7eb30399-572', 'WAEC', 'MAIN', '', '', 2014, 53902, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_77d668b1-766', 'q_fur_mth_53dc7687-631', 'WAEC', 'MAIN', '', '', 2014, 53903, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9234b1a3-7b9', 'q_fur_mth_abf1440d-a8f', 'WAEC', 'MAIN', '', '', 2014, 53904, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_354ead3b-7e2', 'q_fur_mth_cb73e595-41d', 'WAEC', 'MAIN', '', '', 2014, 53905, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc2941b2-c0f', 'q_fur_mth_9c673547-dd1', 'WAEC', 'MAIN', '', '', 2014, 53913, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f4c775a-062', 'q_fur_mth_4d2845c0-777', 'WAEC', 'MAIN', '', '', 2013, 53916, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ede24995-6c4', 'q_fur_mth_ef2af3b7-1c5', 'WAEC', 'MAIN', '', '', 2013, 53918, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_36889d6c-d12', 'q_fur_mth_b7258f0f-d6b', 'WAEC', 'MAIN', '', '', 2013, 53920, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1e3144bb-426', 'q_fur_mth_30fd521b-ac4', 'WAEC', 'MAIN', '', '', 2013, 53929, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83058493-573', 'q_fur_mth_32b17ab5-0d9', 'WAEC', 'MAIN', '', '', 2013, 53931, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_35df2c6f-be1', 'q_fur_mth_dd146900-83d', 'WAEC', 'MAIN', '', '', 2013, 53934, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_779c07b2-288', 'q_fur_mth_c05d47ee-f84', 'WAEC', 'MAIN', '', '', 2013, 53936, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_322fb6c0-bed', 'q_fur_mth_1bb59eb9-e5b', 'WAEC', 'MAIN', '', '', 2013, 53941, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2268c28-cb0', 'q_fur_mth_7d8114d1-fce', 'WAEC', 'MAIN', '', '', 2013, 53958, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_56ba40b9-68b', 'q_fur_mth_6bb8c9bb-913', 'WAEC', 'MAIN', '', '', 2013, 53963, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c1f2c83d-9f1', 'q_fur_mth_adf57850-246', 'WAEC', 'MAIN', '', '', 2013, 53969, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43f76b93-7ba', 'q_fur_mth_41376e66-26a', 'WAEC', 'MAIN', '', '', 2013, 53977, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9242f960-7d9', 'q_fur_mth_e1d3d916-339', 'WAEC', 'MAIN', '', '', 2013, 53981, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95e11bd2-d43', 'q_fur_mth_54a4f3c2-484', 'WAEC', 'MAIN', '', '', 2013, 53992, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1998e652-f1a', 'q_fur_mth_10c3286d-431', 'WAEC', 'MAIN', '', '', 2013, 53997, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf5e680a-c2e', 'q_fur_mth_53666552-195', 'WAEC', 'MAIN', '', '', 2013, 54011, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4bb021e4-4d2', 'q_fur_mth_5c466da6-d84', 'WAEC', 'MAIN', '', '', 2013, 54028, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_567ffe1b-337', 'q_fur_mth_1e507c3c-b01', 'WAEC', 'MAIN', '', '', 2013, 54044, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95ecd562-061', 'q_fur_mth_428c1092-13d', 'WAEC', 'MAIN', '', '', 2012, 54065, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_76cbf756-896', 'q_fur_mth_d2e33075-754', 'WAEC', 'MAIN', '', '', 2012, 54071, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0e7e32bd-370', 'q_fur_mth_7009526e-972', 'WAEC', 'MAIN', '', '', 2012, 54076, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c854b157-911', 'q_fur_mth_f4482c52-727', 'WAEC', 'MAIN', '', '', 2012, 54077, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3be15cc7-173', 'q_fur_mth_daed5dfc-66a', 'WAEC', 'MAIN', '', '', 2012, 54078, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2803f40f-a89', 'q_fur_mth_cc56d3de-d52', 'WAEC', 'MAIN', '', '', 2012, 54087, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7429f477-438', 'q_fur_mth_22244819-ce8', 'WAEC', 'MAIN', '', '', 2012, 54092, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d771c92-a07', 'q_fur_mth_b574e9da-6db', 'WAEC', 'MAIN', '', '', 2012, 54095, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a34bed8-d61', 'q_fur_mth_c7a656b3-c3b', 'WAEC', 'MAIN', '', '', 2012, 54097, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ebb1dbf6-b86', 'q_fur_mth_4f70ad86-7c6', 'WAEC', 'MAIN', '', '', 2012, 54098, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a1f748a-1b0', 'q_fur_mth_977f8901-92c', 'WAEC', 'MAIN', '', '', 2012, 54099, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed8343b3-688', 'q_fur_mth_fc500f19-1ae', 'WAEC', 'MAIN', '', '', 2012, 54100, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c33e8d96-825', 'q_fur_mth_e195e3ae-cb2', 'WAEC', 'MAIN', '', '', 2012, 54101, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2243b2b1-329', 'q_fur_mth_eae2b6f0-44f', 'WAEC', 'MAIN', '', '', 2012, 54102, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_70fc7a8d-cbe', 'q_fur_mth_ff315c12-d78', 'WAEC', 'MAIN', '', '', 2012, 54103, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c8e8954-f46', 'q_fur_mth_8b81887d-9cb', 'WAEC', 'MAIN', '', '', 2012, 54104, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_003b4f34-e06', 'q_fur_mth_9077bc74-1dd', 'WAEC', 'MAIN', '', '', 2012, 54105, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db849367-670', 'q_fur_mth_31e04b57-c10', 'WAEC', 'MAIN', '', '', 2012, 54106, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_acfbc102-e7f', 'q_fur_mth_65b2ef3d-1bc', 'WAEC', 'MAIN', '', '', 2011, 54107, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3bb9442-4de', 'q_fur_mth_f8f828be-148', 'WAEC', 'MAIN', '', '', 2011, 54108, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6920dc63-371', 'q_fur_mth_37732e8f-4f6', 'WAEC', 'MAIN', '', '', 2011, 54117, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fa9ef385-4f7', 'q_fur_mth_7dd90cb3-09c', 'WAEC', 'MAIN', '', '', 2011, 54118, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d41b727c-d3d', 'q_fur_mth_edbb5733-be1', 'WAEC', 'MAIN', '', '', 2011, 54119, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_224ddfdd-354', 'q_fur_mth_59667d80-ae8', 'WAEC', 'MAIN', '', '', 2011, 54120, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_21f86091-25a', 'q_fur_mth_b15b19cc-8f7', 'WAEC', 'MAIN', '', '', 2011, 54121, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30742643-d8f', 'q_fur_mth_7840804e-fa5', 'WAEC', 'MAIN', '', '', 2011, 54124, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_78409c69-01a', 'q_fur_mth_3a484a99-864', 'WAEC', 'MAIN', '', '', 2011, 54130, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2e5cc081-c8f', 'q_fur_mth_1b85b09a-af0', 'WAEC', 'MAIN', '', '', 2011, 54132, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2fb8660c-caf', 'q_fur_mth_049888b8-b0d', 'WAEC', 'MAIN', '', '', 2011, 54133, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5940ae68-d16', 'q_fur_mth_194bfaa3-426', 'WAEC', 'MAIN', '', '', 2011, 54144, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8110f16a-6a4', 'q_fur_mth_e1a91f01-b36', 'WAEC', 'MAIN', '', '', 2011, 54147, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d752e54d-051', 'q_fur_mth_15870160-c68', 'WAEC', 'MAIN', '', '', 2011, 54149, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6a9f629-0bf', 'q_fur_mth_0d879d84-659', 'WAEC', 'MAIN', '', '', 2011, 54151, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_70e49266-b35', 'q_fur_mth_47085250-e04', 'WAEC', 'MAIN', '', '', 2011, 54153, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8c789ab3-2f1', 'q_fur_mth_82df762f-c7b', 'WAEC', 'MAIN', '', '', 2011, 54154, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7a53da3e-dfb', 'q_fur_mth_f11f5522-cd3', 'WAEC', 'MAIN', '', '', 2011, 54165, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74afb4bc-c40', 'q_fur_mth_5579f2d2-403', 'WAEC', 'MAIN', '', '', 2010, 54166, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea8380ac-e6d', 'q_fur_mth_1b9974e7-886', 'WAEC', 'MAIN', '', '', 2010, 54167, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0c8d421e-95d', 'q_fur_mth_40f4d945-f02', 'WAEC', 'MAIN', '', '', 2010, 54168, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4ce33f2e-de0', 'q_fur_mth_9eda2a92-99e', 'WAEC', 'MAIN', '', '', 2010, 54169, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_11b80a7f-da1', 'q_fur_mth_8e54ee16-1f3', 'WAEC', 'MAIN', '', '', 2010, 54170, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2e4cf8dd-855', 'q_fur_mth_ee44361a-ad6', 'WAEC', 'MAIN', '', '', 2010, 54171, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_222f2b37-41b', 'q_fur_mth_48084aaa-b04', 'WAEC', 'MAIN', '', '', 2010, 54172, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_047d72bc-5cd', 'q_fur_mth_45d6b73e-93c', 'WAEC', 'MAIN', '', '', 2010, 54173, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2c35c5be-517', 'q_fur_mth_4833e828-54e', 'WAEC', 'MAIN', '', '', 2010, 54180, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55061605-f91', 'q_fur_mth_d006d1a0-501', 'WAEC', 'MAIN', '', '', 2010, 54181, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc53bc94-c69', 'q_fur_mth_9d1ebb4e-bed', 'WAEC', 'MAIN', '', '', 2010, 54182, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c82ccd2-c75', 'q_fur_mth_47182794-93e', 'WAEC', 'MAIN', '', '', 2010, 54183, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d55607e-5c5', 'q_fur_mth_44be0f6a-a9d', 'WAEC', 'MAIN', '', '', 2010, 54184, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b7896a10-4d0', 'q_fur_mth_092978bd-33a', 'WAEC', 'MAIN', '', '', 2010, 54185, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6531707d-28d', 'q_fur_mth_8ed0eb8d-b58', 'WAEC', 'MAIN', '', '', 2010, 54190, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b6e54a2-679', 'q_fur_mth_4a83dc23-caa', 'WAEC', 'MAIN', '', '', 2010, 54195, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a794d50-679', 'q_fur_mth_3b8f4fd5-f49', 'WAEC', 'MAIN', '', '', 2010, 54196, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d4c37b56-6e8', 'q_fur_mth_aacd84b2-f6b', 'WAEC', 'MAIN', '', '', 2010, 54203, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4aa2b72-9e4', 'q_fur_mth_325e1fb3-ad1', 'WAEC', 'MAIN', '', '', 2009, 54211, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4455c3b7-112', 'q_fur_mth_acb9d075-af0', 'WAEC', 'MAIN', '', '', 2009, 54218, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6fff2e42-f82', 'q_fur_mth_e01a3585-078', 'WAEC', 'MAIN', '', '', 2009, 54222, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_05ea98d7-d51', 'q_fur_mth_dce7884b-137', 'WAEC', 'MAIN', '', '', 2009, 54226, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9528fdda-216', 'q_fur_mth_b033b824-191', 'WAEC', 'MAIN', '', '', 2009, 54227, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a72e1b9b-327', 'q_fur_mth_b8137710-6f1', 'WAEC', 'MAIN', '', '', 2009, 54228, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74fa89b4-92a', 'q_fur_mth_3ffd1968-0eb', 'WAEC', 'MAIN', '', '', 2009, 54231, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3df715b2-507', 'q_fur_mth_ba5e18b5-ba5', 'WAEC', 'MAIN', '', '', 2009, 54237, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2efa706b-139', 'q_fur_mth_17b73c76-410', 'WAEC', 'MAIN', '', '', 2009, 54245, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fa3df656-906', 'q_fur_mth_52e04fb0-767', 'WAEC', 'MAIN', '', '', 2009, 54246, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6adb8909-826', 'q_fur_mth_804cc91e-9c3', 'WAEC', 'MAIN', '', '', 2009, 54263, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16fab12c-dbf', 'q_fur_mth_2c52964a-8fc', 'WAEC', 'MAIN', '', '', 2009, 54264, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5fb9e487-22c', 'q_fur_mth_a6d7526a-78e', 'WAEC', 'MAIN', '', '', 2009, 54266, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9576a914-2b2', 'q_fur_mth_e8c2aab6-ca8', 'WAEC', 'MAIN', '', '', 2009, 54268, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f28af58b-7ee', 'q_fur_mth_27d89445-868', 'WAEC', 'MAIN', '', '', 2009, 54271, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_827e5365-007', 'q_fur_mth_3aebabe6-8da', 'WAEC', 'MAIN', '', '', 2009, 54276, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_d7433bb3-6a3', 'FUR_MTH', 'THEORY', NULL, NULL, 'The coplanar forces 4N, 8N, 6N, 4N, and 5N act at a point as shown in the diagram. If the 6N force acts in the direction 090°, calculate the :
+
+
+
+ (a) magnitude of the resultant force;
+
+
+
+ (b) direction of the resultant force.', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:15:36.938Z');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_c521672d-2c3', 'q_fur_mth_d7433bb3-6a3', 'stem', 'vault/assets/FUR_MTH/q_fur_mth_d7433bb3-6a3-0.webp', 390, 279, 'FUR_MTH exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a48009b4-fb0', 'q_fur_mth_d7433bb3-6a3', 'WAEC', 'MAIN', '', '', 2009, 54279, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e1884dc-029', 'q_fur_mth_e6f1cd7a-eb9', 'WAEC', 'MAIN', '', '', 2009, 54288, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cd50210e-dfa', 'q_fur_mth_4c4ef7ad-02d', 'WAEC', 'MAIN', '', '', 2008, 54295, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86c95cc0-f05', 'q_fur_mth_62783340-a5b', 'WAEC', 'MAIN', '', '', 2008, 54296, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_686839db-4bc', 'q_fur_mth_ce0c7340-6cb', 'WAEC', 'MAIN', '', '', 2008, 54297, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2bd60c57-b5f', 'q_fur_mth_742db96a-5b2', 'WAEC', 'MAIN', '', '', 2008, 54298, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a2bddfdc-ca5', 'q_fur_mth_8dab0402-50a', 'WAEC', 'MAIN', '', '', 2008, 54300, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a874f8c1-caf', 'q_fur_mth_a9c64a12-425', 'WAEC', 'MAIN', '', '', 2008, 54301, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bcc91ea6-03e', 'q_fur_mth_ace64727-fdf', 'WAEC', 'MAIN', '', '', 2008, 54302, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6126a0dc-a52', 'q_fur_mth_332def14-77f', 'WAEC', 'MAIN', '', '', 2008, 54304, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_93b57020-d92', 'q_fur_mth_441e73c8-049', 'WAEC', 'MAIN', '', '', 2008, 54310, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d516e47f-4e6', 'q_fur_mth_299ff785-26c', 'WAEC', 'MAIN', '', '', 2008, 54333, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2e9d612-f49', 'q_fur_mth_f661b6f3-110', 'WAEC', 'MAIN', '', '', 2008, 54334, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52ed2319-b07', 'q_fur_mth_28300d1d-13e', 'WAEC', 'MAIN', '', '', 2008, 54335, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb4fd7fa-03a', 'q_fur_mth_bbf018cf-b15', 'WAEC', 'MAIN', '', '', 2008, 54336, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38f5b448-471', 'q_fur_mth_532f6a58-98c', 'WAEC', 'MAIN', '', '', 2008, 54337, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0b8b8fb-ba9', 'q_fur_mth_849129a1-33d', 'WAEC', 'MAIN', '', '', 2008, 54338, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed589cf2-c39', 'q_fur_mth_13fdbe56-855', 'WAEC', 'MAIN', '', '', 2008, 54349, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0503607c-5cf', 'q_fur_mth_d8f630e0-79e', 'WAEC', 'MAIN', '', '', 2008, 54350, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec11ea7e-20d', 'q_fur_mth_5237cec6-987', 'WAEC', 'MAIN', '', '', 2008, 54358, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dfb85b96-51d', 'q_fur_mth_5ea99c06-dda', 'WAEC', 'MAIN', '', '', 2019, 56560, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6bf19794-1e3', 'q_fur_mth_6206421e-29a', 'WAEC', 'MAIN', '', '', 2019, 56563, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c58c6926-923', 'q_fur_mth_15036f6b-fe1', 'WAEC', 'MAIN', '', '', 2019, 56566, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2235a393-b9e', 'q_fur_mth_2910b152-a9e', 'WAEC', 'MAIN', '', '', 2019, 56567, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43d890e1-5c3', 'q_fur_mth_b38bc5c3-743', 'WAEC', 'MAIN', '', '', 2019, 56568, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2b21c76-ce7', 'q_fur_mth_67b9f412-c56', 'WAEC', 'MAIN', '', '', 2019, 56569, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2aa9fe0e-a0d', 'q_fur_mth_1b80b910-0ea', 'WAEC', 'MAIN', '', '', 2019, 56570, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd1b9f7f-550', 'q_fur_mth_5fcc2ddd-3ca', 'WAEC', 'MAIN', '', '', 2019, 56571, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d0878387-6ed', 'q_fur_mth_d13dbdf5-2d9', 'WAEC', 'MAIN', '', '', 2019, 56573, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1cf77e9c-d5e', 'q_fur_mth_0afe40ab-787', 'WAEC', 'MAIN', '', '', 2019, 56574, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15368989-025', 'q_fur_mth_1e0094d7-319', 'WAEC', 'MAIN', '', '', 2019, 56575, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a352164e-d48', 'q_fur_mth_883635a6-1f3', 'WAEC', 'MAIN', '', '', 2019, 56576, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7aba3aae-a98', 'q_fur_mth_beb99ca4-eee', 'WAEC', 'MAIN', '', '', 2019, 56577, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_560045d9-786', 'q_fur_mth_3e212e6a-ca2', 'WAEC', 'MAIN', '', '', 2019, 56580, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a38555f-fbd', 'q_fur_mth_4d8d87ff-80b', 'WAEC', 'MAIN', '', '', 2019, 56582, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c5b46d1-6a4', 'q_fur_mth_9818485b-607', 'WAEC', 'MAIN', '', '', 2019, 56585, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7d48b4a4-91a', 'q_fur_mth_1d005115-6e9', 'WAEC', 'MAIN', '', '', 2019, 56588, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16dcda6b-b47', 'q_fur_mth_49569cc3-724', 'WAEC', 'MAIN', '', '', 2019, 56589, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3feea6e-6ee', 'q_fur_mth_74467939-4a9', 'WAEC', 'MAIN', '', '', 2019, 56590, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d33e8ea-d11', 'q_fur_mth_ed2471bf-cb2', 'WAEC', 'MAIN', '', '', 2019, 56591, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a656e5b0-b88', 'q_fur_mth_c37560c8-278', 'WAEC', 'MAIN', '', '', 2019, 56592, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a731172e-4bf', 'q_fur_mth_3a81ad33-20e', 'WAEC', 'MAIN', '', '', 2019, 56593, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6b7900a-357', 'q_fur_mth_47d201fe-465', 'WAEC', 'MAIN', '', '', 2019, 56594, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b1de2fc4-3ef', 'q_fur_mth_f737ee2c-4ab', 'WAEC', 'MAIN', '', '', 2019, 56595, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19836c45-7bc', 'q_fur_mth_df321dd5-b3c', 'WAEC', 'MAIN', '', '', 2019, 56605, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff42bf6e-134', 'q_fur_mth_aed734f1-9e2', 'WAEC', 'MAIN', '', '', 2019, 56606, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fd53231c-bf4', 'q_fur_mth_a4954773-d1d', 'WAEC', 'MAIN', '', '', 2019, 56607, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8837dd5-45b', 'q_fur_mth_12cdf540-d01', 'WAEC', 'MAIN', '', '', 2019, 56608, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_317fe2ee-db6', 'q_fur_mth_9802c5da-14d', 'WAEC', 'MAIN', '', '', 2019, 59649, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_804536be-367', 'q_fur_mth_1cf4bcf4-729', 'WAEC', 'MAIN', '', '', 2019, 59650, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_864bc140-cbf', 'q_fur_mth_6a9aabd6-ccd', 'WAEC', 'MAIN', '', '', 2020, 59739, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_411592e9-e4b', 'q_fur_mth_e5953139-e47', 'WAEC', 'MAIN', '', '', 2020, 59740, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_234841e7-51a', 'q_fur_mth_beb6e521-535', 'WAEC', 'MAIN', '', '', 2020, 59741, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ccdb73c3-143', 'q_fur_mth_cc588d70-aa5', 'WAEC', 'MAIN', '', '', 2020, 59742, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd3f5729-8b7', 'q_fur_mth_b66df8ca-d64', 'WAEC', 'MAIN', '', '', 2020, 59744, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_47fd18bb-c9b', 'q_fur_mth_069a448f-fa2', 'WAEC', 'MAIN', '', '', 2020, 59746, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd76e639-224', 'q_fur_mth_5ee80eb4-6b6', 'WAEC', 'MAIN', '', '', 2020, 59747, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ab929bb-a5b', 'q_fur_mth_c7449ecf-d10', 'WAEC', 'MAIN', '', '', 2020, 59748, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f42ed699-d41', 'q_fur_mth_adf85385-65c', 'WAEC', 'MAIN', '', '', 2020, 59749, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bed118f7-bac', 'q_fur_mth_365c98fd-eca', 'WAEC', 'MAIN', '', '', 2020, 59750, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ac3b068-178', 'q_fur_mth_8a102260-9d3', 'WAEC', 'MAIN', '', '', 2020, 59751, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae591d52-06a', 'q_fur_mth_194f4399-eb1', 'WAEC', 'MAIN', '', '', 2020, 59754, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_07ac2c8e-603', 'q_fur_mth_a1c5a5b4-47d', 'WAEC', 'MAIN', '', '', 2020, 59756, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_859cca77-b6b', 'q_fur_mth_f8162476-57a', 'WAEC', 'MAIN', '', '', 2020, 59757, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b67962ab-54b', 'q_fur_mth_56936c3c-069', 'WAEC', 'MAIN', '', '', 2020, 59759, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a9c15558-12e', 'q_fur_mth_98d627f8-b60', 'WAEC', 'MAIN', '', '', 2021, 61700, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a921263e-4d3', 'q_fur_mth_47cd126f-b08', 'WAEC', 'MAIN', '', '', 2021, 61701, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe9cac4d-7f1', 'q_fur_mth_7fd7d017-0ab', 'WAEC', 'MAIN', '', '', 2021, 61703, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f170daeb-e7a', 'q_fur_mth_d62ae342-967', 'WAEC', 'MAIN', '', '', 2021, 61706, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db43d5d7-9da', 'q_fur_mth_42c2651a-63e', 'WAEC', 'MAIN', '', '', 2021, 61707, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad8ea4cb-769', 'q_fur_mth_098170de-418', 'WAEC', 'MAIN', '', '', 2021, 61708, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c04075ed-c26', 'q_fur_mth_aeaa1c9a-2aa', 'WAEC', 'MAIN', '', '', 2021, 61709, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3b26cbce-7fd', 'q_fur_mth_6bd9bcc7-af3', 'WAEC', 'MAIN', '', '', 2021, 61710, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dfc91371-560', 'q_fur_mth_4c9d9252-eb1', 'WAEC', 'MAIN', '', '', 2021, 61711, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_573cd6dd-ebb', 'q_fur_mth_ae8f0d11-9d2', 'WAEC', 'MAIN', '', '', 2021, 61712, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9763784-e3f', 'q_fur_mth_46b55a70-27e', 'WAEC', 'MAIN', '', '', 2021, 61713, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d42e6fee-4b1', 'q_fur_mth_35b97859-651', 'WAEC', 'MAIN', '', '', 2021, 61714, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_af9e91b9-080', 'q_fur_mth_0aae2200-6be', 'WAEC', 'MAIN', '', '', 2021, 61715, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_02e91402-b66', 'q_fur_mth_b7a495d8-d7c', 'WAEC', 'MAIN', '', '', 2021, 61716, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f53163e3-9b1', 'q_fur_mth_49300534-931', 'WAEC', 'MAIN', '', '', 2021, 61717, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b7f99df-842', 'q_fur_mth_b7bea1f9-35c', 'WAEC', 'MAIN', '', '', 2022, 66811, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1c11aa4-83a', 'q_fur_mth_cae7b50c-0eb', 'WAEC', 'MAIN', '', '', 2022, 66812, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6a5f031c-2ec', 'q_fur_mth_3cae6b63-190', 'WAEC', 'MAIN', '', '', 2022, 66813, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa04f74f-6b3', 'q_fur_mth_be81ebef-d12', 'WAEC', 'MAIN', '', '', 2022, 66814, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_904874d7-d89', 'q_fur_mth_b7787d90-660', 'WAEC', 'MAIN', '', '', 2022, 66815, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb17f4da-a05', 'q_fur_mth_c073eaf5-504', 'WAEC', 'MAIN', '', '', 2022, 66816, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2ab15d8b-ffa', 'q_fur_mth_d5f360b4-ced', 'WAEC', 'MAIN', '', '', 2022, 66817, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa37b50c-8e2', 'q_fur_mth_88fcf45d-983', 'WAEC', 'MAIN', '', '', 2022, 66818, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb4290d5-454', 'q_fur_mth_59b1411c-5dd', 'WAEC', 'MAIN', '', '', 2022, 66819, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ee5adb0-2c0', 'q_fur_mth_7d9fefde-589', 'WAEC', 'MAIN', '', '', 2022, 66821, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa3ce9b9-533', 'q_fur_mth_7324e573-63b', 'WAEC', 'MAIN', '', '', 2022, 66870, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a4924818-734', 'q_fur_mth_5ab3fc5a-086', 'WAEC', 'MAIN', '', '', 2022, 66872, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eebebc08-d9e', 'q_fur_mth_bfcb2ed1-35e', 'WAEC', 'MAIN', '', '', 2022, 66873, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e70ac73f-c1d', 'q_fur_mth_0b6036d3-f1e', 'WAEC', 'MAIN', '', '', 2022, 66874, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6b5acf2d-08a', 'q_fur_mth_511d7a9c-6e6', 'WAEC', 'MAIN', '', '', 2023, 69295, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4dabc30a-b8d', 'q_fur_mth_4853cf1d-f67', 'WAEC', 'MAIN', '', '', 2023, 69330, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a289fc7-065', 'q_fur_mth_586158e6-4fc', 'WAEC', 'MAIN', '', '', 2023, 69335, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7641aff3-d9a', 'q_fur_mth_686903b6-e74', 'WAEC', 'MAIN', '', '', 2023, 69336, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62295cd7-691', 'q_fur_mth_998d4514-121', 'WAEC', 'MAIN', '', '', 2023, 69338, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_784647dc-f57', 'q_fur_mth_4aa2b784-20b', 'WAEC', 'MAIN', '', '', 2023, 69339, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc8f1446-ce6', 'q_fur_mth_e0c41c7a-2bd', 'WAEC', 'MAIN', '', '', 2023, 69340, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40d774b9-742', 'q_fur_mth_658f7131-979', 'WAEC', 'MAIN', '', '', 2023, 69341, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a28ee246-f8f', 'q_fur_mth_36366a40-4c4', 'WAEC', 'MAIN', '', '', 2023, 69343, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb50f781-946', 'q_fur_mth_4f73e556-277', 'WAEC', 'MAIN', '', '', 2023, 69353, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d7e24e0-95b', 'q_fur_mth_0a9053ea-10a', 'WAEC', 'MAIN', '', '', 2023, 69370, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2bf6abeb-749', 'q_fur_mth_a01936c7-881', 'WAEC', 'MAIN', '', '', 2023, 69388, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c83fe577-168', 'q_fur_mth_25d54f33-a02', 'WAEC', 'MAIN', '', '', 2023, 69393, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a274b893-8d0', 'q_fur_mth_a480ce52-b68', 'WAEC', 'MAIN', '', '', 2023, 69493, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd378efc-1ce', 'q_fur_mth_a0e6f7b9-237', 'WAEC', 'MAIN', '', '', 2023, 69494, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_35f0409f-17a', 'q_fur_mth_a7173cfe-568', 'WAEC', 'MAIN', '', '', 2024, 72152, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_64da9acf-533', 'q_fur_mth_3876f1d5-98d', 'WAEC', 'MAIN', '', '', 2024, 72153, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d83730a8-05e', 'q_fur_mth_46334893-928', 'WAEC', 'MAIN', '', '', 2024, 72154, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7924f0c9-606', 'q_fur_mth_ea7c2375-8f2', 'WAEC', 'MAIN', '', '', 2024, 72155, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_63595fe1-ea8', 'q_fur_mth_33277e6f-669', 'WAEC', 'MAIN', '', '', 2024, 72156, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c36c23a0-b7f', 'q_fur_mth_baf8c503-a87', 'WAEC', 'MAIN', '', '', 2024, 72157, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_901ffa33-08e', 'q_fur_mth_5246de9d-271', 'WAEC', 'MAIN', '', '', 2024, 72158, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee69eca4-e21', 'q_fur_mth_30cf3a2d-b0c', 'WAEC', 'MAIN', '', '', 2024, 72159, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e25206f6-8e9', 'q_fur_mth_3a735882-fbd', 'WAEC', 'MAIN', '', '', 2024, 72160, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_08ae9fc8-d8e', 'q_fur_mth_50743c44-f98', 'WAEC', 'MAIN', '', '', 2024, 72161, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b407fe7-b7e', 'q_fur_mth_dbe9c9a8-caa', 'WAEC', 'MAIN', '', '', 2024, 72162, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a4513721-d20', 'q_fur_mth_66a25bec-bd3', 'WAEC', 'MAIN', '', '', 2024, 72163, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_42681603-37f', 'q_fur_mth_f577b239-619', 'WAEC', 'MAIN', '', '', 2024, 72164, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52e94af7-0c4', 'q_fur_mth_19e2a8ba-91d', 'WAEC', 'MAIN', '', '', 2024, 72165, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_77a5c91a-450', 'q_fur_mth_223e4abc-a7a', 'WAEC', 'MAIN', '', '', 2024, 72166, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_81d33bf7-e8b', 'FUR_MTH', 'THEORY', NULL, NULL, '**SECTION A** 
+
+ 1. The sum of the 2nd and 5th terms of an arithmetic progression (A.P) is 42. If the difference between the 6th and 3rd terms is 12, find:
+
+
+
+ a. the common difference
+
+
+
+ b. the first term
+
+
+
+ c. the 20th term.', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.253Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_08f54671-f78', 'q_fur_mth_81d33bf7-e8b', 'WAEC', 'MAIN', '', '', 2025, 76184, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_a23e481d-5d6', 'FUR_MTH', 'THEORY', NULL, NULL, '2. If 2$^{2x -3y}$ = 32 and log$_y$ x = 2, find the values of x and y
+
+
+
+ Leave your answer in this format "+ x,- y"', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.253Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb9e7596-866', 'q_fur_mth_a23e481d-5d6', 'WAEC', 'MAIN', '', '', 2025, 76185, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_ae1aa8e8-d07', 'FUR_MTH', 'THEORY', NULL, NULL, '3. If (x + 2) and (x -1) are factors of f(x) = 6x$^4$ + mx$^3$ - 13x$^2$ + n x + 14, find the:
+
+
+
+ a. value of m and n. Leave your answer in this format &#39;m,n.&#39;
+
+
+
+ b. remainder when f(x) is divided by (x + 1)', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.254Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b242ea49-6de', 'q_fur_mth_ae1aa8e8-d07', 'WAEC', 'MAIN', '', '', 2025, 76198, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_495939d9-add', 'FUR_MTH', 'THEORY', NULL, NULL, '4. Find the equation of a tangent to the curve y = $\frac{x - 1}{2x + 1}$, x $\pm$ $\frac{-1}{2}$ at the point(1, 0)
+
+
+
+ Leave your answer in this format: ay - bx + c = 0', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.254Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db1ba351-74e', 'q_fur_mth_495939d9-add', 'WAEC', 'MAIN', '', '', 2025, 76205, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_95a17444-98e', 'FUR_MTH', 'THEORY', NULL, NULL, '5a. There are 6 points in a plane. How many triangles can be formed with the points?
+
+
+
+ b. A family of 6 is to be seated in a row. In how many ways can this be done if the father and mother are not to sit together?
+
+
+
+ Leave your answer in whole numbers " abc."', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.255Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_18d44d96-035', 'q_fur_mth_95a17444-98e', 'WAEC', 'MAIN', '', '', 2025, 76218, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_df08fce9-51b', 'FUR_MTH', 'THEORY', NULL, NULL, '6. The table shows the distribution of the ages of a group of people in a village.
+
+
+
+ 
+ 
+ 
+ **Ages(in years)** 
+ **15-18** 
+ **19-22** 
+ **23-26** 
+ **27-30** 
+ **31-34** 
+ **35-38** 
+ 
+ 
+ **Frequency** 
+ **40** 
+ **33** 
+ **25** 
+ **10** 
+ **8** 
+ **4** 
+ 
+ 
+ 
+
+ Using an assumed mean of 24.5. Calculate the mean distribution.', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.255Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac7b9cd8-b44', 'q_fur_mth_df08fce9-51b', 'WAEC', 'MAIN', '', '', 2025, 76219, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_826b1743-705', 'FUR_MTH', 'THEORY', NULL, NULL, '7a. A body of mass 5 kg resting on a smooth horizontal plane is acted upon by forces 6i + 2j, 5i + 4j, and 4i &minus; j. Calculate: the velocity of the body
+
+
+
+ b. the magnitude of its velocity, after 4 seconds', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.255Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9585f5d2-a19', 'q_fur_mth_826b1743-705', 'WAEC', 'MAIN', '', '', 2025, 76244, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_41b0395a-7fb', 'FUR_MTH', 'THEORY', NULL, NULL, '8. An object is projected vertically upward with a velocity of 80 ms$^{-1}$. Find the;
+
+
+
+ a. Maximum height reached (Leave your answer in whole number &#39;abc.&#39;)
+
+
+
+ b. Time taken to return to the point of projection [ g = 10m/s$^2$]', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.255Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_78612f9e-109', 'q_fur_mth_41b0395a-7fb', 'WAEC', 'MAIN', '', '', 2025, 76248, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_d34b86cc-c96', 'FUR_MTH', 'THEORY', NULL, NULL, '**SECTION B**
+
+
+
+ 9a. Simplify $\frac{\sqrt{75} - 3}{\sqrt{3} + 1}$, leaving your answers in the form a + b$\sqrt{c}$, where a, b, and c are rational numbers.
+
+
+
+ bi. The points (7,3), (2,8), and (-3,3) lie on a circle. Find the equation
+
+
+
+ bii. Find the radius of the circle.', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.256Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b832fc1a-9a6', 'q_fur_mth_d34b86cc-c96', 'WAEC', 'MAIN', '', '', 2025, 76251, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_c9eab8e1-e1a', 'FUR_MTH', 'THEORY', NULL, NULL, '10a. The gradient of a tangent to the curve y = 4x$^3$ at points P and Q is 108. Find the coordinates of P and Q
+
+
+
+ bi. Given $\hat{A}$ = 45&ordm;, $\hat{B}$ = 30&ordm;, sin(A + B) = sinA sinB + sinB sinA and cos(A + B) = cosA cosB - sinA sinB. Show that sin 15&ordm; = $\frac{\sqrt{6} - \sqrt{2}}{4}$
+
+
+
+ and cos15&ordm; = $\frac{\sqrt{6} + \sqrt{2}}{4}$
+
+
+
+ ii. Hence, find tan 15&ordm;', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.256Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0059cb42-da1', 'q_fur_mth_c9eab8e1-e1a', 'WAEC', 'MAIN', '', '', 2025, 76252, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_97701920-ba1', 'FUR_MTH', 'THEORY', NULL, NULL, '11a. Using the substitution U = 5 - x$^2$
+
+
+
+ evaluate $\int _1^2 \frac{\text{x}}{\sqrt{5 - x^2}}$ dx
+
+
+
+ b. If y = px$^2$ + qx, $\frac{\text{dy}}{\text{dx}}$ = 7 and $\frac{d^2y}{dx^2}$ = 6. Find the values of p and q.', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.256Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aeef4fec-6de', 'q_fur_mth_97701920-ba1', 'WAEC', 'MAIN', '', '', 2025, 76253, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_cfb4ea6f-276', 'FUR_MTH', 'THEORY', NULL, NULL, '13a. The table below shows the distribution of hours spent at work by the employees of a factory in a week
+
+
+
+ 
+ 
+ 
+ **Time(hours)** 
+ **20 - 29** 
+ **30 - 39** 
+ **40 - 49** 
+ **50 - 59** 
+ **60 - 69** 
+ **70 - 79** 
+ 
+ 
+ **No. of persons** 
+ **8** 
+ **11** 
+ **23** 
+ **25** 
+ **8** 
+ **5** 
+ 
+ 
+ 
+
+ Draw an Ogive for the distribution
+
+
+
+ b. Using your graph, estimate
+
+
+
+ i. the median.
+
+
+
+ ii. estimate the lower quartile
+
+
+
+ iii. 40th percentile
+
+
+
+ iv. number of employees that spent at least 50 hours 30 mins.', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.256Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4eb4ae64-c51', 'q_fur_mth_cfb4ea6f-276', 'WAEC', 'MAIN', '', '', 2025, 76261, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_2028e7fe-a53', 'FUR_MTH', 'THEORY', NULL, NULL, '14a. Two pupils are chosen at random from a group of 4 boys and 5 girls. Find the probability that the two pupils chosen would be boys. Leave your answer in fraction &#39;a/b.&#39;
+
+
+
+ b. Twenty percent of the total production of transistors produced by a machine are below standard. If a random sample of six transistors produced by the machine is taken, what is the probability of getting 
+
+
+
+ i. Exactly 2
+
+
+
+ ii. Exactly 1. Leave your answer in six decimal places " a.bcdefg."
+
+
+
+ iii. At least 2. Leave your answer in five decimal places " a. bcdeg."
+
+
+
+ iv. At most 2 standard transistors', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.257Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_783b73c0-2c7', 'q_fur_mth_2028e7fe-a53', 'WAEC', 'MAIN', '', '', 2025, 76266, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_ce9f0fe3-cee', 'FUR_MTH', 'THEORY', NULL, NULL, '15a. A body of mass 15kg is suspended at a point P by two light inextensible strings XP$^&rarr;$ and YP$^&rarr;$. The strings are inclined at 60&ordm; and 40&ordm;, respectively, to the downward vertical. Find, correct to two decimal places, the tension in the strings (take g = 10m/s$^2$)
+
+
+
+ b. The height h metres, of a ball thrown into the air is 2 + 20t + kt$^2$, after t seconds. If its takes 2 seconds for the ball to reach its height point, Find:
+
+
+
+ i. the value of k
+
+
+
+ ii. its highest point from the point of throw.', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.257Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_29bcc2e2-8f0', 'q_fur_mth_ce9f0fe3-cee', 'WAEC', 'MAIN', '', '', 2025, 76277, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_9ccd64f9-30c', 'FUR_MTH', 'THEORY', NULL, NULL, '16a. A ball P moving with velocity 2 u m/s, collides with a similar ball Q, of different mass, which is at rest. After the collision, Q moves with u m/s and P with velocity $\frac{1}{2}$ u m/s in the opposite direction. Find the ratio of the mass of P and Q.
+
+
+
+ b. Two forces of magnitude 3N and 7N have a resultant of magnitude 5N. Calculate, correct to one decimal place, the angle between the two forces.
+
+
+
+ c. AB$^&rarr;$ $\left| \begin{array}{cc} -4 \\ 6 \end{array} \right|$ and CB$^&rarr;$ $\left| \begin{array}{cc} 2 \\ 3 \end{array} \right|$ are two vectors in the XY plane. If V is the midpoint AB$^&rarr;$. Find CV$^&rarr;$', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.258Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_488b5d4d-f68', 'q_fur_mth_9ccd64f9-30c', 'WAEC', 'MAIN', '', '', 2025, 76278, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_c19af104-83f', 'FUR_MTH', 'THEORY', NULL, NULL, '17a. A body of mass 5 kg is placed on a smooth plane inclined at an angle of 30&ordm; to the horizontal. Find: the magnitude of the force acting parallel to the plane.
+
+
+
+ bi. A uniform plank PQ of length 10m and mass m kg rests on two support A and B. Where \PA\ = \BQ\ = 1m. A load of mass 8kg is placed on the plank at point C such that \AC\ = 3.5m, if the reaction at B is 100N. Calculate the value of m
+
+
+
+ bii. the reaction at A [ take g = 10m/s$^2$].', '[]', '', '', 'fur_mth/general', 2, 'unverified', 'historical', '2026-12-30T20:16:04.258Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f0376f38-81c', 'q_fur_mth_c19af104-83f', 'WAEC', 'MAIN', '', '', 2025, 76279, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a648fabf-7fa', 'q_irs_17b06d47-655', 'WAEC', 'MAIN', '', '', 2019, 56354, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5895e115-d96', 'q_irs_d98c7b08-b39', 'WAEC', 'MAIN', '', '', 2019, 56363, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82f33d5a-610', 'q_irs_7c128642-6c3', 'WAEC', 'MAIN', '', '', 2019, 56364, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_201d00b3-851', 'q_irs_35f04ffc-343', 'WAEC', 'MAIN', '', '', 2019, 56365, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8d6ded1-d75', 'q_irs_ab5e1c8b-7d1', 'WAEC', 'MAIN', '', '', 2019, 56372, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_735932ca-616', 'q_irs_1b28c7d4-e42', 'WAEC', 'MAIN', '', '', 2019, 56375, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b67f0ddf-81b', 'q_irs_c91f9cc3-e60', 'WAEC', 'MAIN', '', '', 2018, 56376, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf7ed13a-d5a', 'q_irs_049f44db-182', 'WAEC', 'MAIN', '', '', 2018, 56377, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2bf9ad9b-6de', 'q_irs_a766d141-989', 'WAEC', 'MAIN', '', '', 2018, 56378, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74fae2c4-b6c', 'q_irs_6dceed60-a5f', 'WAEC', 'MAIN', '', '', 2018, 56379, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40e573e4-d95', 'q_irs_c0d5b993-2f9', 'WAEC', 'MAIN', '', '', 2018, 56380, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7fdf0487-060', 'q_irs_93ec28a8-784', 'WAEC', 'MAIN', '', '', 2018, 56381, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d28a26e3-c4c', 'q_irs_9a30dac2-c97', 'WAEC', 'MAIN', '', '', 2018, 56382, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_57b5a20a-d09', 'q_irs_de297b44-5ba', 'WAEC', 'MAIN', '', '', 2018, 56383, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e37300f1-71e', 'q_irs_92fbc6ba-795', 'WAEC', 'MAIN', '', '', 2018, 56384, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e0ed3791-de6', 'q_irs_407c1125-1e5', 'WAEC', 'MAIN', '', '', 2018, 56385, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_386cbaa8-8c1', 'q_irs_26a6346c-dc7', 'WAEC', 'MAIN', '', '', 2018, 56387, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_477f360c-c79', 'q_irs_189d4fa7-bf4', 'WAEC', 'MAIN', '', '', 2018, 56388, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa732f53-4ce', 'q_irs_6582416a-392', 'WAEC', 'MAIN', '', '', 2017, 56390, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2033ca37-6b3', 'q_irs_3089e19d-730', 'WAEC', 'MAIN', '', '', 2017, 56391, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2ae0f89b-1a5', 'q_irs_205078b0-6f1', 'WAEC', 'MAIN', '', '', 2017, 56393, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a94d9a2-896', 'q_irs_3aadbd40-537', 'WAEC', 'MAIN', '', '', 2017, 56394, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_efecab77-775', 'q_irs_28fde54a-cfb', 'WAEC', 'MAIN', '', '', 2017, 56396, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8d8f022-1a1', 'q_irs_4c20f259-f2a', 'WAEC', 'MAIN', '', '', 2017, 56398, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f73333a-dbb', 'q_irs_37a440f3-dd6', 'WAEC', 'MAIN', '', '', 2017, 56401, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb1480d1-768', 'q_irs_6a0cc5ba-348', 'WAEC', 'MAIN', '', '', 2017, 56407, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9fea6fe6-262', 'q_irs_1293499d-100', 'WAEC', 'MAIN', '', '', 2017, 56409, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1cb05dbc-c84', 'q_irs_0bc9f757-40c', 'WAEC', 'MAIN', '', '', 2016, 56411, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b0fc89e-4a5', 'q_irs_8fc187ea-47e', 'WAEC', 'MAIN', '', '', 2016, 56412, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5f7532d0-e54', 'q_irs_b6246f44-dfb', 'WAEC', 'MAIN', '', '', 2016, 56413, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62493bf5-534', 'q_irs_ecd4c0d8-f69', 'WAEC', 'MAIN', '', '', 2016, 56418, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d95c64d7-7e8', 'q_irs_09ebcb02-a0f', 'WAEC', 'MAIN', '', '', 2015, 56438, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ffef1fac-aa2', 'q_irs_6edb1422-35e', 'WAEC', 'MAIN', '', '', 2015, 56439, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9bd1d8a8-54d', 'q_irs_286f5ff1-549', 'WAEC', 'MAIN', '', '', 2015, 56440, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab55d5c8-ec2', 'q_irs_e5a2764d-f7c', 'WAEC', 'MAIN', '', '', 2015, 56441, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a6812f87-5ee', 'q_irs_76974ef2-e7b', 'WAEC', 'MAIN', '', '', 2015, 56442, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fed3c50e-4b9', 'q_irs_4cf4fe07-1ba', 'WAEC', 'MAIN', '', '', 2015, 56443, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a02800d0-255', 'q_irs_f3c9728e-91c', 'WAEC', 'MAIN', '', '', 2015, 56444, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_971bb5e3-725', 'q_irs_0f766488-495', 'WAEC', 'MAIN', '', '', 2015, 56445, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7dc686da-05d', 'q_irs_719ef39e-706', 'WAEC', 'MAIN', '', '', 2015, 56447, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7a294036-f4d', 'q_irs_536ea471-794', 'WAEC', 'MAIN', '', '', 2015, 56449, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7fbb7a7-36e', 'q_irs_fcd3efe5-204', 'WAEC', 'MAIN', '', '', 2014, 56450, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bdc733b6-268', 'q_irs_85cf2421-528', 'WAEC', 'MAIN', '', '', 2014, 56451, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4bac9d13-e05', 'q_irs_13deccf9-df3', 'WAEC', 'MAIN', '', '', 2014, 56452, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_26fb8c88-065', 'q_irs_a1025d06-13c', 'WAEC', 'MAIN', '', '', 2014, 56453, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e66034db-f50', 'q_irs_c2efcd6b-c0b', 'WAEC', 'MAIN', '', '', 2014, 56454, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_183a80bd-c5e', 'q_irs_51f5b372-8c1', 'WAEC', 'MAIN', '', '', 2014, 56456, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc12fcde-1f4', 'q_irs_604dca52-4d6', 'WAEC', 'MAIN', '', '', 2014, 56457, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2671d7dd-64d', 'q_irs_2bbecfe9-dea', 'WAEC', 'MAIN', '', '', 2014, 56458, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_26459914-63e', 'q_irs_f7d7e44a-fc4', 'WAEC', 'MAIN', '', '', 2014, 56460, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7150fd81-542', 'q_irs_b5fe2acc-3f0', 'WAEC', 'MAIN', '', '', 2014, 56462, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c8b8a20-cb6', 'q_irs_41b78706-b19', 'WAEC', 'MAIN', '', '', 2014, 56464, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2cd0f99e-cde', 'q_irs_484b470b-bd7', 'WAEC', 'MAIN', '', '', 2012, 56504, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0c0f38b4-232', 'q_irs_9cf295c1-52b', 'WAEC', 'MAIN', '', '', 2012, 56505, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c14ca906-1e4', 'q_irs_7ce9b3ab-ac0', 'WAEC', 'MAIN', '', '', 2012, 56507, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5acbba01-2fe', 'q_irs_bbd81678-b76', 'WAEC', 'MAIN', '', '', 2012, 56508, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_220a4dc2-9d9', 'q_irs_b829905f-50f', 'WAEC', 'MAIN', '', '', 2012, 56509, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_972e4cdb-7f5', 'q_irs_62109c8e-08e', 'WAEC', 'MAIN', '', '', 2012, 56516, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d95fa43-a69', 'q_irs_93e3110f-e28', 'WAEC', 'MAIN', '', '', 2012, 56518, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b4d407d-426', 'q_irs_e707c059-524', 'WAEC', 'MAIN', '', '', 2012, 56519, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_72f4ec8a-dd7', 'q_irs_3f6a7a5f-cc4', 'WAEC', 'MAIN', '', '', 2012, 56520, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f2eed26a-6e1', 'q_irs_f21070b2-380', 'WAEC', 'MAIN', '', '', 2012, 56540, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a82ad11d-6b5', 'q_irs_e93952b8-a83', 'WAEC', 'MAIN', '', '', 2012, 56541, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19723c2e-504', 'q_irs_38c1329e-bfc', 'WAEC', 'MAIN', '', '', 2012, 56542, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_977740d9-2df', 'q_irs_5dc8f4d1-274', 'WAEC', 'MAIN', '', '', 2012, 56544, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c79956d-cbe', 'q_irs_9988112a-b08', 'WAEC', 'MAIN', '', '', 2010, 56559, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bae90ae7-b2c', 'q_irs_4fb6147c-d60', 'WAEC', 'MAIN', '', '', 2010, 56561, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_262bbd29-576', 'q_irs_5e5787ee-e74', 'WAEC', 'MAIN', '', '', 2010, 56562, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0cce2b1d-c35', 'q_irs_5a3adce5-915', 'WAEC', 'MAIN', '', '', 2010, 56564, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89b914c5-25f', 'q_irs_aaf5328f-790', 'WAEC', 'MAIN', '', '', 2010, 56565, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_07a0c5d6-49e', 'q_irs_1aba9d28-684', 'WAEC', 'MAIN', '', '', 2009, 56572, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_39722f6c-e8c', 'q_irs_ac8d47b5-956', 'WAEC', 'MAIN', '', '', 2009, 56578, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a05cd1fc-12c', 'q_irs_dee620cf-aac', 'WAEC', 'MAIN', '', '', 2009, 56579, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_176b9790-227', 'q_irs_0493313a-878', 'WAEC', 'MAIN', '', '', 2009, 56586, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ffeae536-176', 'q_irs_09fdd16a-195', 'WAEC', 'MAIN', '', '', 2009, 56587, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92ac6f16-23e', 'q_irs_0da65c11-186', 'WAEC', 'MAIN', '', '', 2009, 56596, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4777a212-a2f', 'q_irs_67e6bf9d-948', 'WAEC', 'MAIN', '', '', 2009, 56597, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b53257cd-8b9', 'q_irs_1a5837ad-60e', 'WAEC', 'MAIN', '', '', 2009, 56598, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2cb3143f-aa2', 'q_irs_5f455cef-521', 'WAEC', 'MAIN', '', '', 2009, 56599, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4b05156-670', 'q_irs_a3a02d61-e06', 'WAEC', 'MAIN', '', '', 2009, 56600, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1655ff47-224', 'q_irs_d9a00634-7c8', 'WAEC', 'MAIN', '', '', 2009, 56601, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e23f57d-1ef', 'q_irs_72fb2542-38c', 'WAEC', 'MAIN', '', '', 2009, 56602, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_41b9761a-562', 'q_irs_107bd36b-f97', 'WAEC', 'MAIN', '', '', 2008, 56603, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d031a767-882', 'q_irs_f3528acc-4dd', 'WAEC', 'MAIN', '', '', 2008, 56613, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db579ea2-202', 'q_irs_c199a5ba-c77', 'WAEC', 'MAIN', '', '', 2008, 56614, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9bb158a4-a6e', 'q_irs_2124328f-df3', 'WAEC', 'MAIN', '', '', 2008, 56615, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3aeadd87-a87', 'q_irs_57941ffa-332', 'WAEC', 'MAIN', '', '', 2008, 56616, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be8422b8-3ac', 'q_irs_a8f080ed-539', 'WAEC', 'MAIN', '', '', 2008, 56617, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d400f68-e55', 'q_irs_579a7b4d-986', 'WAEC', 'MAIN', '', '', 2008, 56618, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e7cee8c-840', 'q_irs_145ab0f2-b35', 'WAEC', 'MAIN', '', '', 2016, 65949, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_02071326-435', 'q_irs_e7def188-588', 'WAEC', 'MAIN', '', '', 2016, 65951, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0bf6dfb-874', 'q_irs_ae9d44a3-6fe', 'WAEC', 'MAIN', '', '', 2016, 65952, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fbb34789-5c1', 'q_irs_2d1b87c9-f46', 'WAEC', 'MAIN', '', '', 2016, 65953, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cde5b186-c90', 'q_irs_c4b8c4ce-3d1', 'WAEC', 'MAIN', '', '', 2016, 65958, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb56d921-c62', 'q_irs_a506240a-b1a', 'WAEC', 'MAIN', '', '', 2016, 65959, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2fce56d9-1e4', 'q_irs_36cfbe23-06f', 'WAEC', 'MAIN', '', '', 2018, 66267, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1f1dc2c-eae', 'q_irs_85223296-07e', 'WAEC', 'MAIN', '', '', 2010, 66419, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c8edd163-12d', 'q_irs_1fbe19d1-d82', 'WAEC', 'MAIN', '', '', 2010, 66420, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_790954b0-60c', 'q_irs_b710c1d9-247', 'WAEC', 'MAIN', '', '', 2010, 66421, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_029a7b4d-b08', 'q_irs_6a28d531-09a', 'WAEC', 'MAIN', '', '', 2010, 66422, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7949bea3-f4d', 'q_irs_f841dbb7-800', 'WAEC', 'MAIN', '', '', 2010, 66423, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_36d22eec-59c', 'q_irs_578200e4-1b5', 'WAEC', 'MAIN', '', '', 2010, 66424, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b7df5f72-5f8', 'q_irs_60db4612-59c', 'WAEC', 'MAIN', '', '', 2010, 66425, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f58565b-358', 'q_irs_c22f722d-f20', 'WAEC', 'MAIN', '', '', 2010, 66426, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_705aedd3-54f', 'q_irs_6c6a6f0f-3bc', 'WAEC', 'MAIN', '', '', 2022, 66751, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2b64d534-65e', 'q_irs_ae4764be-5da', 'WAEC', 'MAIN', '', '', 2022, 66752, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0fea1b26-fe0', 'q_irs_40e3de1a-c6f', 'WAEC', 'MAIN', '', '', 2022, 66753, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6b0e3f96-005', 'q_irs_79d423e1-a87', 'WAEC', 'MAIN', '', '', 2022, 66754, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_403ec869-893', 'q_irs_d96ee141-fb9', 'WAEC', 'MAIN', '', '', 2022, 66755, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc51ba25-b0e', 'q_irs_a92ecf23-c7d', 'WAEC', 'MAIN', '', '', 2022, 66756, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c1d99711-ad8', 'q_irs_143a77e7-0fe', 'WAEC', 'MAIN', '', '', 2021, 66805, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_03194540-933', 'q_irs_e70330c3-0a5', 'WAEC', 'MAIN', '', '', 2021, 66806, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40d81ebd-1a3', 'q_irs_dc695117-e2a', 'WAEC', 'MAIN', '', '', 2021, 66807, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5843d3b9-c05', 'q_irs_fec208ea-92f', 'WAEC', 'MAIN', '', '', 2021, 66808, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d0e85856-f88', 'q_irs_3bbce584-871', 'WAEC', 'MAIN', '', '', 2021, 66809, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4df9c7e1-e4b', 'q_irs_ff19de7f-6cf', 'WAEC', 'MAIN', '', '', 2021, 66810, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8c52a196-6b7', 'q_irs_8a09e2d2-4e5', 'WAEC', 'MAIN', '', '', 2013, 66925, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1dbdf97a-690', 'q_irs_90186b52-088', 'WAEC', 'MAIN', '', '', 2013, 66926, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_535a550b-ca4', 'q_irs_7fc8768f-1e1', 'WAEC', 'MAIN', '', '', 2013, 66927, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed8d1fa0-a51', 'q_irs_96496cf4-952', 'WAEC', 'MAIN', '', '', 2013, 66928, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6ed77b1-7b2', 'q_irs_a3813918-89b', 'WAEC', 'MAIN', '', '', 2013, 66929, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_117b57b4-d16', 'q_irs_0efc9440-8fe', 'WAEC', 'MAIN', '', '', 2013, 66930, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_37935b84-6a0', 'q_irs_554a4ea9-9d4', 'WAEC', 'MAIN', '', '', 2013, 66931, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04bc1602-3fe', 'q_irs_48c8134a-919', 'WAEC', 'MAIN', '', '', 2013, 66932, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_10863dbb-5f4', 'q_irs_e5c11233-4ff', 'WAEC', 'MAIN', '', '', 2013, 66933, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f8460cd-689', 'q_irs_283bc75f-385', 'WAEC', 'MAIN', '', '', 2013, 66934, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_irs_20a21df9-2d4', 'IRS', 'THEORY', NULL, NULL, 'A. Mention four idols during the Jahiliyyah period.
+
+
+
+ B. Explain six reforms brought by Islam to the social and religious life of the Jahiliyyah Arabs.', '[]', '', '', 'irs/general', 2, 'unverified', 'historical', '2026-12-30T20:16:34.252Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea954960-85c', 'q_irs_20a21df9-2d4', 'WAEC', 'MAIN', '', '', 2025, 77013, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_irs_cd61d686-622', 'IRS', 'THEORY', NULL, NULL, 'A. Write Suratun-Nasr in either Arabic ortransliteration in English.
+
+
+
+B.Translate Suratun-Nasr into English.
+
+
+
+C. State six lessons from Suratun-Nasr.', '[]', '', '', 'irs/general', 2, 'unverified', 'historical', '2026-12-30T20:16:34.252Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a019b02e-6d1', 'q_irs_cd61d686-622', 'WAEC', 'MAIN', '', '', 2025, 77014, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_irs_7bf09c27-259', 'IRS', 'THEORY', NULL, NULL, 'A. What is Iman?
+
+
+
+B. List the articles of faith in their order of arrangement.
+
+
+
+C. Highlight eight lessons from the last of the articles of faith.', '[]', '', '', 'irs/general', 2, 'unverified', 'historical', '2026-12-30T20:16:34.252Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b445c385-db3', 'q_irs_7bf09c27-259', 'WAEC', 'MAIN', '', '', 2025, 77015, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_irs_c0295f67-20e', 'IRS', 'THEORY', NULL, NULL, 'A.Define marriage in Islam. 
+
+
+
+Bi.Highlight six marital responsibility of a husband.
+
+Bii. Highlight six marital responsibility of a wife.', '[]', '', '', 'irs/general', 2, 'unverified', 'historical', '2026-12-30T20:16:34.252Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf33cbf6-393', 'q_irs_c0295f67-20e', 'WAEC', 'MAIN', '', '', 2025, 77019, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_irs_2e248dff-ab4', 'IRS', 'THEORY', NULL, NULL, 'A. Write Hadith 9 of an-Nawawi in either Arabic or transliteration.
+
+B. Translate Hadith 9 of an_Nawawi into English.
+
+C. State five lessons from Hadith 9 of an-Nawawi.', '[]', '', '', 'irs/general', 2, 'unverified', 'historical', '2026-12-30T20:16:34.252Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3a184fbf-17d', 'q_irs_2e248dff-ab4', 'WAEC', 'MAIN', '', '', 2025, 77023, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_irs_13a40ee2-a08', 'IRS', 'THEORY', NULL, NULL, 'A. Mention four West African Islamic scholars of the 18th century.
+
+
+
+B. Highlight seven impacts of Islam on the intellectual activities of West Africans in the 18th century.', '[]', '', '', 'irs/general', 2, 'unverified', 'historical', '2026-12-30T20:16:34.252Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4e86af1-474', 'q_irs_13a40ee2-a08', 'WAEC', 'MAIN', '', '', 2025, 77027, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a0aab31-a3a', 'q_his_65f305eb-e62', 'WAEC', 'MAIN', '', '', 2018, 56114, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4420014c-4fd', 'q_his_f0ed415d-c72', 'WAEC', 'MAIN', '', '', 2018, 56119, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7dd622dd-f5a', 'q_his_6e19f0b9-ce8', 'WAEC', 'MAIN', '', '', 2018, 56125, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_141bec11-f5a', 'q_his_0282ced4-fae', 'WAEC', 'MAIN', '', '', 2018, 56129, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_79b97e5d-f39', 'q_his_16c2816f-1d4', 'WAEC', 'MAIN', '', '', 2018, 56131, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7acd7e83-8eb', 'q_his_445f6d7b-b4b', 'WAEC', 'MAIN', '', '', 2018, 56132, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b5bb6c66-94f', 'q_his_c7115cfc-63d', 'WAEC', 'MAIN', '', '', 2018, 56134, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2aecfadc-60b', 'q_his_d0e51837-187', 'WAEC', 'MAIN', '', '', 2018, 56143, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd1eef2b-f70', 'q_his_bb2416ed-fe9', 'WAEC', 'MAIN', '', '', 2018, 56146, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3cc94de4-e8a', 'q_his_ba7c1d5e-2f2', 'WAEC', 'MAIN', '', '', 2018, 56164, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_016374a5-0f2', 'q_csc_c571b1e4-2f9', 'WAEC', 'MAIN', '', '', 2021, 61502, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d3de9a6-600', 'q_csc_00b4db30-202', 'WAEC', 'MAIN', '', '', 2021, 61503, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0531adeb-471', 'q_csc_e7e9d094-aab', 'WAEC', 'MAIN', '', '', 2021, 61667, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3eea2f67-be3', 'q_csc_4f95a558-b8b', 'WAEC', 'MAIN', '', '', 2021, 61702, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6a034a9-1d9', 'q_csc_52f9dac0-ac9', 'WAEC', 'MAIN', '', '', 2014, 61730, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a908692-027', 'q_csc_a29f83c0-e7f', 'WAEC', 'MAIN', '', '', 2014, 61731, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90541d60-d75', 'q_csc_10150b63-514', 'WAEC', 'MAIN', '', '', 2014, 61732, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_07488b3f-909', 'q_csc_7379d022-034', 'WAEC', 'MAIN', '', '', 2014, 61733, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_09bd8b2d-cca', 'q_csc_bc1f753e-8c8', 'WAEC', 'MAIN', '', '', 2014, 61734, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d02eb4f2-9fa', 'q_csc_72dd2b40-c4a', 'WAEC', 'MAIN', '', '', 2021, 62111, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1922e8ec-5a0', 'q_csc_2618d828-0bb', 'WAEC', 'MAIN', '', '', 2015, 62294, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_02b5645e-beb', 'q_csc_e33d7ca6-5dd', 'WAEC', 'MAIN', '', '', 2015, 62295, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e81a27f9-a31', 'q_csc_eb458233-178', 'WAEC', 'MAIN', '', '', 2015, 62296, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b3802ea5-f6b', 'q_csc_1e44254a-3e1', 'WAEC', 'MAIN', '', '', 2015, 62297, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_23ff768c-fc8', 'q_csc_d3a65d53-9f6', 'WAEC', 'MAIN', '', '', 2015, 62298, NULL);

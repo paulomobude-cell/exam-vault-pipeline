@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T20:05:29.619Z",
+  "updatedAt": "2026-12-30T20:17:28.966Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1370270,
+    "canonicalQuestions": 1370300,
     "withAnswerKey": 1009959,
-    "keyConflicts": 104860,
-    "missingKey": 360311,
-    "totalAppearances": 1904142,
-    "deduplicatedClonesSaved": 533872,
+    "keyConflicts": 103202,
+    "missingKey": 360341,
+    "totalAppearances": 1905257,
+    "deduplicatedClonesSaved": 534957,
     "passages": 173571,
-    "diagramAssets": 8461,
+    "diagramAssets": 8462,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462067,
-    "WAEC": 150891,
+    "WAEC": 152006,
     "NECO": 33621,
     "POST_UTME": 1726,
     "MMLU": 270574,
@@ -105,7 +105,7 @@
       "canonical": 18422,
       "withAnswerKey": 16345,
       "keyConflicts": 0,
-      "appearances": 43628
+      "appearances": 44174
     },
     {
       "subjectCode": "SOC",
@@ -116,10 +116,10 @@
     },
     {
       "subjectCode": "COM",
-      "canonical": 19091,
+      "canonical": 19098,
       "withAnswerKey": 16460,
       "keyConflicts": 0,
-      "appearances": 39044
+      "appearances": 39120
     },
     {
       "subjectCode": "LIT",
@@ -147,14 +147,14 @@
       "canonical": 12011,
       "withAnswerKey": 11960,
       "keyConflicts": 0,
-      "appearances": 21552
+      "appearances": 21562
     },
     {
       "subjectCode": "FUR_MTH",
-      "canonical": 17489,
+      "canonical": 17506,
       "withAnswerKey": 3081,
       "keyConflicts": 0,
-      "appearances": 19327
+      "appearances": 19663
     },
     {
       "subjectCode": "AGR",
@@ -168,14 +168,14 @@
       "canonical": 11330,
       "withAnswerKey": 10873,
       "keyConflicts": 0,
-      "appearances": 13288
+      "appearances": 13303
     },
     {
       "subjectCode": "IRS",
-      "canonical": 7488,
+      "canonical": 7494,
       "withAnswerKey": 7166,
       "keyConflicts": 0,
-      "appearances": 11396
+      "appearances": 11528
     },
     {
       "subjectCode": "CIV",
@@ -9809,13 +9809,12 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 3,
+      "nextPage": 4,
       "totalHarvested": 2,
-      "lastError": "code_search_http_429",
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T20:07:01.416Z",
-      "updatedAt": "2026-12-30T18:07:01.416Z"
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T20:11:53.931Z"
     },
     {
       "cursorKey": "wayback:myschool-phy",
@@ -11285,22 +11284,21 @@
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T20:05:44.319Z",
-      "updatedAt": "2026-12-30T19:35:44.319Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T22:12:00.652Z",
+      "updatedAt": "2026-12-30T20:12:00.652Z"
     },
     {
       "cursorKey": "classroom-archive:waec-theory:commerce",
       "source": "public-classroom",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 59,
-      "totalHarvested": 290,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T20:09:48.879Z",
-      "updatedAt": "2026-12-30T19:39:48.879Z"
+      "nextPage": 74,
+      "totalHarvested": 366,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T20:12:39.541Z"
     },
     {
       "cursorKey": "wayback:myschool-crs",
@@ -11383,9 +11381,106 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T20:34:57.491Z",
       "updatedAt": "2026-12-30T20:04:57.491Z"
+    },
+    {
+      "cursorKey": "wayback:myschool-civ",
+      "source": "github-datasets",
+      "subjectCode": "CIV",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "zeroYieldPages": 0,
+      "gapStrikes": 0,
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T20:42:22.220Z",
+      "updatedAt": "2026-12-30T20:12:22.220Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:geography",
+      "source": "public-classroom",
+      "subjectCode": "GEO",
+      "examBody": "WAEC",
+      "nextPage": 110,
+      "totalHarvested": 546,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T20:14:31.083Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:civic-education",
+      "source": "public-classroom",
+      "subjectCode": "CIV",
+      "examBody": "WAEC",
+      "nextPage": 24,
+      "totalHarvested": 120,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T20:14:55.383Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:further-mathematics",
+      "source": "public-classroom",
+      "subjectCode": "FUR_MTH",
+      "examBody": "WAEC",
+      "nextPage": 68,
+      "totalHarvested": 336,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T20:16:04.260Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:islamic-religious-knowledge-irk",
+      "source": "public-classroom",
+      "subjectCode": "IRS",
+      "examBody": "WAEC",
+      "nextPage": 27,
+      "totalHarvested": 132,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T20:16:34.255Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:history",
+      "source": "public-classroom",
+      "subjectCode": "HIS",
+      "examBody": "WAEC",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T20:16:38.545Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:computer-studies",
+      "source": "public-classroom",
+      "subjectCode": "CSC",
+      "examBody": "WAEC",
+      "nextPage": 4,
+      "totalHarvested": 15,
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T20:16:42.305Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52830204349_1",
+      "source": "all",
+      "itemsFetched": 1235,
+      "newCanonical": 30,
+      "clonesLinked": 1085,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T20:17:15.983Z"
+    },
     {
       "runId": "gh_52828754085_1",
       "source": "all",
@@ -11625,16 +11720,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T11:25:47.954Z"
-    },
-    {
-      "runId": "gh_52736749440_1",
-      "source": "all",
-      "itemsFetched": 306,
-      "newCanonical": 28,
-      "clonesLinked": 278,
-      "keyConflicts": 10,
-      "status": "continuing",
-      "timestamp": "2026-12-30T11:16:57.883Z"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
-  "auditedAt": "2026-12-30T20:05:21.219Z",
-  "totalCanonicalQuestions": 1370270,
-  "captureVerified": 1354308,
-  "missingDiagram": 2514,
+  "auditedAt": "2026-12-30T20:17:15.975Z",
+  "totalCanonicalQuestions": 1370300,
+  "captureVerified": 1354337,
+  "missingDiagram": 2515,
   "missingPassage": 281,
   "ocrCorrupted": 12584,
   "incompleteOptions": 583,
@@ -108,8 +108,8 @@
     },
     {
       "subjectCode": "COM",
-      "total": 19091,
-      "captureVerified": 18704,
+      "total": 19098,
+      "captureVerified": 18711,
       "missingDiagram": 10,
       "missingPassage": 0,
       "ocrCorrupted": 374,
@@ -135,9 +135,9 @@
     },
     {
       "subjectCode": "FUR_MTH",
-      "total": 17489,
-      "captureVerified": 17223,
-      "missingDiagram": 253,
+      "total": 17506,
+      "captureVerified": 17239,
+      "missingDiagram": 254,
       "missingPassage": 0,
       "ocrCorrupted": 13,
       "incompleteOptions": 0
@@ -180,8 +180,8 @@
     },
     {
       "subjectCode": "IRS",
-      "total": 7488,
-      "captureVerified": 7487,
+      "total": 7494,
+      "captureVerified": 7493,
       "missingDiagram": 0,
       "missingPassage": 0,
       "ocrCorrupted": 1,
