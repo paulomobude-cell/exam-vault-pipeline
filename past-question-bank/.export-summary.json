@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-12-30T19:10:53.624Z",
+  "totalQuestions": 322257,
+  "nigerianAppearances": 660128,
+  "diagramFilesCopied": 5293,
+  "diagramBytesCopied": 71903694,
+  "missingDiagramRefs": 0,
+  "missingCanonicalQuestions": 0,
+  "shards": 15,
+  "totalShardBytes": 455279995,
+  "byExamBody": {
+    "JAMB": {
+      "canonicalQuestions": 219581,
+      "appearances": 461767
+    },
+    "WAEC": {
+      "canonicalQuestions": 73575,
+      "appearances": 149658
+    },
+    "NECO": {
+      "canonicalQuestions": 25565,
+      "appearances": 33611
+    },
+    "POST_UTME": {
+      "canonicalQuestions": 1581,
+      "appearances": 1726
+    },
+    "JUPEB": {
+      "canonicalQuestions": 4465,
+      "appearances": 9410
+    },
+    "IJMB": {
+      "canonicalQuestions": 1921,
+      "appearances": 2386
+    },
+    "NABTEB": {
+      "canonicalQuestions": 0,
+      "appearances": 0
+    },
+    "NCEE": {
+      "canonicalQuestions": 0,
+      "appearances": 0
+    },
+    "BECE": {
+      "canonicalQuestions": 1567,
+      "appearances": 1570
+    }
+  },
+  "elapsedSeconds": 17.6
+}

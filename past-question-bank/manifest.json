@@ -1,0 +1,468 @@
+{
+  "name": "Past Question Bank",
+  "description": "Nigerian exam past questions extracted deterministically from Exam Vault: canonical questions, options, published answers/explanations, Nigerian exam appearances, and diagram assets. No AI-generated content.",
+  "generatedAt": "2026-12-30T19:10:53.624Z",
+  "source": {
+    "repository": "paulomobude-cell/exam-vault-pipeline",
+    "commit": "8ccf36fa59c83e5de1c611bc79d7a871d2a103fa",
+    "branch": "past-question-bank",
+    "releaseTag": "past-question-bank"
+  },
+  "filter": {
+    "examBodies": [
+      "JAMB",
+      "WAEC",
+      "NECO",
+      "POST_UTME",
+      "JUPEB",
+      "IJMB",
+      "NABTEB",
+      "NCEE",
+      "BECE"
+    ],
+    "policy": "Include every canonical question with at least one appearance in examBodies; only those Nigerian appearances are embedded on each record."
+  },
+  "totals": {
+    "canonicalQuestions": 322257,
+    "appearances": 660128,
+    "scannedAppearances": 1902599,
+    "byExamBody": {
+      "JAMB": {
+        "canonicalQuestions": 219581,
+        "appearances": 461767
+      },
+      "WAEC": {
+        "canonicalQuestions": 73575,
+        "appearances": 149658
+      },
+      "NECO": {
+        "canonicalQuestions": 25565,
+        "appearances": 33611
+      },
+      "POST_UTME": {
+        "canonicalQuestions": 1581,
+        "appearances": 1726
+      },
+      "JUPEB": {
+        "canonicalQuestions": 4465,
+        "appearances": 9410
+      },
+      "IJMB": {
+        "canonicalQuestions": 1921,
+        "appearances": 2386
+      },
+      "NABTEB": {
+        "canonicalQuestions": 0,
+        "appearances": 0
+      },
+      "NCEE": {
+        "canonicalQuestions": 0,
+        "appearances": 0
+      },
+      "BECE": {
+        "canonicalQuestions": 1567,
+        "appearances": 1570
+      }
+    },
+    "bySubject": {
+      "ENG": {
+        "canonicalQuestions": 47646,
+        "appearances": 80152
+      },
+      "MTH": {
+        "canonicalQuestions": 31776,
+        "appearances": 53261
+      },
+      "PHY": {
+        "canonicalQuestions": 28060,
+        "appearances": 49083
+      },
+      "CHM": {
+        "canonicalQuestions": 25230,
+        "appearances": 48320
+      },
+      "BIO": {
+        "canonicalQuestions": 24560,
+        "appearances": 56595
+      },
+      "GOV": {
+        "canonicalQuestions": 20143,
+        "appearances": 52819
+      },
+      "CRS": {
+        "canonicalQuestions": 19885,
+        "appearances": 50650
+      },
+      "LIT": {
+        "canonicalQuestions": 18208,
+        "appearances": 36327
+      },
+      "ECO": {
+        "canonicalQuestions": 17595,
+        "appearances": 45951
+      },
+      "GEO": {
+        "canonicalQuestions": 14382,
+        "appearances": 36097
+      },
+      "COM": {
+        "canonicalQuestions": 14355,
+        "appearances": 33519
+      },
+      "ACC": {
+        "canonicalQuestions": 13632,
+        "appearances": 28251
+      },
+      "AGR": {
+        "canonicalQuestions": 10812,
+        "appearances": 18463
+      },
+      "IRS": {
+        "canonicalQuestions": 7488,
+        "appearances": 11396
+      },
+      "CSC": {
+        "canonicalQuestions": 4985,
+        "appearances": 6630
+      },
+      "CIV": {
+        "canonicalQuestions": 3948,
+        "appearances": 7196
+      },
+      "HIS": {
+        "canonicalQuestions": 3625,
+        "appearances": 11722
+      },
+      "ART": {
+        "canonicalQuestions": 2157,
+        "appearances": 3269
+      },
+      "PHE": {
+        "canonicalQuestions": 1452,
+        "appearances": 2485
+      },
+      "YOR": {
+        "canonicalQuestions": 1403,
+        "appearances": 2474
+      },
+      "FDN": {
+        "canonicalQuestions": 1369,
+        "appearances": 1407
+      },
+      "SOC": {
+        "canonicalQuestions": 1358,
+        "appearances": 1545
+      },
+      "FUR_MTH": {
+        "canonicalQuestions": 1335,
+        "appearances": 2890
+      },
+      "FRE": {
+        "canonicalQuestions": 1134,
+        "appearances": 4191
+      },
+      "MKT": {
+        "canonicalQuestions": 1120,
+        "appearances": 1951
+      },
+      "ISC": {
+        "canonicalQuestions": 1003,
+        "appearances": 1038
+      },
+      "DPR": {
+        "canonicalQuestions": 892,
+        "appearances": 1633
+      },
+      "HAU": {
+        "canonicalQuestions": 683,
+        "appearances": 4015
+      },
+      "IGB": {
+        "canonicalQuestions": 617,
+        "appearances": 3243
+      },
+      "ARB": {
+        "canonicalQuestions": 522,
+        "appearances": 1022
+      },
+      "HMG": {
+        "canonicalQuestions": 518,
+        "appearances": 1313
+      },
+      "MUS": {
+        "canonicalQuestions": 244,
+        "appearances": 1100
+      },
+      "TDR": {
+        "canonicalQuestions": 120,
+        "appearances": 120
+      }
+    },
+    "questionShards": 15,
+    "questionShardBytes": 455279995,
+    "diagramFiles": 5293,
+    "diagramBytes": 71903694,
+    "missingDiagramRefs": 0,
+    "missingCanonicalQuestions": 0
+  },
+  "files": {
+    "questionShardsDirectory": "questions/",
+    "diagramsDirectory": "diagrams/",
+    "manifest": "manifest.json"
+  },
+  "links": {
+    "rawBase": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/",
+    "manifest": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/manifest.json",
+    "githubTree": "https://github.com/paulomobude-cell/exam-vault-pipeline/tree/past-question-bank/past-question-bank",
+    "releaseBundle": "https://github.com/paulomobude-cell/exam-vault-pipeline/releases/download/past-question-bank/past-question-bank.zip",
+    "releasePage": "https://github.com/paulomobude-cell/exam-vault-pipeline/releases/tag/past-question-bank"
+  },
+  "recordSchemaNotes": {
+    "canonicalQuestion": "All canonical question fields from the vault, plus examBodies, examYears, and appearances.",
+    "appearances": "Only appearances whose examBody is in filter.examBodies.",
+    "assets": "Each diagram asset keeps its metadata; repoPath is relative to the past-question-bank/ export root (e.g. diagrams/ENG/file.webp) and sourceRepoPath is its original vault path. Missing files have repoPath=null and missingDiagramFile=true.",
+    "options": "Array of { key, textMd }.",
+    "verifiedAnswer": "Published answer key string or empty string when the source had no key."
+  },
+  "shards": [
+    {
+      "index": 1,
+      "path": "questions/past-question-bank-001.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-001.json",
+      "count": 22992,
+      "bytes": 31433598,
+      "sha256": "ca5a8b01cc7d057f0d32be69a37acebcbb1be967fa49a6f7ad6e3d985241f621",
+      "examBodyCounts": {
+        "JAMB": 14813,
+        "WAEC": 6475,
+        "NECO": 2487,
+        "POST_UTME": 139,
+        "IJMB": 13
+      }
+    },
+    {
+      "index": 2,
+      "path": "questions/past-question-bank-002.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-002.json",
+      "count": 20515,
+      "bytes": 31436747,
+      "sha256": "c42ade667bf8de604a4a5b8b7510ce82c21505a24f5ecea5d45cba67c8c73b6b",
+      "examBodyCounts": {
+        "JAMB": 13341,
+        "WAEC": 4840,
+        "NECO": 2501,
+        "POST_UTME": 5,
+        "JUPEB": 12,
+        "BECE": 40
+      }
+    },
+    {
+      "index": 3,
+      "path": "questions/past-question-bank-003.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-003.json",
+      "count": 23061,
+      "bytes": 31434103,
+      "sha256": "3af9b17485afa1484266adaba873eddd7ec17bfc349e725a0809cf10ccb5e46f",
+      "examBodyCounts": {
+        "JAMB": 17416,
+        "WAEC": 3375,
+        "NECO": 1764,
+        "POST_UTME": 13,
+        "JUPEB": 586,
+        "IJMB": 122
+      }
+    },
+    {
+      "index": 4,
+      "path": "questions/past-question-bank-004.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-004.json",
+      "count": 21313,
+      "bytes": 31434761,
+      "sha256": "6660791969df9858bb70364254b1854502c19ca14fd9b5b76da23c7f597716ec",
+      "examBodyCounts": {
+        "JAMB": 12189,
+        "WAEC": 5519,
+        "NECO": 3289,
+        "POST_UTME": 14,
+        "JUPEB": 712,
+        "IJMB": 294
+      }
+    },
+    {
+      "index": 5,
+      "path": "questions/past-question-bank-005.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-005.json",
+      "count": 19890,
+      "bytes": 31437360,
+      "sha256": "b1c9684d76fc0853aef89e25f3606f8a28c9f4b9bad232c77a196c463c43cfc8",
+      "examBodyCounts": {
+        "JAMB": 14431,
+        "WAEC": 4730,
+        "NECO": 1173,
+        "POST_UTME": 173,
+        "JUPEB": 15,
+        "IJMB": 114
+      }
+    },
+    {
+      "index": 6,
+      "path": "questions/past-question-bank-006.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-006.json",
+      "count": 21061,
+      "bytes": 31434081,
+      "sha256": "efc12e9ac79423f0765e70cdda7dc9931d8e6c65ec3a37ada964d4831853ea73",
+      "examBodyCounts": {
+        "JAMB": 12275,
+        "WAEC": 6466,
+        "NECO": 2089,
+        "POST_UTME": 198,
+        "JUPEB": 373,
+        "IJMB": 111,
+        "BECE": 480
+      }
+    },
+    {
+      "index": 7,
+      "path": "questions/past-question-bank-007.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-007.json",
+      "count": 22231,
+      "bytes": 31434898,
+      "sha256": "c07d1d24457cce872439bc76869f5aee46711c9fc95c43964ca432e60436e955",
+      "examBodyCounts": {
+        "JAMB": 15102,
+        "WAEC": 4886,
+        "NECO": 1824,
+        "POST_UTME": 11,
+        "JUPEB": 367,
+        "IJMB": 202
+      }
+    },
+    {
+      "index": 8,
+      "path": "questions/past-question-bank-008.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-008.json",
+      "count": 24418,
+      "bytes": 31432279,
+      "sha256": "becc287feeeabfb893d9ad326c724400a8884bd4df7c64c7664699936dd4a2e0",
+      "examBodyCounts": {
+        "JAMB": 19876,
+        "WAEC": 3998,
+        "NECO": 567,
+        "POST_UTME": 5
+      }
+    },
+    {
+      "index": 9,
+      "path": "questions/past-question-bank-009.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-009.json",
+      "count": 21148,
+      "bytes": 31435796,
+      "sha256": "23bc10eb0d83d4f54eb39075c85e77957ce1c0b4d5c172020da80df7183a4eae",
+      "examBodyCounts": {
+        "JAMB": 11752,
+        "WAEC": 8128,
+        "NECO": 1291,
+        "POST_UTME": 245,
+        "BECE": 249
+      }
+    },
+    {
+      "index": 10,
+      "path": "questions/past-question-bank-010.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-010.json",
+      "count": 19969,
+      "bytes": 31437262,
+      "sha256": "5e280fc60819402cfc22e5cf07a9f8fa9c05f4a471d4eff21e182b5f930040f8",
+      "examBodyCounts": {
+        "JAMB": 14030,
+        "WAEC": 4416,
+        "NECO": 1783,
+        "POST_UTME": 60,
+        "JUPEB": 23,
+        "IJMB": 67
+      }
+    },
+    {
+      "index": 11,
+      "path": "questions/past-question-bank-011.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-011.json",
+      "count": 22402,
+      "bytes": 31433348,
+      "sha256": "3640687c9e093e3bf870e6e0c7dda15befcb2572f8aa5592a2ace03bedadcd73",
+      "examBodyCounts": {
+        "JAMB": 17935,
+        "WAEC": 3052,
+        "NECO": 507,
+        "POST_UTME": 384,
+        "JUPEB": 755,
+        "IJMB": 132,
+        "BECE": 239
+      }
+    },
+    {
+      "index": 12,
+      "path": "questions/past-question-bank-012.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-012.json",
+      "count": 21389,
+      "bytes": 31435145,
+      "sha256": "78b5b991c71e8a0e45b425b8a1243aedc48b51d33fdacc40437e4324e948a307",
+      "examBodyCounts": {
+        "JAMB": 14141,
+        "WAEC": 4879,
+        "NECO": 1933,
+        "POST_UTME": 81,
+        "JUPEB": 406,
+        "IJMB": 147
+      }
+    },
+    {
+      "index": 13,
+      "path": "questions/past-question-bank-013.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-013.json",
+      "count": 26232,
+      "bytes": 31430689,
+      "sha256": "338b84ba6b1ea26e67ae6739e4797269150a4f51bf9aff38854916c1900c51fb",
+      "examBodyCounts": {
+        "JAMB": 17900,
+        "WAEC": 6478,
+        "NECO": 1831,
+        "POST_UTME": 98,
+        "BECE": 1
+      }
+    },
+    {
+      "index": 14,
+      "path": "questions/past-question-bank-014.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-014.json",
+      "count": 23018,
+      "bytes": 31433159,
+      "sha256": "3487a05fb5d89581ebfdff1a1a7b3b20848104078da19157000a1600d0a1b993",
+      "examBodyCounts": {
+        "JAMB": 17261,
+        "WAEC": 2407,
+        "NECO": 2301,
+        "POST_UTME": 136,
+        "JUPEB": 614,
+        "IJMB": 322,
+        "BECE": 199
+      }
+    },
+    {
+      "index": 15,
+      "path": "questions/past-question-bank-015.json",
+      "url": "https://raw.githubusercontent.com/paulomobude-cell/exam-vault-pipeline/past-question-bank/past-question-bank/questions/past-question-bank-015.json",
+      "count": 12618,
+      "bytes": 15196769,
+      "sha256": "5bfcc4379b25df7919377c85c6297a673959a88ea6095a59c0e698558dd7e291",
+      "examBodyCounts": {
+        "JAMB": 7119,
+        "WAEC": 3926,
+        "NECO": 225,
+        "POST_UTME": 19,
+        "JUPEB": 602,
+        "IJMB": 397,
+        "BECE": 359
+      }
+    }
+  ]
+}
