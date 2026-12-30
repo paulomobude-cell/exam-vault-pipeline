@@ -1,13 +1,13 @@
 # 🔎 Capture Completeness Audit (Answer-Key Agnostic)
 
-* **Audited At:** `2026-12-30T23:36:20.229Z`
+* **Audited At:** `2026-12-30T23:48:28.695Z`
 * **Policy:** Answer keys and explanations are **not** required. Questions are audited strictly on stem integrity, option completeness, OCR health, and attached diagram/passage presence.
 
 ## Summary
 | Metric | Count |
 | :--- | ---: |
-| **Total Canonical Questions** | **1,370,752** |
-| **Capture Verified (Self-Contained)** | **1,354,788** |
+| **Total Canonical Questions** | **1,370,754** |
+| **Capture Verified (Self-Contained)** | **1,354,790** |
 | **Missing Diagram (needs WebP asset)** | 2,515 |
 | **Missing Passage (needs context)** | 281 |
 | **OCR Corrupted** | 12,585 |
@@ -27,7 +27,7 @@
 | **ECO** | 26,026 | 25,501 | 116 | 0 | 406 | 3 |
 | **CRS** | 21,485 | 21,483 | 2 | 0 | 0 | 0 |
 | **PHE** | 21,168 | 21,155 | 6 | 1 | 0 | 6 |
-| **COM** | 19,103 | 18,715 | 10 | 0 | 375 | 3 |
+| **COM** | 19,105 | 18,717 | 10 | 0 | 375 | 3 |
 | **GEO** | 18,490 | 18,312 | 176 | 0 | 0 | 2 |
 | **LIT** | 18,222 | 18,068 | 95 | 49 | 4 | 6 |
 | **FUR_MTH** | 17,514 | 17,247 | 254 | 0 | 13 | 0 |
