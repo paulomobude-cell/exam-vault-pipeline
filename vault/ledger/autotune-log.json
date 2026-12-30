@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-30T15:33:49.099Z",
+    "changes": [
+      "Hunted 9 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4,geonode).",
+      "Unlocked 7 cooled-down cursor(s) & rotated UA to #1."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-30T15:33:49.099Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 1,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Hunted 9 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4,geonode). | Unlocked 7 cooled-down cursor(s) & rotated UA to #1."
+    }
+  },
+  {
     "timestamp": "2026-12-30T15:16:06.916Z",
     "changes": [
       "Compacted cursor ledger (-262 completed/banned entries).",
@@ -2591,33 +2630,6 @@
         "public-classroom"
       ],
       "lastTuningAction": "Reset 92 zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection. | Rotated User-Agent pool index to #2 (3 blocked cursor(s)). | Re-queued 3 cooled-down cursor(s) (>=15m) from 'blocked' -> 'active'."
-    }
-  },
-  {
-    "timestamp": "2026-12-28T14:43:08.327Z",
-    "changes": [
-      "Rotated User-Agent pool index to #1 due to 3 blocked cursor(s).",
-      "Increased requestDelayMs backoff to 800ms.",
-      "Enabled direct Playwright Chromium bypass for adapter 'assure'.",
-      "Re-ordered adapter priority to [inbox -> assure -> passnownow -> github-datasets -> nigerian-scholars -> public-classroom] so unfinished sources drain first."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-28T14:43:08.327Z",
-      "userAgentIndex": 1,
-      "requestDelayMs": 800,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "assure",
-        "passnownow",
-        "github-datasets",
-        "nigerian-scholars",
-        "public-classroom"
-      ],
-      "lastTuningAction": "Rotated User-Agent pool index to #1 due to 3 blocked cursor(s). | Increased requestDelayMs backoff to 800ms. | Enabled direct Playwright Chromium bypass for adapter 'assure'. | Re-ordered adapter priority to [inbox -> assure -> passnownow -> github-datasets -> nigerian-scholars -> public-classroom] so unfinished sources drain first."
     }
   }
 ]

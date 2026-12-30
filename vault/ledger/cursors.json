@@ -719,9 +719,9 @@
     "nextPage": 4,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-30T14:54:00.046Z",
-    "nextRetryAfter": "2026-12-30T15:24:00.041Z",
-    "lastError": "wayback_paused:cdx_error:TypeError: fetch failed"
+    "updatedAt": "2026-12-30T15:34:13.858Z",
+    "nextRetryAfter": "2026-12-30T16:04:13.853Z",
+    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout"
   },
   {
     "cursorKey": "wayback:myschool-mth",
@@ -732,11 +732,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "cdx_error:TypeError: fetch failed",
+    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T15:24:00.042Z",
-    "updatedAt": "2026-12-30T14:54:00.042Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-30T17:34:13.853Z",
+    "updatedAt": "2026-12-30T15:34:13.853Z"
   },
   {
     "cursorKey": "wayback:myschool-chm",
@@ -746,9 +746,9 @@
     "nextPage": 2,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-30T14:54:00.046Z",
-    "nextRetryAfter": "2026-12-30T15:24:00.041Z",
-    "lastError": "wayback_paused:cdx_error:TypeError: fetch failed"
+    "updatedAt": "2026-12-30T15:34:13.858Z",
+    "nextRetryAfter": "2026-12-30T16:04:13.853Z",
+    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout"
   },
   {
     "cursorKey": "wayback:myschool-eco",
@@ -758,9 +758,9 @@
     "nextPage": 2,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-30T14:54:00.046Z",
-    "nextRetryAfter": "2026-12-30T15:24:00.041Z",
-    "lastError": "wayback_paused:cdx_error:TypeError: fetch failed"
+    "updatedAt": "2026-12-30T15:34:13.858Z",
+    "nextRetryAfter": "2026-12-30T16:04:13.853Z",
+    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout"
   },
   {
     "cursorKey": "gh:ThinkRight:jamb-insider",
@@ -1103,10 +1103,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T14:51:08.178Z"
+    "status": "blocked",
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-30T23:41:07.330Z",
+    "updatedAt": "2026-12-30T15:41:07.330Z"
   },
   {
     "cursorKey": "gh-disc-repo:SeniorKhalid/PrepMasterNG:__ALL__",
@@ -7211,9 +7211,9 @@
     "totalHarvested": 88,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T15:23:47.738Z",
-    "updatedAt": "2026-12-30T14:53:47.738Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-30T17:33:50.352Z",
+    "updatedAt": "2026-12-30T15:33:50.352Z"
   },
   {
     "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
@@ -8353,9 +8353,9 @@
     "status": "blocked",
     "gapStrikes": 1,
     "zeroYieldPages": 1,
-    "updatedAt": "2026-12-30T14:54:00.046Z",
-    "nextRetryAfter": "2026-12-30T15:24:00.041Z",
-    "lastError": "wayback_paused:cdx_error:TypeError: fetch failed"
+    "updatedAt": "2026-12-30T15:34:13.858Z",
+    "nextRetryAfter": "2026-12-30T16:04:13.853Z",
+    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout"
   },
   {
     "cursorKey": "classroom-api-v2:hausa:full",
@@ -9468,11 +9468,10 @@
     "examBody": "NECO",
     "nextPage": 1,
     "totalHarvested": 0,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T15:28:09.866Z",
-    "updatedAt": "2026-12-30T14:58:09.866Z"
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T15:34:19.515Z"
   },
   {
     "cursorKey": "global:global-mmlu-nigeria:ha:test:0",
@@ -9762,5 +9761,506 @@
     "totalHarvested": 14037,
     "status": "completed",
     "updatedAt": "2026-12-30T15:21:36.206Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:mathematics",
+    "source": "public-classroom",
+    "subjectCode": "MTH",
+    "examBody": "NECO",
+    "nextPage": 36,
+    "totalHarvested": 179,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T15:35:29.790Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:physics",
+    "source": "public-classroom",
+    "subjectCode": "PHY",
+    "examBody": "NECO",
+    "nextPage": 65,
+    "totalHarvested": 322,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T15:36:30.819Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:chemistry",
+    "source": "public-classroom",
+    "subjectCode": "CHM",
+    "examBody": "NECO",
+    "nextPage": 34,
+    "totalHarvested": 168,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T15:37:00.548Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:biology",
+    "source": "public-classroom",
+    "subjectCode": "BIO",
+    "examBody": "NECO",
+    "nextPage": 71,
+    "totalHarvested": 351,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T15:38:06.288Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:economics",
+    "source": "public-classroom",
+    "subjectCode": "ECO",
+    "examBody": "NECO",
+    "nextPage": 38,
+    "totalHarvested": 185,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T16:10:28.053Z",
+    "updatedAt": "2026-12-30T15:40:28.053Z"
+  },
+  {
+    "cursorKey": "global:global-mmlu-africa:ny:test:3",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 4,
+    "totalHarvested": 14037,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:37.685Z"
+  },
+  {
+    "cursorKey": "global:global-mmlu-africa:sn:test:4",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 4,
+    "totalHarvested": 14037,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:41.684Z"
+  },
+  {
+    "cursorKey": "global:global-mmlu-africa:so:test:5",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 4,
+    "totalHarvested": 14037,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:45.974Z"
+  },
+  {
+    "cursorKey": "global-ds:global-mmlu-africa:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 1,
+    "totalHarvested": 6,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:45.975Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:swa:dev:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:46.998Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:swa:test:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:47.574Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:swa:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:48.013Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:amh:dev:3",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:48.450Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:amh:test:4",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 499,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:49.215Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:amh:validation:5",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:49.607Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:ewe:dev:6",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:50.186Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:ewe:test:7",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:50.695Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:ewe:validation:8",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:51.118Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:kin:dev:9",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:51.724Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:kin:test:10",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:52.248Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:kin:validation:11",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:52.701Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:lin:dev:12",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:53.313Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:lin:test:13",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:53.849Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:lin:validation:14",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:54.295Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:lug:dev:15",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:54.925Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:lug:test:16",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:55.437Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:lug:validation:17",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:55.891Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:orm:dev:18",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:56.434Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:orm:test:19",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:56.913Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:orm:validation:20",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:57.376Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:sna:dev:21",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:57.938Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:sna:test:22",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:58.449Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:sna:validation:23",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:58.914Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:sot:dev:24",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:40:59.490Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:sot:test:25",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:00.011Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:sot:validation:26",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:00.450Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:twi:dev:27",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:01.005Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:twi:test:28",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:01.541Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:twi:validation:29",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:02.010Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:wol:dev:30",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:02.607Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:wol:test:31",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:03.381Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:wol:validation:32",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:03.836Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:xho:dev:33",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:04.444Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:xho:test:34",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 499,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:04.959Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:xho:validation:35",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:05.389Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:zul:dev:36",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:05.980Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:zul:test:37",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:06.481Z"
+  },
+  {
+    "cursorKey": "global:afrimmlu-africa:zul:validation:38",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 83,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:07.224Z"
+  },
+  {
+    "cursorKey": "global-ds:afrimmlu-africa:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 1,
+    "totalHarvested": 39,
+    "status": "completed",
+    "updatedAt": "2026-12-30T15:41:07.226Z"
   }
 ]
