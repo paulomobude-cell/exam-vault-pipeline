@@ -2,9 +2,9 @@
   "myschool.ng": {
     "host": "myschool.ng",
     "consecutiveWafBlocks": 1,
-    "totalWafBlocks": 10,
-    "openUntilEpochMs": 1798595735692,
-    "updatedAt": "2026-12-30T01:21:37.506Z",
+    "totalWafBlocks": 11,
+    "openUntilEpochMs": 1798602975023,
+    "updatedAt": "2026-12-30T03:24:16.214Z",
     "lastStatus": 403,
     "lastReason": "tripped_after_2_blocks"
   },
@@ -22,7 +22,7 @@
     "consecutiveWafBlocks": 0,
     "totalWafBlocks": 0,
     "openUntilEpochMs": 0,
-    "updatedAt": "2026-12-30T01:39:08.890Z",
+    "updatedAt": "2026-12-30T03:22:37.277Z",
     "lastStatus": 200,
     "lastReason": "ok"
   }

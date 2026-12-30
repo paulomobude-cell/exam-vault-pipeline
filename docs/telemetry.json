@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T01:39:55.770Z",
+  "updatedAt": "2026-12-30T03:25:04.586Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1237475,
-    "withAnswerKey": 880558,
+    "canonicalQuestions": 1237476,
+    "withAnswerKey": 880559,
     "keyConflicts": 105635,
     "missingKey": 356917,
-    "totalAppearances": 1708714,
-    "deduplicatedClonesSaved": 471239,
+    "totalAppearances": 1709034,
+    "deduplicatedClonesSaved": 471558,
     "passages": 173571,
     "diagramAssets": 8451,
     "sqlBatchFiles": 333
   },
   "byExamBody": {
     "JAMB": 424067,
-    "WAEC": 146303,
+    "WAEC": 146623,
     "NECO": 31697,
     "POST_UTME": 1726,
     "MMLU": 131454,
@@ -169,18 +169,18 @@
       "appearances": 9113
     },
     {
+      "subjectCode": "CIV",
+      "canonical": 3920,
+      "withAnswerKey": 2952,
+      "keyConflicts": 0,
+      "appearances": 7090
+    },
+    {
       "subjectCode": "SOC",
       "canonical": 5959,
       "withAnswerKey": 4680,
       "keyConflicts": 0,
       "appearances": 6819
-    },
-    {
-      "subjectCode": "CIV",
-      "canonical": 3919,
-      "withAnswerKey": 2951,
-      "keyConflicts": 0,
-      "appearances": 6770
     },
     {
       "subjectCode": "FRE",
@@ -6586,10 +6586,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:30:35.700Z"
+      "updatedAt": "2026-12-30T03:23:59.875Z"
     },
     {
       "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6598,10 +6598,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:30:35.700Z"
+      "updatedAt": "2026-12-30T03:24:01.105Z"
     },
     {
       "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7450,10 +7450,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:30:35.700Z"
+      "updatedAt": "2026-12-30T03:24:02.311Z"
     },
     {
       "cursorKey": "classroom-api:english-language:y2026",
@@ -8808,10 +8808,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:30:35.700Z"
+      "updatedAt": "2026-12-30T03:23:56.137Z"
     },
     {
       "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8820,10 +8820,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:30:35.700Z"
+      "updatedAt": "2026-12-30T03:23:57.343Z"
     },
     {
       "cursorKey": "classroom-api-v2:home-management:full",
@@ -8832,10 +8832,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:30:35.700Z"
+      "updatedAt": "2026-12-30T03:23:58.597Z"
     },
     {
       "cursorKey": "classroom-api:chemistry:y2026",
@@ -9832,12 +9832,12 @@
       "source": "public-classroom",
       "subjectCode": "CIV",
       "examBody": "JAMB",
-      "nextPage": 59,
-      "totalHarvested": 290,
+      "nextPage": 123,
+      "totalHarvested": 610,
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T01:51:37.388Z",
-      "updatedAt": "2026-12-30T01:21:37.388Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T05:24:16.219Z",
+      "updatedAt": "2026-12-30T03:24:16.219Z"
     },
     {
       "cursorKey": "classroom-api:further-mathematics:y2026",
@@ -9846,13 +9846,23 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T01:51:39.007Z",
-      "updatedAt": "2026-12-30T01:21:39.007Z"
+      "updatedAt": "2026-12-30T03:22:32.127Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52669443903_1",
+      "source": "all",
+      "itemsFetched": 320,
+      "newCanonical": 1,
+      "clonesLinked": 319,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T03:24:50.232Z"
+    },
     {
       "runId": "gh_52655385310_1",
       "source": "all",
@@ -10092,16 +10102,6 @@
       "keyConflicts": 6165,
       "status": "continuing",
       "timestamp": "2026-12-29T19:13:56.203Z"
-    },
-    {
-      "runId": "gh_52591502977_1",
-      "source": "all",
-      "itemsFetched": 54991,
-      "newCanonical": 52205,
-      "clonesLinked": 2786,
-      "keyConflicts": 296,
-      "status": "continuing",
-      "timestamp": "2026-12-29T19:03:48.559Z"
     }
   ]
 }
