@@ -3171,6 +3171,13 @@
     "stemPreview": "Study the map of the Jada district and use it to answer this question"
   },
   {
+    "id": "q_geo_553b894f-13c",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Economics: balance of trade calculation",
+    "stemPreview": "A trade officer computed the balance of trade for Nigeria last year from visible trade figures: total exports of goods were 480.5 billion na"
+  },
+  {
     "id": "q_geo_6a9acb23-b9d",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",

@@ -4108,6 +4108,19 @@
     "stemPreview": "Which of the following indices is most commonly used as a direct measure of a country's level of development?"
   },
   {
+    "id": "q_geo_553b894f-13c",
+    "currentSubjectCode": "GEO",
+    "targetSubjectId": "cmve6bxhw025x2qqax0d9k7i7",
+    "targetSubjectName": "Economics",
+    "targetSubjectSlug": "economics",
+    "targetTopicId": "cmve6bxvg02cn2qqapftg02oo",
+    "targetTopicTitle": "International Trade",
+    "targetSubTopicId": "cmve6bxvp02cr2qqapgjjqk0h",
+    "targetSubTopicTitle": "Balance of trade and balance of payments: problems and corrective measures",
+    "note": "Economics: balance of trade calculation",
+    "stemPreview": "A trade officer computed the balance of trade for Nigeria last year from visible trade figures: total exports of goods were 480.5 billion na"
+  },
+  {
     "id": "q_geo_804bad0a-1ac",
     "currentSubjectCode": "GEO",
     "targetSubjectId": "cmve6bylo02mg2qqa4jnsdhhg",
