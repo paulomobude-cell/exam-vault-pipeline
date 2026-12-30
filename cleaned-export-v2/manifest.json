@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 26927,
-    "remainingToLabelObj": 134519,
+    "manuallyLabeledObj": 27127,
+    "remainingToLabelObj": 134319,
     "wrongSubjectFlags": 840,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 27024,
-    "remainingToLabelTotal": 142166,
+    "manuallyLabeledTotal": 27224,
+    "remainingToLabelTotal": 141966,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -239,12 +239,12 @@
         "batches/ECO-batch-004.json"
       ],
       "brokenQuarantined": 51,
-      "manuallyLabeledObj": 150,
-      "remainingToLabelObj": 7717,
+      "manuallyLabeledObj": 350,
+      "remainingToLabelObj": 7517,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 103,
-      "manuallyLabeledTotal": 150,
-      "remainingToLabelTotal": 7820
+      "manuallyLabeledTotal": 350,
+      "remainingToLabelTotal": 7620
     },
     {
       "subjectCode": "ACC",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-30T21:03:40.339413+00:00"
+  "updatedAt": "2026-12-30T21:41:02.371329+00:00"
 }
