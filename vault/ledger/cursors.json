@@ -9542,9 +9542,9 @@
     "totalHarvested": 2,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T20:53:22.136Z",
-    "updatedAt": "2026-12-30T20:23:22.136Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-30T22:59:18.443Z",
+    "updatedAt": "2026-12-30T20:59:18.443Z"
   },
   {
     "cursorKey": "wayback:myschool-phy",
@@ -11497,5 +11497,33 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-30T21:21:50.461Z",
     "updatedAt": "2026-12-30T20:51:50.461Z"
+  },
+  {
+    "cursorKey": "wayback:nigerianscholars-pq",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "zeroYieldPages": 0,
+    "gapStrikes": 0,
+    "lastError": "cdx_error:TypeError: fetch failed",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T21:29:30.798Z",
+    "updatedAt": "2026-12-30T20:59:30.798Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-y2025:government",
+    "source": "public-classroom",
+    "subjectCode": "GOV",
+    "examBody": "WAEC",
+    "nextPage": 11,
+    "totalHarvested": 50,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T21:31:48.049Z",
+    "updatedAt": "2026-12-30T21:01:48.049Z"
   }
 ]

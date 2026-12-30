@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T20:52:47.268Z",
+  "updatedAt": "2026-12-30T21:02:26.654Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1370474,
-    "withAnswerKey": 1009999,
-    "keyConflicts": 102279,
+    "canonicalQuestions": 1370478,
+    "withAnswerKey": 1010003,
+    "keyConflicts": 102261,
     "missingKey": 360475,
-    "totalAppearances": 1906799,
-    "deduplicatedClonesSaved": 536325,
+    "totalAppearances": 1906849,
+    "deduplicatedClonesSaved": 536371,
     "passages": 173571,
     "diagramAssets": 8473,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462067,
-    "WAEC": 153548,
+    "WAEC": 153598,
     "NECO": 33621,
     "POST_UTME": 1726,
     "MMLU": 270574,
@@ -81,10 +81,10 @@
     },
     {
       "subjectCode": "GOV",
-      "canonical": 44387,
-      "withAnswerKey": 41584,
+      "canonical": 44391,
+      "withAnswerKey": 41588,
       "keyConflicts": 0,
-      "appearances": 80677
+      "appearances": 80727
     },
     {
       "subjectCode": "ECO",
@@ -9813,9 +9813,9 @@
       "totalHarvested": 2,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T20:53:22.136Z",
-      "updatedAt": "2026-12-30T20:23:22.136Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T22:59:18.443Z",
+      "updatedAt": "2026-12-30T20:59:18.443Z"
     },
     {
       "cursorKey": "wayback:myschool-phy",
@@ -11768,9 +11768,47 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T21:21:50.461Z",
       "updatedAt": "2026-12-30T20:51:50.461Z"
+    },
+    {
+      "cursorKey": "wayback:nigerianscholars-pq",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "zeroYieldPages": 0,
+      "gapStrikes": 0,
+      "lastError": "cdx_error:TypeError: fetch failed",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T21:29:30.798Z",
+      "updatedAt": "2026-12-30T20:59:30.798Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-y2025:government",
+      "source": "public-classroom",
+      "subjectCode": "GOV",
+      "examBody": "WAEC",
+      "nextPage": 11,
+      "totalHarvested": 50,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T21:31:48.049Z",
+      "updatedAt": "2026-12-30T21:01:48.049Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52837968373_1",
+      "source": "all",
+      "itemsFetched": 50,
+      "newCanonical": 4,
+      "clonesLinked": 46,
+      "keyConflicts": 20,
+      "status": "continuing",
+      "timestamp": "2026-12-30T21:02:17.241Z"
+    },
     {
       "runId": "gh_52836158966_1",
       "source": "all",
@@ -12010,16 +12048,6 @@
       "keyConflicts": 605,
       "status": "continuing",
       "timestamp": "2026-12-30T15:41:36.295Z"
-    },
-    {
-      "runId": "gh_52777185761_1",
-      "source": "all",
-      "itemsFetched": 57966,
-      "newCanonical": 34213,
-      "clonesLinked": 11249,
-      "keyConflicts": 6975,
-      "status": "continuing",
-      "timestamp": "2026-12-30T15:22:21.576Z"
     }
   ]
 }
