@@ -1,0 +1,132 @@
+name: Export Past Question Bank (Nigerian Exams)
+
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "Target branch for JSON shards + diagram assets"
+        required: true
+        default: "past-question-bank"
+        type: string
+      release_tag:
+        description: "GitHub Release tag for the compressed bundle"
+        required: true
+        default: "past-question-bank"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: past-question-bank-export
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      EXPORT_BRANCH: ${{ inputs.branch }}
+      RELEASE_TAG: ${{ inputs.release_tag }}
+
+    steps:
+      - name: Checkout vault snapshot
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22.14.0"
+
+      - name: Export Nigerian past questions, JSON shards & diagrams
+        run: |
+          node scripts/export-past-question-bank.mjs \
+            --out past-question-bank \
+            --branch "$EXPORT_BRANCH" \
+            --release-tag "$RELEASE_TAG"
+
+      - name: Validate export files
+        run: |
+          node - <<'EOF'
+          const fs = require("fs");
+          const path = require("path");
+          const dir = "past-question-bank";
+          const manifest = JSON.parse(fs.readFileSync(path.join(dir, "manifest.json"), "utf8"));
+          let total = 0;
+          for (const s of manifest.shards) {
+            const full = path.join(dir, s.path);
+            const stat = fs.statSync(full);
+            if (stat.size > 95 * 1024 * 1024) throw new Error(`Shard too large for GitHub: ${s.path} (${stat.size})`);
+            const buf = fs.readFileSync(full);
+            const arr = JSON.parse(buf.toString("utf8"));
+            if (!Array.isArray(arr) || arr.length !== s.count) throw new Error(`Shard count mismatch: ${s.path}`);
+            total += arr.length;
+          }
+          if (total !== manifest.totals.canonicalQuestions) {
+            throw new Error(`Question total mismatch: ${total} !== ${manifest.totals.canonicalQuestions}`);
+          }
+          console.log(`[Validate] OK: ${total} canonical questions across ${manifest.shards.length} shards; ${manifest.totals.diagramFiles} diagrams`);
+          EOF
+          du -sh past-question-bank past-question-bank/questions past-question-bank/diagrams
+
+      - name: Publish export branch
+        run: |
+          git config user.name "exam-vault-bot"
+          git config user.email "actions@github.com"
+          git checkout -B "$EXPORT_BRANCH"
+          git add past-question-bank
+          git commit -m "data(past-question-bank): Nigerian exam questions + diagram assets export"
+          git push --force origin "HEAD:refs/heads/$EXPORT_BRANCH"
+          echo "EXPORT_COMMIT=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+
+      - name: Build compressed release bundle
+        run: |
+          zip -r -6 -q past-question-bank.zip past-question-bank
+          ls -lh past-question-bank.zip
+
+      - name: Publish compressed GitHub Release asset
+        run: |
+          MANIFEST_URL="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${EXPORT_BRANCH}/past-question-bank/manifest.json"
+          TREE_URL="https://github.com/${GITHUB_REPOSITORY}/tree/${EXPORT_BRANCH}/past-question-bank"
+          ASSET_URL="https://github.com/${GITHUB_REPOSITORY}/releases/download/${RELEASE_TAG}/past-question-bank.zip"
+          cat > release-notes.md <<EOF
+          # Past Question Bank — Nigerian Exams
+
+          Deterministic export of Nigerian exam questions, Nigerian appearances, and diagram assets from the Exam Vault.
+
+          - **Manifest (direct JSON):** ${MANIFEST_URL}
+          - **Browse shards and diagrams:** ${TREE_URL}
+          - **Compressed bundle:** \`past-question-bank.zip\` (direct link: ${ASSET_URL})
+
+          Contents: JSON array shards under \`past-question-bank/questions/\`, manifest with per-shard SHA-256 hashes and direct links, and referenced WebP diagram assets under \`past-question-bank/diagrams/\`.
+          EOF
+          if gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload "$RELEASE_TAG" past-question-bank.zip --repo "$GITHUB_REPOSITORY" --clobber
+            gh release edit "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --notes-file release-notes.md --title "Past Question Bank (Nigerian Exams)"
+          else
+            gh release create "$RELEASE_TAG" past-question-bank.zip \
+              --repo "$GITHUB_REPOSITORY" \
+              --title "Past Question Bank (Nigerian Exams)" \
+              --notes-file release-notes.md \
+              --target "$EXPORT_COMMIT"
+          fi
+
+      - name: Write job summary
+        if: always()
+        run: |
+          {
+            echo "### Past Question Bank export"
+            echo ""
+            echo "- **Branch:** \`${EXPORT_BRANCH}\`"
+            echo "- **Manifest:** https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${EXPORT_BRANCH}/past-question-bank/manifest.json"
+            echo "- **Compressed release asset:** https://github.com/${GITHUB_REPOSITORY}/releases/download/${RELEASE_TAG}/past-question-bank.zip"
+            if [ -f past-question-bank/.export-summary.json ]; then
+              echo ""
+              echo '```json'
+              cat past-question-bank/.export-summary.json
+              echo '```'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
