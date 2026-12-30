@@ -6317,10 +6317,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T00:50:02.084Z"
+    "updatedAt": "2026-12-30T01:21:15.481Z"
   },
   {
     "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6329,10 +6329,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T00:50:02.084Z"
+    "updatedAt": "2026-12-30T01:21:17.150Z"
   },
   {
     "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7181,10 +7181,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T00:50:02.084Z"
+    "updatedAt": "2026-12-30T01:21:18.800Z"
   },
   {
     "cursorKey": "classroom-api:english-language:y2026",
@@ -8539,10 +8539,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T00:50:02.084Z"
+    "updatedAt": "2026-12-30T01:21:11.296Z"
   },
   {
     "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8551,10 +8551,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T00:50:02.084Z"
+    "updatedAt": "2026-12-30T01:21:12.619Z"
   },
   {
     "cursorKey": "classroom-api-v2:home-management:full",
@@ -8563,10 +8563,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T00:50:02.084Z"
+    "updatedAt": "2026-12-30T01:21:14.148Z"
   },
   {
     "cursorKey": "classroom-api:chemistry:y2026",
@@ -9501,12 +9501,12 @@
     "source": "public-classroom",
     "subjectCode": "GEO",
     "examBody": "JAMB",
-    "nextPage": 11,
-    "totalHarvested": 50,
-    "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T01:11:39.929Z",
-    "updatedAt": "2026-12-30T00:41:39.929Z"
+    "nextPage": 16,
+    "totalHarvested": 80,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T01:21:20.829Z"
   },
   {
     "cursorKey": "global:drop:default:validation:1",
@@ -9533,9 +9533,53 @@
     "source": "global-exams",
     "subjectCode": "MULTI",
     "examBody": "RACE",
-    "nextPage": 19,
-    "totalHarvested": 60571,
-    "status": "active",
-    "updatedAt": "2026-12-30T01:09:44.208Z"
+    "nextPage": 28,
+    "totalHarvested": 86819,
+    "status": "completed",
+    "updatedAt": "2026-12-30T01:20:25.514Z"
+  },
+  {
+    "cursorKey": "global:squad-v2:squad_v2:validation:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 4,
+    "totalHarvested": 5928,
+    "status": "completed",
+    "updatedAt": "2026-12-30T01:20:34.191Z"
+  },
+  {
+    "cursorKey": "global-ds:squad-v2:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 1,
+    "totalHarvested": 2,
+    "status": "completed",
+    "updatedAt": "2026-12-30T01:20:34.194Z"
+  },
+  {
+    "cursorKey": "classroom-api:civic-education:y2026",
+    "source": "public-classroom",
+    "subjectCode": "CIV",
+    "examBody": "JAMB",
+    "nextPage": 59,
+    "totalHarvested": 290,
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T01:51:37.388Z",
+    "updatedAt": "2026-12-30T01:21:37.388Z"
+  },
+  {
+    "cursorKey": "classroom-api:further-mathematics:y2026",
+    "source": "public-classroom",
+    "subjectCode": "FUR_MTH",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T01:51:39.007Z",
+    "updatedAt": "2026-12-30T01:21:39.007Z"
   }
 ]

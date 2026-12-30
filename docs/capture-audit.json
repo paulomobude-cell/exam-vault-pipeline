@@ -1,19 +1,19 @@
 {
-  "auditedAt": "2026-12-30T01:10:43.723Z",
-  "totalCanonicalQuestions": 1205345,
-  "captureVerified": 1192542,
-  "missingDiagram": 2417,
+  "auditedAt": "2026-12-30T01:22:18.734Z",
+  "totalCanonicalQuestions": 1237475,
+  "captureVerified": 1224654,
+  "missingDiagram": 2418,
   "missingPassage": 260,
-  "ocrCorrupted": 9595,
+  "ocrCorrupted": 9612,
   "incompleteOptions": 531,
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "total": 364735,
-      "captureVerified": 363591,
-      "missingDiagram": 38,
+      "total": 396865,
+      "captureVerified": 395703,
+      "missingDiagram": 39,
       "missingPassage": 200,
-      "ocrCorrupted": 609,
+      "ocrCorrupted": 626,
       "incompleteOptions": 297
     },
     {

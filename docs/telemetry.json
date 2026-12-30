@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-30T01:10:54.778Z",
+  "updatedAt": "2026-12-30T01:22:35.121Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1205345,
+    "canonicalQuestions": 1237475,
     "withAnswerKey": 880558,
-    "keyConflicts": 107830,
-    "missingKey": 324787,
-    "totalAppearances": 1676218,
-    "deduplicatedClonesSaved": 470873,
-    "passages": 166794,
+    "keyConflicts": 107836,
+    "missingKey": 356917,
+    "totalAppearances": 1708714,
+    "deduplicatedClonesSaved": 471239,
+    "passages": 173571,
     "diagramAssets": 8451,
-    "sqlBatchFiles": 327
+    "sqlBatchFiles": 333
   },
   "byExamBody": {
-    "JAMB": 424037,
-    "WAEC": 146013,
+    "JAMB": 424067,
+    "WAEC": 146303,
     "NECO": 31697,
     "POST_UTME": 1726,
     "MMLU": 131454,
     "A_LEVEL": 468,
-    "RACE": 299368,
+    "RACE": 331544,
     "BECE": 1570,
     "SCIQ": 13679,
     "ARC": 23708,
@@ -37,10 +37,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 364735,
+      "canonical": 396865,
       "withAnswerKey": 222967,
       "keyConflicts": 0,
-      "appearances": 461460
+      "appearances": 493636
     },
     {
       "subjectCode": "BIO",
@@ -103,7 +103,7 @@
       "canonical": 14897,
       "withAnswerKey": 12887,
       "keyConflicts": 0,
-      "appearances": 37175
+      "appearances": 37205
     },
     {
       "subjectCode": "COM",
@@ -180,7 +180,7 @@
       "canonical": 3919,
       "withAnswerKey": 2951,
       "keyConflicts": 0,
-      "appearances": 6480
+      "appearances": 6770
     },
     {
       "subjectCode": "FRE",
@@ -6586,10 +6586,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:50:02.084Z"
+      "updatedAt": "2026-12-30T01:21:15.481Z"
     },
     {
       "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6598,10 +6598,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:50:02.084Z"
+      "updatedAt": "2026-12-30T01:21:17.150Z"
     },
     {
       "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7450,10 +7450,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:50:02.084Z"
+      "updatedAt": "2026-12-30T01:21:18.800Z"
     },
     {
       "cursorKey": "classroom-api:english-language:y2026",
@@ -8808,10 +8808,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:50:02.084Z"
+      "updatedAt": "2026-12-30T01:21:11.296Z"
     },
     {
       "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8820,10 +8820,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:50:02.084Z"
+      "updatedAt": "2026-12-30T01:21:12.619Z"
     },
     {
       "cursorKey": "classroom-api-v2:home-management:full",
@@ -8832,10 +8832,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:50:02.084Z"
+      "updatedAt": "2026-12-30T01:21:14.148Z"
     },
     {
       "cursorKey": "classroom-api:chemistry:y2026",
@@ -9770,12 +9770,12 @@
       "source": "public-classroom",
       "subjectCode": "GEO",
       "examBody": "JAMB",
-      "nextPage": 11,
-      "totalHarvested": 50,
-      "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T01:11:39.929Z",
-      "updatedAt": "2026-12-30T00:41:39.929Z"
+      "nextPage": 16,
+      "totalHarvested": 80,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T01:21:20.829Z"
     },
     {
       "cursorKey": "global:drop:default:validation:1",
@@ -9802,13 +9802,67 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "RACE",
-      "nextPage": 19,
-      "totalHarvested": 60571,
-      "status": "active",
-      "updatedAt": "2026-12-30T01:09:44.208Z"
+      "nextPage": 28,
+      "totalHarvested": 86819,
+      "status": "completed",
+      "updatedAt": "2026-12-30T01:20:25.514Z"
+    },
+    {
+      "cursorKey": "global:squad-v2:squad_v2:validation:1",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "RACE",
+      "nextPage": 4,
+      "totalHarvested": 5928,
+      "status": "completed",
+      "updatedAt": "2026-12-30T01:20:34.191Z"
+    },
+    {
+      "cursorKey": "global-ds:squad-v2:__ALL__",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "RACE",
+      "nextPage": 1,
+      "totalHarvested": 2,
+      "status": "completed",
+      "updatedAt": "2026-12-30T01:20:34.194Z"
+    },
+    {
+      "cursorKey": "classroom-api:civic-education:y2026",
+      "source": "public-classroom",
+      "subjectCode": "CIV",
+      "examBody": "JAMB",
+      "nextPage": 59,
+      "totalHarvested": 290,
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T01:51:37.388Z",
+      "updatedAt": "2026-12-30T01:21:37.388Z"
+    },
+    {
+      "cursorKey": "classroom-api:further-mathematics:y2026",
+      "source": "public-classroom",
+      "subjectCode": "FUR_MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T01:51:39.007Z",
+      "updatedAt": "2026-12-30T01:21:39.007Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52652460728_1",
+      "source": "all",
+      "itemsFetched": 32496,
+      "newCanonical": 32130,
+      "clonesLinked": 366,
+      "keyConflicts": 6,
+      "status": "continuing",
+      "timestamp": "2026-12-30T01:22:18.743Z"
+    },
     {
       "runId": "gh_52651098322_1",
       "source": "all",
@@ -10048,16 +10102,6 @@
       "keyConflicts": 15520,
       "status": "continuing",
       "timestamp": "2026-12-29T18:50:53.762Z"
-    },
-    {
-      "runId": "gh_52588168718_1",
-      "source": "all",
-      "itemsFetched": 57280,
-      "newCanonical": 42353,
-      "clonesLinked": 14927,
-      "keyConflicts": 10854,
-      "status": "continuing",
-      "timestamp": "2026-12-29T18:44:36.351Z"
     }
   ]
 }
