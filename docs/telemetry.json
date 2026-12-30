@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T19:57:50.777Z",
+  "updatedAt": "2026-12-30T20:05:29.619Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370270,
     "withAnswerKey": 1009959,
-    "keyConflicts": 105379,
+    "keyConflicts": 104860,
     "missingKey": 360311,
     "totalAppearances": 1904142,
     "deduplicatedClonesSaved": 533872,
@@ -989,10 +989,13 @@
       "examBody": "MULTI",
       "nextPage": 4,
       "totalHarvested": 0,
+      "zeroYieldPages": 0,
+      "gapStrikes": 0,
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "updatedAt": "2026-12-30T19:26:59.010Z",
-      "nextRetryAfter": "2026-12-30T19:57:09.673Z",
-      "lastError": "wayback_paused:replay_rate_limited"
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T20:33:25.089Z",
+      "updatedAt": "2026-12-30T20:03:25.089Z"
     },
     {
       "cursorKey": "wayback:myschool-mth",
@@ -8631,9 +8634,9 @@
       "status": "blocked",
       "gapStrikes": 1,
       "zeroYieldPages": 1,
-      "updatedAt": "2026-12-30T19:26:59.010Z",
-      "nextRetryAfter": "2026-12-30T19:57:09.673Z",
-      "lastError": "wayback_paused:replay_rate_limited"
+      "updatedAt": "2026-12-30T20:03:25.094Z",
+      "nextRetryAfter": "2026-12-30T20:33:25.089Z",
+      "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout"
     },
     {
       "cursorKey": "classroom-api-v2:hausa:full",
@@ -10638,11 +10641,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "wayback_paused:replay_rate_limited",
+      "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T19:57:09.673Z",
-      "updatedAt": "2026-12-30T19:26:59.010Z"
+      "nextRetryAfter": "2026-12-30T20:33:25.089Z",
+      "updatedAt": "2026-12-30T20:03:25.094Z"
     },
     {
       "cursorKey": "gh-code-search:neco-question-options",
@@ -11093,9 +11096,9 @@
       "totalHarvested": 30,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T19:56:49.173Z",
-      "updatedAt": "2026-12-30T19:26:49.173Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T22:03:02.961Z",
+      "updatedAt": "2026-12-30T20:03:02.961Z"
     },
     {
       "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/social-studies-2020.json",
@@ -11367,9 +11370,32 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T20:26:55.822Z",
       "updatedAt": "2026-12-30T19:56:55.822Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:agricultural-science",
+      "source": "public-classroom",
+      "subjectCode": "AGR",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T20:34:57.491Z",
+      "updatedAt": "2026-12-30T20:04:57.491Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52828754085_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T20:05:21.225Z"
+    },
     {
       "runId": "gh_52827128933_1",
       "source": "all",
@@ -11609,16 +11635,6 @@
       "keyConflicts": 10,
       "status": "continuing",
       "timestamp": "2026-12-30T11:16:57.883Z"
-    },
-    {
-      "runId": "gh_52672256575_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T03:43:24.480Z"
     }
   ]
 }
