@@ -1,5 +1,15 @@
 [
   {
+    "runId": "gh_52824052861_1",
+    "source": "all",
+    "itemsFetched": 290,
+    "newCanonical": 0,
+    "clonesLinked": 290,
+    "keyConflicts": 0,
+    "status": "continuing",
+    "timestamp": "2026-12-30T19:40:17.961Z"
+  },
+  {
     "runId": "gh_52822586326_1",
     "source": "all",
     "itemsFetched": 25,
@@ -988,15 +998,5 @@
     "keyConflicts": 0,
     "status": "continuing",
     "timestamp": "2026-12-29T09:43:05.871Z"
-  },
-  {
-    "runId": "gh_52493035109_1",
-    "source": "all",
-    "itemsFetched": 40,
-    "newCanonical": 32,
-    "clonesLinked": 8,
-    "keyConflicts": 3,
-    "status": "continuing",
-    "timestamp": "2026-12-29T09:40:32.630Z"
   }
 ]

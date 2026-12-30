@@ -749,9 +749,9 @@
     "gapStrikes": 0,
     "lastError": "replay_rate_limited",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-30T19:29:45.632Z",
-    "updatedAt": "2026-12-30T17:29:45.632Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T03:35:56.376Z",
+    "updatedAt": "2026-12-30T19:35:56.376Z"
   },
   {
     "cursorKey": "wayback:myschool-eco",
@@ -11001,5 +11001,31 @@
     "totalHarvested": 300,
     "status": "completed",
     "updatedAt": "2026-12-30T19:15:05.265Z"
+  },
+  {
+    "cursorKey": "gh-code-search:past-questions-options",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T20:05:44.319Z",
+    "updatedAt": "2026-12-30T19:35:44.319Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-theory:commerce",
+    "source": "public-classroom",
+    "subjectCode": "COM",
+    "examBody": "WAEC",
+    "nextPage": 59,
+    "totalHarvested": 290,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T20:09:48.879Z",
+    "updatedAt": "2026-12-30T19:39:48.879Z"
   }
 ]

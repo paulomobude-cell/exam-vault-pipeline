@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T19:29:57.373Z",
+  "updatedAt": "2026-12-30T19:40:27.524Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370270,
     "withAnswerKey": 1009959,
-    "keyConflicts": 110565,
+    "keyConflicts": 110562,
     "missingKey": 360311,
-    "totalAppearances": 1903807,
-    "deduplicatedClonesSaved": 533537,
+    "totalAppearances": 1904097,
+    "deduplicatedClonesSaved": 533827,
     "passages": 173571,
     "diagramAssets": 8461,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462067,
-    "WAEC": 150556,
+    "WAEC": 150846,
     "NECO": 33621,
     "POST_UTME": 1726,
     "MMLU": 270574,
@@ -119,7 +119,7 @@
       "canonical": 19091,
       "withAnswerKey": 16460,
       "keyConflicts": 0,
-      "appearances": 38754
+      "appearances": 39044
     },
     {
       "subjectCode": "LIT",
@@ -1020,9 +1020,9 @@
       "gapStrikes": 0,
       "lastError": "replay_rate_limited",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T19:29:45.632Z",
-      "updatedAt": "2026-12-30T17:29:45.632Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T03:35:56.376Z",
+      "updatedAt": "2026-12-30T19:35:56.376Z"
     },
     {
       "cursorKey": "wayback:myschool-eco",
@@ -11272,9 +11272,45 @@
       "totalHarvested": 300,
       "status": "completed",
       "updatedAt": "2026-12-30T19:15:05.265Z"
+    },
+    {
+      "cursorKey": "gh-code-search:past-questions-options",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T20:05:44.319Z",
+      "updatedAt": "2026-12-30T19:35:44.319Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:commerce",
+      "source": "public-classroom",
+      "subjectCode": "COM",
+      "examBody": "WAEC",
+      "nextPage": 59,
+      "totalHarvested": 290,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T20:09:48.879Z",
+      "updatedAt": "2026-12-30T19:39:48.879Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52824052861_1",
+      "source": "all",
+      "itemsFetched": 290,
+      "newCanonical": 0,
+      "clonesLinked": 290,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T19:40:17.961Z"
+    },
     {
       "runId": "gh_52822586326_1",
       "source": "all",
@@ -11514,16 +11550,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T03:24:50.232Z"
-    },
-    {
-      "runId": "gh_52655385310_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T01:39:43.348Z"
     }
   ]
 }
