@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T01:22:35.121Z",
+  "updatedAt": "2026-12-30T01:31:37.003Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1237475,
     "withAnswerKey": 880558,
-    "keyConflicts": 107836,
+    "keyConflicts": 105635,
     "missingKey": 356917,
     "totalAppearances": 1708714,
     "deduplicatedClonesSaved": 471239,
@@ -6586,10 +6586,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:21:15.481Z"
+      "updatedAt": "2026-12-30T01:30:35.700Z"
     },
     {
       "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6598,10 +6598,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:21:17.150Z"
+      "updatedAt": "2026-12-30T01:30:35.700Z"
     },
     {
       "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7450,10 +7450,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:21:18.800Z"
+      "updatedAt": "2026-12-30T01:30:35.700Z"
     },
     {
       "cursorKey": "classroom-api:english-language:y2026",
@@ -8808,10 +8808,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:21:11.296Z"
+      "updatedAt": "2026-12-30T01:30:35.700Z"
     },
     {
       "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8820,10 +8820,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:21:12.619Z"
+      "updatedAt": "2026-12-30T01:30:35.700Z"
     },
     {
       "cursorKey": "classroom-api-v2:home-management:full",
@@ -8832,10 +8832,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T01:21:14.148Z"
+      "updatedAt": "2026-12-30T01:30:35.700Z"
     },
     {
       "cursorKey": "classroom-api:chemistry:y2026",
@@ -9854,6 +9854,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52654173736_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T01:31:24.126Z"
+    },
+    {
       "runId": "gh_52652460728_1",
       "source": "all",
       "itemsFetched": 32496,
@@ -10092,16 +10102,6 @@
       "keyConflicts": 2502,
       "status": "continuing",
       "timestamp": "2026-12-29T18:57:45.390Z"
-    },
-    {
-      "runId": "gh_52589172097_1",
-      "source": "all",
-      "itemsFetched": 55001,
-      "newCanonical": 34364,
-      "clonesLinked": 20637,
-      "keyConflicts": 15520,
-      "status": "continuing",
-      "timestamp": "2026-12-29T18:50:53.762Z"
     }
   ]
 }
