@@ -6317,10 +6317,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T03:23:59.875Z"
+    "updatedAt": "2026-12-30T03:33:42.588Z"
   },
   {
     "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6329,10 +6329,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T03:24:01.105Z"
+    "updatedAt": "2026-12-30T03:33:42.588Z"
   },
   {
     "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7181,10 +7181,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T03:24:02.311Z"
+    "updatedAt": "2026-12-30T03:33:42.588Z"
   },
   {
     "cursorKey": "classroom-api:english-language:y2026",
@@ -8539,10 +8539,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T03:23:56.137Z"
+    "updatedAt": "2026-12-30T03:33:42.588Z"
   },
   {
     "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8551,10 +8551,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T03:23:57.343Z"
+    "updatedAt": "2026-12-30T03:33:42.588Z"
   },
   {
     "cursorKey": "classroom-api-v2:home-management:full",
@@ -8563,10 +8563,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T03:23:58.597Z"
+    "updatedAt": "2026-12-30T03:33:42.588Z"
   },
   {
     "cursorKey": "classroom-api:chemistry:y2026",
