@@ -8809,5 +8809,575 @@
     "totalHarvested": 4638,
     "status": "completed",
     "updatedAt": "2026-12-30T00:08:01.774Z"
+  },
+  {
+    "cursorKey": "global:reclor:default:validation:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:03.151Z"
+  },
+  {
+    "cursorKey": "global-ds:reclor:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 1,
+    "totalHarvested": 2,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:03.154Z"
+  },
+  {
+    "cursorKey": "global:lsat-ar:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 230,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:03.902Z"
+  },
+  {
+    "cursorKey": "global:lsat-ar:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 1585,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:05.653Z"
+  },
+  {
+    "cursorKey": "global:lsat-ar:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 231,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:06.139Z"
+  },
+  {
+    "cursorKey": "global-ds:lsat-ar:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:06.141Z"
+  },
+  {
+    "cursorKey": "global:lsat-lr:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 510,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:06.836Z"
+  },
+  {
+    "cursorKey": "global:lsat-lr:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 3504,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:08.342Z"
+  },
+  {
+    "cursorKey": "global:lsat-lr:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 506,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:08.763Z"
+  },
+  {
+    "cursorKey": "global-ds:lsat-lr:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:08.765Z"
+  },
+  {
+    "cursorKey": "global:lsat-rc:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 269,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:09.438Z"
+  },
+  {
+    "cursorKey": "global:lsat-rc:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 1827,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:10.902Z"
+  },
+  {
+    "cursorKey": "global:lsat-rc:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 270,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:11.403Z"
+  },
+  {
+    "cursorKey": "global-ds:lsat-rc:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:11.405Z"
+  },
+  {
+    "cursorKey": "global:wmdp:wmdp-bio:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 1273,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:15.749Z"
+  },
+  {
+    "cursorKey": "global:wmdp:wmdp-chem:test:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 408,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:17.256Z"
+  },
+  {
+    "cursorKey": "global:wmdp:wmdp-cyber:test:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 2,
+    "totalHarvested": 1987,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:18.872Z"
+  },
+  {
+    "cursorKey": "global-ds:wmdp:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "MMLU",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:18.876Z"
+  },
+  {
+    "cursorKey": "global:ap-exams:default:calculus_bc:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "AP",
+    "nextPage": 2,
+    "totalHarvested": 80,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:19.503Z"
+  },
+  {
+    "cursorKey": "global:ap-exams:default:computer_science:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "AP",
+    "nextPage": 2,
+    "totalHarvested": 74,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:19.918Z"
+  },
+  {
+    "cursorKey": "global:ap-exams:default:macroeconomics:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "AP",
+    "nextPage": 2,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:20.821Z"
+  },
+  {
+    "cursorKey": "global:ap-exams:default:microeconomics:3",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "AP",
+    "nextPage": 2,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:21.390Z"
+  },
+  {
+    "cursorKey": "global:ap-exams:default:physics_c_mechanics:4",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "AP",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:22.996Z"
+  },
+  {
+    "cursorKey": "global:ap-exams:default:psychology:5",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "AP",
+    "nextPage": 2,
+    "totalHarvested": 189,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:23.560Z"
+  },
+  {
+    "cursorKey": "global-ds:ap-exams:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "AP",
+    "nextPage": 1,
+    "totalHarvested": 6,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:23.562Z"
+  },
+  {
+    "cursorKey": "global:alevel-exams:default:accounting:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "A_LEVEL",
+    "nextPage": 2,
+    "totalHarvested": 120,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:24.458Z"
+  },
+  {
+    "cursorKey": "global:alevel-exams:default:chemistry:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "A_LEVEL",
+    "nextPage": 2,
+    "totalHarvested": 110,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:24.974Z"
+  },
+  {
+    "cursorKey": "global:alevel-exams:default:economics:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "A_LEVEL",
+    "nextPage": 2,
+    "totalHarvested": 120,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:25.381Z"
+  },
+  {
+    "cursorKey": "global:alevel-exams:default:physics:3",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "A_LEVEL",
+    "nextPage": 2,
+    "totalHarvested": 118,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:25.832Z"
+  },
+  {
+    "cursorKey": "global-ds:alevel-exams:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "A_LEVEL",
+    "nextPage": 1,
+    "totalHarvested": 4,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:25.835Z"
+  },
+  {
+    "cursorKey": "global:jeebench:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "JEE",
+    "nextPage": 2,
+    "totalHarvested": 515,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:26.768Z"
+  },
+  {
+    "cursorKey": "global-ds:jeebench:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "JEE",
+    "nextPage": 1,
+    "totalHarvested": 1,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:26.770Z"
+  },
+  {
+    "cursorKey": "global:competition-math:default:train:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "OLYMPIAD",
+    "nextPage": 4,
+    "totalHarvested": 12500,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:30.242Z"
+  },
+  {
+    "cursorKey": "global-ds:competition-math:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "OLYMPIAD",
+    "nextPage": 1,
+    "totalHarvested": 1,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:30.245Z"
+  },
+  {
+    "cursorKey": "global:gsm8k:main:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 2,
+    "totalHarvested": 1319,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:33.752Z"
+  },
+  {
+    "cursorKey": "global:gsm8k:main:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 3,
+    "totalHarvested": 7473,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:36.905Z"
+  },
+  {
+    "cursorKey": "global-ds:gsm8k:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 1,
+    "totalHarvested": 2,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:36.908Z"
+  },
+  {
+    "cursorKey": "global:olympiad-bench:OE_MM_maths_en_COMP:train:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "OLYMPIAD",
+    "nextPage": 2,
+    "totalHarvested": 150,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:37.356Z"
+  },
+  {
+    "cursorKey": "global:olympiad-bench:OE_MM_physics_en_COMP:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "OLYMPIAD",
+    "nextPage": 2,
+    "totalHarvested": 456,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:38.449Z"
+  },
+  {
+    "cursorKey": "global:olympiad-bench:OE_TO_maths_en_COMP:train:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "OLYMPIAD",
+    "nextPage": 2,
+    "totalHarvested": 674,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:38.850Z"
+  },
+  {
+    "cursorKey": "global:olympiad-bench:OE_TO_physics_en_COMP:train:3",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "OLYMPIAD",
+    "nextPage": 2,
+    "totalHarvested": 236,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:39.334Z"
+  },
+  {
+    "cursorKey": "global:olympiad-bench:TP_MM_maths_en_COMP:train:4",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "OLYMPIAD",
+    "nextPage": 2,
+    "totalHarvested": 62,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:39.934Z"
+  },
+  {
+    "cursorKey": "global:olympiad-bench:TP_MM_physics_en_COMP:train:5",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "OLYMPIAD",
+    "nextPage": 2,
+    "totalHarvested": 19,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:40.146Z"
+  },
+  {
+    "cursorKey": "global:olympiad-bench:TP_TO_maths_en_COMP:train:6",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "OLYMPIAD",
+    "nextPage": 2,
+    "totalHarvested": 503,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:40.698Z"
+  },
+  {
+    "cursorKey": "global:olympiad-bench:TP_TO_physics_en_COMP:train:7",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "OLYMPIAD",
+    "nextPage": 2,
+    "totalHarvested": 25,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:40.893Z"
+  },
+  {
+    "cursorKey": "global-ds:olympiad-bench:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "OLYMPIAD",
+    "nextPage": 1,
+    "totalHarvested": 8,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:40.895Z"
+  },
+  {
+    "cursorKey": "global:belebele-ng:arb_Arab:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 2,
+    "totalHarvested": 900,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:41.258Z"
+  },
+  {
+    "cursorKey": "global:belebele-ng:eng_Latn:test:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 2,
+    "totalHarvested": 900,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:42.074Z"
+  },
+  {
+    "cursorKey": "global:belebele-ng:fra_Latn:test:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 2,
+    "totalHarvested": 900,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:42.444Z"
+  },
+  {
+    "cursorKey": "global:belebele-ng:hau_Latn:test:3",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 2,
+    "totalHarvested": 900,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:43.199Z"
+  },
+  {
+    "cursorKey": "global:belebele-ng:ibo_Latn:test:4",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 2,
+    "totalHarvested": 900,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:43.939Z"
+  },
+  {
+    "cursorKey": "global:belebele-ng:swh_Latn:test:5",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 2,
+    "totalHarvested": 900,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:45.230Z"
+  },
+  {
+    "cursorKey": "global:belebele-ng:yor_Latn:test:6",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 2,
+    "totalHarvested": 900,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:45.989Z"
+  },
+  {
+    "cursorKey": "global-ds:belebele-ng:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 1,
+    "totalHarvested": 7,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:45.993Z"
+  },
+  {
+    "cursorKey": "global:boolq:default:train:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 3,
+    "totalHarvested": 9427,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:48.439Z"
+  },
+  {
+    "cursorKey": "global:boolq:default:validation:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 2,
+    "totalHarvested": 3270,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:49.445Z"
+  },
+  {
+    "cursorKey": "global-ds:boolq:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 1,
+    "totalHarvested": 2,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:15:49.450Z"
   }
 ]
