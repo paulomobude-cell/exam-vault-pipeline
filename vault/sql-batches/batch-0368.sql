@@ -6237,3 +6237,4619 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e8793d5e-741', 'q_com_6de21c6e-128', 'NECO', 'MAIN', '', '', 2000, 41782, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b01cbb48-444', 'q_com_18ac449e-702', 'NECO', 'MAIN', '', '', 2000, 41783, 'E');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4249e60a-96a', 'q_com_b5dc7393-76c', 'NECO', 'MAIN', '', '', 2000, 41785, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_31d728ec-3a5', 'ISC', 'OBJ', NULL, NULL, 'Ozone layer depletion results in', '[{"key":"A","textMd":"melting of ice at the poles."},{"key":"B","textMd":"increase in number of storms."},{"key":"C","textMd":"skin cancer in humans."},{"key":"D","textMd":"loss of productive farmland."}]', '', 'Ozone depletion can cause increased amounts of UV radiation to reach the Earth which can lead to more cases of skin cancer, cataracts, and impaired immune systems. Too much exposure to UV is believed to be contributing to the increase in melanoma, the most fatal of all skin cancers.', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.204Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54e0b7bd-3eb', 'q_isc_31d728ec-3a5', 'WAEC', 'MAIN', '', '', 2020, 1, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_6498bedf-ee1', 'ISC', 'OBJ', NULL, NULL, 'Which of the following factors can affect the boiling and freezing points of water?', '[{"key":"A","textMd":"Surface tension"},{"key":"B","textMd":"Adhesive forces"},{"key":"C","textMd":"Impurities"},{"key":"D","textMd":"Density"}]', 'C', 'The boiling point of a liquid depends on pressure, vapour pressure and molecular weight.
+
+Factors affecting boiling point
+
+ Pressure: Boiling point increases as the pressure increases. If external pressure is lower than the atmospheric pressure then the boiling point is less than the normal boiling', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:14:55.204Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fde8ed70-200', 'q_isc_6498bedf-ee1', 'WAEC', 'MAIN', '', '', 2020, 2, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_b6353ec4-628', 'ISC', 'OBJ', NULL, NULL, 'Purple-leaf colouration in plants is a symptom of deficiency in', '[{"key":"A","textMd":"magnesium."},{"key":"B","textMd":"nitrogen."},{"key":"C","textMd":"phosphorus."},{"key":"D","textMd":"potassium."}]', 'A', 'Phosphorus is crucial for key components like DNA, RNA, and cellular membrane functions. It is also a key element in the adenosine triphosphate (ATP) system, the "energy currency" of plants. Phosphorus deficiency in plants can result in leaf discoloration or reddening. The old leaves of these plants', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:14:55.205Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_58788eff-abd', 'q_isc_b6353ec4-628', 'WAEC', 'MAIN', '', '', 2020, 3, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_21af382b-0af', 'ISC', 'OBJ', NULL, NULL, 'Which of the following diseases in humans is caused by bacteria?', '[{"key":"A","textMd":"Hepatis B"},{"key":"B","textMd":"Herpes"},{"key":"C","textMd":"Chlamydia"},{"key":"D","textMd":"Prostate"}]', 'B', 'Hepatitis B is an infection of the liver caused by the hepatitis B virus . The infection can be acute (short and severe) or chronic (long term). Hepatitis B can cause a chronic infection and puts people at high risk of death from cirrhosis and liver cancer.
+
+ Herpes is a common virus that causes so', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:14:55.205Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7e78b7f5-962', 'q_isc_21af382b-0af', 'WAEC', 'MAIN', '', '', 2020, 4, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_47d19371-626', 'ISC', 'OBJ', NULL, NULL, 'The part of the human ear responsible for amplification of sound is', '[{"key":"A","textMd":"cochlea."},{"key":"B","textMd":"ossicles."},{"key":"C","textMd":"sacculus."},{"key":"D","textMd":"utriculus."}]', '', 'The middle ear 
+
+The ossicles are actually tiny bones — the smallest in the human body. The three bones are named after their shapes: the malleus (hammer), incus (anvil) and stapes (stirrup). The ossicles further amplify the sound.', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.206Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac600a82-0cf', 'q_isc_47d19371-626', 'WAEC', 'MAIN', '', '', 2020, 5, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_111fa7bc-3e7', 'ISC', 'OBJ', NULL, NULL, 'The general formula of alkyne is', '[{"key":"A","textMd":"C n H 2n+2"},{"key":"B","textMd":"C n H 2n"},{"key":"C","textMd":"C n H 2n-2"},{"key":"D","textMd":"C n H n"}]', '', 'Alkynes are hydrocarbons having a triple bond between the carbon atoms and their general formula is C n H 2n-2 
+
+For ethyne (first member), molecular formula will be:
+
+n = 2
+
+C 2 H 2 x 2 - 2 = C 2 H 4 - 2 
+
+ Ethyne = C 2 H 2', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.206Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ca45e5de-5c8', 'q_isc_111fa7bc-3e7', 'WAEC', 'MAIN', '', '', 2020, 6, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_fb215a2e-88c', 'ISC', 'OBJ', NULL, NULL, 'Which of the following bones is present in the forelimb of man?', '[{"key":"A","textMd":"Femur"},{"key":"B","textMd":"Radius"},{"key":"C","textMd":"Ribs"},{"key":"D","textMd":"Sternum"}]', '', 'The forelimb comprises the humerus, radius, ulna, carpals, metacarpals, and phalanges.
+
+Each limb is made of 30 bones.', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.207Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cdc0d442-e67', 'q_isc_fb215a2e-88c', 'WAEC', 'MAIN', '', '', 2020, 7, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_95d1b2f6-684', 'ISC', 'OBJ', NULL, NULL, 'Minerals included in the layer ration for egg shell formation are calcium and', '[{"key":"A","textMd":"magnesium."},{"key":"B","textMd":"nitrogen."},{"key":"C","textMd":"phosphorus."},{"key":"D","textMd":"potassium."}]', '', 'Phosphorus plays a significant role in egg- shell formation. Eggshells contain very little phosphorus (calcium : phosphorus in eggshell is approximately 100 : 1), but this element inter- acts with calcium during bone formation.', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.208Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0d37be33-ab7', 'q_isc_95d1b2f6-684', 'WAEC', 'MAIN', '', '', 2020, 8, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_bf355d7e-980', 'ISC', 'OBJ', NULL, NULL, 'Carrot is a good source of which of the following vitamins?', '[{"key":"A","textMd":"Vitamin A"},{"key":"B","textMd":"Vitamin B complex"},{"key":"C","textMd":"Vitamin C"},{"key":"D","textMd":"Vitamin D"}]', 'A', 'Carrots are second only to sweet potatoes as an excellent source of beta carotene (vitamin A).
+
+ Vitamin A is needed for healthy skin, bones and teeth as well as to fight sickness.
+
+ Carrots are a fair source of B vitamins, like niacin and B6 , which help our bodies use energy from foods.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:14:55.208Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4b7576b7-455', 'q_isc_bf355d7e-980', 'WAEC', 'MAIN', '', '', 2020, 9, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_76ad3acf-d4b', 'ISC', 'OBJ', NULL, NULL, 'The major reason why relative atomic mass of some elements is not a whole number is the existence of', '[{"key":"A","textMd":"isomerism."},{"key":"B","textMd":"allotropy."},{"key":"C","textMd":"isotopy."},{"key":"D","textMd":"isotonism."}]', '', 'The atomic masses of some elements are in fraction instead of whole numbers. This is due to the existence of isotopes having different mass number .
+
+The isotopes of an element have different atomic mass and the percentage of these isotopes vary in nature.', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.209Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4835bc1-427', 'q_isc_76ad3acf-d4b', 'WAEC', 'MAIN', '', '', 2020, 10, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_3de804ca-fb4', 'ISC', 'OBJ', NULL, NULL, 'Which energy transformation occurs in a light emitting diode?', '[{"key":"A","textMd":"Light energy to chemical energy"},{"key":"B","textMd":"Chemical energy to heat energy"},{"key":"C","textMd":"Electrical energy to heat energy"},{"key":"D","textMd":"Electrical energy to light energy"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.210Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d67cc4d-0cd', 'q_isc_3de804ca-fb4', 'WAEC', 'MAIN', '', '', 2020, 11, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9904df8d-6e0', 'q_isc_cc9fd7bb-192', 'WAEC', 'MAIN', '', '', 2020, 12, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_6baf811c-ee9', 'ISC', 'OBJ', NULL, NULL, 'Temporary hardness of water is removed by heating because', '[{"key":"A","textMd":"it is caused by insoluble salts."},{"key":"B","textMd":"the salts causing the hardness become soluble."},{"key":"C","textMd":"calcium hydrogen trioxocarbonate (IV) in water is decomposed by heat."},{"key":"D","textMd":"calcium trioxocarbonate (IV) is produced."}]', '', 'Temporary hardness of water is due to the presence of bicarbonates of magnesium and calcium.
+
+It can be removed by boiling the water when soluble bicarbonates are converted into soluble carbonates which can be removed by filtration.
+
+This is shown by reactions below:', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.211Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f1fc018-3a1', 'q_isc_6baf811c-ee9', 'WAEC', 'MAIN', '', '', 2020, 13, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_39e2ef72-445', 'ISC', 'OBJ', NULL, NULL, 'Examples of continuous variation include:
+
+I. weight,
+
+II. rhesus factor,
+
+III. sickle cell.', '[{"key":"A","textMd":"I only"},{"key":"B","textMd":"I and II only"},{"key":"C","textMd":"I and III only"},{"key":"D","textMd":"II and III only"}]', '', 'Variation is the differences between individuals of the same species, caused by genetic and environmental factors.
+
+A characteristic that changes gradually over a range of values shows continuous variation 
+
+Examples of continuous variation includes: height, arm span, weight, head circumference at b', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.212Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_683155e3-9db', 'q_isc_39e2ef72-445', 'WAEC', 'MAIN', '', '', 2020, 14, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ffa1d6a0-101', 'ISC', 'OBJ', NULL, NULL, 'The number of protons in an ion with a charge of +3 is 13. How many electrons are present in the neutral atom?', '[{"key":"A","textMd":"10"},{"key":"B","textMd":"13"},{"key":"C","textMd":"16"},{"key":"D","textMd":"20"}]', '', 'In a neutral atom , the number of protons equals the number of electrons.
+
+Number of protons = 13 = Number electrons', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.213Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_75759541-465', 'q_isc_ffa1d6a0-101', 'WAEC', 'MAIN', '', '', 2020, 15, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_3d5c47f5-2f5', 'ISC', 'OBJ', NULL, NULL, 'Metals are normally used as electrical wires because they are', '[{"key":"A","textMd":"brittle."},{"key":"B","textMd":"ductile."},{"key":"C","textMd":"elastic."},{"key":"D","textMd":"malleable."}]', '', 'The physical property of a metal that can be drawn into the thin wire is called ductility or ductility is the property of metal associated with the ability to be hammered thin or stretched into wire without breaking.', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.214Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e5f1f10-713', 'q_isc_3d5c47f5-2f5', 'WAEC', 'MAIN', '', '', 2020, 16, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_8d46a806-ca4', 'ISC', 'OBJ', NULL, NULL, 'One advantage of male circumcision is that, it', '[{"key":"A","textMd":"allows for easy penetration in the vagina."},{"key":"B","textMd":"keeps the penis free from germs."},{"key":"C","textMd":"makes the man sexually active."},{"key":"D","textMd":"makes the man sexually inactive."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.214Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0b0c1e0-b9c', 'q_isc_8d46a806-ca4', 'WAEC', 'MAIN', '', '', 2020, 17, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_59251f21-2d5', 'ISC', 'OBJ', NULL, NULL, 'Organic manures are preferred to inorganic manures because, they are', '[{"key":"A","textMd":"easy to apply."},{"key":"B","textMd":"readily available to plants."},{"key":"C","textMd":"relatively cheap."},{"key":"D","textMd":"toxic to plants."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.215Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e7bf222-820', 'q_isc_59251f21-2d5', 'WAEC', 'MAIN', '', '', 2020, 18, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_8d18caa6-4f0', 'ISC', 'OBJ', NULL, NULL, 'The diagram below illustrates a ray of light incident on a plane mirror MM '' .
+
+The value of α is', '[{"key":"A","textMd":"40°"},{"key":"B","textMd":"50°"},{"key":"C","textMd":"80°"},{"key":"D","textMd":"100°"}]', 'A', 'Angle of incidence (α) equals the angle of reflection ( r )
+
+ r + 40° = 90° (right angle)
+
+ r = 90° - 40°
+
+ r = 50°
+
+α = r = 50°', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:14:55.215Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d112778a-8da', 'q_isc_8d18caa6-4f0', 'WAEC', 'MAIN', '', '', 2020, 19, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_766d02bf-1c5', 'ISC', 'OBJ', NULL, NULL, 'In which of the following processes is plant nutrient in the soil lost through gravity?', '[{"key":"A","textMd":"Capillarity"},{"key":"B","textMd":"Erosion"},{"key":"C","textMd":"Evaporation"},{"key":"D","textMd":"Leaching"}]', '', 'Leaching occurs when the air spaces in the soil become filled with water and gravity begins to move water downward. The percolating water carries any soluble salts that are present in the soil.', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.215Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_274d8fe5-61b', 'q_isc_766d02bf-1c5', 'WAEC', 'MAIN', '', '', 2020, 20, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bccab1ad-b7b', 'q_isc_f30fc871-325', 'WAEC', 'MAIN', '', '', 2020, 21, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e5e4af27-87c', 'ISC', 'OBJ', NULL, NULL, 'Land breeze occurs when', '[{"key":"A","textMd":"cool wind blows across the land during the day."},{"key":"B","textMd":"warm air rises up from the sea during the day."},{"key":"C","textMd":"cool wind blows across the sea at night."},{"key":"D","textMd":"warm air rises up from the land during the day."}]', '', 'Land breeze occurs when cool air from the land replace the hot air over the sea during the night.
+
+ Sea breeze occurs when cool air from the sea replace the hot air over the land.', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.216Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_37e35e10-4b4', 'q_isc_e5e4af27-87c', 'WAEC', 'MAIN', '', '', 2020, 22, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_bf818d06-3e9', 'ISC', 'OBJ', NULL, NULL, 'The following statements are characteristics of large-scale industries except', '[{"key":"A","textMd":"volumes of products turned out are large."},{"key":"B","textMd":"many people are involved in its operation."},{"key":"C","textMd":"capital investment is large."},{"key":"D","textMd":"space of operation is limited."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.216Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a163326b-f1a', 'q_isc_bf818d06-3e9', 'WAEC', 'MAIN', '', '', 2020, 23, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f06ec021-ab2', 'ISC', 'OBJ', NULL, NULL, 'Muscles are mostly made up of', '[{"key":"A","textMd":"proteins."},{"key":"B","textMd":"starch."},{"key":"C","textMd":"fibre."},{"key":"D","textMd":"cellulose."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.216Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c3b7d03-66e', 'q_isc_f06ec021-ab2', 'WAEC', 'MAIN', '', '', 2020, 24, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_9e5854eb-4b8', 'ISC', 'OBJ', NULL, NULL, 'Determine the volume of water required to change the concentration of 100 cm 3 HCl from 0.5 mol dm -3 to 0.1 mol dm -3 .', '[{"key":"A","textMd":"100 cm 3"},{"key":"B","textMd":"200 cm 3"},{"key":"C","textMd":"1 = 0.5 mol dm -3 \n\nV 1 = 100 cm 3"},{"key":"D","textMd":"500 cm 3"}]', '', 'The initial and final moles are the same. Thus the mole doesn''t change but only the concentration changes.
+
+Initial molarity = Final molarity
+
+Moles = Concentration x Volume
+
+C 1 x V 1 = C 2 x V 2 
+
+C 1 = 0.5 mol dm -3 
+
+V 1 = 100 cm 3 
+
+C 2 = 0.1 mol dm -3', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.217Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b5c983b-042', 'q_isc_9e5854eb-4b8', 'WAEC', 'MAIN', '', '', 2020, 25, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_05c1bffb-cf1', 'q_isc_fcb4b3f1-1c5', 'WAEC', 'MAIN', '', '', 2020, 26, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3072978-d00', 'q_isc_14b1b1c3-044', 'WAEC', 'MAIN', '', '', 2020, 27, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_b55fce50-c6c', 'ISC', 'OBJ', NULL, NULL, 'Transistors can be used as
+
+I. amplifiers.
+
+II. switches.
+
+III. temperature controls.
+
+Which of the statements above is/are true ?', '[{"key":"A","textMd":"I only"},{"key":"B","textMd":"II only"},{"key":"C","textMd":"I and II only"},{"key":"D","textMd":"II and III only"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.218Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_61b113be-59e', 'q_isc_b55fce50-c6c', 'WAEC', 'MAIN', '', '', 2020, 28, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_66e59806-831', 'ISC', 'OBJ', NULL, NULL, 'Sedimentary rocks are not resistant to weathering because, they', '[{"key":"A","textMd":"are formed from molten matter."},{"key":"B","textMd":"formed from other rocks."},{"key":"C","textMd":"have lines of weakness between mineral aggregates."},{"key":"D","textMd":"have lines of weakness between strata."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.218Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7031ed97-8da', 'q_isc_66e59806-831', 'WAEC', 'MAIN', '', '', 2020, 29, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_cd248b2d-4b5', 'ISC', 'OBJ', NULL, NULL, 'The reaction represented by the equation
+
+RCOOH + R '' OH ⇋ RCOOR '' + H 2 O is an example of', '[{"key":"A","textMd":"esterification."},{"key":"B","textMd":"hydrolysis."},{"key":"C","textMd":"neutralization."},{"key":"D","textMd":"oxidation."}]', '', 'Esterification is the process of combining an organic acid (RCOOH) with an alcohol (ROH) to form an ester (RCOOR) and water', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.218Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_545081c7-21b', 'q_isc_cd248b2d-4b5', 'WAEC', 'MAIN', '', '', 2020, 30, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_38371f5d-243', 'ISC', 'OBJ', NULL, NULL, 'All the following crops require staking as a cultural practice except', '[{"key":"A","textMd":"cowpea."},{"key":"B","textMd":"cucumber."},{"key":"C","textMd":"tomato."},{"key":"D","textMd":"yam."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.219Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e90518d-464', 'q_isc_38371f5d-243', 'WAEC', 'MAIN', '', '', 2020, 31, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_d755a128-d52', 'ISC', 'OBJ', NULL, NULL, 'Which of the following lights will combine with red light to give white light?', '[{"key":"A","textMd":"Cyan"},{"key":"B","textMd":"Green"},{"key":"C","textMd":"Magenta"},{"key":"D","textMd":"Yellow"}]', '', 'In additive color mixing, red light combined with cyan light, which is composed of green and blue light, will produce white light if combined in the right proportions and intensities.', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.219Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_81d7279d-c2a', 'q_isc_d755a128-d52', 'WAEC', 'MAIN', '', '', 2020, 32, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ee803593-1ef', 'ISC', 'OBJ', NULL, NULL, 'Which of the following organelles is called the power house of the cell ?', '[{"key":"A","textMd":"Golgi complex"},{"key":"B","textMd":"Mitochondrion"},{"key":"C","textMd":"Nucleus"},{"key":"D","textMd":"Endoplasmic reticulum"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.220Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae46e657-f36', 'q_isc_ee803593-1ef', 'WAEC', 'MAIN', '', '', 2020, 33, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_957d7056-811', 'ISC', 'OBJ', NULL, NULL, 'The IUPAC name of the compound Mg(HCO 3 ) 2 is', '[{"key":"A","textMd":"magnesium hydrogen trioxocarbonate (III)."},{"key":"B","textMd":"magnesium hydrogen trioxocarbonate (IV)."},{"key":"C","textMd":"magnesium hydrogen trioxocarbonate (V)."},{"key":"D","textMd":"magnesium hydrogen trioxocarbonate (II)."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.220Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8dd1ae72-4c5', 'q_isc_957d7056-811', 'WAEC', 'MAIN', '', '', 2020, 34, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f8861f09-4c1', 'ISC', 'OBJ', NULL, NULL, 'Which of the following brooder house equipment confines day-old chicks?', '[{"key":"A","textMd":"Feed trough"},{"key":"B","textMd":"Chick guard"},{"key":"C","textMd":"Hover"},{"key":"D","textMd":"Liter"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.221Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_751649a5-d9d', 'q_isc_f8861f09-4c1', 'WAEC', 'MAIN', '', '', 2020, 35, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_d6feb412-d68', 'ISC', 'OBJ', NULL, NULL, 'Symbiotic association in the root nodules occurs in', '[{"key":"A","textMd":"cocoyam."},{"key":"B","textMd":"millet."},{"key":"C","textMd":"rice."},{"key":"D","textMd":"soya bean."}]', '', 'Root nodules are found in leguminous plants as a result of symbiotic association with bacteria Rhizobium.
+
+Plants cannot take atmospheric nitrogen directly. These bacteria fix atmospheric nitrogen to ammonia, which can be taken up by plants and utilized in the synthesis of essential macromolecules s', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.221Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5fa2cf1f-8ca', 'q_isc_d6feb412-d68', 'WAEC', 'MAIN', '', '', 2020, 36, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_6a01d031-a96', 'ISC', 'OBJ', NULL, NULL, 'The method of fertilizer application which is most labour intensive and time-consuming is the', '[{"key":"A","textMd":"broadcasting method."},{"key":"B","textMd":"drilling method."},{"key":"C","textMd":"foliar method."},{"key":"D","textMd":"ring method."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.222Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2cd41095-2f8', 'q_isc_6a01d031-a96', 'WAEC', 'MAIN', '', '', 2020, 37, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_c80763a9-6ef', 'ISC', 'OBJ', NULL, NULL, 'The best way of storing yam tubers is', '[{"key":"A","textMd":"burying them in the soil."},{"key":"B","textMd":"keeping them in silos."},{"key":"C","textMd":"packing them on wooden platforms and in barns."},{"key":"D","textMd":"leaving them in the mounds for long periods."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.222Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f11e823-e20', 'q_isc_c80763a9-6ef', 'WAEC', 'MAIN', '', '', 2020, 38, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_da7c06d5-ba2', 'ISC', 'OBJ', NULL, NULL, 'Blood pressure is highest at', '[{"key":"A","textMd":"pulmonary veins."},{"key":"B","textMd":"vena cava."},{"key":"C","textMd":"aorta."},{"key":"D","textMd":"ventricular diastole."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.223Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7751fbd1-7c1', 'q_isc_da7c06d5-ba2', 'WAEC', 'MAIN', '', '', 2020, 39, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e2eb317e-f61', 'ISC', 'OBJ', NULL, NULL, 'The main constituent of natural gas is', '[{"key":"A","textMd":"ethane."},{"key":"B","textMd":"helium."},{"key":"C","textMd":"methane."},{"key":"D","textMd":"nitrogen."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.224Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a3a36d9-202', 'q_isc_e2eb317e-f61', 'WAEC', 'MAIN', '', '', 2020, 40, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f7251e02-4d1', 'ISC', 'OBJ', NULL, NULL, 'The SI unit of light intensity is', '[{"key":"A","textMd":"ampere."},{"key":"B","textMd":"candela."},{"key":"C","textMd":"kilogram."},{"key":"D","textMd":"kelvin."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-30T19:14:55.225Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab86559f-37e', 'q_isc_f7251e02-4d1', 'WAEC', 'MAIN', '', '', 2020, 41, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d26becf8-9cb', 'q_isc_9ef3fe59-8f0', 'WAEC', 'MAIN', '', '', 2020, 42, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_a145a5ee-785', 'MTH', 'OBJ', NULL, NULL, 'Find the value of x .', '[{"key":"A","textMd":"3"},{"key":"B","textMd":"8"},{"key":"C","textMd":"6"},{"key":"D","textMd":"5"}]', 'A', 'Gradient = 
+ Change in Y 
+ Change in X 
+
+ = 
+ Y 2 - Y 1 
+ X 2 - X 1 
+
+Y 2 = 4
+
+Y 1 = 6
+
+X 2 = x 
+
+X 1 = 3
+
+Gradient = 
+ 4 - 6 
+ x - 3 
+
+Gradient = 
+ -2 
+ x - 3 
+
+But gradient = - 
+ 2 
+ 5 
+
+ = 
+ -2 
+ 5 
+
+ -2 
+ x - 3 
+
+ = 
+ -2 
+ 5 
+
+Since the numerator at the left and right', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.395Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1303c646-229', 'q_mth_a145a5ee-785', 'WAEC', 'MAIN', '', '', 2023, 1, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_05b08d27-2ae', 'MTH', 'OBJ', NULL, NULL, 'Given that x 2 - 11 x + m is a perfect square, find the value of m .', '[{"key":"A","textMd":"= 1"},{"key":"B","textMd":"= -11"},{"key":"C","textMd":"121 \r\n 4"},{"key":"D","textMd":"121"}]', 'A', 'If a polynomial ax 2 + bx + c is a perfect square if b 2 = 4 ac 
+
+For the polynomial x 2 - 11 x + m 
+
+ a = 1
+
+ b = -11
+
+ c = m 
+
+Since the polynomial x 2 - 11 x + m is a perfect square, b 2 = 4 ac 
+
+(-11) 2 = 4 x 1 x m 
+
+121 = 4 m 
+
+Divide both sides by 4
+
+ m = 
+ 121 
+ 4', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.395Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c26b87aa-30c', 'q_mth_05b08d27-2ae', 'WAEC', 'MAIN', '', '', 2023, 2, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_23745810-ed8', 'q_mth_c9043f47-8e5', 'WAEC', 'MAIN', '', '', 2023, 3, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_3942694a-71a', 'MTH', 'OBJ', NULL, NULL, 'If log x = 2 - 3log 2, find the value of x .', '[{"key":"A","textMd":"5 \r\n 2"},{"key":"B","textMd":"2 \r\n 5"},{"key":"C","textMd":"2 \r\n 25"},{"key":"D","textMd":"25 \r\n 2"}]', '', 'log x = 2 - 3log 2
+
+Group the logs
+
+log x + 3log 2 = 2
+
+From law of logarithms
+
+ n log m = log m n 
+
+3log 2 = log 2 3 
+
+log x + log 2 3 = 2
+
+From law of logarithms
+
+LogA + LogB = Log A x B
+
+log ( x x 2 3 ) = 2
+
+2 3 = 2 x 2 x 2 = 8
+
+log ( x x 8) = 2
+
+log 8 x = 2
+
+From law of logarithms
+
+log a b = c →', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.396Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e973910c-5e2', 'q_mth_3942694a-71a', 'WAEC', 'MAIN', '', '', 2023, 4, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_960b1a70-2a1', 'MTH', 'OBJ', NULL, NULL, 'The graph of y = x 2 - 5 x + k passes through the point (3, 1). Find the value of k .', '[{"key":"A","textMd":"2"},{"key":"B","textMd":"3"},{"key":"C","textMd":"7"},{"key":"D","textMd":"5"}]', 'A', 'y = x 2 - 5 x + k 
+
+From the point (3, 1), x = 3 and y = 1
+
+Substitute the values of x and y into the equation and solve for k 
+
+1 = 3 2 - 5 x 3 + k 
+
+1 = 3 x 3 - 15 + k 
+
+1 = 9 - 15 + k 
+
+1 = -6 + k 
+
+1 + 6 = k 
+
+7 = k 
+
+∴ k = 7', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.396Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ceecaefa-47d', 'q_mth_960b1a70-2a1', 'WAEC', 'MAIN', '', '', 2023, 5, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_186a04ff-3dc', 'MTH', 'OBJ', NULL, NULL, 'Find the value of x in the diagram.', '[{"key":"A","textMd":"41"},{"key":"B","textMd":"37"},{"key":"C","textMd":"35"},{"key":"D","textMd":"31"}]', 'C', 'The sum of all the exterior angles of a polygon is always 360 o 
+
+When you sum all the exterior angles, you should get 360 o 
+
+(2 x + 5) 0 + (2 x ) 0 + ( x - 20) 0 + ( x ) 0 + (3 x + 10) 0 + ( x + 15) 0 = 360 0 
+
+2 x + 5 + 2 x + x - 20 + x + 3 x + 10 + x + 15 = 360
+
+10 x + 10 = 360
+
+10 x = 360 - 10', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.396Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_22903bb5-3cf', 'q_mth_186a04ff-3dc', 'WAEC', 'MAIN', '', '', 2023, 6, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_14899e8b-bed', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, p + q = 250 o . Find the angle marked s .', '[{"key":"A","textMd":"70 o"},{"key":"B","textMd":"110 o"},{"key":"C","textMd":"290 o"},{"key":"D","textMd":"250 o"}]', 'D', 'Sum of angles on a straight line is 180 o 
+
+ p + ∠ BAC = 180 o 
+
+∠ BAC = 180 o - p 
+
+ q + ∠ BCA = 180 o 
+
+∠ BCA = 180 o - q 
+
+Sum of interior angles of a triangle is 180 o 
+
+ s + ∠ BAC + ∠ BCA = 180 o 
+
+ s + (180 o - p ) + (180 o - q ) = 180 o 
+
+ s + 180 o - p + 180 o - q = 180 o 
+
+ s + 180 o + 180', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.396Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b61d886c-76c', 'q_mth_14899e8b-bed', 'WAEC', 'MAIN', '', '', 2023, 7, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_bab87740-22e', 'MTH', 'OBJ', NULL, NULL, 'Find the mean of ( x + y ), (2 x + 3 y ), (2 x - 2 y ) and (3 x - 2 y ).', '[{"key":"A","textMd":"4 x"},{"key":"B","textMd":"x"},{"key":"C","textMd":"2 x"},{"key":"D","textMd":"3 x"}]', 'B', 'Mean = 
+ Sum of numbers 
+ Number of numbers 
+
+Mean = 
+ (x + y) + (2x + 3y) + (2x - 2y) + (3x - 2y) 
+ 4 
+
+Mean = 
+ x + y + 2x + 3y + 2x - 2y + 3x - 2y 
+ 4 
+
+Group like terms
+
+Mean = 
+ x + 2x + 2x + 3x + y + 3y - 2y - 2y 
+ 4 
+
+Mean = 
+ 8x + 0 
+ 4 
+
+Mean = 
+ 8x 
+ 4 
+
+ = 2 x', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.396Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac34f702-a5d', 'q_mth_bab87740-22e', 'WAEC', 'MAIN', '', '', 2023, 8, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_a7b52406-7d9', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, MNPQ is a circle, centre O . ∠ MQN = 43 o and ∠ QNP = 57 o .
+
+Find the value of y .', '[{"key":"A","textMd":"70 o"},{"key":"B","textMd":"90 o"},{"key":"C","textMd":"80 o"},{"key":"D","textMd":"100 o"}]', 'C', 'Inscribed angles subtended by the same arc are equal.
+
+∠ PMQ = ∠ QNP = 57 o 
+
+∠ MPN = ∠ MQN = 43 o 
+
+Sum of interior angles of a triangle is 180 o 
+
+57 o + ∠ MPN + ∠ PON = 180 o 
+
+∠ MPN = 43 o 
+
+57 o + 43 o + ∠ PON = 180 o 
+
+100 o + ∠ PON = 180 o 
+
+∠ PON = 180 o - 100 o 
+
+∠ PON = 80 o 
+
+Sum of angle', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.397Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f2fa42b9-670', 'q_mth_a7b52406-7d9', 'WAEC', 'MAIN', '', '', 2023, 9, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_a76ec149-81d', 'MTH', 'OBJ', NULL, NULL, 'Describe the locus, l in the diagram.', '[{"key":"A","textMd":"Locus of points equidistant from x and z ."},{"key":"B","textMd":"Locus of points equidistant from x and y ."},{"key":"C","textMd":"Locus of points equidistant from xy and zy ."},{"key":"D","textMd":"Locus of points equidistant from zx and zy ."}]', '', 'In geometry, a locus (plural: loci) is a set of all points whose location satisfies or is determined by one or more specified conditions.', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.397Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ad1e569-488', 'q_mth_a76ec149-81d', 'WAEC', 'MAIN', '', '', 2023, 10, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_f03f6d88-4ce', 'MTH', 'OBJ', NULL, NULL, 'Abudu can do a piece of work in 6 days and Efah can do the same work in 3 days. What fraction of the work can both do together in a day?', '[{"key":"A","textMd":"1 \r\n 3"},{"key":"B","textMd":"1 \r\n 8"},{"key":"C","textMd":"2 \r\n 3"},{"key":"D","textMd":"1 \r\n 2"}]', 'A', 'Abudu takes 6 days to complete work.
+
+Fraction of work done by Abudu in a day = 
+ 1 
+ 6 
+
+Efah takes 3 days to complete the same work.
+
+Fraction of work completed by Efah in a day = 
+ 1 
+ 3 
+
+Fraction of work done by both in a day is the sum of fractions of work done by each.
+
+Fraction of work', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.397Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_df6357ff-65b', 'q_mth_f03f6d88-4ce', 'WAEC', 'MAIN', '', '', 2023, 11, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_2b3ae73c-c6b', 'MTH', 'OBJ', NULL, NULL, 'If P = { x : 1 ≤ x ≤ 6} and Q = { x : 2 x x ∈ R , find P ∩ Q .', '[{"key":"A","textMd":"{ x : 2 ≤ x \r\n\n{ x : 2 ≤ x ≤ 6}"},{"key":"C","textMd":"{ x : 2 x ≤ 6}"},{"key":"D","textMd":"{ x : 2 x Mark"}]', '', 'P = { x : 1 ≤ x ≤ 6}
+
+Read as x is such that 1 is less than or equal to x and x is less than or equal to 6.
+
+ P = {1, 2, 3, 4, 5, 6}
+
+ Q = { x : 2 x x is such that 2 is less than x and x is less than 9.
+
+ Q = {3, 4, 5, 6, 7, 8}
+
+ Intersection (∩) are elements that can be found in both sets
+
+( P ∩ Q', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.397Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c041281f-adf', 'q_mth_2b3ae73c-c6b', 'WAEC', 'MAIN', '', '', 2023, 12, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_a29cdd83-a7d', 'MTH', 'OBJ', NULL, NULL, 'Given that p 2 + q 2 + r 2 = 50, p = 5 and 
+ q 
+ = 2, find the positive value of r .', '[{"key":"A","textMd":"5"},{"key":"B","textMd":"3"},{"key":"C","textMd":"4"},{"key":"D","textMd":"2"}]', 'A', 'p 2 + q 2 + r 2 = 50
+
+ p = 5
+
+ q 
+ = 2
+
+Square both sides to get rid of the square root.
+
+ q = 2 2 = 4
+
+Substitute the known values into the equation.
+
+ p 2 + q 2 + r 2 = 50
+
+5 2 + 4 2 + r 2 = 50
+
+25 + 16 + r 2 = 50
+
+41 + r 2 = 50
+
+ r 2 = 50 - 41
+
+ r 2 = 9
+
+Take the square root of both sides to ge', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.397Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a7815ff7-4c0', 'q_mth_a29cdd83-a7d', 'WAEC', 'MAIN', '', '', 2023, 13, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_9396781d-6d9', 'MTH', 'OBJ', NULL, NULL, 'If 
+ 1 
+ 2 
+
+ and -3 are the roots of px 2 + qx + r = 0, find the values of p , q and r .', '[{"key":"A","textMd":"p = 2, q = -5, r = 3"},{"key":"B","textMd":"p = 2, q = 5, r = 3"},{"key":"C","textMd":"p = 2, q = 5, r = -3"},{"key":"D","textMd":"p = -2, q = 5, r = 3"}]', '', 'If a and b are the roots, ( x - a )( x - b ) = 0
+
+For the roots 
+ 1 
+ 2 
+
+ and -3,
+
+( x - 
+ 1', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.397Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0db1ddef-b99', 'q_mth_9396781d-6d9', 'WAEC', 'MAIN', '', '', 2023, 14, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e56f5346-6cf', 'MTH', 'OBJ', NULL, NULL, 'Badu is four times as old as Juliet. In 10 years Badu will be twice as old as Juliet. Find Juliet''s age.', '[{"key":"A","textMd":"3 years"},{"key":"B","textMd":"6 years"},{"key":"C","textMd":"5 years"},{"key":"D","textMd":"8 years"}]', '', 'Let y = Juliet''s age.
+
+Badu is four times as old as Juliet
+
+Badu''s age = 4 x Juliet''s age
+
+Badu''s age = 4 x y 
+
+Badu''s age = 4 y 
+
+Badu''s age 10 years time = Badu''s age now + 10 years.
+
+Badu''s age 10 years time = 4 y + 10
+
+Juliet''s age in 10 years time = Juliet''s age now + 10
+
+Juliet''s age in 10 yea', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.398Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_734edc45-728', 'q_mth_e56f5346-6cf', 'WAEC', 'MAIN', '', '', 2023, 15, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d8a7586-e4b', 'q_mth_d1ff6623-b6b', 'WAEC', 'MAIN', '', '', 2023, 16, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_f956a69e-469', 'MTH', 'OBJ', NULL, NULL, 'Find the value of x in the diagram.', '[{"key":"A","textMd":"= 35 o (Alternate angles)"},{"key":"B","textMd":"= c (Alternate angles)\n\n130 o + c = 180 o (Sum of angles on a straight line)"},{"key":"C","textMd":"= 50 o"},{"key":"D","textMd":"85 o"}]', 'C', 'Alternate Angles
+
+Project the parallel lines to see which angles are alternate anges.
+
+ x = a + b 
+
+ a = 35 o (Alternate angles)
+
+ b = c (Alternate angles)
+
+130 o + c = 180 o (Sum of angles on a straight line)
+
+ c = 180 o - 130 o 
+
+ c = 50 o 
+
+ b = 50 o 
+
+ x = a + b 
+
+ x = 35 o + 50 o 
+
+ x = 85 o', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.398Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8b6bc27-a34', 'q_mth_f956a69e-469', 'WAEC', 'MAIN', '', '', 2023, 17, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_2b31d409-dee', 'MTH', 'OBJ', NULL, NULL, 'Determine the least value of x such that 7 + x = 3 (mod 8).', '[{"key":"A","textMd":"3"},{"key":"B","textMd":"4"},{"key":"C","textMd":"5"},{"key":"D","textMd":"6"}]', 'A', 'Modulo is a math operation that finds the remainder when one integer is divided by another.
+
+The least number which a modulo is obtained is the remainder + the mod.
+
+The least number in which the 3 (remainder) is obtained is 3 + 8 = 11
+
+⇒ 7 + x = 11
+
+ x = 11 - 7
+
+ x = 4', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.398Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_01340310-4ae', 'q_mth_2b31d409-dee', 'WAEC', 'MAIN', '', '', 2023, 18, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_2d8ce23b-fde', 'MTH', 'OBJ', NULL, NULL, 'If 
+ 4m + 3n 
+ 4m - 3n 
+
+ = 
+ 5 
+ 2 
+
+ , find the ratio of m : n .', '[{"key":"A","textMd":"4 : 7"},{"key":"B","textMd":"4 : 3"},{"key":"C","textMd":"3 : 4"},{"key":"D","textMd":"7 : 4"}]', '', '4m + 3n 
+ 4m - 3n 
+
+ = 
+ 5 
+ 2 
+
+Method I
+
+The numerator at the left equals the numerator at the right and the denominator at the left equals the denominator at the right.
+
+4 m + 3 n = 5 ---- eq. 1
+
+4 m - 3 n = 2 ---- eq. 2
+
+Let''s get rid of n by adding --- eq. 1 and 2
+
+8 m = 7
+
+Divide both sid', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.398Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_128e6878-59f', 'q_mth_2d8ce23b-fde', 'WAEC', 'MAIN', '', '', 2023, 19, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_1fa24903-544', 'MTH', 'OBJ', NULL, NULL, 'Yakubu received 12 
+ 1 
+ 2 
+
+ % of the sales made in a certain mouth. If the amount he received was $35,000.00, what was the total sales made?', '[{"key":"A","textMd":"$245,000.00"},{"key":"B","textMd":"$140,000.00"},{"key":"C","textMd":"$315,000.00"},{"key":"D","textMd":"$280,000.00"}]', '', 'The total sales is 100%
+
+Change the mixed fraction to improper fraction
+
+12 
+ 1 
+ 2 
+
+ % = 
+ 2 x 12 + 1 
+ 2 
+
+ % = 
+ 24 + 1 
+ 2 
+
+ % = 
+ 25 
+ 2 
+
+ %
+
+If 
+ 25 
+ 2 
+
+ % = $35,000.00
+
+100% = $35,000.00 x 100% ÷ 
+ 25 
+ 2 
+
+ %
+
+% cancels each other.
+
+Reciprocate the fraction at the r', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.398Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fceb6bbf-e69', 'q_mth_1fa24903-544', 'WAEC', 'MAIN', '', '', 2023, 20, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b692bd5d-1c7', 'q_mth_22545e94-d18', 'WAEC', 'MAIN', '', '', 2023, 21, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_839ee126-d68', 'q_mth_205a1410-08a', 'WAEC', 'MAIN', '', '', 2023, 22, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_2c5baf8d-4db', 'MTH', 'OBJ', NULL, NULL, 'Find the values of x for which 
+ x + 1 
+ 3 x 2 - 12 
+
+ is not defined.', '[{"key":"A","textMd":"x = 2, -4"},{"key":"B","textMd":"x = 4, -4"},{"key":"C","textMd":"x = -2, 2"},{"key":"D","textMd":"x = 0, 2"}]', '', 'For any equation to be not defined (undefined), the denominator must be 0 .
+
+ x + 1 
+ 3 x 2 - 12 
+
+For the equation to be not defined, 3 x 2 - 12 = 0
+
+3 x 2 - 12 = 0
+
+Divide both sides by 3
+
+ x 2 - 4 = 0
+
+ x 2 = 4
+
+Take square root of both sides.
+
+ x = 
+ 4 
+ = ± 2, thus -2 or 2
+
+ Note :', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.399Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c880108e-4da', 'q_mth_2c5baf8d-4db', 'WAEC', 'MAIN', '', '', 2023, 23, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_63814703-b20', 'MTH', 'OBJ', NULL, NULL, 'Given that tan x = 
+ 12 
+ 5 
+
+ , find the value of (sin x cos x )', '[{"key":"A","textMd":"165 \r\n 60"},{"key":"B","textMd":"169 \r\n 65"},{"key":"C","textMd":"2 = 169\n\nTake the square root of both sides."},{"key":"D","textMd":"65 \r\n 169"}]', '', 'SOHCAHTOA 
+
+ SOHCAHTOA is a mnemonic that gives us an easy way to remember the three main trigonometric ratios. They are sine (sin), cosine (cos) and tangent (tan).
+
+SOH
+
+sin(θ) = 
+ Opposite 
+ Hypothenuse 
+
+CAH
+
+cos(θ) = 
+ Adjacent 
+ Hypothenuse 
+
+TOA
+
+tan(θ) = 
+ Opposite 
+ Adjacent 
+
+The', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.399Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b17aae3e-ac5', 'q_mth_63814703-b20', 'WAEC', 'MAIN', '', '', 2023, 24, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7e104a5d-d79', 'q_mth_22dcb84a-976', 'WAEC', 'MAIN', '', '', 2023, 25, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_69c2e2e3-97a', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, MOP is the diameter of the circle MNP centre O . ∠ NMP = (2 x )° and ∠ EPM = (5 x + 18)°. Find the value of x .', '[{"key":"A","textMd":"72°"},{"key":"B","textMd":"24°"},{"key":"C","textMd":"48°"},{"key":"D","textMd":"18°"}]', '', 'Angles subtended by the diameter (or semi-circle) is 90°.
+
+∠ MNP = 90°
+
+Sum of angles on a straight line is 180°
+
+(5 x + 18)° + ∠ NPM = 180°
+
+5 x + 18 + ∠ NPM = 180
+
+∠ NPM = 180 - 5 x - 18
+
+∠ NPM = 162 - 5 x 
+
+∠ NPM + ∠ MNP + ∠ NMP = 180° (sum of angles in a triangle)
+
+162 - 5 x + 90 + 2 x = 180
+
+16', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.400Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d78b46c3-d76', 'q_mth_69c2e2e3-97a', 'WAEC', 'MAIN', '', '', 2023, 26, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_f02126dd-51c', 'MTH', 'OBJ', NULL, NULL, 'The height of a square base pyramid is thrice the length of a side of its base. If the base area is 324 cm 2 , find the volume of the pyramid.', '[{"key":"A","textMd":"17,496 cm 3"},{"key":"B","textMd":"5,832 cm 3"},{"key":"C","textMd":"324 cm 3"},{"key":"D","textMd":"972"}]', '', 'Volume of a square base pyramid = 
+ Area of base x height 
+ 3 
+
+Area of a square = Length x Length = L 2 
+
+Area of the base = 324 cm 2 
+
+ L 2 = 324
+
+Take square root of both sides.
+
+ L = 
+ 324 
+ = 18 cm
+
+The height of a square base pyramid is thrice the length of a side of its base
+
+Height = 3', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.400Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4fcea024-9c3', 'q_mth_f02126dd-51c', 'WAEC', 'MAIN', '', '', 2023, 27, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e43f47d6-9b8', 'MTH', 'OBJ', NULL, NULL, 'If 4 x = 
+ 1 
+ 1024 
+
+ , find the value of x', '[{"key":"A","textMd":"-10"},{"key":"B","textMd":"-5"},{"key":"C","textMd":"8"},{"key":"D","textMd":"4"}]', 'B', '4 x = 
+ 1 
+ 1024 
+
+Express both the left and the righ sides to be in the same base.
+
+1024 = 4 x 4 x 4 x 4 x 4 = 4 5 
+
+4 x = 
+ 1 
+ 4 5 
+
+From indices, 
+ 1 
+ a b 
+
+ = a - b 
+
+4 x = 4 -5 
+
+Since the bases are the same, the powers are also the same.
+
+ x = -5', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.400Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c653f4ca-db3', 'q_mth_e43f47d6-9b8', 'WAEC', 'MAIN', '', '', 2023, 28, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_44cd03c3-8a7', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, O is the centre of the circle WXY . | WX | = | XZ | and ∠ ZXY = 26°. Find ∠ XYZ .', '[{"key":"A","textMd":"62°"},{"key":"B","textMd":"42°"},{"key":"C","textMd":"52°"},{"key":"D","textMd":"32°"}]', '', 'Angles subtended by the diameter (or semi-circle) is 90°.
+
+∠ YXW = 90°
+
+26° + ∠ ZXW = ∠ YXW = 90°
+
+26° + ∠ ZXW = 90°
+
+∠ ZXW = 90° - 26°
+
+∠ ZXW = 64°
+
+Base angles of isosceles triangle are the same.
+
+∠ WZX = ∠ XWZ 
+
+∠ WZX + ∠ XWZ + ∠ ZXW = 180°(Sum of interior angles of a triangle)
+
+∠ WZX + ∠ XWZ + 6', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.400Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_07425468-2f3', 'q_mth_44cd03c3-8a7', 'WAEC', 'MAIN', '', '', 2023, 29, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_2b81e978-06a', 'MTH', 'OBJ', NULL, NULL, 'In the first year, Mr. Kwakye''s annual salary was $1,560.00. His salary was increased each year by a constant value, y until it was $13,980.00 in the 13th year. Calculate the value of y .', '[{"key":"A","textMd":"$955.38"},{"key":"B","textMd":"$1,230.00"},{"key":"C","textMd":"$1,129.09"},{"key":"D","textMd":"$1,035.00"}]', '', 'First year = $1,560
+
+Second year = $1,560 + y 
+
+Third year = $1,560 + y + y 
+
+Fourth year = $1,560 + y + y + y 
+
+This is a linear sequence: $1,560,$1,560 + y , $1,560 + 2 y $1,560 + 3 y ,...,$13,980
+
+The value of the nth term of a linear sequence is given by U 1 + ( n -1) d 
+
+Where U 1 = the first t', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.400Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aaeb098a-4e3', 'q_mth_2b81e978-06a', 'WAEC', 'MAIN', '', '', 2023, 30, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_afc7c9b0-1c2', 'MTH', 'OBJ', NULL, NULL, 'Given that 
+ 16 
+ 9 
+
+ , x , 1, y is a Geometric Progression (G.P), find the value of xy .', '[{"key":"A","textMd":"9 \r\n 16"},{"key":"B","textMd":"25 \r\n 12"},{"key":"C","textMd":"2"},{"key":"D","textMd":"1"}]', 'D', 'Geometric Progression (G.P) is a type of sequence where each succeeding term is produced by multiplying each preceding term by a fixed number, which is called a common ratio.
+
+When each succeeding terms is divided by the preceding terms, the result (common ratio) is the same.
+
+ x ÷ 
+ 16 
+ 9 
+
+ =', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.401Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b5ba06f3-c2a', 'q_mth_afc7c9b0-1c2', 'WAEC', 'MAIN', '', '', 2023, 31, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_13250a30-b58', 'MTH', 'OBJ', NULL, NULL, 'The lines 3 x + 2 y = 4 and y = 2 x - 5 intersect at a point P ( x , y ). Find the coordinates of P .', '[{"key":"A","textMd":"(2, 1)"},{"key":"B","textMd":"(-2, 1)"},{"key":"C","textMd":"(2, -1)"},{"key":"D","textMd":"(-2, -1)"}]', '', 'At the point of intersection, the y and x values are the same.
+
+3 x + 2 y = 4
+
+2 y = -3 x + 4
+
+Divide both sides by 2
+
+ y = 
+ -3x 
+ 2 
+
+ + 
+ 4 
+ 2 
+
+ y = 
+ -3x 
+ 2 
+
+ + 2 ---- eq. 1
+
+ y = 2 x - 5 ---- eq. 2
+
+eq. 1 = eq. 2
+
+ -3x 
+ 2 
+
+ + 2 = 2 x - 5
+
+Get rid of the fraction by multiplyin', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.401Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ebbd461c-e49', 'q_mth_13250a30-b58', 'WAEC', 'MAIN', '', '', 2023, 32, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_2e652b08-f48', 'MTH', 'OBJ', NULL, NULL, 'Make u the subject of the relation 
+ t 
+ s + u 
+
+ = 
+ s 
+ t - u 
+
+.', '[{"key":"A","textMd":"u = s - t"},{"key":"B","textMd":"u = t - s"},{"key":"C","textMd":"u = ts"},{"key":"D","textMd":"u = t + s"}]', '', 't 
+ s + u 
+
+ = 
+ s 
+ t - u 
+
+Cross multiply
+
+ t x ( t - u ) = s x ( s + u )
+
+ t 2 - tu = s 2 + su 
+
+ t 2 - s 2 = tu + su 
+
+ t 2 - s 2 = u ( t + s )
+
+Divide both sides by ( t + s )
+
+ u = 
+ t 2 - s 2 
+ t + s 
+
+From difference of two squares, a 2 - b 2 = ( a + b )( a - b )
+
+ u = 
+ (t + s)(t -', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:14:58.401Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_123958f6-9fb', 'q_mth_2e652b08-f48', 'WAEC', 'MAIN', '', '', 2023, 33, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_41ee64b4-532', 'MTH', 'OBJ', NULL, NULL, 'Number of subjects 
+ 1 
+ 2 
+ 3 
+ 4 
+ 5 
+ 6 
+ 7 
+ 8 
+
+ Number of students 
+ 2 
+ 1 
+ 4 
+ 3 
+ 8 
+ 5 
+ 4 
+ 3 
+
+The table shows the number of subjects registered by a class of students for an examination.
+
+ Use the information to answer the question below 
+
+Calculate the mean of the distribution.', '[{"key":"A","textMd":"2"},{"key":"B","textMd":"3"},{"key":"C","textMd":"8"},{"key":"D","textMd":"5"}]', 'A', 'the question below 
+
+Calculate the mean of the distribution.
+
+ A. 
+
+2
+
+ B. 
+
+3
+
+ C. 
+
+8
+
+ D. 
+
+5
+
+ Mark 
+
+ Solution 
+
+ Number of subjects ( x ) 
+ Number of students ( f ) 
+ fx 
+
+ 1 
+ 2 
+ 1 x 2 = 2 
+
+ 2 
+ 1 
+ 2 x 1 = 2 
+
+ 3 
+ 4 
+ 3 x 4 = 12 
+
+ 4 
+ 3 
+ 4 x 3 = 12 
+
+ 5 
+ 8 
+ 5 x', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.401Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e74dd890-6ff', 'q_mth_41ee64b4-532', 'WAEC', 'MAIN', '', '', 2023, 34, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_29c99970-5ae', 'MTH', 'OBJ', NULL, NULL, 'Number of subjects 
+ 1 
+ 2 
+ 3 
+ 4 
+ 5 
+ 6 
+ 7 
+ 8 
+
+ Number of students 
+ 2 
+ 1 
+ 4 
+ 3 
+ 8 
+ 5 
+ 4 
+ 3 
+
+The table shows the number of subjects registered by a class of students for an examination.
+
+ Use the information to answer the question below 
+
+Find the median.', '[{"key":"A","textMd":"2"},{"key":"B","textMd":"5"},{"key":"C","textMd":"3"},{"key":"D","textMd":"8"}]', 'A', 'the question below 
+
+Find the median.
+
+ A. 
+
+2
+
+ B. 
+
+5
+
+ C. 
+
+3
+
+ D. 
+
+8
+
+ Mark 
+
+ Solution 
+
+The median is the middle number of an ordered distribution. If there are two numbers at the middle, add the two numbers and divide the sum by 2.
+
+Sum of number of students (frequencies) = 2 + 1 + 4 +', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:14:58.401Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f1db26ae-464', 'q_mth_29c99970-5ae', 'WAEC', 'MAIN', '', '', 2023, 35, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_3d958bbd-568', 'ENG', 'OBJ', NULL, NULL, 'After missing the last bus, Kojo had to ____ a taxi home.', '[{"key":"A","textMd":"hail"},{"key":"B","textMd":"hail at"},{"key":"C","textMd":"call on"},{"key":"D","textMd":"look into"}]', 'A', 'To hail a taxi is to signal it to stop.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.336Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1fd7bbe-b6f', 'q_eng_3d958bbd-568', 'WAEC', 'MAIN', '', '', 0, 1, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_c679fe76-149', 'ENG', 'OBJ', NULL, NULL, 'The headteacher asked the students to ____ the litter before assembly.', '[{"key":"A","textMd":"clear up"},{"key":"B","textMd":"clear off"},{"key":"C","textMd":"clear out"},{"key":"D","textMd":"clear through"}]', 'A', 'Clear up means tidy or remove a mess.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.339Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86faf803-fa2', 'q_eng_c679fe76-149', 'WAEC', 'MAIN', '', '', 0, 2, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_26777cb4-db3', 'ENG', 'OBJ', NULL, NULL, 'Ama was reluctant to speak because she did not want to ____ her friend.', '[{"key":"A","textMd":"embarrass"},{"key":"B","textMd":"embarrassing"},{"key":"C","textMd":"embarrassed"},{"key":"D","textMd":"embarrassment"}]', 'A', 'The verb form is needed after ''to''.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.339Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0d3e2ca7-19b', 'q_eng_26777cb4-db3', 'WAEC', 'MAIN', '', '', 0, 3, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e07de9ae-8af', 'ENG', 'OBJ', NULL, NULL, 'The new market has ____ the lives of traders in the area.', '[{"key":"A","textMd":"improved"},{"key":"B","textMd":"improving"},{"key":"C","textMd":"improvement"},{"key":"D","textMd":"improves"}]', 'A', 'The present perfect construction takes the past participle.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.341Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b386e80-263', 'q_eng_e07de9ae-8af', 'WAEC', 'MAIN', '', '', 0, 4, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5e460178-2b3', 'ENG', 'OBJ', NULL, NULL, 'The driver apologised ____ arriving late.', '[{"key":"A","textMd":"for"},{"key":"B","textMd":"of"},{"key":"C","textMd":"with"},{"key":"D","textMd":"at"}]', 'A', 'The standard collocation is apologise for something.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.342Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0904609-b36', 'q_eng_5e460178-2b3', 'WAEC', 'MAIN', '', '', 0, 5, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b5e1f2f8-c87', 'ENG', 'OBJ', NULL, NULL, 'The nurse advised the patient to cut ____ on sugary drinks.', '[{"key":"A","textMd":"down"},{"key":"B","textMd":"off"},{"key":"C","textMd":"away"},{"key":"D","textMd":"out"}]', 'A', 'Cut down on means reduce consumption.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.343Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb3206d8-129', 'q_eng_b5e1f2f8-c87', 'WAEC', 'MAIN', '', '', 0, 6, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_280e6b32-d1f', 'ENG', 'OBJ', NULL, NULL, 'Although the road was muddy, the team ____ to reach the village.', '[{"key":"A","textMd":"managed"},{"key":"B","textMd":"managed at"},{"key":"C","textMd":"succeeded to"},{"key":"D","textMd":"could managed"}]', 'A', 'Manage is followed by a to-infinitive.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.344Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2fbd79ea-150', 'q_eng_280e6b32-d1f', 'WAEC', 'MAIN', '', '', 0, 7, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_6b0ce3c0-115', 'ENG', 'OBJ', NULL, NULL, 'The proposal was rejected because it was not financially ____.', '[{"key":"A","textMd":"feasible"},{"key":"B","textMd":"familiar"},{"key":"C","textMd":"faithful"},{"key":"D","textMd":"flexible"}]', 'A', 'Feasible means possible and practical.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.344Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_224738b3-b78', 'q_eng_6b0ce3c0-115', 'WAEC', 'MAIN', '', '', 0, 8, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_7a0c480d-924', 'ENG', 'OBJ', NULL, NULL, 'The journalist checked the facts before publishing the ____.', '[{"key":"A","textMd":"report"},{"key":"B","textMd":"rumour"},{"key":"C","textMd":"gossip"},{"key":"D","textMd":"guess"}]', 'A', 'A report is a factual account; the context stresses verification.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.346Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2b3ff43-0e3', 'q_eng_7a0c480d-924', 'WAEC', 'MAIN', '', '', 0, 9, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_0d9eb5d3-44a', 'ENG', 'OBJ', NULL, NULL, 'The community raised funds to ____ the damaged library.', '[{"key":"A","textMd":"renovate"},{"key":"B","textMd":"decorate"},{"key":"C","textMd":"celebrate"},{"key":"D","textMd":"translate"}]', 'A', 'Renovate means repair and improve a building.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.348Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6a4a88af-056', 'q_eng_0d9eb5d3-44a', 'WAEC', 'MAIN', '', '', 0, 10, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ef157501-32a', 'ENG', 'OBJ', NULL, NULL, 'The coach praised the players for their ____ during the final minutes.', '[{"key":"A","textMd":"determination"},{"key":"B","textMd":"determined"},{"key":"C","textMd":"determine"},{"key":"D","textMd":"determining"}]', 'A', 'A noun is required after ''their''.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.349Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c651799-769', 'q_eng_ef157501-32a', 'WAEC', 'MAIN', '', '', 0, 11, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_53fe1b4c-a60', 'ENG', 'OBJ', NULL, NULL, 'The shopkeeper gave me a ____ receipt after I paid.', '[{"key":"A","textMd":"printed"},{"key":"B","textMd":"printing"},{"key":"C","textMd":"prints"},{"key":"D","textMd":"print"}]', 'A', 'The past participle functions as an adjective.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.350Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_78909806-593', 'q_eng_53fe1b4c-a60', 'WAEC', 'MAIN', '', '', 0, 12, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2395f92c-563', 'ENG', 'OBJ', NULL, NULL, 'The committee will ____ the complaints before making a decision.', '[{"key":"A","textMd":"investigate"},{"key":"B","textMd":"invent"},{"key":"C","textMd":"interrupt"},{"key":"D","textMd":"illustrate"}]', 'A', 'Investigate means examine carefully.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.352Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea17b860-4a1', 'q_eng_2395f92c-563', 'WAEC', 'MAIN', '', '', 0, 13, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_94f1e3ed-f63', 'ENG', 'OBJ', NULL, NULL, 'The speaker''s argument was clear and ____.', '[{"key":"A","textMd":"convincing"},{"key":"B","textMd":"convinced"},{"key":"C","textMd":"convince"},{"key":"D","textMd":"convincingly"}]', 'A', 'An adjective describing the argument is required.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.354Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf98ff7f-c12', 'q_eng_94f1e3ed-f63', 'WAEC', 'MAIN', '', '', 0, 14, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_cec57d3f-b3f', 'ENG', 'OBJ', NULL, NULL, 'The farmer stored the harvest carefully to prevent ____.', '[{"key":"A","textMd":"spoilage"},{"key":"B","textMd":"spoiled"},{"key":"C","textMd":"spoiling"},{"key":"D","textMd":"spoil GigaLearn | Original human-centred WASSCE practice Page 2 <PARSED TEXT FOR PAGE: 3 / 26>"}]', 'A', 'Spoilage is the noun for the process of becoming unusable.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.354Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e51acc27-64a', 'q_eng_cec57d3f-b3f', 'WAEC', 'MAIN', '', '', 0, 15, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5c6672e2-450', 'ENG', 'OBJ', NULL, NULL, 'The school introduced a reading club to ____ interest in books.', '[{"key":"A","textMd":"stimulate"},{"key":"B","textMd":"stimulation"},{"key":"C","textMd":"stimulated"},{"key":"D","textMd":"stimulating"}]', 'A', 'The infinitive after ''to'' takes the base verb.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.355Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_144eed4e-140', 'q_eng_5c6672e2-450', 'WAEC', 'MAIN', '', '', 0, 16, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_579915ab-9c6', 'ENG', 'OBJ', NULL, NULL, 'The witness gave a ____ account of what happened.', '[{"key":"A","textMd":"detailed"},{"key":"B","textMd":"detail"},{"key":"C","textMd":"detailing"},{"key":"D","textMd":"details"}]', 'A', 'Detailed is the adjective modifying account.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.356Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e230fffe-695', 'q_eng_579915ab-9c6', 'WAEC', 'MAIN', '', '', 0, 17, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8c169bcf-44f', 'ENG', 'OBJ', NULL, NULL, 'We should not ____ conclusions before hearing both sides.', '[{"key":"A","textMd":"jump to"},{"key":"B","textMd":"jump at"},{"key":"C","textMd":"jump over"},{"key":"D","textMd":"jump on"}]', 'A', 'The idiom is ''jump to conclusions''.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.357Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_620aab92-cb9', 'q_eng_8c169bcf-44f', 'WAEC', 'MAIN', '', '', 0, 18, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_507f8764-d93', 'ENG', 'OBJ', NULL, NULL, 'The old bridge is no longer safe; it needs to be ____.', '[{"key":"A","textMd":"repaired"},{"key":"B","textMd":"repeated"},{"key":"C","textMd":"replaced by"},{"key":"D","textMd":"reported"}]', 'A', 'Repair is the appropriate verb for a damaged bridge.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.358Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9997325c-efc', 'q_eng_507f8764-d93', 'WAEC', 'MAIN', '', '', 0, 19, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4f3b907c-6c3', 'ENG', 'OBJ', NULL, NULL, 'The students were encouraged to express their views ____.', '[{"key":"A","textMd":"respectfully"},{"key":"B","textMd":"respectful"},{"key":"C","textMd":"respect"},{"key":"D","textMd":"respected"}]', 'A', 'An adverb modifies the verb ''express''.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.360Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_818e890a-fcd', 'q_eng_4f3b907c-6c3', 'WAEC', 'MAIN', '', '', 0, 20, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_69f01e41-4a2', 'ENG', 'OBJ', NULL, NULL, 'At the clinic, the receptionist asked visitors to ____ their names in the register.', '[{"key":"A","textMd":"enter"},{"key":"B","textMd":"introduce"},{"key":"C","textMd":"announce"},{"key":"D","textMd":"declare"}]', 'A', 'Enter means write information in a register.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.363Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_915e3466-c1a', 'q_eng_69f01e41-4a2', 'WAEC', 'MAIN', '', '', 0, 21, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_154f34d4-55e', 'ENG', 'OBJ', NULL, NULL, 'The assembly member promised to ____ the drainage problem with the district office.', '[{"key":"A","textMd":"raise"},{"key":"B","textMd":"rise"},{"key":"C","textMd":"arise"},{"key":"D","textMd":"lift"}]', 'A', 'Raise a problem means bring it to someone''s attention.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.365Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a54150bc-a53', 'q_eng_154f34d4-55e', 'WAEC', 'MAIN', '', '', 0, 22, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_0cb58827-5ee', 'ENG', 'OBJ', NULL, NULL, 'The students worked together to ____ the science exhibition.', '[{"key":"A","textMd":"organise"},{"key":"B","textMd":"organised"},{"key":"C","textMd":"organising"},{"key":"D","textMd":"organisation"}]', 'A', 'The infinitive after ''to'' takes the base form.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.367Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ba98002d-7e3', 'q_eng_0cb58827-5ee', 'WAEC', 'MAIN', '', '', 0, 23, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8026291c-6f6', 'ENG', 'OBJ', NULL, NULL, 'The witness remained calm and gave an ____ statement.', '[{"key":"A","textMd":"accurate"},{"key":"B","textMd":"accuracy"},{"key":"C","textMd":"accurately"},{"key":"D","textMd":"accurateness"}]', 'A', 'An adjective is needed before ''statement''.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.369Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7a6e022a-db8', 'q_eng_8026291c-6f6', 'WAEC', 'MAIN', '', '', 0, 24, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e83a966d-e68', 'ENG', 'OBJ', NULL, NULL, 'The new rules are intended to ____ road safety around the school.', '[{"key":"A","textMd":"enhance"},{"key":"B","textMd":"enlarge"},{"key":"C","textMd":"enclose"},{"key":"D","textMd":"enforceable"}]', 'A', 'Enhance means improve or increase quality.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.370Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd62f5de-a73', 'q_eng_e83a966d-e68', 'WAEC', 'MAIN', '', '', 0, 25, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2395d4d2-408', 'ENG', 'OBJ', NULL, NULL, 'The manager reminded staff to handle customers with ____.', '[{"key":"A","textMd":"courtesy"},{"key":"B","textMd":"courteous"},{"key":"C","textMd":"courteously"},{"key":"D","textMd":"court"}]', 'A', 'A noun is required after ''with''.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.372Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9cbc1608-5d5', 'q_eng_2395d4d2-408', 'WAEC', 'MAIN', '', '', 0, 26, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_821409c6-a09', 'ENG', 'OBJ', NULL, NULL, 'The rainfall was so heavy that the stream began to ____ its banks.', '[{"key":"A","textMd":"overflow"},{"key":"B","textMd":"overturn"},{"key":"C","textMd":"overlook"},{"key":"D","textMd":"overcome"}]', 'A', 'A stream overflows its banks when water spills over.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.373Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5716976b-663', 'q_eng_821409c6-a09', 'WAEC', 'MAIN', '', '', 0, 27, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f6ea4fc7-04e', 'ENG', 'OBJ', NULL, NULL, 'The debate helped learners develop confidence in public ____.', '[{"key":"A","textMd":"speaking"},{"key":"B","textMd":"speech"},{"key":"C","textMd":"spoke"},{"key":"D","textMd":"spoken"}]', 'A', 'Public speaking is the natural expression.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.375Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16c7c40e-56f', 'q_eng_f6ea4fc7-04e', 'WAEC', 'MAIN', '', '', 0, 28, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_21ab8998-b35', 'ENG', 'OBJ', NULL, NULL, 'The school bus was delayed because of a mechanical ____.', '[{"key":"A","textMd":"fault"},{"key":"B","textMd":"failurely"},{"key":"C","textMd":"faulty"},{"key":"D","textMd":"fail"}]', 'A', 'A mechanical fault is a problem with a machine.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.376Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e99703ca-713', 'q_eng_21ab8998-b35', 'WAEC', 'MAIN', '', '', 0, 29, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_12fd3d14-568', 'ENG', 'OBJ', NULL, NULL, 'The trader offered a discount to ____ regular customers.', '[{"key":"A","textMd":"retain"},{"key":"B","textMd":"remain"},{"key":"C","textMd":"reserve"},{"key":"D","textMd":"restore"}]', 'A', 'Retain means keep; context is customer loyalty.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.377Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e18ba3d-ca1', 'q_eng_12fd3d14-568', 'WAEC', 'MAIN', '', '', 0, 30, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_49a0a599-039', 'q_eng_69f01e41-4a2', 'WAEC', 'MAIN', '', '', 0, 31, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_969a27dc-22d', 'q_eng_154f34d4-55e', 'WAEC', 'MAIN', '', '', 0, 32, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_430fb84e-aa1', 'q_eng_0cb58827-5ee', 'WAEC', 'MAIN', '', '', 0, 33, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7a146621-552', 'q_eng_8026291c-6f6', 'WAEC', 'MAIN', '', '', 0, 34, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_27b10dd7-4db', 'q_eng_e83a966d-e68', 'WAEC', 'MAIN', '', '', 0, 35, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0e3895db-561', 'q_eng_2395d4d2-408', 'WAEC', 'MAIN', '', '', 0, 36, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2e4354c-4aa', 'q_eng_821409c6-a09', 'WAEC', 'MAIN', '', '', 0, 37, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d3f5da69-11f', 'q_eng_f6ea4fc7-04e', 'WAEC', 'MAIN', '', '', 0, 38, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_45344cb4-d96', 'q_eng_21ab8998-b35', 'WAEC', 'MAIN', '', '', 0, 39, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_debaf601-28a', 'q_eng_12fd3d14-568', 'WAEC', 'MAIN', '', '', 0, 40, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_505e5f39-a41', 'q_eng_69f01e41-4a2', 'WAEC', 'MAIN', '', '', 0, 41, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4e40650-15a', 'q_eng_154f34d4-55e', 'WAEC', 'MAIN', '', '', 0, 42, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_863a4b25-dc3', 'q_eng_0cb58827-5ee', 'WAEC', 'MAIN', '', '', 0, 43, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f45ec66b-673', 'q_eng_8026291c-6f6', 'WAEC', 'MAIN', '', '', 0, 44, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30f05c46-843', 'q_eng_e83a966d-e68', 'WAEC', 'MAIN', '', '', 0, 45, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d04f96de-9f6', 'q_eng_2395d4d2-408', 'WAEC', 'MAIN', '', '', 0, 46, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8822c512-f47', 'q_eng_821409c6-a09', 'WAEC', 'MAIN', '', '', 0, 47, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4ced7f0f-c01', 'q_eng_f6ea4fc7-04e', 'WAEC', 'MAIN', '', '', 0, 48, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_37e419e7-482', 'q_eng_21ab8998-b35', 'WAEC', 'MAIN', '', '', 0, 49, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_422f4a3e-72e', 'q_eng_12fd3d14-568', 'WAEC', 'MAIN', '', '', 0, 50, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c791fb82-bd6', 'q_eng_69f01e41-4a2', 'WAEC', 'MAIN', '', '', 0, 51, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_20008b5b-50b', 'q_eng_154f34d4-55e', 'WAEC', 'MAIN', '', '', 0, 52, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b244fbb9-108', 'q_eng_0cb58827-5ee', 'WAEC', 'MAIN', '', '', 0, 53, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ef27468-a3f', 'q_eng_8026291c-6f6', 'WAEC', 'MAIN', '', '', 0, 54, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8c6600b1-253', 'q_eng_e83a966d-e68', 'WAEC', 'MAIN', '', '', 0, 55, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98749040-dca', 'q_eng_2395d4d2-408', 'WAEC', 'MAIN', '', '', 0, 56, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_63e22c50-a57', 'q_eng_821409c6-a09', 'WAEC', 'MAIN', '', '', 0, 57, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f971498c-00e', 'q_eng_f6ea4fc7-04e', 'WAEC', 'MAIN', '', '', 0, 58, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_789a0261-fa1', 'q_eng_21ab8998-b35', 'WAEC', 'MAIN', '', '', 0, 59, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_65a439e1-f90', 'q_eng_12fd3d14-568', 'WAEC', 'MAIN', '', '', 0, 60, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4b15c585-ae5', 'q_eng_69f01e41-4a2', 'WAEC', 'MAIN', '', '', 0, 61, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_944710d5-7ec', 'q_eng_154f34d4-55e', 'WAEC', 'MAIN', '', '', 0, 62, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_958614ef-d4e', 'q_eng_0cb58827-5ee', 'WAEC', 'MAIN', '', '', 0, 63, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9882dfab-aa4', 'q_eng_8026291c-6f6', 'WAEC', 'MAIN', '', '', 0, 64, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe82b228-1ba', 'q_eng_e83a966d-e68', 'WAEC', 'MAIN', '', '', 0, 65, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_913ace8e-82c', 'q_eng_2395d4d2-408', 'WAEC', 'MAIN', '', '', 0, 66, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5f1b41ae-292', 'q_eng_821409c6-a09', 'WAEC', 'MAIN', '', '', 0, 67, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bcbef957-47f', 'q_eng_f6ea4fc7-04e', 'WAEC', 'MAIN', '', '', 0, 68, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_73834804-1c4', 'q_eng_21ab8998-b35', 'WAEC', 'MAIN', '', '', 0, 69, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4864a321-329', 'q_eng_12fd3d14-568', 'WAEC', 'MAIN', '', '', 0, 70, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8ddd4ef8-957', 'q_eng_69f01e41-4a2', 'WAEC', 'MAIN', '', '', 0, 71, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_355f73bc-de8', 'q_eng_154f34d4-55e', 'WAEC', 'MAIN', '', '', 0, 72, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2ece2c2-e2d', 'q_eng_0cb58827-5ee', 'WAEC', 'MAIN', '', '', 0, 73, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4961f57-bc5', 'q_eng_8026291c-6f6', 'WAEC', 'MAIN', '', '', 0, 74, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c1fcfdd4-544', 'q_eng_e83a966d-e68', 'WAEC', 'MAIN', '', '', 0, 75, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7d37040-fcf', 'q_eng_2395d4d2-408', 'WAEC', 'MAIN', '', '', 0, 76, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14f1309c-d1a', 'q_eng_821409c6-a09', 'WAEC', 'MAIN', '', '', 0, 77, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bcb849b4-19d', 'q_eng_f6ea4fc7-04e', 'WAEC', 'MAIN', '', '', 0, 78, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_45868789-cf7', 'q_eng_21ab8998-b35', 'WAEC', 'MAIN', '', '', 0, 79, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0f66b55-dcb', 'q_eng_12fd3d14-568', 'WAEC', 'MAIN', '', '', 0, 80, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_85632d51-5bf', 'ENG', 'OBJ', NULL, NULL, 'Neither the teachers nor the headteacher ____ available for the meeting yesterday.', '[{"key":"A","textMd":"was"},{"key":"B","textMd":"were"},{"key":"C","textMd":"are"},{"key":"D","textMd":"have been"}]', 'A', 'With ''neither...nor'', the verb agrees with the nearer subject, ''headteacher''.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.381Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6163c5f2-c4e', 'q_eng_85632d51-5bf', 'WAEC', 'MAIN', '', '', 0, 81, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2895c6ad-c6f', 'ENG', 'OBJ', NULL, NULL, 'If I ____ about the road closure, I would have left earlier.', '[{"key":"A","textMd":"had known"},{"key":"B","textMd":"knew"},{"key":"C","textMd":"have known"},{"key":"D","textMd":"would know"}]', 'A', 'Third conditional: if + past perfect, would have + past participle.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.382Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_91d44a83-c0a', 'q_eng_2895c6ad-c6f', 'WAEC', 'MAIN', '', '', 0, 82, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_197751be-bda', 'ENG', 'OBJ', NULL, NULL, 'The books, together with the teacher''s notes, ____ on the table.', '[{"key":"A","textMd":"are"},{"key":"B","textMd":"is"},{"key":"C","textMd":"was"},{"key":"D","textMd":"has"}]', 'A', 'The main subject ''books'' is plural; the phrase ''together with'' does not change it.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.384Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_49e1a80e-4ea', 'q_eng_197751be-bda', 'WAEC', 'MAIN', '', '', 0, 83, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_74c881c3-725', 'ENG', 'OBJ', NULL, NULL, 'By the time the guests arrived, the food ____.', '[{"key":"A","textMd":"had been served"},{"key":"B","textMd":"has served"},{"key":"C","textMd":"was serving"},{"key":"D","textMd":"is served"}]', 'A', 'Past perfect passive shows the food was served before another past event.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.386Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bde8e19f-89d', 'q_eng_74c881c3-725', 'WAEC', 'MAIN', '', '', 0, 84, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b0dabdb2-3ab', 'ENG', 'OBJ', NULL, NULL, 'The student asked whether the examination ____ the following Monday.', '[{"key":"A","textMd":"would begin"},{"key":"B","textMd":"will begin"},{"key":"C","textMd":"begins"},{"key":"D","textMd":"has begun"}]', 'A', 'Backshift in reported speech: will becomes would.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.388Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2faf508-339', 'q_eng_b0dabdb2-3ab', 'WAEC', 'MAIN', '', '', 0, 85, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_d222a628-f82', 'ENG', 'OBJ', NULL, NULL, 'No sooner had the bell rung ____ the students rushed out.', '[{"key":"A","textMd":"than"},{"key":"B","textMd":"when"},{"key":"C","textMd":"that"},{"key":"D","textMd":"while"}]', 'A', 'The correlative construction is ''no sooner...than''.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.389Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd313228-92a', 'q_eng_d222a628-f82', 'WAEC', 'MAIN', '', '', 0, 86, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_011d6685-1a0', 'ENG', 'OBJ', NULL, NULL, 'Each of the candidates ____ required to bring an identity card.', '[{"key":"A","textMd":"is"},{"key":"B","textMd":"are"},{"key":"C","textMd":"were"},{"key":"D","textMd":"have"}]', 'A', 'Each is grammatically singular.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.391Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8504f4ff-39d', 'q_eng_011d6685-1a0', 'WAEC', 'MAIN', '', '', 0, 87, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e2eaa26b-1d9', 'ENG', 'OBJ', NULL, NULL, 'The woman ____ phone was missing reported the matter to the police.', '[{"key":"A","textMd":"whose"},{"key":"B","textMd":"who"},{"key":"C","textMd":"whom"},{"key":"D","textMd":"which"}]', 'A', 'Whose expresses possession.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.392Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_34dfec6e-fc4', 'q_eng_e2eaa26b-1d9', 'WAEC', 'MAIN', '', '', 0, 88, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_7e1d4cbf-6fc', 'ENG', 'OBJ', NULL, NULL, 'The coach, as well as the players, ____ proud of the result.', '[{"key":"A","textMd":"was"},{"key":"B","textMd":"were"},{"key":"C","textMd":"are"},{"key":"D","textMd":"have"}]', 'A', 'The main subject ''coach'' is singular.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.393Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8fd82edd-1a3', 'q_eng_7e1d4cbf-6fc', 'WAEC', 'MAIN', '', '', 0, 89, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_41631fd3-5f3', 'ENG', 'OBJ', NULL, NULL, 'Hardly had we reached the station ____ the train departed.', '[{"key":"A","textMd":"when"},{"key":"B","textMd":"than"},{"key":"C","textMd":"that"},{"key":"D","textMd":"while"}]', 'A', 'The standard construction is ''hardly...when''.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.394Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d4922c7-10d', 'q_eng_41631fd3-5f3', 'WAEC', 'MAIN', '', '', 0, 90, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_7b7e140c-092', 'ENG', 'OBJ', NULL, NULL, 'The student succeeded ____ solving the difficult problem.', '[{"key":"A","textMd":"in"},{"key":"B","textMd":"at"},{"key":"C","textMd":"on"},{"key":"D","textMd":"for"}]', 'A', 'Succeed is followed by ''in'' + gerund.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.395Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c40f7794-9f7', 'q_eng_7b7e140c-092', 'WAEC', 'MAIN', '', '', 0, 91, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_960a92b0-4ba', 'ENG', 'OBJ', NULL, NULL, 'The teacher insisted that every learner ____ the form.', '[{"key":"A","textMd":"complete"},{"key":"B","textMd":"completes"},{"key":"C","textMd":"completed"},{"key":"D","textMd":"completing"}]', 'A', 'After insist that, the mandative subjunctive uses the base form.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.399Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_167afbbc-a61', 'q_eng_960a92b0-4ba', 'WAEC', 'MAIN', '', '', 0, 92, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_694078de-b87', 'ENG', 'OBJ', NULL, NULL, 'I prefer reading novels ____ watching television.', '[{"key":"A","textMd":"to"},{"key":"B","textMd":"than"},{"key":"C","textMd":"over"},{"key":"D","textMd":"for"}]', 'A', 'The structure is prefer X to Y.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.400Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_56bd1422-cea', 'q_eng_694078de-b87', 'WAEC', 'MAIN', '', '', 0, 93, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1fd43af4-dee', 'ENG', 'OBJ', NULL, NULL, 'The parcel ____ before the office closed.', '[{"key":"A","textMd":"had been delivered"},{"key":"B","textMd":"has delivered"},{"key":"C","textMd":"was delivering"},{"key":"D","textMd":"is delivering"}]', 'A', 'Past perfect passive fits the earlier completed action.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.403Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ae30596-113', 'q_eng_1fd43af4-dee', 'WAEC', 'MAIN', '', '', 0, 94, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8d387c4e-511', 'ENG', 'OBJ', NULL, NULL, 'She speaks as though she ____ the owner of the building.', '[{"key":"A","textMd":"were"},{"key":"B","textMd":"is"},{"key":"C","textMd":"has been"},{"key":"D","textMd":"will be"}]', 'A', 'Were is used in a hypothetical comparison.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.405Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7902e295-895', 'q_eng_8d387c4e-511', 'WAEC', 'MAIN', '', '', 0, 95, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9597fad5-198', 'ENG', 'OBJ', NULL, NULL, 'The more carefully you read, ____ mistakes you make.', '[{"key":"A","textMd":"the fewer"},{"key":"B","textMd":"fewer"},{"key":"C","textMd":"the less"},{"key":"D","textMd":"less"}]', 'A', 'The comparative correlative is ''the...the''; mistakes are countable.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.406Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e418b677-e8c', 'q_eng_9597fad5-198', 'WAEC', 'MAIN', '', '', 0, 96, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e20b3024-84b', 'ENG', 'OBJ', NULL, NULL, 'One of the boys ____ selected to represent the school.', '[{"key":"A","textMd":"has been"},{"key":"B","textMd":"have been"},{"key":"C","textMd":"are"},{"key":"D","textMd":"were"}]', 'A', 'The subject ''one'' is singular.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.407Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d292451-ef5', 'q_eng_e20b3024-84b', 'WAEC', 'MAIN', '', '', 0, 97, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4ebdb1be-cc3', 'ENG', 'OBJ', NULL, NULL, 'The principal asked us ____ our phones during the test.', '[{"key":"A","textMd":"to switch off"},{"key":"B","textMd":"switching off"},{"key":"C","textMd":"switched off"},{"key":"D","textMd":"switch off"}]', 'A', 'Ask someone to do something.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.408Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de525d1c-7e7', 'q_eng_4ebdb1be-cc3', 'WAEC', 'MAIN', '', '', 0, 98, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_43e9377e-031', 'ENG', 'OBJ', NULL, NULL, 'Unless you ____ regularly, you may struggle in the examination.', '[{"key":"A","textMd":"practise"},{"key":"B","textMd":"practised"},{"key":"C","textMd":"will practise"},{"key":"D","textMd":"practising"}]', 'A', 'Unless introduces a present-tense condition for a future result.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.409Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43b0deac-0e6', 'q_eng_43e9377e-031', 'WAEC', 'MAIN', '', '', 0, 99, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8bfc9db9-26e', 'ENG', 'OBJ', NULL, NULL, 'The news ____ encouraging, so the team celebrated.', '[{"key":"A","textMd":"was"},{"key":"B","textMd":"were"},{"key":"C","textMd":"are"},{"key":"D","textMd":"have"}]', 'A', 'News is an uncountable singular noun.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.410Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30fdd07f-1a5', 'q_eng_8bfc9db9-26e', 'WAEC', 'MAIN', '', '', 0, 100, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d16a69df-32a', 'q_eng_85632d51-5bf', 'WAEC', 'MAIN', '', '', 0, 101, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4510c1a0-318', 'q_eng_2895c6ad-c6f', 'WAEC', 'MAIN', '', '', 0, 102, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc1bf9d0-619', 'q_eng_197751be-bda', 'WAEC', 'MAIN', '', '', 0, 103, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_952d0a9b-b96', 'q_eng_74c881c3-725', 'WAEC', 'MAIN', '', '', 0, 104, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b3313592-914', 'q_eng_b0dabdb2-3ab', 'WAEC', 'MAIN', '', '', 0, 105, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f91afeea-c01', 'q_eng_d222a628-f82', 'WAEC', 'MAIN', '', '', 0, 106, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04f3d4b5-e2b', 'q_eng_011d6685-1a0', 'WAEC', 'MAIN', '', '', 0, 107, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6926f32f-7d5', 'q_eng_e2eaa26b-1d9', 'WAEC', 'MAIN', '', '', 0, 108, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55bd2d07-690', 'q_eng_7e1d4cbf-6fc', 'WAEC', 'MAIN', '', '', 0, 109, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_babd6a4a-57e', 'q_eng_41631fd3-5f3', 'WAEC', 'MAIN', '', '', 0, 110, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15af645d-69f', 'q_eng_7b7e140c-092', 'WAEC', 'MAIN', '', '', 0, 111, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cde78679-2bf', 'q_eng_960a92b0-4ba', 'WAEC', 'MAIN', '', '', 0, 112, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1e32ec3-e5a', 'q_eng_694078de-b87', 'WAEC', 'MAIN', '', '', 0, 113, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38c47b61-64f', 'q_eng_1fd43af4-dee', 'WAEC', 'MAIN', '', '', 0, 114, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30678850-6cb', 'q_eng_8d387c4e-511', 'WAEC', 'MAIN', '', '', 0, 115, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_954128df-d0e', 'q_eng_9597fad5-198', 'WAEC', 'MAIN', '', '', 0, 116, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0eaf8c8-ee3', 'q_eng_e20b3024-84b', 'WAEC', 'MAIN', '', '', 0, 117, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6ee912e-bd3', 'q_eng_4ebdb1be-cc3', 'WAEC', 'MAIN', '', '', 0, 118, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1fea7cb7-abb', 'q_eng_43e9377e-031', 'WAEC', 'MAIN', '', '', 0, 119, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_352b1c5f-8e3', 'q_eng_8bfc9db9-26e', 'WAEC', 'MAIN', '', '', 0, 120, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb7fcf8a-65e', 'q_eng_85632d51-5bf', 'WAEC', 'MAIN', '', '', 0, 121, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ce288ca-635', 'q_eng_2895c6ad-c6f', 'WAEC', 'MAIN', '', '', 0, 122, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6dedc57-709', 'q_eng_197751be-bda', 'WAEC', 'MAIN', '', '', 0, 123, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cdeb590d-421', 'q_eng_74c881c3-725', 'WAEC', 'MAIN', '', '', 0, 124, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_576b78a5-763', 'q_eng_b0dabdb2-3ab', 'WAEC', 'MAIN', '', '', 0, 125, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_10ca511b-308', 'q_eng_d222a628-f82', 'WAEC', 'MAIN', '', '', 0, 126, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c71d7d77-56d', 'q_eng_011d6685-1a0', 'WAEC', 'MAIN', '', '', 0, 127, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f48bd140-f5b', 'q_eng_e2eaa26b-1d9', 'WAEC', 'MAIN', '', '', 0, 128, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce7fe93e-6e4', 'q_eng_7e1d4cbf-6fc', 'WAEC', 'MAIN', '', '', 0, 129, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_17b1d022-fc4', 'q_eng_41631fd3-5f3', 'WAEC', 'MAIN', '', '', 0, 130, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de837837-d1c', 'q_eng_7b7e140c-092', 'WAEC', 'MAIN', '', '', 0, 131, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38bb36a6-940', 'q_eng_960a92b0-4ba', 'WAEC', 'MAIN', '', '', 0, 132, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d384601-5da', 'q_eng_694078de-b87', 'WAEC', 'MAIN', '', '', 0, 133, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9571f8e-a5f', 'q_eng_1fd43af4-dee', 'WAEC', 'MAIN', '', '', 0, 134, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_35f4c44b-06d', 'q_eng_8d387c4e-511', 'WAEC', 'MAIN', '', '', 0, 135, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0cf660f2-155', 'q_eng_9597fad5-198', 'WAEC', 'MAIN', '', '', 0, 136, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d7a72b7-13a', 'q_eng_e20b3024-84b', 'WAEC', 'MAIN', '', '', 0, 137, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89d40309-835', 'q_eng_4ebdb1be-cc3', 'WAEC', 'MAIN', '', '', 0, 138, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4fabc019-cf8', 'q_eng_43e9377e-031', 'WAEC', 'MAIN', '', '', 0, 139, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74eabdc5-719', 'q_eng_8bfc9db9-26e', 'WAEC', 'MAIN', '', '', 0, 140, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ef9a4e7-66f', 'q_eng_85632d51-5bf', 'WAEC', 'MAIN', '', '', 0, 141, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f62a8563-f2f', 'q_eng_2895c6ad-c6f', 'WAEC', 'MAIN', '', '', 0, 142, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c590ce42-1b8', 'q_eng_197751be-bda', 'WAEC', 'MAIN', '', '', 0, 143, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71ff3ffa-0ce', 'q_eng_74c881c3-725', 'WAEC', 'MAIN', '', '', 0, 144, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66e4f094-4a8', 'q_eng_b0dabdb2-3ab', 'WAEC', 'MAIN', '', '', 0, 145, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_819ce238-53e', 'q_eng_d222a628-f82', 'WAEC', 'MAIN', '', '', 0, 146, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d035cc4-a86', 'q_eng_011d6685-1a0', 'WAEC', 'MAIN', '', '', 0, 147, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9461ee65-3bd', 'q_eng_e2eaa26b-1d9', 'WAEC', 'MAIN', '', '', 0, 148, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_101a45ff-500', 'q_eng_7e1d4cbf-6fc', 'WAEC', 'MAIN', '', '', 0, 149, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6a55652f-fa0', 'q_eng_41631fd3-5f3', 'WAEC', 'MAIN', '', '', 0, 150, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_76ceb813-968', 'q_eng_7b7e140c-092', 'WAEC', 'MAIN', '', '', 0, 151, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d049510c-9dd', 'q_eng_960a92b0-4ba', 'WAEC', 'MAIN', '', '', 0, 152, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6916ca2e-a22', 'q_eng_694078de-b87', 'WAEC', 'MAIN', '', '', 0, 153, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9ec546b-0e6', 'q_eng_1fd43af4-dee', 'WAEC', 'MAIN', '', '', 0, 154, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3441248f-a32', 'q_eng_8d387c4e-511', 'WAEC', 'MAIN', '', '', 0, 155, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_af93e66a-e03', 'q_eng_9597fad5-198', 'WAEC', 'MAIN', '', '', 0, 156, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb77778f-f73', 'q_eng_e20b3024-84b', 'WAEC', 'MAIN', '', '', 0, 157, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3ea22e3-c97', 'q_eng_4ebdb1be-cc3', 'WAEC', 'MAIN', '', '', 0, 158, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3308a227-22d', 'q_eng_43e9377e-031', 'WAEC', 'MAIN', '', '', 0, 159, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e040aa0e-412', 'q_eng_8bfc9db9-26e', 'WAEC', 'MAIN', '', '', 0, 160, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_95f349fe-20b', 'ENG', 'OBJ', NULL, NULL, 'A caller says, ''I can barely hear you; the line keeps breaking.'' What is the caller mainly reporting?', '[{"key":"A","textMd":"A poor telephone connection"},{"key":"B","textMd":"A disagreement"},{"key":"C","textMd":"A late appointment"},{"key":"D","textMd":"A wrong address"}]', 'A', 'The words ''barely hear'' and ''line keeps breaking'' point to a weak connection.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.415Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_58d445a9-528', 'q_eng_95f349fe-20b', 'WAEC', 'MAIN', '', '', 0, 161, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_62b1afef-e34', 'ENG', 'OBJ', NULL, NULL, 'A teacher says, ''Please submit the assignment by close of day on Friday.'' When is the deadline?', '[{"key":"A","textMd":"Before Friday ends"},{"key":"B","textMd":"On Saturday morning"},{"key":"C","textMd":"At the start of Friday"},{"key":"D","textMd":"Any time next week"}]', 'A', '''By close of day'' means before the working day ends.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.416Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f434b5b1-b46', 'q_eng_62b1afef-e34', 'WAEC', 'MAIN', '', '', 0, 162, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e61e0551-c1b', 'ENG', 'OBJ', NULL, NULL, 'A passenger asks, ''Does this bus pass through Ejisu?'' What information does the passenger need?', '[{"key":"A","textMd":"The route"},{"key":"B","textMd":"The fare refund policy"},{"key":"C","textMd":"The driver''s name"},{"key":"D","textMd":"The bus colour"}]', 'A', 'The question asks whether the bus travels through a particular place.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.417Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d21f772-5a7', 'q_eng_e61e0551-c1b', 'WAEC', 'MAIN', '', '', 0, 163, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_c75647bc-483', 'ENG', 'OBJ', NULL, NULL, 'A radio presenter says, ''The road is temporarily closed while workers remove a fallen tree.'' What should drivers do?', '[{"key":"A","textMd":"Use another route for now"},{"key":"B","textMd":"Drive faster"},{"key":"C","textMd":"Park on the road"},{"key":"D","textMd":"Ignore the warning"}]', 'A', 'A temporary closure requires drivers to avoid that road until it reopens.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.419Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1dd411a6-190', 'q_eng_c75647bc-483', 'WAEC', 'MAIN', '', '', 0, 164, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5fbd70bd-92a', 'ENG', 'OBJ', NULL, NULL, 'A student says, ''I see your point, but I have a different suggestion.'' What is the student''s tone?', '[{"key":"A","textMd":"Respectful disagreement"},{"key":"B","textMd":"Anger"},{"key":"C","textMd":"Fear"},{"key":"D","textMd":"Indifference"}]', 'A', 'The student acknowledges the other view before offering another idea.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.419Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a1d2bac-cc6', 'q_eng_5fbd70bd-92a', 'WAEC', 'MAIN', '', '', 0, 165, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ea5cc0da-789', 'ENG', 'OBJ', NULL, NULL, 'A shopkeeper says, ''The price is fixed; I cannot reduce it.'' What does ''fixed'' mean here?', '[{"key":"A","textMd":"It will not be changed"},{"key":"B","textMd":"It is not known"},{"key":"C","textMd":"It is temporary"},{"key":"D","textMd":"It is negotiable"}]', 'A', 'A fixed price is not open to bargaining.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.420Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eff4a87b-d6c', 'q_eng_ea5cc0da-789', 'WAEC', 'MAIN', '', '', 0, 166, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_6d49997f-723', 'ENG', 'OBJ', NULL, NULL, 'A nurse tells a patient, ''Take this medicine after meals, not on an empty stomach.'' When should it be taken?', '[{"key":"A","textMd":"After eating"},{"key":"B","textMd":"Before breakfast only"},{"key":"C","textMd":"At midnight"},{"key":"D","textMd":"Whenever pain starts"}]', 'A', 'The instruction directly says after meals.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.420Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b4263933-743', 'q_eng_6d49997f-723', 'WAEC', 'MAIN', '', '', 0, 167, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_da9cde87-d74', 'ENG', 'OBJ', NULL, NULL, 'A friend says, ''I will get back to you once I have checked the timetable.'' What does the friend promise?', '[{"key":"A","textMd":"To respond after checking"},{"key":"B","textMd":"To cancel the meeting"},{"key":"C","textMd":"To send the timetable immediately"},{"key":"D","textMd":"To avoid the discussion"}]', 'A', '''Get back to you'' means contact you again with a response.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.421Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7920178f-1a1', 'q_eng_da9cde87-d74', 'WAEC', 'MAIN', '', '', 0, 168, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_d417ad8c-128', 'ENG', 'OBJ', NULL, NULL, 'A speaker says, ''Let us not lose sight of the main issue.'' What is the speaker asking listeners to do?', '[{"key":"A","textMd":"Keep the central problem in mind"},{"key":"B","textMd":"Look out of the window"},{"key":"C","textMd":"End the meeting"},{"key":"D","textMd":"Change the topic"}]', 'A', 'The expression means do not forget the main point.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.421Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac6e3c0a-819', 'q_eng_d417ad8c-128', 'WAEC', 'MAIN', '', '', 0, 169, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_03b8e451-735', 'ENG', 'OBJ', NULL, NULL, 'A student hears, ''You are expected to be seated ten minutes before the paper begins.'' What should the student do?', '[{"key":"A","textMd":"Arrive early and sit down"},{"key":"B","textMd":"Enter after the paper starts"},{"key":"C","textMd":"Wait outside until called"},{"key":"D","textMd":"Leave the examination hall"}]', 'A', 'The instruction requires being seated before the start time.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.423Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ef5d01d2-de6', 'q_eng_03b8e451-735', 'WAEC', 'MAIN', '', '', 0, 170, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55aa34ed-25b', 'q_eng_95f349fe-20b', 'WAEC', 'MAIN', '', '', 0, 171, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9581fa3-4d3', 'q_eng_62b1afef-e34', 'WAEC', 'MAIN', '', '', 0, 172, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb2e3e9c-b09', 'q_eng_e61e0551-c1b', 'WAEC', 'MAIN', '', '', 0, 173, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14f99680-46d', 'q_eng_c75647bc-483', 'WAEC', 'MAIN', '', '', 0, 174, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82737a01-3cd', 'q_eng_5fbd70bd-92a', 'WAEC', 'MAIN', '', '', 0, 175, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f44c919b-723', 'q_eng_ea5cc0da-789', 'WAEC', 'MAIN', '', '', 0, 176, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ea2af91-07c', 'q_eng_6d49997f-723', 'WAEC', 'MAIN', '', '', 0, 177, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e7c39a4-862', 'q_eng_da9cde87-d74', 'WAEC', 'MAIN', '', '', 0, 178, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f895a073-b25', 'q_eng_d417ad8c-128', 'WAEC', 'MAIN', '', '', 0, 179, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f2bed72b-27a', 'q_eng_03b8e451-735', 'WAEC', 'MAIN', '', '', 0, 180, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62912aea-01b', 'q_eng_95f349fe-20b', 'WAEC', 'MAIN', '', '', 0, 181, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_546b8cd8-1fc', 'q_eng_62b1afef-e34', 'WAEC', 'MAIN', '', '', 0, 182, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0e81570a-870', 'q_eng_e61e0551-c1b', 'WAEC', 'MAIN', '', '', 0, 183, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_12563c93-ed0', 'q_eng_c75647bc-483', 'WAEC', 'MAIN', '', '', 0, 184, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7f05f8af-5ef', 'q_eng_5fbd70bd-92a', 'WAEC', 'MAIN', '', '', 0, 185, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_64a286a6-b87', 'q_eng_ea5cc0da-789', 'WAEC', 'MAIN', '', '', 0, 186, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_097e06f1-b82', 'q_eng_6d49997f-723', 'WAEC', 'MAIN', '', '', 0, 187, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0ebf2ca-bff', 'q_eng_da9cde87-d74', 'WAEC', 'MAIN', '', '', 0, 188, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3790b09-045', 'q_eng_d417ad8c-128', 'WAEC', 'MAIN', '', '', 0, 189, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9d9a8ca3-ded', 'q_eng_03b8e451-735', 'WAEC', 'MAIN', '', '', 0, 190, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6b74dc5a-86c', 'q_eng_95f349fe-20b', 'WAEC', 'MAIN', '', '', 0, 191, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f11d8a0e-c84', 'q_eng_62b1afef-e34', 'WAEC', 'MAIN', '', '', 0, 192, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b5093557-0b2', 'q_eng_e61e0551-c1b', 'WAEC', 'MAIN', '', '', 0, 193, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_11d03234-2ae', 'q_eng_c75647bc-483', 'WAEC', 'MAIN', '', '', 0, 194, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_294f493d-1e9', 'q_eng_5fbd70bd-92a', 'WAEC', 'MAIN', '', '', 0, 195, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e0b893e-a12', 'q_eng_ea5cc0da-789', 'WAEC', 'MAIN', '', '', 0, 196, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_78b432a7-a46', 'q_eng_6d49997f-723', 'WAEC', 'MAIN', '', '', 0, 197, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43929486-ab1', 'q_eng_da9cde87-d74', 'WAEC', 'MAIN', '', '', 0, 198, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4019475d-6c8', 'q_eng_d417ad8c-128', 'WAEC', 'MAIN', '', '', 0, 199, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d75e873e-c73', 'q_eng_03b8e451-735', 'WAEC', 'MAIN', '', '', 0, 200, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e0a9820a-15e', 'q_eng_95f349fe-20b', 'WAEC', 'MAIN', '', '', 0, 201, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_848286af-729', 'q_eng_62b1afef-e34', 'WAEC', 'MAIN', '', '', 0, 202, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5f3245cb-2c4', 'q_eng_e61e0551-c1b', 'WAEC', 'MAIN', '', '', 0, 203, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab2ea3e7-446', 'q_eng_c75647bc-483', 'WAEC', 'MAIN', '', '', 0, 204, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a50c4932-ade', 'q_eng_5fbd70bd-92a', 'WAEC', 'MAIN', '', '', 0, 205, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a32f7ebd-b1f', 'q_eng_ea5cc0da-789', 'WAEC', 'MAIN', '', '', 0, 206, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3b75a492-1de', 'q_eng_6d49997f-723', 'WAEC', 'MAIN', '', '', 0, 207, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0cb4ebbb-681', 'q_eng_da9cde87-d74', 'WAEC', 'MAIN', '', '', 0, 208, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b9dbe0a5-e9b', 'q_eng_d417ad8c-128', 'WAEC', 'MAIN', '', '', 0, 209, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d00dfe53-2d7', 'q_eng_03b8e451-735', 'WAEC', 'MAIN', '', '', 0, 210, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_65303c6c-cb4', 'q_eng_95f349fe-20b', 'WAEC', 'MAIN', '', '', 0, 211, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c44cc9b8-790', 'q_eng_62b1afef-e34', 'WAEC', 'MAIN', '', '', 0, 212, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9005790a-e88', 'q_eng_e61e0551-c1b', 'WAEC', 'MAIN', '', '', 0, 213, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b014ffa8-d25', 'q_eng_c75647bc-483', 'WAEC', 'MAIN', '', '', 0, 214, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f723179a-257', 'q_eng_5fbd70bd-92a', 'WAEC', 'MAIN', '', '', 0, 215, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7d89984f-88a', 'q_eng_ea5cc0da-789', 'WAEC', 'MAIN', '', '', 0, 216, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_538c4237-40d', 'q_eng_6d49997f-723', 'WAEC', 'MAIN', '', '', 0, 217, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2bf109b7-bc0', 'q_eng_da9cde87-d74', 'WAEC', 'MAIN', '', '', 0, 218, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_58b298d8-d6b', 'q_eng_d417ad8c-128', 'WAEC', 'MAIN', '', '', 0, 219, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_143d21c0-f1e', 'q_eng_03b8e451-735', 'WAEC', 'MAIN', '', '', 0, 220, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1033ab7d-7f3', 'q_eng_95f349fe-20b', 'WAEC', 'MAIN', '', '', 0, 221, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a84afc53-aa9', 'q_eng_62b1afef-e34', 'WAEC', 'MAIN', '', '', 0, 222, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_50619d60-4a1', 'q_eng_e61e0551-c1b', 'WAEC', 'MAIN', '', '', 0, 223, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e6f725a-9cb', 'q_eng_c75647bc-483', 'WAEC', 'MAIN', '', '', 0, 224, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ccc413ef-2b8', 'q_eng_5fbd70bd-92a', 'WAEC', 'MAIN', '', '', 0, 225, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_33ea56db-21a', 'q_eng_ea5cc0da-789', 'WAEC', 'MAIN', '', '', 0, 226, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_39d394b5-db7', 'q_eng_6d49997f-723', 'WAEC', 'MAIN', '', '', 0, 227, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fbcfb421-fff', 'q_eng_da9cde87-d74', 'WAEC', 'MAIN', '', '', 0, 228, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6eda8e39-32b', 'q_eng_d417ad8c-128', 'WAEC', 'MAIN', '', '', 0, 229, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f49e90da-4a5', 'q_eng_03b8e451-735', 'WAEC', 'MAIN', '', '', 0, 230, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b6ebc3f-f9e', 'q_eng_95f349fe-20b', 'WAEC', 'MAIN', '', '', 0, 231, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_90b8372a-e77', 'ENG', 'OBJ', NULL, NULL, 'A teacher says, ''Please submit the assignment by close of day on Friday.'' When is the deadline?', '[{"key":"A","textMd":"Before Friday ends"},{"key":"B","textMd":"On Saturday morning"},{"key":"C","textMd":"At the start of Friday"},{"key":"D","textMd":"Any time next week GigaLearn | Original human-centred WASSCE practice Page 17 <PARSED TEXT FOR PAGE: 18 / 26>"}]', 'A', '''By close of day'' means before the working day ends.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.432Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c51bad35-177', 'q_eng_90b8372a-e77', 'WAEC', 'MAIN', '', '', 0, 232, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9fb137c2-d38', 'q_eng_e61e0551-c1b', 'WAEC', 'MAIN', '', '', 0, 233, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f99aef47-607', 'q_eng_c75647bc-483', 'WAEC', 'MAIN', '', '', 0, 234, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d4e42399-942', 'q_eng_5fbd70bd-92a', 'WAEC', 'MAIN', '', '', 0, 235, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_21aeecbe-886', 'q_eng_ea5cc0da-789', 'WAEC', 'MAIN', '', '', 0, 236, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82fc8435-999', 'q_eng_6d49997f-723', 'WAEC', 'MAIN', '', '', 0, 237, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b17c9141-d44', 'q_eng_da9cde87-d74', 'WAEC', 'MAIN', '', '', 0, 238, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d277615e-ad4', 'q_eng_d417ad8c-128', 'WAEC', 'MAIN', '', '', 0, 239, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14d77080-1fd', 'q_eng_03b8e451-735', 'WAEC', 'MAIN', '', '', 0, 240, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_6cc64595-495', 'ENG', 'OBJ', NULL, NULL, 'The audit team''s findings were inconclusive. In the sentence, “inconclusive” means the findings were ...', '[{"key":"A","textMd":"not decisive"},{"key":"B","textMd":"not recent"},{"key":"C","textMd":"not detailed"},{"key":"D","textMd":"not authorized"}]', 'A', 'Inconclusive findings do not establish a definite result.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.433Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1f505d0a-7f8', 'q_eng_6cc64595-495', 'WAEC', 'MAIN', '', '', 0, 241, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2a195286-619', 'ENG', 'OBJ', NULL, NULL, 'The headteacher described the proposal as feasible. In context, it is ...', '[{"key":"A","textMd":"certain to make a profit"},{"key":"B","textMd":"free from every possible risk"},{"key":"C","textMd":"practicable with available resources"},{"key":"D","textMd":"already approved for use"}]', 'C', 'Feasible means capable of being carried out, not necessarily risk-free or approved.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.434Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_39927ca5-126', 'q_eng_2a195286-619', 'WAEC', 'MAIN', '', '', 0, 242, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f21aa987-c7f', 'ENG', 'OBJ', NULL, NULL, 'The minister''s response was equivocal. This means the response was ...', '[{"key":"A","textMd":"unusually brief"},{"key":"B","textMd":"supported by figures"},{"key":"C","textMd":"open to more than one interpretation"},{"key":"D","textMd":"deliberately insulting"}]', 'C', 'Equivocal language is deliberately or inherently ambiguous.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.436Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5daa0d78-32e', 'q_eng_f21aa987-c7f', 'WAEC', 'MAIN', '', '', 0, 243, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1871d846-88d', 'ENG', 'OBJ', NULL, NULL, 'The committee reached a unanimous decision. This means that ...', '[{"key":"A","textMd":"the public voted on it"},{"key":"B","textMd":"every member agreed"},{"key":"C","textMd":"a simple majority agreed"},{"key":"D","textMd":"the chairperson decided alone"}]', 'B', 'Unanimity requires agreement by all members of the decision-making body.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.437Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a97d148-2d8', 'q_eng_1871d846-88d', 'WAEC', 'MAIN', '', '', 0, 244, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_69945dd7-d11', 'ENG', 'OBJ', NULL, NULL, 'The evidence was corroborated by the records. This means it was ...', '[{"key":"A","textMd":"supported by independent information"},{"key":"B","textMd":"kept from the public"},{"key":"C","textMd":"rejected as irrelevant"},{"key":"D","textMd":"reduced to a summary"}]', 'A', 'To corroborate evidence is to confirm or support it with other evidence.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.438Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b153ff6-052', 'q_eng_69945dd7-d11', 'WAEC', 'MAIN', '', '', 0, 245, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_44260db2-8fc', 'ENG', 'OBJ', NULL, NULL, 'The new system was introduced gradually. Its introduction was ...', '[{"key":"A","textMd":"completed immediately"},{"key":"B","textMd":"announced without warning"},{"key":"C","textMd":"delayed indefinitely"},{"key":"D","textMd":"carried out in stages"}]', 'D', 'Gradually means progressively rather than all at once.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.439Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_51e5d762-67e', 'q_eng_44260db2-8fc', 'WAEC', 'MAIN', '', '', 0, 246, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b3160ff5-33f', 'ENG', 'OBJ', NULL, NULL, 'The referee remained impartial throughout. This means the referee was ...', '[{"key":"A","textMd":"free from bias between the sides"},{"key":"B","textMd":"favouring the home team"},{"key":"C","textMd":"unwilling to give a decision"},{"key":"D","textMd":"unaware of the rules"}]', 'A', 'An impartial person treats competing parties fairly.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.440Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a2fef11-ca1', 'q_eng_b3160ff5-33f', 'WAEC', 'MAIN', '', '', 0, 247, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2265ce0f-1f0', 'ENG', 'OBJ', NULL, NULL, 'The lecturer''s example made the principle explicit. This means it was ...', '[{"key":"A","textMd":"put into a question"},{"key":"B","textMd":"stated clearly and directly"},{"key":"C","textMd":"expressed in symbolic language"},{"key":"D","textMd":"left for listeners to guess"}]', 'B', 'Explicit means plainly expressed rather than implied.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.442Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59bb9fde-7c2', 'q_eng_2265ce0f-1f0', 'WAEC', 'MAIN', '', '', 0, 248, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_816f6e38-759', 'ENG', 'OBJ', NULL, NULL, 'The council called for a comprehensive review. Such a review is ...', '[{"key":"A","textMd":"wide-ranging and thorough"},{"key":"B","textMd":"restricted to one complaint"},{"key":"C","textMd":"finished within one day"},{"key":"D","textMd":"conducted without documents"}]', 'A', 'Comprehensive work deals with all or nearly all relevant aspects.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.445Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6e32209-3aa', 'q_eng_816f6e38-759', 'WAEC', 'MAIN', '', '', 0, 249, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_cbfbea58-ca2', 'ENG', 'OBJ', NULL, NULL, 'The figures were only provisional. This means they were ...', '[{"key":"A","textMd":"recorded inaccurately"},{"key":"B","textMd":"subject to later confirmation"},{"key":"C","textMd":"taken from past years only"},{"key":"D","textMd":"deliberately exaggerated"}]', 'B', 'Provisional figures are temporary and may change after confirmation.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.446Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5d39eee-74d', 'q_eng_cbfbea58-ca2', 'WAEC', 'MAIN', '', '', 0, 250, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b47d1e6a-b88', 'ENG', 'OBJ', NULL, NULL, 'When the organisers decided to call off the outdoor concert, they ...', '[{"key":"A","textMd":"reduced ticket prices"},{"key":"B","textMd":"shortened its duration"},{"key":"C","textMd":"changed its venue"},{"key":"D","textMd":"cancelled the concert"}]', 'D', 'To call off an event is to cancel it.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.448Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fff26733-ef4', 'q_eng_b47d1e6a-b88', 'WAEC', 'MAIN', '', '', 0, 251, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_20112d09-415', 'ENG', 'OBJ', NULL, NULL, 'When the coordinator asked everyone to chip in, she wanted them to ...', '[{"key":"A","textMd":"remain after the meeting"},{"key":"B","textMd":"work without supervision"},{"key":"C","textMd":"criticise the original proposal"},{"key":"D","textMd":"contribute towards a common task"}]', 'D', 'To chip in is to contribute money, effort or ideas.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.449Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_323bfb16-a40', 'q_eng_20112d09-415', 'WAEC', 'MAIN', '', '', 0, 252, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f7d36dbf-a52', 'ENG', 'OBJ', NULL, NULL, 'The negotiators agreed to meet halfway. They decided to ...', '[{"key":"A","textMd":"divide the funds equally"},{"key":"B","textMd":"hold another meeting"},{"key":"C","textMd":"make mutual concessions"},{"key":"D","textMd":"change the meeting place"}]', 'C', 'Meeting halfway means compromising rather than insisting on every demand.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.451Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1e1ee44-571', 'q_eng_f7d36dbf-a52', 'WAEC', 'MAIN', '', '', 0, 253, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_0b2b94a1-4c3', 'ENG', 'OBJ', NULL, NULL, 'When Ama said the plan was up in the air, she meant that it ...', '[{"key":"A","textMd":"had been announced publicly"},{"key":"B","textMd":"was too costly to implement"},{"key":"C","textMd":"had been cancelled permanently"},{"key":"D","textMd":"had not yet been settled"}]', 'D', 'Something up in the air remains undecided.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.451Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1fe6887c-46d', 'q_eng_0b2b94a1-4c3', 'WAEC', 'MAIN', '', '', 0, 254, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_d3dde8e3-e3d', 'ENG', 'OBJ', NULL, NULL, 'The assembly member urged them not to jump to conclusions. He urged them not to ...', '[{"key":"A","textMd":"disagree with the chairperson"},{"key":"B","textMd":"invite outside opinions"},{"key":"C","textMd":"decide before examining the facts"},{"key":"D","textMd":"make the decision too slowly"}]', 'C', 'Jumping to conclusions means forming a judgement prematurely.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.452Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a5ef9657-4bd', 'q_eng_d3dde8e3-e3d', 'WAEC', 'MAIN', '', '', 0, 255, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e7c3ea7b-c2a', 'ENG', 'OBJ', NULL, NULL, 'After the unexpected rejection, Kojo had to start from scratch. He had to ...', '[{"key":"A","textMd":"copy another person''s report"},{"key":"B","textMd":"continue from the final stage"},{"key":"C","textMd":"begin the work again from the beginning"},{"key":"D","textMd":"abandon the entire project"}]', 'C', 'Starting from scratch means starting again with no completed work carried forward.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.453Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4cb4840-956', 'q_eng_e7c3ea7b-c2a', 'WAEC', 'MAIN', '', '', 0, 256, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9c5780c4-4c4', 'ENG', 'OBJ', NULL, NULL, 'The contractor was accused of cutting corners. He was accused of ...', '[{"key":"A","textMd":"negotiating lower transport fares"},{"key":"B","textMd":"reducing the number of workers lawfully"},{"key":"C","textMd":"sacrificing proper standards to save effort or cost"},{"key":"D","textMd":"changing the building''s shape"}]', 'C', 'Cutting corners means taking improper shortcuts, often at the expense of quality.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.455Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9aa944f3-50c', 'q_eng_9c5780c4-4c4', 'WAEC', 'MAIN', '', '', 0, 257, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_620f3c80-fa3', 'ENG', 'OBJ', NULL, NULL, 'The secretary said the proposal was on the table. She meant that it ...', '[{"key":"A","textMd":"had already been approved"},{"key":"B","textMd":"was physically stored in the office"},{"key":"C","textMd":"needed to be typed again"},{"key":"D","textMd":"was available for consideration"}]', 'D', 'On the table means presented for discussion or consideration.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.456Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_279d67af-91b', 'q_eng_620f3c80-fa3', 'WAEC', 'MAIN', '', '', 0, 258, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_bf76f9dd-393', 'ENG', 'OBJ', NULL, NULL, 'The principal advised the students to keep their heads during the emergency. They should ...', '[{"key":"A","textMd":"avoid looking behind them"},{"key":"B","textMd":"remain calm and think clearly"},{"key":"C","textMd":"follow the oldest student"},{"key":"D","textMd":"stay together in one room"}]', 'B', 'Keeping one''s head means remaining composed under pressure.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.457Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_214adfa0-93c', 'q_eng_bf76f9dd-393', 'WAEC', 'MAIN', '', '', 0, 259, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e830b78e-81b', 'ENG', 'OBJ', NULL, NULL, 'When the report raised eyebrows, it ...', '[{"key":"A","textMd":"caused surprise or suspicion"},{"key":"B","textMd":"received formal certification"},{"key":"C","textMd":"made everyone feel pleased"},{"key":"D","textMd":"ended a disagreement"}]', 'A', 'Raising eyebrows means provoking surprise, doubt or disapproval.', 'eng/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.458Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4c83e34-861', 'q_eng_e830b78e-81b', 'WAEC', 'MAIN', '', '', 0, 260, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_94678630-a56', 'MTH', 'OBJ', NULL, NULL, 'Find the number of even integers between 11 and 97.', '[{"key":"A","textMd":"43"},{"key":"B","textMd":"44"},{"key":"C","textMd":"45"},{"key":"D","textMd":"53"}]', 'A', 'Even numbers are number divisible by 2 without a remainder.
+
+Set of even integers between 11 and 97 = {12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,50,52,54,56,58,60,62,64,66,68,70,72,74,76,78,80,82,84,86,88,80,92,94,96}
+
+The total number of elements in the set = 43
+
+Alternate Solution', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.577Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_adf6b93f-b5e', 'q_mth_94678630-a56', 'WAEC', 'MAIN', '', '', 2022, 1, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_3e03f2e4-114', 'MTH', 'OBJ', NULL, NULL, 'Find the values of x for which 
+ 1 
+ 2 x 2 -13x + 15 
+
+ is not defined.', '[{"key":"A","textMd":"5, \r\n 3 \r\n 2"},{"key":"B","textMd":"1, \r\n 13 \r\n 15"},{"key":"C","textMd":"2, 15"},{"key":"D","textMd":"13, 15"}]', '', 'For the equation to be undefined, the denominator must be 0 .
+
+2 x 2 - 13 x + 15 = 0
+
+Solve for the value of x 
+
+2 x 15 = 30
+
+Two numbers when multiplied the result will be 30 and when added the result will be - 13.
+
+The numbers are -10 and - 3.
+
+Express - 13 x as -10 x - 3 x 
+
+2 x 2 - 10 x - 3 x +', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.577Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4f4b3ab8-8b1', 'q_mth_3e03f2e4-114', 'WAEC', 'MAIN', '', '', 2022, 2, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e3618bf8-daf', 'MTH', 'OBJ', NULL, NULL, 'In the diagram P , Q , R , S are points on the circle. If ∠ PQS = 32 o and ∠ PRQ = 61 o , find ∠ QPS .', '[{"key":"A","textMd":"32 o"},{"key":"B","textMd":"61 o"},{"key":"C","textMd":"87 o"},{"key":"D","textMd":"93 o"}]', '', 'Inscribed angles subtended by the same are equal.
+
+∠ PSQ = ∠ PRQ = 61 o 
+
+Sum of angles in are triangle is 180 o 
+
+∠ QPS + ∠ PSQ + ∠ PQS = 180 o 
+
+∠ QPS + 61 + 32 = 180
+
+∠ QPS + 93 = 180
+
+∠ QPS = 180 - 93
+
+∠ QPS = 87 o', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.577Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_70c2b5ea-a65', 'q_mth_e3618bf8-daf', 'WAEC', 'MAIN', '', '', 2022, 3, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_350f1ca9-473', 'MTH', 'OBJ', NULL, NULL, 'The bearing of a point P from a point Q is 065 o . What is the bearing of Q from P ?', '[{"key":"A","textMd":"115 o"},{"key":"B","textMd":"155 o"},{"key":"C","textMd":"245 o"},{"key":"D","textMd":"295 o"}]', '', 'Bearing of Q from P = 90 o + 90 o + 65 o 
+
+Bearing of Q from P = 245 o', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.578Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6093bbba-2de', 'q_mth_350f1ca9-473', 'WAEC', 'MAIN', '', '', 2022, 4, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_c7bab5b1-7c5', 'MTH', 'OBJ', NULL, NULL, 'Find the truth set of (3 + x )(1 - x ) > 9 - x 2 .', '[{"key":"A","textMd":"1 \r\n 4"},{"key":"B","textMd":"2 \r\n 5"},{"key":"C","textMd":"3 \r\n 5"},{"key":"D","textMd":"3 \r\n 4"}]', '', '(3 + x )(1 - x ) > 9 - x 2 
+
+Expand the bracket
+
+3(1 - x ) + x (1 - x ) > 9 - x 2 
+
+3 - 3 x + x - x 2 > 9 - x 2 
+
+3 - 2 x - x 2 > 9 - x 2 
+
+- x 2 cancels each other at both sides of the equation.
+
+3 - 2 x > 9
+
+- 2 x > 9 - 3
+
+- 2 x > 6
+
+Divide both sides by - 2. When dividing by a negative, the si', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.578Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_69cae288-b49', 'q_mth_c7bab5b1-7c5', 'WAEC', 'MAIN', '', '', 2022, 5, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_f7e0c0bb-1ee', 'MTH', 'OBJ', NULL, NULL, 'Simplify: 
+ 1 
+ 2 
+
+ ( x -1)- 
+ 1 
+ 3 
+
+ ( 
+ 1 
+ 2 
+
+ x -1).', '[{"key":"A","textMd":"1 \r\n 6 \r\n\n ( x -1)"},{"key":"B","textMd":"1 \r\n 6 \r\n\n (2 x +1)"},{"key":"C","textMd":"1 \r\n 6 \r\n\n (2 x -1)"},{"key":"D","textMd":"1 \r\n 6 \r\n\n (1-2 x )"}]', '', '1 
+ 2 
+
+ ( x -1)- 
+ 1 
+ 3 
+
+ ( 
+ 1 
+ 2 
+
+ x -1)
+
+Expand the brackets
+
+ 1 
+ 2 
+
+ ( x -1)- 
+ 1 
+ 3 
+
+ ( 
+ 1 
+ 2 
+
+ x -1) = 
+ x 
+ 2 
+
+ - 
+ 1 
+ 2 
+
+ - 
+ x 
+ 6 
+
+ + 
+ 1 
+ 3 
+
+ Note : - x - = +
+
+- 
+ 1 
+ 3 
+
+ x - 1 = 
+ 1 
+ 3 
+
+The Least Common Multiples (L.C.M) of the den', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.578Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f9e47a64-623', 'q_mth_f7e0c0bb-1ee', 'WAEC', 'MAIN', '', '', 2022, 6, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_24d31f15-d13', 'MTH', 'OBJ', NULL, NULL, 'Given that 4 x + 6 y = 5 and 2 x + 4 y = 3, find the value of ( x + 2 y )', '[{"key":"A","textMd":"-1 \r\n 1 \r\n 2"},{"key":"B","textMd":"-1"},{"key":"C","textMd":"1"},{"key":"D","textMd":"1 \r\n 1 \r\n 2"}]', 'C', 'Method I
+
+4 x + 6 y = 5 --- eqn (1)
+
+2 x + 4 y = 3 --- eqn (2)
+
+Multiply equation 2 by 2 to eliminate x 
+
+2 x x 2 + 4 y x 2 = 3 x 2
+
+4 x + 8 y = 6 --- eqn (3)
+
+Equation 3 - Equation 1
+
+2 y = 1
+
+Divide both sides by 2
+
+ y = 
+ 1 
+ 2 
+
+Subtitute y = 
+ 1 
+ 2 
+
+ in equation 1
+
+4 x + 6 x 
+ 1', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.578Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3a7ba31c-b8e', 'q_mth_24d31f15-d13', 'WAEC', 'MAIN', '', '', 2022, 7, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_525aef26-b73', 'MTH', 'OBJ', NULL, NULL, 'Simplify 
+ 9 - x 2 
+ 3x - x 2 
+
+ , where x ≠ 3', '[{"key":"A","textMd":"3-x \r\n x"},{"key":"B","textMd":"3+x \r\n x"},{"key":"C","textMd":"3 \r\n x"},{"key":"D","textMd":"x-3 \r\n x"}]', 'C', '9 - x 2 
+ 3x - x 2 
+
+9 - x 2 is a difference of two square.
+
+ a 2 - b 2 = ( a + b )( a - b )
+
+9 = 3 x 3 = 3 2 
+
+9 - x 2 = 3 2 - x 2 
+
+3 2 - x 2 = (3+ x )(3- x )
+
+ 9 - x 2 
+ 3x - x 2 
+
+ = 
+ (3+x)(3-x) 
+ 3x - x 2 
+
+Factorize x out in the denominator.
+
+ 9 - x 2 
+ 3x - x 2 
+
+ = 
+ (3+x)(3-x)', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.578Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f75a819a-0cd', 'q_mth_525aef26-b73', 'WAEC', 'MAIN', '', '', 2022, 8, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_83b8e511-5e1', 'MTH', 'OBJ', NULL, NULL, 'Given that P ∝ 
+ v 2 
+ x 
+
+ and x ∝ vt express P in terms of v and t .', '[{"key":"A","textMd":"P ∝ \r\n t \r\n v"},{"key":"B","textMd":"P ∝ \r\n v \r\n t"},{"key":"C","textMd":"P ∝ vt"},{"key":"D","textMd":"P ∝ \r\n 1 \r\n vt"}]', '', 'P ∝ 
+ v 2 
+ x 
+
+Replace x by vt 
+
+ P ∝ 
+ v 2 
+ vt 
+
+ v 2 = v x v 
+
+ P ∝ 
+ v x v 
+ vt 
+
+The v cancel each other.
+
+ P ∝ 
+ v 
+ t', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.578Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_171ba428-b1d', 'q_mth_83b8e511-5e1', 'WAEC', 'MAIN', '', '', 2022, 9, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_dfe72a40-ab4', 'MTH', 'OBJ', NULL, NULL, 'Find the value of y in the diagram.', '[{"key":"A","textMd":"30 o"},{"key":"B","textMd":"21 o"},{"key":"C","textMd":"20 o"},{"key":"D","textMd":"10 o"}]', '', 'Vertically opposite angles are the same.
+
+Sum of angles in a triangle is 180 o 
+
+3 y + 2 y + 3 y + 12 = 180
+
+8 y = 180 - 12
+
+8 y = 168
+
+Divide both sides by 8
+
+ y = 
+ 168 
+ 8 
+
+ y = 21 o', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.578Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7b2218d-74b', 'q_mth_dfe72a40-ab4', 'WAEC', 'MAIN', '', '', 2022, 10, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_b0f386ed-4e4', 'MTH', 'OBJ', NULL, NULL, 'If 23 x = 1111 two , find the value of x .', '[{"key":"A","textMd":"0 = 1 (Every number raised to the power 0 is 1"},{"key":"B","textMd":"6"},{"key":"C","textMd":"7"},{"key":"D","textMd":"8"}]', 'D', 'If you convert each of them to base 10, you should get the same value since they are equal.
+
+2 x x 1 + 3 x x 0 = 1 x 2 3 + 1 x 2 2 + 1 x 2 1 + 1 x 2 0 
+
+ a 0 = 1 (Every number raised to the power 0 is 1
+
+ a 1 = a (Every number to the power 1 is the same number)
+
+2 x x + 3 x 1 = 1 x 8 + 1 x 4 + 1 x 2', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.578Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c3bd7fa8-c39', 'q_mth_b0f386ed-4e4', 'WAEC', 'MAIN', '', '', 2022, 11, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3465895-9a2', 'q_mth_38ebb527-b80', 'WAEC', 'MAIN', '', '', 2022, 12, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_6f3d331e-fc2', 'MTH', 'OBJ', NULL, NULL, 'y - 2 , find y .', '[{"key":"A","textMd":"- b = \r\n 1"},{"key":"B","textMd":"- \r\n 4 \r\n 5"},{"key":"C","textMd":"1"},{"key":"D","textMd":"-4"}]', 'C', '9 = 3 x 3 = 3 2 
+
+27 = 3 x 3 x 3 = 3 3 
+
+ a - b = 
+ 1 
+ a b 
+
+ 1 
+ 27 
+
+ = 
+ 1 
+ 3 3 
+
+ = 3 -3 
+
+3 2( y + 1) = 3 -3( y - 2) 
+
+Since the bases are the same, the powers are also the same.
+
+2( y + 1) = -3( y - 2)
+
+2 y + 2 = -3 y + 6
+
+ Note : - x - = +
+
+-3 x -2 = + 6
+
+2 y + 2 = -3 y + 6', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.579Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_affa87cf-4ab', 'q_mth_6f3d331e-fc2', 'WAEC', 'MAIN', '', '', 2022, 13, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_82137d25-b3e', 'MTH', 'OBJ', NULL, NULL, 'The graph of y = x 2 + 4 x - 6 is drawn and a linear graph is drawn on the axes such that the intersection of the two graphs gives the', '[{"key":"A","textMd":"x = 1"},{"key":"B","textMd":"x = -1"},{"key":"C","textMd":"y = 1"},{"key":"D","textMd":"y = 1"}]', 'C', 'to the equation x 2 + 4 x - 7 = 0. Find the equation for the linear graph.
+
+ A. 
+
+ x = 1
+
+ B. 
+
+ x = -1
+
+ C. 
+
+ y = 1
+
+ D. 
+
+ y = 1
+
+ Mark 
+
+ Solution 
+
+Substitute y = x 2 + 4 x - 6 into x 2 + 4 x - 7 = 0
+
+-7 = -6 - 1
+
+ x 2 + 4 x - 7 = 0
+
+ x 2 + 4 x - 6 - 1 = 0
+
+But x 2 + 4 x - 6 = y 
+
+ y -', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.579Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_53efe107-b48', 'q_mth_82137d25-b3e', 'WAEC', 'MAIN', '', '', 2022, 14, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_94a09efc-ec6', 'q_mth_00669b02-1c0', 'WAEC', 'MAIN', '', '', 2022, 15, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_bd759447-095', 'MTH', 'OBJ', NULL, NULL, 'Metuh is nine times as old as his cousin, Fafa. In six years time, he will be five times as old as Fafa. Find Fafa''s present age.', '[{"key":"A","textMd":"5 years"},{"key":"B","textMd":"6 years"},{"key":"C","textMd":"7 hears"},{"key":"D","textMd":"8 years"}]', '', 'Let x = Fafa''s present age.
+
+Metuh is nine times as old as Fafa → Metuh''s present age = 9 x Fafa''s present age.
+
+Metuh''s present age = 9 x x 
+
+In six year''s time, Metuh''s age will be 9 x + 6
+
+In six year''s time, Fafa''s age will be x + 6
+
+ In six years time, he will be five times as old as Fafa 
+
+9 x', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.579Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0eca0ee4-99d', 'q_mth_bd759447-095', 'WAEC', 'MAIN', '', '', 2022, 16, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_1fecf56c-a7d', 'MTH', 'OBJ', NULL, NULL, 'If A = 
+ 1 
+ 2', '[{"key":"A","textMd":"= \r\n 1 \r\n 2"},{"key":"B","textMd":"= a + b \r\n\n 2A"},{"key":"C","textMd":"a = \r\n 2A"},{"key":"D","textMd":"a ="}]', 'D', 'A = 
+ 1 
+ 2 
+
+ b ( a + b )
+
+Get rid of the fraction by multiplying both sides by 2
+
+2 x A = 1 x b ( a + b )
+
+2A = b ( a + b )
+
+Divide both sides by b 
+
+ 2A 
+ b 
+
+ = a + b 
+
+ 2A 
+ b 
+
+ - b = a', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.580Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d01a316d-637', 'q_mth_1fecf56c-a7d', 'WAEC', 'MAIN', '', '', 2022, 17, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_6e6cacb6-f61', 'MTH', 'OBJ', NULL, NULL, 'If 
+ x + y 
+ 5 
+
+ = 
+ x - y 
+ 3 
+
+ , find x : y', '[{"key":"A","textMd":"5:3"},{"key":"B","textMd":"4:1"},{"key":"C","textMd":"3:5"},{"key":"D","textMd":"1:4"}]', '', 'x + y 
+ 5 
+
+ = 
+ x - y 
+ 3 
+
+Cross multiply. The numerator at the left side multiplies the denominator at the right then equal to then the numerator at the right also multiplies the denominator at the left.
+
+3 x ( x + y ) = 5 x ( x - y )
+
+3 x + 3 y = 5 x - 5 y 
+
+3 y + 5 y = 5 x - 3 x 
+
+8 y =', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.580Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_96e4f5d7-92e', 'q_mth_6e6cacb6-f61', 'WAEC', 'MAIN', '', '', 2022, 18, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_c6788a00-bb6', 'MTH', 'OBJ', NULL, NULL, 'Find the equation of the line passing through P (4,1) and parallel to 2 x + 5 y = -10.', '[{"key":"A","textMd":"5 x + 2 y = 13"},{"key":"B","textMd":"5 x - 2 y = 10"},{"key":"C","textMd":"2 x - 5 y = 10"},{"key":"D","textMd":"2 x + 5 y = 13"}]', '', 'Concept
+
+Parallel lines have the same gradient.
+
+The general equation of a line is given as y = mx + b
+
+ m = slope/gradient
+
+ b = y - intercept
+
+Determine the gradient/slope in the given equation.
+
+2 x + 5 y = -10
+
+Make y the subject
+
+5 y = -2 x - 10
+
+Divide both sides by 5
+
+ y = - 
+ 2 
+ 5', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.580Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a71fa5f9-716', 'q_mth_c6788a00-bb6', 'WAEC', 'MAIN', '', '', 2022, 19, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_0283ddb7-089', 'MTH', 'OBJ', NULL, NULL, 'The exterior angles of a quadrilateral are 61°,76°, ( x + 10)° and (2 x + 45)°.
+
+Find the value of x .', '[{"key":"A","textMd":"45"},{"key":"B","textMd":"60"},{"key":"C","textMd":"66"},{"key":"D","textMd":"56"}]', 'A', 'Concept
+
+Sum of exterior angles of any polygon = 360°
+
+61° + 76° + ( x + 10)° + (2 x + 45)° = 360°
+
+61 + 76 + x + 10 + 2 x + 45 = 360
+
+3 x + 192 = 360
+
+3 x = 360 - 192
+
+3 x = 168
+
+Divide both sides by 3
+
+ x = 
+ 168 
+ 3 
+
+ x = 56', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.580Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1c744dc-503', 'q_mth_0283ddb7-089', 'WAEC', 'MAIN', '', '', 2022, 20, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_40d462cc-a0d', 'MTH', 'OBJ', NULL, NULL, 'The shadow of a vertical pole is 50 cm. If the height of the pole is 2 m, find, correct to the nearest degree, the angle of elevation of the sun from the ground level.', '[{"key":"A","textMd":"45°"},{"key":"B","textMd":"56°"},{"key":"C","textMd":"60°"},{"key":"D","textMd":"76°"}]', '', 'Tan(θ) = 
+ Opposite 
+ Adjacent 
+
+Tan(θ) = 
+ 2', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.580Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_546f79ca-e7d', 'q_mth_40d462cc-a0d', 'WAEC', 'MAIN', '', '', 2022, 21, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_255aa362-40d', 'q_mth_b430a06c-9c9', 'WAEC', 'MAIN', '', '', 2022, 22, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_00818ffc-285', 'MTH', 'OBJ', NULL, NULL, 'Given that 6log( x + 4) = log64, find the value of x .', '[{"key":"A","textMd":"4"},{"key":"B","textMd":"2"},{"key":"C","textMd":"-2"},{"key":"D","textMd":"-4"}]', 'A', 'logb c = clogb
+
+64 = 2 x 2 x 2 x 2 x 2 x 2 = 2 6 
+
+6log( x + 4) = log64
+
+6log( x + 4) = log2 6 
+
+6log( x + 4) = 6log2
+
+Compare the left side and the right side.
+
+ x + 4 = 2
+
+ x = 2 - 4
+
+ x = -2', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.581Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5b97c733-8bf', 'q_mth_00818ffc-285', 'WAEC', 'MAIN', '', '', 2022, 23, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_d45ae09c-462', 'MTH', 'OBJ', NULL, NULL, 'If the area of the trapezium MNOP is 300 cm 2 , find the value of x .', '[{"key":"A","textMd":"15 cm"},{"key":"B","textMd":"12 cm"},{"key":"C","textMd":"10 cm"},{"key":"D","textMd":"20 cm"}]', '', 'The area of the trapezium is the summation of the area of the triangle and the rectangle.
+
+Area of triangle = 
+ 1 
+ 2 
+
+ x base x height
+
+Area of a rectangle = Length x Breadth
+
+Base of the triangle = 24 - 16 = 8
+
+Height of the triangle = x 
+
+Breadth of rectangle = x 
+
+300 = 
+ 1 
+ 2 
+
+ x 8', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.581Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_284b2ff2-2dc', 'q_mth_d45ae09c-462', 'WAEC', 'MAIN', '', '', 2022, 24, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_1076629a-2e0', 'MTH', 'OBJ', NULL, NULL, 'Find the 11 th term of 
+ 1 
+ 4 
+
+ , 
+ 5 
+ 8 
+
+ ,1, 1 
+ 3 
+ 8 
+
+ , ... .', '[{"key":"A","textMd":"= \r\n 1 \r\n 4"},{"key":"B","textMd":"6"},{"key":"C","textMd":"4"},{"key":"D","textMd":"= common difference"}]', 'A', 'The sequence is linear.
+
+Common difference = 
+ 5 
+ 8 
+
+ - 
+ 1 
+ 4 
+
+ = 1 - 
+ 5 
+ 8 
+
+ = 1 
+ 3 
+ 8 
+
+ - 1 = 
+ 3 
+ 8 
+
+U n = a + ( n - 1) d 
+
+Where n = n th term, 
+
+ a = first term
+
+ d = common difference
+
+ a = 
+ 1 
+ 4 
+
+ d = 
+ 3 
+ 8 
+
+U 11 = 
+ 1 
+ 4 
+
+ + (11 - 1) x 
+ 3', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.581Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9737daca-3b4', 'q_mth_1076629a-2e0', 'WAEC', 'MAIN', '', '', 2022, 25, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6fa99233-a4e', 'q_mth_0b97e4db-e2f', 'WAEC', 'MAIN', '', '', 2022, 26, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_82102a16-63d', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, MN // PQ . Find the value of ( x + y ).', '[{"key":"A","textMd":"90°"},{"key":"B","textMd":"60°"},{"key":"C","textMd":"40°"},{"key":"D","textMd":"30°"}]', '', 'The angle adjacent to 110° is (180 - 110)° (Angles on a straight line sum up to 180°)
+
+( x + 4 y )° = The angle adjacent to 110° (Alternate angles are the same)
+
+( x + 4 y )° = (180 - 110)°
+
+ x + 4 y = 70 ------ (equation 1)
+
+( x + 4 y )° = (2 x + y )°(Vertically opposite angles are the same).
+
+Si', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.581Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b059e91b-ea9', 'q_mth_82102a16-63d', 'WAEC', 'MAIN', '', '', 2022, 27, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_091d1028-304', 'q_mth_dbd93503-154', 'WAEC', 'MAIN', '', '', 2022, 28, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_c4a92d7d-21c', 'MTH', 'OBJ', NULL, NULL, 'Given that p = x - 
+ 1 
+ x 
+
+ and q = x 2 + 
+ 1 
+ x 2 
+
+ , express q in terms of p .', '[{"key":"A","textMd":"q = ( p 2 + 2)"},{"key":"B","textMd":"q = ( p - 2) 2"},{"key":"C","textMd":"q = ( p + 2) 2"},{"key":"D","textMd":"q = ( p 2 - 2)"}]', '', 'p = x - 
+ 1 
+ x 
+
+Every number is divisible by 1
+
+ x = 
+ x 
+ 1 
+
+ p = 
+ x 
+ 1 
+
+ - 
+ 1 
+ x 
+
+ p = 
+ x x x - 1 
+ x 
+
+ p = 
+ x 2 - 1 
+ x 
+
+Square both sides of the equation.
+
+ p 2 = ( 
+ x 2 - 1 
+ x 
+
+ ) 2 
+
+( x 2 - 1) 2 = ( x 2 - 1) x ( x 2 - 1)
+
+( x 2 - 1) 2 = x 2 ( x 2 - 1) -', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.582Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db7fdca4-7d2', 'q_mth_c4a92d7d-21c', 'WAEC', 'MAIN', '', '', 2022, 29, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_ee529e44-710', 'MTH', 'OBJ', NULL, NULL, 'If y varies as the square of x , y = 3 when x = 
+ 2 
+ , find the value of y when x = 2', '[{"key":"A","textMd":"2"},{"key":"B","textMd":"4"},{"key":"C","textMd":"5"},{"key":"D","textMd":"6"}]', 'A', 'y ∝ x 2 
+
+Remove the proportionality by introducing a constant.
+
+ y = kx 2 
+
+Subtitute the known values to solve for the constant k 
+
+ y = 3 when x = 
+ 2 
+
+3 = k x 
+ ( 2 ) 2 
+
+When you square a square root, the square cancels out the square root.
+
+3 = k x 2
+
+Divide both sides by 2
+
+ k = 
+ 3', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.582Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0911b5aa-a16', 'q_mth_ee529e44-710', 'WAEC', 'MAIN', '', '', 2022, 30, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_dd415d93-79a', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, O is the centre of the circle PQR , | PS | = | PQ | and ∠ RQS = 23 o . Find the value of x .', '[{"key":"A","textMd":"23 o"},{"key":"B","textMd":"38 o"},{"key":"C","textMd":"46 o"},{"key":"D","textMd":"67 o"}]', 'A', 'Angles subtended by the diameter (or semi-circle) is 90 o .
+
+∠ PQR = 90 o 
+
+∠ PQS + ∠ RQS = ∠ PQR = 90 o 
+
+∠ RQS = 23 o 
+
+∠ PQS + 23 o = 90 o 
+
+∠ PQS = 90 o - 23 o 
+
+∠ PQS = 67 o 
+
+Since triangle PQS is isosceles triangle, the base angles are the same.
+
+∠ PQS = ∠ PSQ = 67 o 
+
+Sum of angles in a tria', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.582Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16723039-435', 'q_mth_dd415d93-79a', 'WAEC', 'MAIN', '', '', 2022, 31, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_bdc447b9-374', 'MTH', 'OBJ', NULL, NULL, 'The mass of some market women in kg are: 83, 47, 62, 49, 55, 72, 58 and 62.
+
+ Use the information to answer the question below 
+
+Find the range.', '[{"key":"A","textMd":"21"},{"key":"B","textMd":"36"},{"key":"C","textMd":"46"},{"key":"D","textMd":"52"}]', 'B', 'the question below 
+
+Find the range.
+
+ A. 
+
+21
+
+ B. 
+
+36
+
+ C. 
+
+46
+
+ D. 
+
+52
+
+ Mark 
+
+ Solution 
+
+Range = Largest Value - Smallest Value
+
+Range = 83 - 47
+
+Range = 36', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.582Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_217caac5-e2e', 'q_mth_bdc447b9-374', 'WAEC', 'MAIN', '', '', 2022, 32, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_7fc125ff-0a8', 'MTH', 'OBJ', NULL, NULL, 'The mass of some market women in kg are: 83, 47, 62, 49, 55, 72, 58 and 62.
+
+ Use the information to answer the question below 
+
+Find the mean.', '[{"key":"A","textMd":"45"},{"key":"B","textMd":"55"},{"key":"C","textMd":"61"},{"key":"D","textMd":"71"}]', 'B', 'the question below 
+
+Find the mean.
+
+ A. 
+
+45
+
+ B. 
+
+55
+
+ C. 
+
+61
+
+ D. 
+
+71
+
+ Mark 
+
+ Solution 
+
+Mean = 
+ Sum of numbers 
+ Number of numbers 
+
+Mean = 
+ 83 + 47 + 62 + 49 + 55 + 72 + 58 + 62 
+ 8 
+
+Mean = 
+ 488 
+ 8 
+
+ = 61', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.582Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_42f22a9f-b23', 'q_mth_7fc125ff-0a8', 'WAEC', 'MAIN', '', '', 2022, 33, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_3a9ec287-222', 'MTH', 'OBJ', NULL, NULL, 'Evaluate tan 30 o - 2sin 60 o', '[{"key":"A","textMd":"x"},{"key":"B","textMd":"2 3 \r\n 3"},{"key":"C","textMd":"3 \r\n 3 \r\n\n - 1"},{"key":"D","textMd":"3 \r\n 3"}]', 'A', 'Tan 30 o = 
+ 1 
+ 3 
+
+sin 60 o = 
+ 3 
+ 2 
+
+tan 30 o - 2sin 60 o = 
+ 1 
+ 3 
+
+ - 2 x 
+ 3 
+ 2 
+
+ Note : The 2 dividing 
+ 3 
+ cancels the 2 multiply.
+
+tan 30 o - 2sin 60 o = 
+ 1 
+ 3 
+
+ - 
+ 3 
+
+Every number is being divided by 1.
+
+ 3 
+ = 
+ 3 
+ 1 
+
+tan 30 o - 2sin 60 o = 
+ 1 
+ 3', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.583Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c75c02db-b8c', 'q_mth_3a9ec287-222', 'WAEC', 'MAIN', '', '', 2022, 34, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_ef21a31d-93d', 'MTH', 'OBJ', NULL, NULL, 'The probabilities of three independent events X , Y and Z occurring are 
+ 1 
+ 2 
+
+ , 
+ 2 
+ 3 
+
+ and 
+ 1 
+ 4 
+
+ respectively. What is the probability that only events X and Z are occurring?', '[{"key":"A","textMd":"1 \r\n 24"},{"key":"B","textMd":"3 \r\n 24"},{"key":"C","textMd":"1 \r\n 8"},{"key":"D","textMd":"3 \r\n 4"}]', '', 'P( X ) = 
+ 1 
+ 2 
+
+P( Y ) = 
+ 2 
+ 3 
+
+P( Z ) = 
+ 1 
+ 4 
+
+P( only X and Z ) = P( X ) x P( Z ) x P( Y not occurring)
+
+Probability of not occurring = 1 - Probability of occurring
+
+P( Y not occurring) = 1 - 
+ 2 
+ 3 
+
+Every number is being divided by 1
+
+P( Y not occurring) = 
+ 1 
+ 1 
+
+ -', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.583Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_458c2ab5-fb3', 'q_mth_ef21a31d-93d', 'WAEC', 'MAIN', '', '', 2022, 35, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6bae08b3-0d8', 'q_mth_28eb5799-ee1', 'WAEC', 'MAIN', '', '', 2022, 36, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_a3522a5e-192', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, EFGH are points on a circle centre P . If ∠ EFG = 142 o and ∠ FGP = 63 o , find ∠ FEP .', '[{"key":"A","textMd":"63 o"},{"key":"B","textMd":"76 o"},{"key":"C","textMd":"79 o"},{"key":"D","textMd":"89 o"}]', 'A', 'Central angle is twice any inscribed angle subtended by the same arc.
+
+∠ EPG = 2 x ∠ EFG 
+
+∠ EPG = 2 x 142 o 
+
+∠ EPG = 284 o 
+
+∠ EPG + x = 360 o (Sum of angles of a circle)
+
+284 o + x = 360 o 
+
+ x = 360 o - 284 o 
+
+ x = 76 o 
+
+Sum of interior angles of a quadrilateral is 360 o 
+
+ Note : sum of inter', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.583Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48918617-439', 'q_mth_a3522a5e-192', 'WAEC', 'MAIN', '', '', 2022, 37, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_d1923943-f75', 'MTH', 'OBJ', NULL, NULL, 'In the diagram PQ is the diameter of circle PQR with centre O and RS meets PQ at S .
+
+If ∠ RQP = 64 o and ∠ RSQ = 36 o , find ∠ PRS .', '[{"key":"A","textMd":"22 o"},{"key":"B","textMd":"18 o"},{"key":"C","textMd":"16 o"},{"key":"D","textMd":"10 o"}]', '', 'Angles subtended by the diameter (or semi-circle) is 90 o .
+
+∠ PRQ = 90 o 
+
+∠ PRQ = ∠ QRS + ∠ PRS 
+
+∠ PRS = ∠ PRQ - ∠ QRS 
+
+∠ PRS = 90 o - ∠ QRS 
+
+36 o + 64 o + ∠ QRS = 180 o (sum of angles in a triangle)
+
+100 o + ∠ QRS = 180 o 
+
+∠ QRS = 180 o - 100 o 
+
+∠ QRS = 80 o 
+
+∠ PRS = 90 o - 80 o 
+
+∠ PRS = 1', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.583Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7295cfda-47f', 'q_mth_d1923943-f75', 'WAEC', 'MAIN', '', '', 2022, 38, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_023b2e96-859', 'MTH', 'OBJ', NULL, NULL, 'If X = { x : x Y = { y : y is a factor of 24} are subsets of µ = {1, 2, 3, ......, 10}, find X ∩ Y .', '[{"key":"A","textMd":"{1, 2, 3, 4, 6, 8}"},{"key":"B","textMd":"{2, 3, 4, 6, 8}"},{"key":"C","textMd":"{1, 2, 3, 4, 6}"},{"key":"D","textMd":"{2, 3, 4, 6}"}]', '', 'µ = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+
+ x : x x is such that x is less than 7.
+
+ X = {1, 2, 3, 4, 5, 6}
+
+ Note : since X is a subset of the universal set (µ), members of X should be found in the universal set (µ)
+
+ y : y is a factor of 24 is read as y is such that y is a factor of 24.
+
+ Y = {1, 2, 3,', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.684Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab046389-ad4', 'q_mth_023b2e96-859', 'WAEC', 'MAIN', '', '', 2020, 1, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_59d8649e-8e3', 'MTH', 'OBJ', NULL, NULL, '-3 
+ 2 
+ x 16 
+ -3 
+ 4 
+ ] 
+ 1 
+ 3', '[{"key":"A","textMd":"1 \r\n 4"},{"key":"B","textMd":"3 \r\n 8"},{"key":"C","textMd":"9 \r\n 16"},{"key":"D","textMd":"3 \r\n 4"}]', '', '[ ( 
+ 16', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.684Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3b3de0f-caf', 'q_mth_59d8649e-8e3', 'WAEC', 'MAIN', '', '', 2020, 2, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_20f4ba1f-3b5', 'MTH', 'OBJ', NULL, NULL, 'Find the least value of x which satisfies the equation 4 x = 7 (mod 9)', '[{"key":"A","textMd":"4"},{"key":"B","textMd":"5"},{"key":"C","textMd":"6"},{"key":"D","textMd":"7"}]', 'A', 'The least is 9 dividing the number 1 time with a remainder of 7
+
+4 x = 9 x 1 + 7
+
+4 x = 9 + 7
+
+4 x = 16
+
+Divide both sides by 4
+
+ x = 
+ 16 
+ 4 
+
+ = 4', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.684Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_50305c03-3b9', 'q_mth_20f4ba1f-3b5', 'WAEC', 'MAIN', '', '', 2020, 3, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_f462c713-8d9', 'MTH', 'OBJ', NULL, NULL, 'Express 1 + 2 log 10 3 in the form log 10 q', '[{"key":"A","textMd":"log 10 6"},{"key":"B","textMd":"log 10 9"},{"key":"C","textMd":"log 10 19"},{"key":"D","textMd":"log 10 90"}]', '', 'Notes', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.684Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_73a6554d-5cc', 'q_mth_f462c713-8d9', 'WAEC', 'MAIN', '', '', 2020, 4, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_681e7ff9-f70', 'MTH', 'OBJ', NULL, NULL, 'If 101 two + 12 y = 23 five , find the value of y .', '[{"key":"A","textMd":"5"},{"key":"B","textMd":"6"},{"key":"C","textMd":"7"},{"key":"D","textMd":"8"}]', 'A', 'Change each of the bases to base 10.
+
+101 two = 1 x 2 2 + 0 x 2 1 + 1 x 2 0 
+
+ Note : any number raised to the power 0 is 1 .
+
+101 two = 4 + 0 + 1
+
+101 two = 5
+
+12 y = 1 x y 1 + 2 x y 0 
+
+12 y = y + 2
+
+23 five = 2 x 5 1 + 3 x 5 0 
+
+23 five = 10 + 3
+
+23 five = 13
+
+Substitute the values of each of the', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.685Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_728454c7-fa6', 'q_mth_681e7ff9-f70', 'WAEC', 'MAIN', '', '', 2020, 5, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e13e0a5c-18f', 'MTH', 'OBJ', NULL, NULL, 'An amount of ₦ 550,000.00 was realized when a principal, x was saved at 2% simple interest for 5 years. Find the value of x .', '[{"key":"A","textMd":"₦ 500,000.00"},{"key":"B","textMd":"₦ 490,000.00"},{"key":"C","textMd":"₦ 480,000.00"},{"key":"D","textMd":"₦ 470,000.00"}]', '', 'Total amount = Principal + Interest
+
+ Simple Interest 
+
+Simple Interest = 
+ Principal x Time x Rate 
+ 100 
+
+Principal = x 
+
+Time = 5
+
+Rate = 2
+
+Simple Interest = 
+ x x 5 x 2 
+ 100 
+
+ = 
+ 10x 
+ 100 
+
+ = 
+ x 
+ 10 
+
+Total amount = 550,000
+
+Substitute the total amount and the interest into', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.685Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd7cf231-4e4', 'q_mth_e13e0a5c-18f', 'WAEC', 'MAIN', '', '', 2020, 6, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_03f6c863-e6b', 'MTH', 'OBJ', NULL, NULL, 'Given that 
+ 3 + 5 
+ 5 
+
+ = x + y 
+ 15 
+ , find the value of ( x + y )', '[{"key":"A","textMd":"1 \r\n 5"},{"key":"B","textMd":"1 \r\n 1 \r\n 5"},{"key":"C","textMd":"1 \r\n 2 \r\n 5"},{"key":"D","textMd":"1 \r\n 3 \r\n 5"}]', '', 'Simplify the left hand side and compare with the right hand side to determine the values of x and y .
+
+ 3 + 5 
+ 5 
+
+ = 
+ 3 + 5 
+ 5 
+
+Divide each of the expression at the numerator by the denominator 
+ 5 
+
+ 3 + 5 
+ 5 
+
+ = 
+ 3 
+ 5 
+
+ + 
+ 5 
+ 5 
+
+ 3 + 5 
+ 5 
+
+ = 
+ 3 
+ 5 
+
+ + 1
+
+Get', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.685Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0f3c142-2fe', 'q_mth_03f6c863-e6b', 'WAEC', 'MAIN', '', '', 2020, 7, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_d6dec6fb-b6a', 'MTH', 'OBJ', NULL, NULL, 'Solve 3 x - 2 y = 10 and x + 3 y = 7.', '[{"key":"A","textMd":"x = 4, y = 1"},{"key":"B","textMd":"x = 1, y = 4"},{"key":"C","textMd":"x = -1, y = -4"},{"key":"D","textMd":"x = -4, y = 1"}]', '', '3 x - 2 y = 10 ----------- eqn 1 
+
+ x + 3 y = 7 ------------ eqn 2 
+
+In order to get rid of x , multiply ----- eqn 2 by 3
+
+3 x + 9 y = 21 ----------- eqn 3 
+
+Subtract ---- eqn 1 from ---- eqn 3 
+
+9 y - - 2 y = 11
+
+ Note : - - = + or -(-) = +
+
+9 y + 2 y = 11
+
+11 y = 11
+
+Divide both sides by 11
+
+ y =', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.685Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52b20544-b2f', 'q_mth_d6dec6fb-b6a', 'WAEC', 'MAIN', '', '', 2020, 8, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a57f674b-c08', 'q_mth_91dd2199-8a7', 'WAEC', 'MAIN', '', '', 2020, 9, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_60959b5d-21b', 'MTH', 'OBJ', NULL, NULL, 'The first of a Geometric Progression (G.P) is 3 and the 5th term is 48. Find the common ratio.', '[{"key":"A","textMd":"5 = 3 x r 5 - 1"},{"key":"B","textMd":"8"},{"key":"C","textMd":"4"},{"key":"D","textMd":"2"}]', 'B', 'Th nth term is given by a n = ar n - 1 
+
+Where a = first term, r = common ratio
+
+ a = 3
+
+a 5 = 3 x r 5 - 1 
+
+a 5 = 3 r 4 
+
+But a 5 = 48
+
+3 r 4 = 48
+
+Divide both sides by 3
+
+ r 4 = 
+ 48 
+ 3 
+
+ r 4 = 16
+
+16 = 2 x 2 x 2 x 2 = 2 4 
+
+ r 4 = 2 4 
+
+Since the powers are the same, the bases are also the s', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.685Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b04b30d0-cb2', 'q_mth_60959b5d-21b', 'WAEC', 'MAIN', '', '', 2020, 10, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_65804bdf-96d', 'MTH', 'OBJ', NULL, NULL, 'Solve: 
+ 1 
+ 3 
+
+ (5 - 3 x ) 
+ 2 
+ 5 
+
+ (3 - 7 x ).', '[{"key":"A","textMd":"x \r\n -7 \r\n 27"},{"key":"B","textMd":"x > \r\n -7 \r\n 27"},{"key":"C","textMd":"x \r\n 7 \r\n 22"},{"key":"D","textMd":"x > \r\n 7 \r\n 22"}]', '', '1 
+ 3 
+
+ (5 - 3 x ) 
+ 2 
+ 5 
+
+ (3 - 7 x )
+
+Get rid of the fractions by multiplying both sides by the L.C.M of the denominators (3 and 5).
+
+The L.C.M of 3 and 5 is 15
+
+15 x 
+ 1 
+ 3 
+
+ (5 - 3 x ) 
+ 2 
+ 5 
+
+ (3 - 7 x )
+
+5(5 - 3 x ) x )
+
+25 - 15 x x )
+
+25 - 15 x x 
+
+- 15 x + 42 x x x 
+ -7', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.685Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_91f46142-c82', 'q_mth_65804bdf-96d', 'WAEC', 'MAIN', '', '', 2020, 11, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_1d2f37af-94f', 'MTH', 'OBJ', NULL, NULL, 'Make m the subject of the relation k = 
+
+ m - y 
+ m + 1 
+
+ .', '[{"key":"A","textMd":"m = \r\n y - k 2 \r\n 1 - k 2"},{"key":"B","textMd":"m = \r\n y - k 2 \r\n k 2 + 1"},{"key":"C","textMd":"m = \r\n y + k 2 \r\n 1 - k 2"},{"key":"D","textMd":"m = \r\n y + k 2 \r\n k 2 + 1"}]', '', 'k = 
+
+ m - y 
+ m + 1 
+
+Square both sides to get rid of the square root.
+
+ k 2 = 
+
+ m - y 
+ m + 1 
+
+Get rid of the fraction by multiplying both sides by the denominator m + 1
+
+ k 2 x ( m + 1) = m - y 
+
+ mk 2 + k 2 = m - y 
+
+ y + k 2 = m - mk 2 
+
+Factorize m out.
+
+ y + k 2 = m (1 - k 2 )
+
+Divide', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.686Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0835ed1b-124', 'q_mth_1d2f37af-94f', 'WAEC', 'MAIN', '', '', 2020, 12, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_0e322824-dd2', 'MTH', 'OBJ', NULL, NULL, 'Given that x is directly proportional to y and inversely proportional to z , x = 15 when y = 10 and z = 4, find the equation connecting x , y and z .', '[{"key":"A","textMd":"x = \r\n 3y \r\n 2z"},{"key":"B","textMd":"x = \r\n 3y \r\n z"},{"key":"C","textMd":"x = \r\n 12y \r\n z"},{"key":"D","textMd":"x = \r\n 6y \r\n z"}]', '', 'x is directly proportional to y 
+
+ x ∝ y 
+
+ x is inversely proportional to z 
+
+ x ∝ 
+ 1 
+ z 
+
+Combining the two, x ∝ 
+ y 
+ z 
+
+Introduce a constant k to remove the proportionality constant.
+
+ x = k x 
+ y 
+ z 
+
+Substitute the known values and solve for the constant k 
+
+ x = 15
+
+ y = 10
+
+ z', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.686Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_043d0ba0-457', 'q_mth_0e322824-dd2', 'WAEC', 'MAIN', '', '', 2020, 13, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_07bbaf89-c87', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, PQ // SR . Find the value of x .', '[{"key":"A","textMd":"68"},{"key":"B","textMd":"57"},{"key":"C","textMd":"46"},{"key":"D","textMd":"34"}]', 'A', 'Draw an imaginary third parallel line.
+
+∠ QPO = ∠ TOP = x ° (Alternate angles)
+
+∠ RSO = ∠ TOS = 68° (Alternate angles)
+
+ x ° + 68° + 246° = 360° (Sum of angles at centre)
+
+ x ° + 314° = 360°
+
+ x ° = 360° - 314°
+
+ x ° = 46°
+
+ x = 46', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.686Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_105a29f7-3b9', 'q_mth_07bbaf89-c87', 'WAEC', 'MAIN', '', '', 2020, 14, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_8f0ff352-165', 'MTH', 'OBJ', NULL, NULL, 'Find the equation of the line parallel to 2 y = 3( x - 2) and passes through the point (2, 3).', '[{"key":"A","textMd":"y = \r\n -2 \r\n 3 \r\n\n x"},{"key":"B","textMd":"y = \r\n 3 \r\n 2 \r\n\n x"},{"key":"C","textMd":"y = \r\n 2 \r\n 3 \r\n\n x - 2"},{"key":"D","textMd":"y = \r\n 3 \r\n 2 \r\n\n x - 3"}]', '', 'To be parallel, two lines must have the same gradient.
+
+For a general equation of a line, y = mx + c 
+
+ m = gradient and c = y intercept.
+
+Express the given equation to be in the form y = mx + c and compare to find the value of m , the gradient.
+
+2 y = 3( x - 2)
+
+2 y = 3 x - 6
+
+Divide both sides by', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.686Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_08850cc7-bb3', 'q_mth_8f0ff352-165', 'WAEC', 'MAIN', '', '', 2020, 15, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_56c70a31-ea1', 'MTH', 'OBJ', NULL, NULL, 'The expresson 
+ 5x + 3 
+ 6x(x + 1) 
+
+ will be undefined when x equals', '[{"key":"A","textMd":"{-3, 0}."},{"key":"B","textMd":"{-3, -1}."},{"key":"C","textMd":"{0, -1)."},{"key":"D","textMd":"{0, 1}."}]', '', 'An expression is undefined when the denominator equals 0 .
+
+6x(x + 1) = 0
+
+x + 1 = 0
+
+ x = -1
+
+6 x = 0
+
+ x = 
+ 0 
+ 6 
+
+ = 0
+
+{0, -1}', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.686Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b322045a-5e7', 'q_mth_56c70a31-ea1', 'WAEC', 'MAIN', '', '', 2020, 16, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d70dd9b0-ff4', 'q_mth_61f5544c-c4d', 'WAEC', 'MAIN', '', '', 2020, 17, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_3e8569b7-fda', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, XZY is an equilateral triangle of side 6 cm and T is the midpoint of XY .
+
+Find tan (∠ XZT ).', '[{"key":"A","textMd":"x"},{"key":"B","textMd":"3"},{"key":"C","textMd":"3 \r\n 2"},{"key":"D","textMd":"1 \r\n 3"}]', 'A', 'The midpoint divides XY into two equal lengths, 3 cm each.
+
+ SOHCAHTOA 
+
+ SOHCAHTOA is a mnemonic that gives us an easy way to remember the three main trigonometric ratios. They are sine (sin), cosine (cos) and tangent (tan).
+
+SOH
+
+sin(θ) = 
+ Opposite 
+ Hypothenuse 
+
+CAH
+
+cos(θ) = 
+ Adjacent', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.687Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_987cd16a-164', 'q_mth_3e8569b7-fda', 'WAEC', 'MAIN', '', '', 2020, 18, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce39d6d1-26d', 'q_mth_e6302d35-689', 'WAEC', 'MAIN', '', '', 2020, 19, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e86270ec-931', 'q_mth_35d95c9a-fb7', 'WAEC', 'MAIN', '', '', 2020, 20, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_c563f4af-c31', 'MTH', 'OBJ', NULL, NULL, 'The dimensions of a rectangular base of a right pyramid are 9 cm by 5 cm. If the volume of the pyramid iis 105 cm 3 , how high is the pyramid?', '[{"key":"A","textMd":"7 cm"},{"key":"B","textMd":"8 cm"},{"key":"C","textMd":"6 cm"},{"key":"D","textMd":"10 cm"}]', '', 'Volume of a pyramid 
+
+Volume = 
+ 1 
+ 3 
+
+ x Base area x Height
+
+Base area = Length x Breadth
+
+Let h = the height of the pyramid.
+
+Volume = 
+ 1 
+ 3 
+
+ x 9 x 5 x h 
+
+Volume = 15 h 
+
+But the volume = 105
+
+15 h = 105
+
+Divide both sides by 15
+
+ h = 
+ 105 
+ 15 
+
+ = 7
+
+The height is 7 cm', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.687Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_85104ea3-1fb', 'q_mth_c563f4af-c31', 'WAEC', 'MAIN', '', '', 2020, 21, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_6881c33b-5cb', 'MTH', 'OBJ', NULL, NULL, 'Each interior angle of a regular polygon is 168°. Find the number of sides of the polygon.', '[{"key":"A","textMd":"18"},{"key":"B","textMd":"24"},{"key":"C","textMd":"36"},{"key":"D","textMd":"30"}]', 'A', 'Interior angle of a regular polygon 
+
+Interior angle of a regular polygon = 
+ (n - 2) x 180° 
+ n 
+
+Where n = number of sides of the regular polygon.
+
+168 = 
+ (n - 2) x 180° 
+ n 
+
+168 x n = ( n - 2) x 180
+
+168 n = 180 n - 360
+
+360 = 180 n - 168 n 
+
+360 = 12 n 
+
+Divide both sides by 12.
+
+ n =', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.687Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac2fbb2d-9b1', 'q_mth_6881c33b-5cb', 'WAEC', 'MAIN', '', '', 2020, 22, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_1d42919c-9f9', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, MN // PQ , ∠ MNP = 2 x and ∠ NPQ = (3 x - 50°). Find the value of ∠ NPQ .', '[{"key":"A","textMd":"100°"},{"key":"B","textMd":"120°"},{"key":"C","textMd":"150°"},{"key":"D","textMd":"200°"}]', 'A', '∠ MNP = ∠ NPQ = 2 x = (3 x - 50°) (Alternate angles)
+
+2 x = (3 x - 50°)
+
+2 x = 3 x - 50°
+
+50° = 3 x - 2 x 
+
+50° = x 
+
+ x = 50°
+
+∠ NPQ = 2 x = 2 x 50° = 100°
+
+ Alternatively ,
+
+∠ NPQ = 3 x - 50°
+
+∠ NPQ = 3 x 50° - 50°
+
+∠ NPQ = 150° - 50°
+
+∠ NPQ = 100°', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.687Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce17c751-c07', 'q_mth_1d42919c-9f9', 'WAEC', 'MAIN', '', '', 2020, 23, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_d0cfb8ab-166', 'MTH', 'OBJ', NULL, NULL, 'The length of an arc of a circle of radius 3.5 cm is 1 
+ 19 
+ 36 
+
+ cm. Calculate, correct to the nearest degree, the angle subtended by the arc at the centre of the circle.
+
+[Take π = 
+ 22 
+ 7 
+
+ ]', '[{"key":"A","textMd":"22°"},{"key":"B","textMd":"25°"},{"key":"C","textMd":"36°"},{"key":"D","textMd":"55°"}]', '', 'Length of an arc 
+
+Length of an arc = 
+ θ 
+ 360 
+
+ x 2 x π x radius
+
+Where θ = angle subtended by the arc at the centre of the circle
+
+Length of the arc = 1 
+ 19 
+ 36 
+
+ cm = 
+ 1 x 36 + 19 
+ 36 
+
+ cm = 
+ 55 
+ 36 
+
+ cm
+
+π = 
+ 22 
+ 7 
+
+Radius = 3.5 cm
+
+ 55 
+ 36 
+
+ = 
+ θ 
+ 360', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.688Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bdd14be9-b5b', 'q_mth_d0cfb8ab-166', 'WAEC', 'MAIN', '', '', 2020, 24, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_5de764f0-d0f', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, PU // SR , PS // TR , QS // UR . | UR | = 15 cm, | SR | = 8 cm, | PS | = 10 cm and area of ∆ SUR = 24 cm 2 . Calculate the area of PTRS .', '[{"key":"A","textMd":"120 cm 2"},{"key":"B","textMd":"80 cm 2"},{"key":"C","textMd":"48 cm 2"},{"key":"D","textMd":"40 cm 2"}]', '', 'PTRS is a parallelogram.
+
+ Area of a parallelogram 
+
+Area = base x height
+
+Since line PU is parallel to line SR the height of PTRS is the same as the height of ∆ SUR 
+
+ Area of a triangle 
+
+Area = 
+ 1 
+ 2 
+
+ x base x height
+
+Let h = the height of ∆ SUR 
+
+Base of ∆ SUR = 8 cm
+
+Area of ∆ SUR = 2', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.688Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_56cdb0a4-a67', 'q_mth_5de764f0-d0f', 'WAEC', 'MAIN', '', '', 2020, 25, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_39f658be-fdc', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, PQR is a circle with centre O . If ∠ OPQ = 48°, find the value of m .', '[{"key":"A","textMd":"42°"},{"key":"B","textMd":"68°"},{"key":"C","textMd":"90°"},{"key":"D","textMd":"96°"}]', '', 'OP = OQ (Both are radius)
+
+Since two sides of ∆ OPQ are the same (isosceles), the base angles are the same.
+
+∠ OPQ = ∠ OQP = 48°
+
+Sum of two opposite interior angles of a triangle is equal to it''s angle exterior.
+
+ m = ∠ OPQ + ∠ OQP 
+
+ m = 48° + 48° = 96°', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.688Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_046d843a-b3c', 'q_mth_39f658be-fdc', 'WAEC', 'MAIN', '', '', 2020, 26, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1fcb1366-84a', 'q_mth_b3d3aadb-350', 'WAEC', 'MAIN', '', '', 2020, 27, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55bb6a92-8ae', 'q_mth_e2674a70-fb3', 'WAEC', 'MAIN', '', '', 2020, 28, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_ba1b3db7-c4d', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, O is the centre of the circle. SOQ is a diameter and ∠ SRP = 37°.
+
+Find ∠ PSQ .', '[{"key":"A","textMd":"37°"},{"key":"B","textMd":"53°"},{"key":"C","textMd":"65°"},{"key":"D","textMd":"127°"}]', 'A', 'Notes: 
+
+Angles subtended by the diameter (or semi-circle) is 90°.
+
+∠ QPS = 90°
+
+Angles subtended by the same arc are the same.
+
+From arc SP ,
+
+∠ PRS = ∠ PQS = 37° (Angles subtended by the same arc)
+
+∠ PQS + ∠ QPS + ∠ PSQ = 180° (Sum of angles in a triangle)
+
+37° + 90° + ∠ PSQ = 180°
+
+127° + ∠ PSQ =', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.689Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_833ffc47-3ed', 'q_mth_ba1b3db7-c4d', 'WAEC', 'MAIN', '', '', 2020, 29, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_d17ad4e6-b20', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, PQ is a straight line. If m = 
+ 1 
+ 2 
+
+ ( x + y + z ), find the value of m .', '[{"key":"A","textMd":"100°"},{"key":"B","textMd":"90°"},{"key":"C","textMd":"60°"},{"key":"D","textMd":"45°"}]', '', 'm = 
+ 1 
+ 2 
+
+ ( x + y + z ) ------- eqn 1 
+
+ x + y + m + z = 180° (Sum of angles on a straight line is 180°)
+
+ x + y + z = 180° - m 
+
+Substitute ( x + y + z ) = 180° - m into ----- eqn 1 
+
+ m = 
+ 1 
+ 2 
+
+ (180° - m )
+
+Get rid of the fraction by multiplying both sides by the denominator (2).', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.689Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d34153c9-f71', 'q_mth_d17ad4e6-b20', 'WAEC', 'MAIN', '', '', 2020, 30, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_da3d5cb3-1f9', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, O is the centre of the circle, PQ and RS are tangents to the circle.
+
+Find the value of ( m + n ).', '[{"key":"A","textMd":"60°"},{"key":"B","textMd":"75°"},{"key":"C","textMd":"90°"},{"key":"D","textMd":"120°"}]', 'C', 'Method I
+
+ Drawing a third parallel line .
+
+∠ QUT = ∠ UTO = m ° (Alternate angles)
+
+∠ SVT = ∠ VTO = n ° (Alternate angles)
+
+∠ UTV = ∠ UTO + ∠ VTO = m ° + n °
+
+Angles subtended by the diameter (or semi-circle) is 90°.
+
+∠ UTV is being subtended by a diameter hence ∠ UTV = 90°
+
+∠ UTV = m ° + n ° = 90°', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.689Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_239154a4-ea6', 'q_mth_da3d5cb3-1f9', 'WAEC', 'MAIN', '', '', 2020, 31, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_b203ced4-c16', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, O is the centre of the circle. If ∠ NLM = 74°, ∠ LMN = 39° and ∠ LOM = x , find the value of x .', '[{"key":"A","textMd":"106°"},{"key":"B","textMd":"113°"},{"key":"C","textMd":"126°"},{"key":"D","textMd":"134°"}]', '', 'Central angle is twice any inscribed angle subtended by the same arc.
+
+∠ LOM = 2 x ∠ LNM 
+
+∠ LNM = 
+ ∠ LOM 
+ 2 
+
+ = 
+ x 
+ 2 
+
+∠ LNM + ∠ NLM + ∠ LMN = 180° (Sum of angles in a triangle)
+
+∠ LNM = 
+ x 
+ 2 
+
+∠ NLM = 74°
+
+∠ LMN = 39°
+
+ x 
+ 2 
+
+ + 74 + 39 = 180
+
+Get rid of the fraction by mult', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.689Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ddcea5ef-089', 'q_mth_b203ced4-c16', 'WAEC', 'MAIN', '', '', 2020, 32, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_24b8049c-8a8', 'q_mth_d68e04a2-577', 'WAEC', 'MAIN', '', '', 2020, 33, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_aa1d4cb5-76a', 'MTH', 'OBJ', NULL, NULL, 'The interquartile range of a distribution is 7. If the 25th percentile is 16, find the upper quartile.', '[{"key":"A","textMd":"9"},{"key":"B","textMd":"23"},{"key":"C","textMd":"30"},{"key":"D","textMd":"35"}]', '', 'Upper quartile - Lower quartile (25th percentile) = Interquartile range
+
+Lower quartile (25th percentile) = 16
+
+Interquartile range = 7
+
+Upper quartile - 16 = 7
+
+Upper quartile = 7 + 16 
+
+Upper quartile = 23', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.689Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_297343b2-7a3', 'q_mth_aa1d4cb5-76a', 'WAEC', 'MAIN', '', '', 2020, 34, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_7471dab0-361', 'MTH', 'OBJ', NULL, NULL, 'The graphs of the equations y = 2 x + 5 and y = 2 x 2 + x - 1 are shown.
+
+ Use the information to answer the question below 
+
+Find the points of intersection of the two graphs.', '[{"key":"A","textMd":"(2.0, 7.5) and (-1.5, 2.5)"},{"key":"B","textMd":"(2.0, 8.0) and (-1.5, 2.5)"},{"key":"C","textMd":"(2.0, 8.5) and (-1.5, 2.0)"},{"key":"D","textMd":"(2.0, 9.0) and (-1.5, 2.0)"}]', '', 'the question below 
+
+Find the points of intersection of the two graphs.
+
+ A. 
+
+(2.0, 7.5) and (-1.5, 2.5)
+
+ B. 
+
+(2.0, 8.0) and (-1.5, 2.5)
+
+ C. 
+
+(2.0, 8.5) and (-1.5, 2.0)
+
+ D. 
+
+(2.0, 9.0) and (-1.5, 2.0)
+
+ Mark 
+
+ Solution 
+
+ Each small grid on the x axis = 
+ Interval on the x axis 
+ 10', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.690Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_997f30f5-209', 'q_mth_7471dab0-361', 'WAEC', 'MAIN', '', '', 2020, 35, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e0e79fd8-6c7', 'MTH', 'OBJ', NULL, NULL, 'The graphs of the equations y = 2 x + 5 and y = 2 x 2 + x - 1 are shown.
+
+ Use the information to answer the question below 
+
+If x = -2.5, what is the value of y on the curve?', '[{"key":"A","textMd":"y = 9.5"},{"key":"B","textMd":"y = 9.0"},{"key":"C","textMd":"y = 8.5"},{"key":"D","textMd":"y = 8.0"}]', '', 'the question below 
+
+If x = -2.5, what is the value of y on the curve?
+
+ A. 
+
+ y = 9.5
+
+ B. 
+
+ y = 9.0
+
+ C. 
+
+ y = 8.5
+
+ D. 
+
+ y = 8.0
+
+ Mark 
+
+ Solution 
+
+ Each small grid on the x axis = 
+ Interval on the x axis 
+ 10 
+
+ Each small grid on the x axis = 
+ 1 
+ 10 
+
+ = 0.1
+
+ Each small gr', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.690Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_44ffa14c-775', 'q_mth_e0e79fd8-6c7', 'WAEC', 'MAIN', '', '', 2020, 36, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_fd153f02-670', 'MTH', 'OBJ', NULL, NULL, 'If ( x + 2) is a factor of x 2 + px - 10, find the value of p .', '[{"key":"A","textMd":"-7"},{"key":"B","textMd":"7"},{"key":"C","textMd":"-3"},{"key":"D","textMd":"3"}]', '', 'If ( x + a ) is a factor, then when you substitute - a into the equation, you should get 0 .
+
+Since ( x + 2) is a factor of x 2 + px - 10, substituting -2 into x 2 + px - 10 should give 0 .
+
+(-2) 2 + p (-2) - 10 = 0
+
+4 - 2 p - 10 = 0
+
+-6 = 2 p 
+
+Divide both sides by 2
+
+ p = 
+ -6 
+ 2 
+
+ = -3
+
+THE', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.690Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06eac465-868', 'q_mth_fd153f02-670', 'WAEC', 'MAIN', '', '', 2020, 37, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f42ea3b-7e3', 'q_mth_03b61eba-d04', 'WAEC', 'MAIN', '', '', 2024, 1, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_477cc23a-046', 'MTH', 'OBJ', NULL, NULL, 'Regina is 34 years old and her daughter is 5 years. In n years, Regina will be twice as old as her daughter. Find the value of n .', '[{"key":"A","textMd":"23"},{"key":"B","textMd":"30"},{"key":"C","textMd":"29"},{"key":"D","textMd":"24"}]', 'D', 'Regina''s age now = 34.
+
+In n years time, Regina will be (34 + n ) years.
+
+Daughter''s age now = 5.
+
+In n years time, the daughter will be (5 + n ) years.
+
+In n years, Regina will be twice as old as her daughter
+
+ Twice means 2 times (2 x)
+
+Regina''s age in n years time = 2 x daughter''s age in n years', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.780Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4f23de9b-89d', 'q_mth_477cc23a-046', 'WAEC', 'MAIN', '', '', 2024, 2, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_c8ed9332-14b', 'MTH', 'OBJ', NULL, NULL, 'Make x the subject of the relation y = 
+
+ px 
+ r 
+ - r 2 x 
+ .', '[{"key":"A","textMd":"x = \r\n r y 2 \r\n p - r 3"},{"key":"B","textMd":"x = \r\n p - r 3 \r\n r y 2"},{"key":"C","textMd":"x = \r\n ry \r\n p - r 3"},{"key":"D","textMd":"x = \r\n y 2 \r\n p - r 2"}]', '', 'y = 
+
+ px 
+ r 
+ - r 2 x 
+
+Get rid of the square root by squaring both sides of the equation.
+
+ y 2 = 
+
+ px 
+ r 
+ - r 2 x 
+
+Factorize x out.
+
+ y 2 = x ( 
+
+ p 
+ r 
+ - r 2 
+ )
+
+Every number is being divided by 1
+
+ r 2 = 
+ r 2 
+ 1 
+
+ y 2 = x ( 
+
+ p 
+ r 
+ - 
+ r 2', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.780Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_144b5303-6d9', 'q_mth_c8ed9332-14b', 'WAEC', 'MAIN', '', '', 2024, 3, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_45966f5d-859', 'q_mth_a66cc698-685', 'WAEC', 'MAIN', '', '', 2024, 4, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6500702-f79', 'q_mth_d9bf8ef6-f61', 'WAEC', 'MAIN', '', '', 2024, 5, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_16985c19-cec', 'MTH', 'OBJ', NULL, NULL, 'The volume of a cone s 264 cm 3 . If the base radius is 6 cm, find the height.
+
+[Take π = 
+ 22 
+ 7 
+
+ ]', '[{"key":"A","textMd":"5 cm"},{"key":"B","textMd":"8 cm"},{"key":"C","textMd":"7 cm"},{"key":"D","textMd":"6 cm"}]', '', 'Volume of a cone 
+
+Volume = π x r 2 x 
+ h 
+ 3 
+
+Where r = the radius and h = the height of the cone.
+
+Volume = 264 cm 3 
+
+Radius ( r ) = 6 cm
+
+π = 
+ 22 
+ 7 
+
+264 = 
+ 22 
+ 7 
+
+ x 6 2 x 
+ h 
+ 3 
+
+264 = 
+ 22 x 36 x h 
+ 7 x 3 
+
+Get rid of the fraction by multiplying both sides by the den', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.781Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cae56d86-ad7', 'q_mth_16985c19-cec', 'WAEC', 'MAIN', '', '', 2024, 6, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_4324fa5b-d16', 'MTH', 'OBJ', NULL, NULL, 'Find the value of x for which 
+ 2x - 1 
+ x 2 + 2x + 1 
+
+ is not defined.', '[{"key":"A","textMd":"1 \r\n 2"},{"key":"B","textMd":"1"},{"key":"C","textMd":"2"},{"key":"D","textMd":"-1"}]', 'B', 'For a relation to be not defined/undefined, the denominator must be equal to 0 
+
+ x 2 + 2 x + 1 = 0
+
+Express 2 x as two numbers when you multiply you will get c (1) and when you add you will get b (2)
+
+1 x 1 = 1 and 1 + 1 = 2 hence the number is 1
+
+ x 2 + x + x + 1 = 0
+
+ x ( x + 1) + 1( x + 1) = 0', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.781Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_765cd0ad-224', 'q_mth_4324fa5b-d16', 'WAEC', 'MAIN', '', '', 2024, 7, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_779d1f93-e44', 'MTH', 'OBJ', NULL, NULL, 'The range of a sample of 10 numbers is 5 and the largest value is 50. What is the least value?', '[{"key":"A","textMd":"40"},{"key":"B","textMd":"60"},{"key":"C","textMd":"55"},{"key":"D","textMd":"45"}]', '', 'Range 
+
+Range = Largest value - Least value
+
+Range = 5
+
+Largest value = 50
+
+50 - Least = 5
+
+50 - 5 = Least
+
+45 = Least', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.781Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5b2fc2b-2c9', 'q_mth_779d1f93-e44', 'WAEC', 'MAIN', '', '', 2024, 8, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e334c6bf-c42', 'MTH', 'OBJ', NULL, NULL, 'The mean of ten numbers is 16. When another number, k , is added, the mean becomes 18.
+
+Find the value of k .', '[{"key":"A","textMd":"38"},{"key":"B","textMd":"32"},{"key":"C","textMd":"34"},{"key":"D","textMd":"36"}]', '', 'Mean 
+
+Mean = 
+ Sum of items 
+ Number of items 
+
+Mean = 16
+
+Number of numbers = 10
+
+ Sum of numbers 
+ 10 
+
+ = 16
+
+Get rid of the fraction by multiplying both sides by the denominator 10.
+
+Sum of numbers = 16 x 10 = 160
+
+When k is added, the new sum = 160 + k and the number of numbers become 1', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.781Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a902eb5d-0a7', 'q_mth_e334c6bf-c42', 'WAEC', 'MAIN', '', '', 2024, 9, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_bea608e0-429', 'MTH', 'OBJ', NULL, NULL, 'The probability that John and James pass an examination are 
+ 3 
+ 4 
+
+ and 
+ 3 
+ 5 
+
+ respectively.
+
+Find the probability that both will fail.', '[{"key":"A","textMd":"1 \r\n 10"},{"key":"B","textMd":"11 \r\n 20"},{"key":"C","textMd":"9 \r\n 20"},{"key":"D","textMd":"3 \r\n 10"}]', '', 'P(Both fail) = P(John fail) and P(James fail)
+
+And means multiplication (x)
+
+P(Both fail) = P(John fail) x P(James fail)
+
+Probability of not = 1 - Probability of is
+
+P(John pass) = 
+ 3 
+ 4 
+
+P(John fail) = 1 - P(John pass)
+
+P(John fail) = 1 - 
+ 3 
+ 4 
+
+Every number is being divided by 1.
+
+1 =', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.781Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59f5a4b3-ced', 'q_mth_bea608e0-429', 'WAEC', 'MAIN', '', '', 2024, 10, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_f7338d44-b77', 'MTH', 'OBJ', NULL, NULL, 'The diagonals of a rhombus are 12 cm and 16 cm.
+
+Find the perimeter.', '[{"key":"A","textMd":"42 cm"},{"key":"B","textMd":"24 cm"},{"key":"C","textMd":"2 = 100\n\nTake square root of both sides."},{"key":"D","textMd":"40 cm"}]', '', 'From Pythagorean theorem,
+
+The hypothenuse ( c ) is the longest side. The side facing the right-angle (∟)
+
+ c 2 = 6 2 + 8 2 
+
+ c 2 = 100
+
+Take square root of both sides.
+
+ c = 
+ 100 
+ = 10 cm
+
+Perimeter is the sum of all the sides of a shape.
+
+The perimeter of the rhombus = c + c + c + c 
+
+The pe', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.782Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43428bb0-5da', 'q_mth_f7338d44-b77', 'WAEC', 'MAIN', '', '', 2024, 11, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_cbcd86be-20c', 'MTH', 'OBJ', NULL, NULL, 'In the diagram PQR is a circle with centre O and ∠ OQR = 42°.
+
+Find ∠ QPR .', '[{"key":"A","textMd":"42°"},{"key":"B","textMd":"48°"},{"key":"C","textMd":"54°"},{"key":"D","textMd":"56°"}]', 'A', 'OR = OQ = Radius
+
+∆ RQO is an isosceles triangle.
+
+Isosceles triangle has the base angles the same.
+
+∠ ORQ = ∠ OQR = 42°
+
+∠ ROQ + 42° + 42° = 180° (sum of angles of a triangle)
+
+∠ ROQ + 84 = 180
+
+∠ ROQ = 180 - 84
+
+∠ ROQ = 96°
+
+ Central Angle 
+
+Central angle is twice any inscribed angle subtended by', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.782Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c47855b-9f7', 'q_mth_cbcd86be-20c', 'WAEC', 'MAIN', '', '', 2024, 12, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_804a4fc6-76f', 'MTH', 'OBJ', NULL, NULL, 'Solve: x (3 x + 4) = 4.', '[{"key":"A","textMd":"x = \r\n 2 \r\n 3 \r\n\n or x = - 2"},{"key":"B","textMd":"x = - \r\n 2 \r\n 3 \r\n\n or x = 2"},{"key":"C","textMd":"x = \r\n 2 \r\n 3 \r\n\n or x = 2"},{"key":"D","textMd":"x = - \r\n 2 \r\n 3 \r\n\n or x = - 2"}]', '', 'x (3 x + 4) = 4
+
+Expand the bracket.
+
+3 x x x + 4 x x = 4
+
+3 x 2 + 4 x = 4
+
+3 x 2 + 4 x - 4 = 0
+
+ Notes:', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.782Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f343992e-845', 'q_mth_804a4fc6-76f', 'WAEC', 'MAIN', '', '', 2024, 13, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_258b2f73-59d', 'MTH', 'OBJ', NULL, NULL, 'If P = {-2, 0, 2, 4, 6} and Q = {-3, -1, 0, 2, 3, 5}, find the set P ∩ Q.', '[{"key":"A","textMd":"{}"},{"key":"B","textMd":"{-3, -1, 3, 5}"},{"key":"C","textMd":"{-2, 4, 6}"},{"key":"D","textMd":"{0, 2}"}]', '', 'Intersection (∩) are elements that can be found in both sets
+
+P = {-2, 0 , 2 , 4, 6}
+
+Q = {-3, -1, 0 , 2 , 3, 5}
+
+P ∩ Q = {0, 2}', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.782Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_02a20db5-4f1', 'q_mth_258b2f73-59d', 'WAEC', 'MAIN', '', '', 2024, 14, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_d417ec5f-f78', 'MTH', 'OBJ', NULL, NULL, 'An office equipment depreciates at 15% per annum. If the cost is GH₵ 1,200.00 when new, find the value after three years.', '[{"key":"A","textMd":"= 1200 x 0.85 3"},{"key":"B","textMd":"GH₵ 867.95"},{"key":"C","textMd":"GH₵ 736.95"},{"key":"D","textMd":"GH₵ 876.00"}]', '', 'Method I
+
+ Depreciation 
+
+ A = P (1 - r ) n 
+
+Where A = value at end of the n years
+
+ P = Initial amount
+
+ r = rate of depreciation
+
+ P = 1200
+
+ r = 
+ 15 
+ 100 
+
+ = 0.15
+
+ n = 3
+
+ A = 1200(1 - 0.15) 3 
+
+ A = 1200(0.85) 3 
+
+ A = 1200 x 0.85 3 
+
+ A = 736.95
+
+∴ value at the end of three years = GH', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.782Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_44e30739-76d', 'q_mth_d417ec5f-f78', 'WAEC', 'MAIN', '', '', 2024, 15, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_a2f08025-048', 'MTH', 'OBJ', NULL, NULL, 'Calculate the value of t in the diagram.', '[{"key":"A","textMd":"35°"},{"key":"B","textMd":"175°"},{"key":"C","textMd":"75°"},{"key":"D","textMd":"40°"}]', 'A', 'Draw an imaginary parallel line to cut t .
+
+ t = ∠ CGE + ∠ EGJ 
+
+∠ ACD = ∠ BCG = 35° (Vertically opposite angles)
+
+∠ CGE = ∠ BCG = 35° (Alternate angles)
+
+∠ HJG + ∠ IJG = 180° (Angles on a straight line)
+
+∠ HJG = 140°
+
+140° + ∠ IJG = 180°
+
+∠ IJG = 180° - 140°
+
+∠ IJG = 40°
+
+∠ EGJ = IJG = 40° (Alterna', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.782Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7ec400dc-d21', 'q_mth_a2f08025-048', 'WAEC', 'MAIN', '', '', 2024, 16, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_ccb1f7c1-26c', 'MTH', 'OBJ', NULL, NULL, 'Given that 6 ⊗ 7 = y (modulo 8), find the value of y .', '[{"key":"A","textMd":"2"},{"key":"B","textMd":"5"},{"key":"C","textMd":"4"},{"key":"D","textMd":"3"}]', 'A', '⊗ means multiplication
+
+6 x 7 = 42
+
+42 ÷ 8 = 5 remainder 2 (42 = 5 x 8 + 2)
+
+The remainder is the modulo, hence 42 modulo 8 is 2 .
+
+∴ y = 2', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.783Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_26152017-c3a', 'q_mth_ccb1f7c1-26c', 'WAEC', 'MAIN', '', '', 2024, 17, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_40ed9ad5-ed5', 'MTH', 'OBJ', NULL, NULL, 'Given the statements p and q , the statement p ∨ q is false only if', '[{"key":"A","textMd":"p is false and q is true."},{"key":"B","textMd":"p is true and q is true."},{"key":"C","textMd":"p is false and q is false."},{"key":"D","textMd":"p is true and q is false."}]', '', '∧ is used to represent logical AND and ∨ is used to represent logical OR 
+
+With ∨ , the statement is true if any is true and false if both are false .', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.783Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf94039c-e17', 'q_mth_40ed9ad5-ed5', 'WAEC', 'MAIN', '', '', 2024, 18, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_1174fb68-011', 'MTH', 'OBJ', NULL, NULL, 'y 
+ 1 
+ 2 
+ 3 
+ 4 
+
+ x 
+ 0 
+ 2 
+ 4 
+ 6 
+
+The table describes the relation y = mx + c where m and c are constants.
+
+ Use the information to answer the question below 
+
+What is the gradient of the equation of the line?', '[{"key":"A","textMd":"1 \r\n 2"},{"key":"B","textMd":"-2"},{"key":"C","textMd":"2"},{"key":"D","textMd":"1"}]', 'A', 'the question below 
+
+What is the gradient of the equation of the line?
+
+ A. 
+
+ 1 
+ 2 
+
+ B. 
+
+-2
+
+ C. 
+
+2
+
+ D. 
+
+1
+
+ Mark 
+
+ Solution 
+
+Gradient = 
+ Change in Y 
+ Change in X 
+
+ = 
+ Y 2 - Y 1 
+ X 2 - X 1 
+
+Pick any two points from the table to calculate the gradient.
+
+Using the first tw', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.783Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_647e29ab-a64', 'q_mth_1174fb68-011', 'WAEC', 'MAIN', '', '', 2024, 19, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_0a93b2a7-942', 'MTH', 'OBJ', NULL, NULL, 'y 
+ 1 
+ 2 
+ 3 
+ 4 
+
+ x 
+ 0 
+ 2 
+ 4 
+ 6 
+
+The table describes the relation y = mx + c where m and c are constants.
+
+ Use the information to answer the question below 
+
+Find the equation of the line described in the table.', '[{"key":"A","textMd":"y = 2 x"},{"key":"B","textMd":"2 y = x + 2"},{"key":"C","textMd":"y = x"},{"key":"D","textMd":"y = x + 1"}]', 'C', 'the question below 
+
+Find the equation of the line described in the table.
+
+ A. 
+
+ y = 2 x 
+
+ B. 
+
+2 y = x + 2
+
+ C. 
+
+ y = x 
+
+ D. 
+
+ y = x + 1
+
+ Mark 
+
+ Solution 
+
+ Equation of a line 
+
+ y - y 1 = m ( x - x 1 )
+
+Where m = gradient of the line.
+
+Gradient = 
+ Change in Y 
+ Change in X 
+
+ =', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.783Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1a4776e4-fc3', 'q_mth_0a93b2a7-942', 'WAEC', 'MAIN', '', '', 2024, 20, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_8982360d-d40', 'MTH', 'OBJ', NULL, NULL, 'The second term of a Geometric Progression (G.P) is 9. If the fourth term is 81, find the common ratio.', '[{"key":"A","textMd":"n = ar n-1 \n\nSecond term = 9\n\n n = 2\n\nar 2-1 = 9\n\nar = 9 ------ eqn 1 \n\nFourth term = 81\n\n n = 4\n\nar 4-1 = 81\n\nar 3 = 81 ----- eqn 2 \n\nGet rid of a by dividing ----- eqn 2 by ----- eqn 1"},{"key":"B","textMd":"1"},{"key":"C","textMd":"2"},{"key":"D","textMd":"3"}]', 'B', 'Geometric Progression (G.P) 
+
+Terms of an infinite G.P. can be written as a, ar, ar 2 , ar 3 , ……ar n-1 
+
+Where a is the first term and r is the common ratio.
+
+The nth term (a n ) is calculated as ar n-1 
+
+Common ratio = 
+ a n 
+ a n - 1 
+
+a n = ar n-1 
+
+Second term = 9
+
+ n = 2
+
+ar 2-1 = 9
+
+ar =', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.783Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e2a477c-09d', 'q_mth_8982360d-d40', 'WAEC', 'MAIN', '', '', 2024, 21, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_dd51f872-c8e', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, ∆ PQR is similar to ∆ PWY . WY || QR , | QR | = 15 cm, | WY | = 6 cm and | WP | = 4 cm.
+
+Find | WQ | .', '[{"key":"A","textMd":"6 cm"},{"key":"B","textMd":"12 cm"},{"key":"C","textMd":"10 cm"},{"key":"D","textMd":"8 cm"}]', 'A', 'The ratio of the corresponding sides of the larger and smaller ∆s are the same.
+
+ |PR| 
+ |PY| 
+
+ = 
+ |QR| 
+ |WY| 
+
+ = 
+ |PQ| 
+ |PW| 
+
+ | PQ | = | PW | + | WQ | 
+
+ | WQ | = | PQ | - | PW | 
+
+Use the known sides to find the | PQ | 
+
+ |QR| 
+ |WY| 
+
+ = 
+ |PQ| 
+ |PW| 
+
+ 15 cm 
+ 6 cm 
+
+ =', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.784Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90b52de6-646', 'q_mth_dd51f872-c8e', 'WAEC', 'MAIN', '', '', 2024, 22, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_66432f49-9ab', 'MTH', 'OBJ', NULL, NULL, 'The diameter of a bicycle wheel is 21 cm. If the wheel makes 8 complete revolutions, what will be the total distance covered by the wheel?
+
+[Take π = 
+ 22 
+ 7 
+
+ ]', '[{"key":"A","textMd":"132 cm"},{"key":"B","textMd":"1,386 cm"},{"key":"C","textMd":"1,056 cm"},{"key":"D","textMd":"528 cm"}]', '', 'Distance covered in one complete revolution = the circumference of the wheel
+
+Distance covered in the 8 complete revolutions = 8 x the circumference of the wheel
+
+Circumference = 2 x π x radius
+
+Distance covered in the 8 complete revolutions = 8 x 2 x π x radius
+
+Radius = 
+ Diameter 
+ 2 
+
+ = 
+ 2', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.784Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c55d2e71-4e1', 'q_mth_66432f49-9ab', 'WAEC', 'MAIN', '', '', 2024, 23, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_fa5650bf-fbe', 'MTH', 'OBJ', NULL, NULL, 'Find the value of x in the diagram.', '[{"key":"A","textMd":"16"},{"key":"B","textMd":"44"},{"key":"C","textMd":"36"},{"key":"D","textMd":"28"}]', 'C', 'Sum of exterior angles of a polygon = 360°
+
+3 x + 2 x + x + 10 + 4 x + 50 + 20 = 360
+
+10 x + 80 = 360
+
+10 x = 360 - 80
+
+10 x = 280
+
+Divide both sides by 10
+
+ x = 
+ 280 
+ 10 
+
+ = 28', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.784Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb2df0d0-09e', 'q_mth_fa5650bf-fbe', 'WAEC', 'MAIN', '', '', 2024, 24, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_144203aa-e42', 'MTH', 'OBJ', NULL, NULL, 'The interior angles of a triangle are ( y + 10)°, (2 y - 40)° and (3 y - 90)°.
+
+Which of the following accurately describes the triangle?', '[{"key":"A","textMd":"isosceles triangle"},{"key":"B","textMd":"right-angled triangle"},{"key":"C","textMd":"equilateral triangle"},{"key":"D","textMd":"scalene triangle"}]', '', 'Find the value of y in order to calculate each angles to determine the type of triangle.
+
+Angles of the triangle are ( y + 10)°, (2 y - 40)° and (3 y - 90)°
+
+Sum of interior angles of a triangle is 180°
+
+ y + 10 + 2 y - 40 + 3 y - 90 = 180
+
+6 y - 120 = 180
+
+6 y = 180 + 120
+
+6 y = 300
+
+Divide both si', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.784Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f8a47aa8-79a', 'q_mth_144203aa-e42', 'WAEC', 'MAIN', '', '', 2024, 25, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_0e87335d-8b7', 'MTH', 'OBJ', NULL, NULL, 'Given that sin A = 
+ 3 
+ 5 
+
+ , 0° ≤ A ≤ 90°, find the value of (tan A - cos A)', '[{"key":"A","textMd":"- \r\n 1 \r\n 20"},{"key":"B","textMd":"2 = 16\n\nTake square root of both sides."},{"key":"C","textMd":"- \r\n 3 \r\n 20"},{"key":"D","textMd":"1 \r\n 20"}]', '', 'Draw the right-angled triangle and determine the third side.
+
+sin A = 
+ 3 
+ 5 
+
+ SOHCAHTOA 
+
+ SOHCAHTOA is a mnemonic that gives us an easy way to remember the three main trigonometric ratios. They are sine (sin), cosine (cos) and tangent (tan).
+
+SOH
+
+sin(θ) = 
+ Opposite 
+ Hypothenuse 
+
+CAH', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.784Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_897d30a5-921', 'q_mth_0e87335d-8b7', 'WAEC', 'MAIN', '', '', 2024, 26, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_355c1928-ef0', 'MTH', 'OBJ', NULL, NULL, 'Simplify: 3 log x + log y - 2 log z .', '[{"key":"A","textMd":"log ( x 3 yz 2 )"},{"key":"B","textMd":"log ( \r\n 3xy \r\n 2z \r\n\n )"},{"key":"C","textMd":"log ( \r\n 3xy \r\n z 2 \r\n\n )"},{"key":"D","textMd":"log ( \r\n x 3 y \r\n z 2 \r\n\n )"}]', '', 'Notes:', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.784Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6be087c9-fcf', 'q_mth_355c1928-ef0', 'WAEC', 'MAIN', '', '', 2024, 27, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_3e1a04a9-c32', 'MTH', 'OBJ', NULL, NULL, 'The area of a square parcel of land is 256 m 2 . A rectangular field of length 20 m has the same perimeter as the parcel of land.
+
+Find the area of the field.', '[{"key":"A","textMd":"square has the same lengths (L) for all 4 sides.\n\nPerimeter of a square = L + L + L + L = 4 L \n\nArea of a square = Length ( L ) x Length ( L ) = L 2 \n\nArea of the square parcel of land = 256 m 2 \n\n L 2 = 256\n\nTake square root of both sides.\n\n L = \r\n 256 \r\n = 16 m\r\n\nPerimeter of the square parcel of land = 4 L \n\nPerimeter of the square parcel of land = 4 x 16 m = 64 m\n\nThe rectangular field has the same perimeter.\n\nPerimeter of the rectangular field = 64 m\n\nRectangle has two of the lengths equal and two of the breadth equal.\n\nPerimeter of a rectangle = Length( L ) + Length( L ) + Breadth( B ) + Breadth ( B )\n\nPerimeter of a rectangle = L + L + B + B \n\nPerimeter of a rectangle = 2 L + 2 B \n\nPerimeter of the rectangular field = 64 m\n\nThe length of the rectangular field = 20 m\n\n2 x 20 m + 2 B = 64 m\n\n40 m + 2 B = 64 m\n\n2 B = 64 m - 40 m\n\n2 B = 24 m\n\nDivide both sides by 2."},{"key":"B","textMd":"400 m 2"},{"key":"C","textMd":"320 m 2"},{"key":"D","textMd":"240 m 2"}]', '', 'Perimeter is the sum of all the sides of a shape.
+
+A square has the same lengths (L) for all 4 sides.
+
+Perimeter of a square = L + L + L + L = 4 L 
+
+Area of a square = Length ( L ) x Length ( L ) = L 2 
+
+Area of the square parcel of land = 256 m 2 
+
+ L 2 = 256
+
+Take square root of both sides.
+
+ L =', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.785Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d350a11c-7e2', 'q_mth_3e1a04a9-c32', 'WAEC', 'MAIN', '', '', 2024, 28, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_4c22be5e-679', 'MTH', 'OBJ', NULL, NULL, 'Mr. Abban invested $1,200.00 for 3 years at 5% per annum compound interest.
+
+Find the interest earned at the end of three years.', '[{"key":"A","textMd":"= P (1 + r) t \n\n P = $1,200\n\n r = \r\n 5 \r\n 100 \r\n\n = 0.05\r\n\n t = 3"},{"key":"B","textMd":"$1,389.15"},{"key":"C","textMd":"$1,380.00"},{"key":"D","textMd":"$180.00"}]', 'B', 'Method I
+
+ Compound Interest 
+
+ A = P (1 + 
+ r 
+ n 
+
+ ) nt 
+
+Where
+
+ A = amount
+
+ P = principal
+
+ r = rate of interest
+
+ n = number of times interest is compounded per year
+
+ t = time (in years)
+
+ n = 1 (compounded once every year)
+
+ A = P (1 + r) t 
+
+ P = $1,200
+
+ r = 
+ 5 
+ 100 
+
+ = 0', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.785Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ea52650-642', 'q_mth_4c22be5e-679', 'WAEC', 'MAIN', '', '', 2024, 29, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_a27b91c3-529', 'MTH', 'OBJ', NULL, NULL, 'In the diagram PR is tangent to the circle at Q . The centre of the circle is O and ∠ QOS = 108°.
+
+ Use the information to answer the question below 
+
+Find ∠ OSQ .', '[{"key":"A","textMd":"72°"},{"key":"B","textMd":"18°"},{"key":"C","textMd":"36°"},{"key":"D","textMd":"42°"}]', 'A', 'the question below 
+
+Find ∠ OSQ .
+
+ A. 
+
+72°
+
+ B. 
+
+18°
+
+ C. 
+
+36°
+
+ D. 
+
+42°
+
+ Mark 
+
+ Solution 
+
+ | OS | = | OQ | = Radius of the circle
+
+∆ QOS is an isosceles triangle hence the base angles are the same.
+
+∠ OSQ = ∠ OQS 
+
+∠ QOS + ∠ OSQ + ∠ OQS = 180°(Sum of angles of a triangle)
+
+108° + ∠ OS', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.785Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d9e5424-d2a', 'q_mth_a27b91c3-529', 'WAEC', 'MAIN', '', '', 2024, 30, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_20eecbcd-1e1', 'MTH', 'OBJ', NULL, NULL, 'In the diagram PR is tangent to the circle at Q . The centre of the circle is O and ∠ QOS = 108°.
+
+ Use the information to answer the question below 
+
+Find ∠ SQR .', '[{"key":"A","textMd":"36°"},{"key":"B","textMd":"72°"},{"key":"C","textMd":"54°"},{"key":"D","textMd":"42°"}]', 'C', 'the question below 
+
+Find ∠ SQR .
+
+ A. 
+
+36°
+
+ B. 
+
+72°
+
+ C. 
+
+54°
+
+ D. 
+
+42°
+
+ Mark 
+
+ Solution 
+
+From alternate segment theorem,
+
+Draw an imaginary angle subtended by the arc QS 
+
+From the alternate segment theorem, ∠ QTS = ∠ SQR 
+
+ Central Angle 
+
+Central angle is twice any inscribed angle', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.785Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f69ab3f6-ecc', 'q_mth_20eecbcd-1e1', 'WAEC', 'MAIN', '', '', 2024, 31, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_366df0f6-0f7', 'q_mth_f6e851d3-95a', 'WAEC', 'MAIN', '', '', 2024, 32, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_2807a661-efa', 'MTH', 'OBJ', NULL, NULL, 'The diagram shows a triangle MNP inscribed in a circle. MQ is a tangent to the circle at M .
+
+Find ∠ MPN .', '[{"key":"A","textMd":"49°"},{"key":"B","textMd":"131°"},{"key":"C","textMd":"73°"},{"key":"D","textMd":"58°"}]', 'B', 'From alternate segment theorem,
+
+∠ MNP = ∠ QMP = 73°
+
+∠ MNP + ∠ MPN + ∠ PMN = 180°(Sum of angles in a triangle)
+
+73° + ∠ MPN + 58° = 180°
+
+∠ MPN + 131° = 180°
+
+∠ MPN = 180° - 131°
+
+∠ MPN = 49°', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.786Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c3a105f8-5d1', 'q_mth_2807a661-efa', 'WAEC', 'MAIN', '', '', 2024, 33, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3cebee1b-a7f', 'q_mth_a85ea78f-954', 'WAEC', 'MAIN', '', '', 2024, 34, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_a0b6e688-547', 'MTH', 'OBJ', NULL, NULL, 'In an examination taken by 120 students, 90 passed Mathematics, 40 passed Science and 5 failed both subjects.
+
+ Use the information to answer the question below 
+
+Find the probability that a student selected at random passed only one subject.', '[{"key":"A","textMd":"1 \r\n 6"},{"key":"B","textMd":"19 \r\n 24"},{"key":"C","textMd":"5 \r\n 6"},{"key":"D","textMd":"7 \r\n 24"}]', '', 'the question below 
+
+Find the probability that a student selected at random passed only one subject.
+
+ A. 
+
+ 1 
+ 6 
+
+ B. 
+
+ 19 
+ 24 
+
+ C. 
+
+ 5 
+ 6 
+
+ D. 
+
+ 7 
+ 24 
+
+ Mark 
+
+ Solution 
+
+ U = {Students}
+
+ n ( U ) = 120
+
+ M = {Students who passed Mathematics}
+
+ n ( M ) = 90
+
+ S = {Student', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.790Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8301ef2e-1d0', 'q_mth_a0b6e688-547', 'WAEC', 'MAIN', '', '', 2024, 35, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_632350df-3bf', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, PR is a diameter of the circle PQS with centre O .
+
+Find the value of ∠ PQS .', '[{"key":"A","textMd":"37°"},{"key":"B","textMd":"90°"},{"key":"C","textMd":"55°"},{"key":"D","textMd":"45°"}]', 'B', 'PS = RS 
+
+∆ PSR is an isosceles triangle.
+
+Isosceles triangles have the base angles the same.
+
+∠ SPR = ∠ SRP 
+
+ Angle subtended by a diameter 
+
+Angle subtended by a diameter is 90°.
+
+∠ PSR = 90°
+
+∠ SPR + ∠ SRP + ∠ PSR = 180° (Sum of angles in a triangle)
+
+∠ SPR + ∠ SRP + 90° = 180°
+
+∠ SPR + ∠ SRP =', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.790Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3903706-86e', 'q_mth_632350df-3bf', 'WAEC', 'MAIN', '', '', 2024, 36, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_0be5f4e6-99e', 'MTH', 'OBJ', NULL, NULL, 'Find the product of 124 seven and 23 seven .', '[{"key":"A","textMd":"3125 seven"},{"key":"B","textMd":"3215 seven"},{"key":"C","textMd":"3211 seven"},{"key":"D","textMd":"3115 seven"}]', '', 'Product means multiplication .
+
+Change the numbers to base 10 and multiply and change it back to base seven.
+
+124 seven = 1 x 7 2 + 2 x 7 1 + 4 x 7 0 
+
+124 seven = 67
+
+23 seven = 2 x 7 1 + 3 x 7 0 
+
+23 seven = 17
+
+124 seven x 23 seven = 67 x 17
+
+124 seven x 23 seven = 1139
+
+1139 base 10 to base 7', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.791Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8448fef-6bb', 'q_mth_0be5f4e6-99e', 'WAEC', 'MAIN', '', '', 2024, 37, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_0bb3d094-79d', 'MTH', 'OBJ', NULL, NULL, 'Given that m = 5, n = 3 and r = 2, evaluate 
+ ( m 2 - n 2 ) + r 2 
+ m 2 + ( n 2 - r 2 )', '[{"key":"A","textMd":"1 \r\n 3"},{"key":"B","textMd":"4 \r\n 3"},{"key":"C","textMd":"1"},{"key":"D","textMd":"2 \r\n 3"}]', '', '( m 2 - n 2 ) + r 2 
+ m 2 + ( n 2 - r 2 ) 
+
+ = 
+ ( m 2 - n 2 ) + r 2 
+ m 2 + ( n 2 - r 2 ) 
+
+When m = 5, n = 3 and r = 2
+
+ ( m 2 - n 2 ) + r 2 
+ m 2 + ( n 2 - r 2 ) 
+
+ = 
+ ( 5 2 - 3 2 ) + 2 2 
+ 5 2 + ( 3 2 - 2 2 ) 
+
+ ( m 2 - n 2 ) + r 2 
+ m 2 + ( n 2 - r 2 ) 
+
+ = 
+ 25 - 9 + 4 
+ 25 + 9', 'mth/general', 2, 'unverified', 'historical', '2026-12-30T19:15:04.791Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ab4741b-d84', 'q_mth_0bb3d094-79d', 'WAEC', 'MAIN', '', '', 2024, 38, NULL);
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e95fa9ec-72f', 'MTH', 'OBJ', NULL, NULL, 'Three boys of ages 2, 4 and 10 shared 32 oranges in the ratio of their ages. What was the least share?', '[{"key":"A","textMd":"4"},{"key":"B","textMd":"10"},{"key":"C","textMd":"8"},{"key":"D","textMd":"6"}]', 'A', 'Ratios = 2 : 4 : 10
+
+2 divides all.
+
+Ratios = 1 : 2 : 5
+
+Sum of ratios represents the total oranges shared.
+
+The smallest ratio represents the least share.
+
+Sum of ratios = 1 + 2 + 5 = 8
+
+The smallest ratio = 1
+
+If 8 = 32
+
+1 = 
+ 1 x 32 
+ 8 
+
+ = 4
+
+∴ The least share is 4
+
+THEORY QUESTIONS', 'mth/general', 2, 'verified', 'historical', '2026-12-30T19:15:04.791Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_177728c2-860', 'q_mth_e95fa9ec-72f', 'WAEC', 'MAIN', '', '', 2024, 39, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_5378f265-c27', 'ISC', 'OBJ', NULL, NULL, 'A school agriculture project notices that maize seedlings kept in a dark storeroom become pale and weak. Which process is most directly limited?', '[{"key":"A","textMd":"Photosynthesis"},{"key":"B","textMd":"Respiration"},{"key":"C","textMd":"Germination"},{"key":"D","textMd":"Transpiration"}]', 'A', 'Without light, chlorophyll development and photosynthesis are greatly reduced.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.036Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce844a40-5ab', 'q_isc_5378f265-c27', 'WAEC', 'MAIN', '', '', 0, 1, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f94adb63-9b6', 'ISC', 'OBJ', NULL, NULL, 'A learner washes hands with soap after using the toilet. The main purpose is to', '[{"key":"A","textMd":"remove disease-causing microorganisms"},{"key":"B","textMd":"increase body temperature"},{"key":"C","textMd":"improve digestion"},{"key":"D","textMd":"prevent dehydration"}]', 'A', 'Soap and rubbing help remove microbes and dirt that can spread infection.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.036Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c8feabe7-b75', 'q_isc_f94adb63-9b6', 'WAEC', 'MAIN', '', '', 0, 2, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_dfc408cc-494', 'ISC', 'OBJ', NULL, NULL, 'Which part of the human body filters blood to remove urea?', '[{"key":"A","textMd":"Kidneys"},{"key":"B","textMd":"Lungs"},{"key":"C","textMd":"Stomach"},{"key":"D","textMd":"Pancreas"}]', 'A', 'The kidneys filter blood and form urine containing urea and excess water.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.037Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82c65a02-47d', 'q_isc_dfc408cc-494', 'WAEC', 'MAIN', '', '', 0, 3, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e6ddf8ef-468', 'ISC', 'OBJ', NULL, NULL, 'A green plant is placed near a window. Its shoot bends towards the light. This response is called', '[{"key":"A","textMd":"phototropism"},{"key":"B","textMd":"hydrotropism"},{"key":"C","textMd":"geotropism"},{"key":"D","textMd":"thigmotropism"}]', 'A', 'Phototropism is growth in response to light.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.037Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92a8c54f-7b3', 'q_isc_e6ddf8ef-468', 'WAEC', 'MAIN', '', '', 0, 4, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_57410ec6-84b', 'ISC', 'OBJ', NULL, NULL, 'Which nutrient is mainly needed for growth and repair of body tissues?', '[{"key":"A","textMd":"Protein"},{"key":"B","textMd":"Carbohydrate"},{"key":"C","textMd":"Vitamin C"},{"key":"D","textMd":"Water"}]', 'A', 'Proteins supply amino acids used to build and repair tissues.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.037Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_798cd374-b68', 'q_isc_57410ec6-84b', 'WAEC', 'MAIN', '', '', 0, 5, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_eee8e8dd-bf5', 'ISC', 'OBJ', NULL, NULL, 'A child who eats too little vitamin A may develop difficulty seeing in dim light. This condition is associated with', '[{"key":"A","textMd":"night blindness"},{"key":"B","textMd":"scurvy"},{"key":"C","textMd":"rickets"},{"key":"D","textMd":"anaemia"}]', 'A', 'Vitamin A is needed for normal vision, especially in dim light.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.038Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98958bf0-554', 'q_isc_eee8e8dd-bf5', 'WAEC', 'MAIN', '', '', 0, 6, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7c612a72-05f', 'ISC', 'OBJ', NULL, NULL, 'Which blood component helps the body fight infection?', '[{"key":"A","textMd":"White blood cells"},{"key":"B","textMd":"Red blood cells"},{"key":"C","textMd":"Platelets"},{"key":"D","textMd":"Plasma only"}]', 'A', 'White blood cells help defend the body against pathogens.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.038Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0eab2d9-d39', 'q_isc_7c612a72-05f', 'WAEC', 'MAIN', '', '', 0, 7, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_34dfe97a-53f', 'ISC', 'OBJ', NULL, NULL, 'A mosquito can spread malaria when it', '[{"key":"A","textMd":"transmits Plasmodium parasites during a bite"},{"key":"B","textMd":"drinks dirty water"},{"key":"C","textMd":"lays eggs in cooked food"},{"key":"D","textMd":"bites only at midday"}]', 'A', 'An infected female Anopheles mosquito can transmit malaria parasites.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.038Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_558ef40f-18f', 'q_isc_34dfe97a-53f', 'WAEC', 'MAIN', '', '', 0, 8, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e2883195-d67', 'ISC', 'OBJ', NULL, NULL, 'Which structure controls the activities of a cell?', '[{"key":"A","textMd":"Nucleus"},{"key":"B","textMd":"Cell wall"},{"key":"C","textMd":"Vacuole"},{"key":"D","textMd":"Cytoplasm only"}]', 'A', 'The nucleus contains genetic material and helps control cell activities.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.038Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_97749794-3e2', 'q_isc_e2883195-d67', 'WAEC', 'MAIN', '', '', 0, 9, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_1f99178e-a02', 'ISC', 'OBJ', NULL, NULL, 'A school agriculture project rotates legumes with maize. One benefit is that some legumes', '[{"key":"A","textMd":"increase nitrogen availability in the soil"},{"key":"B","textMd":"remove all weeds permanently"},{"key":"C","textMd":"make the soil waterproof"},{"key":"D","textMd":"prevent every crop disease"}]', 'A', 'Nitrogen-fixing bacteria in legume root nodules can add usable nitrogen to the soil.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.039Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54843864-f46', 'q_isc_1f99178e-a02', 'WAEC', 'MAIN', '', '', 0, 10, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_794c114c-c39', 'ISC', 'OBJ', NULL, NULL, 'Which organ is mainly responsible for gas exchange in humans?', '[{"key":"A","textMd":"Lungs"},{"key":"B","textMd":"Liver"},{"key":"C","textMd":"Kidneys"},{"key":"D","textMd":"Small intestine"}]', 'A', 'Oxygen and carbon dioxide are exchanged between air and blood in the lungs.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.039Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_56629592-111', 'q_isc_794c114c-c39', 'WAEC', 'MAIN', '', '', 0, 11, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_9b007d7e-268', 'ISC', 'OBJ', NULL, NULL, 'During exercise, breathing rate increases mainly because the body needs to', '[{"key":"A","textMd":"take in more oxygen and remove more carbon dioxide"},{"key":"B","textMd":"stop blood circulation"},{"key":"C","textMd":"reduce muscle activity"},{"key":"D","textMd":"prevent sweating"}]', 'A', 'Active muscles use more oxygen and produce more carbon', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.039Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8cc9391-ea2', 'q_isc_9b007d7e-268', 'WAEC', 'MAIN', '', '', 0, 12, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_c20ce279-1b5', 'ISC', 'OBJ', NULL, NULL, 'Which of the following is a communicable disease?', '[{"key":"A","textMd":"Tuberculosis"},{"key":"B","textMd":"Diabetes mellitus"},{"key":"C","textMd":"Hypertension"},{"key":"D","textMd":"Sickle-cell disease"}]', 'A', 'Tuberculosis is an infectious disease that can spread from person to person through the air.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.039Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_03229342-063', 'q_isc_c20ce279-1b5', 'WAEC', 'MAIN', '', '', 0, 13, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_d7cbfede-645', 'ISC', 'OBJ', NULL, NULL, 'A balanced diet means a diet that', '[{"key":"A","textMd":"contains nutrients in suitable amounts"},{"key":"B","textMd":"contains only fruits"},{"key":"C","textMd":"has equal masses of every food type"},{"key":"D","textMd":"contains no fats"}]', 'A', 'A balanced diet supplies the required nutrients in appropriate proportions.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.040Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4abd48c0-e15', 'q_isc_d7cbfede-645', 'WAEC', 'MAIN', '', '', 0, 14, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_57cee8b4-429', 'ISC', 'OBJ', NULL, NULL, 'Which process moves water vapour from plant leaves into the atmosphere?', '[{"key":"A","textMd":"Transpiration"},{"key":"B","textMd":"Pollination"},{"key":"C","textMd":"Fertilisation"},{"key":"D","textMd":"Germination"}]', 'A', 'Transpiration is the loss of water vapour from aerial parts of plants, mainly through stomata.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.040Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_07f2c368-d7b', 'q_isc_57cee8b4-429', 'WAEC', 'MAIN', '', '', 0, 15, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_2085e527-dae', 'ISC', 'OBJ', NULL, NULL, 'A learner covers one leaf of a plant with black paper before exposing it to sunlight. The covered part is used to investigate the need for', '[{"key":"A","textMd":"light in photosynthesis"},{"key":"B","textMd":"oxygen in respiration"},{"key":"C","textMd":"soil in pollination"},{"key":"D","textMd":"wind in seed dispersal GigaLearn | Science practice Page 2 <PARSED TEXT FOR PAGE: 3 / 25>"}]', 'A', 'The covered area receives no light, allowing comparison of starch formation.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.040Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_76d23ce7-351', 'q_isc_2085e527-dae', 'WAEC', 'MAIN', '', '', 0, 16, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f1fad637-89d', 'ISC', 'OBJ', NULL, NULL, 'Which of these is a function of the skeleton?', '[{"key":"A","textMd":"Support and protection"},{"key":"B","textMd":"Production of bile"},{"key":"C","textMd":"Filtration of urine"},{"key":"D","textMd":"Absorption of digested food"}]', 'A', 'The skeleton supports the body, protects organs and works with muscles for movement.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.040Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb0c85db-306', 'q_isc_f1fad637-89d', 'WAEC', 'MAIN', '', '', 0, 17, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_d36c82fd-bda', 'ISC', 'OBJ', NULL, NULL, 'Why should a person with diarrhoea take oral rehydration solution?', '[{"key":"A","textMd":"To replace lost water and salts"},{"key":"B","textMd":"To kill every intestinal bacterium"},{"key":"C","textMd":"To stop breathing rapidly"},{"key":"D","textMd":"To increase body fat"}]', 'A', 'ORS replaces water and electrolytes lost through diarrhoea.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.041Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8aba1de1-2ce', 'q_isc_d36c82fd-bda', 'WAEC', 'MAIN', '', '', 0, 18, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_64431758-a6d', 'ISC', 'OBJ', NULL, NULL, 'Which organism is a decomposer?', '[{"key":"A","textMd":"Bacterium"},{"key":"B","textMd":"Grasshopper"},{"key":"C","textMd":"Hawk"},{"key":"D","textMd":"Green plant"}]', 'A', 'Many bacteria break down dead organic matter and recycle nutrients.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.041Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2feba8c-42b', 'q_isc_64431758-a6d', 'WAEC', 'MAIN', '', '', 0, 19, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_781d1973-7a0', 'ISC', 'OBJ', NULL, NULL, 'A seed begins to germinate when it has suitable water, oxygen and', '[{"key":"A","textMd":"temperature"},{"key":"B","textMd":"strong wind"},{"key":"C","textMd":"direct sunlight in every case"},{"key":"D","textMd":"fertiliser only"}]', 'A', 'Water, oxygen and a suitable temperature are the basic conditions for germination.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.041Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e265929c-571', 'q_isc_781d1973-7a0', 'WAEC', 'MAIN', '', '', 0, 20, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_56931205-9f8', 'ISC', 'OBJ', NULL, NULL, 'A learner adds lemon juice to blue litmus paper. What colour should the paper become?', '[{"key":"A","textMd":"Red"},{"key":"B","textMd":"Blue"},{"key":"C","textMd":"Green"},{"key":"D","textMd":"Colourless"}]', 'A', 'Lemon juice is acidic; acids turn blue litmus red.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.041Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1efc9077-77e', 'q_isc_56931205-9f8', 'WAEC', 'MAIN', '', '', 0, 21, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_5a08ba5f-8fe', 'ISC', 'OBJ', NULL, NULL, 'Which method is most suitable for obtaining salt from clean salt solution?', '[{"key":"A","textMd":"Evaporation"},{"key":"B","textMd":"Filtration"},{"key":"C","textMd":"Sieving"},{"key":"D","textMd":"Magnetic separation"}]', 'A', 'Evaporation removes water and leaves dissolved salt behind.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.041Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_23010b47-41b', 'q_isc_5a08ba5f-8fe', 'WAEC', 'MAIN', '', '', 0, 22, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ac4bcbd9-cc7', 'ISC', 'OBJ', NULL, NULL, 'A gas that turns limewater milky is', '[{"key":"A","textMd":"carbon dioxide"},{"key":"B","textMd":"oxygen"},{"key":"C","textMd":"hydrogen"},{"key":"D","textMd":"nitrogen"}]', 'A', 'Carbon dioxide reacts with limewater to form insoluble calcium carbonate.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.042Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5939d760-fcf', 'q_isc_ac4bcbd9-cc7', 'WAEC', 'MAIN', '', '', 0, 23, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f130e920-42c', 'ISC', 'OBJ', NULL, NULL, 'Which particle has a negative electrical charge?', '[{"key":"A","textMd":"Electron"},{"key":"B","textMd":"Proton"},{"key":"C","textMd":"Neutron"},{"key":"D","textMd":"Nucleus"}]', 'A', 'Electrons carry negative charge.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.042Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66676d11-6cd', 'q_isc_f130e920-42c', 'WAEC', 'MAIN', '', '', 0, 24, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_4fce35a2-267', 'ISC', 'OBJ', NULL, NULL, 'Rusting of iron requires oxygen and', '[{"key":"A","textMd":"water"},{"key":"B","textMd":"nitrogen"},{"key":"C","textMd":"carbon dioxide only"},{"key":"D","textMd":"sunlight"}]', 'A', 'Rusting occurs when iron reacts with oxygen in the presence of water.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.042Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1b7801f-88d', 'q_isc_4fce35a2-267', 'WAEC', 'MAIN', '', '', 0, 25, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_857bde54-c08', 'ISC', 'OBJ', NULL, NULL, 'Which change is a chemical change?', '[{"key":"A","textMd":"Burning charcoal"},{"key":"B","textMd":"Melting ice"},{"key":"C","textMd":"Cutting paper"},{"key":"D","textMd":"Dissolving sugar"}]', 'A', 'Burning forms new substances, including carbon dioxide and ash.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.042Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f483330-1a8', 'q_isc_857bde54-c08', 'WAEC', 'MAIN', '', '', 0, 26, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_3bef6062-fd2', 'ISC', 'OBJ', NULL, NULL, 'A mixture of sand and water can be separated by', '[{"key":"A","textMd":"filtration"},{"key":"B","textMd":"distillation"},{"key":"C","textMd":"chromatography"},{"key":"D","textMd":"magnetism"}]', 'A', 'Sand is insoluble and is retained by filter paper.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.042Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bc3dbb62-f30', 'q_isc_3bef6062-fd2', 'WAEC', 'MAIN', '', '', 0, 27, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_de2c0aa7-88d', 'ISC', 'OBJ', NULL, NULL, 'Which substance is an element?', '[{"key":"A","textMd":"Copper"},{"key":"B","textMd":"Air"},{"key":"C","textMd":"Sea water"},{"key":"D","textMd":"Brass"}]', 'A', 'Copper consists of one type of atom and is an element.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.043Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d9e54925-cfc', 'q_isc_de2c0aa7-88d', 'WAEC', 'MAIN', '', '', 0, 28, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7ff721ce-d26', 'ISC', 'OBJ', NULL, NULL, 'The pH of a neutral solution at room temperature is approximately', '[{"key":"A","textMd":"7"},{"key":"B","textMd":"1"},{"key":"C","textMd":"4"},{"key":"D","textMd":"14"}]', 'A', 'A neutral aqueous solution has pH 7 at about 25°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.043Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d53035b9-630', 'q_isc_7ff721ce-d26', 'WAEC', 'MAIN', '', '', 0, 29, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f31bbe19-8c1', 'ISC', 'OBJ', NULL, NULL, 'Which gas is commonly used in fire extinguishers because it does not support combustion?', '[{"key":"A","textMd":"Carbon dioxide"},{"key":"B","textMd":"Oxygen"},{"key":"C","textMd":"Hydrogen"},{"key":"D","textMd":"Chlorine"}]', 'A', 'Carbon dioxide displaces oxygen around the fire and does not support combustion.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.043Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0291550e-dc4', 'q_isc_f31bbe19-8c1', 'WAEC', 'MAIN', '', '', 0, 30, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_4204a25b-fc8', 'ISC', 'OBJ', NULL, NULL, 'A learner dissolves sugar in water. The sugar is the', '[{"key":"A","textMd":"solute"},{"key":"B","textMd":"solvent"},{"key":"C","textMd":"residue"},{"key":"D","textMd":"filtrate"}]', 'A', 'The solute is the substance dissolved; water is the solvent.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.043Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c81d9512-90f', 'q_isc_4204a25b-fc8', 'WAEC', 'MAIN', '', '', 0, 31, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ddd986ef-b05', 'ISC', 'OBJ', NULL, NULL, 'Which process changes a liquid into a gas at the surface below boiling point?', '[{"key":"A","textMd":"Evaporation"},{"key":"B","textMd":"Freezing"},{"key":"C","textMd":"Condensation"},{"key":"D","textMd":"Sublimation"}]', 'A', 'Evaporation occurs at the surface of a liquid at temperatures below its boiling point.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.043Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0e824fab-a75', 'q_isc_ddd986ef-b05', 'WAEC', 'MAIN', '', '', 0, 32, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0a7d8bd3-f38', 'ISC', 'OBJ', NULL, NULL, 'Which of these is a good conductor of electricity?', '[{"key":"A","textMd":"Copper"},{"key":"B","textMd":"Rubber"},{"key":"C","textMd":"Dry wood"},{"key":"D","textMd":"Plastic"}]', 'A', 'Copper has mobile electrons that allow electric current to flow.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.044Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7c85da07-c0f', 'q_isc_0a7d8bd3-f38', 'WAEC', 'MAIN', '', '', 0, 33, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_c7e97c1e-703', 'ISC', 'OBJ', NULL, NULL, 'An atom has 11 protons. Its atomic number is', '[{"key":"A","textMd":"11"},{"key":"B","textMd":"22"},{"key":"C","textMd":"10"},{"key":"D","textMd":"12"}]', 'A', 'Atomic number equals the number of protons.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.044Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2559f54-dfb', 'q_isc_c7e97c1e-703', 'WAEC', 'MAIN', '', '', 0, 34, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_da8b5c59-71a', 'ISC', 'OBJ', NULL, NULL, 'Which material is most suitable for making the handle of a cooking pot?', '[{"key":"A","textMd":"Wood"},{"key":"B","textMd":"Copper"},{"key":"C","textMd":"Aluminium"},{"key":"D","textMd":"Iron"}]', 'A', 'Wood is a poor conductor of heat and helps protect the hand.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.044Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cbc785b3-ee2', 'q_isc_da8b5c59-71a', 'WAEC', 'MAIN', '', '', 0, 35, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_9ae60ec0-5f9', 'ISC', 'OBJ', NULL, NULL, 'A chemical reaction that releases heat to its surroundings is', '[{"key":"A","textMd":"exothermic"},{"key":"B","textMd":"endothermic"},{"key":"C","textMd":"neutralisation only"},{"key":"D","textMd":"reversible only"}]', 'A', 'Exothermic reactions transfer energy to the surroundings as heat.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.044Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c051a94e-fa9', 'q_isc_9ae60ec0-5f9', 'WAEC', 'MAIN', '', '', 0, 36, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_554cc5d3-13c', 'ISC', 'OBJ', NULL, NULL, 'Which method separates coloured dyes in ink?', '[{"key":"A","textMd":"Paper chromatography"},{"key":"B","textMd":"Filtration"},{"key":"C","textMd":"Decantation"},{"key":"D","textMd":"Sieving"}]', 'A', 'Chromatography separates dissolved substances according to their movement through a medium.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.044Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a906e89-6ee', 'q_isc_554cc5d3-13c', 'WAEC', 'MAIN', '', '', 0, 37, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_37e97208-af6', 'ISC', 'OBJ', NULL, NULL, 'What is formed when an acid reacts with a base?', '[{"key":"A","textMd":"Salt and water"},{"key":"B","textMd":"Oxygen and hydrogen"},{"key":"C","textMd":"Carbon and water"},{"key":"D","textMd":"Metal and oxygen"}]', 'A', 'Neutralisation generally produces salt and water.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.045Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a24c6bd9-5a0', 'q_isc_37e97208-af6', 'WAEC', 'MAIN', '', '', 0, 38, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ce3b2986-878', 'ISC', 'OBJ', NULL, NULL, 'Which of the following is a renewable material source?', '[{"key":"A","textMd":"Bamboo grown sustainably"},{"key":"B","textMd":"Petroleum"},{"key":"C","textMd":"Coal"},{"key":"D","textMd":"Natural gas"}]', 'A', 'Bamboo can regrow after harvesting when managed sustainably.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.045Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_df79f327-e68', 'q_isc_ce3b2986-878', 'WAEC', 'MAIN', '', '', 0, 39, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_4260c658-261', 'ISC', 'OBJ', NULL, NULL, 'Why should chemicals in a laboratory never be tasted?', '[{"key":"A","textMd":"They may be poisonous or corrosive"},{"key":"B","textMd":"They are always sweet"},{"key":"C","textMd":"They contain no useful information"},{"key":"D","textMd":"They are all harmless"}]', 'A', 'Tasting unknown chemicals can cause poisoning or injury.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.045Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_72bb7a9f-b3f', 'q_isc_4260c658-261', 'WAEC', 'MAIN', '', '', 0, 40, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7e2441e1-0bf', 'ISC', 'OBJ', NULL, NULL, 'A learner pushes a loaded wheelbarrow. The force that opposes its motion is mainly', '[{"key":"A","textMd":"friction"},{"key":"B","textMd":"magnetism"},{"key":"C","textMd":"upthrust"},{"key":"D","textMd":"electrostatic force"}]', 'A', 'Friction acts between surfaces in contact and opposes relative motion.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.045Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_64085823-d6b', 'q_isc_7e2441e1-0bf', 'WAEC', 'MAIN', '', '', 0, 41, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_789d07b3-4f9', 'ISC', 'OBJ', NULL, NULL, 'The SI unit of force is the', '[{"key":"A","textMd":"newton"},{"key":"B","textMd":"joule"},{"key":"C","textMd":"watt"},{"key":"D","textMd":"pascal"}]', 'A', 'Force is measured in newtons (N).', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.046Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_31799255-9fe', 'q_isc_789d07b3-4f9', 'WAEC', 'MAIN', '', '', 0, 42, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_902f2eda-611', 'ISC', 'OBJ', NULL, NULL, 'A 2 kg object accelerates at 3 m/s². What resultant force acts on it?', '[{"key":"A","textMd":"6 N"},{"key":"B","textMd":"5 N"},{"key":"C","textMd":"1.5 N"},{"key":"D","textMd":"9 N"}]', 'A', 'Newton''s second law: F = ma = 2 × 3 = 6 N.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.046Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2780a23d-b22', 'q_isc_902f2eda-611', 'WAEC', 'MAIN', '', '', 0, 43, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_51dfb4f2-1d5', 'ISC', 'OBJ', NULL, NULL, 'A bulb connected to a cell lights when the circuit is', '[{"key":"A","textMd":"closed"},{"key":"B","textMd":"open"},{"key":"C","textMd":"broken"},{"key":"D","textMd":"without a return path"}]', 'A', 'A closed circuit provides a complete path for current.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.046Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_edb7b9e6-053', 'q_isc_51dfb4f2-1d5', 'WAEC', 'MAIN', '', '', 0, 44, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_42a00030-177', 'ISC', 'OBJ', NULL, NULL, 'Which energy change occurs in an electric fan?', '[{"key":"A","textMd":"Electrical to kinetic"},{"key":"B","textMd":"Chemical to nuclear"},{"key":"C","textMd":"Sound to chemical"},{"key":"D","textMd":"Light to gravitational"}]', 'A', 'The motor converts electrical energy mainly into mechanical movement, with some heat and sound.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.046Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d278c4c2-9dc', 'q_isc_42a00030-177', 'WAEC', 'MAIN', '', '', 0, 45, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0ca19584-86e', 'ISC', 'OBJ', NULL, NULL, 'A stone dropped from a height gains speed because of', '[{"key":"A","textMd":"gravitational force"},{"key":"B","textMd":"friction alone"},{"key":"C","textMd":"magnetic force"},{"key":"D","textMd":"surface tension"}]', 'A', 'Gravity accelerates the stone towards Earth.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.046Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aee5d41c-f87', 'q_isc_0ca19584-86e', 'WAEC', 'MAIN', '', '', 0, 46, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_03f74bb8-ca9', 'ISC', 'OBJ', NULL, NULL, 'Which instrument measures electric current?', '[{"key":"A","textMd":"Ammeter"},{"key":"B","textMd":"Voltmeter"},{"key":"C","textMd":"Thermometer"},{"key":"D","textMd":"Barometer"}]', 'A', 'An ammeter measures current and is connected in series.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.050Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6d807f42-114', 'q_isc_03f74bb8-ca9', 'WAEC', 'MAIN', '', '', 0, 47, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_669beb1a-a05', 'ISC', 'OBJ', NULL, NULL, 'A fuse protects a circuit by', '[{"key":"A","textMd":"melting when current is too large"},{"key":"B","textMd":"increasing voltage"},{"key":"C","textMd":"storing charge"},{"key":"D","textMd":"reducing resistance to zero"}]', 'A', 'Excess current heats and melts the fuse wire, breaking the circuit.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.050Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_185b3475-861', 'q_isc_669beb1a-a05', 'WAEC', 'MAIN', '', '', 0, 48, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0db6f64d-07e', 'ISC', 'OBJ', NULL, NULL, 'The image formed by a plane mirror is', '[{"key":"A","textMd":"virtual and upright"},{"key":"B","textMd":"real and inverted"},{"key":"C","textMd":"always smaller"},{"key":"D","textMd":"always enlarged"}]', 'A', 'A plane mirror forms a virtual, upright image of the same size.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.051Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae2d60d4-c9f', 'q_isc_0db6f64d-07e', 'WAEC', 'MAIN', '', '', 0, 49, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_81334e1d-1b3', 'ISC', 'OBJ', NULL, NULL, 'Heat transfer through a metal spoon placed in hot soup is mainly by', '[{"key":"A","textMd":"conduction"},{"key":"B","textMd":"convection"},{"key":"C","textMd":"radiation"},{"key":"D","textMd":"evaporation"}]', 'A', 'Conduction transfers thermal energy through a material by particle interactions.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.051Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_133089c8-dc0', 'q_isc_81334e1d-1b3', 'WAEC', 'MAIN', '', '', 0, 50, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_fe415f53-a3f', 'ISC', 'OBJ', NULL, NULL, 'A 100 W lamp operates for 2 hours. How much energy does it use?', '[{"key":"A","textMd":"200 Wh"},{"key":"B","textMd":"50 Wh"},{"key":"C","textMd":"100 Wh"},{"key":"D","textMd":"2 Wh"}]', 'A', 'Energy = power × time = 100 W × 2 h = 200 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.051Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_93b83e60-feb', 'q_isc_fe415f53-a3f', 'WAEC', 'MAIN', '', '', 0, 51, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_20f2e37c-e5c', 'ISC', 'OBJ', NULL, NULL, 'Which device changes mechanical energy into electrical energy?', '[{"key":"A","textMd":"Generator"},{"key":"B","textMd":"Electric heater"},{"key":"C","textMd":"Loudspeaker"},{"key":"D","textMd":"Battery charger only"}]', 'A', 'A generator uses motion to induce an electrical output.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.051Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc76f680-4a1', 'q_isc_20f2e37c-e5c', 'WAEC', 'MAIN', '', '', 0, 52, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_645b80d0-ddc', 'ISC', 'OBJ', NULL, NULL, 'The pressure exerted by a force of 100 N over an area of 2 m² is', '[{"key":"A","textMd":"50 Pa"},{"key":"B","textMd":"200 Pa"},{"key":"C","textMd":"102 Pa"},{"key":"D","textMd":"25 Pa"}]', 'A', 'Pressure = force ÷ area = 100 ÷ 2 = 50 Pa.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.051Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_99bc2a70-de6', 'q_isc_645b80d0-ddc', 'WAEC', 'MAIN', '', '', 0, 53, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7d15d4b8-9eb', 'ISC', 'OBJ', NULL, NULL, 'Which colour of visible light has the longest wavelength?', '[{"key":"A","textMd":"Red"},{"key":"B","textMd":"Violet"},{"key":"C","textMd":"Blue"},{"key":"D","textMd":"Green"}]', 'A', 'Red light has the longest wavelength in the visible spectrum.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.051Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d4cbada8-ee4', 'q_isc_7d15d4b8-9eb', 'WAEC', 'MAIN', '', '', 0, 54, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_4a4e7e51-c61', 'ISC', 'OBJ', NULL, NULL, 'A sound cannot travel through', '[{"key":"A","textMd":"a vacuum"},{"key":"B","textMd":"water"},{"key":"C","textMd":"air"},{"key":"D","textMd":"steel"}]', 'A', 'Sound requires a medium and cannot travel through a vacuum.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.052Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d47325b-63a', 'q_isc_4a4e7e51-c61', 'WAEC', 'MAIN', '', '', 0, 55, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0d038eae-1d9', 'ISC', 'OBJ', NULL, NULL, 'A learner sees lightning before hearing thunder because', '[{"key":"A","textMd":"light travels faster than sound"},{"key":"B","textMd":"sound travels faster than light"},{"key":"C","textMd":"thunder occurs later"},{"key":"D","textMd":"light is louder"}]', 'A', 'Light reaches the observer much faster than sound.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.052Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_45d26210-189', 'q_isc_0d038eae-1d9', 'WAEC', 'MAIN', '', '', 0, 56, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_fee525f8-3f9', 'ISC', 'OBJ', NULL, NULL, 'Which simple machine is used in a bottle opener?', '[{"key":"A","textMd":"Lever"},{"key":"B","textMd":"Pulley"},{"key":"C","textMd":"Screw"},{"key":"D","textMd":"Wedge only"}]', 'A', 'A bottle opener acts as a lever to multiply the turning effect of force.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.052Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e63474e4-812', 'q_isc_fee525f8-3f9', 'WAEC', 'MAIN', '', '', 0, 57, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_15d9a9a8-fa4', 'ISC', 'OBJ', NULL, NULL, 'A car travels 150 km in 3 hours. Its average speed is', '[{"key":"A","textMd":"50 km/h"},{"key":"B","textMd":"45 km/h"},{"key":"C","textMd":"60 km/h"},{"key":"D","textMd":"450 km/h"}]', 'A', 'Speed = distance ÷ time = 150 ÷ 3 = 50 km/h.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.052Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e97ceb3e-b32', 'q_isc_15d9a9a8-fa4', 'WAEC', 'MAIN', '', '', 0, 58, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_110933de-165', 'ISC', 'OBJ', NULL, NULL, 'Which energy source produces electricity without burning fuel during operation?', '[{"key":"A","textMd":"Solar photovoltaic panel"},{"key":"B","textMd":"Diesel generator"},{"key":"C","textMd":"Coal power station"},{"key":"D","textMd":"Petrol engine"}]', 'A', 'Solar panels convert sunlight directly into electrical energy.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.052Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_666d3171-76c', 'q_isc_110933de-165', 'WAEC', 'MAIN', '', '', 0, 59, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_b8ded5b4-4f2', 'ISC', 'OBJ', NULL, NULL, 'Why are household electrical appliances connected in parallel?', '[{"key":"A","textMd":"Each can operate independently at the supply voltage"},{"key":"B","textMd":"The current must be zero"},{"key":"C","textMd":"They all share one switch only"},{"key":"D","textMd":"Parallel circuits prevent all faults"}]', 'A', 'Parallel connections allow appliances to be switched independently', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.053Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fdeef405-cfa', 'q_isc_b8ded5b4-4f2', 'WAEC', 'MAIN', '', '', 0, 60, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7021f379-083', 'ISC', 'OBJ', NULL, NULL, 'Which gas is most associated with the enhanced greenhouse effect from human activities?', '[{"key":"A","textMd":"Carbon dioxide"},{"key":"B","textMd":"Argon"},{"key":"C","textMd":"Helium"},{"key":"D","textMd":"Neon"}]', 'A', 'Carbon dioxide from fossil-fuel use and deforestation contributes to increased greenhouse warming.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.053Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f76aa3fb-d25', 'q_isc_7021f379-083', 'WAEC', 'MAIN', '', '', 0, 61, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_075d78f9-986', 'ISC', 'OBJ', NULL, NULL, 'The process by which water vapour forms tiny droplets is', '[{"key":"A","textMd":"condensation"},{"key":"B","textMd":"evaporation"},{"key":"C","textMd":"infiltration"},{"key":"D","textMd":"transpiration"}]', 'A', 'Condensation changes water vapour into liquid droplets.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.053Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2e3a5665-1ad', 'q_isc_075d78f9-986', 'WAEC', 'MAIN', '', '', 0, 62, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_5db20f5a-34a', 'ISC', 'OBJ', NULL, NULL, 'Which soil type generally holds the most water?', '[{"key":"A","textMd":"Clay soil"},{"key":"B","textMd":"Gravel"},{"key":"C","textMd":"Coarse sand"},{"key":"D","textMd":"Rock fragments"}]', 'A', 'Clay has very small particles and retains water, though drainage may be poor.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.053Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_796d29fa-048', 'q_isc_5db20f5a-34a', 'WAEC', 'MAIN', '', '', 0, 63, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_3e2ac4f2-04e', 'ISC', 'OBJ', NULL, NULL, 'A school agriculture project adds compost to soil mainly to', '[{"key":"A","textMd":"improve soil structure and add organic matter"},{"key":"B","textMd":"make all pests disappear"},{"key":"C","textMd":"remove every mineral"},{"key":"D","textMd":"stop plant roots growing"}]', 'A', 'Compost adds organic matter and can improve soil structure and fertility.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.054Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ea91f7b-a32', 'q_isc_3e2ac4f2-04e', 'WAEC', 'MAIN', '', '', 0, 64, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_bafb1533-d42', 'ISC', 'OBJ', NULL, NULL, 'Which practice helps reduce soil erosion on a slope?', '[{"key":"A","textMd":"Contour ploughing"},{"key":"B","textMd":"Burning all vegetation"},{"key":"C","textMd":"Ploughing straight downhill"},{"key":"D","textMd":"Removing ground cover"}]', 'A', 'Contour ploughing slows runoff across a slope.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.054Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c20e00c3-680', 'q_isc_bafb1533-d42', 'WAEC', 'MAIN', '', '', 0, 65, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_5e3960f0-5f4', 'ISC', 'OBJ', NULL, NULL, 'Which is a non-renewable energy resource?', '[{"key":"A","textMd":"Crude oil"},{"key":"B","textMd":"Sunlight"},{"key":"C","textMd":"Wind"},{"key":"D","textMd":"Flowing water"}]', 'A', 'Crude oil forms over geological timescales and is finite.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.054Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83e2ab71-339', 'q_isc_5e3960f0-5f4', 'WAEC', 'MAIN', '', '', 0, 66, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ee9895f3-c27', 'ISC', 'OBJ', NULL, NULL, 'The ozone layer helps protect life by absorbing much of the Sun''s', '[{"key":"A","textMd":"ultraviolet radiation"},{"key":"B","textMd":"visible light"},{"key":"C","textMd":"radio waves"},{"key":"D","textMd":"infrared radiation only"}]', 'A', 'Stratospheric ozone absorbs much harmful ultraviolet radiation.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.054Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0bf970dd-75d', 'q_isc_ee9895f3-c27', 'WAEC', 'MAIN', '', '', 0, 67, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_1b079204-3ea', 'ISC', 'OBJ', NULL, NULL, 'Which activity is most likely to pollute a stream?', '[{"key":"A","textMd":"Discharging untreated waste into it"},{"key":"B","textMd":"Planting trees along its bank"},{"key":"C","textMd":"Collecting litter nearby"},{"key":"D","textMd":"Testing water quality"}]', 'A', 'Untreated waste can introduce pathogens and harmful chemicals.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.055Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_29d032f0-bb2', 'q_isc_1b079204-3ea', 'WAEC', 'MAIN', '', '', 0, 68, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_4b05b4f9-6b3', 'ISC', 'OBJ', NULL, NULL, 'A food chain usually begins with a', '[{"key":"A","textMd":"producer"},{"key":"B","textMd":"carnivore"},{"key":"C","textMd":"decomposer"},{"key":"D","textMd":"parasite"}]', 'A', 'Producers capture energy, usually from sunlight, and make organic food.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.055Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c69da9a8-244', 'q_isc_4b05b4f9-6b3', 'WAEC', 'MAIN', '', '', 0, 69, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ae8a2d73-625', 'ISC', 'OBJ', NULL, NULL, 'Which farming practice helps maintain soil fertility?', '[{"key":"A","textMd":"Crop rotation with legumes"},{"key":"B","textMd":"Continuous cropping without nutrients"},{"key":"C","textMd":"Removing all crop residues"},{"key":"D","textMd":"Frequent burning"}]', 'A', 'Legumes can contribute nitrogen and crop rotation helps manage soil nutrients and pests.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.055Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_685c0c60-5eb', 'q_isc_ae8a2d73-625', 'WAEC', 'MAIN', '', '', 0, 70, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_45de3bbf-89f', 'q_isc_af9c834b-0ba', 'WAEC', 'MAIN', '', '', 0, 71, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_fcc5fc40-624', 'ISC', 'OBJ', NULL, NULL, 'The instrument used to measure rainfall is a', '[{"key":"A","textMd":"rain gauge"},{"key":"B","textMd":"anemometer"},{"key":"C","textMd":"barometer"},{"key":"D","textMd":"thermometer"}]', 'A', 'A rain gauge collects and measures precipitation.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.056Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_436e905f-f37', 'q_isc_fcc5fc40-624', 'WAEC', 'MAIN', '', '', 0, 72, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_4f42358c-fe9', 'ISC', 'OBJ', NULL, NULL, 'Which of these is a vector of disease?', '[{"key":"A","textMd":"Mosquito"},{"key":"B","textMd":"Mango tree"},{"key":"C","textMd":"Earthworm only"},{"key":"D","textMd":"Maize plant"}]', 'A', 'Mosquitoes transmit pathogens such as malaria parasites.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.056Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c097ae7-212', 'q_isc_4f42358c-fe9', 'WAEC', 'MAIN', '', '', 0, 73, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_94cb0abe-fe7', 'ISC', 'OBJ', NULL, NULL, 'Deforestation can increase flooding because it', '[{"key":"A","textMd":"reduces interception and increases surface runoff"},{"key":"B","textMd":"increases root binding"},{"key":"C","textMd":"stops rainfall"},{"key":"D","textMd":"makes soil absorb unlimited water"}]', 'A', 'Fewer trees mean less interception and often more rapid runoff and', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.056Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_395e9977-cd2', 'q_isc_94cb0abe-fe7', 'WAEC', 'MAIN', '', '', 0, 74, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_45d0f6b2-a0e', 'ISC', 'OBJ', NULL, NULL, 'Which waste item is biodegradable?', '[{"key":"A","textMd":"Banana peel"},{"key":"B","textMd":"Glass bottle"},{"key":"C","textMd":"Aluminium can"},{"key":"D","textMd":"Plastic bag"}]', 'A', 'A banana peel can be decomposed by microorganisms.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.056Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ef752595-3b9', 'q_isc_45d0f6b2-a0e', 'WAEC', 'MAIN', '', '', 0, 75, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_354a083b-c20', 'ISC', 'OBJ', NULL, NULL, 'A local development group separates bottles, cans and food scraps before disposal. This is an example of', '[{"key":"A","textMd":"waste sorting"},{"key":"B","textMd":"open burning"},{"key":"C","textMd":"land reclamation"},{"key":"D","textMd":"overgrazing"}]', 'A', 'Waste sorting makes recycling and appropriate organic waste treatment easier.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.057Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c3f063d7-00d', 'q_isc_354a083b-c20', 'WAEC', 'MAIN', '', '', 0, 76, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_3eac2b0c-f1b', 'ISC', 'OBJ', NULL, NULL, 'Which natural event is measured using the Richter or moment magnitude scale?', '[{"key":"A","textMd":"Earthquake"},{"key":"B","textMd":"Drought"},{"key":"C","textMd":"Flood"},{"key":"D","textMd":"Thunderstorm"}]', 'A', 'Magnitude scales describe the size of earthquakes.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.057Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f2a50df-2dd', 'q_isc_3eac2b0c-f1b', 'WAEC', 'MAIN', '', '', 0, 77, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_2349575f-7c8', 'ISC', 'OBJ', NULL, NULL, 'The main source of energy driving the water cycle is', '[{"key":"A","textMd":"the Sun"},{"key":"B","textMd":"the Moon"},{"key":"C","textMd":"Earth''s core"},{"key":"D","textMd":"ocean salt"}]', 'A', 'Solar energy causes evaporation and drives much of the water cycle.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.057Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f198bec-3f4', 'q_isc_2349575f-7c8', 'WAEC', 'MAIN', '', '', 0, 78, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_1cd35940-902', 'ISC', 'OBJ', NULL, NULL, 'Which action conserves biodiversity?', '[{"key":"A","textMd":"Protecting natural habitats"},{"key":"B","textMd":"Hunting endangered species"},{"key":"C","textMd":"Draining wetlands"},{"key":"D","textMd":"Introducing invasive species"}]', 'A', 'Habitat protection helps preserve species and ecological relationships.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.057Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0c5a1fe-62f', 'q_isc_1cd35940-902', 'WAEC', 'MAIN', '', '', 0, 79, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_6e9aba79-b92', 'ISC', 'OBJ', NULL, NULL, 'A school agriculture project tests soil pH before applying lime. Why?', '[{"key":"A","textMd":"To determine whether the soil is too acidic"},{"key":"B","textMd":"To measure soil temperature"},{"key":"C","textMd":"To count earthworms"},{"key":"D","textMd":"To find wind speed"}]', 'A', 'Soil pH indicates acidity; lime can raise pH in acidic soils.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.058Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad2f6ea3-11e', 'q_isc_6e9aba79-b92', 'WAEC', 'MAIN', '', '', 0, 80, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_427aeda9-d82', 'ISC', 'OBJ', NULL, NULL, 'In an experiment, the factor deliberately changed by the learner is the', '[{"key":"A","textMd":"independent variable"},{"key":"B","textMd":"dependent variable"},{"key":"C","textMd":"controlled variable"},{"key":"D","textMd":"conclusion"}]', 'A', 'The independent variable is the factor deliberately changed.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.058Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_760adbe3-1c7', 'q_isc_427aeda9-d82', 'WAEC', 'MAIN', '', '', 0, 81, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_bddf08c4-b3c', 'ISC', 'OBJ', NULL, NULL, 'A learner repeats an experiment three times. The main reason is to', '[{"key":"A","textMd":"improve reliability"},{"key":"B","textMd":"change the hypothesis"},{"key":"C","textMd":"remove the need for measurements"},{"key":"D","textMd":"guarantee the expected result"}]', 'A', 'Repeats help identify unusual results and improve reliability.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.058Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4bf47ef-b94', 'q_isc_bddf08c4-b3c', 'WAEC', 'MAIN', '', '', 0, 82, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_3faa9036-623', 'ISC', 'OBJ', NULL, NULL, 'Which is the safest action when a chemical splashes into the eye?', '[{"key":"A","textMd":"Rinse immediately with plenty of clean running water and alert the teacher"},{"key":"B","textMd":"Rub the eye"},{"key":"C","textMd":"Wait until the lesson ends"},{"key":"D","textMd":"Apply an unknown chemical"}]', 'A', 'Immediate flushing and adult/medical', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.058Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d055fe87-9a9', 'q_isc_3faa9036-623', 'WAEC', 'MAIN', '', '', 0, 83, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f3867598-f88', 'ISC', 'OBJ', NULL, NULL, 'A fair test requires other relevant factors to be', '[{"key":"A","textMd":"kept constant"},{"key":"B","textMd":"changed at random"},{"key":"C","textMd":"hidden from the observer"},{"key":"D","textMd":"ignored"}]', 'A', 'Control variables are kept constant so the effect of the independent variable can be assessed.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.058Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de8e3880-0c9', 'q_isc_f3867598-f88', 'WAEC', 'MAIN', '', '', 0, 84, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_6064589f-7f9', 'ISC', 'OBJ', NULL, NULL, 'Which instrument is best for measuring the mass of a small object?', '[{"key":"A","textMd":"Balance"},{"key":"B","textMd":"Measuring cylinder"},{"key":"C","textMd":"Thermometer"},{"key":"D","textMd":"Stopwatch"}]', 'A', 'A balance measures mass.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.059Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_63a7321e-cf2', 'q_isc_6064589f-7f9', 'WAEC', 'MAIN', '', '', 0, 85, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e3d87d46-266', 'ISC', 'OBJ', NULL, NULL, 'A hypothesis is best described as', '[{"key":"A","textMd":"a testable proposed explanation"},{"key":"B","textMd":"a final proven law"},{"key":"C","textMd":"a list of apparatus"},{"key":"D","textMd":"an opinion that cannot be tested"}]', 'A', 'A hypothesis is a proposed explanation that can be tested by investigation.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.059Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_49979cfe-199', 'q_isc_e3d87d46-266', 'WAEC', 'MAIN', '', '', 0, 86, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_460ac0ce-6fe', 'ISC', 'OBJ', NULL, NULL, 'Why should a measuring cylinder be read at eye level?', '[{"key":"A","textMd":"To reduce parallax error"},{"key":"B","textMd":"To increase the liquid volume"},{"key":"C","textMd":"To change the meniscus"},{"key":"D","textMd":"To make the cylinder heavier"}]', 'A', 'Eye-level reading reduces parallax error.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.059Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_61b4ec4b-4f8', 'q_isc_460ac0ce-6fe', 'WAEC', 'MAIN', '', '', 0, 87, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_25d23bdf-7b7', 'ISC', 'OBJ', NULL, NULL, 'Which item is personal protective equipment in a science laboratory?', '[{"key":"A","textMd":"Safety goggles"},{"key":"B","textMd":"Mobile phone"},{"key":"C","textMd":"Food container"},{"key":"D","textMd":"Earphones"}]', 'A', 'Safety goggles protect the eyes from splashes and particles.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.059Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_96b6de15-6d9', 'q_isc_25d23bdf-7b7', 'WAEC', 'MAIN', '', '', 0, 88, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_133c4305-724', 'ISC', 'OBJ', NULL, NULL, 'A learner records results in a table with headings and units. This improves', '[{"key":"A","textMd":"clarity and communication"},{"key":"B","textMd":"the speed of chemical reaction"},{"key":"C","textMd":"the mass of the sample"},{"key":"D","textMd":"the room temperature"}]', 'A', 'Clear tables make measurements understandable and easier to compare.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.060Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_76639a0b-b5f', 'q_isc_133c4305-724', 'WAEC', 'MAIN', '', '', 0, 89, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_b8e0714b-683', 'ISC', 'OBJ', NULL, NULL, 'Which statement is a scientific observation?', '[{"key":"A","textMd":"The solution turned blue"},{"key":"B","textMd":"The solution is beautiful"},{"key":"C","textMd":"The experiment was boring"},{"key":"D","textMd":"The result must be wrong"}]', 'A', 'A colour change is directly observed; the other statements are opinions or unsupported', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.060Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aec60f48-1cf', 'q_isc_b8e0714b-683', 'WAEC', 'MAIN', '', '', 0, 90, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_35a543da-b28', 'ISC', 'OBJ', NULL, NULL, 'A thermometer reads 28°C. What physical quantity is being measured?', '[{"key":"A","textMd":"Temperature"},{"key":"B","textMd":"Mass"},{"key":"C","textMd":"Force"},{"key":"D","textMd":"Current"}]', 'A', 'A thermometer measures temperature.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.060Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9babe49d-98f', 'q_isc_35a543da-b28', 'WAEC', 'MAIN', '', '', 0, 91, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_35ce7e5c-3cf', 'ISC', 'OBJ', NULL, NULL, 'Why should broken glass be reported immediately?', '[{"key":"A","textMd":"It can cause cuts and contamination"},{"key":"B","textMd":"It improves the experiment"},{"key":"C","textMd":"It is always harmless"},{"key":"D","textMd":"It makes the floor easier to clean"}]', 'A', 'Broken glass presents injury and contamination hazards.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.060Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_889d8dc9-c89', 'q_isc_35ce7e5c-3cf', 'WAEC', 'MAIN', '', '', 0, 92, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f495ace9-74e', 'ISC', 'OBJ', NULL, NULL, 'A learner compares plant growth under different light levels. Which variable should be measured as the outcome?', '[{"key":"A","textMd":"Plant growth"},{"key":"B","textMd":"Type of ruler used"},{"key":"C","textMd":"Colour of the pot if controlled"},{"key":"D","textMd":"Time of day if controlled"}]', 'A', 'Plant growth is the dependent variable being investigated.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.061Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eba04b1c-d9f', 'q_isc_f495ace9-74e', 'WAEC', 'MAIN', '', '', 0, 93, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7b9e8747-7c1', 'ISC', 'OBJ', NULL, NULL, 'Which source is most appropriate for checking a scientific claim about a public health issue?', '[{"key":"A","textMd":"A credible health authority or peer-reviewed scientific source"},{"key":"B","textMd":"An anonymous forwarded message"},{"key":"C","textMd":"An advert with no evidence"},{"key":"D","textMd":"A rumour from a chat group"}]', 'A', 'Reliable scientific and public-health sources provide', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.061Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a434da67-422', 'q_isc_7b9e8747-7c1', 'WAEC', 'MAIN', '', '', 0, 94, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_8e91badc-9dc', 'ISC', 'OBJ', NULL, NULL, 'A computer sensor records temperature every minute. This is useful because it', '[{"key":"A","textMd":"collects repeated measurements over time"},{"key":"B","textMd":"removes all measurement error"},{"key":"C","textMd":"proves a cause without a test"},{"key":"D","textMd":"makes temperature constant"}]', 'A', 'Repeated readings reveal patterns and changes over time.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.061Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_29ad0eb4-730', 'q_isc_8e91badc-9dc', 'WAEC', 'MAIN', '', '', 0, 95, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_a9a972f5-d77', 'ISC', 'OBJ', NULL, NULL, 'Which action is appropriate before using an electrical appliance in a practical lesson?', '[{"key":"A","textMd":"Check the cord and plug for damage"},{"key":"B","textMd":"Touch bare wires"},{"key":"C","textMd":"Use it with wet hands"},{"key":"D","textMd":"Overload the socket"}]', 'A', 'Checking equipment and keeping hands dry reduces electrical risk.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.061Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98e3ceb4-54f', 'q_isc_a9a972f5-d77', 'WAEC', 'MAIN', '', '', 0, 96, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_6735d843-5c6', 'ISC', 'OBJ', NULL, NULL, 'A learner changes both the amount of fertiliser and the amount of water in one test. Why is the conclusion difficult?', '[{"key":"A","textMd":"The effect of each factor cannot be separated"},{"key":"B","textMd":"The plants will never grow"},{"key":"C","textMd":"The experiment has no dependent variable"},{"key":"D","textMd":"The soil becomes an element"}]', 'A', 'Changing two factors together makes it hard to identify which caused the', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.062Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c62c1119-b0b', 'q_isc_6735d843-5c6', 'WAEC', 'MAIN', '', '', 0, 97, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_98040460-297', 'ISC', 'OBJ', NULL, NULL, 'Which is an example of data that are quantitative?', '[{"key":"A","textMd":"A seedling is 12 cm tall"},{"key":"B","textMd":"The seedling looks healthy"},{"key":"C","textMd":"The leaves are dark green"},{"key":"D","textMd":"The plant smells fresh"}]', 'A', 'A length of 12 cm is a numerical measurement.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.062Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71257619-40c', 'q_isc_98040460-297', 'WAEC', 'MAIN', '', '', 0, 98, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_5bb00998-9d4', 'ISC', 'OBJ', NULL, NULL, 'Why should a science report distinguish results from conclusions?', '[{"key":"A","textMd":"Results are observations; conclusions interpret them"},{"key":"B","textMd":"They mean exactly the same thing"},{"key":"C","textMd":"Conclusions must be GigaLearn | Science practice Page 7 <PARSED TEXT FOR PAGE: 8 / 25> written first"},{"key":"D","textMd":"Results are always opinions"}]', 'A', 'Results record what was found; conclusions explain what the', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.062Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_28666fa5-d0f', 'q_isc_5bb00998-9d4', 'WAEC', 'MAIN', '', '', 0, 99, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e01c4e69-79e', 'ISC', 'OBJ', NULL, NULL, 'Which action best reduces the spread of infection in a crowded classroom?', '[{"key":"A","textMd":"Cover coughs and practise hand hygiene"},{"key":"B","textMd":"Share drinking cups"},{"key":"C","textMd":"Ignore symptoms"},{"key":"D","textMd":"Keep waste uncovered"}]', 'A', 'Respiratory etiquette and hand hygiene reduce transmission opportunities.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.062Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_692ea047-992', 'q_isc_e01c4e69-79e', 'WAEC', 'MAIN', '', '', 0, 100, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_4e2e412f-f90', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 4 g and its volume as 4 cm³. Calculate its density.', '[{"key":"A","textMd":"1.0"},{"key":"B","textMd":"2.0"},{"key":"C","textMd":"0"},{"key":"D","textMd":"3.0"}]', 'A', 'Density = mass ÷ volume = 4 ÷ 4 = 1 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.062Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19c8f1b3-0aa', 'q_isc_4e2e412f-f90', 'WAEC', 'MAIN', '', '', 0, 101, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_2fde71ae-776', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 6 metres in 4 seconds. Find its average speed.', '[{"key":"A","textMd":"1.5"},{"key":"B","textMd":"3.5"},{"key":"C","textMd":"0.5"},{"key":"D","textMd":"5.5"}]', 'A', 'Speed = distance ÷ time = 6 ÷ 4 = 1.5 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.062Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15f5bf5f-a92', 'q_isc_2fde71ae-776', 'WAEC', 'MAIN', '', '', 0, 102, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_046770f5-f56', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 6 V and a current of 3 A. Calculate the electrical power.', '[{"key":"A","textMd":"18"},{"key":"B","textMd":"24"},{"key":"C","textMd":"15"},{"key":"D","textMd":"36"}]', 'A', 'Power P = VI = 6 × 3 = 18 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.062Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_004e3dcb-1da', 'q_isc_046770f5-f56', 'WAEC', 'MAIN', '', '', 0, 103, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_fd7fa0ce-70a', 'ISC', 'OBJ', NULL, NULL, 'A 300 W appliance operates for 2 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"600"},{"key":"B","textMd":"900"},{"key":"C","textMd":"598"},{"key":"D","textMd":"302"}]', 'A', 'Energy = power × time = 300 × 2 = 600 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.063Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c9ff9b66-a0c', 'q_isc_fd7fa0ce-70a', 'WAEC', 'MAIN', '', '', 0, 104, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f2003c2f-d53', 'ISC', 'OBJ', NULL, NULL, 'A force of 5 N moves an object through 5 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"25"},{"key":"B","textMd":"30"},{"key":"C","textMd":"20"},{"key":"D","textMd":"10"}]', 'A', 'Work done = force × distance = 5 × 5 = 25 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.063Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae9b43d3-ab7', 'q_isc_f2003c2f-d53', 'WAEC', 'MAIN', '', '', 0, 105, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_8b165e8a-234', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 30°C and is warmed by 5°C. What is its final temperature?', '[{"key":"A","textMd":"35"},{"key":"B","textMd":"30"},{"key":"C","textMd":"40"},{"key":"D","textMd":"25"}]', 'A', 'Final temperature = 30 + 5 = 35°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.063Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_038df563-603', 'q_isc_8b165e8a-234', 'WAEC', 'MAIN', '', '', 0, 106, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_26fd69dd-8d0', 'ISC', 'OBJ', NULL, NULL, 'A landscape-design project includes a circular pond has radius 2 m. Calculate its surface area using π = 3.14.', '[{"key":"A","textMd":"12.56"},{"key":"B","textMd":"6.28"},{"key":"C","textMd":"22.56"},{"key":"D","textMd":"16.560000000000002"}]', 'A', 'Area = πr² = 3.14 × 2² = 12.56 m².', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.063Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_035820ac-11e', 'q_isc_26fd69dd-8d0', 'WAEC', 'MAIN', '', '', 0, 107, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_16522371-ddf', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 40 respondents. 10% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"0.4"},{"key":"B","textMd":"2.4"},{"key":"C","textMd":"0"},{"key":"D","textMd":"5.4"}]', 'A', '10% of 40 = 10/100 × 40 = 0.4.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.063Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d431b73e-53a', 'q_isc_16522371-ddf', 'WAEC', 'MAIN', '', '', 0, 108, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_21fbc00a-ba3', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 4 W for 3 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"12"},{"key":"B","textMd":"16"},{"key":"C","textMd":"9"},{"key":"D","textMd":"7"}]', 'A', 'Energy = power × time = 4 × 3 = 12 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.063Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c73029c4-9ad', 'q_isc_21fbc00a-ba3', 'WAEC', 'MAIN', '', '', 0, 109, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_14bbec52-ff2', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 2 g and its volume as 2 cm³. Calculate its density.', '[{"key":"A","textMd":"1.0"},{"key":"B","textMd":"2.0"},{"key":"C","textMd":"0"},{"key":"D","textMd":"3.0"}]', 'A', 'Density = mass ÷ volume = 2 ÷ 2 = 1 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.063Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb3a49ac-7be', 'q_isc_14bbec52-ff2', 'WAEC', 'MAIN', '', '', 0, 110, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_a556b97c-372', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 15 metres in 4 seconds. Find its average speed.', '[{"key":"A","textMd":"3.75"},{"key":"B","textMd":"5.75"},{"key":"C","textMd":"2.75"},{"key":"D","textMd":"7.75"}]', 'A', 'Speed = distance ÷ time = 15 ÷ 4 = 3.75 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.064Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b203dc30-4c2', 'q_isc_a556b97c-372', 'WAEC', 'MAIN', '', '', 0, 111, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f5cee4c7-18a', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 8 V and a current of 5 A. Calculate the electrical power.', '[{"key":"A","textMd":"40"},{"key":"B","textMd":"48"},{"key":"C","textMd":"35"},{"key":"D","textMd":"80"}]', 'A', 'Power P = VI = 8 × 5 = 40 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.064Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_593daa6f-cf6', 'q_isc_f5cee4c7-18a', 'WAEC', 'MAIN', '', '', 0, 112, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_44d983b6-101', 'ISC', 'OBJ', NULL, NULL, 'A 200 W appliance operates for 4 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"800"},{"key":"B","textMd":"1000"},{"key":"C","textMd":"796"},{"key":"D","textMd":"204"}]', 'A', 'Energy = power × time = 200 × 4 = 800 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.064Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be273cbe-6a1', 'q_isc_44d983b6-101', 'WAEC', 'MAIN', '', '', 0, 113, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_582f3b76-914', 'ISC', 'OBJ', NULL, NULL, 'A force of 4 N moves an object through 5 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"20"},{"key":"B","textMd":"24"},{"key":"C","textMd":"15"},{"key":"D","textMd":"9"}]', 'A', 'Work done = force × distance = 4 × 5 = 20 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.064Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6358f98e-a54', 'q_isc_582f3b76-914', 'WAEC', 'MAIN', '', '', 0, 114, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_4b561701-a47', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 45°C and is warmed by 2°C. What is its final temperature?', '[{"key":"A","textMd":"47"},{"key":"B","textMd":"45"},{"key":"C","textMd":"49"},{"key":"D","textMd":"43"}]', 'A', 'Final temperature = 45 + 2 = 47°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.064Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb337133-787', 'q_isc_4b561701-a47', 'WAEC', 'MAIN', '', '', 0, 115, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_8c0fa7ba-98a', 'ISC', 'OBJ', NULL, NULL, 'A landscape-design project includes a circular pond has radius 5 m. Calculate its surface area using π = 3.14.', '[{"key":"A","textMd":"78.5"},{"key":"B","textMd":"31.4"},{"key":"C","textMd":"39.25"},{"key":"D","textMd":"88.5"}]', 'A', 'Area = πr² = 3.14 × 5² = 78.5 m².', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.064Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c73c49ff-3a9', 'q_isc_8c0fa7ba-98a', 'WAEC', 'MAIN', '', '', 0, 116, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f6197d2d-74b', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 60 respondents. 30% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"1.8"},{"key":"B","textMd":"3.8"},{"key":"C","textMd":"0.8"},{"key":"D","textMd":"6.8"}]', 'A', '30% of 60 = 30/100 × 60 = 1.8.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.064Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_79368e78-652', 'q_isc_f6197d2d-74b', 'WAEC', 'MAIN', '', '', 0, 117, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_29852f86-f6b', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 5 W for 2 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"10"},{"key":"B","textMd":"15"},{"key":"C","textMd":"8"},{"key":"D","textMd":"7"}]', 'A', 'Energy = power × time = 5 × 2 = 10 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.064Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_271b0922-81b', 'q_isc_29852f86-f6b', 'WAEC', 'MAIN', '', '', 0, 118, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_898426bc-d24', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 6 g and its volume as 4 cm³. Calculate its density.', '[{"key":"A","textMd":"1.5"},{"key":"B","textMd":"2.5"},{"key":"C","textMd":"0.5"},{"key":"D","textMd":"3.5"}]', 'A', 'Density = mass ÷ volume = 6 ÷ 4 = 1.5 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.065Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0e03e87a-9ab', 'q_isc_898426bc-d24', 'WAEC', 'MAIN', '', '', 0, 119, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_5e05ef68-68f', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 6 metres in 3 seconds. Find its average speed.', '[{"key":"A","textMd":"2.0"},{"key":"B","textMd":"4.0"},{"key":"C","textMd":"1.0"},{"key":"D","textMd":"6.0"}]', 'A', 'Speed = distance ÷ time = 6 ÷ 3 = 2 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.065Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_39238cfc-c62', 'q_isc_5e05ef68-68f', 'WAEC', 'MAIN', '', '', 0, 120, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7dbb0591-db4', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 4 V and a current of 3 A. Calculate the electrical power.', '[{"key":"A","textMd":"12"},{"key":"B","textMd":"16"},{"key":"C","textMd":"9"},{"key":"D","textMd":"24"}]', 'A', 'Power P = VI = 4 × 3 = 12 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.065Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db7ec628-6b7', 'q_isc_7dbb0591-db4', 'WAEC', 'MAIN', '', '', 0, 121, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_73bdfff3-76d', 'q_isc_fd7fa0ce-70a', 'WAEC', 'MAIN', '', '', 0, 122, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_70465ba4-b62', 'ISC', 'OBJ', NULL, NULL, 'A force of 2 N moves an object through 6 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"12"},{"key":"B","textMd":"14"},{"key":"C","textMd":"6"},{"key":"D","textMd":"8"}]', 'A', 'Work done = force × distance = 2 × 6 = 12 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.065Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1979a5e7-bba', 'q_isc_70465ba4-b62', 'WAEC', 'MAIN', '', '', 0, 123, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_459940d4-de7', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 25°C and is warmed by 2°C. What is its final temperature?', '[{"key":"A","textMd":"27"},{"key":"B","textMd":"25"},{"key":"C","textMd":"29"},{"key":"D","textMd":"23"}]', 'A', 'Final temperature = 25 + 2 = 27°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.065Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_668228d7-02f', 'q_isc_459940d4-de7', 'WAEC', 'MAIN', '', '', 0, 124, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_12b3f1e0-acd', 'ISC', 'OBJ', NULL, NULL, 'A landscape-design project includes a circular pond has radius 4 m. Calculate its surface area using π = 3.14.', '[{"key":"A","textMd":"50.24"},{"key":"B","textMd":"25.12"},{"key":"C","textMd":"60.24"},{"key":"D","textMd":"54.24"}]', 'A', 'Area = πr² = 3.14 × 4² = 50.24 m².', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.065Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_375801dd-811', 'q_isc_12b3f1e0-acd', 'WAEC', 'MAIN', '', '', 0, 125, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_885c0520-91f', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 40 respondents. 30% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"1.2"},{"key":"B","textMd":"3.2"},{"key":"C","textMd":"0.19999999999999996"},{"key":"D","textMd":"6.2"}]', 'A', '30% of 40 = 30/100 × 40 = 1.2.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.065Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_27f1a567-048', 'q_isc_885c0520-91f', 'WAEC', 'MAIN', '', '', 0, 126, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_8041a85b-1b5', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 5 W for 5 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"25"},{"key":"B","textMd":"30"},{"key":"C","textMd":"20"},{"key":"D","textMd":"10"}]', 'A', 'Energy = power × time = 5 × 5 = 25 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.065Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4bee0b54-393', 'q_isc_8041a85b-1b5', 'WAEC', 'MAIN', '', '', 0, 127, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f4f34db1-fd4', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 4 g and its volume as 5 cm³. Calculate its density.', '[{"key":"A","textMd":"0.8"},{"key":"B","textMd":"1.8"},{"key":"C","textMd":"0"},{"key":"D","textMd":"2.8"}]', 'A', 'Density = mass ÷ volume = 4 ÷ 5 = 0.8 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.066Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4aa85c28-78a', 'q_isc_f4f34db1-fd4', 'WAEC', 'MAIN', '', '', 0, 128, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ddcf536a-d09', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 18 metres in 4 seconds. Find its average speed.', '[{"key":"A","textMd":"4.5"},{"key":"B","textMd":"6.5"},{"key":"C","textMd":"3.5"},{"key":"D","textMd":"8.5"}]', 'A', 'Speed = distance ÷ time = 18 ÷ 4 = 4.5 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.066Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4602ecba-495', 'q_isc_ddcf536a-d09', 'WAEC', 'MAIN', '', '', 0, 129, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7486a464-5bd', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 12 V and a current of 1 A. Calculate the electrical power.', '[{"key":"A","textMd":"12"},{"key":"B","textMd":"24"},{"key":"C","textMd":"11"},{"key":"D","textMd":"16"}]', 'A', 'Power P = VI = 12 × 1 = 12 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.066Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d71c5f1d-271', 'q_isc_7486a464-5bd', 'WAEC', 'MAIN', '', '', 0, 130, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_720b9885-9ef', 'ISC', 'OBJ', NULL, NULL, 'A 200 W appliance operates for 3 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"600"},{"key":"B","textMd":"800"},{"key":"C","textMd":"597"},{"key":"D","textMd":"203"}]', 'A', 'Energy = power × time = 200 × 3 = 600 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.066Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4499100-29a', 'q_isc_720b9885-9ef', 'WAEC', 'MAIN', '', '', 0, 131, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0fc7f983-7f0', 'ISC', 'OBJ', NULL, NULL, 'A force of 3 N moves an object through 2 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"6"},{"key":"B","textMd":"9"},{"key":"C","textMd":"4"},{"key":"D","textMd":"5"}]', 'A', 'Work done = force × distance = 3 × 2 = 6 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.066Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bef3221a-611', 'q_isc_0fc7f983-7f0', 'WAEC', 'MAIN', '', '', 0, 132, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7cfac015-b08', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 30°C and is warmed by 6°C. What is its final temperature?', '[{"key":"A","textMd":"36"},{"key":"B","textMd":"30"},{"key":"C","textMd":"42"},{"key":"D","textMd":"24"}]', 'A', 'Final temperature = 30 + 6 = 36°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.066Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9d623b55-dba', 'q_isc_7cfac015-b08', 'WAEC', 'MAIN', '', '', 0, 133, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_cb910ca1-b6c', 'ISC', 'OBJ', NULL, NULL, 'A landscape-design project includes a circular pond has radius 8 m. Calculate its surface area using π = 3.14.', '[{"key":"A","textMd":"200.96"},{"key":"B","textMd":"50.24"},{"key":"C","textMd":"100.48"},{"key":"D","textMd":"210.96"}]', 'A', 'Area = πr² = 3.14 × 8² = 200.96 m².', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.066Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_255f96db-adf', 'q_isc_cb910ca1-b6c', 'WAEC', 'MAIN', '', '', 0, 134, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_78e1b1f9-b66', 'q_isc_f6197d2d-74b', 'WAEC', 'MAIN', '', '', 0, 135, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0ebaabad-5c7', 'ISC', 'OBJ', NULL, NULL, 'A refrigerator cools a container from 25°C to 15°C. By how many degrees did the temperature fall?', '[{"key":"A","textMd":"10"},{"key":"B","textMd":"5"},{"key":"C","textMd":"15"},{"key":"D","textMd":"20"}]', 'C', 'Temperature fall = 25 − 15 = 10°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.067Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce8e0e3b-d66', 'q_isc_0ebaabad-5c7', 'WAEC', 'MAIN', '', '', 0, 136, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_82e998b2-88f', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 3 W for 5 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"15"},{"key":"B","textMd":"18"},{"key":"C","textMd":"10"},{"key":"D","textMd":"8"}]', 'A', 'Energy = power × time = 3 × 5 = 15 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.067Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_49b56d31-bac', 'q_isc_82e998b2-88f', 'WAEC', 'MAIN', '', '', 0, 137, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_6992f402-b9d', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 4 g and its volume as 1 cm³. Calculate its density.', '[{"key":"A","textMd":"4.0"},{"key":"B","textMd":"5.0"},{"key":"C","textMd":"3.0"},{"key":"D","textMd":"6.0"}]', 'A', 'Density = mass ÷ volume = 4 ÷ 1 = 4 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.067Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1a1d06c-9c1', 'q_isc_6992f402-b9d', 'WAEC', 'MAIN', '', '', 0, 138, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_42e68293-73b', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 20 metres in 3 seconds. Find its average speed.', '[{"key":"A","textMd":"6.666666666666667"},{"key":"B","textMd":"8.666666666666668"},{"key":"C","textMd":"5.666666666666667"},{"key":"D","textMd":"10.666666666666668"}]', 'A', 'Speed = distance ÷ time = 20 ÷ 3 = 6.66667 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.067Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2d0617f-e50', 'q_isc_42e68293-73b', 'WAEC', 'MAIN', '', '', 0, 139, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a9695448-264', 'q_isc_046770f5-f56', 'WAEC', 'MAIN', '', '', 0, 140, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1fd1e4e4-cba', 'q_isc_44d983b6-101', 'WAEC', 'MAIN', '', '', 0, 141, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_bc4d8f4e-68b', 'ISC', 'OBJ', NULL, NULL, 'A force of 8 N moves an object through 6 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"48"},{"key":"B","textMd":"56"},{"key":"C","textMd":"42"},{"key":"D","textMd":"14"}]', 'A', 'Work done = force × distance = 8 × 6 = 48 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.067Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e7672381-470', 'q_isc_bc4d8f4e-68b', 'WAEC', 'MAIN', '', '', 0, 142, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_44b19d5e-5eb', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 45°C and is warmed by 5°C. What is its final temperature?', '[{"key":"A","textMd":"50"},{"key":"B","textMd":"45"},{"key":"C","textMd":"55"},{"key":"D","textMd":"40"}]', 'A', 'Final temperature = 45 + 5 = 50°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.067Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b79817c-85b', 'q_isc_44b19d5e-5eb', 'WAEC', 'MAIN', '', '', 0, 143, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_8279a904-2cb', 'ISC', 'OBJ', NULL, NULL, 'A landscape-design project includes a circular pond has radius 6 m. Calculate its surface area using π = 3.14.', '[{"key":"A","textMd":"113.04"},{"key":"B","textMd":"37.68"},{"key":"C","textMd":"56.52"},{"key":"D","textMd":"123.04"}]', 'A', 'Area = πr² = 3.14 × 6² = 113.04 m².', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.067Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed7a7921-cf8', 'q_isc_8279a904-2cb', 'WAEC', 'MAIN', '', '', 0, 144, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_6715e6a3-598', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 50 respondents. 20% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"1.0"},{"key":"B","textMd":"3.0"},{"key":"C","textMd":"0"},{"key":"D","textMd":"6.0"}]', 'A', '20% of 50 = 20/100 × 50 = 1.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.068Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a962df4d-c98', 'q_isc_6715e6a3-598', 'WAEC', 'MAIN', '', '', 0, 145, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_cfaf7825-b5f', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 8 W for 4 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"32"},{"key":"B","textMd":"40"},{"key":"C","textMd":"28"},{"key":"D","textMd":"12"}]', 'A', 'Energy = power × time = 8 × 4 = 32 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.068Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0dc02df-04a', 'q_isc_cfaf7825-b5f', 'WAEC', 'MAIN', '', '', 0, 146, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_06b29ecd-0c5', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 5 g and its volume as 4 cm³. Calculate its density.', '[{"key":"A","textMd":"1.25"},{"key":"B","textMd":"2.25"},{"key":"C","textMd":"0.25"},{"key":"D","textMd":"3.25"}]', 'A', 'Density = mass ÷ volume = 5 ÷ 4 = 1.25 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.068Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e308de9-075', 'q_isc_06b29ecd-0c5', 'WAEC', 'MAIN', '', '', 0, 147, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ca0aa1a2-065', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 8 metres in 2 seconds. Find its average speed.', '[{"key":"A","textMd":"4.0"},{"key":"B","textMd":"6.0"},{"key":"C","textMd":"3.0"},{"key":"D","textMd":"8.0"}]', 'A', 'Speed = distance ÷ time = 8 ÷ 2 = 4 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.068Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ef1a4cd-55b', 'q_isc_ca0aa1a2-065', 'WAEC', 'MAIN', '', '', 0, 148, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_d7558248-51b', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 2 V and a current of 1 A. Calculate the electrical power.', '[{"key":"A","textMd":"2"},{"key":"B","textMd":"4"},{"key":"C","textMd":"1"},{"key":"D","textMd":"6"}]', 'A', 'Power P = VI = 2 × 1 = 2 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.068Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4ed134d-ed9', 'q_isc_d7558248-51b', 'WAEC', 'MAIN', '', '', 0, 149, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_54f5fbdf-cff', 'ISC', 'OBJ', NULL, NULL, 'A 200 W appliance operates for 5 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"1000"},{"key":"B","textMd":"1200"},{"key":"C","textMd":"995"},{"key":"D","textMd":"205"}]', 'A', 'Energy = power × time = 200 × 5 = 1000 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.068Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4ab5ddb4-ee2', 'q_isc_54f5fbdf-cff', 'WAEC', 'MAIN', '', '', 0, 150, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_5bd1924e-81f', 'ISC', 'OBJ', NULL, NULL, 'A force of 8 N moves an object through 5 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"40"},{"key":"B","textMd":"48"},{"key":"C","textMd":"35"},{"key":"D","textMd":"13"}]', 'A', 'Work done = force × distance = 8 × 5 = 40 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.068Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8415f9cd-2c5', 'q_isc_5bd1924e-81f', 'WAEC', 'MAIN', '', '', 0, 151, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f5403dea-2d5', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 25°C and is warmed by 3°C. What is its final temperature?', '[{"key":"A","textMd":"28"},{"key":"B","textMd":"25"},{"key":"C","textMd":"31"},{"key":"D","textMd":"22"}]', 'A', 'Final temperature = 25 + 3 = 28°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.068Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db16e75b-7bd', 'q_isc_f5403dea-2d5', 'WAEC', 'MAIN', '', '', 0, 152, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_2e64c604-928', 'ISC', 'OBJ', NULL, NULL, 'A landscape-design project includes a circular pond has radius 3 m. Calculate its surface area using π = 3.14.', '[{"key":"A","textMd":"28.26"},{"key":"B","textMd":"18.84"},{"key":"C","textMd":"14.13"},{"key":"D","textMd":"38.26"}]', 'A', 'Area = πr² = 3.14 × 3² = 28.26 m².', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.069Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e8b24e9f-758', 'q_isc_2e64c604-928', 'WAEC', 'MAIN', '', '', 0, 153, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_1da96f2e-104', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 20 respondents. 25% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"0.5"},{"key":"B","textMd":"2.5"},{"key":"C","textMd":"0"},{"key":"D","textMd":"5.5"}]', 'A', '25% of 20 = 25/100 × 20 = 0.5.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.069Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c52e77a5-0bf', 'q_isc_1da96f2e-104', 'WAEC', 'MAIN', '', '', 0, 154, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_169907dd-2a4', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 8 W for 3 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"24"},{"key":"B","textMd":"32"},{"key":"C","textMd":"21"},{"key":"D","textMd":"11"}]', 'A', 'Energy = power × time = 8 × 3 = 24 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.069Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_72735a68-ba6', 'q_isc_169907dd-2a4', 'WAEC', 'MAIN', '', '', 0, 155, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_15b1c7f7-f98', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 5 g and its volume as 5 cm³. Calculate its density.', '[{"key":"A","textMd":"1.0"},{"key":"B","textMd":"2.0"},{"key":"C","textMd":"0"},{"key":"D","textMd":"3.0"}]', 'A', 'Density = mass ÷ volume = 5 ÷ 5 = 1 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.069Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_075fa7b4-ebb', 'q_isc_15b1c7f7-f98', 'WAEC', 'MAIN', '', '', 0, 156, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f4dcc9bb-dc6', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 15 metres in 2 seconds. Find its average speed.', '[{"key":"A","textMd":"7.5"},{"key":"B","textMd":"9.5"},{"key":"C","textMd":"6.5"},{"key":"D","textMd":"11.5"}]', 'A', 'Speed = distance ÷ time = 15 ÷ 2 = 7.5 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.069Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c84ec58-97e', 'q_isc_f4dcc9bb-dc6', 'WAEC', 'MAIN', '', '', 0, 157, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_bb2a3288-e06', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 6 V and a current of 4 A. Calculate the electrical power.', '[{"key":"A","textMd":"24"},{"key":"B","textMd":"30"},{"key":"C","textMd":"20"},{"key":"D","textMd":"48"}]', 'A', 'Power P = VI = 6 × 4 = 24 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.069Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_383dd620-85f', 'q_isc_bb2a3288-e06', 'WAEC', 'MAIN', '', '', 0, 158, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0da33234-6ee', 'ISC', 'OBJ', NULL, NULL, 'A 200 W appliance operates for 2 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"400"},{"key":"B","textMd":"600"},{"key":"C","textMd":"398"},{"key":"D","textMd":"202"}]', 'A', 'Energy = power × time = 200 × 2 = 400 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.069Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_24be1e06-0e0', 'q_isc_0da33234-6ee', 'WAEC', 'MAIN', '', '', 0, 159, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_8549687b-403', 'ISC', 'OBJ', NULL, NULL, 'A force of 5 N moves an object through 3 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"15"},{"key":"B","textMd":"20"},{"key":"C","textMd":"12"},{"key":"D","textMd":"8"}]', 'A', 'Work done = force × distance = 5 × 3 = 15 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.069Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_78264716-458', 'q_isc_8549687b-403', 'WAEC', 'MAIN', '', '', 0, 160, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_edca3601-be8', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 40°C and is warmed by 5°C. What is its final temperature?', '[{"key":"A","textMd":"45"},{"key":"B","textMd":"40"},{"key":"C","textMd":"50"},{"key":"D","textMd":"35"}]', 'A', 'Final temperature = 40 + 5 = 45°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.069Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c25d2d2-a49', 'q_isc_edca3601-be8', 'WAEC', 'MAIN', '', '', 0, 161, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5602f331-f26', 'q_isc_8c0fa7ba-98a', 'WAEC', 'MAIN', '', '', 0, 162, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_be5be554-221', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 30 respondents. 30% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"0.9"},{"key":"B","textMd":"2.9"},{"key":"C","textMd":"0"},{"key":"D","textMd":"5.9"}]', 'A', '30% of 30 = 30/100 × 30 = 0.9.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.070Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5942039d-d43', 'q_isc_be5be554-221', 'WAEC', 'MAIN', '', '', 0, 163, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad99c5a3-d3f', 'q_isc_0ebaabad-5c7', 'WAEC', 'MAIN', '', '', 0, 164, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_fc2023fe-6fb', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 2 W for 3 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"6"},{"key":"B","textMd":"8"},{"key":"C","textMd":"3"},{"key":"D","textMd":"5"}]', 'A', 'Energy = power × time = 2 × 3 = 6 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.070Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7480ca51-eea', 'q_isc_fc2023fe-6fb', 'WAEC', 'MAIN', '', '', 0, 165, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_eeb7f46a-254', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 5 g and its volume as 1 cm³. Calculate its density.', '[{"key":"A","textMd":"5.0"},{"key":"B","textMd":"6.0"},{"key":"C","textMd":"4.0"},{"key":"D","textMd":"7.0"}]', 'A', 'Density = mass ÷ volume = 5 ÷ 1 = 5 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.070Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6d738d9-c73', 'q_isc_eeb7f46a-254', 'WAEC', 'MAIN', '', '', 0, 166, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_4783caa6-6d7', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 8 metres in 4 seconds. Find its average speed.', '[{"key":"A","textMd":"2.0"},{"key":"B","textMd":"4.0"},{"key":"C","textMd":"1.0"},{"key":"D","textMd":"6.0"}]', 'A', 'Speed = distance ÷ time = 8 ÷ 4 = 2 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.070Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1e80ddf5-306', 'q_isc_4783caa6-6d7', 'WAEC', 'MAIN', '', '', 0, 167, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e9d0dfca-10d', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 4 V and a current of 1 A. Calculate the electrical power.', '[{"key":"A","textMd":"4"},{"key":"B","textMd":"8"},{"key":"C","textMd":"3"},{"key":"D","textMd":"8"}]', 'A', 'Power P = VI = 4 × 1 = 4 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.070Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66752ef1-9fa', 'q_isc_e9d0dfca-10d', 'WAEC', 'MAIN', '', '', 0, 168, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_c4b92ac3-549', 'ISC', 'OBJ', NULL, NULL, 'A 400 W appliance operates for 4 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"1600"},{"key":"B","textMd":"2000"},{"key":"C","textMd":"1596"},{"key":"D","textMd":"404"}]', 'A', 'Energy = power × time = 400 × 4 = 1600 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.070Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a13af5b6-ab0', 'q_isc_c4b92ac3-549', 'WAEC', 'MAIN', '', '', 0, 169, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_b840346f-cdb', 'ISC', 'OBJ', NULL, NULL, 'A force of 10 N moves an object through 3 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"30"},{"key":"B","textMd":"40"},{"key":"C","textMd":"27"},{"key":"D","textMd":"13"}]', 'A', 'Work done = force × distance = 10 × 3 = 30 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.070Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8c1f4262-f24', 'q_isc_b840346f-cdb', 'WAEC', 'MAIN', '', '', 0, 170, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_b47f982e-92a', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 40°C and is warmed by 2°C. What is its final temperature?', '[{"key":"A","textMd":"42"},{"key":"B","textMd":"40"},{"key":"C","textMd":"44"},{"key":"D","textMd":"38"}]', 'A', 'Final temperature = 40 + 2 = 42°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.071Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a0c9c09-360', 'q_isc_b47f982e-92a', 'WAEC', 'MAIN', '', '', 0, 171, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2648d73-381', 'q_isc_cb910ca1-b6c', 'WAEC', 'MAIN', '', '', 0, 172, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_67a4cb01-d79', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 20 respondents. 15% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"0.3"},{"key":"B","textMd":"2.3"},{"key":"C","textMd":"0"},{"key":"D","textMd":"5.3"}]', 'A', '15% of 20 = 15/100 × 20 = 0.3.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.071Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_94ee584c-4ff', 'q_isc_67a4cb01-d79', 'WAEC', 'MAIN', '', '', 0, 173, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_89525f78-de7', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 3 W for 4 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"12"},{"key":"B","textMd":"15"},{"key":"C","textMd":"8"},{"key":"D","textMd":"7"}]', 'A', 'Energy = power × time = 3 × 4 = 12 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.071Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84a1e3e3-c4c', 'q_isc_89525f78-de7', 'WAEC', 'MAIN', '', '', 0, 174, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0d328a9-716', 'q_isc_06b29ecd-0c5', 'WAEC', 'MAIN', '', '', 0, 175, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_291b9d82-fbc', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 12 metres in 6 seconds. Find its average speed.', '[{"key":"A","textMd":"2.0"},{"key":"B","textMd":"4.0"},{"key":"C","textMd":"1.0"},{"key":"D","textMd":"6.0"}]', 'A', 'Speed = distance ÷ time = 12 ÷ 6 = 2 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.071Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_255e0a22-3bb', 'q_isc_291b9d82-fbc', 'WAEC', 'MAIN', '', '', 0, 176, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d83a0885-6a0', 'q_isc_e9d0dfca-10d', 'WAEC', 'MAIN', '', '', 0, 177, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7177aad4-e11', 'q_isc_54f5fbdf-cff', 'WAEC', 'MAIN', '', '', 0, 178, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2077126b-40b', 'q_isc_0fc7f983-7f0', 'WAEC', 'MAIN', '', '', 0, 179, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_96816889-542', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 35°C and is warmed by 6°C. What is its final temperature?', '[{"key":"A","textMd":"41"},{"key":"B","textMd":"35"},{"key":"C","textMd":"47"},{"key":"D","textMd":"29"}]', 'A', 'Final temperature = 35 + 6 = 41°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.072Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6bc2946-873', 'q_isc_96816889-542', 'WAEC', 'MAIN', '', '', 0, 180, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_acf3d87e-c9c', 'q_isc_2e64c604-928', 'WAEC', 'MAIN', '', '', 0, 181, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ded02565-614', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 60 respondents. 20% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"1.2"},{"key":"B","textMd":"3.2"},{"key":"C","textMd":"0.19999999999999996"},{"key":"D","textMd":"6.2"}]', 'A', '20% of 60 = 20/100 × 60 = 1.2.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.072Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_604cfbbd-016', 'q_isc_ded02565-614', 'WAEC', 'MAIN', '', '', 0, 182, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_a7e7ec32-6d9', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 10 W for 5 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"50"},{"key":"B","textMd":"60"},{"key":"C","textMd":"45"},{"key":"D","textMd":"15"}]', 'A', 'Energy = power × time = 10 × 5 = 50 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.072Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e61c2f59-401', 'q_isc_a7e7ec32-6d9', 'WAEC', 'MAIN', '', '', 0, 183, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_56da734b-f3e', 'q_isc_6992f402-b9d', 'WAEC', 'MAIN', '', '', 0, 184, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b96f325b-56a', 'q_isc_ddcf536a-d09', 'WAEC', 'MAIN', '', '', 0, 185, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0c55b114-e34', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 3 V and a current of 5 A. Calculate the electrical power.', '[{"key":"A","textMd":"15"},{"key":"B","textMd":"18"},{"key":"C","textMd":"10"},{"key":"D","textMd":"30"}]', 'A', 'Power P = VI = 3 × 5 = 15 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.072Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4074c5e3-3eb', 'q_isc_0c55b114-e34', 'WAEC', 'MAIN', '', '', 0, 186, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_650ecbda-813', 'q_isc_fd7fa0ce-70a', 'WAEC', 'MAIN', '', '', 0, 187, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_3f7f68f4-8ca', 'ISC', 'OBJ', NULL, NULL, 'A force of 6 N moves an object through 5 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"30"},{"key":"B","textMd":"36"},{"key":"C","textMd":"25"},{"key":"D","textMd":"11"}]', 'A', 'Work done = force × distance = 6 × 5 = 30 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.072Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_406ff80e-e6d', 'q_isc_3f7f68f4-8ca', 'WAEC', 'MAIN', '', '', 0, 188, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_1abf0cab-022', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 35°C and is warmed by 5°C. What is its final temperature?', '[{"key":"A","textMd":"40"},{"key":"B","textMd":"35"},{"key":"C","textMd":"45"},{"key":"D","textMd":"30"}]', 'A', 'Final temperature = 35 + 5 = 40°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.072Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f91d409e-1f0', 'q_isc_1abf0cab-022', 'WAEC', 'MAIN', '', '', 0, 189, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a21d937-c07', 'q_isc_26fd69dd-8d0', 'WAEC', 'MAIN', '', '', 0, 190, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b22fbd30-ee6', 'q_isc_885c0520-91f', 'WAEC', 'MAIN', '', '', 0, 191, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_a6c54f5b-400', 'ISC', 'OBJ', NULL, NULL, 'A refrigerator cools a container from 30°C to 20°C. By how many degrees did the temperature fall?', '[{"key":"A","textMd":"10"},{"key":"B","textMd":"5"},{"key":"C","textMd":"15"},{"key":"D","textMd":"20"}]', 'D', 'Temperature fall = 30 − 20 = 10°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.073Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c15eaf6-7fa', 'q_isc_a6c54f5b-400', 'WAEC', 'MAIN', '', '', 0, 192, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_98f45333-82f', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 2 W for 5 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"10"},{"key":"B","textMd":"12"},{"key":"C","textMd":"5"},{"key":"D","textMd":"7"}]', 'A', 'Energy = power × time = 2 × 5 = 10 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.073Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0230f61d-bcf', 'q_isc_98f45333-82f', 'WAEC', 'MAIN', '', '', 0, 193, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_28e33032-120', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 2 g and its volume as 4 cm³. Calculate its density.', '[{"key":"A","textMd":"0.5"},{"key":"B","textMd":"1.5"},{"key":"C","textMd":"0"},{"key":"D","textMd":"2.5"}]', 'A', 'Density = mass ÷ volume = 2 ÷ 4 = 0.5 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.073Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4bbbb12a-bbe', 'q_isc_28e33032-120', 'WAEC', 'MAIN', '', '', 0, 194, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_9967c261-eef', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 18 metres in 2 seconds. Find its average speed.', '[{"key":"A","textMd":"9.0"},{"key":"B","textMd":"11.0"},{"key":"C","textMd":"8.0"},{"key":"D","textMd":"13.0"}]', 'A', 'Speed = distance ÷ time = 18 ÷ 2 = 9 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.073Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2649a03-3ed', 'q_isc_9967c261-eef', 'WAEC', 'MAIN', '', '', 0, 195, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_a55a450b-4b3', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 6 V and a current of 2 A. Calculate the electrical power.', '[{"key":"A","textMd":"12"},{"key":"B","textMd":"18"},{"key":"C","textMd":"10"},{"key":"D","textMd":"24"}]', 'A', 'Power P = VI = 6 × 2 = 12 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.073Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0776d8d3-fcb', 'q_isc_a55a450b-4b3', 'WAEC', 'MAIN', '', '', 0, 196, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_44777d5e-2c9', 'ISC', 'OBJ', NULL, NULL, 'A 400 W appliance operates for 2 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"800"},{"key":"B","textMd":"1200"},{"key":"C","textMd":"798"},{"key":"D","textMd":"402"}]', 'A', 'Energy = power × time = 400 × 2 = 800 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.073Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf45e9cd-228', 'q_isc_44777d5e-2c9', 'WAEC', 'MAIN', '', '', 0, 197, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_9eebe1fb-6d8', 'ISC', 'OBJ', NULL, NULL, 'A force of 6 N moves an object through 2 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"12"},{"key":"B","textMd":"18"},{"key":"C","textMd":"10"},{"key":"D","textMd":"8"}]', 'A', 'Work done = force × distance = 6 × 2 = 12 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.073Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e402236-746', 'q_isc_9eebe1fb-6d8', 'WAEC', 'MAIN', '', '', 0, 198, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_50ae3fbb-43c', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 50°C and is warmed by 3°C. What is its final temperature?', '[{"key":"A","textMd":"53"},{"key":"B","textMd":"50"},{"key":"C","textMd":"56"},{"key":"D","textMd":"47"}]', 'A', 'Final temperature = 50 + 3 = 53°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.074Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2aa9cdbd-c55', 'q_isc_50ae3fbb-43c', 'WAEC', 'MAIN', '', '', 0, 199, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_49efb81a-234', 'q_isc_8279a904-2cb', 'WAEC', 'MAIN', '', '', 0, 200, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e629fe7b-194', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 80 respondents. 10% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"0.8"},{"key":"B","textMd":"2.8"},{"key":"C","textMd":"0"},{"key":"D","textMd":"5.8"}]', 'A', '10% of 80 = 10/100 × 80 = 0.8.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.074Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_11fad1c0-c38', 'q_isc_e629fe7b-194', 'WAEC', 'MAIN', '', '', 0, 201, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_268da3b4-28b', 'q_isc_89525f78-de7', 'WAEC', 'MAIN', '', '', 0, 202, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_d767f91d-c6e', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 6 g and its volume as 1 cm³. Calculate its density.', '[{"key":"A","textMd":"6.0"},{"key":"B","textMd":"7.0"},{"key":"C","textMd":"5.0"},{"key":"D","textMd":"8.0"}]', 'A', 'Density = mass ÷ volume = 6 ÷ 1 = 6 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.074Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a40761bd-f66', 'q_isc_d767f91d-c6e', 'WAEC', 'MAIN', '', '', 0, 203, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_6e3fc67b-df2', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 18 metres in 6 seconds. Find its average speed.', '[{"key":"A","textMd":"3.0"},{"key":"B","textMd":"5.0"},{"key":"C","textMd":"2.0"},{"key":"D","textMd":"7.0"}]', 'A', 'Speed = distance ÷ time = 18 ÷ 6 = 3 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.074Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_81ae58ff-e04', 'q_isc_6e3fc67b-df2', 'WAEC', 'MAIN', '', '', 0, 204, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_344085f3-06a', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 4 V and a current of 4 A. Calculate the electrical power.', '[{"key":"A","textMd":"16"},{"key":"B","textMd":"20"},{"key":"C","textMd":"12"},{"key":"D","textMd":"32"}]', 'A', 'Power P = VI = 4 × 4 = 16 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.074Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_119d69a5-29f', 'q_isc_344085f3-06a', 'WAEC', 'MAIN', '', '', 0, 205, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_173dcc73-c02', 'ISC', 'OBJ', NULL, NULL, 'A 400 W appliance operates for 3 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"1200"},{"key":"B","textMd":"1600"},{"key":"C","textMd":"1197"},{"key":"D","textMd":"403"}]', 'A', 'Energy = power × time = 400 × 3 = 1200 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.074Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d457387-9ad', 'q_isc_173dcc73-c02', 'WAEC', 'MAIN', '', '', 0, 206, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2ef9f347-4fb', 'q_isc_bc4d8f4e-68b', 'WAEC', 'MAIN', '', '', 0, 207, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_524bb2b7-844', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 20°C and is warmed by 3°C. What is its final temperature?', '[{"key":"A","textMd":"23"},{"key":"B","textMd":"20"},{"key":"C","textMd":"26"},{"key":"D","textMd":"17"}]', 'A', 'Final temperature = 20 + 3 = 23°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.078Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2afba531-de6', 'q_isc_524bb2b7-844', 'WAEC', 'MAIN', '', '', 0, 208, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff9c79be-550', 'q_isc_2e64c604-928', 'WAEC', 'MAIN', '', '', 0, 209, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_834c5469-59b', 'ISC', 'OBJ', NULL, NULL, 'A force of 5 N moves an object through 2 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"10"},{"key":"B","textMd":"15"},{"key":"C","textMd":"8"},{"key":"D","textMd":"7"}]', 'A', 'Work done = force × distance = 5 × 2 = 10 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.078Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_410a6797-fdc', 'q_isc_834c5469-59b', 'WAEC', 'MAIN', '', '', 0, 210, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ef9765eb-599', 'q_isc_7cfac015-b08', 'WAEC', 'MAIN', '', '', 0, 211, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_55a900d5-378', 'ISC', 'OBJ', NULL, NULL, 'A landscape-design project includes a circular pond has radius 7 m. Calculate its surface area using π = 3.14.', '[{"key":"A","textMd":"153.86"},{"key":"B","textMd":"43.96"},{"key":"C","textMd":"76.93"},{"key":"D","textMd":"163.86"}]', 'A', 'Area = πr² = 3.14 × 7² = 153.86 m².', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.078Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19abe42b-d9e', 'q_isc_55a900d5-378', 'WAEC', 'MAIN', '', '', 0, 212, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_60ac2b40-9c1', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 50 respondents. 15% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"0.75"},{"key":"B","textMd":"2.75"},{"key":"C","textMd":"0"},{"key":"D","textMd":"5.75"}]', 'A', '15% of 50 = 15/100 × 50 = 0.75.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.079Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_13e433f0-10f', 'q_isc_60ac2b40-9c1', 'WAEC', 'MAIN', '', '', 0, 213, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ea510e5-80e', 'q_isc_0ebaabad-5c7', 'WAEC', 'MAIN', '', '', 0, 214, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_377e0eb5-df8', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 6 W for 3 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"18"},{"key":"B","textMd":"24"},{"key":"C","textMd":"15"},{"key":"D","textMd":"9"}]', 'A', 'Energy = power × time = 6 × 3 = 18 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.079Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_593ab521-c6e', 'q_isc_377e0eb5-df8', 'WAEC', 'MAIN', '', '', 0, 215, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ebaac73d-af8', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 10 g and its volume as 1 cm³. Calculate its density.', '[{"key":"A","textMd":"10.0"},{"key":"B","textMd":"11.0"},{"key":"C","textMd":"9.0"},{"key":"D","textMd":"12.0"}]', 'A', 'Density = mass ÷ volume = 10 ÷ 1 = 10 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.079Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c214765-511', 'q_isc_ebaac73d-af8', 'WAEC', 'MAIN', '', '', 0, 216, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f7156f3-a9e', 'q_isc_5e05ef68-68f', 'WAEC', 'MAIN', '', '', 0, 217, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_026bce9e-935', 'q_isc_bb2a3288-e06', 'WAEC', 'MAIN', '', '', 0, 218, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e3a51108-588', 'ISC', 'OBJ', NULL, NULL, 'A 150 W appliance operates for 3 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"450"},{"key":"B","textMd":"600"},{"key":"C","textMd":"447"},{"key":"D","textMd":"153"}]', 'A', 'Energy = power × time = 150 × 3 = 450 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.079Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_548765c6-c6d', 'q_isc_e3a51108-588', 'WAEC', 'MAIN', '', '', 0, 219, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2fb0358-46c', 'q_isc_3f7f68f4-8ca', 'WAEC', 'MAIN', '', '', 0, 220, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_393c471b-9be', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 25°C and is warmed by 8°C. What is its final temperature?', '[{"key":"A","textMd":"33"},{"key":"B","textMd":"25"},{"key":"C","textMd":"41"},{"key":"D","textMd":"17"}]', 'A', 'Final temperature = 25 + 8 = 33°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.079Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc6024a9-297', 'q_isc_393c471b-9be', 'WAEC', 'MAIN', '', '', 0, 221, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5b5375da-f6a', 'q_isc_8c0fa7ba-98a', 'WAEC', 'MAIN', '', '', 0, 222, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_018bb6ae-cdc', 'q_isc_1da96f2e-104', 'WAEC', 'MAIN', '', '', 0, 223, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_573486fd-0f6', 'q_isc_169907dd-2a4', 'WAEC', 'MAIN', '', '', 0, 224, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_790abbd0-e4e', 'q_isc_ebaac73d-af8', 'WAEC', 'MAIN', '', '', 0, 225, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_daa58575-0a5', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 8 metres in 3 seconds. Find its average speed.', '[{"key":"A","textMd":"2.6666666666666665"},{"key":"B","textMd":"4.666666666666666"},{"key":"C","textMd":"1.6666666666666665"},{"key":"D","textMd":"6.666666666666666"}]', 'A', 'Speed = distance ÷ time = 8 ÷ 3 = 2.66667 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.080Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2b7d3d3-db0', 'q_isc_daa58575-0a5', 'WAEC', 'MAIN', '', '', 0, 226, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_b88e6bce-2ea', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 10 V and a current of 5 A. Calculate the electrical power.', '[{"key":"A","textMd":"50"},{"key":"B","textMd":"60"},{"key":"C","textMd":"45"},{"key":"D","textMd":"100"}]', 'A', 'Power P = VI = 10 × 5 = 50 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.080Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de0c56fe-7df', 'q_isc_b88e6bce-2ea', 'WAEC', 'MAIN', '', '', 0, 227, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_35b7049e-f74', 'ISC', 'OBJ', NULL, NULL, 'A 400 W appliance operates for 5 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"2000"},{"key":"B","textMd":"2400"},{"key":"C","textMd":"1995"},{"key":"D","textMd":"405"}]', 'A', 'Energy = power × time = 400 × 5 = 2000 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.080Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e14c917-04a', 'q_isc_35b7049e-f74', 'WAEC', 'MAIN', '', '', 0, 228, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ac0cb9d1-131', 'ISC', 'OBJ', NULL, NULL, 'A force of 3 N moves an object through 4 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"12"},{"key":"B","textMd":"15"},{"key":"C","textMd":"8"},{"key":"D","textMd":"7"}]', 'A', 'Work done = force × distance = 3 × 4 = 12 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.080Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2359d425-8b4', 'q_isc_ac0cb9d1-131', 'WAEC', 'MAIN', '', '', 0, 229, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_182a4211-c87', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 20°C and is warmed by 5°C. What is its final temperature?', '[{"key":"A","textMd":"25"},{"key":"B","textMd":"20"},{"key":"C","textMd":"30"},{"key":"D","textMd":"15"}]', 'A', 'Final temperature = 20 + 5 = 25°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.080Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3afbe931-784', 'q_isc_182a4211-c87', 'WAEC', 'MAIN', '', '', 0, 230, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c37fe8af-a99', 'q_isc_12b3f1e0-acd', 'WAEC', 'MAIN', '', '', 0, 231, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_1419d4d0-e9a', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 20 respondents. 20% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"0.4"},{"key":"B","textMd":"2.4"},{"key":"C","textMd":"0"},{"key":"D","textMd":"5.4"}]', 'A', '20% of 20 = 20/100 × 20 = 0.4.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.081Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66c58356-51c', 'q_isc_1419d4d0-e9a', 'WAEC', 'MAIN', '', '', 0, 232, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f21133fe-294', 'q_isc_0ebaabad-5c7', 'WAEC', 'MAIN', '', '', 0, 233, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74d94f0b-097', 'q_isc_fc2023fe-6fb', 'WAEC', 'MAIN', '', '', 0, 234, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cfa02180-a05', 'q_isc_898426bc-d24', 'WAEC', 'MAIN', '', '', 0, 235, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7020ad4b-128', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 10 metres in 4 seconds. Find its average speed.', '[{"key":"A","textMd":"2.5"},{"key":"B","textMd":"4.5"},{"key":"C","textMd":"1.5"},{"key":"D","textMd":"6.5"}]', 'A', 'Speed = distance ÷ time = 10 ÷ 4 = 2.5 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.081Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a225272c-e0f', 'q_isc_7020ad4b-128', 'WAEC', 'MAIN', '', '', 0, 236, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_55122cfe-5e8', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 3 V and a current of 1 A. Calculate the electrical power.', '[{"key":"A","textMd":"3"},{"key":"B","textMd":"6"},{"key":"C","textMd":"2"},{"key":"D","textMd":"7"}]', 'A', 'Power P = VI = 3 × 1 = 3 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.081Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f3d75b4b-922', 'q_isc_55122cfe-5e8', 'WAEC', 'MAIN', '', '', 0, 237, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ed9cde6a-c1c', 'ISC', 'OBJ', NULL, NULL, 'A 150 W appliance operates for 2 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"300"},{"key":"B","textMd":"450"},{"key":"C","textMd":"298"},{"key":"D","textMd":"152"}]', 'A', 'Energy = power × time = 150 × 2 = 300 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.081Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1bfe69bc-bf1', 'q_isc_ed9cde6a-c1c', 'WAEC', 'MAIN', '', '', 0, 238, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_75193c59-660', 'q_isc_0fc7f983-7f0', 'WAEC', 'MAIN', '', '', 0, 239, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1bb9970b-ca4', 'q_isc_7cfac015-b08', 'WAEC', 'MAIN', '', '', 0, 240, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06d8066c-791', 'q_isc_8c0fa7ba-98a', 'WAEC', 'MAIN', '', '', 0, 241, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_9e4a93f0-6bc', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 30 respondents. 10% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"0.3"},{"key":"B","textMd":"2.3"},{"key":"C","textMd":"0"},{"key":"D","textMd":"5.3"}]', 'A', '10% of 30 = 10/100 × 30 = 0.3.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.082Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c502fa6f-a9e', 'q_isc_9e4a93f0-6bc', 'WAEC', 'MAIN', '', '', 0, 242, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0c633cc6-a4f', 'q_isc_a6c54f5b-400', 'WAEC', 'MAIN', '', '', 0, 243, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_3134ea59-01e', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 10 W for 3 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"30"},{"key":"B","textMd":"40"},{"key":"C","textMd":"27"},{"key":"D","textMd":"13"}]', 'A', 'Energy = power × time = 10 × 3 = 30 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.082Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8edc6ac0-f72', 'q_isc_3134ea59-01e', 'WAEC', 'MAIN', '', '', 0, 244, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_198d9aef-361', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 2 g and its volume as 1 cm³. Calculate its density.', '[{"key":"A","textMd":"2.0"},{"key":"B","textMd":"3.0"},{"key":"C","textMd":"1.0"},{"key":"D","textMd":"4.0"}]', 'A', 'Density = mass ÷ volume = 2 ÷ 1 = 2 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.082Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5075c43d-3d8', 'q_isc_198d9aef-361', 'WAEC', 'MAIN', '', '', 0, 245, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_58e820a8-60c', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 18 metres in 3 seconds. Find its average speed.', '[{"key":"A","textMd":"6.0"},{"key":"B","textMd":"8.0"},{"key":"C","textMd":"5.0"},{"key":"D","textMd":"10.0"}]', 'A', 'Speed = distance ÷ time = 18 ÷ 3 = 6 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.082Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a71f3857-a01', 'q_isc_58e820a8-60c', 'WAEC', 'MAIN', '', '', 0, 246, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_80c682c3-bdd', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 4 V and a current of 5 A. Calculate the electrical power.', '[{"key":"A","textMd":"20"},{"key":"B","textMd":"24"},{"key":"C","textMd":"15"},{"key":"D","textMd":"40"}]', 'A', 'Power P = VI = 4 × 5 = 20 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.082Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9fdde279-32d', 'q_isc_80c682c3-bdd', 'WAEC', 'MAIN', '', '', 0, 247, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_710d2dfb-fe5', 'q_isc_ed9cde6a-c1c', 'WAEC', 'MAIN', '', '', 0, 248, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_fe4aa471-737', 'ISC', 'OBJ', NULL, NULL, 'A force of 6 N moves an object through 4 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"24"},{"key":"B","textMd":"30"},{"key":"C","textMd":"20"},{"key":"D","textMd":"10"}]', 'A', 'Work done = force × distance = 6 × 4 = 24 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.082Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2998fbc-8e0', 'q_isc_fe4aa471-737', 'WAEC', 'MAIN', '', '', 0, 249, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f902894-f8a', 'q_isc_96816889-542', 'WAEC', 'MAIN', '', '', 0, 250, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_26498834-865', 'q_isc_cb910ca1-b6c', 'WAEC', 'MAIN', '', '', 0, 251, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e45bb5aa-406', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 30 respondents. 25% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"0.75"},{"key":"B","textMd":"2.75"},{"key":"C","textMd":"0"},{"key":"D","textMd":"5.75"}]', 'A', '25% of 30 = 25/100 × 30 = 0.75.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.083Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06364cf2-c8f', 'q_isc_e45bb5aa-406', 'WAEC', 'MAIN', '', '', 0, 252, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e124e88e-f57', 'q_isc_0ebaabad-5c7', 'WAEC', 'MAIN', '', '', 0, 253, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_b0d9ea7c-5b5', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 10 W for 2 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"20"},{"key":"B","textMd":"30"},{"key":"C","textMd":"18"},{"key":"D","textMd":"12"}]', 'A', 'Energy = power × time = 10 × 2 = 20 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.083Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1444f6b-432', 'q_isc_b0d9ea7c-5b5', 'WAEC', 'MAIN', '', '', 0, 254, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48294247-aee', 'q_isc_15b1c7f7-f98', 'WAEC', 'MAIN', '', '', 0, 255, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_bcd57cc1-7b2', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 12 metres in 3 seconds. Find its average speed.', '[{"key":"A","textMd":"4.0"},{"key":"B","textMd":"6.0"},{"key":"C","textMd":"3.0"},{"key":"D","textMd":"8.0"}]', 'A', 'Speed = distance ÷ time = 12 ÷ 3 = 4 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.083Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d27ba5d4-018', 'q_isc_bcd57cc1-7b2', 'WAEC', 'MAIN', '', '', 0, 256, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_57006ec5-958', 'q_isc_0c55b114-e34', 'WAEC', 'MAIN', '', '', 0, 257, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5fa08b62-f43', 'q_isc_44d983b6-101', 'WAEC', 'MAIN', '', '', 0, 258, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_85faed40-d75', 'ISC', 'OBJ', NULL, NULL, 'A force of 10 N moves an object through 6 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"60"},{"key":"B","textMd":"70"},{"key":"C","textMd":"54"},{"key":"D","textMd":"16"}]', 'A', 'Work done = force × distance = 10 × 6 = 60 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.083Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae863bf0-37c', 'q_isc_85faed40-d75', 'WAEC', 'MAIN', '', '', 0, 259, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_9e1d7fe5-8e5', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 50°C and is warmed by 2°C. What is its final temperature?', '[{"key":"A","textMd":"52"},{"key":"B","textMd":"50"},{"key":"C","textMd":"54"},{"key":"D","textMd":"48"}]', 'A', 'Final temperature = 50 + 2 = 52°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.084Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa7d05d8-2a9', 'q_isc_9e1d7fe5-8e5', 'WAEC', 'MAIN', '', '', 0, 260, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_67d59408-c4d', 'q_isc_55a900d5-378', 'WAEC', 'MAIN', '', '', 0, 261, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_80f9af9c-9ed', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 60 respondents. 10% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"0.6"},{"key":"B","textMd":"2.6"},{"key":"C","textMd":"0"},{"key":"D","textMd":"5.6"}]', 'A', '10% of 60 = 10/100 × 60 = 0.6.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.084Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd932c24-a0f', 'q_isc_80f9af9c-9ed', 'WAEC', 'MAIN', '', '', 0, 262, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7514121f-53e', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 2 W for 2 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"4"},{"key":"B","textMd":"6"},{"key":"C","textMd":"2"},{"key":"D","textMd":"8"}]', 'A', 'Energy = power × time = 2 × 2 = 4 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.084Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d19c4c32-2af', 'q_isc_7514121f-53e', 'WAEC', 'MAIN', '', '', 0, 263, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e0691a58-3e2', 'q_isc_14bbec52-ff2', 'WAEC', 'MAIN', '', '', 0, 264, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d333a6c5-ce5', 'q_isc_7020ad4b-128', 'WAEC', 'MAIN', '', '', 0, 265, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_5a56d31e-029', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 4 V and a current of 2 A. Calculate the electrical power.', '[{"key":"A","textMd":"8"},{"key":"B","textMd":"12"},{"key":"C","textMd":"6"},{"key":"D","textMd":"16"}]', 'A', 'Power P = VI = 4 × 2 = 8 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.084Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_02af8b79-00e', 'q_isc_5a56d31e-029', 'WAEC', 'MAIN', '', '', 0, 266, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6acea5d-06d', 'q_isc_54f5fbdf-cff', 'WAEC', 'MAIN', '', '', 0, 267, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0c64dcb8-f6c', 'ISC', 'OBJ', NULL, NULL, 'A force of 10 N moves an object through 2 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"20"},{"key":"B","textMd":"30"},{"key":"C","textMd":"18"},{"key":"D","textMd":"12"}]', 'A', 'Work done = force × distance = 10 × 2 = 20 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.084Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd648c86-7bc', 'q_isc_0c64dcb8-f6c', 'WAEC', 'MAIN', '', '', 0, 268, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0e49102d-190', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 20°C and is warmed by 2°C. What is its final temperature?', '[{"key":"A","textMd":"22"},{"key":"B","textMd":"20"},{"key":"C","textMd":"24"},{"key":"D","textMd":"18"}]', 'A', 'Final temperature = 20 + 2 = 22°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.085Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_80b7c1de-b50', 'q_isc_0e49102d-190', 'WAEC', 'MAIN', '', '', 0, 269, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d9aa2a1-f5e', 'q_isc_55a900d5-378', 'WAEC', 'MAIN', '', '', 0, 270, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_2267b660-f09', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 100 respondents. 25% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"2.5"},{"key":"B","textMd":"4.5"},{"key":"C","textMd":"1.5"},{"key":"D","textMd":"7.5"}]', 'A', '25% of 100 = 25/100 × 100 = 2.5.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.085Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c836356-201', 'q_isc_2267b660-f09', 'WAEC', 'MAIN', '', '', 0, 271, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f25f05dc-ecd', 'q_isc_377e0eb5-df8', 'WAEC', 'MAIN', '', '', 0, 272, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8920c45-d2e', 'q_isc_eeb7f46a-254', 'WAEC', 'MAIN', '', '', 0, 273, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_d2b449b8-77e', 'ISC', 'OBJ', NULL, NULL, 'A trolley moves 20 metres in 4 seconds. Find its average speed.', '[{"key":"A","textMd":"5.0"},{"key":"B","textMd":"7.0"},{"key":"C","textMd":"4.0"},{"key":"D","textMd":"9.0"}]', 'A', 'Speed = distance ÷ time = 20 ÷ 4 = 5 m/s.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.085Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b77dccc2-418', 'q_isc_d2b449b8-77e', 'WAEC', 'MAIN', '', '', 0, 274, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f47ba1e9-f06', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 5 V and a current of 4 A. Calculate the electrical power.', '[{"key":"A","textMd":"20"},{"key":"B","textMd":"25"},{"key":"C","textMd":"16"},{"key":"D","textMd":"40"}]', 'A', 'Power P = VI = 5 × 4 = 20 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.085Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7d4c13ab-3f8', 'q_isc_f47ba1e9-f06', 'WAEC', 'MAIN', '', '', 0, 275, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_9c12b0b8-af9', 'ISC', 'OBJ', NULL, NULL, 'A 150 W appliance operates for 5 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"750"},{"key":"B","textMd":"900"},{"key":"C","textMd":"745"},{"key":"D","textMd":"155"}]', 'A', 'Energy = power × time = 150 × 5 = 750 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.085Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bac1a0f7-183', 'q_isc_9c12b0b8-af9', 'WAEC', 'MAIN', '', '', 0, 276, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_5bcb520b-218', 'ISC', 'OBJ', NULL, NULL, 'A force of 2 N moves an object through 5 m in the direction of the force. Calculate the work done.', '[{"key":"A","textMd":"10"},{"key":"B","textMd":"12"},{"key":"C","textMd":"5"},{"key":"D","textMd":"7"}]', 'A', 'Work done = force × distance = 2 × 5 = 10 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.085Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ca0925e-5bb', 'q_isc_5bcb520b-218', 'WAEC', 'MAIN', '', '', 0, 277, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f692e20f-e58', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 35°C and is warmed by 3°C. What is its final temperature?', '[{"key":"A","textMd":"38"},{"key":"B","textMd":"35"},{"key":"C","textMd":"41"},{"key":"D","textMd":"32"}]', 'A', 'Final temperature = 35 + 3 = 38°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.086Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eaf0df84-64d', 'q_isc_f692e20f-e58', 'WAEC', 'MAIN', '', '', 0, 278, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b31c57b-7b5', 'q_isc_8279a904-2cb', 'WAEC', 'MAIN', '', '', 0, 279, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a5623aa-363', 'q_isc_16522371-ddf', 'WAEC', 'MAIN', '', '', 0, 280, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e9c64211-efe', 'ISC', 'OBJ', NULL, NULL, 'A renewable-energy project uses a solar-powered lamp uses 8 W for 2 hours. How much energy does it use in Wh?', '[{"key":"A","textMd":"16"},{"key":"B","textMd":"24"},{"key":"C","textMd":"14"},{"key":"D","textMd":"10"}]', 'A', 'Energy = power × time = 8 × 2 = 16 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.086Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ac274d3-8d4', 'q_isc_e9c64211-efe', 'WAEC', 'MAIN', '', '', 0, 281, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_ee58aa98-5b1', 'ISC', 'OBJ', NULL, NULL, 'During a school investigation, a group measures the mass of a metal block as 10 g and its volume as 4 cm³. Calculate its density.', '[{"key":"A","textMd":"2.5"},{"key":"B","textMd":"3.5"},{"key":"C","textMd":"1.5"},{"key":"D","textMd":"4.5"}]', 'A', 'Density = mass ÷ volume = 10 ÷ 4 = 2.5 g/cm³.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.086Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc682fac-313', 'q_isc_ee58aa98-5b1', 'WAEC', 'MAIN', '', '', 0, 282, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a7f51adf-34a', 'q_isc_58e820a8-60c', 'WAEC', 'MAIN', '', '', 0, 283, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_d67f1192-4ef', 'ISC', 'OBJ', NULL, NULL, 'A learner''s circuit model has a potential difference of 6 V and a current of 1 A. Calculate the electrical power.', '[{"key":"A","textMd":"6"},{"key":"B","textMd":"12"},{"key":"C","textMd":"5"},{"key":"D","textMd":"10"}]', 'A', 'Power P = VI = 6 × 1 = 6 W.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.086Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fbb33123-1f6', 'q_isc_d67f1192-4ef', 'WAEC', 'MAIN', '', '', 0, 284, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_6a97cb57-dbc', 'ISC', 'OBJ', NULL, NULL, 'A 100 W appliance operates for 3 hours. Calculate the energy used in watt-hours.', '[{"key":"A","textMd":"300"},{"key":"B","textMd":"400"},{"key":"C","textMd":"297"},{"key":"D","textMd":"103"}]', 'A', 'Energy = power × time = 100 × 3 = 300 Wh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.086Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_790cd88e-b78', 'q_isc_6a97cb57-dbc', 'WAEC', 'MAIN', '', '', 0, 285, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_670f3657-83c', 'q_isc_f2003c2f-d53', 'WAEC', 'MAIN', '', '', 0, 286, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_a2a949cf-b91', 'ISC', 'OBJ', NULL, NULL, 'A water sample is at 40°C and is warmed by 6°C. What is its final temperature?', '[{"key":"A","textMd":"46"},{"key":"B","textMd":"40"},{"key":"C","textMd":"52"},{"key":"D","textMd":"34"}]', 'A', 'Final temperature = 40 + 6 = 46°C.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.086Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00e63e75-cc3', 'q_isc_a2a949cf-b91', 'WAEC', 'MAIN', '', '', 0, 287, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55b9fbb3-684', 'q_isc_26fd69dd-8d0', 'WAEC', 'MAIN', '', '', 0, 288, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_7de05c70-190', 'ISC', 'OBJ', NULL, NULL, 'A student-led community survey has 30 respondents. 20% select a particular option. How many respondents is this?', '[{"key":"A","textMd":"0.6"},{"key":"B","textMd":"2.6"},{"key":"C","textMd":"0"},{"key":"D","textMd":"5.6"}]', 'A', '20% of 30 = 20/100 × 30 = 0.6.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.087Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5abebb6b-3af', 'q_isc_7de05c70-190', 'WAEC', 'MAIN', '', '', 0, 289, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_39f20097-a41', 'q_isc_169907dd-2a4', 'WAEC', 'MAIN', '', '', 0, 290, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0f4bb946-83e', 'ISC', 'OBJ', NULL, NULL, 'An object floats at rest in water. Which statement must be true?', '[{"key":"A","textMd":"No fluid is displaced"},{"key":"B","textMd":"Its density must be greater than water''s"},{"key":"C","textMd":"Upthrust equals its weight"},{"key":"D","textMd":"The upthrust is always zero"}]', 'C', 'Floating equilibrium requires buoyant force to balance weight.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.087Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aad3885a-786', 'q_isc_0f4bb946-83e', 'WAEC', 'MAIN', '', '', 0, 291, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_89335868-0a1', 'ISC', 'OBJ', NULL, NULL, 'Calculate gravitational potential energy gained when a 6 kg bag is raised 3 m (g = 10 m/s²).', '[{"key":"A","textMd":"144 J"},{"key":"B","textMd":"162 J"},{"key":"C","textMd":"180 J"},{"key":"D","textMd":"198 J"}]', 'C', 'GPE = mgh = 6×10×3 = 180 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.087Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89a6c827-d1b', 'q_isc_89335868-0a1', 'WAEC', 'MAIN', '', '', 0, 292, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_1c059a3b-a94', 'ISC', 'OBJ', NULL, NULL, 'A 1 kg material with specific heat capacity 900 J/(kg C) warms by 5 C. Calculate energy absorbed.', '[{"key":"A","textMd":"3600 J"},{"key":"B","textMd":"4050 J"},{"key":"C","textMd":"4500 J"},{"key":"D","textMd":"4950 J"}]', 'C', 'Q = mcΔT = 1×900×5 = 4,500 J.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.087Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ee5ffdc-350', 'q_isc_1c059a3b-a94', 'WAEC', 'MAIN', '', '', 0, 293, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_96543870-354', 'ISC', 'OBJ', NULL, NULL, '2 kg of a solid melts at constant temperature. Its specific latent heat is 200 kJ/kg. Find the heat required.', '[{"key":"A","textMd":"440 kJ"},{"key":"B","textMd":"360 kJ"},{"key":"C","textMd":"420 kJ"},{"key":"D","textMd":"400 kJ"}]', 'D', 'Q = mL = 2×200 = 400 kJ.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.087Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3394290e-dc4', 'q_isc_96543870-354', 'WAEC', 'MAIN', '', '', 0, 294, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_2be0ffec-220', 'ISC', 'OBJ', NULL, NULL, 'A person has a resting heart rate of 70 beats/min and a stroke volume is 80 mL/beat. Estimate cardiac output.', '[{"key":"A","textMd":"5.04 L/min"},{"key":"B","textMd":"6.16 L/min"},{"key":"C","textMd":"5.6 L/min"},{"key":"D","textMd":"4.48 L/min"}]', 'C', 'Cardiac output = heart rate × stroke volume = 70×80/1000 = 5.6 L/min.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.088Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0f212d3-b52', 'q_isc_2be0ffec-220', 'WAEC', 'MAIN', '', '', 0, 295, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_8e289ac8-adf', 'ISC', 'OBJ', NULL, NULL, 'Why is thorough drying important when storing processed maize?', '[{"key":"A","textMd":"It allows the starch to remain completely unaltered"},{"key":"B","textMd":"It speeds up microbial fermentation in storage"},{"key":"C","textMd":"It removes all aflatoxin already present"},{"key":"D","textMd":"It discourages mould growth and spoilage"}]', 'D', 'Low moisture slows microbial growth and reduces spoilage.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.088Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1889c094-467', 'q_isc_8e289ac8-adf', 'WAEC', 'MAIN', '', '', 0, 296, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_02f1ba4c-0cf', 'ISC', 'OBJ', NULL, NULL, 'A metal rod supported at one end bends under a downward load. Which force mainly causes deformation?', '[{"key":"A","textMd":"Axial compression alone along the rod"},{"key":"B","textMd":"Applied load producing a bending moment"},{"key":"C","textMd":"Axial tensile force parallel to the rod"},{"key":"D","textMd":"Shear load causing only sliding of support surfaces"}]', 'B', 'External loading generates internal stresses and bending.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.088Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_058b719d-7cc', 'q_isc_02f1ba4c-0cf', 'WAEC', 'MAIN', '', '', 0, 297, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_129f7da8-49d', 'ISC', 'OBJ', NULL, NULL, 'When water is electrolysed with an appropriate electrolyte, which gases are collected?', '[{"key":"A","textMd":"Hydrogen at both electrodes"},{"key":"B","textMd":"Nitrogen at the cathode and oxygen at the anode"},{"key":"C","textMd":"Hydrogen at the cathode and oxygen at the anode"},{"key":"D","textMd":"Oxygen at the cathode and hydrogen at the anode"}]', 'C', 'Reduction produces hydrogen at the cathode and oxidation produces oxygen at the anode.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.088Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d91d2e9c-bd9', 'q_isc_129f7da8-49d', 'WAEC', 'MAIN', '', '', 0, 298, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_de849e16-c7a', 'ISC', 'OBJ', NULL, NULL, 'Why is silicon widely used in semiconductor devices?', '[{"key":"A","textMd":"Its energy gap makes it completely insulating under all conditions"},{"key":"B","textMd":"It conducts more strongly when perfectly pure than when suitably doped"},{"key":"C","textMd":"Its conductivity can be controlled by doping"},{"key":"D","textMd":"Its conductivity cannot change with temperature"}]', 'C', 'Adding controlled impurities changes silicon''s charge-carrier concentration.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.088Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ef496a63-97e', 'q_isc_de849e16-c7a', 'WAEC', 'MAIN', '', '', 0, 299, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_4f26a0ec-ba6', 'ISC', 'OBJ', NULL, NULL, 'A force of 60 N acts normally on an area of 0.02 m². Determine pressure.', '[{"key":"A","textMd":"2700 Pa"},{"key":"B","textMd":"3000 Pa"},{"key":"C","textMd":"3300 Pa"},{"key":"D","textMd":"2400 Pa"}]', 'B', 'Pressure p = F/A = 60/0.02 = 3000 Pa.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.089Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a9623e85-d20', 'q_isc_4f26a0ec-ba6', 'WAEC', 'MAIN', '', '', 0, 300, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f78fc97a-76b', 'ISC', 'OBJ', NULL, NULL, 'A person has mass 49.5 kg and height 1.5 m. Calculate BMI to one decimal place.', '[{"key":"A","textMd":"19.8 kg/m²"},{"key":"B","textMd":"14.7 kg/m²"},{"key":"C","textMd":"27.0 kg/m²"},{"key":"D","textMd":"22.0 kg/m²"}]', 'D', 'BMI = mass/height² = 49.5/1.5² = 22 kg/m².', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.089Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1990f8b6-818', 'q_isc_f78fc97a-76b', 'WAEC', 'MAIN', '', '', 0, 301, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_75987963-c26', 'ISC', 'OBJ', NULL, NULL, 'A 500 W appliance operates for 4 hours. How much electrical energy does it use?', '[{"key":"A","textMd":"2 kWh"},{"key":"B","textMd":"1.6 kWh"},{"key":"C","textMd":"1.8 kWh"},{"key":"D","textMd":"2.2 kWh"}]', 'A', 'Energy in kWh = power in kW × time in hours = (500/1000)×4 = 2 kWh.', 'isc/general', 2, 'verified', 'historical', '2026-12-30T19:15:05.089Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_67beda15-85c', 'q_isc_75987963-c26', 'WAEC', 'MAIN', '', '', 0, 302, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e44db47-8a2', 'q_eng_bf21cbc8-4c9', 'JAMB', 'MAIN', '', '', 2025, 1, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a5e1a0f4-13c', 'q_eng_aa38f65b-6ec', 'JAMB', 'MAIN', '', '', 2025, 2, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e14c991-cb7', 'q_eng_5c0efdc5-dce', 'JAMB', 'MAIN', '', '', 2025, 3, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd506a4a-9ea', 'q_eng_d4d76fbc-6cf', 'JAMB', 'MAIN', '', '', 2025, 4, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fd135ce2-671', 'q_eng_c6c58bb9-9fa', 'JAMB', 'MAIN', '', '', 2025, 5, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1dc94650-a77', 'q_eng_d51a214e-5bc', 'JAMB', 'MAIN', '', '', 2025, 6, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de80236b-6bb', 'q_eng_5b535807-6fa', 'JAMB', 'MAIN', '', '', 2025, 7, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec74a639-ff4', 'q_eng_927cc465-be8', 'JAMB', 'MAIN', '', '', 2025, 8, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_014eb7a6-f14', 'q_eng_c83a719e-ac2', 'JAMB', 'MAIN', '', '', 2025, 9, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74c274b6-5d6', 'q_eng_a66966a2-1c2', 'JAMB', 'MAIN', '', '', 2025, 10, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e030f306-ed5', 'q_eng_1aafe35d-f98', 'JAMB', 'MAIN', '', '', 2025, 11, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_406a5351-423', 'q_eng_e0633d83-fe5', 'JAMB', 'MAIN', '', '', 2025, 12, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b98bb18a-1fe', 'q_eng_94105d00-8f5', 'JAMB', 'MAIN', '', '', 2025, 13, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5acf4ab0-c63', 'q_eng_6761654c-4fc', 'JAMB', 'MAIN', '', '', 2025, 14, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_adbe5936-4f5', 'q_eng_c9e0135c-84f', 'JAMB', 'MAIN', '', '', 2025, 15, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7e2288ed-7dc', 'q_eng_332d2d36-c68', 'JAMB', 'MAIN', '', '', 2025, 16, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fab3852c-481', 'q_eng_9199b776-852', 'JAMB', 'MAIN', '', '', 2025, 17, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_216bceca-075', 'q_eng_ede7d5db-798', 'JAMB', 'MAIN', '', '', 2025, 18, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_384f84cd-247', 'q_eng_b8f772c7-b19', 'JAMB', 'MAIN', '', '', 2025, 19, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62403089-064', 'q_eng_40b2f764-818', 'JAMB', 'MAIN', '', '', 2025, 20, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6c7e3df-73f', 'q_eng_6a6200ce-162', 'JAMB', 'MAIN', '', '', 2025, 21, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3e2f15f6-71c', 'q_eng_891752f7-f9e', 'JAMB', 'MAIN', '', '', 2025, 22, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_33dd0bc5-b96', 'q_eng_35be119a-92e', 'JAMB', 'MAIN', '', '', 2025, 23, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ededfd03-155', 'q_eng_4e55ae08-9c6', 'JAMB', 'MAIN', '', '', 2025, 24, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2fba252-b92', 'q_eng_8a71a320-810', 'JAMB', 'MAIN', '', '', 2025, 25, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_76ccb84d-0aa', 'q_eng_578d0095-a32', 'JAMB', 'MAIN', '', '', 2025, 26, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f2ccd85a-0ef', 'q_eng_17402c6d-d7c', 'JAMB', 'MAIN', '', '', 2025, 27, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86d682ee-603', 'q_eng_10819277-fc2', 'JAMB', 'MAIN', '', '', 2025, 28, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_160346e9-ed8', 'q_eng_8b3cd937-aff', 'JAMB', 'MAIN', '', '', 2025, 29, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f400358b-144', 'q_eng_f18f3156-b1a', 'JAMB', 'MAIN', '', '', 2025, 30, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54f669c4-b8b', 'q_eng_9693e890-643', 'JAMB', 'MAIN', '', '', 2025, 31, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bfe86aa2-cb0', 'q_eng_5f5a9e75-c37', 'JAMB', 'MAIN', '', '', 2025, 32, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e74e10ae-0b7', 'q_eng_50d81c58-f51', 'JAMB', 'MAIN', '', '', 2025, 33, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_721b04ca-00c', 'q_eng_2d5a16d9-bba', 'JAMB', 'MAIN', '', '', 2025, 34, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1068ed6c-e12', 'q_eng_7cc8a86c-c9b', 'JAMB', 'MAIN', '', '', 2025, 35, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_145404a2-925', 'q_eng_12bfa47a-cec', 'JAMB', 'MAIN', '', '', 2025, 36, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b27ba209-124', 'q_eng_1ccc329f-7f5', 'JAMB', 'MAIN', '', '', 2025, 37, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6fb2f4c-976', 'q_eng_4ea16bf3-e68', 'JAMB', 'MAIN', '', '', 2025, 38, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f769dbc0-f38', 'q_eng_fb21f66a-f91', 'JAMB', 'MAIN', '', '', 2025, 39, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_44fae92e-870', 'q_eng_1a54a3ea-144', 'JAMB', 'MAIN', '', '', 2025, 40, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_782b4046-09f', 'q_eng_35ad9573-eeb', 'JAMB', 'MAIN', '', '', 2025, 41, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_797bd99c-a36', 'q_eng_66d1e26b-9df', 'JAMB', 'MAIN', '', '', 2025, 42, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_50379fe2-327', 'q_eng_b78e4ed7-ee3', 'JAMB', 'MAIN', '', '', 2025, 43, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5bfbdee9-00a', 'q_eng_4fe6f69e-691', 'JAMB', 'MAIN', '', '', 2025, 44, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a770d13-c05', 'q_eng_b85d68bd-bae', 'JAMB', 'MAIN', '', '', 2025, 45, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a15e752-acf', 'q_eng_02f41dc3-34d', 'JAMB', 'MAIN', '', '', 2025, 46, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_81c0c0c0-ed4', 'q_eng_52a208c2-dd3', 'JAMB', 'MAIN', '', '', 2025, 47, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4dbaffb3-88b', 'q_eng_d771204b-6ef', 'JAMB', 'MAIN', '', '', 2025, 48, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8139c6b5-016', 'q_eng_e1ee8767-bc4', 'JAMB', 'MAIN', '', '', 2025, 49, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8626d32c-353', 'q_eng_0c6d379f-e49', 'JAMB', 'MAIN', '', '', 2025, 50, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7596685e-275', 'q_eng_9b623280-e36', 'JAMB', 'MAIN', '', '', 2025, 51, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_deb0b285-ade', 'q_eng_2a351329-872', 'JAMB', 'MAIN', '', '', 2025, 52, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_42c2b181-a50', 'q_eng_385d380d-b2c', 'JAMB', 'MAIN', '', '', 2025, 53, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_763d9050-d7d', 'q_eng_efa48169-29f', 'JAMB', 'MAIN', '', '', 2025, 54, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fec5f552-f09', 'q_eng_66c11e30-c9e', 'JAMB', 'MAIN', '', '', 2025, 55, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3fac624-a8f', 'q_eng_cad00e69-17d', 'JAMB', 'MAIN', '', '', 2025, 56, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_501f7824-8c2', 'q_eng_6f3647d7-267', 'JAMB', 'MAIN', '', '', 2025, 57, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_73346c9c-216', 'q_eng_cc7b8bd8-51d', 'JAMB', 'MAIN', '', '', 2025, 58, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_855ee1a2-44a', 'q_eng_6fca2281-ba9', 'JAMB', 'MAIN', '', '', 2025, 59, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eeba5635-10e', 'q_eng_049b6011-602', 'JAMB', 'MAIN', '', '', 2025, 60, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9df0c1ac-642', 'q_eng_8bad614c-bad', 'JAMB', 'MAIN', '', '', 2025, 61, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_73cb1de4-2a3', 'q_eng_e1c6f4b8-3cc', 'JAMB', 'MAIN', '', '', 2025, 62, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74d95b81-745', 'q_eng_b134f245-d9c', 'JAMB', 'MAIN', '', '', 2025, 63, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a52a2d3f-456', 'q_eng_8fa4d414-3f2', 'JAMB', 'MAIN', '', '', 2025, 64, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0cec67b9-532', 'q_eng_f4c62165-1d3', 'JAMB', 'MAIN', '', '', 2025, 65, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bc79cd3a-c69', 'q_eng_e36af8fd-eb1', 'JAMB', 'MAIN', '', '', 2025, 66, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_df1dc184-a73', 'q_eng_3caf00fe-852', 'JAMB', 'MAIN', '', '', 2025, 67, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15ba8530-aa1', 'q_eng_6dafc3fd-1cf', 'JAMB', 'MAIN', '', '', 2025, 68, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5bd57b16-116', 'q_eng_d8fab6a4-477', 'JAMB', 'MAIN', '', '', 2025, 69, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_32d2f983-884', 'q_eng_2c94d0ec-78f', 'JAMB', 'MAIN', '', '', 2025, 70, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fad2d404-9bb', 'q_eng_9a3bc02b-bd6', 'JAMB', 'MAIN', '', '', 2025, 71, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9960bf40-723', 'q_eng_46e4974c-170', 'JAMB', 'MAIN', '', '', 2025, 72, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c1061b7c-6cb', 'q_eng_dbcf0879-70b', 'JAMB', 'MAIN', '', '', 2025, 73, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6fc81860-a22', 'q_eng_4c7019d2-208', 'JAMB', 'MAIN', '', '', 2025, 74, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_906fe9af-f54', 'q_eng_1838d235-152', 'JAMB', 'MAIN', '', '', 2025, 75, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a0cfc31-b89', 'q_eng_141e3112-e79', 'JAMB', 'MAIN', '', '', 2025, 76, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e96cc804-f12', 'q_eng_ce05c7b5-e26', 'JAMB', 'MAIN', '', '', 2025, 77, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6fc7b9ff-076', 'q_eng_4f3b5183-dc1', 'JAMB', 'MAIN', '', '', 2025, 78, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_286e5ad5-f42', 'q_eng_06fa5861-e74', 'JAMB', 'MAIN', '', '', 2025, 79, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae8fd1a3-f64', 'q_eng_d06edcdf-851', 'JAMB', 'MAIN', '', '', 2025, 80, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ffbb3770-5a0', 'q_eng_0e68b129-b02', 'JAMB', 'MAIN', '', '', 2025, 81, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee569f87-e33', 'q_eng_f70d61dd-379', 'JAMB', 'MAIN', '', '', 2025, 82, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9bb875a4-a69', 'q_eng_19bf9120-591', 'JAMB', 'MAIN', '', '', 2025, 83, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_abdc8dbb-c16', 'q_eng_8f671be7-30d', 'JAMB', 'MAIN', '', '', 2025, 84, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f0b3d507-9b2', 'q_eng_dddfe32b-810', 'JAMB', 'MAIN', '', '', 2025, 85, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_966ef1df-a3a', 'q_eng_46119ac6-e1f', 'JAMB', 'MAIN', '', '', 2025, 86, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_deb1eadd-815', 'q_eng_4c3854d3-f32', 'JAMB', 'MAIN', '', '', 2025, 87, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_801b943a-2e7', 'q_eng_023c6ddf-222', 'JAMB', 'MAIN', '', '', 2025, 88, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71d2fd9f-a3f', 'q_eng_b67919a8-971', 'JAMB', 'MAIN', '', '', 2025, 89, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5024de18-14f', 'q_eng_3836b381-057', 'JAMB', 'MAIN', '', '', 2025, 90, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_12d8e3de-72d', 'q_eng_9e96379b-a75', 'JAMB', 'MAIN', '', '', 2025, 91, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4424714c-4d3', 'q_eng_bd2aae0b-83b', 'JAMB', 'MAIN', '', '', 2025, 92, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83f532e2-a14', 'q_eng_9d2ceb27-619', 'JAMB', 'MAIN', '', '', 2025, 93, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9eed2c97-d91', 'q_eng_f90fb0f7-9c4', 'JAMB', 'MAIN', '', '', 2025, 94, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2946a165-3dc', 'q_eng_7ab9b2cb-c8e', 'JAMB', 'MAIN', '', '', 2025, 95, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e61212b-a76', 'q_eng_4e4258c3-173', 'JAMB', 'MAIN', '', '', 2025, 96, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14fb8c24-513', 'q_eng_3f19ab0f-33c', 'JAMB', 'MAIN', '', '', 2025, 97, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb693074-9e2', 'q_eng_9003798b-ae4', 'JAMB', 'MAIN', '', '', 2025, 98, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_41edeed6-81b', 'q_eng_10eb3553-aa6', 'JAMB', 'MAIN', '', '', 2025, 99, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5fcd44de-0bc', 'q_eng_4d44aea1-c7d', 'JAMB', 'MAIN', '', '', 2025, 100, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_070fac7c-b63', 'q_eng_dac6ea35-400', 'JAMB', 'MAIN', '', '', 2025, 101, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2dc910aa-0ee', 'q_eng_d8df9c34-b10', 'JAMB', 'MAIN', '', '', 2025, 102, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_56affdeb-601', 'q_eng_dd0af4bc-ea5', 'JAMB', 'MAIN', '', '', 2025, 103, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2519767-856', 'q_eng_1e9c7a6e-f6b', 'JAMB', 'MAIN', '', '', 2025, 104, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_313d5807-048', 'q_eng_5469c40b-0ac', 'JAMB', 'MAIN', '', '', 2025, 105, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a9f03a60-46d', 'q_eng_abe49854-272', 'JAMB', 'MAIN', '', '', 2025, 106, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2ba06aaf-504', 'q_eng_0c1ae5fd-0ff', 'JAMB', 'MAIN', '', '', 2025, 107, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_09eda138-4f8', 'q_eng_bf6dccb8-853', 'JAMB', 'MAIN', '', '', 2025, 108, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_af0cc76b-ee4', 'q_eng_1072152e-5a7', 'JAMB', 'MAIN', '', '', 2025, 109, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6827db3-ac5', 'q_eng_c5ac0b60-4f7', 'JAMB', 'MAIN', '', '', 2025, 110, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b57af524-09d', 'q_eng_7376cd90-859', 'JAMB', 'MAIN', '', '', 2025, 111, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8c12eb31-a50', 'q_eng_51d7a760-d3e', 'JAMB', 'MAIN', '', '', 2025, 112, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1520b1a-6ab', 'q_eng_3970fcfc-529', 'JAMB', 'MAIN', '', '', 2025, 113, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b8211d1-95f', 'q_eng_91990069-7d8', 'JAMB', 'MAIN', '', '', 2025, 114, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_057e26dc-041', 'q_eng_e44f7bdf-b66', 'JAMB', 'MAIN', '', '', 2025, 115, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6cb824e0-1d6', 'q_eng_da8d11f4-547', 'JAMB', 'MAIN', '', '', 2025, 116, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_50feda07-c9a', 'q_eng_f78ece69-4dc', 'JAMB', 'MAIN', '', '', 2025, 117, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_85aa8302-026', 'q_eng_e269bcb2-9b6', 'JAMB', 'MAIN', '', '', 2025, 118, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0be047ad-e63', 'q_eng_526e0d00-19b', 'JAMB', 'MAIN', '', '', 2025, 119, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_39f2812d-c72', 'q_eng_7d091c52-3bd', 'JAMB', 'MAIN', '', '', 2025, 120, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9615d4ce-b7c', 'q_eng_2e4da6c5-f32', 'JAMB', 'MAIN', '', '', 2025, 121, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_653823d5-6a0', 'q_eng_125a0199-765', 'JAMB', 'MAIN', '', '', 2025, 122, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_99f05362-db7', 'q_eng_ce0592f1-e1f', 'JAMB', 'MAIN', '', '', 2025, 123, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b389c504-114', 'q_eng_4a86560f-4d7', 'JAMB', 'MAIN', '', '', 2025, 124, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e145516-5fb', 'q_eng_4e67ab34-f15', 'JAMB', 'MAIN', '', '', 2025, 125, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aef090fe-7c4', 'q_eng_7c73af3b-d6c', 'JAMB', 'MAIN', '', '', 2025, 126, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be4f5f4a-64c', 'q_eng_33cd3a70-c5f', 'JAMB', 'MAIN', '', '', 2025, 127, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bd1b6bbd-354', 'q_eng_2e0c4c8e-007', 'JAMB', 'MAIN', '', '', 2025, 128, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_38159f88-381', 'q_eng_11118054-2bf', 'JAMB', 'MAIN', '', '', 2025, 129, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_085d98e7-24c', 'q_eng_43292d61-89d', 'JAMB', 'MAIN', '', '', 2025, 130, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_99cd06d6-174', 'q_eng_018e40e7-299', 'JAMB', 'MAIN', '', '', 2025, 131, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb26739f-b9b', 'q_eng_bbeef19c-a7e', 'JAMB', 'MAIN', '', '', 2025, 132, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e512dfbc-99b', 'q_eng_ee84cdda-0b0', 'JAMB', 'MAIN', '', '', 2025, 133, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d5b627cb-580', 'q_eng_f0de2f71-25f', 'JAMB', 'MAIN', '', '', 2025, 134, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3dfe4b81-377', 'q_eng_4dd705a0-04b', 'JAMB', 'MAIN', '', '', 2025, 135, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c0bb1c0-38f', 'q_eng_59bba858-916', 'JAMB', 'MAIN', '', '', 2025, 136, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f82c1aa-9e2', 'q_eng_7fcad2ed-f84', 'JAMB', 'MAIN', '', '', 2025, 137, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f474d1f5-8cb', 'q_eng_7bb31273-c82', 'JAMB', 'MAIN', '', '', 2025, 138, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6385276-f72', 'q_eng_9f2c2129-916', 'JAMB', 'MAIN', '', '', 2025, 139, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bc9908dc-9b3', 'q_eng_95f130e6-cf1', 'JAMB', 'MAIN', '', '', 2025, 140, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c21537f-d17', 'q_eng_5fe5e498-b34', 'JAMB', 'MAIN', '', '', 2025, 141, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0e80905e-943', 'q_eng_45f22497-08e', 'JAMB', 'MAIN', '', '', 2025, 142, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ac8d2cf-eb1', 'q_eng_28f0048a-fce', 'JAMB', 'MAIN', '', '', 2025, 143, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fa1be0c0-9ab', 'q_eng_945e4566-424', 'JAMB', 'MAIN', '', '', 2025, 144, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2b89127f-bf8', 'q_eng_f75022e2-a24', 'JAMB', 'MAIN', '', '', 2025, 145, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1169f294-e95', 'q_eng_029674a4-031', 'JAMB', 'MAIN', '', '', 2025, 146, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9b9f824-d6e', 'q_eng_af43cf4b-bf5', 'JAMB', 'MAIN', '', '', 2025, 147, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ea3ed4d-0fa', 'q_eng_769ded24-758', 'JAMB', 'MAIN', '', '', 2025, 148, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0d2c4da6-5ad', 'q_eng_7b7ba5b9-932', 'JAMB', 'MAIN', '', '', 2025, 149, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de3761a1-8f6', 'q_eng_e0b536e0-34a', 'JAMB', 'MAIN', '', '', 2025, 150, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4227e1f-d05', 'q_eng_d5964e4d-d10', 'JAMB', 'MAIN', '', '', 2025, 151, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1867b6c-cbc', 'q_eng_e76e0716-80f', 'JAMB', 'MAIN', '', '', 2025, 152, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_907792a2-78a', 'q_eng_4487b652-6dc', 'JAMB', 'MAIN', '', '', 2025, 153, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_579c16fd-ca5', 'q_eng_abaedcb3-85c', 'JAMB', 'MAIN', '', '', 2025, 154, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8270dc76-215', 'q_eng_4c2be996-fbe', 'JAMB', 'MAIN', '', '', 2025, 155, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_514525a8-2ae', 'q_eng_976f56f5-fe4', 'JAMB', 'MAIN', '', '', 2025, 156, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d692099-c64', 'q_eng_0df613de-445', 'JAMB', 'MAIN', '', '', 2025, 157, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_09bbd447-828', 'q_eng_1e792b04-582', 'JAMB', 'MAIN', '', '', 2025, 158, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c562673d-520', 'q_eng_8fcd0060-05b', 'JAMB', 'MAIN', '', '', 2025, 159, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7683979c-3a1', 'q_eng_20b05ce0-c08', 'JAMB', 'MAIN', '', '', 2025, 160, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e81710f-ad2', 'q_eng_26981517-9e6', 'JAMB', 'MAIN', '', '', 2025, 161, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06b3c42c-4de', 'q_eng_6a4b8eef-c26', 'JAMB', 'MAIN', '', '', 2025, 162, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7136a386-564', 'q_eng_997a40bf-f8b', 'JAMB', 'MAIN', '', '', 2025, 163, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_20d0dcfd-6dd', 'q_eng_04fb2dce-c1d', 'JAMB', 'MAIN', '', '', 2025, 164, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_75a83601-d92', 'q_eng_fe305427-932', 'JAMB', 'MAIN', '', '', 2025, 165, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f319ed8-81e', 'q_eng_8fde806c-ec0', 'JAMB', 'MAIN', '', '', 2025, 166, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5e95c47-052', 'q_eng_232aac61-fd5', 'JAMB', 'MAIN', '', '', 2025, 167, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4940f167-f83', 'q_eng_2aa70c33-448', 'JAMB', 'MAIN', '', '', 2025, 168, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04cf2068-e10', 'q_eng_db355d76-d87', 'JAMB', 'MAIN', '', '', 2025, 169, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89c2e1c2-9eb', 'q_eng_52950b58-eb4', 'JAMB', 'MAIN', '', '', 2025, 170, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f873278-9f2', 'q_eng_0364a551-34b', 'JAMB', 'MAIN', '', '', 2025, 171, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc597c3d-c39', 'q_eng_5939490f-fe6', 'JAMB', 'MAIN', '', '', 2025, 172, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e3420d5-11c', 'q_eng_f8aea0f1-78c', 'JAMB', 'MAIN', '', '', 2025, 173, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_559ebb16-a2b', 'q_eng_c19ff9ac-d5b', 'JAMB', 'MAIN', '', '', 2025, 174, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66e85bba-07b', 'q_eng_993c8815-68a', 'JAMB', 'MAIN', '', '', 2025, 175, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a002da33-59d', 'q_eng_24b590b7-546', 'JAMB', 'MAIN', '', '', 2025, 176, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed8a00f3-20d', 'q_eng_9408986b-4ad', 'JAMB', 'MAIN', '', '', 2025, 177, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1161d1e5-29a', 'q_eng_bbe9a7e8-10f', 'JAMB', 'MAIN', '', '', 2025, 178, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db95d152-fd4', 'q_eng_22292697-f3e', 'JAMB', 'MAIN', '', '', 2025, 179, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_33d9ed2a-b62', 'q_eng_25204590-b2a', 'JAMB', 'MAIN', '', '', 2025, 180, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_543d0a9f-26e', 'q_eng_cd5b7ba1-75c', 'JAMB', 'MAIN', '', '', 2025, 181, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0558c50-be2', 'q_eng_eefe4de8-2c9', 'JAMB', 'MAIN', '', '', 2025, 182, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_106bb924-bf8', 'q_eng_b3a334f6-906', 'JAMB', 'MAIN', '', '', 2025, 183, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4eb10a82-9f8', 'q_eng_b193720c-9ca', 'JAMB', 'MAIN', '', '', 2025, 184, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bfc3d6ff-9c9', 'q_eng_2c740d4f-17e', 'JAMB', 'MAIN', '', '', 2025, 185, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30750854-2eb', 'q_eng_30816b23-066', 'JAMB', 'MAIN', '', '', 2025, 186, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_900772ae-c23', 'q_eng_8542db0a-ff9', 'JAMB', 'MAIN', '', '', 2025, 187, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bdf95b75-4e5', 'q_eng_800b17f8-b9b', 'JAMB', 'MAIN', '', '', 2025, 188, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cceb70c3-fb3', 'q_eng_a762dcea-4e1', 'JAMB', 'MAIN', '', '', 2025, 189, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6e069ff-7a3', 'q_eng_09431e1b-f14', 'JAMB', 'MAIN', '', '', 2025, 190, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db19913d-d90', 'q_eng_cdd0b2e7-54d', 'JAMB', 'MAIN', '', '', 2025, 191, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb005c4c-3fd', 'q_eng_91043dda-a75', 'JAMB', 'MAIN', '', '', 2025, 192, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_127d65d5-e8c', 'q_eng_e5222969-a06', 'JAMB', 'MAIN', '', '', 2025, 193, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1b460a6-d5f', 'q_eng_bf4d124b-7f7', 'JAMB', 'MAIN', '', '', 2025, 194, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5344f49c-c26', 'q_eng_581e7467-156', 'JAMB', 'MAIN', '', '', 2025, 195, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f61f4119-d35', 'q_eng_baf72fa6-6fc', 'JAMB', 'MAIN', '', '', 2025, 196, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c9f77f8-4e3', 'q_eng_d8d9dcf3-52e', 'JAMB', 'MAIN', '', '', 2025, 197, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c9091da6-21a', 'q_eng_f73c0fea-a2c', 'JAMB', 'MAIN', '', '', 2025, 198, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_39d1df8c-01a', 'q_eng_61342191-c4d', 'JAMB', 'MAIN', '', '', 2025, 199, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee9468ca-e5d', 'q_eng_988858e3-510', 'JAMB', 'MAIN', '', '', 2025, 200, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_93f9f019-b6c', 'q_eng_63aef763-1cd', 'JAMB', 'MAIN', '', '', 2025, 201, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4b91bcfe-673', 'q_eng_32146dab-32b', 'JAMB', 'MAIN', '', '', 2025, 202, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_972e1adc-b01', 'q_eng_2791f988-6fa', 'JAMB', 'MAIN', '', '', 2025, 203, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_830fc00a-932', 'q_eng_b412bd4e-09b', 'JAMB', 'MAIN', '', '', 2025, 204, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c64fbb0-395', 'q_eng_1a0eafd0-c3f', 'JAMB', 'MAIN', '', '', 2025, 205, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e23e072-872', 'q_eng_e6cdc9cd-038', 'JAMB', 'MAIN', '', '', 2025, 206, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e933c633-373', 'q_eng_f14cb01e-934', 'JAMB', 'MAIN', '', '', 2025, 207, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0de28b5-6c6', 'q_eng_8285e22a-a41', 'JAMB', 'MAIN', '', '', 2025, 208, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a6bd8115-c3f', 'q_eng_eb054da5-bef', 'JAMB', 'MAIN', '', '', 2025, 209, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84794077-387', 'q_eng_ccf53086-ce2', 'JAMB', 'MAIN', '', '', 2025, 210, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ba315e7-a3d', 'q_eng_8946138d-184', 'JAMB', 'MAIN', '', '', 2025, 211, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad4c8498-366', 'q_eng_86d64478-ada', 'JAMB', 'MAIN', '', '', 2025, 212, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f99802d2-58f', 'q_eng_d7237a57-3fc', 'JAMB', 'MAIN', '', '', 2025, 213, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd4fb12e-ad2', 'q_eng_3d81d986-9ad', 'JAMB', 'MAIN', '', '', 2025, 214, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb6bdfcf-212', 'q_eng_d16bb98b-ff5', 'JAMB', 'MAIN', '', '', 2025, 215, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd54d5da-560', 'q_eng_cdf2e571-977', 'JAMB', 'MAIN', '', '', 2025, 216, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_27d98423-139', 'q_eng_1ac9be40-fe6', 'JAMB', 'MAIN', '', '', 2025, 217, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0755ac9b-905', 'q_eng_74d990a6-50c', 'JAMB', 'MAIN', '', '', 2025, 218, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ee7e9f9-334', 'q_eng_837cdd89-32d', 'JAMB', 'MAIN', '', '', 2025, 219, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d52d37bb-ae2', 'q_eng_a19a8e1c-b48', 'JAMB', 'MAIN', '', '', 2025, 220, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_225a0b4e-be0', 'q_eng_8ceaa2ed-7d5', 'JAMB', 'MAIN', '', '', 2025, 221, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89c618c7-10f', 'q_eng_9235396f-43e', 'JAMB', 'MAIN', '', '', 2025, 222, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8e95d8d-d33', 'q_eng_2882ef44-e4f', 'JAMB', 'MAIN', '', '', 2025, 223, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_45850ff6-7dc', 'q_eng_ae9881ae-cd8', 'JAMB', 'MAIN', '', '', 2025, 224, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_081ac0d0-0f4', 'q_eng_5eb41ad1-bde', 'JAMB', 'MAIN', '', '', 2025, 225, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84f5a93b-570', 'q_eng_0860075f-9f6', 'JAMB', 'MAIN', '', '', 2025, 226, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2264e31c-439', 'q_eng_ce7b1449-902', 'JAMB', 'MAIN', '', '', 2025, 227, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4b354c3-43b', 'q_eng_9be4a413-0da', 'JAMB', 'MAIN', '', '', 2025, 228, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea430efe-188', 'q_eng_60358605-3b0', 'JAMB', 'MAIN', '', '', 2025, 229, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b834aeb-737', 'q_eng_98a822f8-443', 'JAMB', 'MAIN', '', '', 2025, 230, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_424d0221-fa7', 'q_eng_719f3aaa-83d', 'JAMB', 'MAIN', '', '', 2025, 231, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_81dc7251-9c6', 'q_eng_e7283302-ebe', 'JAMB', 'MAIN', '', '', 2025, 232, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5b8c3e3e-0cb', 'q_eng_f67a20ec-701', 'JAMB', 'MAIN', '', '', 2025, 233, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c79de00-46b', 'q_eng_b37d5050-28e', 'JAMB', 'MAIN', '', '', 2025, 234, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4575f361-3b0', 'q_eng_ea3b3a42-087', 'JAMB', 'MAIN', '', '', 2025, 235, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b0a8533-e71', 'q_eng_5af908af-e0a', 'JAMB', 'MAIN', '', '', 2025, 236, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d6484c24-1b2', 'q_eng_e4619169-9aa', 'JAMB', 'MAIN', '', '', 2025, 237, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa1fddbd-530', 'q_eng_73733055-5ea', 'JAMB', 'MAIN', '', '', 2025, 238, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be599ee3-674', 'q_eng_aa0c522d-042', 'JAMB', 'MAIN', '', '', 2025, 239, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40f7c24b-9e8', 'q_eng_59eaef4f-878', 'JAMB', 'MAIN', '', '', 2025, 240, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9bbfb7aa-b92', 'q_eng_3315a7ef-971', 'JAMB', 'MAIN', '', '', 2025, 241, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac5b1c24-8da', 'q_eng_43d5f9b3-9cc', 'JAMB', 'MAIN', '', '', 2025, 242, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6a578d34-801', 'q_eng_48b69eb6-676', 'JAMB', 'MAIN', '', '', 2025, 243, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b68d9204-edd', 'q_eng_18170204-247', 'JAMB', 'MAIN', '', '', 2025, 244, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a3f79db-448', 'q_eng_830d8a74-be5', 'JAMB', 'MAIN', '', '', 2025, 245, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2bab2a4c-a9e', 'q_eng_2d387736-106', 'JAMB', 'MAIN', '', '', 2025, 246, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_025c8ccd-e3f', 'q_eng_b2a075dc-c5e', 'JAMB', 'MAIN', '', '', 2025, 247, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec0e2cc7-2c6', 'q_eng_5e208310-d9e', 'JAMB', 'MAIN', '', '', 2025, 248, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8be97202-5b7', 'q_eng_a51f4a51-870', 'JAMB', 'MAIN', '', '', 2025, 249, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_869f8fb7-4c5', 'q_eng_025b0880-0ae', 'JAMB', 'MAIN', '', '', 2025, 250, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_78c5978e-732', 'q_eng_68161e48-326', 'JAMB', 'MAIN', '', '', 2025, 251, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_045274dc-7c7', 'q_eng_67ebacab-ef1', 'JAMB', 'MAIN', '', '', 2025, 252, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a29dadad-36e', 'q_eng_6729c763-735', 'JAMB', 'MAIN', '', '', 2025, 253, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_730977b3-01e', 'q_eng_4061ab5a-c59', 'JAMB', 'MAIN', '', '', 2025, 254, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ccfd6909-394', 'q_eng_c41c4bdb-fd6', 'JAMB', 'MAIN', '', '', 2025, 255, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8a44879-2a2', 'q_eng_d8cec630-dee', 'JAMB', 'MAIN', '', '', 2025, 256, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98abb92a-ee9', 'q_eng_8e1c7946-0ac', 'JAMB', 'MAIN', '', '', 2025, 257, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b54e8db7-395', 'q_eng_e212cc9f-1a4', 'JAMB', 'MAIN', '', '', 2025, 258, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a5f8fd6-3c2', 'q_eng_531ef478-be8', 'JAMB', 'MAIN', '', '', 2025, 259, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_51a83706-8d9', 'q_eng_233f753c-422', 'JAMB', 'MAIN', '', '', 2025, 260, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_08df21d4-192', 'q_eng_45583161-6da', 'JAMB', 'MAIN', '', '', 2025, 261, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d50ca4a6-9b2', 'q_eng_ac639013-828', 'JAMB', 'MAIN', '', '', 2025, 262, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aff3e52c-e87', 'q_eng_1bf19d68-cc7', 'JAMB', 'MAIN', '', '', 2025, 263, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e2dc18b-713', 'q_eng_8446e4c7-574', 'JAMB', 'MAIN', '', '', 2025, 264, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ad39282-3e1', 'q_eng_69f78808-6c4', 'JAMB', 'MAIN', '', '', 2025, 265, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_17d87599-894', 'q_eng_df5bbd3c-78d', 'JAMB', 'MAIN', '', '', 2025, 266, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f51cdbf-d68', 'q_eng_6d517e55-cfa', 'JAMB', 'MAIN', '', '', 2025, 267, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_965ee665-dae', 'q_eng_a5ef0517-7d1', 'JAMB', 'MAIN', '', '', 2025, 268, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8881fd73-02b', 'q_eng_c81d8b47-a72', 'JAMB', 'MAIN', '', '', 2025, 269, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ae0376d-51e', 'q_eng_4e2a664c-b61', 'JAMB', 'MAIN', '', '', 2025, 270, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8bd7d7a6-198', 'q_eng_ddf63859-3ff', 'JAMB', 'MAIN', '', '', 2025, 271, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06099332-d6f', 'q_eng_160adc16-8d7', 'JAMB', 'MAIN', '', '', 2025, 272, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ca64b8f7-d91', 'q_eng_1934189e-4bd', 'JAMB', 'MAIN', '', '', 2025, 273, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9403a344-b10', 'q_eng_041ad6ce-049', 'JAMB', 'MAIN', '', '', 2025, 274, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1eaa4a9e-dc5', 'q_eng_75054891-2bf', 'JAMB', 'MAIN', '', '', 2025, 275, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ddc6cede-4f8', 'q_eng_27b6b86f-7e8', 'JAMB', 'MAIN', '', '', 2025, 276, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4ff7d44b-7c2', 'q_eng_604b892b-d3a', 'JAMB', 'MAIN', '', '', 2025, 277, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_26f40e13-a37', 'q_eng_b4b4ea9d-4ce', 'JAMB', 'MAIN', '', '', 2025, 278, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98973c50-2a9', 'q_eng_f3d86de7-9dd', 'JAMB', 'MAIN', '', '', 2025, 279, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14c99a10-1db', 'q_eng_2a7e171f-f0d', 'JAMB', 'MAIN', '', '', 2025, 280, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3831e9a7-8dc', 'q_eng_c17559a2-4f9', 'JAMB', 'MAIN', '', '', 2025, 281, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf67fd9e-09a', 'q_eng_94d1b3f7-045', 'JAMB', 'MAIN', '', '', 2025, 282, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_25da2c7e-92b', 'q_eng_2a8aafae-854', 'JAMB', 'MAIN', '', '', 2025, 283, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40ae9af1-3e4', 'q_eng_145b1280-044', 'JAMB', 'MAIN', '', '', 2025, 284, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5a10b45-8b3', 'q_eng_6ae85b1c-2dc', 'JAMB', 'MAIN', '', '', 2025, 285, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac3112d7-afd', 'q_eng_6eb408a8-a19', 'JAMB', 'MAIN', '', '', 2025, 286, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71124474-a8c', 'q_eng_799b2e21-6fa', 'JAMB', 'MAIN', '', '', 2025, 287, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_858939e4-025', 'q_eng_7dd20050-b86', 'JAMB', 'MAIN', '', '', 2025, 288, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2e9a57a2-71f', 'q_eng_faf9b9d5-62b', 'JAMB', 'MAIN', '', '', 2025, 289, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d630c74a-42e', 'q_eng_e5bf0f48-679', 'JAMB', 'MAIN', '', '', 2025, 290, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_acca40b4-8d6', 'q_eng_3c08ef9e-071', 'JAMB', 'MAIN', '', '', 2025, 291, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8f57dcd-66f', 'q_eng_409a0894-4b3', 'JAMB', 'MAIN', '', '', 2025, 292, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ec43301-cd6', 'q_eng_86c9694e-84b', 'JAMB', 'MAIN', '', '', 2025, 293, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_47b7b7a0-9d7', 'q_eng_c374c76c-9d0', 'JAMB', 'MAIN', '', '', 2025, 294, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e983ec89-d0b', 'q_eng_59a745ed-a87', 'JAMB', 'MAIN', '', '', 2025, 295, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_344ee168-700', 'q_eng_28c96c53-808', 'JAMB', 'MAIN', '', '', 2025, 296, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3ab8d81b-c91', 'q_eng_a8b9af1a-929', 'JAMB', 'MAIN', '', '', 2025, 297, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ce43bb9-e05', 'q_eng_d27fbc96-8fe', 'JAMB', 'MAIN', '', '', 2025, 298, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2983268e-d9c', 'q_eng_0a00ecff-c64', 'JAMB', 'MAIN', '', '', 2025, 299, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_901cb0a2-b8c', 'q_eng_03a4e79f-fb3', 'JAMB', 'MAIN', '', '', 2025, 300, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_694f29ed-87e', 'q_gov_92f375db-7e4', 'WAEC', 'MAIN', '', '', 1999, 51322, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55c5461c-d83', 'q_gov_5124027f-22d', 'WAEC', 'MAIN', '', '', 1999, 51323, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c6ffe672-cce', 'q_gov_1bb86027-545', 'WAEC', 'MAIN', '', '', 1999, 51324, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b5d6fdb6-85e', 'q_gov_185aecda-c49', 'WAEC', 'MAIN', '', '', 1999, 51325, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48ebda3a-ed7', 'q_gov_4b3e9d99-8f5', 'WAEC', 'MAIN', '', '', 1999, 51326, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb4aaa64-7c7', 'q_gov_e29f8617-67c', 'WAEC', 'MAIN', '', '', 1998, 51339, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_038c0672-018', 'q_gov_af55667e-f3f', 'WAEC', 'MAIN', '', '', 1998, 51341, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3fde9124-f08', 'q_gov_bc805b16-106', 'WAEC', 'MAIN', '', '', 1998, 51343, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9af4170c-bb5', 'q_gov_ebb4fa0d-f23', 'WAEC', 'MAIN', '', '', 1998, 51344, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_96173a7d-39c', 'q_gov_5ca6fadb-ca0', 'WAEC', 'MAIN', '', '', 1998, 51346, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ebcd3a0f-ee8', 'q_gov_cb0b76b0-9c1', 'WAEC', 'MAIN', '', '', 1998, 51348, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_39bcdbdb-ae9', 'q_gov_4a012bb3-fdd', 'WAEC', 'MAIN', '', '', 1998, 51355, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec0bc9d0-073', 'q_gov_c18bec92-364', 'WAEC', 'MAIN', '', '', 1998, 51359, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7bb491c-d08', 'q_gov_de6069d6-e8c', 'WAEC', 'MAIN', '', '', 1998, 51363, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d7fba62-060', 'q_gov_af68c3c5-04d', 'WAEC', 'MAIN', '', '', 1998, 51365, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d27ef69f-436', 'q_gov_51aab37d-05a', 'WAEC', 'MAIN', '', '', 1997, 51395, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b7059697-4a4', 'q_gov_b24ee8dc-5e5', 'WAEC', 'MAIN', '', '', 1997, 51399, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ecf4f7e6-d29', 'q_gov_21c02c34-02d', 'WAEC', 'MAIN', '', '', 1997, 51402, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8d9976fa-34f', 'q_gov_867f3d02-e52', 'WAEC', 'MAIN', '', '', 1997, 51407, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_65ffc7be-0ae', 'q_gov_3d2a7844-a62', 'WAEC', 'MAIN', '', '', 1997, 51408, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b3bfe3be-f88', 'q_gov_4f28b92d-c6d', 'WAEC', 'MAIN', '', '', 1997, 51411, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9f95151d-2a2', 'q_gov_a4ca4d44-5ed', 'WAEC', 'MAIN', '', '', 1997, 51412, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b1103c6d-431', 'q_gov_5caeb646-3bc', 'WAEC', 'MAIN', '', '', 1997, 51414, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_def2b3f8-de6', 'q_gov_ea4426aa-0e5', 'WAEC', 'MAIN', '', '', 1997, 51416, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ceb9f96-895', 'q_gov_68c30ff9-0bf', 'WAEC', 'MAIN', '', '', 1997, 51417, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ff6a68b-061', 'q_gov_b76c646e-d74', 'WAEC', 'MAIN', '', '', 1996, 51418, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c371e66d-3e5', 'q_gov_e12c244f-cc6', 'WAEC', 'MAIN', '', '', 1996, 51420, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_669d8754-5f6', 'q_gov_90622545-e00', 'WAEC', 'MAIN', '', '', 1996, 51421, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4c69ed9-8fa', 'q_gov_14dc0dc0-feb', 'WAEC', 'MAIN', '', '', 1996, 51423, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98dd3a9c-152', 'q_gov_76ec7eb4-140', 'WAEC', 'MAIN', '', '', 1996, 51427, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_85b259d6-387', 'q_gov_75987bab-afe', 'WAEC', 'MAIN', '', '', 1996, 51428, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_926d2199-97a', 'q_gov_7339edb7-2f5', 'WAEC', 'MAIN', '', '', 1996, 51429, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_10ef0a85-740', 'q_gov_317bdddb-ec3', 'WAEC', 'MAIN', '', '', 1996, 51430, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95ff9572-e5f', 'q_gov_bf0a6d55-d45', 'WAEC', 'MAIN', '', '', 1996, 51431, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04942eb9-ed6', 'q_gov_2607e672-6c1', 'WAEC', 'MAIN', '', '', 1995, 51432, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b8505bc-696', 'q_gov_e09285bf-7e6', 'WAEC', 'MAIN', '', '', 1995, 51433, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_04c7ba8c-878', 'q_gov_98351b99-52d', 'WAEC', 'MAIN', '', '', 1995, 51434, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a072fd9-6ff', 'q_gov_73a9936a-dda', 'WAEC', 'MAIN', '', '', 1995, 51435, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7a5a413c-1ea', 'q_gov_4f671f76-bd8', 'WAEC', 'MAIN', '', '', 1995, 51436, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3a188880-7d6', 'q_gov_4edb4087-f1d', 'WAEC', 'MAIN', '', '', 1995, 51437, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_45fc2748-5bc', 'q_gov_2e85d752-f38', 'WAEC', 'MAIN', '', '', 1995, 51438, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a9fd224-41c', 'q_gov_7e34a9c1-b6a', 'WAEC', 'MAIN', '', '', 1995, 51440, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_35bab1d8-3dc', 'q_gov_7b8aad36-e4d', 'WAEC', 'MAIN', '', '', 1995, 51441, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc80ba22-9ea', 'q_gov_07d00469-74e', 'WAEC', 'MAIN', '', '', 1995, 51442, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_736eb0f3-568', 'q_gov_80882731-15f', 'WAEC', 'MAIN', '', '', 1994, 51444, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7a075373-136', 'q_gov_8ed25927-eca', 'WAEC', 'MAIN', '', '', 1994, 51446, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_42e8c35f-7a3', 'q_gov_b02db835-a00', 'WAEC', 'MAIN', '', '', 1994, 51447, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_73a5f718-26d', 'q_gov_55a63c92-23d', 'WAEC', 'MAIN', '', '', 1994, 51450, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_03beb1a8-302', 'q_gov_5e335e13-595', 'WAEC', 'MAIN', '', '', 1994, 51451, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8a6a230-695', 'q_gov_5a2e4226-fa1', 'WAEC', 'MAIN', '', '', 1994, 51454, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_353c69b5-ae5', 'q_gov_f1389fbe-81d', 'WAEC', 'MAIN', '', '', 1994, 51456, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_719a77ae-eb7', 'q_gov_962a56b0-443', 'WAEC', 'MAIN', '', '', 1994, 51458, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_220836d1-f44', 'q_gov_093c07cc-0b4', 'WAEC', 'MAIN', '', '', 1994, 51459, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ac6692c-621', 'q_gov_8af15102-c82', 'WAEC', 'MAIN', '', '', 1993, 51462, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_efbae53c-2de', 'q_gov_a0cd3977-96d', 'WAEC', 'MAIN', '', '', 1993, 51464, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_238ba6f7-028', 'q_gov_088202d5-4bb', 'WAEC', 'MAIN', '', '', 1993, 51465, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_798d619b-b77', 'q_gov_458a0587-3f4', 'WAEC', 'MAIN', '', '', 1993, 51468, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e051170b-87c', 'q_gov_c009b0a6-00c', 'WAEC', 'MAIN', '', '', 1993, 51471, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_951516d1-a92', 'q_gov_a65f175e-9e5', 'WAEC', 'MAIN', '', '', 1993, 51473, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15a9d1e6-c59', 'q_gov_d5192fb2-b75', 'WAEC', 'MAIN', '', '', 1993, 51475, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a43eb13c-67c', 'q_gov_c2c3d5d0-6a5', 'WAEC', 'MAIN', '', '', 1993, 51476, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e13a5480-445', 'q_gov_c130c3a8-db5', 'WAEC', 'MAIN', '', '', 1993, 51478, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_791c2de8-fbd', 'q_gov_9550fb97-d86', 'WAEC', 'MAIN', '', '', 1993, 51479, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_beeaa7e8-b2f', 'q_gov_824ebd73-429', 'WAEC', 'MAIN', '', '', 1992, 51489, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6d60c71f-7cd', 'q_gov_7204eeb6-4d4', 'WAEC', 'MAIN', '', '', 1992, 51495, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_224fa538-f12', 'q_gov_c8866681-8db', 'WAEC', 'MAIN', '', '', 1992, 51500, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6db380ec-c7d', 'q_gov_d559a1a3-bf8', 'WAEC', 'MAIN', '', '', 1992, 51503, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea00e4fc-276', 'q_gov_f38fe588-b1c', 'WAEC', 'MAIN', '', '', 1992, 51505, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95395982-636', 'q_gov_c5acea3d-52e', 'WAEC', 'MAIN', '', '', 1992, 51508, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14348509-49e', 'q_gov_1123cd61-20f', 'WAEC', 'MAIN', '', '', 1992, 51509, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_713b92cf-02b', 'q_gov_b14309fd-192', 'WAEC', 'MAIN', '', '', 1992, 51512, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5c815cc3-877', 'q_gov_524d61d6-072', 'WAEC', 'MAIN', '', '', 1992, 51514, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2ccaefdd-dc8', 'q_gov_eb91a34e-906', 'WAEC', 'MAIN', '', '', 1992, 51515, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e469fd3-d85', 'q_gov_60cb8c85-afc', 'WAEC', 'MAIN', '', '', 1991, 51520, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e12d19c-ee9', 'q_gov_94b63b20-76a', 'WAEC', 'MAIN', '', '', 1991, 51522, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cdcad78c-b71', 'q_gov_5779d99e-aa0', 'WAEC', 'MAIN', '', '', 1991, 51523, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6648553a-e2c', 'q_gov_6342969f-a8a', 'WAEC', 'MAIN', '', '', 1991, 51524, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2c1fee1a-df9', 'q_gov_3c89d5d6-e6a', 'WAEC', 'MAIN', '', '', 1991, 51527, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ccda4a9c-6be', 'q_gov_ed58b449-100', 'WAEC', 'MAIN', '', '', 1991, 51528, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6cd97da6-58a', 'q_gov_de9d1aea-bf3', 'WAEC', 'MAIN', '', '', 1991, 51529, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_716be4d4-b70', 'q_gov_37ed0e15-821', 'WAEC', 'MAIN', '', '', 1991, 51531, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8174398a-796', 'q_gov_a59ee8e9-ba5', 'WAEC', 'MAIN', '', '', 1991, 51532, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ce17c5f-63a', 'q_gov_8b9ea702-c5c', 'WAEC', 'MAIN', '', '', 1990, 51535, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a98862a-c1f', 'q_gov_093bfa48-c69', 'WAEC', 'MAIN', '', '', 1990, 51537, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6a01a7ad-b1b', 'q_gov_1ca76880-577', 'WAEC', 'MAIN', '', '', 1990, 51539, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd4ced2e-219', 'q_gov_a4adf997-f73', 'WAEC', 'MAIN', '', '', 1990, 51540, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8c05728f-fa1', 'q_gov_03378fcf-e32', 'WAEC', 'MAIN', '', '', 1990, 51542, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c71d6fbb-026', 'q_gov_99d2b2ed-e38', 'WAEC', 'MAIN', '', '', 1990, 51546, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_85975046-e9b', 'q_gov_eb961905-fdd', 'WAEC', 'MAIN', '', '', 1990, 51551, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55c47d13-9be', 'q_gov_81b209ec-356', 'WAEC', 'MAIN', '', '', 1990, 51552, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ccafafe-fa7', 'q_gov_083e5a07-cdc', 'WAEC', 'MAIN', '', '', 1990, 51555, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c8abf3d-b8a', 'q_gov_c4b10c27-71c', 'WAEC', 'MAIN', '', '', 1990, 51561, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52a8ee6e-c7e', 'q_gov_708c2e76-375', 'WAEC', 'MAIN', '', '', 1989, 51565, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2b7399c3-604', 'q_gov_8df6a01f-369', 'WAEC', 'MAIN', '', '', 1989, 51568, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8f9d798-40d', 'q_gov_6c52ffe3-fa6', 'WAEC', 'MAIN', '', '', 1989, 51571, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14ccf180-917', 'q_gov_29184343-7b9', 'WAEC', 'MAIN', '', '', 1989, 51572, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1fa0acad-237', 'q_gov_674d13b3-c83', 'WAEC', 'MAIN', '', '', 1989, 51576, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_68e2cbbe-f53', 'q_gov_083836a7-6e7', 'WAEC', 'MAIN', '', '', 1989, 51577, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_758cfe89-7bf', 'q_gov_f1382e40-f79', 'WAEC', 'MAIN', '', '', 1989, 51579, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3768ce0c-60c', 'q_gov_a3beef41-858', 'WAEC', 'MAIN', '', '', 1989, 51580, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6969cbc9-0b9', 'q_gov_467c9e28-3e3', 'WAEC', 'MAIN', '', '', 1989, 51582, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c33b119d-1e8', 'q_gov_0020b5b9-c82', 'WAEC', 'MAIN', '', '', 1989, 51583, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2aa245c7-f24', 'q_gov_7c579806-d26', 'WAEC', 'MAIN', '', '', 1988, 51609, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2a67ceb-039', 'q_gov_0f6824b8-e6e', 'WAEC', 'MAIN', '', '', 1988, 51610, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_08e49a56-52a', 'q_gov_3dbf1750-a86', 'WAEC', 'MAIN', '', '', 1988, 51612, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59bd894b-512', 'q_gov_682c2646-35e', 'WAEC', 'MAIN', '', '', 1988, 51613, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f83d8b9-828', 'q_gov_6428099f-aaa', 'WAEC', 'MAIN', '', '', 1988, 51614, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ff1ceb4-d25', 'q_gov_104c5179-0c1', 'WAEC', 'MAIN', '', '', 1988, 51615, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3de4bea2-757', 'q_gov_295fc7d1-ac6', 'WAEC', 'MAIN', '', '', 1988, 51616, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_73851bbd-eb7', 'q_gov_f93c1c1d-e2b', 'WAEC', 'MAIN', '', '', 1988, 51617, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_45968847-c76', 'q_gov_3b7f17c6-fd0', 'WAEC', 'MAIN', '', '', 1988, 51619, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d1cbeb6-ece', 'q_gov_3ea46734-d01', 'WAEC', 'MAIN', '', '', 1988, 51621, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_01e06e96-51b', 'q_gov_cfb5e6ae-3bc', 'WAEC', 'MAIN', '', '', 2019, 57667, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e1b10aa6-6cd', 'q_gov_0ef4cbdd-c10', 'WAEC', 'MAIN', '', '', 2019, 57677, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ef80157d-9d1', 'q_gov_96bbd984-a42', 'WAEC', 'MAIN', '', '', 2019, 57682, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b27f3b59-98a', 'q_gov_bad9a370-b9d', 'WAEC', 'MAIN', '', '', 2019, 57689, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_91db5601-a0d', 'q_gov_65bc8d1e-4ec', 'WAEC', 'MAIN', '', '', 2019, 57693, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2e0c1c78-57f', 'q_gov_9ce3594b-4f1', 'WAEC', 'MAIN', '', '', 2019, 57706, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59effc27-32f', 'q_gov_78f69ba1-1db', 'WAEC', 'MAIN', '', '', 2019, 57709, NULL);
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dfcac30f-072', 'q_gov_fcbafa3a-34f', 'WAEC', 'MAIN', '', '', 2019, 57719, NULL);

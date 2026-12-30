@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T19:04:44.064Z",
+  "updatedAt": "2026-12-30T19:20:55.093Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1369783,
-    "withAnswerKey": 1009574,
-    "keyConflicts": 110580,
-    "missingKey": 360209,
-    "totalAppearances": 1902609,
-    "deduplicatedClonesSaved": 532826,
+    "canonicalQuestions": 1370270,
+    "withAnswerKey": 1009959,
+    "keyConflicts": 110565,
+    "missingKey": 360311,
+    "totalAppearances": 1903782,
+    "deduplicatedClonesSaved": 533512,
     "passages": 173571,
     "diagramAssets": 8461,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 461767,
-    "WAEC": 149658,
+    "JAMB": 462067,
+    "WAEC": 150531,
     "NECO": 33621,
     "POST_UTME": 1726,
     "MMLU": 270574,
@@ -39,10 +39,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 397573,
-      "withAnswerKey": 223642,
+      "canonical": 397654,
+      "withAnswerKey": 223723,
       "keyConflicts": 0,
-      "appearances": 499251
+      "appearances": 499811
     },
     {
       "subjectCode": "BIO",
@@ -53,17 +53,17 @@
     },
     {
       "subjectCode": "MTH",
-      "canonical": 173968,
-      "withAnswerKey": 152226,
+      "canonical": 174094,
+      "withAnswerKey": 152282,
       "keyConflicts": 0,
-      "appearances": 217783
+      "appearances": 217932
     },
     {
       "subjectCode": "ISC",
-      "canonical": 105058,
-      "withAnswerKey": 103243,
+      "canonical": 105338,
+      "withAnswerKey": 103491,
       "keyConflicts": 0,
-      "appearances": 156947
+      "appearances": 157291
     },
     {
       "subjectCode": "CHM",
@@ -84,7 +84,7 @@
       "canonical": 44387,
       "withAnswerKey": 41584,
       "keyConflicts": 0,
-      "appearances": 80557
+      "appearances": 80677
     },
     {
       "subjectCode": "ECO",
@@ -11061,13 +11061,13 @@
       "source": "public-classroom",
       "subjectCode": "GOV",
       "examBody": "WAEC",
-      "nextPage": 46,
-      "totalHarvested": 225,
+      "nextPage": 70,
+      "totalHarvested": 345,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "active",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T19:01:19.942Z"
+      "status": "blocked",
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T21:19:50.023Z",
+      "updatedAt": "2026-12-30T19:19:50.023Z"
     },
     {
       "cursorKey": "wayback:myschool-acc",
@@ -11078,23 +11078,23 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "replay_rate_limited",
+      "lastError": "cdx_http_503",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T19:11:43.680Z",
-      "updatedAt": "2026-12-30T18:36:45.936Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T21:15:14.443Z",
+      "updatedAt": "2026-12-30T19:15:14.443Z"
     },
     {
       "cursorKey": "gh-code-search:wassce-question-options",
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 2,
-      "totalHarvested": 20,
+      "nextPage": 3,
+      "totalHarvested": 30,
       "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T18:47:27.111Z"
+      "updatedAt": "2026-12-30T19:14:44.580Z"
     },
     {
       "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/social-studies-2020.json",
@@ -11178,9 +11178,112 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T19:20:36.819Z",
       "updatedAt": "2026-12-30T18:50:36.819Z"
+    },
+    {
+      "cursorKey": "gh-code-search:post-utme-options",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T19:44:51.270Z",
+      "updatedAt": "2026-12-30T19:14:51.270Z"
+    },
+    {
+      "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/integrated-science-2020.json",
+      "source": "github-datasets",
+      "subjectCode": "ISC",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 42,
+      "status": "completed",
+      "updatedAt": "2026-12-30T19:14:55.231Z"
+    },
+    {
+      "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/core-mathematics-2023.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 35,
+      "status": "completed",
+      "updatedAt": "2026-12-30T19:14:58.404Z"
+    },
+    {
+      "cursorKey": "gh-search:Ayiiga/Giga3-v2:web/lib/gigalearn/examPractice/banks/wassce-english.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 260,
+      "status": "completed",
+      "updatedAt": "2026-12-30T19:15:04.464Z"
+    },
+    {
+      "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/core-mathematics-2022.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 38,
+      "status": "completed",
+      "updatedAt": "2026-12-30T19:15:04.586Z"
+    },
+    {
+      "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/core-mathematics-2020.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 37,
+      "status": "completed",
+      "updatedAt": "2026-12-30T19:15:04.692Z"
+    },
+    {
+      "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/core-mathematics-2024.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 39,
+      "status": "completed",
+      "updatedAt": "2026-12-30T19:15:04.794Z"
+    },
+    {
+      "cursorKey": "gh-search:Ayiiga/Giga3-v2:web/lib/gigalearn/examPractice/banks/wassce-integrated-science.json",
+      "source": "github-datasets",
+      "subjectCode": "ISC",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 302,
+      "status": "completed",
+      "updatedAt": "2026-12-30T19:15:05.094Z"
+    },
+    {
+      "cursorKey": "gh-search:flexisystems2000/Flexi-JAMB-CBT-App-:question_bank/the_lekki_headmaster.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 300,
+      "status": "completed",
+      "updatedAt": "2026-12-30T19:15:05.265Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52819691640_1",
+      "source": "all",
+      "itemsFetched": 1173,
+      "newCanonical": 487,
+      "clonesLinked": 686,
+      "keyConflicts": 2,
+      "status": "continuing",
+      "timestamp": "2026-12-30T19:20:39.574Z"
+    },
     {
       "runId": "gh_52817502745_1",
       "source": "all",
@@ -11420,16 +11523,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T01:31:24.126Z"
-    },
-    {
-      "runId": "gh_52652460728_1",
-      "source": "all",
-      "itemsFetched": 32496,
-      "newCanonical": 32130,
-      "clonesLinked": 366,
-      "keyConflicts": 6,
-      "status": "continuing",
-      "timestamp": "2026-12-30T01:22:18.743Z"
     }
   ]
 }
