@@ -1,7 +1,7 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-30T20:17:28.966Z`
+* **Last Heartbeat:** `2026-12-30T20:27:06.201Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
@@ -9,8 +9,8 @@
 | :--- | ---: |
 | **Unique Canonical Questions (`vault/questions/`)** | **1,370,300** |
 | **Questions with Published Answer Key** | **1,009,959** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,905,257** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **534,957** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,905,277** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **534,977** |
 | **Shared Passages (`vault/passages/`)** | **173,571** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **8,462** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **368** |
@@ -18,7 +18,7 @@
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME | BECE | RACE | MMLU | NEET | GMAT-GRE | USMLE | SAT | SCIENCEQA | LSAT | ARC | OLYMPIAD | SCIQ | JUPEB | JEE | IJMB | A-LEVEL | AP |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 462,067 | 152,006 | 33,621 | 1,726 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
+| 462,067 | 152,026 | 33,621 | 1,726 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
@@ -36,7 +36,7 @@
 | **SOC** | 34,525 | 33,167 | 39,542 |
 | **COM** | 19,098 | 16,460 | 39,120 |
 | **LIT** | 18,208 | 16,103 | 36,352 |
-| **ACC** | 16,478 | 15,660 | 31,237 |
+| **ACC** | 16,478 | 15,660 | 31,257 |
 | **PHE** | 21,168 | 20,788 | 25,290 |
 | **HIS** | 12,011 | 11,960 | 21,562 |
 | **FUR_MTH** | 17,506 | 3,081 | 19,663 |

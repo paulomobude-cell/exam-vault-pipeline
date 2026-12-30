@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T20:17:28.966Z",
+  "updatedAt": "2026-12-30T20:27:06.201Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370300,
     "withAnswerKey": 1009959,
-    "keyConflicts": 103202,
+    "keyConflicts": 102944,
     "missingKey": 360341,
-    "totalAppearances": 1905257,
-    "deduplicatedClonesSaved": 534957,
+    "totalAppearances": 1905277,
+    "deduplicatedClonesSaved": 534977,
     "passages": 173571,
     "diagramAssets": 8462,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462067,
-    "WAEC": 152006,
+    "WAEC": 152026,
     "NECO": 33621,
     "POST_UTME": 1726,
     "MMLU": 270574,
@@ -133,7 +133,7 @@
       "canonical": 16478,
       "withAnswerKey": 15660,
       "keyConflicts": 0,
-      "appearances": 31237
+      "appearances": 31257
     },
     {
       "subjectCode": "PHE",
@@ -9811,10 +9811,11 @@
       "examBody": "MULTI",
       "nextPage": 4,
       "totalHarvested": 2,
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T20:11:53.931Z"
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T20:53:22.136Z",
+      "updatedAt": "2026-12-30T20:23:22.136Z"
     },
     {
       "cursorKey": "wayback:myschool-phy",
@@ -11309,24 +11310,24 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+      "lastError": "replay_rate_limited",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T20:16:06.880Z",
-      "updatedAt": "2026-12-30T19:46:06.880Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T22:23:44.386Z",
+      "updatedAt": "2026-12-30T20:23:44.386Z"
     },
     {
       "cursorKey": "classroom-archive:waec-theory:accounts-principles-of-accounts",
       "source": "public-classroom",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 3,
-      "totalHarvested": 10,
+      "nextPage": 7,
+      "totalHarvested": 30,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T20:17:10.548Z",
-      "updatedAt": "2026-12-30T19:47:10.548Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T22:26:16.996Z",
+      "updatedAt": "2026-12-30T20:26:16.996Z"
     },
     {
       "cursorKey": "gh-code-search:jamb-examtype-json",
@@ -11471,6 +11472,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52832111224_1",
+      "source": "all",
+      "itemsFetched": 20,
+      "newCanonical": 0,
+      "clonesLinked": 20,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T20:26:52.653Z"
+    },
     {
       "runId": "gh_52830204349_1",
       "source": "all",
@@ -11710,16 +11721,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T11:34:56.621Z"
-    },
-    {
-      "runId": "gh_52738932238_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T11:25:47.954Z"
     }
   ]
 }
