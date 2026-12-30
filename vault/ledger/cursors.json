@@ -720,11 +720,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+    "lastError": "replay_rate_limited",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T20:33:25.089Z",
-    "updatedAt": "2026-12-30T20:03:25.089Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-30T22:48:05.100Z",
+    "updatedAt": "2026-12-30T20:48:05.100Z"
   },
   {
     "cursorKey": "wayback:myschool-mth",
@@ -8363,9 +8363,9 @@
     "status": "blocked",
     "gapStrikes": 1,
     "zeroYieldPages": 1,
-    "updatedAt": "2026-12-30T20:03:25.094Z",
-    "nextRetryAfter": "2026-12-30T20:33:25.089Z",
-    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout"
+    "updatedAt": "2026-12-30T20:48:05.106Z",
+    "nextRetryAfter": "2026-12-30T21:20:10.333Z",
+    "lastError": "wayback_paused:replay_rate_limited"
   },
   {
     "cursorKey": "classroom-api-v2:hausa:full",
@@ -10370,11 +10370,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
+    "lastError": "wayback_paused:replay_rate_limited",
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T20:33:25.089Z",
-    "updatedAt": "2026-12-30T20:03:25.094Z"
+    "nextRetryAfter": "2026-12-30T21:20:10.333Z",
+    "updatedAt": "2026-12-30T20:48:05.106Z"
   },
   {
     "cursorKey": "gh-code-search:neco-question-options",
@@ -11066,10 +11066,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "active",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T20:31:40.525Z"
+    "status": "blocked",
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-30T22:47:47.401Z",
+    "updatedAt": "2026-12-30T20:47:47.401Z"
   },
   {
     "cursorKey": "wayback:myschool-agr",
@@ -11103,13 +11103,12 @@
     "source": "public-classroom",
     "subjectCode": "AGR",
     "examBody": "WAEC",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T20:34:57.491Z",
-    "updatedAt": "2026-12-30T20:04:57.491Z"
+    "nextPage": 71,
+    "totalHarvested": 351,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T20:50:09.160Z"
   },
   {
     "cursorKey": "wayback:myschool-civ",
@@ -11120,11 +11119,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+    "lastError": "wayback_paused:replay_rate_limited",
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T20:42:22.220Z",
-    "updatedAt": "2026-12-30T20:12:22.220Z"
+    "nextRetryAfter": "2026-12-30T21:20:10.333Z",
+    "updatedAt": "2026-12-30T20:48:05.106Z"
   },
   {
     "cursorKey": "classroom-archive:waec-theory:geography",
@@ -11480,10 +11479,23 @@
     "subjectCode": "BIO",
     "examBody": "WAEC",
     "nextPage": 10,
-    "totalHarvested": 45,
-    "status": "active",
+    "totalHarvested": 50,
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T20:40:13.251Z"
+    "updatedAt": "2026-12-30T20:50:20.348Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-y2025:economics",
+    "source": "public-classroom",
+    "subjectCode": "ECO",
+    "examBody": "WAEC",
+    "nextPage": 6,
+    "totalHarvested": 25,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T21:21:50.461Z",
+    "updatedAt": "2026-12-30T20:51:50.461Z"
   }
 ]

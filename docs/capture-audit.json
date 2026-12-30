@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-30T20:40:55.419Z",
-  "totalCanonicalQuestions": 1370466,
-  "captureVerified": 1354503,
+  "auditedAt": "2026-12-30T20:52:32.849Z",
+  "totalCanonicalQuestions": 1370474,
+  "captureVerified": 1354511,
   "missingDiagram": 2515,
   "missingPassage": 281,
   "ocrCorrupted": 12584,
@@ -18,8 +18,8 @@
     },
     {
       "subjectCode": "BIO",
-      "total": 263393,
-      "captureVerified": 262890,
+      "total": 263394,
+      "captureVerified": 262891,
       "missingDiagram": 342,
       "missingPassage": 5,
       "ocrCorrupted": 17,
@@ -81,8 +81,8 @@
     },
     {
       "subjectCode": "ECO",
-      "total": 26017,
-      "captureVerified": 25492,
+      "total": 26018,
+      "captureVerified": 25493,
       "missingDiagram": 116,
       "missingPassage": 0,
       "ocrCorrupted": 406,
@@ -171,8 +171,8 @@
     },
     {
       "subjectCode": "AGR",
-      "total": 10812,
-      "captureVerified": 10735,
+      "total": 10818,
+      "captureVerified": 10741,
       "missingDiagram": 70,
       "missingPassage": 0,
       "ocrCorrupted": 4,

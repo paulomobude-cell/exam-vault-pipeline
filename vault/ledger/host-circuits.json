@@ -13,7 +13,7 @@
     "consecutiveWafBlocks": 0,
     "totalWafBlocks": 12,
     "openUntilEpochMs": 0,
-    "updatedAt": "2026-12-30T20:40:13.249Z",
+    "updatedAt": "2026-12-30T20:51:01.895Z",
     "lastStatus": 200,
     "lastReason": "ok"
   },
@@ -39,7 +39,7 @@
     "consecutiveWafBlocks": 0,
     "totalWafBlocks": 0,
     "openUntilEpochMs": 0,
-    "updatedAt": "2026-12-30T20:32:33.267Z",
+    "updatedAt": "2026-12-30T20:47:50.645Z",
     "lastStatus": 200,
     "lastReason": "ok"
   }
