@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T18:26:57.051Z",
+  "updatedAt": "2026-12-30T18:39:01.102Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1369686,
     "withAnswerKey": 1009544,
-    "keyConflicts": 115175,
+    "keyConflicts": 115179,
     "missingKey": 360142,
-    "totalAppearances": 1902238,
-    "deduplicatedClonesSaved": 532552,
+    "totalAppearances": 1902268,
+    "deduplicatedClonesSaved": 532582,
     "passages": 173571,
     "diagramAssets": 8461,
     "sqlBatchFiles": 368
@@ -16,7 +16,7 @@
   "byExamBody": {
     "JAMB": 461767,
     "WAEC": 149327,
-    "NECO": 33581,
+    "NECO": 33611,
     "POST_UTME": 1726,
     "MMLU": 270574,
     "A_LEVEL": 468,
@@ -91,7 +91,7 @@
       "canonical": 26017,
       "withAnswerKey": 24023,
       "keyConflicts": 0,
-      "appearances": 55413
+      "appearances": 55443
     },
     {
       "subjectCode": "CRS",
@@ -8607,9 +8607,9 @@
       "totalHarvested": 7,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T18:35:30.988Z",
-      "updatedAt": "2026-12-30T16:35:30.988Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T02:36:34.212Z",
+      "updatedAt": "2026-12-30T18:36:34.212Z"
     },
     {
       "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -10092,13 +10092,13 @@
       "source": "public-classroom",
       "subjectCode": "ECO",
       "examBody": "NECO",
-      "nextPage": 47,
-      "totalHarvested": 230,
+      "nextPage": 53,
+      "totalHarvested": 260,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T18:24:38.306Z",
-      "updatedAt": "2026-12-30T16:24:38.306Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T02:38:25.405Z",
+      "updatedAt": "2026-12-30T18:38:25.405Z"
     },
     {
       "cursorKey": "global:global-mmlu-africa:ny:test:3",
@@ -11068,9 +11068,34 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T18:56:00.727Z",
       "updatedAt": "2026-12-30T18:26:00.727Z"
+    },
+    {
+      "cursorKey": "wayback:myschool-acc",
+      "source": "github-datasets",
+      "subjectCode": "ACC",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "zeroYieldPages": 0,
+      "gapStrikes": 0,
+      "lastError": "replay_rate_limited",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T19:11:43.680Z",
+      "updatedAt": "2026-12-30T18:36:45.936Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52813114194_1",
+      "source": "all",
+      "itemsFetched": 30,
+      "newCanonical": 0,
+      "clonesLinked": 30,
+      "keyConflicts": 4,
+      "status": "continuing",
+      "timestamp": "2026-12-30T18:38:50.156Z"
+    },
     {
       "runId": "gh_52811056704_1",
       "source": "all",
@@ -11310,16 +11335,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T01:01:09.313Z"
-    },
-    {
-      "runId": "gh_52648439452_1",
-      "source": "all",
-      "itemsFetched": 55000,
-      "newCanonical": 38006,
-      "clonesLinked": 16994,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T00:51:15.690Z"
     }
   ]
 }

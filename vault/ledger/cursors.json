@@ -8336,9 +8336,9 @@
     "totalHarvested": 7,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-30T18:35:30.988Z",
-    "updatedAt": "2026-12-30T16:35:30.988Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T02:36:34.212Z",
+    "updatedAt": "2026-12-30T18:36:34.212Z"
   },
   {
     "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -9821,13 +9821,13 @@
     "source": "public-classroom",
     "subjectCode": "ECO",
     "examBody": "NECO",
-    "nextPage": 47,
-    "totalHarvested": 230,
+    "nextPage": 53,
+    "totalHarvested": 260,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-30T18:24:38.306Z",
-    "updatedAt": "2026-12-30T16:24:38.306Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T02:38:25.405Z",
+    "updatedAt": "2026-12-30T18:38:25.405Z"
   },
   {
     "cursorKey": "global:global-mmlu-africa:ny:test:3",
@@ -10797,5 +10797,20 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-30T18:56:00.727Z",
     "updatedAt": "2026-12-30T18:26:00.727Z"
+  },
+  {
+    "cursorKey": "wayback:myschool-acc",
+    "source": "github-datasets",
+    "subjectCode": "ACC",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "zeroYieldPages": 0,
+    "gapStrikes": 0,
+    "lastError": "replay_rate_limited",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T19:11:43.680Z",
+    "updatedAt": "2026-12-30T18:36:45.936Z"
   }
 ]

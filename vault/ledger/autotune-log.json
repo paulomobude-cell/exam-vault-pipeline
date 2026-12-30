@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-30T18:36:32.958Z",
+    "changes": [
+      "Hunted 9 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode,proxyscrape-v4).",
+      "Unlocked 2 cooled-down cursor(s) & rotated UA to #0."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-30T18:36:32.958Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 0,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Hunted 9 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode,proxyscrape-v4). | Unlocked 2 cooled-down cursor(s) & rotated UA to #0."
+    }
+  },
+  {
     "timestamp": "2026-12-30T18:24:19.509Z",
     "changes": [
       "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,geonode,monosans).",
@@ -2688,37 +2727,6 @@
         "passnownow"
       ],
       "lastTuningAction": "Sanitized v3.8 (0 BIO->PHY rerouted, -102 blank-option/incomplete Qs, +391 WebP diagrams, 21 SQL batches). | Hunted 15 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across geonode,proxyscrape-v4,monosans). | Compacted cursor ledger (-914 completed sub-file entries). | Healed 75 zero-harvest captive-200 web cursor(s) back to 'active' p.1. | Unlocked 7 cooled-down cursor(s) & rotated UA to #3."
-    }
-  },
-  {
-    "timestamp": "2026-12-28T19:58:03.693Z",
-    "changes": [
-      "Hunted 18 high-throughput proxies (12 myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode).",
-      "Unlocked 82 cursor(s) with v3.7 HTTP-200 WAF fix & UA #2."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-28T19:58:03.693Z",
-      "cleanRevision": "3.4.0-rila-purged",
-      "proxyHunterBootstrapRev": "3.7.0-http200-waf-fix",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 2,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "github-datasets",
-        "myschoolgist",
-        "assure",
-        "public-classroom",
-        "passnownow"
-      ],
-      "lastTuningAction": "Hunted 18 high-throughput proxies (12 myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode). | Unlocked 82 cursor(s) with v3.7 HTTP-200 WAF fix & UA #2."
     }
   }
 ]
