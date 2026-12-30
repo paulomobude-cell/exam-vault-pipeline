@@ -22,10 +22,10 @@
     "manuallyLabeledObj": 24477,
     "remainingToLabelObj": 136969,
     "wrongSubjectFlags": 827,
-    "manuallyLabeledTheoryPractical": 19,
-    "remainingToLabelTheoryPractical": 7725,
-    "manuallyLabeledTotal": 24496,
-    "remainingToLabelTotal": 144694,
+    "manuallyLabeledTheoryPractical": 97,
+    "remainingToLabelTheoryPractical": 7647,
+    "manuallyLabeledTotal": 24574,
+    "remainingToLabelTotal": 144616,
     "crossSubjectRehomed": 486
   },
   "subjects": [
@@ -260,10 +260,10 @@
       "brokenQuarantined": 3,
       "manuallyLabeledObj": 0,
       "remainingToLabelObj": 7670,
-      "manuallyLabeledTheoryPractical": 0,
-      "remainingToLabelTheoryPractical": 78,
-      "manuallyLabeledTotal": 0,
-      "remainingToLabelTotal": 7748
+      "manuallyLabeledTheoryPractical": 78,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 78,
+      "remainingToLabelTotal": 7670
     },
     {
       "subjectCode": "GEO",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-30T14:56:00.015550+00:00"
+  "updatedAt": "2026-12-30T14:59:30.049634+00:00"
 }
