@@ -1,4 +1,13 @@
 {
+  "flashlearners.com": {
+    "host": "flashlearners.com",
+    "consecutiveWafBlocks": 1,
+    "totalWafBlocks": 1,
+    "openUntilEpochMs": 1798644695412,
+    "updatedAt": "2026-12-30T14:58:32.240Z",
+    "lastStatus": 403,
+    "lastReason": "wp_403"
+  },
   "myschool.ng": {
     "host": "myschool.ng",
     "consecutiveWafBlocks": 1,
@@ -13,9 +22,8 @@
     "consecutiveWafBlocks": 1,
     "totalWafBlocks": 1,
     "openUntilEpochMs": 1798535557300,
-    "updatedAt": "2026-12-29T08:38:32.114Z",
-    "lastStatus": 429,
-    "lastReason": "replay_429"
+    "updatedAt": "2026-12-30T14:54:00.041Z",
+    "lastReason": "TypeError: fetch failed"
   },
   "www.assure.ng": {
     "host": "www.assure.ng",
