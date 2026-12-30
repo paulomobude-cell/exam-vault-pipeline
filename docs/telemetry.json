@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-30T21:41:25.471Z",
+  "updatedAt": "2026-12-30T21:50:11.993Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1370500,
-    "withAnswerKey": 1010015,
-    "keyConflicts": 95960,
+    "canonicalQuestions": 1370659,
+    "withAnswerKey": 1010174,
+    "keyConflicts": 95484,
     "missingKey": 360485,
-    "totalAppearances": 1907102,
-    "deduplicatedClonesSaved": 536602,
+    "totalAppearances": 1907287,
+    "deduplicatedClonesSaved": 536628,
     "passages": 173571,
     "diagramAssets": 8473,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 462067,
+    "JAMB": 462227,
     "WAEC": 153851,
     "NECO": 33621,
-    "POST_UTME": 1726,
+    "POST_UTME": 1751,
     "MMLU": 270574,
     "A_LEVEL": 468,
     "IJMB": 2386,
@@ -42,21 +42,21 @@
       "canonical": 397670,
       "withAnswerKey": 223739,
       "keyConflicts": 0,
-      "appearances": 499948
+      "appearances": 499953
     },
     {
       "subjectCode": "BIO",
       "canonical": 263394,
       "withAnswerKey": 184308,
       "keyConflicts": 0,
-      "appearances": 318205
+      "appearances": 318210
     },
     {
       "subjectCode": "MTH",
       "canonical": 174104,
       "withAnswerKey": 152292,
       "keyConflicts": 0,
-      "appearances": 217982
+      "appearances": 217987
     },
     {
       "subjectCode": "ISC",
@@ -70,14 +70,14 @@
       "canonical": 73802,
       "withAnswerKey": 48655,
       "keyConflicts": 0,
-      "appearances": 101935
+      "appearances": 101940
     },
     {
       "subjectCode": "PHY",
       "canonical": 58666,
       "withAnswerKey": 35787,
       "keyConflicts": 0,
-      "appearances": 84029
+      "appearances": 84034
     },
     {
       "subjectCode": "GOV",
@@ -102,10 +102,10 @@
     },
     {
       "subjectCode": "GEO",
-      "canonical": 18422,
-      "withAnswerKey": 16345,
+      "canonical": 18488,
+      "withAnswerKey": 16411,
       "keyConflicts": 0,
-      "appearances": 44174
+      "appearances": 44240
     },
     {
       "subjectCode": "SOC",
@@ -116,10 +116,10 @@
     },
     {
       "subjectCode": "COM",
-      "canonical": 19099,
-      "withAnswerKey": 16461,
+      "canonical": 19101,
+      "withAnswerKey": 16463,
       "keyConflicts": 0,
-      "appearances": 39205
+      "appearances": 39207
     },
     {
       "subjectCode": "LIT",
@@ -144,10 +144,10 @@
     },
     {
       "subjectCode": "HIS",
-      "canonical": 12011,
-      "withAnswerKey": 11960,
+      "canonical": 12057,
+      "withAnswerKey": 12006,
       "keyConflicts": 0,
-      "appearances": 21562
+      "appearances": 21609
     },
     {
       "subjectCode": "FUR_MTH",
@@ -256,10 +256,10 @@
     },
     {
       "subjectCode": "MUS",
-      "canonical": 244,
-      "withAnswerKey": 244,
+      "canonical": 289,
+      "withAnswerKey": 289,
       "keyConflicts": 0,
-      "appearances": 1100
+      "appearances": 1145
     },
     {
       "subjectCode": "TDR",
@@ -11187,13 +11187,12 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "lastError": "code_search_http_429",
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T21:45:44.912Z",
-      "updatedAt": "2026-12-30T19:45:44.912Z"
+      "nextPage": 2,
+      "totalHarvested": 2,
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T21:47:14.802Z"
     },
     {
       "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/integrated-science-2020.json",
@@ -11790,10 +11789,10 @@
       "nextPage": 11,
       "totalHarvested": 50,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "active",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T21:38:23.791Z"
+      "status": "blocked",
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T23:49:18.910Z",
+      "updatedAt": "2026-12-30T21:49:18.910Z"
     },
     {
       "cursorKey": "gh-code-search:waec-examtype-json",
@@ -11816,10 +11815,10 @@
       "nextPage": 3,
       "totalHarvested": 10,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T21:39:49.792Z",
-      "updatedAt": "2026-12-30T21:09:49.792Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T21:46:25.182Z"
     },
     {
       "cursorKey": "gh-code-search:jamb-question-csv",
@@ -11840,12 +11839,11 @@
       "subjectCode": "MULTI",
       "examBody": "MULTI",
       "nextPage": 1,
-      "totalHarvested": 0,
-      "lastError": "code_search_http_429",
-      "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T21:46:40.109Z",
-      "updatedAt": "2026-12-30T21:16:40.109Z"
+      "totalHarvested": 2,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T21:47:22.343Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:commerce",
@@ -11872,9 +11870,67 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T22:02:47.726Z",
       "updatedAt": "2026-12-30T21:32:47.726Z"
+    },
+    {
+      "cursorKey": "gh-code-search:jamb-sql-dump",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T22:17:29.026Z",
+      "updatedAt": "2026-12-30T21:47:29.026Z"
+    },
+    {
+      "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "POST_UTME",
+      "nextPage": 1,
+      "totalHarvested": 25,
+      "status": "completed",
+      "updatedAt": "2026-12-30T21:47:43.509Z"
+    },
+    {
+      "cursorKey": "gh-search:Bisadezoe/who-sabi-naija:supabase/question-bank-seed.csv",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 160,
+      "status": "completed",
+      "updatedAt": "2026-12-30T21:47:45.300Z"
+    },
+    {
+      "cursorKey": "wayback:passnownow-ssce",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "zeroYieldPages": 0,
+      "gapStrikes": 0,
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T22:18:06.854Z",
+      "updatedAt": "2026-12-30T21:48:06.854Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52845888554_1",
+      "source": "all",
+      "itemsFetched": 185,
+      "newCanonical": 159,
+      "clonesLinked": 26,
+      "keyConflicts": 2,
+      "status": "continuing",
+      "timestamp": "2026-12-30T21:49:57.619Z"
+    },
     {
       "runId": "gh_52844620936_1",
       "source": "all",
@@ -12114,16 +12170,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T16:53:36.487Z"
-    },
-    {
-      "runId": "gh_52791458971_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T16:40:38.464Z"
     }
   ]
 }
