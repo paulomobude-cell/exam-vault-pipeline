@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T23:17:58.558Z",
+  "updatedAt": "2026-12-30T23:27:56.568Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370752,
     "withAnswerKey": 1010255,
-    "keyConflicts": 94096,
+    "keyConflicts": 94091,
     "missingKey": 360497,
-    "totalAppearances": 1908143,
-    "deduplicatedClonesSaved": 537391,
+    "totalAppearances": 1908178,
+    "deduplicatedClonesSaved": 537426,
     "passages": 173571,
     "diagramAssets": 8477,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462227,
-    "WAEC": 154707,
+    "WAEC": 154742,
     "NECO": 33621,
     "POST_UTME": 1751,
     "MMLU": 270574,
@@ -224,7 +224,7 @@
       "canonical": 1126,
       "withAnswerKey": 456,
       "keyConflicts": 0,
-      "appearances": 2017
+      "appearances": 2052
     },
     {
       "subjectCode": "ARB",
@@ -8633,11 +8633,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 1,
       "gapStrikes": 1,
-      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+      "lastError": "cdx_http_503",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T23:16:07.333Z",
-      "updatedAt": "2026-12-30T22:46:07.333Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T01:24:46.121Z",
+      "updatedAt": "2026-12-30T23:24:46.121Z"
     },
     {
       "cursorKey": "classroom-api-v2:hausa:full",
@@ -12154,9 +12154,45 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T23:47:04.268Z",
       "updatedAt": "2026-12-30T23:17:04.268Z"
+    },
+    {
+      "cursorKey": "gh-code-search:jupeb-question-options",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T23:54:37.656Z",
+      "updatedAt": "2026-12-30T23:24:37.656Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-y2025:marketing",
+      "source": "public-classroom",
+      "subjectCode": "MKT",
+      "examBody": "WAEC",
+      "nextPage": 8,
+      "totalHarvested": 35,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T23:57:01.820Z",
+      "updatedAt": "2026-12-30T23:27:01.820Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52860759009_1",
+      "source": "all",
+      "itemsFetched": 35,
+      "newCanonical": 0,
+      "clonesLinked": 35,
+      "keyConflicts": 3,
+      "status": "continuing",
+      "timestamp": "2026-12-30T23:27:41.234Z"
+    },
     {
       "runId": "gh_52859298410_1",
       "source": "all",
@@ -12396,16 +12432,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T19:29:48.009Z"
-    },
-    {
-      "runId": "gh_52819691640_1",
-      "source": "all",
-      "itemsFetched": 1173,
-      "newCanonical": 487,
-      "clonesLinked": 686,
-      "keyConflicts": 2,
-      "status": "continuing",
-      "timestamp": "2026-12-30T19:20:39.574Z"
     }
   ]
 }

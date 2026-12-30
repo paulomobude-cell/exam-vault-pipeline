@@ -1,7 +1,7 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-30T23:17:58.558Z`
+* **Last Heartbeat:** `2026-12-30T23:27:56.568Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
@@ -9,8 +9,8 @@
 | :--- | ---: |
 | **Unique Canonical Questions (`vault/questions/`)** | **1,370,752** |
 | **Questions with Published Answer Key** | **1,010,255** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,908,143** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **537,391** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,908,178** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **537,426** |
 | **Shared Passages (`vault/passages/`)** | **173,571** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **8,477** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **368** |
@@ -18,7 +18,7 @@
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME | BECE | RACE | MMLU | NEET | GMAT-GRE | USMLE | SAT | SCIENCEQA | LSAT | ARC | OLYMPIAD | SCIQ | JUPEB | JEE | IJMB | A-LEVEL | AP |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 462,227 | 154,707 | 33,621 | 1,751 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
+| 462,227 | 154,742 | 33,621 | 1,751 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
@@ -49,7 +49,7 @@
 | **IGB** | 1,517 | 1,516 | 4,143 |
 | **YOR** | 2,458 | 2,236 | 3,546 |
 | **ART** | 2,157 | 2,092 | 3,269 |
-| **MKT** | 1,126 | 456 | 2,017 |
+| **MKT** | 1,126 | 456 | 2,052 |
 | **ARB** | 634 | 634 | 1,922 |
 | **DPR** | 897 | 557 | 1,721 |
 | **FDN** | 1,369 | 1,273 | 1,491 |
