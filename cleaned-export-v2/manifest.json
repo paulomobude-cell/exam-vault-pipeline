@@ -19,9 +19,9 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 19041,
-    "remainingToLabelObj": 142405,
-    "wrongSubjectFlags": 810
+    "manuallyLabeledObj": 24477,
+    "remainingToLabelObj": 136969,
+    "wrongSubjectFlags": 826
   },
   "subjects": [
     {
@@ -242,8 +242,8 @@
         "batches/IRS-batch-003.json"
       ],
       "brokenQuarantined": 6,
-      "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 5436
+      "manuallyLabeledObj": 5436,
+      "remainingToLabelObj": 0
     },
     {
       "subjectCode": "AGR",
@@ -479,5 +479,5 @@
       "remainingToLabelObj": 0
     }
   ],
-  "updatedAt": "2026-12-29T23:58:38.899768+00:00"
+  "updatedAt": "2026-12-30T00:02:24.022195+00:00"
 }

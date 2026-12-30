@@ -3762,6 +3762,102 @@
     "stemPreview": "Adiele ọ lụrụ nwạanyị ọle?"
   },
   {
+    "id": "q_irs_56638501-bf2",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: two questions merged in stem",
+    "stemPreview": "The earliest contact of Islam with Africa dates back to the period of A &#39;Umar b. Khattāb B. &#39;Uthmān b. &#39;Affān C . &#39;Alī b. Ab"
+  },
+  {
+    "id": "q_irs_05e273b7-13d",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: truncated stem",
+    "stemPreview": "If Alhaji Musa Ayuba invested N10, 000: 00 in a business and made a profit of N2, 000: 00 at the"
+  },
+  {
+    "id": "q_irs_abcb7f3e-2ef",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: correct answer (twelve) missing from options",
+    "stemPreview": "Hadith ____ of al-Nawawi&#39;s collections warns against pokenosing."
+  },
+  {
+    "id": "q_irs_84bdd09a-acc",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: missing blank in stem (Twenty ___ prophets)",
+    "stemPreview": "Twenty prophets were mentioned in the Qur&#39;an."
+  },
+  {
+    "id": "q_irs_e3413b3b-39d",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: missing correct option (At-Takathur)",
+    "stemPreview": "Suraful _______ made mention of the graveyard"
+  },
+  {
+    "id": "q_irs_4b961058-7e7",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: two questions merged in stem",
+    "stemPreview": "The earliest contact of Islam with Africa dates back to the period of A 'Umar b. Khattāb B. 'Uthmān b. 'Affān C . 'Alī b. Abī Tālib 'Ulūm ad"
+  },
+  {
+    "id": "q_irs_e409d11e-bb2",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: truncated stem",
+    "stemPreview": "If Alhaji Musa Ayuba invested N10, 000: 00 in a business and made a profit of N2, 000: 00 at the"
+  },
+  {
+    "id": "q_irs_21ca2156-40d",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: OCR-corrupted stem",
+    "stemPreview": "The oa d gi e to P ophet Muhad is the first e elatio of the Qu a tells us about ____"
+  },
+  {
+    "id": "q_irs_dc5ed887-a6f",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: Ibrahim omitted from options",
+    "stemPreview": "Who was commanded to sacrifice his son as a test from Allah?"
+  },
+  {
+    "id": "q_irs_8078ec11-ab0",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: Shahadah omitted from options",
+    "stemPreview": "The number one pillar of Islam is ____________"
+  },
+  {
+    "id": "q_irs_2cd2a387-6e9",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: missing 'except' in stem",
+    "stemPreview": "The goddesses of the Jahiliyyah Arabs include"
+  },
+  {
+    "id": "q_irs_ad3bf96b-499",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: At-Takathur omitted from options",
+    "stemPreview": "Suratul _______ made mention of the graveyard"
+  },
+  {
+    "id": "q_irs_4fd75f23-c4c",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: options mismatch stem",
+    "stemPreview": "The central theme of Hadith three is called"
+  },
+  {
+    "id": "q_irs_d2b50fcd-6c5",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: references missing Hadith above",
+    "stemPreview": "The HadÄ«th above Teaches that a Muslim"
+  },
+  {
+    "id": "q_irs_a329a794-37b",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: Matn omitted from options",
+    "stemPreview": "The content of Hadith is referred to as"
+  },
+  {
+    "id": "q_irs_cc60fd4d-bb3",
+    "currentSubjectCode": "IRS",
+    "wrongSubject": "BROKEN: truncated stem 'Talaq al-'",
+    "stemPreview": "Talaq al-"
+  },
+  {
     "id": "q_isc_666a0547-ca3",
     "currentSubjectCode": "ISC",
     "wrongSubject": "Agriculture",
