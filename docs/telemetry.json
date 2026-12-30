@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T21:33:22.556Z",
+  "updatedAt": "2026-12-30T21:41:25.471Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370500,
     "withAnswerKey": 1010015,
-    "keyConflicts": 96261,
+    "keyConflicts": 95960,
     "missingKey": 360485,
-    "totalAppearances": 1907092,
-    "deduplicatedClonesSaved": 536592,
+    "totalAppearances": 1907102,
+    "deduplicatedClonesSaved": 536602,
     "passages": 173571,
     "diagramAssets": 8473,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462067,
-    "WAEC": 153841,
+    "WAEC": 153851,
     "NECO": 33621,
     "POST_UTME": 1726,
     "MMLU": 270574,
@@ -126,7 +126,7 @@
       "canonical": 18211,
       "withAnswerKey": 16106,
       "keyConflicts": 0,
-      "appearances": 36362
+      "appearances": 36372
     },
     {
       "subjectCode": "ACC",
@@ -1036,11 +1036,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "replay_rate_limited",
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T21:26:59.006Z",
-      "updatedAt": "2026-12-30T19:26:59.006Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T05:39:35.521Z",
+      "updatedAt": "2026-12-30T21:39:35.521Z"
     },
     {
       "cursorKey": "gh:ThinkRight:jamb-insider",
@@ -11174,13 +11174,13 @@
       "source": "public-classroom",
       "subjectCode": "LIT",
       "examBody": "WAEC",
-      "nextPage": 12,
-      "totalHarvested": 55,
+      "nextPage": 14,
+      "totalHarvested": 65,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T21:29:19.144Z",
-      "updatedAt": "2026-12-30T19:29:19.144Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T05:40:39.144Z",
+      "updatedAt": "2026-12-30T21:40:39.144Z"
     },
     {
       "cursorKey": "gh-code-search:post-utme-options",
@@ -11776,11 +11776,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_error:TypeError: fetch failed",
+      "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T21:29:30.798Z",
-      "updatedAt": "2026-12-30T20:59:30.798Z"
+      "nextRetryAfter": "2026-12-30T22:09:35.521Z",
+      "updatedAt": "2026-12-30T21:39:35.528Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:government",
@@ -11790,10 +11790,10 @@
       "nextPage": 11,
       "totalHarvested": 50,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T21:31:48.049Z",
-      "updatedAt": "2026-12-30T21:01:48.049Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T21:38:23.791Z"
     },
     {
       "cursorKey": "gh-code-search:waec-examtype-json",
@@ -11804,9 +11804,9 @@
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T21:38:24.175Z",
-      "updatedAt": "2026-12-30T21:08:24.175Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T23:39:13.168Z",
+      "updatedAt": "2026-12-30T21:39:13.168Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:literature-in-english",
@@ -11875,6 +11875,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52844620936_1",
+      "source": "all",
+      "itemsFetched": 10,
+      "newCanonical": 0,
+      "clonesLinked": 10,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T21:41:12.856Z"
+    },
     {
       "runId": "gh_52842399819_1",
       "source": "all",
@@ -12114,16 +12124,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T16:40:38.464Z"
-    },
-    {
-      "runId": "gh_52789006022_1",
-      "source": "all",
-      "itemsFetched": 45,
-      "newCanonical": 0,
-      "clonesLinked": 45,
-      "keyConflicts": 5,
-      "status": "continuing",
-      "timestamp": "2026-12-30T16:25:04.074Z"
     }
   ]
 }
