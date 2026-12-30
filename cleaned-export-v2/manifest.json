@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 27527,
-    "remainingToLabelObj": 133919,
+    "manuallyLabeledObj": 27727,
+    "remainingToLabelObj": 133719,
     "wrongSubjectFlags": 840,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 27624,
-    "remainingToLabelTotal": 141566,
+    "manuallyLabeledTotal": 27824,
+    "remainingToLabelTotal": 141366,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -181,12 +181,12 @@
         "batches/GOV-batch-005.json"
       ],
       "brokenQuarantined": 1,
-      "manuallyLabeledObj": 150,
-      "remainingToLabelObj": 9720,
+      "manuallyLabeledObj": 350,
+      "remainingToLabelObj": 9520,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 190,
-      "manuallyLabeledTotal": 150,
-      "remainingToLabelTotal": 9910
+      "manuallyLabeledTotal": 350,
+      "remainingToLabelTotal": 9710
     },
     {
       "subjectCode": "LIT",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-30T21:51:03.690854+00:00"
+  "updatedAt": "2026-12-30T21:53:10.080808+00:00"
 }
