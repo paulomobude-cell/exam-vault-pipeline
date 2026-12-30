@@ -10291,9 +10291,9 @@
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T16:36:51.770Z",
-    "updatedAt": "2026-12-30T16:06:51.770Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-30T18:51:38.488Z",
+    "updatedAt": "2026-12-30T16:51:38.488Z"
   },
   {
     "cursorKey": "classroom-archive:neco:government",
@@ -10328,9 +10328,9 @@
     "totalHarvested": 0,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T16:40:57.041Z",
-    "updatedAt": "2026-12-30T16:10:57.041Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-30T18:53:13.071Z",
+    "updatedAt": "2026-12-30T16:53:13.071Z"
   },
   {
     "cursorKey": "classroom-archive:neco:accounts-principles-of-accounts",
@@ -10356,5 +10356,20 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-30T17:10:05.179Z",
     "updatedAt": "2026-12-30T16:40:05.179Z"
+  },
+  {
+    "cursorKey": "wayback:myschool-lit",
+    "source": "github-datasets",
+    "subjectCode": "LIT",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "zeroYieldPages": 0,
+    "gapStrikes": 0,
+    "lastError": "replay_rate_limited",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T17:24:55.290Z",
+    "updatedAt": "2026-12-30T16:51:48.241Z"
   }
 ]

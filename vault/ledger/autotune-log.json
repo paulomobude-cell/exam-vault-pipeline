@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-30T16:51:37.454Z",
+    "changes": [
+      "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,geonode,monosans).",
+      "Unlocked 2 cooled-down cursor(s) & rotated UA to #2."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-30T16:51:37.454Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 2,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,geonode,monosans). | Unlocked 2 cooled-down cursor(s) & rotated UA to #2."
+    }
+  },
+  {
     "timestamp": "2026-12-30T16:35:29.726Z",
     "changes": [
       "Hunted 11 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode,proxyscrape-v4).",
@@ -2634,37 +2673,6 @@
         "public-classroom"
       ],
       "lastTuningAction": "Reset 16 zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection. | Rotated User-Agent pool index to #3 (79 blocked cursor(s)). | Updated adapter priority queue to [inbox -> github-datasets -> nigerian-scholars -> passnownow -> assure -> public-classroom]."
-    }
-  },
-  {
-    "timestamp": "2026-12-28T16:30:34.021Z",
-    "changes": [
-      "Reset 16 zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection.",
-      "Rotated User-Agent pool index to #2 (79 blocked cursor(s)).",
-      "Re-queued 3 cooled-down cursor(s) (>=15m) from 'blocked' -> 'active'.",
-      "Updated adapter priority queue to [inbox -> github-datasets -> assure -> nigerian-scholars -> passnownow -> public-classroom]."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-28T16:30:34.021Z",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 2,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "github-datasets",
-        "assure",
-        "nigerian-scholars",
-        "passnownow",
-        "public-classroom"
-      ],
-      "lastTuningAction": "Reset 16 zero-harvest web cursor(s) to 'active' with stealth Chromium Turnstile detection. | Rotated User-Agent pool index to #2 (79 blocked cursor(s)). | Re-queued 3 cooled-down cursor(s) (>=15m) from 'blocked' -> 'active'. | Updated adapter priority queue to [inbox -> github-datasets -> assure -> nigerian-scholars -> passnownow -> public-classroom]."
     }
   }
 ]
