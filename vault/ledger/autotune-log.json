@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-30T19:45:43.197Z",
+    "changes": [
+      "Hunted 9 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4,geonode).",
+      "Unlocked 1 cooled-down cursor(s) & rotated UA to #2."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-30T19:45:43.197Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 2,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Hunted 9 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4,geonode). | Unlocked 1 cooled-down cursor(s) & rotated UA to #2."
+    }
+  },
+  {
     "timestamp": "2026-12-30T19:35:43.207Z",
     "changes": [
       "Hunted 9 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode,proxyscrape-v4).",
@@ -2735,36 +2774,6 @@
         "public-classroom"
       ],
       "lastTuningAction": "Hunted 15 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode)."
-    }
-  },
-  {
-    "timestamp": "2026-12-29T07:32:11.026Z",
-    "changes": [
-      "Hunted 8 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode)."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-29T07:32:11.026Z",
-      "cleanRevision": "3.8.0-clean-diagrams-phy",
-      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 1,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "github-datasets",
-        "passnownow",
-        "myschoolgist",
-        "assure",
-        "public-classroom"
-      ],
-      "lastTuningAction": "Hunted 8 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode)."
     }
   }
 ]
