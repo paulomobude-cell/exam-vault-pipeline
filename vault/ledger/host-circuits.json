@@ -10,12 +10,12 @@
   },
   "myschool.ng": {
     "host": "myschool.ng",
-    "consecutiveWafBlocks": 1,
+    "consecutiveWafBlocks": 0,
     "totalWafBlocks": 12,
-    "openUntilEpochMs": 1798631097765,
-    "updatedAt": "2026-12-30T11:13:42.928Z",
-    "lastStatus": 403,
-    "lastReason": "tripped_after_4_blocks"
+    "openUntilEpochMs": 0,
+    "updatedAt": "2026-12-30T15:21:01.143Z",
+    "lastStatus": 200,
+    "lastReason": "ok"
   },
   "web.archive.org": {
     "host": "web.archive.org",
@@ -39,7 +39,7 @@
     "consecutiveWafBlocks": 0,
     "totalWafBlocks": 0,
     "openUntilEpochMs": 0,
-    "updatedAt": "2026-12-30T11:34:14.317Z",
+    "updatedAt": "2026-12-30T15:16:21.952Z",
     "lastStatus": 200,
     "lastReason": "ok"
   }
