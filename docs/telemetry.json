@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:53:46.637Z",
+  "updatedAt": "2026-12-30T17:13:11.611Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -728,9 +728,9 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T17:00:43.733Z",
-      "updatedAt": "2026-12-30T15:00:43.733Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T01:12:09.621Z",
+      "updatedAt": "2026-12-30T17:12:09.621Z"
     },
     {
       "cursorKey": "assure:neco",
@@ -740,9 +740,9 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T17:01:05.292Z",
-      "updatedAt": "2026-12-30T15:01:05.292Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T01:12:33.916Z",
+      "updatedAt": "2026-12-30T17:12:33.916Z"
     },
     {
       "cursorKey": "assure:jamb",
@@ -824,9 +824,9 @@
       "nextPage": 2,
       "totalHarvested": 0,
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T16:59:36.139Z",
-      "updatedAt": "2026-12-30T14:59:36.139Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T01:11:02.198Z",
+      "updatedAt": "2026-12-30T17:11:02.198Z"
     },
     {
       "cursorKey": "myschoolgist:jamb-questions",
@@ -836,9 +836,9 @@
       "nextPage": 2,
       "totalHarvested": 0,
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T16:59:54.401Z",
-      "updatedAt": "2026-12-30T14:59:54.401Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T01:11:30.042Z",
+      "updatedAt": "2026-12-30T17:11:30.042Z"
     },
     {
       "cursorKey": "myschoolgist:waec-questions",
@@ -848,9 +848,9 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T17:00:26.592Z",
-      "updatedAt": "2026-12-30T15:00:26.592Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T01:12:01.011Z",
+      "updatedAt": "2026-12-30T17:12:01.011Z"
     },
     {
       "cursorKey": "gh-tree:sam-oye-json:__ALL__",
@@ -9803,13 +9803,12 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 2,
+      "nextPage": 3,
       "totalHarvested": 2,
-      "lastError": "code_search_http_429",
-      "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T16:51:53.543Z",
-      "updatedAt": "2026-12-30T16:21:53.543Z"
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:06:26.371Z"
     },
     {
       "cursorKey": "wayback:myschool-phy",
@@ -10642,9 +10641,72 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T17:24:55.290Z",
       "updatedAt": "2026-12-30T16:51:48.241Z"
+    },
+    {
+      "cursorKey": "gh-code-search:neco-question-options",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T17:36:33.182Z",
+      "updatedAt": "2026-12-30T17:06:33.182Z"
+    },
+    {
+      "cursorKey": "wayback:myschool-com",
+      "source": "github-datasets",
+      "subjectCode": "COM",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "zeroYieldPages": 0,
+      "gapStrikes": 0,
+      "lastError": "replay_rate_limited",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T17:37:31.449Z",
+      "updatedAt": "2026-12-30T17:06:50.908Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:agricultural-science",
+      "source": "public-classroom",
+      "subjectCode": "AGR",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:08:10.146Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:geography",
+      "source": "public-classroom",
+      "subjectCode": "GEO",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T17:40:10.165Z",
+      "updatedAt": "2026-12-30T17:10:10.165Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52797086163_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T17:12:59.324Z"
+    },
     {
       "runId": "gh_52794422824_1",
       "source": "all",
@@ -10884,16 +10946,6 @@
       "keyConflicts": 8041,
       "status": "continuing",
       "timestamp": "2026-12-30T00:08:29.599Z"
-    },
-    {
-      "runId": "gh_52640074706_1",
-      "source": "all",
-      "itemsFetched": 46881,
-      "newCanonical": 18813,
-      "clonesLinked": 28068,
-      "keyConflicts": 4945,
-      "status": "continuing",
-      "timestamp": "2026-12-30T00:00:56.986Z"
     }
   ]
 }
