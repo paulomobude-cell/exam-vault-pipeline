@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T21:10:22.744Z",
+  "updatedAt": "2026-12-30T21:19:52.972Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1370481,
-    "withAnswerKey": 1010006,
-    "keyConflicts": 97471,
+    "canonicalQuestions": 1370482,
+    "withAnswerKey": 1010007,
+    "keyConflicts": 96967,
     "missingKey": 360475,
-    "totalAppearances": 1906859,
-    "deduplicatedClonesSaved": 536378,
+    "totalAppearances": 1906894,
+    "deduplicatedClonesSaved": 536412,
     "passages": 173571,
     "diagramAssets": 8473,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462067,
-    "WAEC": 153608,
+    "WAEC": 153643,
     "NECO": 33621,
     "POST_UTME": 1726,
     "MMLU": 270574,
@@ -116,10 +116,10 @@
     },
     {
       "subjectCode": "COM",
-      "canonical": 19098,
-      "withAnswerKey": 16460,
+      "canonical": 19099,
+      "withAnswerKey": 16461,
       "keyConflicts": 0,
-      "appearances": 39170
+      "appearances": 39205
     },
     {
       "subjectCode": "LIT",
@@ -11081,11 +11081,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_http_503",
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T21:15:14.443Z",
-      "updatedAt": "2026-12-30T19:15:14.443Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T05:17:04.557Z",
+      "updatedAt": "2026-12-30T21:17:04.557Z"
     },
     {
       "cursorKey": "gh-code-search:wassce-question-options",
@@ -11822,9 +11822,57 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T21:39:49.792Z",
       "updatedAt": "2026-12-30T21:09:49.792Z"
+    },
+    {
+      "cursorKey": "gh-code-search:jamb-question-csv",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 2,
+      "totalHarvested": 2,
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T21:16:33.425Z"
+    },
+    {
+      "cursorKey": "gh-code-search:waec-question-csv",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T21:46:40.109Z",
+      "updatedAt": "2026-12-30T21:16:40.109Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-y2025:commerce",
+      "source": "public-classroom",
+      "subjectCode": "COM",
+      "examBody": "WAEC",
+      "nextPage": 8,
+      "totalHarvested": 35,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T21:48:54.756Z",
+      "updatedAt": "2026-12-30T21:18:54.756Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52840820781_1",
+      "source": "all",
+      "itemsFetched": 35,
+      "newCanonical": 1,
+      "clonesLinked": 34,
+      "keyConflicts": 21,
+      "status": "continuing",
+      "timestamp": "2026-12-30T21:19:38.034Z"
+    },
     {
       "runId": "gh_52839500971_1",
       "source": "all",
@@ -12064,16 +12112,6 @@
       "keyConflicts": 23,
       "status": "continuing",
       "timestamp": "2026-12-30T16:11:38.266Z"
-    },
-    {
-      "runId": "gh_52783763699_1",
-      "source": "all",
-      "itemsFetched": 270,
-      "newCanonical": 2,
-      "clonesLinked": 268,
-      "keyConflicts": 23,
-      "status": "continuing",
-      "timestamp": "2026-12-30T15:56:34.980Z"
     }
   ]
 }

@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-30T21:16:31.102Z",
+    "changes": [
+      "Hunted 11 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4,geonode).",
+      "Unlocked 1 cooled-down cursor(s) & rotated UA to #2."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-30T21:16:31.102Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 2,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Hunted 11 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4,geonode). | Unlocked 1 cooled-down cursor(s) & rotated UA to #2."
+    }
+  },
+  {
     "timestamp": "2026-12-30T21:08:22.964Z",
     "changes": [
       "Hunted 7 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across geonode,monosans,proxyscrape-v4).",
@@ -2813,37 +2852,6 @@
         "public-classroom"
       ],
       "lastTuningAction": "Compacted cursor ledger (-36 completed/banned entries)."
-    }
-  },
-  {
-    "timestamp": "2026-12-29T09:26:12.706Z",
-    "changes": [
-      "Quarantined 81 unproxied datacenter cursor(s) for 24h."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-29T09:26:12.706Z",
-      "cleanRevision": "3.8.0-clean-diagrams-phy",
-      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 1,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "github-datasets",
-        "wp-portals",
-        "passnownow",
-        "myschoolgist",
-        "assure",
-        "public-classroom"
-      ],
-      "lastTuningAction": "Quarantined 81 unproxied datacenter cursor(s) for 24h."
     }
   }
 ]

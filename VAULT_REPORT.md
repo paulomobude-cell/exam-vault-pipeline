@@ -1,16 +1,16 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-30T21:10:22.744Z`
+* **Last Heartbeat:** `2026-12-30T21:19:52.972Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **1,370,481** |
-| **Questions with Published Answer Key** | **1,010,006** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,906,859** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **536,378** |
+| **Unique Canonical Questions (`vault/questions/`)** | **1,370,482** |
+| **Questions with Published Answer Key** | **1,010,007** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,906,894** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **536,412** |
 | **Shared Passages (`vault/passages/`)** | **173,571** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **8,473** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **368** |
@@ -18,7 +18,7 @@
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME | BECE | RACE | MMLU | NEET | GMAT-GRE | USMLE | SAT | SCIENCEQA | LSAT | ARC | OLYMPIAD | SCIQ | JUPEB | JEE | IJMB | A-LEVEL | AP |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 462,067 | 153,608 | 33,621 | 1,726 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
+| 462,067 | 153,643 | 33,621 | 1,726 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
@@ -34,7 +34,7 @@
 | **CRS** | 21,480 | 19,720 | 52,787 |
 | **GEO** | 18,422 | 16,345 | 44,174 |
 | **SOC** | 34,525 | 33,167 | 39,542 |
-| **COM** | 19,098 | 16,460 | 39,170 |
+| **COM** | 19,099 | 16,461 | 39,205 |
 | **LIT** | 18,211 | 16,106 | 36,362 |
 | **ACC** | 16,478 | 15,660 | 31,257 |
 | **PHE** | 21,168 | 20,788 | 25,290 |
