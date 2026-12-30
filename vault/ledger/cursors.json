@@ -6317,10 +6317,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T23:59:59.761Z"
+    "updatedAt": "2026-12-30T00:07:34.257Z"
   },
   {
     "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6329,10 +6329,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T00:00:01.120Z"
+    "updatedAt": "2026-12-30T00:07:34.257Z"
   },
   {
     "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7181,10 +7181,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T00:00:02.435Z"
+    "updatedAt": "2026-12-30T00:07:34.257Z"
   },
   {
     "cursorKey": "classroom-api:english-language:y2026",
@@ -8539,10 +8539,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T23:59:55.828Z"
+    "updatedAt": "2026-12-30T00:07:34.257Z"
   },
   {
     "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8551,10 +8551,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T23:59:57.145Z"
+    "updatedAt": "2026-12-30T00:07:34.257Z"
   },
   {
     "cursorKey": "classroom-api-v2:home-management:full",
@@ -8563,10 +8563,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "completed",
+    "status": "active",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T23:59:58.448Z"
+    "updatedAt": "2026-12-30T00:07:34.257Z"
   },
   {
     "cursorKey": "classroom-api:chemistry:y2026",
@@ -8719,5 +8719,95 @@
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
     "updatedAt": "2026-12-30T00:00:22.839Z"
+  },
+  {
+    "cursorKey": "global:cosmos-qa:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 3,
+    "totalHarvested": 6963,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:07:40.733Z"
+  },
+  {
+    "cursorKey": "global:cosmos-qa:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 7,
+    "totalHarvested": 25262,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:07:51.287Z"
+  },
+  {
+    "cursorKey": "global:cosmos-qa:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 2,
+    "totalHarvested": 2985,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:07:53.234Z"
+  },
+  {
+    "cursorKey": "global-ds:cosmos-qa:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:07:53.255Z"
+  },
+  {
+    "cursorKey": "global:logiqa2:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 1571,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:07:54.272Z"
+  },
+  {
+    "cursorKey": "global:logiqa2:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 4,
+    "totalHarvested": 12541,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:07:59.300Z"
+  },
+  {
+    "cursorKey": "global:logiqa2:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 1563,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:08:00.658Z"
+  },
+  {
+    "cursorKey": "global-ds:logiqa2:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:08:00.660Z"
+  },
+  {
+    "cursorKey": "global:reclor:default:train:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "LSAT",
+    "nextPage": 2,
+    "totalHarvested": 4638,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:08:01.774Z"
   }
 ]

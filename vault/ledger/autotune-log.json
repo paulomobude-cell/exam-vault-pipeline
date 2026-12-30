@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-12-30T00:07:34.259Z",
+    "changes": [
+      "Healed 6 zero-harvest captive-200 web cursor(s) back to 'active' p.1."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-30T00:07:34.259Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 0,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "github-datasets",
+        "schoolngr",
+        "public-classroom",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Healed 6 zero-harvest captive-200 web cursor(s) back to 'active' p.1."
+    }
+  },
+  {
     "timestamp": "2026-12-29T23:53:55.550Z",
     "changes": [
       "Unlocked 1 cooled-down cursor(s) & rotated UA to #3."

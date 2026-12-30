@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-29T23:53:55.550Z",
+  "updatedAt": "2026-12-30T00:07:34.259Z",
   "cleanRevision": "3.8.0-clean-diagrams-phy",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 3,
+  "userAgentIndex": 0,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
@@ -28,5 +28,5 @@
     "myschoolgist",
     "assure"
   ],
-  "lastTuningAction": "Unlocked 1 cooled-down cursor(s) & rotated UA to #3."
+  "lastTuningAction": "Healed 6 zero-harvest captive-200 web cursor(s) back to 'active' p.1."
 }

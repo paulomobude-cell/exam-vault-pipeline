@@ -1,11 +1,11 @@
 {
-  "auditedAt": "2026-12-30T00:00:56.976Z",
-  "totalCanonicalQuestions": 889144,
-  "captureVerified": 878403,
-  "missingDiagram": 2140,
+  "auditedAt": "2026-12-30T00:08:29.592Z",
+  "totalCanonicalQuestions": 927382,
+  "captureVerified": 916522,
+  "missingDiagram": 2142,
   "missingPassage": 259,
-  "ocrCorrupted": 7814,
-  "incompleteOptions": 528,
+  "ocrCorrupted": 7929,
+  "incompleteOptions": 530,
   "bySubject": [
     {
       "subjectCode": "BIO",
@@ -17,6 +17,15 @@
       "incompleteOptions": 117
     },
     {
+      "subjectCode": "ENG",
+      "total": 181154,
+      "captureVerified": 180141,
+      "missingDiagram": 36,
+      "missingPassage": 199,
+      "ocrCorrupted": 481,
+      "incompleteOptions": 297
+    },
+    {
       "subjectCode": "MTH",
       "total": 153395,
       "captureVerified": 149782,
@@ -24,15 +33,6 @@
       "missingPassage": 1,
       "ocrCorrupted": 3102,
       "incompleteOptions": 69
-    },
-    {
-      "subjectCode": "ENG",
-      "total": 142916,
-      "captureVerified": 142022,
-      "missingDiagram": 34,
-      "missingPassage": 199,
-      "ocrCorrupted": 366,
-      "incompleteOptions": 295
     },
     {
       "subjectCode": "ISC",
