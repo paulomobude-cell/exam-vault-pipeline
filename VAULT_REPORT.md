@@ -1,44 +1,44 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-29T23:16:30.992Z`
+* **Last Heartbeat:** `2026-12-30T00:01:10.649Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **870,331** |
-| **Questions with Published Answer Key** | **760,391** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,263,719** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **393,388** |
+| **Unique Canonical Questions (`vault/questions/`)** | **889,144** |
+| **Questions with Published Answer Key** | **779,204** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,310,600** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **421,456** |
 | **Shared Passages (`vault/passages/`)** | **31,523** |
-| **Downloaded WebP Diagrams (`vault/assets/`)** | **5,338** |
-| **Portable SQL Batch Files (`vault/sql-batches/`)** | **232** |
+| **Downloaded WebP Diagrams (`vault/assets/`)** | **8,433** |
+| **Portable SQL Batch Files (`vault/sql-batches/`)** | **238** |
 
 ## Appearances by Exam Body
-| JAMB | WAEC | NECO | POST-UTME | BECE | NEET | MMLU | GMAT-GRE | RACE | ARC | SCIENCEQA | SAT | SCIQ | USMLE | JEE |
+| JAMB | WAEC | NECO | POST-UTME | BECE | NEET | GMAT-GRE | MMLU | RACE | SCIENCEQA | ARC | SAT | SCIQ | USMLE | JEE |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 423,462 | 146,013 | 31,697 | 1,726 | 1,570 | 244,158 | 127,786 | 97,958 | 97,658 | 23,708 | 21,208 | 13,843 | 13,679 | 11,451 | 7,802 |
+| 423,747 | 146,013 | 31,697 | 1,726 | 1,570 | 244,158 | 134,222 | 127,786 | 97,658 | 31,540 | 23,708 | 13,843 | 13,679 | 11,451 | 7,802 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
-| **BIO** | 184,287 | 166,705 | 231,783 |
-| **ENG** | 142,916 | 131,489 | 191,189 |
-| **MTH** | 134,647 | 122,261 | 156,869 |
-| **ISC** | 95,165 | 93,350 | 140,564 |
-| **CHM** | 69,371 | 44,808 | 92,825 |
-| **PHY** | 50,149 | 28,634 | 69,736 |
-| **GOV** | 22,968 | 20,327 | 52,326 |
+| **BIO** | 184,287 | 166,705 | 232,986 |
+| **MTH** | 153,395 | 141,009 | 193,133 |
+| **ENG** | 142,916 | 131,489 | 191,417 |
+| **ISC** | 95,165 | 93,350 | 145,785 |
+| **CHM** | 69,371 | 44,808 | 93,460 |
+| **PHY** | 50,149 | 28,634 | 71,134 |
+| **GOV** | 22,979 | 20,338 | 52,438 |
 | **CRS** | 19,578 | 18,000 | 47,081 |
-| **ECO** | 18,361 | 16,520 | 42,608 |
-| **GEO** | 14,892 | 12,882 | 35,492 |
-| **COM** | 15,368 | 12,851 | 32,825 |
-| **LIT** | 17,582 | 15,713 | 32,726 |
+| **ECO** | 18,366 | 16,525 | 42,638 |
+| **GEO** | 14,892 | 12,882 | 37,125 |
+| **COM** | 15,371 | 12,854 | 32,903 |
+| **LIT** | 17,628 | 15,759 | 32,800 |
 | **ACC** | 13,888 | 13,084 | 26,774 |
 | **PHE** | 21,168 | 20,788 | 24,877 |
 | **AGR** | 10,797 | 8,805 | 17,672 |
-| **HIS** | 4,644 | 4,593 | 12,352 |
+| **HIS** | 4,644 | 4,593 | 12,357 |
 | **IRS** | 7,032 | 6,814 | 9,323 |
 | **CSC** | 5,705 | 5,248 | 7,052 |
 | **SOC** | 5,770 | 4,491 | 6,630 |

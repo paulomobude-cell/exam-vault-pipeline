@@ -6317,10 +6317,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T23:03:32.601Z"
+    "updatedAt": "2026-12-29T23:59:59.761Z"
   },
   {
     "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6329,10 +6329,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T23:03:32.601Z"
+    "updatedAt": "2026-12-30T00:00:01.120Z"
   },
   {
     "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7181,10 +7181,10 @@
     "examBody": "JAMB",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T23:03:32.601Z"
+    "updatedAt": "2026-12-30T00:00:02.435Z"
   },
   {
     "cursorKey": "classroom-api:english-language:y2026",
@@ -8539,10 +8539,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T23:03:32.601Z"
+    "updatedAt": "2026-12-29T23:59:55.828Z"
   },
   {
     "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8551,10 +8551,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T23:03:32.601Z"
+    "updatedAt": "2026-12-29T23:59:57.145Z"
   },
   {
     "cursorKey": "classroom-api-v2:home-management:full",
@@ -8563,10 +8563,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-29T23:03:32.601Z"
+    "updatedAt": "2026-12-29T23:59:58.448Z"
   },
   {
     "cursorKey": "classroom-api:chemistry:y2026",
@@ -8597,11 +8597,127 @@
     "source": "public-classroom",
     "subjectCode": "ECO",
     "examBody": "JAMB",
-    "nextPage": 11,
-    "totalHarvested": 50,
-    "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-29T23:26:35.548Z",
-    "updatedAt": "2026-12-29T22:56:35.548Z"
+    "nextPage": 16,
+    "totalHarvested": 80,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T00:00:04.157Z"
+  },
+  {
+    "cursorKey": "global:scienceqa-img-v2:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIENCEQA",
+    "nextPage": 2,
+    "totalHarvested": 2017,
+    "status": "completed",
+    "updatedAt": "2026-12-29T23:55:24.110Z"
+  },
+  {
+    "cursorKey": "global:scienceqa-img-v2:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIENCEQA",
+    "nextPage": 4,
+    "totalHarvested": 6218,
+    "status": "completed",
+    "updatedAt": "2026-12-29T23:58:05.806Z"
+  },
+  {
+    "cursorKey": "global:scienceqa-img-v2:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIENCEQA",
+    "nextPage": 2,
+    "totalHarvested": 2097,
+    "status": "completed",
+    "updatedAt": "2026-12-29T23:58:52.966Z"
+  },
+  {
+    "cursorKey": "global-ds:scienceqa-img-v2:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SCIENCEQA",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T23:58:52.978Z"
+  },
+  {
+    "cursorKey": "global:math-qa:default:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "GMAT_GRE",
+    "nextPage": 2,
+    "totalHarvested": 2918,
+    "status": "completed",
+    "updatedAt": "2026-12-29T23:58:57.514Z"
+  },
+  {
+    "cursorKey": "global:math-qa:default:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "GMAT_GRE",
+    "nextPage": 7,
+    "totalHarvested": 28987,
+    "status": "completed",
+    "updatedAt": "2026-12-29T23:59:06.179Z"
+  },
+  {
+    "cursorKey": "global:math-qa:default:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "GMAT_GRE",
+    "nextPage": 2,
+    "totalHarvested": 4359,
+    "status": "completed",
+    "updatedAt": "2026-12-29T23:59:08.062Z"
+  },
+  {
+    "cursorKey": "global-ds:math-qa:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "GMAT_GRE",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-29T23:59:08.064Z"
+  },
+  {
+    "cursorKey": "classroom-api:government:y2026",
+    "source": "public-classroom",
+    "subjectCode": "GOV",
+    "examBody": "JAMB",
+    "nextPage": 21,
+    "totalHarvested": 103,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T00:00:09.547Z"
+  },
+  {
+    "cursorKey": "classroom-api:literature-in-english:y2026",
+    "source": "public-classroom",
+    "subjectCode": "LIT",
+    "examBody": "JAMB",
+    "nextPage": 15,
+    "totalHarvested": 74,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T00:00:14.542Z"
+  },
+  {
+    "cursorKey": "classroom-api:commerce:y2026",
+    "source": "public-classroom",
+    "subjectCode": "COM",
+    "examBody": "JAMB",
+    "nextPage": 16,
+    "totalHarvested": 78,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T00:00:22.839Z"
   }
 ]
