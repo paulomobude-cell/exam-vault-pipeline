@@ -7305,10 +7305,10 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 7,
-    "totalHarvested": 81,
+    "nextPage": 8,
+    "totalHarvested": 88,
     "status": "active",
-    "updatedAt": "2026-12-29T23:03:36.709Z"
+    "updatedAt": "2026-12-30T11:33:57.648Z"
   },
   {
     "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
