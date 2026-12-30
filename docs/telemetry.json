@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-30T17:56:10.844Z",
+  "updatedAt": "2026-12-30T18:14:49.433Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1369672,
+    "canonicalQuestions": 1369686,
     "withAnswerKey": 1009544,
     "keyConflicts": 115175,
-    "missingKey": 360128,
-    "totalAppearances": 1900972,
-    "deduplicatedClonesSaved": 531300,
+    "missingKey": 360142,
+    "totalAppearances": 1902212,
+    "deduplicatedClonesSaved": 532526,
     "passages": 173571,
     "diagramAssets": 8461,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 461767,
-    "WAEC": 148078,
-    "NECO": 33564,
+    "WAEC": 149317,
+    "NECO": 33565,
     "POST_UTME": 1726,
     "MMLU": 270574,
     "A_LEVEL": 468,
@@ -42,14 +42,14 @@
       "canonical": 397542,
       "withAnswerKey": 223642,
       "keyConflicts": 0,
-      "appearances": 499151
+      "appearances": 499152
     },
     {
       "subjectCode": "BIO",
-      "canonical": 263389,
+      "canonical": 263390,
       "withAnswerKey": 184304,
       "keyConflicts": 0,
-      "appearances": 317947
+      "appearances": 318155
     },
     {
       "subjectCode": "MTH",
@@ -70,28 +70,28 @@
       "canonical": 73801,
       "withAnswerKey": 48654,
       "keyConflicts": 0,
-      "appearances": 101570
+      "appearances": 101885
     },
     {
       "subjectCode": "PHY",
-      "canonical": 58650,
+      "canonical": 58655,
       "withAnswerKey": 35779,
       "keyConflicts": 0,
-      "appearances": 83882
+      "appearances": 83976
     },
     {
       "subjectCode": "GOV",
       "canonical": 44387,
       "withAnswerKey": 41584,
       "keyConflicts": 0,
-      "appearances": 80332
+      "appearances": 80547
     },
     {
       "subjectCode": "ECO",
-      "canonical": 26009,
+      "canonical": 26017,
       "withAnswerKey": 24023,
       "keyConflicts": 0,
-      "appearances": 55006
+      "appearances": 55413
     },
     {
       "subjectCode": "CRS",
@@ -990,8 +990,8 @@
       "nextPage": 4,
       "totalHarvested": 0,
       "status": "blocked",
-      "updatedAt": "2026-12-30T17:29:45.635Z",
-      "nextRetryAfter": "2026-12-30T18:04:01.750Z",
+      "updatedAt": "2026-12-30T18:07:17.684Z",
+      "nextRetryAfter": "2026-12-30T18:42:16.892Z",
       "lastError": "wayback_paused:replay_rate_limited"
     },
     {
@@ -1031,10 +1031,13 @@
       "examBody": "MULTI",
       "nextPage": 2,
       "totalHarvested": 0,
+      "zeroYieldPages": 0,
+      "gapStrikes": 0,
+      "lastError": "replay_rate_limited",
       "status": "blocked",
-      "updatedAt": "2026-12-30T17:29:45.635Z",
-      "nextRetryAfter": "2026-12-30T18:04:01.750Z",
-      "lastError": "wayback_paused:replay_rate_limited"
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T18:42:16.892Z",
+      "updatedAt": "2026-12-30T18:07:17.674Z"
     },
     {
       "cursorKey": "gh:ThinkRight:jamb-insider",
@@ -8628,8 +8631,8 @@
       "status": "blocked",
       "gapStrikes": 1,
       "zeroYieldPages": 1,
-      "updatedAt": "2026-12-30T17:29:45.635Z",
-      "nextRetryAfter": "2026-12-30T18:04:01.750Z",
+      "updatedAt": "2026-12-30T18:07:17.684Z",
+      "nextRetryAfter": "2026-12-30T18:42:16.892Z",
       "lastError": "wayback_paused:replay_rate_limited"
     },
     {
@@ -9807,9 +9810,9 @@
       "totalHarvested": 2,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T17:59:26.496Z",
-      "updatedAt": "2026-12-30T17:29:26.496Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T20:07:01.416Z",
+      "updatedAt": "2026-12-30T18:07:01.416Z"
     },
     {
       "cursorKey": "wayback:myschool-phy",
@@ -9880,12 +9883,11 @@
       "subjectCode": "ENG",
       "examBody": "NECO",
       "nextPage": 55,
-      "totalHarvested": 270,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T17:56:00.213Z",
-      "updatedAt": "2026-12-30T15:56:00.213Z"
+      "totalHarvested": 271,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T18:07:28.474Z"
     },
     {
       "cursorKey": "global:mmmlu-nigeria:SW_KE:test:1",
@@ -10639,8 +10641,8 @@
       "lastError": "wayback_paused:replay_rate_limited",
       "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T18:04:01.750Z",
-      "updatedAt": "2026-12-30T17:29:45.635Z"
+      "nextRetryAfter": "2026-12-30T18:42:16.892Z",
+      "updatedAt": "2026-12-30T18:07:17.684Z"
     },
     {
       "cursorKey": "gh-code-search:neco-question-options",
@@ -11012,15 +11014,73 @@
       "source": "public-classroom",
       "subjectCode": "PHY",
       "examBody": "WAEC",
-      "nextPage": 60,
-      "totalHarvested": 295,
+      "nextPage": 78,
+      "totalHarvested": 389,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T18:08:07.021Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:chemistry",
+      "source": "public-classroom",
+      "subjectCode": "CHM",
+      "examBody": "WAEC",
+      "nextPage": 63,
+      "totalHarvested": 315,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T18:09:40.633Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:biology",
+      "source": "public-classroom",
+      "subjectCode": "BIO",
+      "examBody": "WAEC",
+      "nextPage": 42,
+      "totalHarvested": 208,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T18:10:59.380Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:economics",
+      "source": "public-classroom",
+      "subjectCode": "ECO",
+      "examBody": "WAEC",
+      "nextPage": 82,
+      "totalHarvested": 407,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T18:12:47.727Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:government",
+      "source": "public-classroom",
+      "subjectCode": "GOV",
+      "examBody": "WAEC",
+      "nextPage": 44,
+      "totalHarvested": 215,
       "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T17:55:08.004Z"
+      "updatedAt": "2026-12-30T18:13:38.623Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52807802891_1",
+      "source": "all",
+      "itemsFetched": 1240,
+      "newCanonical": 14,
+      "clonesLinked": 1226,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T18:14:26.607Z"
+    },
     {
       "runId": "gh_52804332017_1",
       "source": "all",
@@ -11260,16 +11320,6 @@
       "keyConflicts": 48,
       "status": "continuing",
       "timestamp": "2026-12-30T00:42:15.481Z"
-    },
-    {
-      "runId": "gh_52645103528_1",
-      "source": "all",
-      "itemsFetched": 59432,
-      "newCanonical": 56823,
-      "clonesLinked": 2609,
-      "keyConflicts": 2556,
-      "status": "continuing",
-      "timestamp": "2026-12-30T00:32:38.667Z"
     }
   ]
 }
