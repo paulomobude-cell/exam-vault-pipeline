@@ -3157,6 +3157,13 @@
     "stemPreview": "Study the map of joja district and use it to answer this question"
   },
   {
+    "id": "q_geo_215103b8-e67",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Economics: life expectancy as development indicator",
+    "stemPreview": "Which of the following indices is most commonly used as a direct measure of a country's level of development?"
+  },
+  {
     "id": "q_geo_30824ac2-175",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3171,11 +3178,46 @@
     "stemPreview": "The table above shows the temperature and rainfall distribution of station Z. Study and use it to answer questions 11 to 13."
   },
   {
+    "id": "q_geo_804bad0a-1ac",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Government: derivation principle in revenue allocation",
+    "stemPreview": "The principle by which oil-producing states receive at least 13% of revenue from their resources is called"
+  },
+  {
+    "id": "q_geo_a109dda5-281",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Economics: balance of payments definition",
+    "stemPreview": "The record of all a country's transactions with the rest of the world, including services and capital, is called"
+  },
+  {
     "id": "q_geo_bb4dc897-f12",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: truncated stem omits the actual question",
     "stemPreview": "Study the map of Jada districts and use it to answer this question"
+  },
+  {
+    "id": "q_geo_dd532367-a69",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Government: resource control in Nigerian federalism",
+    "stemPreview": "The demand by oil-producing communities for greater ownership and benefit from their resources is called"
+  },
+  {
+    "id": "q_geo_e345f07c-edb",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Economics: GDP sectoral contribution calculation",
+    "stemPreview": "If a country's GDP is N200 trillion and agriculture contributes 24% of it, agriculture's contribution is"
+  },
+  {
+    "id": "q_geo_fd838b5e-577",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Economics: definition of demand",
+    "stemPreview": "Which of these describes buyers' willingness and ability to buy, which helps guide what businesses produce?"
   },
   {
     "id": "q_hau_00c26c51-b01",
