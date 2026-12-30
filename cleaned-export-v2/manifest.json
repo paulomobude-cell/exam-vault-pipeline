@@ -21,7 +21,12 @@
     "fixedDuplicateExtraOptions": 73,
     "manuallyLabeledObj": 24477,
     "remainingToLabelObj": 136969,
-    "wrongSubjectFlags": 826
+    "wrongSubjectFlags": 826,
+    "manuallyLabeledTheoryPractical": 0,
+    "remainingToLabelTheoryPractical": 7744,
+    "manuallyLabeledTotal": 24477,
+    "remainingToLabelTotal": 144713,
+    "crossSubjectRehomed": 486
   },
   "subjects": [
     {
@@ -44,7 +49,11 @@
       ],
       "brokenQuarantined": 39,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 20303
+      "remainingToLabelObj": 20303,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 1097,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 21400
     },
     {
       "subjectCode": "PHY",
@@ -64,7 +73,11 @@
       ],
       "brokenQuarantined": 134,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 16666
+      "remainingToLabelObj": 16666,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 780,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 17446
     },
     {
       "subjectCode": "MTH",
@@ -84,7 +97,11 @@
       ],
       "brokenQuarantined": 367,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 16244
+      "remainingToLabelObj": 16244,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 759,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 17003
     },
     {
       "subjectCode": "CHM",
@@ -102,7 +119,11 @@
       ],
       "brokenQuarantined": 40,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 12966
+      "remainingToLabelObj": 12966,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 666,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 13632
     },
     {
       "subjectCode": "BIO",
@@ -120,7 +141,11 @@
       ],
       "brokenQuarantined": 43,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 12200
+      "remainingToLabelObj": 12200,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 518,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 12718
     },
     {
       "subjectCode": "CRS",
@@ -137,7 +162,11 @@
       ],
       "brokenQuarantined": 0,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 10645
+      "remainingToLabelObj": 10645,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 380,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 11025
     },
     {
       "subjectCode": "GOV",
@@ -153,7 +182,11 @@
       ],
       "brokenQuarantined": 1,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 9870
+      "remainingToLabelObj": 9870,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 190,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 10060
     },
     {
       "subjectCode": "LIT",
@@ -169,7 +202,11 @@
       ],
       "brokenQuarantined": 7,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 8196
+      "remainingToLabelObj": 8196,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 1050,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 9246
     },
     {
       "subjectCode": "COM",
@@ -184,7 +221,11 @@
       ],
       "brokenQuarantined": 9,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 7750
+      "remainingToLabelObj": 7750,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 408,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 8158
     },
     {
       "subjectCode": "ECO",
@@ -199,7 +240,11 @@
       ],
       "brokenQuarantined": 51,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 7867
+      "remainingToLabelObj": 7867,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 103,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 7970
     },
     {
       "subjectCode": "ACC",
@@ -214,7 +259,11 @@
       ],
       "brokenQuarantined": 3,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 7670
+      "remainingToLabelObj": 7670,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 78,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 7748
     },
     {
       "subjectCode": "GEO",
@@ -229,7 +278,11 @@
       ],
       "brokenQuarantined": 41,
       "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 6592
+      "remainingToLabelObj": 6592,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 281,
+      "manuallyLabeledTotal": 0,
+      "remainingToLabelTotal": 6873
     },
     {
       "subjectCode": "IRS",
@@ -243,7 +296,11 @@
       ],
       "brokenQuarantined": 6,
       "manuallyLabeledObj": 5436,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 124,
+      "manuallyLabeledTotal": 5436,
+      "remainingToLabelTotal": 124
     },
     {
       "subjectCode": "AGR",
@@ -257,7 +314,11 @@
       ],
       "brokenQuarantined": 28,
       "manuallyLabeledObj": 4935,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 574,
+      "manuallyLabeledTotal": 4935,
+      "remainingToLabelTotal": 574
     },
     {
       "subjectCode": "CIV",
@@ -270,7 +331,11 @@
       ],
       "brokenQuarantined": 3,
       "manuallyLabeledObj": 2124,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 111,
+      "manuallyLabeledTotal": 2124,
+      "remainingToLabelTotal": 111
     },
     {
       "subjectCode": "CSC",
@@ -283,7 +348,11 @@
       ],
       "brokenQuarantined": 5,
       "manuallyLabeledObj": 2150,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 75,
+      "manuallyLabeledTotal": 2150,
+      "remainingToLabelTotal": 75
     },
     {
       "subjectCode": "HIS",
@@ -296,7 +365,11 @@
       ],
       "brokenQuarantined": 0,
       "manuallyLabeledObj": 2027,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 10,
+      "manuallyLabeledTotal": 2027,
+      "remainingToLabelTotal": 10
     },
     {
       "subjectCode": "FUR_MTH",
@@ -308,7 +381,11 @@
       ],
       "brokenQuarantined": 8,
       "manuallyLabeledObj": 896,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 320,
+      "manuallyLabeledTotal": 896,
+      "remainingToLabelTotal": 320
     },
     {
       "subjectCode": "YOR",
@@ -320,7 +397,11 @@
       ],
       "brokenQuarantined": 4,
       "manuallyLabeledObj": 1159,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 8,
+      "manuallyLabeledTotal": 1159,
+      "remainingToLabelTotal": 8
     },
     {
       "subjectCode": "ART",
@@ -332,7 +413,11 @@
       ],
       "brokenQuarantined": 2,
       "manuallyLabeledObj": 1135,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 1135,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "FDN",
@@ -344,7 +429,11 @@
       ],
       "brokenQuarantined": 0,
       "manuallyLabeledObj": 502,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 94,
+      "manuallyLabeledTotal": 502,
+      "remainingToLabelTotal": 94
     },
     {
       "subjectCode": "SOC",
@@ -356,7 +445,11 @@
       ],
       "brokenQuarantined": 0,
       "manuallyLabeledObj": 589,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 589,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "FRE",
@@ -368,7 +461,11 @@
       ],
       "brokenQuarantined": 3,
       "manuallyLabeledObj": 563,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 563,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "DPR",
@@ -380,7 +477,11 @@
       ],
       "brokenQuarantined": 2,
       "manuallyLabeledObj": 459,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 57,
+      "manuallyLabeledTotal": 459,
+      "remainingToLabelTotal": 57
     },
     {
       "subjectCode": "ARB",
@@ -392,7 +493,11 @@
       ],
       "brokenQuarantined": 0,
       "manuallyLabeledObj": 505,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 505,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "ISC",
@@ -404,7 +509,11 @@
       ],
       "brokenQuarantined": 6,
       "manuallyLabeledObj": 442,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 442,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "IGB",
@@ -416,7 +525,11 @@
       ],
       "brokenQuarantined": 2,
       "manuallyLabeledObj": 362,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 362,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "PHE",
@@ -428,7 +541,11 @@
       ],
       "brokenQuarantined": 1,
       "manuallyLabeledObj": 344,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 344,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "HAU",
@@ -440,7 +557,11 @@
       ],
       "brokenQuarantined": 0,
       "manuallyLabeledObj": 288,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 288,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "MKT",
@@ -452,7 +573,11 @@
       ],
       "brokenQuarantined": 0,
       "manuallyLabeledObj": 167,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 60,
+      "manuallyLabeledTotal": 167,
+      "remainingToLabelTotal": 60
     },
     {
       "subjectCode": "HMG",
@@ -464,7 +589,11 @@
       ],
       "brokenQuarantined": 1,
       "manuallyLabeledObj": 203,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 1,
+      "manuallyLabeledTotal": 203,
+      "remainingToLabelTotal": 1
     },
     {
       "subjectCode": "MUS",
@@ -476,8 +605,12 @@
       ],
       "brokenQuarantined": 1,
       "manuallyLabeledObj": 191,
-      "remainingToLabelObj": 0
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 191,
+      "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-30T00:02:24.022195+00:00"
+  "updatedAt": "2026-12-30T14:50:48.507227+00:00"
 }

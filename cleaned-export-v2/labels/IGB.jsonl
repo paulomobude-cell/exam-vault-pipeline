@@ -286,7 +286,7 @@
 {"id": "q_igb_e8723378-585", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2eg043a2qqaf65o1adz", "subTopicId": "cmve6c2en043c2qqalybyoi0t", "wrongSubject": "BROKEN: missing comprehension passage/dialogue"}
 {"id": "q_igb_dec8ae0d-051", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2h6044a2qqaeacffbzv", "subTopicId": "cmve6c2hb044c2qqapqzcnjsm", "wrongSubject": null}
 {"id": "q_igb_904212f5-bc7", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
-{"id": "q_igb_389a7896-e7f", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2kw04622qqacdq56mms", "subTopicId": "cmve6c2l404642qqakf9tb2r3", "wrongSubject": "Government/Civic Education: current President of Nigeria"}
+{"id": "q_igb_389a7896-e7f", "subjectId": "cmve6bylo02mg2qqa4jnsdhhg", "topicId": "cmve6byx902qk2qqauf7jygmz", "subTopicId": "cmve6byxr02qo2qqaj5vxciy9", "wrongSubject": "Government/Civic Education: current President of Nigeria"}
 {"id": "q_igb_5db019f8-ec6", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
 {"id": "q_igb_2eb2d8b6-77c", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
 {"id": "q_igb_1277d90a-7c0", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2h6044a2qqaeacffbzv", "subTopicId": "cmve6c2hb044c2qqapqzcnjsm", "wrongSubject": null}
@@ -299,21 +299,21 @@
 {"id": "q_igb_48e34453-86a", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2ho044i2qqa3u6ujhfm", "subTopicId": "cmve6c2hv044k2qqacg1dtyff", "wrongSubject": null}
 {"id": "q_igb_c0af4259-bc7", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
 {"id": "q_igb_4256082c-f2f", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2ge043u2qqavvderoac", "subTopicId": "cmve6c2gk043w2qqaac6yk2ui", "wrongSubject": null}
-{"id": "q_igb_848963e1-350", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2kw04622qqacdq56mms", "subTopicId": "cmve6c2l404642qqakf9tb2r3", "wrongSubject": "Geography/Social Studies: capital of Nigeria"}
+{"id": "q_igb_848963e1-350", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iub009idnqmqa96e4dd", "subTopicId": "cmw979ium009kdnqma0l85s1x", "wrongSubject": "Geography/Social Studies: capital of Nigeria"}
 {"id": "q_igb_fc39dede-5d7", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2h6044a2qqaeacffbzv", "subTopicId": "cmve6c2hb044c2qqapqzcnjsm", "wrongSubject": null}
 {"id": "q_igb_aa857b2f-954", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2eg043a2qqaf65o1adz", "subTopicId": "cmve6c2en043c2qqalybyoi0t", "wrongSubject": "BROKEN: missing comprehension passage/dialogue"}
 {"id": "q_igb_1ea2dcc3-b5d", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
 {"id": "q_igb_0f940349-1b7", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2h6044a2qqaeacffbzv", "subTopicId": "cmve6c2hb044c2qqapqzcnjsm", "wrongSubject": null}
-{"id": "q_igb_d7dc0f34-6b1", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2kw04622qqacdq56mms", "subTopicId": "cmve6c2l404642qqakf9tb2r3", "wrongSubject": "Geography/Social Studies: capital of Nigeria"}
+{"id": "q_igb_d7dc0f34-6b1", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iub009idnqmqa96e4dd", "subTopicId": "cmw979ium009kdnqma0l85s1x", "wrongSubject": "Geography/Social Studies: capital of Nigeria"}
 {"id": "q_igb_9425dc4f-565", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
 {"id": "q_igb_2b917e95-7fb", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2ge043u2qqavvderoac", "subTopicId": "cmve6c2gk043w2qqaac6yk2ui", "wrongSubject": null}
-{"id": "q_igb_9ea1cbad-5f7", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2kw04622qqacdq56mms", "subTopicId": "cmve6c2l404642qqakf9tb2r3", "wrongSubject": "Geography/Social Studies: capital of Nigeria"}
+{"id": "q_igb_9ea1cbad-5f7", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iub009idnqmqa96e4dd", "subTopicId": "cmw979ium009kdnqma0l85s1x", "wrongSubject": "Geography/Social Studies: capital of Nigeria"}
 {"id": "q_igb_54c0a6ce-b34", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
 {"id": "q_igb_ef6852d0-e8e", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
 {"id": "q_igb_c6b55b5d-ed4", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
 {"id": "q_igb_2d336fd0-ced", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2h6044a2qqaeacffbzv", "subTopicId": "cmve6c2hb044c2qqapqzcnjsm", "wrongSubject": null}
 {"id": "q_igb_ed3caaea-074", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2ge043u2qqavvderoac", "subTopicId": "cmve6c2gk043w2qqaac6yk2ui", "wrongSubject": null}
-{"id": "q_igb_50c2dcb3-c3a", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2kw04622qqacdq56mms", "subTopicId": "cmve6c2l404642qqakf9tb2r3", "wrongSubject": "Social Studies/Economics: currency of Nigeria"}
+{"id": "q_igb_50c2dcb3-c3a", "subjectId": "cmve6bxhw025x2qqax0d9k7i7", "topicId": "cmve6bxpd02972qqa867y739d", "subTopicId": "cmve6bxpk02992qqatfouhz1b", "wrongSubject": "Social Studies/Economics: currency of Nigeria"}
 {"id": "q_igb_19f1f61b-eae", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2eg043a2qqaf65o1adz", "subTopicId": "cmve6c2en043c2qqalybyoi0t", "wrongSubject": "BROKEN: missing comprehension passage/dialogue"}
 {"id": "q_igb_70bda9b1-120", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2eg043a2qqaf65o1adz", "subTopicId": "cmve6c2en043c2qqalybyoi0t", "wrongSubject": "BROKEN: missing comprehension passage/dialogue"}
 {"id": "q_igb_5b6bdacd-425", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2eg043a2qqaf65o1adz", "subTopicId": "cmve6c2en043c2qqalybyoi0t", "wrongSubject": "BROKEN: missing comprehension passage/dialogue"}
@@ -322,7 +322,7 @@
 {"id": "q_igb_ddfdac0d-959", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
 {"id": "q_igb_459918e8-e1b", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
 {"id": "q_igb_ad51f355-162", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2f9043m2qqajunjihcj", "subTopicId": "cmve6c2fn043o2qqask2dttpg", "wrongSubject": null}
-{"id": "q_igb_52ab6241-5a4", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2kw04622qqacdq56mms", "subTopicId": "cmve6c2l404642qqakf9tb2r3", "wrongSubject": "Social Studies/Economics: currency of Nigeria"}
+{"id": "q_igb_52ab6241-5a4", "subjectId": "cmve6bxhw025x2qqax0d9k7i7", "topicId": "cmve6bxpd02972qqa867y739d", "subTopicId": "cmve6bxpk02992qqatfouhz1b", "wrongSubject": "Social Studies/Economics: currency of Nigeria"}
 {"id": "q_igb_8759192c-7cf", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2eq043e2qqauzjklvyr", "subTopicId": "cmve6c2ez043i2qqaqfeg5v5t", "wrongSubject": null}
 {"id": "q_igb_3cb00f2c-0c1", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2gu04422qqaurmfkz4o", "subTopicId": "cmve6c2gz04442qqa6l1fi9q8", "wrongSubject": null}
 {"id": "q_igb_42486a8e-2f3", "subjectId": "cmve6c2du042y2qqad5lkvlsx", "topicId": "cmve6c2h6044a2qqaeacffbzv", "subTopicId": "cmve6c2hb044c2qqapqzcnjsm", "wrongSubject": null}
