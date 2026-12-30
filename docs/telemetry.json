@@ -1,30 +1,30 @@
 {
-  "updatedAt": "2026-12-30T00:32:50.112Z",
+  "updatedAt": "2026-12-30T00:42:31.332Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1036557,
-    "withAnswerKey": 880500,
-    "keyConflicts": 107913,
-    "missingKey": 156057,
-    "totalAppearances": 1482176,
-    "deduplicatedClonesSaved": 445619,
-    "passages": 101147,
-    "diagramAssets": 8433,
-    "sqlBatchFiles": 280
+    "canonicalQuestions": 1090724,
+    "withAnswerKey": 880558,
+    "keyConflicts": 107961,
+    "missingKey": 210166,
+    "totalAppearances": 1538714,
+    "deduplicatedClonesSaved": 447990,
+    "passages": 148050,
+    "diagramAssets": 8451,
+    "sqlBatchFiles": 306
   },
   "byExamBody": {
-    "JAMB": 423747,
+    "JAMB": 424037,
     "WAEC": 146013,
     "NECO": 31697,
     "POST_UTME": 1726,
     "MMLU": 131454,
     "A_LEVEL": 468,
-    "RACE": 151865,
+    "RACE": 161864,
     "BECE": 1570,
     "SCIQ": 13679,
     "ARC": 23708,
-    "USMLE": 27451,
+    "USMLE": 73700,
     "NEET": 244158,
     "SCIENCEQA": 31540,
     "JEE": 8317,
@@ -37,17 +37,17 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 242151,
+      "canonical": 250114,
       "withAnswerKey": 222967,
       "keyConflicts": 0,
-      "appearances": 313957
+      "appearances": 323956
     },
     {
       "subjectCode": "BIO",
-      "canonical": 201549,
+      "canonical": 247694,
       "withAnswerKey": 168978,
       "keyConflicts": 0,
-      "appearances": 250259
+      "appearances": 296508
     },
     {
       "subjectCode": "MTH",
@@ -86,10 +86,10 @@
     },
     {
       "subjectCode": "CRS",
-      "canonical": 19578,
-      "withAnswerKey": 18000,
+      "canonical": 19599,
+      "withAnswerKey": 18021,
       "keyConflicts": 0,
-      "appearances": 47081
+      "appearances": 47161
     },
     {
       "subjectCode": "ECO",
@@ -100,10 +100,10 @@
     },
     {
       "subjectCode": "GEO",
-      "canonical": 14892,
-      "withAnswerKey": 12882,
+      "canonical": 14897,
+      "withAnswerKey": 12887,
       "keyConflicts": 0,
-      "appearances": 37125
+      "appearances": 37175
     },
     {
       "subjectCode": "COM",
@@ -121,10 +121,10 @@
     },
     {
       "subjectCode": "ACC",
-      "canonical": 14008,
-      "withAnswerKey": 13204,
+      "canonical": 14033,
+      "withAnswerKey": 13228,
       "keyConflicts": 0,
-      "appearances": 26894
+      "appearances": 26974
     },
     {
       "subjectCode": "PHE",
@@ -135,10 +135,10 @@
     },
     {
       "subjectCode": "AGR",
-      "canonical": 10797,
-      "withAnswerKey": 8805,
+      "canonical": 10805,
+      "withAnswerKey": 8813,
       "keyConflicts": 0,
-      "appearances": 17672
+      "appearances": 17752
     },
     {
       "subjectCode": "FUR_MTH",
@@ -6586,10 +6586,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:07:34.257Z"
+      "updatedAt": "2026-12-30T00:41:19.917Z"
     },
     {
       "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6598,10 +6598,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:07:34.257Z"
+      "updatedAt": "2026-12-30T00:41:21.151Z"
     },
     {
       "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7450,10 +7450,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:07:34.257Z"
+      "updatedAt": "2026-12-30T00:41:22.399Z"
     },
     {
       "cursorKey": "classroom-api:english-language:y2026",
@@ -8808,10 +8808,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:07:34.257Z"
+      "updatedAt": "2026-12-30T00:41:16.191Z"
     },
     {
       "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8820,10 +8820,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:07:34.257Z"
+      "updatedAt": "2026-12-30T00:41:17.411Z"
     },
     {
       "cursorKey": "classroom-api-v2:home-management:full",
@@ -8832,10 +8832,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:07:34.257Z"
+      "updatedAt": "2026-12-30T00:41:18.631Z"
     },
     {
       "cursorKey": "classroom-api:chemistry:y2026",
@@ -9704,13 +9704,91 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "USMLE",
-      "nextPage": 4,
-      "totalHarvested": 15000,
+      "nextPage": 14,
+      "totalHarvested": 61249,
+      "status": "completed",
+      "updatedAt": "2026-12-30T00:40:54.031Z"
+    },
+    {
+      "cursorKey": "global-ds:pubmedqa:__ALL__",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "USMLE",
+      "nextPage": 1,
+      "totalHarvested": 2,
+      "status": "completed",
+      "updatedAt": "2026-12-30T00:40:54.037Z"
+    },
+    {
+      "cursorKey": "global:drop:default:train:0",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "RACE",
+      "nextPage": 3,
+      "totalHarvested": 9999,
       "status": "active",
-      "updatedAt": "2026-12-30T00:28:32.959Z"
+      "updatedAt": "2026-12-30T00:41:05.800Z"
+    },
+    {
+      "cursorKey": "classroom-api:accounts-principles-of-accounts:y2026",
+      "source": "public-classroom",
+      "subjectCode": "ACC",
+      "examBody": "JAMB",
+      "nextPage": 16,
+      "totalHarvested": 80,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T00:41:28.571Z"
+    },
+    {
+      "cursorKey": "classroom-api:christian-religious-knowledge-crk:y2026",
+      "source": "public-classroom",
+      "subjectCode": "CRS",
+      "examBody": "JAMB",
+      "nextPage": 16,
+      "totalHarvested": 80,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T00:41:33.033Z"
+    },
+    {
+      "cursorKey": "classroom-api:agricultural-science:y2026",
+      "source": "public-classroom",
+      "subjectCode": "AGR",
+      "examBody": "JAMB",
+      "nextPage": 16,
+      "totalHarvested": 80,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T00:41:37.076Z"
+    },
+    {
+      "cursorKey": "classroom-api:geography:y2026",
+      "source": "public-classroom",
+      "subjectCode": "GEO",
+      "examBody": "JAMB",
+      "nextPage": 11,
+      "totalHarvested": 50,
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T01:11:39.929Z",
+      "updatedAt": "2026-12-30T00:41:39.929Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52646970726_1",
+      "source": "all",
+      "itemsFetched": 56538,
+      "newCanonical": 54167,
+      "clonesLinked": 2371,
+      "keyConflicts": 48,
+      "status": "continuing",
+      "timestamp": "2026-12-30T00:42:15.481Z"
+    },
     {
       "runId": "gh_52645103528_1",
       "source": "all",
@@ -9950,16 +10028,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-29T17:34:52.498Z"
-    },
-    {
-      "runId": "gh_52574978227_1",
-      "source": "all",
-      "itemsFetched": 196,
-      "newCanonical": 88,
-      "clonesLinked": 108,
-      "keyConflicts": 5,
-      "status": "continuing",
-      "timestamp": "2026-12-29T17:31:01.527Z"
     }
   ]
 }

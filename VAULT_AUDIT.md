@@ -1,37 +1,37 @@
 # 🔎 Capture Completeness Audit (Answer-Key Agnostic)
 
-* **Audited At:** `2026-12-30T00:32:38.660Z`
+* **Audited At:** `2026-12-30T00:42:15.472Z`
 * **Policy:** Answer keys and explanations are **not** required. Questions are audited strictly on stem integrity, option completeness, OCR health, and attached diagram/passage presence.
 
 ## Summary
 | Metric | Count |
 | :--- | ---: |
-| **Total Canonical Questions** | **1,036,557** |
-| **Capture Verified (Self-Contained)** | **1,023,840** |
+| **Total Canonical Questions** | **1,090,724** |
+| **Capture Verified (Self-Contained)** | **1,077,996** |
 | **Missing Diagram (needs WebP asset)** | 2,416 |
 | **Missing Passage (needs context)** | 260 |
-| **OCR Corrupted** | 9,510 |
+| **OCR Corrupted** | 9,521 |
 | **Incomplete Options** | 531 |
 
 ## By Subject
 | Subject | Total | Capture Verified | Missing Diagram | Missing Passage | OCR Corrupted | Incomplete Options |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **ENG** | 242,151 | 241,092 | 37 | 200 | 525 | 297 |
-| **BIO** | 201,549 | 201,079 | 333 | 5 | 15 | 117 |
+| **ENG** | 250,114 | 249,045 | 37 | 200 | 535 | 297 |
+| **BIO** | 247,694 | 247,223 | 333 | 5 | 16 | 117 |
 | **MTH** | 162,186 | 157,134 | 442 | 1 | 4,540 | 69 |
 | **ISC** | 95,165 | 91,768 | 180 | 2 | 3,202 | 13 |
 | **CHM** | 70,040 | 69,769 | 144 | 1 | 117 | 9 |
 | **PHY** | 51,147 | 50,611 | 516 | 0 | 16 | 4 |
 | **GOV** | 22,979 | 22,619 | 3 | 2 | 355 | 0 |
 | **PHE** | 21,168 | 21,155 | 6 | 1 | 0 | 6 |
-| **CRS** | 19,578 | 19,576 | 2 | 0 | 0 | 0 |
+| **CRS** | 19,599 | 19,597 | 2 | 0 | 0 | 0 |
 | **ECO** | 18,586 | 18,310 | 110 | 0 | 165 | 1 |
 | **LIT** | 17,628 | 17,478 | 95 | 45 | 4 | 6 |
 | **FUR_MTH** | 15,725 | 15,468 | 253 | 0 | 4 | 0 |
 | **COM** | 15,371 | 14,994 | 10 | 0 | 367 | 0 |
-| **GEO** | 14,892 | 14,718 | 174 | 0 | 0 | 0 |
-| **ACC** | 14,008 | 13,926 | 1 | 0 | 81 | 0 |
-| **AGR** | 10,797 | 10,720 | 70 | 0 | 4 | 3 |
+| **GEO** | 14,897 | 14,723 | 174 | 0 | 0 | 0 |
+| **ACC** | 14,033 | 13,951 | 1 | 0 | 81 | 0 |
+| **AGR** | 10,805 | 10,728 | 70 | 0 | 4 | 3 |
 | **CSC** | 7,762 | 7,651 | 16 | 0 | 92 | 3 |
 | **IRS** | 7,032 | 7,031 | 0 | 0 | 1 | 0 |
 | **SOC** | 5,959 | 5,948 | 4 | 1 | 6 | 0 |

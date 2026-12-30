@@ -1,28 +1,28 @@
 {
-  "auditedAt": "2026-12-30T00:32:38.660Z",
-  "totalCanonicalQuestions": 1036557,
-  "captureVerified": 1023840,
+  "auditedAt": "2026-12-30T00:42:15.472Z",
+  "totalCanonicalQuestions": 1090724,
+  "captureVerified": 1077996,
   "missingDiagram": 2416,
   "missingPassage": 260,
-  "ocrCorrupted": 9510,
+  "ocrCorrupted": 9521,
   "incompleteOptions": 531,
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "total": 242151,
-      "captureVerified": 241092,
+      "total": 250114,
+      "captureVerified": 249045,
       "missingDiagram": 37,
       "missingPassage": 200,
-      "ocrCorrupted": 525,
+      "ocrCorrupted": 535,
       "incompleteOptions": 297
     },
     {
       "subjectCode": "BIO",
-      "total": 201549,
-      "captureVerified": 201079,
+      "total": 247694,
+      "captureVerified": 247223,
       "missingDiagram": 333,
       "missingPassage": 5,
-      "ocrCorrupted": 15,
+      "ocrCorrupted": 16,
       "incompleteOptions": 117
     },
     {
@@ -81,8 +81,8 @@
     },
     {
       "subjectCode": "CRS",
-      "total": 19578,
-      "captureVerified": 19576,
+      "total": 19599,
+      "captureVerified": 19597,
       "missingDiagram": 2,
       "missingPassage": 0,
       "ocrCorrupted": 0,
@@ -126,8 +126,8 @@
     },
     {
       "subjectCode": "GEO",
-      "total": 14892,
-      "captureVerified": 14718,
+      "total": 14897,
+      "captureVerified": 14723,
       "missingDiagram": 174,
       "missingPassage": 0,
       "ocrCorrupted": 0,
@@ -135,8 +135,8 @@
     },
     {
       "subjectCode": "ACC",
-      "total": 14008,
-      "captureVerified": 13926,
+      "total": 14033,
+      "captureVerified": 13951,
       "missingDiagram": 1,
       "missingPassage": 0,
       "ocrCorrupted": 81,
@@ -144,8 +144,8 @@
     },
     {
       "subjectCode": "AGR",
-      "total": 10797,
-      "captureVerified": 10720,
+      "total": 10805,
+      "captureVerified": 10728,
       "missingDiagram": 70,
       "missingPassage": 0,
       "ocrCorrupted": 4,
