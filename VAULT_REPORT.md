@@ -1,29 +1,29 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-30T00:51:26.529Z`
+* **Last Heartbeat:** `2026-12-30T01:01:25.406Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **1,128,730** |
+| **Unique Canonical Questions (`vault/questions/`)** | **1,170,680** |
 | **Questions with Published Answer Key** | **880,558** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,593,714** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **464,984** |
-| **Shared Passages (`vault/passages/`)** | **151,615** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,641,513** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **470,833** |
+| **Shared Passages (`vault/passages/`)** | **159,346** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **8,451** |
-| **Portable SQL Batch Files (`vault/sql-batches/`)** | **313** |
+| **Portable SQL Batch Files (`vault/sql-batches/`)** | **321** |
 
 ## Appearances by Exam Body
-| JAMB | WAEC | NECO | POST-UTME | BECE | NEET | RACE | GMAT-GRE | MMLU | USMLE | SAT | SCIENCEQA | LSAT | ARC | OLYMPIAD | SCIQ | JEE | A-LEVEL | AP |
+| JAMB | WAEC | NECO | POST-UTME | BECE | RACE | NEET | GMAT-GRE | MMLU | USMLE | SAT | SCIENCEQA | LSAT | ARC | OLYMPIAD | SCIQ | JEE | A-LEVEL | AP |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 424,037 | 146,013 | 31,697 | 1,726 | 1,570 | 244,158 | 216,864 | 134,222 | 131,454 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 8,317 | 468 | 468 |
+| 424,037 | 146,013 | 31,697 | 1,726 | 1,570 | 264,663 | 244,158 | 134,222 | 131,454 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 8,317 | 468 | 468 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
-| **ENG** | 288,120 | 222,967 | 378,956 |
+| **ENG** | 330,070 | 222,967 | 426,755 |
 | **BIO** | 247,694 | 168,978 | 296,508 |
 | **MTH** | 162,186 | 141,009 | 201,925 |
 | **ISC** | 95,165 | 93,350 | 145,785 |

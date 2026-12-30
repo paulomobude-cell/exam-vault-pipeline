@@ -9455,10 +9455,10 @@
     "source": "global-exams",
     "subjectCode": "MULTI",
     "examBody": "RACE",
-    "nextPage": 14,
-    "totalHarvested": 64999,
-    "status": "active",
-    "updatedAt": "2026-12-30T00:50:32.555Z"
+    "nextPage": 17,
+    "totalHarvested": 77398,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:59:34.080Z"
   },
   {
     "cursorKey": "classroom-api:accounts-principles-of-accounts:y2026",
@@ -9507,5 +9507,35 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-30T01:11:39.929Z",
     "updatedAt": "2026-12-30T00:41:39.929Z"
+  },
+  {
+    "cursorKey": "global:drop:default:validation:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 3,
+    "totalHarvested": 9535,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:59:40.330Z"
+  },
+  {
+    "cursorKey": "global-ds:drop:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 1,
+    "totalHarvested": 2,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:59:40.333Z"
+  },
+  {
+    "cursorKey": "global:squad-v2:squad_v2:train:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "RACE",
+    "nextPage": 8,
+    "totalHarvested": 25866,
+    "status": "active",
+    "updatedAt": "2026-12-30T01:00:08.221Z"
   }
 ]

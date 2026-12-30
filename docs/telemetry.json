@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T00:51:26.529Z",
+  "updatedAt": "2026-12-30T01:01:25.406Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1128730,
+    "canonicalQuestions": 1170680,
     "withAnswerKey": 880558,
     "keyConflicts": 107961,
-    "missingKey": 248172,
-    "totalAppearances": 1593714,
-    "deduplicatedClonesSaved": 464984,
-    "passages": 151615,
+    "missingKey": 290122,
+    "totalAppearances": 1641513,
+    "deduplicatedClonesSaved": 470833,
+    "passages": 159346,
     "diagramAssets": 8451,
-    "sqlBatchFiles": 313
+    "sqlBatchFiles": 321
   },
   "byExamBody": {
     "JAMB": 424037,
@@ -20,7 +20,7 @@
     "POST_UTME": 1726,
     "MMLU": 131454,
     "A_LEVEL": 468,
-    "RACE": 216864,
+    "RACE": 264663,
     "BECE": 1570,
     "SCIQ": 13679,
     "ARC": 23708,
@@ -37,10 +37,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 288120,
+      "canonical": 330070,
       "withAnswerKey": 222967,
       "keyConflicts": 0,
-      "appearances": 378956
+      "appearances": 426755
     },
     {
       "subjectCode": "BIO",
@@ -9724,10 +9724,10 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "RACE",
-      "nextPage": 14,
-      "totalHarvested": 64999,
-      "status": "active",
-      "updatedAt": "2026-12-30T00:50:32.555Z"
+      "nextPage": 17,
+      "totalHarvested": 77398,
+      "status": "completed",
+      "updatedAt": "2026-12-30T00:59:34.080Z"
     },
     {
       "cursorKey": "classroom-api:accounts-principles-of-accounts:y2026",
@@ -9776,9 +9776,49 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T01:11:39.929Z",
       "updatedAt": "2026-12-30T00:41:39.929Z"
+    },
+    {
+      "cursorKey": "global:drop:default:validation:1",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "RACE",
+      "nextPage": 3,
+      "totalHarvested": 9535,
+      "status": "completed",
+      "updatedAt": "2026-12-30T00:59:40.330Z"
+    },
+    {
+      "cursorKey": "global-ds:drop:__ALL__",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "RACE",
+      "nextPage": 1,
+      "totalHarvested": 2,
+      "status": "completed",
+      "updatedAt": "2026-12-30T00:59:40.333Z"
+    },
+    {
+      "cursorKey": "global:squad-v2:squad_v2:train:0",
+      "source": "global-exams",
+      "subjectCode": "MULTI",
+      "examBody": "RACE",
+      "nextPage": 8,
+      "totalHarvested": 25866,
+      "status": "active",
+      "updatedAt": "2026-12-30T01:00:08.221Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52649634552_1",
+      "source": "all",
+      "itemsFetched": 47800,
+      "newCanonical": 41950,
+      "clonesLinked": 5849,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T01:01:09.313Z"
+    },
     {
       "runId": "gh_52648439452_1",
       "source": "all",
@@ -10018,16 +10058,6 @@
       "keyConflicts": 1299,
       "status": "continuing",
       "timestamp": "2026-12-29T18:39:06.490Z"
-    },
-    {
-      "runId": "gh_52576420963_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T17:42:59.152Z"
     }
   ]
 }
