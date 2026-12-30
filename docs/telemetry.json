@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T22:29:19.216Z",
+  "updatedAt": "2026-12-30T22:39:58.493Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370700,
     "withAnswerKey": 1010203,
-    "keyConflicts": 94258,
+    "keyConflicts": 94173,
     "missingKey": 360497,
-    "totalAppearances": 1907979,
-    "deduplicatedClonesSaved": 537279,
+    "totalAppearances": 1907999,
+    "deduplicatedClonesSaved": 537299,
     "passages": 173571,
     "diagramAssets": 8477,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462227,
-    "WAEC": 154543,
+    "WAEC": 154563,
     "NECO": 33621,
     "POST_UTME": 1751,
     "MMLU": 270574,
@@ -133,7 +133,7 @@
       "canonical": 16478,
       "withAnswerKey": 15660,
       "keyConflicts": 0,
-      "appearances": 31442
+      "appearances": 31462
     },
     {
       "subjectCode": "PHE",
@@ -11320,13 +11320,13 @@
       "source": "public-classroom",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 7,
-      "totalHarvested": 30,
+      "nextPage": 11,
+      "totalHarvested": 50,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T22:26:16.996Z",
-      "updatedAt": "2026-12-30T20:26:16.996Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T06:39:04.102Z",
+      "updatedAt": "2026-12-30T22:39:04.102Z"
     },
     {
       "cursorKey": "gh-code-search:jamb-examtype-json",
@@ -11350,11 +11350,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+      "lastError": "replay_rate_limited",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T22:32:51.271Z",
-      "updatedAt": "2026-12-30T20:32:51.271Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T06:36:58.352Z",
+      "updatedAt": "2026-12-30T22:36:58.352Z"
     },
     {
       "cursorKey": "classroom-archive:waec-theory:christian-religious-knowledge-crk",
@@ -11828,10 +11828,10 @@
       "nextPage": 2,
       "totalHarvested": 2,
       "lastError": "code_search_http_429",
-      "status": "active",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T22:09:03.685Z"
+      "status": "blocked",
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T00:36:42.056Z",
+      "updatedAt": "2026-12-30T22:36:42.056Z"
     },
     {
       "cursorKey": "gh-code-search:waec-question-csv",
@@ -11927,11 +11927,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+      "lastError": "wayback_paused:replay_rate_limited",
       "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T22:26:31.589Z",
-      "updatedAt": "2026-12-30T21:56:31.589Z"
+      "nextRetryAfter": "2026-12-30T23:08:06.316Z",
+      "updatedAt": "2026-12-30T22:36:58.359Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:christian-religious-knowledge-crk",
@@ -12085,10 +12085,10 @@
       "nextPage": 45,
       "totalHarvested": 220,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T22:32:57.752Z",
-      "updatedAt": "2026-12-30T22:02:57.752Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T22:35:52.387Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:insurance",
@@ -12118,6 +12118,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52853603338_1",
+      "source": "all",
+      "itemsFetched": 20,
+      "newCanonical": 0,
+      "clonesLinked": 20,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T22:39:43.489Z"
+    },
     {
       "runId": "gh_52852074969_1",
       "source": "all",
@@ -12357,16 +12367,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T18:26:39.666Z"
-    },
-    {
-      "runId": "gh_52807802891_1",
-      "source": "all",
-      "itemsFetched": 1240,
-      "newCanonical": 14,
-      "clonesLinked": 1226,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T18:14:26.607Z"
     }
   ]
 }
