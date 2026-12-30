@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T18:51:40.721Z",
+  "updatedAt": "2026-12-30T19:04:44.064Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1369783,
     "withAnswerKey": 1009574,
-    "keyConflicts": 115179,
+    "keyConflicts": 110580,
     "missingKey": 360209,
-    "totalAppearances": 1902599,
-    "deduplicatedClonesSaved": 532816,
+    "totalAppearances": 1902609,
+    "deduplicatedClonesSaved": 532826,
     "passages": 173571,
     "diagramAssets": 8461,
     "sqlBatchFiles": 368
@@ -16,7 +16,7 @@
   "byExamBody": {
     "JAMB": 461767,
     "WAEC": 149658,
-    "NECO": 33611,
+    "NECO": 33621,
     "POST_UTME": 1726,
     "MMLU": 270574,
     "A_LEVEL": 468,
@@ -119,7 +119,7 @@
       "canonical": 19091,
       "withAnswerKey": 16460,
       "keyConflicts": 0,
-      "appearances": 38744
+      "appearances": 38754
     },
     {
       "subjectCode": "LIT",
@@ -10564,9 +10564,9 @@
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T18:51:38.488Z",
-      "updatedAt": "2026-12-30T16:51:38.488Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T03:02:09.420Z",
+      "updatedAt": "2026-12-30T19:02:09.420Z"
     },
     {
       "cursorKey": "classroom-archive:neco:government",
@@ -10597,13 +10597,13 @@
       "source": "public-classroom",
       "subjectCode": "COM",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
+      "nextPage": 3,
+      "totalHarvested": 10,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T18:53:13.071Z",
-      "updatedAt": "2026-12-30T16:53:13.071Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T03:03:52.611Z",
+      "updatedAt": "2026-12-30T19:03:52.611Z"
     },
     {
       "cursorKey": "classroom-archive:neco:accounts-principles-of-accounts",
@@ -10666,11 +10666,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "wayback_paused:cdx_http_503",
+      "lastError": "replay_rate_limited",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T18:49:24.683Z",
-      "updatedAt": "2026-12-30T17:48:02.643Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T21:02:21.827Z",
+      "updatedAt": "2026-12-30T19:02:21.827Z"
     },
     {
       "cursorKey": "classroom-archive:neco:agricultural-science",
@@ -11064,10 +11064,10 @@
       "nextPage": 46,
       "totalHarvested": 225,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T18:56:00.727Z",
-      "updatedAt": "2026-12-30T18:26:00.727Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T19:01:19.942Z"
     },
     {
       "cursorKey": "wayback:myschool-acc",
@@ -11181,6 +11181,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52817502745_1",
+      "source": "all",
+      "itemsFetched": 10,
+      "newCanonical": 0,
+      "clonesLinked": 10,
+      "keyConflicts": 1,
+      "status": "continuing",
+      "timestamp": "2026-12-30T19:04:28.282Z"
+    },
     {
       "runId": "gh_52815247108_1",
       "source": "all",
@@ -11420,16 +11430,6 @@
       "keyConflicts": 6,
       "status": "continuing",
       "timestamp": "2026-12-30T01:22:18.743Z"
-    },
-    {
-      "runId": "gh_52651098322_1",
-      "source": "all",
-      "itemsFetched": 34705,
-      "newCanonical": 34665,
-      "clonesLinked": 40,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T01:10:43.729Z"
     }
   ]
 }
