@@ -719,9 +719,9 @@
     "nextPage": 4,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-30T15:34:13.858Z",
-    "nextRetryAfter": "2026-12-30T16:04:13.853Z",
-    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout"
+    "updatedAt": "2026-12-30T16:07:01.179Z",
+    "nextRetryAfter": "2026-12-30T17:07:09.549Z",
+    "lastError": "wayback_paused:cdx_http_503"
   },
   {
     "cursorKey": "wayback:myschool-mth",
@@ -745,10 +745,13 @@
     "examBody": "MULTI",
     "nextPage": 2,
     "totalHarvested": 0,
+    "zeroYieldPages": 0,
+    "gapStrikes": 0,
+    "lastError": "cdx_http_503",
     "status": "blocked",
-    "updatedAt": "2026-12-30T15:34:13.858Z",
-    "nextRetryAfter": "2026-12-30T16:04:13.853Z",
-    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout"
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T17:07:09.549Z",
+    "updatedAt": "2026-12-30T16:07:01.170Z"
   },
   {
     "cursorKey": "wayback:myschool-eco",
@@ -758,9 +761,9 @@
     "nextPage": 2,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-30T15:34:13.858Z",
-    "nextRetryAfter": "2026-12-30T16:04:13.853Z",
-    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout"
+    "updatedAt": "2026-12-30T16:07:01.179Z",
+    "nextRetryAfter": "2026-12-30T17:07:09.549Z",
+    "lastError": "wayback_paused:cdx_http_503"
   },
   {
     "cursorKey": "gh:ThinkRight:jamb-insider",
@@ -1237,10 +1240,10 @@
     "examBody": "POST_UTME",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T14:51:08.178Z"
+    "status": "blocked",
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T00:10:57.167Z",
+    "updatedAt": "2026-12-30T16:10:57.167Z"
   },
   {
     "cursorKey": "gh-disc-repo:nasiru4177/My_project:__ALL__",
@@ -8354,9 +8357,9 @@
     "status": "blocked",
     "gapStrikes": 1,
     "zeroYieldPages": 1,
-    "updatedAt": "2026-12-30T15:34:13.858Z",
-    "nextRetryAfter": "2026-12-30T16:04:13.853Z",
-    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout"
+    "updatedAt": "2026-12-30T16:07:01.179Z",
+    "nextRetryAfter": "2026-12-30T17:07:09.549Z",
+    "lastError": "wayback_paused:cdx_http_503"
   },
   {
     "cursorKey": "classroom-api-v2:hausa:full",
@@ -9529,13 +9532,12 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "lastError": "code_search_http_429",
+    "nextPage": 2,
+    "totalHarvested": 2,
     "status": "active",
-    "consecutiveBlocks": 1,
+    "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T15:51:38.562Z"
+    "updatedAt": "2026-12-30T16:06:44.968Z"
   },
   {
     "cursorKey": "wayback:myschool-phy",
@@ -10278,5 +10280,55 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-30T16:22:51.618Z",
     "updatedAt": "2026-12-30T15:52:51.618Z"
+  },
+  {
+    "cursorKey": "gh-code-search:ssce-question-options",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T16:36:51.770Z",
+    "updatedAt": "2026-12-30T16:06:51.770Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:government",
+    "source": "public-classroom",
+    "subjectCode": "GOV",
+    "examBody": "NECO",
+    "nextPage": 60,
+    "totalHarvested": 297,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T16:09:39.514Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:literature-in-english",
+    "source": "public-classroom",
+    "subjectCode": "LIT",
+    "examBody": "NECO",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T16:09:45.012Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:commerce",
+    "source": "public-classroom",
+    "subjectCode": "COM",
+    "examBody": "NECO",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T16:40:57.041Z",
+    "updatedAt": "2026-12-30T16:10:57.041Z"
   }
 ]

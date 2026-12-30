@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-30T15:56:34.972Z",
-  "totalCanonicalQuestions": 1369651,
-  "captureVerified": 1353699,
+  "auditedAt": "2026-12-30T16:11:38.258Z",
+  "totalCanonicalQuestions": 1369653,
+  "captureVerified": 1353701,
   "missingDiagram": 2509,
   "missingPassage": 281,
   "ocrCorrupted": 12579,
@@ -63,8 +63,8 @@
     },
     {
       "subjectCode": "GOV",
-      "total": 44385,
-      "captureVerified": 42305,
+      "total": 44387,
+      "captureVerified": 42307,
       "missingDiagram": 3,
       "missingPassage": 2,
       "ocrCorrupted": 2075,
