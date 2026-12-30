@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-30T22:54:29.653Z",
+    "changes": [
+      "Hunted 7 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode,proxyscrape-v4).",
+      "Unlocked 3 cooled-down cursor(s) & rotated UA to #0."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-30T22:54:29.653Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 0,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Hunted 7 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode,proxyscrape-v4). | Unlocked 3 cooled-down cursor(s) & rotated UA to #0."
+    }
+  },
+  {
     "timestamp": "2026-12-30T22:45:43.382Z",
     "changes": [
       "Hunted 5 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4).",
@@ -2867,37 +2906,6 @@
     ],
     "resultingConfig": {
       "updatedAt": "2026-12-29T10:56:38.677Z",
-      "cleanRevision": "3.8.0-clean-diagrams-phy",
-      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 0,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "github-datasets",
-        "wp-portals",
-        "passnownow",
-        "myschoolgist",
-        "assure",
-        "public-classroom"
-      ],
-      "lastTuningAction": "Updated priority queue to [inbox -> github-datasets -> wp-portals -> passnownow -> myschoolgist -> assure -> public-classroom]."
-    }
-  },
-  {
-    "timestamp": "2026-12-29T10:50:31.685Z",
-    "changes": [
-      "Updated priority queue to [inbox -> github-datasets -> wp-portals -> passnownow -> myschoolgist -> assure -> public-classroom]."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-29T10:50:31.685Z",
       "cleanRevision": "3.8.0-clean-diagrams-phy",
       "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
       "continuousLoopEnabled": true,

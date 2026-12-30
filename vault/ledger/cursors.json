@@ -720,11 +720,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "replay_rate_limited",
+    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-30T22:48:05.100Z",
-    "updatedAt": "2026-12-30T20:48:05.100Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T06:54:56.582Z",
+    "updatedAt": "2026-12-30T22:54:56.582Z"
   },
   {
     "cursorKey": "wayback:myschool-mth",
@@ -11067,9 +11067,9 @@
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-30T22:47:47.401Z",
-    "updatedAt": "2026-12-30T20:47:47.401Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T06:54:30.634Z",
+    "updatedAt": "2026-12-30T22:54:30.634Z"
   },
   {
     "cursorKey": "wayback:myschool-agr",
@@ -11825,13 +11825,13 @@
     "source": "public-classroom",
     "subjectCode": "COM",
     "examBody": "WAEC",
-    "nextPage": 11,
-    "totalHarvested": 50,
+    "nextPage": 17,
+    "totalHarvested": 80,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T22:49:33.659Z",
-    "updatedAt": "2026-12-30T22:19:33.659Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T00:56:47.162Z",
+    "updatedAt": "2026-12-30T22:56:47.162Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:yoruba",

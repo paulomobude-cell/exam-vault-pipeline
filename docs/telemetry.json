@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T22:48:44.902Z",
+  "updatedAt": "2026-12-30T22:57:17.908Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370700,
     "withAnswerKey": 1010203,
-    "keyConflicts": 94163,
+    "keyConflicts": 94119,
     "missingKey": 360497,
-    "totalAppearances": 1908028,
-    "deduplicatedClonesSaved": 537328,
+    "totalAppearances": 1908058,
+    "deduplicatedClonesSaved": 537358,
     "passages": 173571,
     "diagramAssets": 8477,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462227,
-    "WAEC": 154592,
+    "WAEC": 154622,
     "NECO": 33621,
     "POST_UTME": 1751,
     "MMLU": 270574,
@@ -119,7 +119,7 @@
       "canonical": 19103,
       "withAnswerKey": 16465,
       "keyConflicts": 0,
-      "appearances": 39272
+      "appearances": 39302
     },
     {
       "subjectCode": "LIT",
@@ -991,11 +991,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "replay_rate_limited",
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T22:48:05.100Z",
-      "updatedAt": "2026-12-30T20:48:05.100Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T06:54:56.582Z",
+      "updatedAt": "2026-12-30T22:54:56.582Z"
     },
     {
       "cursorKey": "wayback:myschool-mth",
@@ -11338,9 +11338,9 @@
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T22:47:47.401Z",
-      "updatedAt": "2026-12-30T20:47:47.401Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T06:54:30.634Z",
+      "updatedAt": "2026-12-30T22:54:30.634Z"
     },
     {
       "cursorKey": "wayback:myschool-agr",
@@ -12096,13 +12096,13 @@
       "source": "public-classroom",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 11,
-      "totalHarvested": 50,
+      "nextPage": 17,
+      "totalHarvested": 80,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T22:49:33.659Z",
-      "updatedAt": "2026-12-30T22:19:33.659Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T00:56:47.162Z",
+      "updatedAt": "2026-12-30T22:56:47.162Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:yoruba",
@@ -12119,6 +12119,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52856388226_1",
+      "source": "all",
+      "itemsFetched": 30,
+      "newCanonical": 0,
+      "clonesLinked": 30,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T22:57:09.699Z"
+    },
     {
       "runId": "gh_52855076662_1",
       "source": "all",
@@ -12358,16 +12368,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T18:51:20.481Z"
-    },
-    {
-      "runId": "gh_52813114194_1",
-      "source": "all",
-      "itemsFetched": 30,
-      "newCanonical": 0,
-      "clonesLinked": 30,
-      "keyConflicts": 4,
-      "status": "continuing",
-      "timestamp": "2026-12-30T18:38:50.156Z"
     }
   ]
 }
