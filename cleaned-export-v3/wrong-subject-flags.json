@@ -1,0 +1,324 @@
+[
+  {
+    "id": "q_bio_23dda818-3ed",
+    "currentSubjectCode": "BIO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing options (MCQ tagged THEORY, letter answer C)",
+    "stemPreview": "Which type of circulation is present in arthropods and mollusks?"
+  },
+  {
+    "id": "q_bio_e8b36336-059",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: 'Arterioscleriosis' is not an ear defect (garbled term; likely otitis media/otosclerosis)",
+    "stemPreview": "Arterioscleriosis is a type of ear defect caused by"
+  },
+  {
+    "id": "q_chm_0144b986-d91",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: truncated/missing structural formula (HC3); options are common names not IUPAC",
+    "stemPreview": "What is the IUPAC name for the following compound? HC₃"
+  },
+  {
+    "id": "q_chm_1f0ce02e-401",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer A wrong (H+ is catalyst increasing hydrolysis rate, option C; it does not increase yield)",
+    "stemPreview": "CH₃COOC₂H₅(l) + H₂O(l) ⇌ CH₃COOH (aq) + C₂H₅OH (aq) The purpose of H⁺ in the reaction above is to"
+  },
+  {
+    "id": "q_chm_5da62a0f-b53",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: raw MathJax SVG markup embedded in stem (H2O)",
+    "stemPreview": "The heat accompanying the reaction represented by the equation H <g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,-150) scale(0.7"
+  },
+  {
+    "id": "q_chm_5f4446d3-691",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: thermochemistry/answer-key conflict (with ΔH=-ve, low T/high P favours N2O4, not keyed high T/high P)",
+    "stemPreview": "N$_2$O$_4$ &hArr; 2NO$_2$ (&Delta; = -ve)\n\n\r\n\r\n From the reaction above, which of these conditions would produce the highest equilibrium yie"
+  },
+  {
+    "id": "q_chm_7b7b7104-865",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer D wrong (heating exothermic equilibrium shifts left and K decreases; option A)",
+    "stemPreview": "2SO_2 _(g) + O_2 _(g) â\" 2SO_3_(g) Î\"H = -395.7kJmol^(-1) In the equation, an increase in temperature will shift the equilibrium position to"
+  },
+  {
+    "id": "q_chm_7b9a9e37-c55",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: malformed option B subscript tag and truncated option E (no product)",
+    "stemPreview": "In which of the following changes is âˆ†S negative ?"
+  },
+  {
+    "id": "q_chm_7dfe05cf-9a9",
+    "currentSubjectCode": "CHM",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing options (MCQ tagged THEORY, letter answer D)",
+    "stemPreview": "A piece of filter paper moistened with lead (ii) ethanoate solution turns black when the paper is dropped into a gas likely to be"
+  },
+  {
+    "id": "q_chm_a1d091e9-ab3",
+    "currentSubjectCode": "CHM",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing options (MCQ tagged THEORY, letter answer D)",
+    "stemPreview": "The oxidation number of Mn in the radical, MnO_{4}^{-} is ________"
+  },
+  {
+    "id": "q_chm_c4eb592d-8af",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: raw MathJax SVG markup embedded in stem (N2/O2/NO/degree)",
+    "stemPreview": "N <g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,-150) scale(0.707)\"><use href=\"#mjg-TEX-N-32\"></use></g></g></g></g> <g transf"
+  },
+  {
+    "id": "q_chm_e1a8f7d4-420",
+    "currentSubjectCode": "CHM",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing options (MCQ tagged THEORY, letter answer C)",
+    "stemPreview": "The number of unpaired electrons in ground-state nitrogen atom is"
+  },
+  {
+    "id": "q_com_eff40ce5-e42",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem asks business type obtaining capital via shares but options are shipping charges (demurrage/freight/charge/dock due)",
+    "stemPreview": "A business that can obtain capital through of sale of shares is a"
+  },
+  {
+    "id": "q_eco_ebd5ffb7-0fe",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: truncated option D",
+    "stemPreview": "The active intervention of the central authorities in the management of a country&#39;s economy rests upon the"
+  },
+  {
+    "id": "q_eng_2b3da028-50f",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled phonetic symbol (mojibake)",
+    "stemPreview": "<b>From the words lettered A to D, choose the word that contains the sound represented by the given phonetic symbol.</b>\n/ ÉªÉ™<b> /</b>"
+  },
+  {
+    "id": "q_eng_5d394c16-00e",
+    "currentSubjectCode": "ENG",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing options (MCQ tagged THEORY, letter answer D)",
+    "stemPreview": "From the third paragraph, the steps taken to check the spread of bird flu in Nigeria were"
+  },
+  {
+    "id": "q_eng_b5e9c55d-599",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled phonetic symbol (mojibake)",
+    "stemPreview": "<b>From the words lettered A to D, choose the word that contains the sound represented by the given phonetic symbol./</b>\n/É”Ë/"
+  },
+  {
+    "id": "q_eng_bddadf9e-12c",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled phonetic symbol (mojibake)",
+    "stemPreview": "<b>From the words lettered A to D, choose the word that contains the sound represented by the given phonetic symbol.</b>\n/ ÊŠ /"
+  },
+  {
+    "id": "q_eng_be2c28bf-041",
+    "currentSubjectCode": "ENG",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing options (MCQ tagged THEORY, instruction asks to choose the option)",
+    "stemPreview": "__ch__ateau"
+  },
+  {
+    "id": "q_eng_e37596f1-aa5",
+    "currentSubjectCode": "ENG",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing options (MCQ tagged THEORY, instruction references options A-D)",
+    "stemPreview": "Our chief is very intelligent but he could be __parochial__ in his judgements"
+  },
+  {
+    "id": "q_fre_9c81502e-90f",
+    "currentSubjectCode": "FRE",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing phonetic symbol in stem",
+    "stemPreview": "Le son// se trouve à la fin du mot"
+  },
+  {
+    "id": "q_geo_ff349208-174",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing chart/data for rice export of regions R and T",
+    "stemPreview": "The total export of rice for regions R and T is"
+  },
+  {
+    "id": "q_gov_74af00e5-24f",
+    "currentSubjectCode": "GOV",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing options (MCQ tagged THEORY, incomplete stem, letter answer C)",
+    "stemPreview": "The main aim of the establishing public corporations is"
+  },
+  {
+    "id": "q_hau_8aad7426-9c9",
+    "currentSubjectCode": "HAU",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing comprehension passage context for Aliyu's view on traditional occupations",
+    "stemPreview": "Me ya sa Aliyu ke ganin ya kamata a dawo da sana&#39;o&#39;in gargajiya?"
+  },
+  {
+    "id": "q_igb_54245656-e14",
+    "currentSubjectCode": "IGB",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing comprehension passage/dialogue",
+    "stemPreview": "Ụmụnwaanyị ole ka Akuọma mụtara?"
+  },
+  {
+    "id": "q_irs_289acb2f-845",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option C contaminated with embedded answer explanation",
+    "stemPreview": "According to HadÄ«tâ„Ž 6 of an-Nawawi, it is better to avoid ambiguous matters in order to"
+  },
+  {
+    "id": "q_irs_3d6cf93a-a2c",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option C contaminated with embedded answer explanation",
+    "stemPreview": "The principles of HadÄ«th criticism developed through"
+  },
+  {
+    "id": "q_irs_4345937a-154",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option A contaminated with embedded answer explanation",
+    "stemPreview": "The field of study dealing with IbÄdar and MuÄmalÄr is known as"
+  },
+  {
+    "id": "q_irs_45d26196-72f",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option C contaminated with embedded answer explanation",
+    "stemPreview": "The only SÅ«rah in the Glorious Qur’an which must be recited in every obligatory prayer is"
+  },
+  {
+    "id": "q_irs_540c63d6-cd7",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option D contaminated with embedded answer explanation",
+    "stemPreview": "The final and total prohibition of intoxicants is contained in SÅ«rah"
+  },
+  {
+    "id": "q_irs_74239c1f-f33",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option B contaminated with embedded answer explanation (and keyed answer 'Lazy' questionable)",
+    "stemPreview": "One of the major consequences of ribÄ is that, it makes people"
+  },
+  {
+    "id": "q_irs_89592571-34d",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option C contaminated with embedded answer explanation",
+    "stemPreview": "One of the sahÄbah considered most knowledgeable in TafsÄ«r was"
+  },
+  {
+    "id": "q_irs_953a0c0b-70c",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option D contaminated with embedded answer explanation",
+    "stemPreview": "The theme of sÅ«rah al-InshirÄh is that"
+  },
+  {
+    "id": "q_irs_9a3134da-59a",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option C contaminated with embedded answer explanation",
+    "stemPreview": "The number of takbir observed during salah al-JanÄzah is"
+  },
+  {
+    "id": "q_irs_cdecacea-c74",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option B contaminated with embedded answer explanation",
+    "stemPreview": "Musnad as a work on HadÄ«th is credited to"
+  },
+  {
+    "id": "q_irs_e3103243-5f6",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option D contaminated with embedded answer explanation",
+    "stemPreview": "One of the revealed books ‘AllÄh promised to protect against distortion is"
+  },
+  {
+    "id": "q_irs_e667c0f1-4aa",
+    "currentSubjectCode": "IRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option C contaminated with embedded answer explanation",
+    "stemPreview": "TatfÄ«f in business transaction occurs when one of the partners"
+  },
+  {
+    "id": "q_isc_2956921e-eca",
+    "currentSubjectCode": "ISC",
+    "paperType": "OBJ",
+    "wrongSubject": "Rehomed from legacy ISC (mixed science) to Physics: Light Energy - Propagation of light",
+    "stemPreview": "Which of the following statements about the image formed in a pinhole camera are correct? The image is I. inverted. II. upright. III. real."
+  },
+  {
+    "id": "q_lit_962fbbb1-114",
+    "currentSubjectCode": "LIT",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing question clause after excerpt",
+    "stemPreview": "This question is based on ANTONY AND CLEOPATRA.\n\n\r\n\r\n Cleopatra (to her attendants):\n\r\nGive me my robe, put on my crown;\n\r\nI have Immortal l"
+  },
+  {
+    "id": "q_lit_c2947275-d0e",
+    "currentSubjectCode": "LIT",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing options (MCQ tagged THEORY, letter answer D)",
+    "stemPreview": "\"Go tell over time that he has nothing to fear from the white Whiteman in a matter of fair play.\"\n\n In the above statement, the Whiteman exp"
+  },
+  {
+    "id": "q_mth_7b88b439-d17",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: trig function missing from stem (likely sin θ = 12/13)",
+    "stemPreview": "If θ = (12/13), find the value of 1 + θ"
+  },
+  {
+    "id": "q_mth_8fb3be10-ca6",
+    "currentSubjectCode": "MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing options (MCQ calculation tagged THEORY, letter answer C)",
+    "stemPreview": "In the figure PQR a straight line segment, PQ = QT. Triangle PQT is an isosceles triangle, < SRQ is 75º and < QPT IS 25º. Calculate the valu"
+  },
+  {
+    "id": "q_phy_174a36a5-1b3",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: options contain raw MathJax SVG markup instead of readable values",
+    "stemPreview": "If the critical angle for a glass–air boundary is 45º, what is the refractive index of the glass?"
+  },
+  {
+    "id": "q_phy_8a7892f0-154",
+    "currentSubjectCode": "PHY",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing options (MCQ calculation tagged THEORY, letter answer B)",
+    "stemPreview": "Given the progressive wave equation y = 5 sin (2000 πt - 0.4x).\n\n calculate wavelength"
+  },
+  {
+    "id": "q_phy_9bd1c4c8-a6a",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: corrupted equation options (\\frac rendered as form-feed+rac)",
+    "stemPreview": "Given that v, f and λ are the velocity, frequency and wavelength of a wave respectively. Which of the following equations is correct?"
+  },
+  {
+    "id": "q_phy_e9e6a0bf-8bb",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing energy-level table/diagram for mercury atom",
+    "stemPreview": "The energy levels in the mercury atom is illustrated in the table above. Calculate the ionisation energy of the atom."
+  }
+]

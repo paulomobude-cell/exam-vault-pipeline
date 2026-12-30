@@ -31,7 +31,14 @@
     "dedupedOutVsEduprepDb": 25111,
     "dedupedOutVsEduprepDbExactStemYear": 23241,
     "dedupedOutVsEduprepDbNearSameYear": 1870,
-    "keptSameStemDiffYearVsEduprepDb": 9
+    "keptSameStemDiffYearVsEduprepDb": 9,
+    "manuallyLabeledObj": 883,
+    "remainingToLabelObj": 0,
+    "manuallyLabeledTheoryPractical": 11,
+    "remainingToLabelTheoryPractical": 0,
+    "manuallyLabeledTotal": 894,
+    "remainingToLabelTotal": 0,
+    "wrongSubjectFlags": 46
   },
   "subjects": [
     {
@@ -41,7 +48,13 @@
       "totalNetNew": 207,
       "batchFiles": [
         "batches/MTH-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 206,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 1,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 207,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "IRS",
@@ -50,7 +63,13 @@
       "totalNetNew": 147,
       "batchFiles": [
         "batches/IRS-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 147,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 147,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "HAU",
@@ -59,7 +78,13 @@
       "totalNetNew": 117,
       "batchFiles": [
         "batches/HAU-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 117,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 117,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "CHM",
@@ -68,7 +93,13 @@
       "totalNetNew": 113,
       "batchFiles": [
         "batches/CHM-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 110,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 3,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 113,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "PHY",
@@ -77,7 +108,13 @@
       "totalNetNew": 82,
       "batchFiles": [
         "batches/PHY-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 81,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 1,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 82,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "LIT",
@@ -86,7 +123,13 @@
       "totalNetNew": 55,
       "batchFiles": [
         "batches/LIT-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 54,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 1,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 55,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "ACC",
@@ -95,7 +138,13 @@
       "totalNetNew": 32,
       "batchFiles": [
         "batches/ACC-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 32,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 32,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "ENG",
@@ -104,7 +153,13 @@
       "totalNetNew": 32,
       "batchFiles": [
         "batches/ENG-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 29,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 3,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 32,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "CRS",
@@ -113,7 +168,13 @@
       "totalNetNew": 24,
       "batchFiles": [
         "batches/CRS-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 24,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 24,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "ECO",
@@ -122,7 +183,13 @@
       "totalNetNew": 15,
       "batchFiles": [
         "batches/ECO-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 15,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 15,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "GOV",
@@ -131,7 +198,13 @@
       "totalNetNew": 15,
       "batchFiles": [
         "batches/GOV-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 14,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 1,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 15,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "BIO",
@@ -140,7 +213,13 @@
       "totalNetNew": 10,
       "batchFiles": [
         "batches/BIO-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 9,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 1,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 10,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "GEO",
@@ -149,7 +228,13 @@
       "totalNetNew": 10,
       "batchFiles": [
         "batches/GEO-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 10,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 10,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "AGR",
@@ -158,7 +243,13 @@
       "totalNetNew": 9,
       "batchFiles": [
         "batches/AGR-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 9,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 9,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "COM",
@@ -167,7 +258,13 @@
       "totalNetNew": 7,
       "batchFiles": [
         "batches/COM-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 7,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 7,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "ARB",
@@ -176,7 +273,13 @@
       "totalNetNew": 6,
       "batchFiles": [
         "batches/ARB-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 6,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 6,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "ISC",
@@ -185,7 +288,13 @@
       "totalNetNew": 4,
       "batchFiles": [
         "batches/ISC-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 4,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 4,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "FRE",
@@ -194,7 +303,13 @@
       "totalNetNew": 2,
       "batchFiles": [
         "batches/FRE-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 2,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 2,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "HIS",
@@ -203,7 +318,13 @@
       "totalNetNew": 2,
       "batchFiles": [
         "batches/HIS-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 2,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 2,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "IGB",
@@ -212,7 +333,13 @@
       "totalNetNew": 2,
       "batchFiles": [
         "batches/IGB-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 2,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 2,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "CIV",
@@ -221,7 +348,13 @@
       "totalNetNew": 1,
       "batchFiles": [
         "batches/CIV-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 1,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 1,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "CSC",
@@ -230,7 +363,13 @@
       "totalNetNew": 1,
       "batchFiles": [
         "batches/CSC-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 1,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 1,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "FUR_MTH",
@@ -239,7 +378,14 @@
       "totalNetNew": 1,
       "batchFiles": [
         "batches/FUR_MTH-batch-001.json"
-      ]
+      ],
+      "manuallyLabeledObj": 1,
+      "remainingToLabelObj": 0,
+      "manuallyLabeledTheoryPractical": 0,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 1,
+      "remainingToLabelTotal": 0
     }
-  ]
+  ],
+  "updatedAt": "2026-12-30T14:38:34.969110+00:00"
 }
