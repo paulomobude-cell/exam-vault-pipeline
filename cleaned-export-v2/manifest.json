@@ -21,11 +21,11 @@
     "fixedDuplicateExtraOptions": 73,
     "manuallyLabeledObj": 24477,
     "remainingToLabelObj": 136969,
-    "wrongSubjectFlags": 826,
-    "manuallyLabeledTheoryPractical": 0,
-    "remainingToLabelTheoryPractical": 7744,
-    "manuallyLabeledTotal": 24477,
-    "remainingToLabelTotal": 144713,
+    "wrongSubjectFlags": 827,
+    "manuallyLabeledTheoryPractical": 19,
+    "remainingToLabelTheoryPractical": 7725,
+    "manuallyLabeledTotal": 24496,
+    "remainingToLabelTotal": 144694,
     "crossSubjectRehomed": 486
   },
   "subjects": [
@@ -366,10 +366,10 @@
       "brokenQuarantined": 0,
       "manuallyLabeledObj": 2027,
       "remainingToLabelObj": 0,
-      "manuallyLabeledTheoryPractical": 0,
-      "remainingToLabelTheoryPractical": 10,
-      "manuallyLabeledTotal": 2027,
-      "remainingToLabelTotal": 10
+      "manuallyLabeledTheoryPractical": 10,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 2037,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "FUR_MTH",
@@ -398,10 +398,10 @@
       "brokenQuarantined": 4,
       "manuallyLabeledObj": 1159,
       "remainingToLabelObj": 0,
-      "manuallyLabeledTheoryPractical": 0,
-      "remainingToLabelTheoryPractical": 8,
-      "manuallyLabeledTotal": 1159,
-      "remainingToLabelTotal": 8
+      "manuallyLabeledTheoryPractical": 8,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 1167,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "ART",
@@ -590,10 +590,10 @@
       "brokenQuarantined": 1,
       "manuallyLabeledObj": 203,
       "remainingToLabelObj": 0,
-      "manuallyLabeledTheoryPractical": 0,
-      "remainingToLabelTheoryPractical": 1,
-      "manuallyLabeledTotal": 203,
-      "remainingToLabelTotal": 1
+      "manuallyLabeledTheoryPractical": 1,
+      "remainingToLabelTheoryPractical": 0,
+      "manuallyLabeledTotal": 204,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "MUS",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-30T14:50:48.507227+00:00"
+  "updatedAt": "2026-12-30T14:56:00.015550+00:00"
 }
