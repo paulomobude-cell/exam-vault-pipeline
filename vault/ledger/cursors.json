@@ -719,9 +719,9 @@
     "nextPage": 4,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-30T16:07:01.179Z",
-    "nextRetryAfter": "2026-12-30T17:07:09.549Z",
-    "lastError": "wayback_paused:cdx_http_503"
+    "updatedAt": "2026-12-30T17:29:45.635Z",
+    "nextRetryAfter": "2026-12-30T18:04:01.750Z",
+    "lastError": "wayback_paused:replay_rate_limited"
   },
   {
     "cursorKey": "wayback:myschool-mth",
@@ -747,11 +747,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "cdx_http_503",
+    "lastError": "replay_rate_limited",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T17:07:09.549Z",
-    "updatedAt": "2026-12-30T16:07:01.170Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-30T19:29:45.632Z",
+    "updatedAt": "2026-12-30T17:29:45.632Z"
   },
   {
     "cursorKey": "wayback:myschool-eco",
@@ -761,9 +761,9 @@
     "nextPage": 2,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-30T16:07:01.179Z",
-    "nextRetryAfter": "2026-12-30T17:07:09.549Z",
-    "lastError": "wayback_paused:cdx_http_503"
+    "updatedAt": "2026-12-30T17:29:45.635Z",
+    "nextRetryAfter": "2026-12-30T18:04:01.750Z",
+    "lastError": "wayback_paused:replay_rate_limited"
   },
   {
     "cursorKey": "gh:ThinkRight:jamb-insider",
@@ -8357,9 +8357,9 @@
     "status": "blocked",
     "gapStrikes": 1,
     "zeroYieldPages": 1,
-    "updatedAt": "2026-12-30T16:07:01.179Z",
-    "nextRetryAfter": "2026-12-30T17:07:09.549Z",
-    "lastError": "wayback_paused:cdx_http_503"
+    "updatedAt": "2026-12-30T17:29:45.635Z",
+    "nextRetryAfter": "2026-12-30T18:04:01.750Z",
+    "lastError": "wayback_paused:replay_rate_limited"
   },
   {
     "cursorKey": "classroom-api-v2:hausa:full",
@@ -9534,10 +9534,11 @@
     "examBody": "MULTI",
     "nextPage": 3,
     "totalHarvested": 2,
-    "status": "active",
-    "consecutiveBlocks": 0,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T17:06:26.371Z"
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T17:59:26.496Z",
+    "updatedAt": "2026-12-30T17:29:26.496Z"
   },
   {
     "cursorKey": "wayback:myschool-phy",
@@ -10350,11 +10351,10 @@
     "examBody": "NECO",
     "nextPage": 1,
     "totalHarvested": 0,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T17:10:05.179Z",
-    "updatedAt": "2026-12-30T16:40:05.179Z"
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T17:30:57.967Z"
   },
   {
     "cursorKey": "wayback:myschool-lit",
@@ -10365,11 +10365,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "replay_rate_limited",
+    "lastError": "wayback_paused:replay_rate_limited",
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T17:24:55.290Z",
-    "updatedAt": "2026-12-30T16:51:48.241Z"
+    "nextRetryAfter": "2026-12-30T18:04:01.750Z",
+    "updatedAt": "2026-12-30T17:29:45.635Z"
   },
   {
     "cursorKey": "gh-code-search:neco-question-options",
@@ -10423,5 +10423,66 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-30T17:40:10.165Z",
     "updatedAt": "2026-12-30T17:10:10.165Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:civic-education",
+    "source": "public-classroom",
+    "subjectCode": "CIV",
+    "examBody": "NECO",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T17:32:09.945Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:further-mathematics",
+    "source": "public-classroom",
+    "subjectCode": "FUR_MTH",
+    "examBody": "NECO",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T17:32:24.911Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:islamic-religious-knowledge-irk",
+    "source": "public-classroom",
+    "subjectCode": "IRS",
+    "examBody": "NECO",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T17:33:31.653Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:history",
+    "source": "public-classroom",
+    "subjectCode": "HIS",
+    "examBody": "NECO",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T17:34:14.655Z"
+  },
+  {
+    "cursorKey": "classroom-archive:neco:computer-studies",
+    "source": "public-classroom",
+    "subjectCode": "CSC",
+    "examBody": "NECO",
+    "nextPage": 11,
+    "totalHarvested": 50,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T18:06:21.419Z",
+    "updatedAt": "2026-12-30T17:36:21.419Z"
   }
 ]

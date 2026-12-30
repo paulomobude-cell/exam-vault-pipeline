@@ -1,7 +1,7 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-30T17:13:11.611Z`
+* **Last Heartbeat:** `2026-12-30T17:37:04.906Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
@@ -9,8 +9,8 @@
 | :--- | ---: |
 | **Unique Canonical Questions (`vault/questions/`)** | **1,369,653** |
 | **Questions with Published Answer Key** | **1,009,544** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,899,773** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **530,120** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,899,823** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **530,170** |
 | **Shared Passages (`vault/passages/`)** | **173,571** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **8,454** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **368** |
@@ -18,7 +18,7 @@
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME | BECE | RACE | MMLU | NEET | GMAT-GRE | USMLE | SAT | SCIENCEQA | LSAT | ARC | OLYMPIAD | SCIQ | JUPEB | JEE | IJMB | A-LEVEL | AP |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 461,767 | 146,929 | 33,514 | 1,726 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
+| 461,767 | 146,929 | 33,564 | 1,726 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
@@ -41,7 +41,7 @@
 | **HIS** | 12,011 | 11,960 | 21,552 |
 | **FUR_MTH** | 17,489 | 3,081 | 19,327 |
 | **AGR** | 10,812 | 8,820 | 18,463 |
-| **CSC** | 11,300 | 10,843 | 13,192 |
+| **CSC** | 11,300 | 10,843 | 13,242 |
 | **IRS** | 7,488 | 7,166 | 11,396 |
 | **CIV** | 3,948 | 2,971 | 7,196 |
 | **FRE** | 2,034 | 1,994 | 5,091 |
