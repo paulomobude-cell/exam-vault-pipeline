@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 25527,
-    "remainingToLabelObj": 135919,
+    "manuallyLabeledObj": 25777,
+    "remainingToLabelObj": 135669,
     "wrongSubjectFlags": 840,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 25624,
-    "remainingToLabelTotal": 143566,
+    "manuallyLabeledTotal": 25874,
+    "remainingToLabelTotal": 143316,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -48,12 +48,12 @@
         "batches/ENG-batch-011.json"
       ],
       "brokenQuarantined": 39,
-      "manuallyLabeledObj": 50,
-      "remainingToLabelObj": 20253,
+      "manuallyLabeledObj": 100,
+      "remainingToLabelObj": 20203,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 1097,
-      "manuallyLabeledTotal": 50,
-      "remainingToLabelTotal": 21350
+      "manuallyLabeledTotal": 100,
+      "remainingToLabelTotal": 21300
     },
     {
       "subjectCode": "PHY",
@@ -72,12 +72,12 @@
         "batches/PHY-batch-009.json"
       ],
       "brokenQuarantined": 134,
-      "manuallyLabeledObj": 50,
-      "remainingToLabelObj": 16616,
+      "manuallyLabeledObj": 100,
+      "remainingToLabelObj": 16566,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 780,
-      "manuallyLabeledTotal": 50,
-      "remainingToLabelTotal": 17396
+      "manuallyLabeledTotal": 100,
+      "remainingToLabelTotal": 17346
     },
     {
       "subjectCode": "MTH",
@@ -96,12 +96,12 @@
         "batches/MTH-batch-009.json"
       ],
       "brokenQuarantined": 367,
-      "manuallyLabeledObj": 50,
-      "remainingToLabelObj": 16194,
+      "manuallyLabeledObj": 100,
+      "remainingToLabelObj": 16144,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 759,
-      "manuallyLabeledTotal": 50,
-      "remainingToLabelTotal": 16953
+      "manuallyLabeledTotal": 100,
+      "remainingToLabelTotal": 16903
     },
     {
       "subjectCode": "CHM",
@@ -118,12 +118,12 @@
         "batches/CHM-batch-007.json"
       ],
       "brokenQuarantined": 40,
-      "manuallyLabeledObj": 50,
-      "remainingToLabelObj": 12916,
+      "manuallyLabeledObj": 100,
+      "remainingToLabelObj": 12866,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 666,
-      "manuallyLabeledTotal": 50,
-      "remainingToLabelTotal": 13582
+      "manuallyLabeledTotal": 100,
+      "remainingToLabelTotal": 13532
     },
     {
       "subjectCode": "BIO",
@@ -201,12 +201,12 @@
         "batches/LIT-batch-005.json"
       ],
       "brokenQuarantined": 7,
-      "manuallyLabeledObj": 50,
-      "remainingToLabelObj": 8146,
+      "manuallyLabeledObj": 100,
+      "remainingToLabelObj": 8096,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 1050,
-      "manuallyLabeledTotal": 50,
-      "remainingToLabelTotal": 9196
+      "manuallyLabeledTotal": 100,
+      "remainingToLabelTotal": 9146
     },
     {
       "subjectCode": "COM",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-30T20:22:55.960016+00:00"
+  "updatedAt": "2026-12-30T20:32:39.566849+00:00"
 }
