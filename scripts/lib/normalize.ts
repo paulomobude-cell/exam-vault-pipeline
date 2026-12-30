@@ -82,6 +82,8 @@ const SUBJECT_ALIASES: Record<string, string> = {
   "office practice": "COM",
   "business-management": "COM",
   "business management": "COM",
+  businessmanagement: "COM",
+  sociology: "SOC",
   "clerical-office-duties": "COM",
   accounting: "ACC",
   "book-keeping": "ACC",
@@ -184,9 +186,18 @@ export function normalizeSubjectCode(raw: string): string {
   if (SUBJECT_ALIASES[cleaned]) return SUBJECT_ALIASES[cleaned];
   if (SUBJECT_ALIASES[hyphenated]) return SUBJECT_ALIASES[hyphenated];
 
+  // Prefer the longest matching alias so prefixed identifiers such as
+  // "14_Agricultural_Science" map to AGR rather than the shorter "science".
+  let bestMatch: { alias: string; code: string } | null = null;
   for (const [alias, code] of Object.entries(SUBJECT_ALIASES)) {
-    if (cleaned.includes(alias) && alias.length >= 5) return code;
+    if (alias.length < 5) continue;
+    if (cleaned.includes(alias) || hyphenated.includes(alias)) {
+      if (!bestMatch || alias.length > bestMatch.alias.length) {
+        bestMatch = { alias, code };
+      }
+    }
   }
+  if (bestMatch) return bestMatch.code;
 
   const upper = cleaned.toUpperCase();
   if (VALID_SENIOR_SUBJECT_CODES.has(upper)) return upper;
@@ -197,6 +208,18 @@ export function normalizeExamBody(raw: string): { examBody: ExamBody; institutio
   const s = raw.trim().toUpperCase();
   if (s.includes("NECO")) {
     return { examBody: "NECO", institutionCode: "" };
+  }
+  if (s.includes("NABTEB")) {
+    return { examBody: "NABTEB", institutionCode: "" };
+  }
+  if (s.includes("JUPEB")) {
+    return { examBody: "JUPEB", institutionCode: "" };
+  }
+  if (s.includes("IJMB")) {
+    return { examBody: "IJMB", institutionCode: "" };
+  }
+  if (/\bNCEE\b/.test(s) || s.includes("COMMON ENTRANCE")) {
+    return { examBody: "NCEE", institutionCode: "" };
   }
   if (s.includes("WAEC") || s.includes("WASSCE") || s.includes("SSCE") || s.includes("GCE")) {
     return { examBody: "WAEC", institutionCode: "" };

@@ -834,7 +834,8 @@ export async function fetchHtmlWithFallback(
 export async function fetchJsonWithHeaders<T = any>(
   url: string,
   extraHeaders: Record<string, string> = {},
-  adapterName?: string
+  adapterName?: string,
+  options: { allowPlaywrightFallback?: boolean } = {}
 ): Promise<{ data: T | null; headers: Headers | null; status: number; blocked: boolean; circuitOpen?: boolean }> {
   if (isHostCircuitOpen(url)) {
     return { data: null, headers: null, status: 403, blocked: true, circuitOpen: true };
@@ -904,6 +905,11 @@ export async function fetchJsonWithHeaders<T = any>(
         if (proxy) proxyPoolManager.recordFailure(proxy.proxyId, "network_error");
       }
     }
+  }
+
+  if (options.allowPlaywrightFallback === false) {
+    recordHostOutcome(url, true);
+    return { data: null, headers: null, status: lastStatus, blocked: true };
   }
 
   const browserCandidates = proxyPoolManager.selectCandidateProxies(

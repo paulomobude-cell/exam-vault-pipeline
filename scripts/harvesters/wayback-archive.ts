@@ -2,8 +2,9 @@ import * as cheerio from "cheerio";
 import { RawHarvestedQuestion } from "../lib/types.js";
 import { normalizeExamBody, normalizeSubjectCode } from "../lib/normalize.js";
 import { extractMcqsFromHtmlArticle } from "./passnownow.js";
-import { loadCursors, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
+import { loadCursors, recordCursorBlock, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 import { classifyHttpResponse, HostCircuitBreaker } from "../lib/waf-circuit.js";
+import { CrawlCursorEntry } from "../lib/types.js";
 
 /**
  * Internet Archive Wayback Machine CDX Harvester (Zero-Key, Zero-Proxy):
@@ -50,10 +51,65 @@ export async function harvestWaybackArchive(
   await breaker.load();
   const cdxProbeUrl = "https://web.archive.org/cdx/search/cdx";
 
+  const parkOtherActiveCursors = async (exceptKey: string, untilIso: string, reason: string) => {
+    const ledger = await loadCursors();
+    const nowIso = new Date().toISOString();
+    for (const c of ledger) {
+      if (!c.cursorKey.startsWith("wayback:")) continue;
+      if (c.cursorKey === exceptKey) continue;
+      if (c.status !== "active") continue;
+      await upsertCursor({
+        ...c,
+        status: "blocked",
+        nextRetryAfter: untilIso,
+        lastError: reason,
+        updatedAt: nowIso,
+      });
+    }
+  };
+
+  const blockStreamCursor = async (
+    streamKey: string,
+    subjectCode: string,
+    existing: CrawlCursorEntry | undefined,
+    nextPage: number,
+    reason: string
+  ) => {
+    const circuitUntil = breaker.getOpenUntilIso(cdxProbeUrl);
+    const fallbackUntil = new Date(Date.now() + 30 * 60_000).toISOString();
+    const untilIso = circuitUntil ?? fallbackUntil;
+    await recordCursorBlock(
+      {
+        cursorKey: streamKey,
+        source: "github-datasets",
+        subjectCode,
+        examBody: "MULTI",
+        nextPage,
+        totalHarvested: existing?.totalHarvested ?? 0,
+        zeroYieldPages: existing?.zeroYieldPages ?? 0,
+        gapStrikes: existing?.gapStrikes ?? 0,
+        lastError: reason,
+      },
+      existing
+    );
+    const ledger = await loadCursors();
+    const updated = ledger.find((c) => c.cursorKey === streamKey);
+    if (updated && updated.status === "blocked") {
+      const cur = updated.nextRetryAfter ? Date.parse(updated.nextRetryAfter) : 0;
+      const circuitMs = Date.parse(untilIso);
+      if (Number.isFinite(circuitMs) && circuitMs > cur) {
+        await upsertCursor({ ...updated, nextRetryAfter: untilIso });
+      }
+    }
+    await parkOtherActiveCursors(streamKey, untilIso, `wayback_paused:${reason}`);
+  };
+
   try {
     if (breaker.isOpen(cdxProbeUrl)) {
+      const untilIso = breaker.getOpenUntilIso(cdxProbeUrl) ?? new Date(Date.now() + 30 * 60_000).toISOString();
+      await parkOtherActiveCursors("", untilIso, "wayback_circuit_open");
       console.log(
-        `[Wayback] web.archive.org circuit is open until ${breaker.getOpenUntilIso(cdxProbeUrl) ?? "cooldown"} — skipping.`
+        `[Wayback] web.archive.org circuit is open until ${untilIso} — parked active wayback cursors and skipping.`
       );
       return { pagesCrawled, fetched, newCanonical, clonesLinked, keyConflicts, hasMoreWork: false };
     }
@@ -91,9 +147,10 @@ export async function harvestWaybackArchive(
         if (kind !== "ok") {
           const recordedKind = res.status === 503 || res.status === 429 ? "rate_limited" : kind;
           breaker.recordOutcome(cdxProbeUrl, recordedKind, res.status, `cdx_${res.status}`);
-          console.warn(`[Wayback] CDX ${stream.key} returned HTTP ${res.status} (${recordedKind}).`);
-          if (breaker.isOpen(cdxProbeUrl)) break;
-          continue;
+          console.warn(`[Wayback] CDX ${stream.key} returned HTTP ${res.status} (${recordedKind}) — blocking stream cursor.`);
+          await blockStreamCursor(stream.key, stream.subjectCode, existing, basePage, `cdx_http_${res.status}`);
+          hasMoreWork = false;
+          break;
         }
         breaker.recordOutcome(cdxProbeUrl, "ok", res.status);
         const parsed = JSON.parse(text) as string[][];
@@ -101,7 +158,9 @@ export async function harvestWaybackArchive(
         cdxOk = true;
       } catch (err) {
         breaker.recordOutcome(cdxProbeUrl, "transient_error", undefined, String(err));
-        continue;
+        await blockStreamCursor(stream.key, stream.subjectCode, existing, basePage, `cdx_error:${String(err).slice(0, 120)}`);
+        hasMoreWork = false;
+        break;
       }
 
       const prevGapStrikes = Number(existing?.gapStrikes ?? 0);
@@ -119,6 +178,8 @@ export async function harvestWaybackArchive(
           status: exhaustedAfterHop ? "completed" : "active",
           gapStrikes: nextGapStrikes,
           zeroYieldPages: (existing?.zeroYieldPages ?? 0) + 1,
+          consecutiveBlocks: 0,
+          nextRetryAfter: null,
           updatedAt: new Date().toISOString(),
         });
         if (!exhaustedAfterHop) hasMoreWork = true;
@@ -218,6 +279,8 @@ export async function harvestWaybackArchive(
 
       if (replayTrippedCircuit) {
         // Don't advance page or claim hasMoreWork when Wayback rate-limited mid-page
+        await blockStreamCursor(stream.key, stream.subjectCode, existing, basePage, "replay_rate_limited");
+        hasMoreWork = false;
         break;
       }
 
@@ -236,6 +299,7 @@ export async function harvestWaybackArchive(
         nextRetryAfter: shouldCoolDownZeroYield
           ? new Date(Date.now() + 24 * 60 * 60_000).toISOString()
           : null,
+        consecutiveBlocks: 0,
         gapStrikes: 0,
         zeroYieldPages: nextZeroYieldPages,
         updatedAt: new Date().toISOString(),

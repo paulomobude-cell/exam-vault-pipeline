@@ -12,6 +12,8 @@ import {
 import { huntAndValidateFreeProxies } from "./lib/proxy-hunter.js";
 import { CrawlCursorEntry } from "./lib/types.js";
 import { ensureVaultSanitized } from "./clean-vault.js";
+import { getCursorHost } from "./lib/cursor-state.js";
+import { getCircuitOpenUntilSync } from "./lib/waf-circuit.js";
 
 interface AutotuneEvent {
   timestamp: string;
@@ -23,7 +25,7 @@ const CONFIG_PATH = path.resolve("vault/ledger/runtime-config.json");
 const LOG_PATH = path.resolve("vault/ledger/autotune-log.json");
 const PROXY_HUNTER_BOOTSTRAP_REV = "3.8.0-positive-dom-proof";
 
-const STRICT_WAF_SOURCES = new Set(["assure", "myschoolgist"]);
+const STRICT_WAF_SOURCES = new Set(["assure", "myschoolgist", "public-classroom"]);
 
 async function main() {
   // 0. Sanitize blank-option/incomplete Qs, reroute BIO->PHY, link sam-oye WebP diagrams & rebuild SQL batches
@@ -63,7 +65,10 @@ async function main() {
       c.cursorKey.startsWith("nigerianscholars:") ||
       c.cursorKey.startsWith("classroom:") ||
       c.cursorKey.startsWith("gh-tree:Rila-JAMB-CBT") ||
-      c.cursorKey.startsWith("gh-search:hanzif1/HM-RAG:")
+      c.cursorKey.startsWith("gh-search:hanzif1/HM-RAG:") ||
+      // Legacy "y2026" streams: myschool.ng ignores exam_year=2026 and returns the
+      // entire subject archive. Drop them in favour of targeted classroom-archive streams.
+      (c.cursorKey.startsWith("classroom-api:") && c.cursorKey.endsWith(":y2026"))
     ) {
       removedBloat++;
       continue;
@@ -113,26 +118,23 @@ async function main() {
   const hasProxies = hasConfiguredProxyPool();
   const onUnproxiedAzure = isUnproxiedAzureRunner();
 
-  // 2. Heal zero-harvest captive-200 web cursors & unlock ready backoff cursors
+  // 2. One-time captive-200 heal, plus circuit-aware unlock of cooldown cursors
   let healedZeroHarvestWeb = 0;
   let unlockedReady = 0;
   let quarantinedCount = 0;
+  const nowIso = new Date(nowMs).toISOString();
 
   for (const c of compacted) {
     const isWebSource = c.source !== "github-datasets" && c.source !== "inbox" && c.source !== "wp-portals";
-    const isCoreClassroomZero =
-      c.source === "public-classroom" &&
-      c.status === "completed" &&
-      c.totalHarvested === 0 &&
-      (c.examBody === "JAMB" || c.examBody === "WAEC" || c.examBody === "NECO");
 
-    // Heal web cursors poisoned by captive HTTP-200 proxy responses (completed with 0 harvested)
-    if (isWebSource && c.status === "completed" && c.totalHarvested === 0 && (isFirstV38Boot || isCoreClassroomZero)) {
+    // One-time heal for web cursors poisoned by captive HTTP-200 proxy responses.
+    // Legitimately empty completed cursors stay completed and are never re-healed forever.
+    if (isFirstV38Boot && isWebSource && c.status === "completed" && c.totalHarvested === 0) {
       c.status = "active";
       c.nextPage = 1;
       c.consecutiveBlocks = 0;
       c.nextRetryAfter = null;
-      c.updatedAt = new Date().toISOString();
+      c.updatedAt = nowIso;
       healedZeroHarvestWeb++;
       continue;
     }
@@ -141,22 +143,8 @@ async function main() {
       c.status = "active";
       c.consecutiveBlocks = 0;
       c.nextRetryAfter = null;
-      c.updatedAt = new Date().toISOString();
+      c.updatedAt = nowIso;
       unlockedReady++;
-      continue;
-    }
-
-    if (hasProxies && c.status === "asn_quarantined") {
-      const retryEpoch = c.nextRetryAfter ? Date.parse(c.nextRetryAfter) : 0;
-      if (!retryEpoch || nowMs >= retryEpoch) {
-        c.status = "active";
-        c.consecutiveBlocks = 0;
-        c.nextRetryAfter = null;
-        c.updatedAt = new Date().toISOString();
-        unlockedReady++;
-      } else {
-        c.status = "blocked";
-      }
       continue;
     }
 
@@ -165,7 +153,7 @@ async function main() {
       if (onUnproxiedAzure && STRICT_WAF_SOURCES.has(c.source) && strikes >= 3 && c.totalHarvested === 0) {
         c.status = "asn_quarantined";
         c.nextRetryAfter = new Date(nowMs + 24 * 60 * 60_000).toISOString();
-        c.updatedAt = new Date().toISOString();
+        c.updatedAt = nowIso;
         quarantinedCount++;
         continue;
       }
@@ -175,17 +163,46 @@ async function main() {
         : Date.parse(c.updatedAt) + 20 * 60_000;
 
       if (Number.isFinite(retryEpoch) && nowMs >= retryEpoch) {
-        c.status = "active";
-        c.updatedAt = new Date().toISOString();
-        unlockedReady++;
+        const host = getCursorHost(c);
+        const circuitUntil = host ? getCircuitOpenUntilSync(host, nowMs) : null;
+        if (circuitUntil) {
+          // Never unlock a cursor into a ghost active state while its host circuit is open.
+          c.nextRetryAfter = circuitUntil;
+          c.updatedAt = nowIso;
+        } else {
+          c.status = "active";
+          c.nextRetryAfter = null;
+          c.updatedAt = nowIso;
+          unlockedReady++;
+        }
       }
-    } else if (c.status === "asn_quarantined" && c.nextRetryAfter) {
-      const retryEpoch = Date.parse(c.nextRetryAfter);
+      continue;
+    }
+
+    if (c.status === "asn_quarantined") {
+      // ASN quarantine only applies to unproxied GitHub-hosted runners. Once a
+      // proxy pool is available the reason for the quarantine is gone.
+      const retryEpoch = hasProxies
+        ? 0
+        : c.nextRetryAfter
+          ? Date.parse(c.nextRetryAfter)
+          : Date.parse(c.updatedAt) + 24 * 60 * 60_000;
       if (Number.isFinite(retryEpoch) && nowMs >= retryEpoch) {
-        c.status = "active";
-        c.updatedAt = new Date().toISOString();
-        unlockedReady++;
+        const host = getCursorHost(c);
+        const circuitUntil = host ? getCircuitOpenUntilSync(host, nowMs) : null;
+        if (circuitUntil) {
+          c.status = "blocked";
+          c.nextRetryAfter = circuitUntil;
+          c.updatedAt = nowIso;
+        } else {
+          c.status = "active";
+          c.consecutiveBlocks = 0;
+          c.nextRetryAfter = null;
+          c.updatedAt = nowIso;
+          unlockedReady++;
+        }
       }
+      continue;
     }
   }
 
@@ -208,17 +225,20 @@ async function main() {
 
   await saveCursors(compacted);
 
+  // Wave 6 Lane 1 first (Nigeria: GitHub curated/discovered banks, myschool
+  // classroom archive gaps, HF Nigerian corpora), then Lane 2 global corpora
+  // keep the pipeline busy whenever Nigerian sources are blocked/cooling down.
   const baseOrder = [
     "inbox",
+    "github-datasets",
+    "public-classroom",
     "huggingface-datasets",
     "global-exams",
     "smartest-ng",
     "kuulchat-wassce",
     "ghlearner-wassce",
     "acadmate-ng",
-    "github-datasets",
     "schoolngr",
-    "public-classroom",
     "wp-portals",
     "passnownow",
     "myschoolgist",
@@ -226,15 +246,15 @@ async function main() {
   ];
   const alwaysPriority = new Set([
     "inbox",
+    "github-datasets",
+    "public-classroom",
     "huggingface-datasets",
     "global-exams",
     "smartest-ng",
     "kuulchat-wassce",
     "ghlearner-wassce",
     "acadmate-ng",
-    "github-datasets",
     "schoolngr",
-    "public-classroom",
     "wp-portals",
   ]);
   const activeSources = new Set(compacted.filter((c) => c.status === "active").map((c) => c.source));

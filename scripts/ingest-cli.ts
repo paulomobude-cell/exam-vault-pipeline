@@ -21,10 +21,10 @@ import { harvestInboxJsonDumps } from "./harvesters/inbox-files.js";
 import { buildAndWritePublicTelemetry } from "./3-build-telemetry.js";
 import { runCaptureAudit } from "./audit-capture.js";
 import { backfillMissingSchoolNgrDiagrams } from "./backfill-diagrams.js";
-import { isHostCircuitOpenSync } from "./lib/waf-circuit.js";
+import { isCursorCircuitPaused, isCursorRunnable } from "./lib/cursor-state.js";
 
 const MAX_RUNTIME_MINUTES = Number(process.env.MAX_RUNTIME_MINUTES ?? "50");
-const STRICT_WAF_SOURCES = new Set(["assure", "myschoolgist"]);
+const STRICT_WAF_SOURCES = new Set(["assure", "myschoolgist", "public-classroom"]);
 const DIRECT_OPEN_SOURCES = new Set([
   "inbox",
   "github-datasets",
@@ -269,14 +269,10 @@ async function main() {
     }
 
     const updatedCursors = await loadCursors();
-    const waybackCircuitOpen = isHostCircuitOpenSync("web.archive.org");
-    const anyReadyActive = updatedCursors.some((c) => {
-      if (c.status !== "active") return false;
-      if (c.cursorKey.startsWith("wayback:") && waybackCircuitOpen) return false;
-      return true;
-    });
+    const anyReadyActive = updatedCursors.some((c) => isCursorRunnable(c));
+    const anyCircuitPaused = updatedCursors.some((c) => c.status === "active" && isCursorCircuitPaused(c));
     const anyCoolingDown =
-      waybackCircuitOpen ||
+      anyCircuitPaused ||
       updatedCursors.some((c) => c.status === "blocked" || c.status === "asn_quarantined");
 
     const runStatus =

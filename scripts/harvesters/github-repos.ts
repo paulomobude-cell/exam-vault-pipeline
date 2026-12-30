@@ -1,6 +1,6 @@
-import { RawHarvestedQuestion } from "../lib/types.js";
+import { CrawlCursorEntry, RawHarvestedQuestion } from "../lib/types.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody, normalizeSubjectCode } from "../lib/normalize.js";
-import { loadCursors, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
+import { loadCursors, recordCursorBlock, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
 
 interface DirectGithubJsonSource {
   cursorKey: string;
@@ -18,6 +18,9 @@ interface GithubTreeRepoTarget {
   allowedFilenameRegex: RegExp;
   excludedPathRegex?: RegExp;
   isPythonDictLiteral?: boolean;
+  defaultExam?: string;
+  defaultSubject?: string;
+  requireMcq?: boolean;
 }
 
 interface GithubSearchCandidate {
@@ -209,6 +212,27 @@ const TREE_REPO_TARGETS: GithubTreeRepoTarget[] = [
     pathPrefix: "apps/seance/data/bank/",
     allowedFilenameRegex: /^(?:JAMB|WAEC)-[A-Z]+-\d+\.json$/i,
   },
+  // Wave 6 Lane 1 — Nigerian JUPEB / IJMB question bank (objective + essay/model answers).
+  {
+    cursorKeyPrefix: "gh-tree:jupeb-bank-v1",
+    owner: "EvulineMichael",
+    repo: "JUPEB-Question-Bank",
+    branch: "main",
+    pathPrefix: "data/",
+    allowedFilenameRegex: /^[a-z0-9][a-z0-9._-]*\.json$/i,
+    excludedPathRegex: /(?:^|\/)\.DS_Store$|node_modules/i,
+    defaultExam: "JUPEB",
+  },
+  // Wave 6 Lane 1 — structured JAMB past-question text dumps (By_Subject only to avoid duplicate All file).
+  {
+    cursorKeyPrefix: "gh-tree:jupebstudyguide-jamb-txt-v1",
+    owner: "abdulrazaqafolarin-droid",
+    repo: "jupebstudyguide",
+    branch: "main",
+    pathPrefix: "JAMB/By_Subject/",
+    allowedFilenameRegex: /^\d{2}_.+\.txt$/i,
+    defaultExam: "JAMB",
+  },
 ];
 
 const GITHUB_REPO_DISCOVERY_QUERIES: Array<{ slug: string; q: string; sort?: "updated" | "stars" | "forks" | "" }> = [
@@ -279,6 +303,13 @@ const GITHUB_REPO_DISCOVERY_QUERIES: Array<{ slug: string; q: string; sort?: "up
   { slug: "lasu-post-utme", q: "lasu post utme", sort: "" },
   { slug: "jupeb-past-questions", q: "jupeb past questions", sort: "" },
   { slug: "ijmb-past-questions", q: "ijmb past questions", sort: "" },
+  // Wave 6: JUPEB/IJMB/NABTEB/NCEE/WAEC-theory discovery queries
+  { slug: "jupeb-questions-big", q: "jupeb questions size:>40", sort: "" },
+  { slug: "ijmb-questions-best", q: "ijmb questions", sort: "" },
+  { slug: "nabteb-past-questions-best", q: "nabteb past questions", sort: "" },
+  { slug: "ncee-past-questions", q: "common entrance past questions nigeria", sort: "" },
+  { slug: "waec-theory-questions-best", q: "waec theory questions", sort: "" },
+  { slug: "post-utme-past-questions-best", q: "post utme past questions nigeria", sort: "" },
   { slug: "myschool-scraper-pq", q: "myschool past questions", sort: "" },
   { slug: "neco-ssce-questions", q: "neco ssce questions", sort: "" },
   { slug: "nigeria-cbt-questions", q: "nigeria cbt questions", sort: "" },
@@ -300,6 +331,9 @@ const GITHUB_CODE_DISCOVERY_QUERIES: Array<{ slug: string; q: string }> = [
   { slug: "waec-question-csv", q: '"waec" "option_a" extension:csv' },
   { slug: "jamb-sql-dump", q: '"INSERT INTO" "jamb" "option" extension:sql' },
   { slug: "waec-sql-dump", q: '"INSERT INTO" "waec" "option" extension:sql' },
+  { slug: "jupeb-question-options", q: '"jupeb" "question" extension:json' },
+  { slug: "ijmb-question-options", q: '"ijmb" "question" extension:json' },
+  { slug: "nabteb-question-options", q: '"nabteb" "question" extension:json' },
 ];
 
 const DISCOVERY_EXCLUDED_REPOS =
@@ -312,7 +346,7 @@ const DISCOVERY_EXCLUDED_PATHS =
   /(?:^|\/)(?:node_modules|vendor|dist|dev-dist|build|\.next|\.git|\.github|\.vscode|ios|android\/gradle|__pycache__|coverage|locales?|i18n|videomme|mmlu|gsm8k|squad|hotpotqa|outputs_web|benchmarks?|cbt-question-generator|plab(?:_one)?|ielts(?:-[a-z]+)?|sat-(?:math|reading)|gre|gmat|toefl|bece)\b|(?:^|[/_-])jss[123](?:[/_-]|$)|(?:package(?:-lock)?|composer|tsconfig|eslint|prettier|firebase|vercel|manifest|schema|swagger|openapi|metadata|brochure|syllabus|audit|config|settings|lock)\.json$/i;
 
 const NIGERIAN_EXAM_DOMAIN_REGEX =
-  /\b(?:jamb|utme|waec|wassce|neco|ssce|nabteb|post[-_\s]?utme|putme|aloc|myschool|passnownow|exampadi|unilag|uniben|unilorin|unical|oau|futa|futo|abu\s+zaria|nigeria[n]?|naija)\b/i;
+  /\b(?:jamb|utme|waec|wassce|neco|ssce|nabteb|jupeb|ijmb|ncee|post[-_\s]?utme|putme|aloc|myschool|passnownow|exampadi|unilag|uniben|unilorin|unical|oau|futa|futo|abu\s+zaria|nigeria[n]?|naija)\b/i;
 
 const NON_EXAM_STEM_REGEX =
   /\b(?:in (?:this|the) video|the video clip|watching the video|in the audio clip|shown in the video|during the video|from the video)\b/i;
@@ -328,6 +362,33 @@ function sanitizeLatexOcrArtifacts(str: string): string {
     .replace(/\u2028|\u2029/g, "\n")
     .replace(/\uFFFD/g, "")
     .trim();
+}
+
+function renderDataTableToMarkdown(raw: any): string | null {
+  if (!raw || typeof raw !== "object") return null;
+  const headers: string[] = Array.isArray(raw.headers)
+    ? raw.headers.map((h: unknown) => String(h ?? "").replace(/\|/g, "\\|").replace(/\s+/g, " ").trim())
+    : [];
+  const rows: string[][] = Array.isArray(raw.rows)
+    ? raw.rows
+        .filter((r: unknown) => Array.isArray(r))
+        .map((r: unknown[]) =>
+          r.map((cell) => String(cell ?? "").replace(/\|/g, "\\|").replace(/\r?\n/g, " ").trim())
+        )
+    : [];
+  if (headers.length === 0 || rows.length === 0) return null;
+  const width = Math.max(headers.length, ...rows.map((r) => r.length));
+  const pad = (arr: string[]) => {
+    const copy = arr.slice(0, width);
+    while (copy.length < width) copy.push("");
+    return copy;
+  };
+  const lines = [
+    `| ${pad(headers).join(" | ")} |`,
+    `| ${Array.from({ length: width }, () => "---").join(" | ")} |`,
+    ...rows.slice(0, 120).map((r) => `| ${pad(r).join(" | ")} |`),
+  ];
+  return lines.join("\n");
 }
 
 export function inferSubjectFromIdentifier(rawIdent: string): string {
@@ -379,6 +440,10 @@ export function inferSubjectFromIdentifier(rawIdent: string): string {
     com: "COM",
     comm: "COM",
     commerce: "COM",
+    business: "COM",
+    businessmanagement: "COM",
+    businessstudies: "COM",
+    sociology: "SOC",
     lit: "LIT",
     literature: "LIT",
     englishlit: "LIT",
@@ -556,9 +621,13 @@ export function normalizeArbitraryJsonItem(
   );
   if (!rawStem || rawStem.length < 6 || /\*{2,}\s*incomplete\b/i.test(rawStem)) return null;
   if (NON_EXAM_STEM_REGEX.test(rawStem)) return null;
-  const stemMd =
+  let stemMd =
     /<[a-z][\s\S]*>|\\[\(\[]/i.test(rawStem) ? cleanHtmlFragmentToMd(rawStem) : rawStem;
   if (stemMd.trim().length < 6 || /\*{2,}\s*incomplete\b/i.test(stemMd)) return null;
+  const dataTableMd = renderDataTableToMarkdown(src.dataTable ?? src.data_table);
+  if (dataTableMd) {
+    stemMd = `${stemMd.trim()}\n\n${dataTableMd}`;
+  }
 
   const options: Array<{ key: string; textMd: string }> = [];
   const letters = ["A", "B", "C", "D", "E"];
@@ -687,10 +756,30 @@ export function normalizeArbitraryJsonItem(
     }
   }
 
+  // An explicit empty `options: []` array is normal for essay/theory records;
+  // only reject items that declare options but fail to parse at least two.
+  const declaredOptionFields = [
+    "optionA",
+    "optionB",
+    "optionC",
+    "optionD",
+    "OptionA",
+    "OptionB",
+    "OptionC",
+    "OptionD",
+    "option_a",
+    "option_b",
+    "option_c",
+    "option_d",
+    "a",
+    "b",
+    "c",
+    "d",
+  ];
   const hadRawOptionsField =
-    rawOpts !== null ||
+    (rawOpts !== null && !(Array.isArray(rawOpts) && rawOpts.length === 0)) ||
     Array.isArray(src.incorrect_answers) ||
-    ["optionA", "optionB", "optionC", "optionD", "OptionA", "OptionB", "option_a", "option_b", "a", "b", "c", "d"].some((k) => k in src);
+    declaredOptionFields.some((k) => k in src && src[k] !== null && src[k] !== undefined && String(src[k]).trim() !== "");
   if (hadRawOptionsField && options.length < 2) {
     return null;
   }
@@ -711,13 +800,41 @@ export function normalizeArbitraryJsonItem(
     (fallbackSubject ? normalizeSubjectCode(fallbackSubject) : "");
   if (!subjectCode) return null;
 
-  const rawExamField = Array.isArray(src.exam)
+  // `type` is often "Objective"/"Essay" (paper type), NOT an exam body. Only
+  // treat it as an exam body when it actually names an exam board/exam.
+  const explicitExamField = Array.isArray(src.exam)
     ? src.exam[0]
-    : (src.exam ?? src.Exam ?? src.exam_body ?? src.examBody ?? src.exam_type ?? src.examType ?? src.examtype ?? src.board ?? src.type ?? fallbackExam);
+    : (src.exam ??
+      src.Exam ??
+      src.exam_body ??
+      src.examBody ??
+      src.exam_type ??
+      src.examType ??
+      src.examtype ??
+      src.board ??
+      src.examination);
+  const typeAsExam =
+    typeof src.type === "string" &&
+    /\b(?:jamb|utme|waec|wassce|ssce|neco|nabteb|jupeb|ijmb|ncee|post[-_\s]?utme|putme|bece|gce|sat|act|neet|jee|mmlu)\b/i.test(
+      src.type
+    )
+      ? src.type
+      : undefined;
+  const rawExamField = explicitExamField ?? typeAsExam ?? fallbackExam;
   const { examBody, institutionCode } = normalizeExamBody(String(rawExamField ?? fallbackExam));
 
   const examYear = Number.parseInt(String(src.year ?? src.Year ?? src.exam_year ?? src.examYear ?? src.examyear ?? "0"), 10) || 0;
-  const explanationRaw = src.explanation ?? src.Explanation ?? src.explanation_text ?? src.text_explanation ?? src.solution ?? src.rationale ?? null;
+  const explanationRaw =
+    src.explanation ??
+    src.Explanation ??
+    src.explanation_text ??
+    src.text_explanation ??
+    src.solution ??
+    src.rationale ??
+    src.modelAnswer ??
+    src.model_answer ??
+    src.modelAnswerMd ??
+    null;
   const cleanedTopic = (src.topic ?? src.Topic)
     ? String(src.topic ?? src.Topic)
         .replace(/[\[\]'"\\]+/g, "")
@@ -1398,27 +1515,160 @@ export function parseVariableScopedPythonBundle(
   return { questions, variablesParsed, skippedUntagged };
 }
 
+/**
+ * Parses strict "Q1. [ID 123] stem ... A. ... Answer: A - ... Type: obj
+ * Explanation: ..." text dumps (JAMB subject banks). Returns normalizer-ready raw items.
+ */
+export function parseStructuredTxtQuestionBank(text: string): any[] {
+  const lines = text.replace(/\r\n?/g, "\n").split("\n");
+  const out: any[] = [];
+  let currentYear = 0;
+  let cur: {
+    id: string;
+    year: number;
+    stemLines: string[];
+    options: Map<string, string>;
+    lastOptionKey: string | null;
+    answer: string | null;
+    type: string | null;
+    explanationLines: string[];
+    inExplanation: boolean;
+  } | null = null;
+
+  const flush = () => {
+    if (!cur) return;
+    const optionKeys = Array.from(cur.options.keys()).sort();
+    const options = optionKeys.map((k) => cur!.options.get(k) ?? "").filter(Boolean);
+    const stem = cur.stemLines.join("\n").trim();
+    if (stem.length >= 8 && options.length >= 2) {
+      const item: any = {
+        id: cur.id,
+        question: stem,
+        options,
+        year: cur.year,
+        type: cur.type || "obj",
+      };
+      if (cur.answer) item.answer = cur.answer;
+      const explanation = cur.explanationLines.join("\n").trim();
+      if (explanation) item.explanation = explanation;
+      out.push(item);
+    }
+    cur = null;
+  };
+
+  for (const rawLine of lines) {
+    const line = rawLine.replace(/\u00a0/g, " ");
+
+    const yearMatch = line.match(/^\s*JAMB\s*[-–—]\s*((?:19|20)\d{2})\b/i);
+    if (yearMatch) {
+      flush();
+      currentYear = Number.parseInt(yearMatch[1], 10);
+      continue;
+    }
+
+    const qMatch = line.match(/^Q(\d+)\.\s*\[ID\s+(\d+)\]\s*(.*)$/);
+    if (qMatch) {
+      flush();
+      cur = {
+        id: qMatch[2],
+        year: currentYear,
+        stemLines: qMatch[3] ? [qMatch[3].trim()] : [],
+        options: new Map<string, string>(),
+        lastOptionKey: null,
+        answer: null,
+        type: null,
+        explanationLines: [],
+        inExplanation: false,
+      };
+      continue;
+    }
+
+    if (!cur) continue;
+
+    if (/^\s*[=\-]{10,}\s*$/.test(line)) continue;
+
+    if (cur.inExplanation) {
+      const t = line.trim();
+      if (t) cur.explanationLines.push(t);
+      continue;
+    }
+
+    const explMatch = line.match(/^\s*Explanation:\s*(.*)$/i);
+    if (explMatch) {
+      cur.inExplanation = true;
+      cur.lastOptionKey = null;
+      if (explMatch[1].trim()) cur.explanationLines.push(explMatch[1].trim());
+      continue;
+    }
+
+    const ansMatch = line.match(/^\s*Answer:\s*([A-E])\b/i);
+    if (ansMatch) {
+      cur.answer = ansMatch[1].toUpperCase();
+      cur.lastOptionKey = null;
+      continue;
+    }
+
+    const typeMatch = line.match(/^\s*Type:\s*([A-Za-z]+)/i);
+    if (typeMatch) {
+      cur.type = typeMatch[1].toLowerCase();
+      cur.lastOptionKey = null;
+      continue;
+    }
+
+    const optMatch = line.match(/^\s+([A-E])\.\s*(.*)$/);
+    if (optMatch) {
+      const key = optMatch[1].toUpperCase();
+      const val = optMatch[2].trim();
+      cur.options.set(key, val);
+      cur.lastOptionKey = key;
+      continue;
+    }
+
+    const trimmed = line.trim();
+    if (!trimmed) continue;
+
+    if (cur.options.size === 0) {
+      cur.stemLines.push(trimmed);
+    } else if (cur.lastOptionKey) {
+      const prev = cur.options.get(cur.lastOptionKey) ?? "";
+      cur.options.set(cur.lastOptionKey, `${prev} ${trimmed}`.trim());
+    }
+  }
+
+  flush();
+  return out;
+}
+
 function inferMetaFromRepoPath(
   filePath: string,
-  allowDefaultSubject = true
+  allowDefaultSubject = true,
+  defaultExam = "JAMB"
 ): { subject: string; exam: string; year: number } {
   const lower = filePath.toLowerCase();
   const baseFile = filePath.split("/").pop() ?? "";
   const yearMatch = baseFile.match(/(19[789]\d|20[012]\d)/) ?? lower.match(/(19[789]\d|20[012]\d)/);
   const year = yearMatch ? Number.parseInt(yearMatch[1], 10) : 0;
 
-  let exam = "JAMB";
-  if (lower.includes("neco") || /^nques/i.test(baseFile)) exam = "NECO";
+  let exam = defaultExam;
+  if (/\bijmb\b/.test(lower)) exam = "IJMB";
+  else if (/\bjupeb\b/.test(lower)) exam = "JUPEB";
+  else if (/\bnabteb\b/.test(lower)) exam = "NABTEB";
+  else if (/\bncee\b/.test(lower) || lower.includes("common-entrance") || lower.includes("common_entrance")) {
+    exam = "NCEE";
+  } else if (lower.includes("neco") || /^nques/i.test(baseFile)) exam = "NECO";
   else if (lower.includes("waec") || lower.includes("wassce") || /^(?:wques|questions[a-z]+\d{4})/i.test(baseFile)) {
     exam = "WAEC";
   } else if (lower.includes("faculty") || lower.includes("putme") || lower.includes("post")) {
     exam = "POST_UTME";
+  } else if (lower.includes("jamb") || lower.includes("utme")) {
+    exam = "JAMB";
   }
 
   const baseName = baseFile
-    .replace(/\.(?:min\.js|json|jsonl|csv|py|js|ts)$/i, "")
+    .replace(/\.(?:min\.js|json|jsonl|csv|py|js|ts|txt)$/i, "")
     .replace(/^(?:jamb|waec|neco|mock|questions)[-_]/i, "")
-    .replace(/[-_]p\d+$/i, "");
+    .replace(/^\d+_/, "")
+    .replace(/[-_]p(?:aper)?\d+$/i, "");
 
   let subject = inferSubjectFromIdentifier(baseName);
 
@@ -1432,15 +1682,21 @@ function inferMetaFromRepoPath(
           "neco",
           "wassce",
           "utme",
+          "jupeb",
+          "ijmb",
+          "nabteb",
+          "ncee",
           "json",
           "jsonl",
           "csv",
+          "txt",
           "min",
           "js",
           "public",
           "data",
           "banks",
           "subject",
+          "by",
           "uploaded",
           "apps",
           "server",
@@ -1604,6 +1860,22 @@ export function parseRawTextByExtension(
     return normalized;
   }
 
+  if (lowerPath.endsWith(".txt")) {
+    const txtItems = parseStructuredTxtQuestionBank(text);
+    txtItems.forEach((item, idx) => {
+      const q = normalizeArbitraryJsonItem(
+        item,
+        fileCursorKey,
+        idx,
+        inferred.subject,
+        inferred.exam,
+        normOpts
+      );
+      if (q) normalized.push(q);
+    });
+    return normalized;
+  }
+
   // Default: JSON
   const parsed = JSON.parse(text);
   const ext = extractQuestionArrayFromJson(parsed);
@@ -1633,8 +1905,45 @@ interface DiscoveredRepoInfo {
   sizeKb: number;
 }
 
+const SEARCH_RESCAN_INTERVAL_MS = 7 * 24 * 60 * 60 * 1000;
+
+function isSearchCursorWaitingForRetry(existing: CrawlCursorEntry | undefined, nowMs = Date.now()): boolean {
+  if (!existing) return false;
+  if (existing.status !== "blocked" && existing.status !== "asn_quarantined") return false;
+  if (!existing.nextRetryAfter) return true;
+  const retryMs = Date.parse(existing.nextRetryAfter);
+  return !Number.isFinite(retryMs) || retryMs > nowMs;
+}
+
+function isCompletedSearchRescanDue(existing: CrawlCursorEntry, nowMs = Date.now()): boolean {
+  if (existing.status !== "completed") return false;
+  const updatedMs = Date.parse(existing.updatedAt);
+  if (!Number.isFinite(updatedMs)) return true;
+  return nowMs - updatedMs >= SEARCH_RESCAN_INTERVAL_MS;
+}
+
+async function blockGithubSearchCursor(
+  cursorKey: string,
+  existing: CrawlCursorEntry | undefined,
+  page: number,
+  lastError: string
+): Promise<void> {
+  await recordCursorBlock(
+    {
+      cursorKey,
+      source: "github-datasets",
+      subjectCode: "MULTI",
+      examBody: "MULTI",
+      nextPage: page,
+      totalHarvested: existing?.totalHarvested ?? 0,
+      lastError,
+    },
+    existing
+  );
+}
+
 async function discoverExamReposPaginated(
-  cursorMap: Map<string, { nextPage: number; status: string; totalHarvested: number }>,
+  cursorMap: Map<string, CrawlCursorEntry>,
   completedKeys: Set<string>,
   deadlineEpochMs: number,
   maxNewRepos = 20
@@ -1655,18 +1964,24 @@ async function discoverExamReposPaginated(
 
     const searchCursorKey = `gh-repo-search:${qDef.slug}`;
     const existing = cursorMap.get(searchCursorKey);
-    if (existing?.status === "completed") continue;
+    if (isSearchCursorWaitingForRetry(existing, Date.now())) continue;
 
-    const page = Math.max(1, existing?.nextPage ?? 1);
+    let page = Math.max(1, existing?.nextPage ?? 1);
+    if (existing?.status === "completed") {
+      if (!isCompletedSearchRescanDue(existing, Date.now())) continue;
+      page = 1; // periodic continuous discovery rescan
+    }
     if (page > 10) {
       await upsertCursor({
         cursorKey: searchCursorKey,
         source: "github-datasets",
         subjectCode: "MULTI",
         examBody: "MULTI",
-        nextPage: page,
+        nextPage: 1,
         totalHarvested: existing?.totalHarvested ?? 0,
         status: "completed",
+        consecutiveBlocks: 0,
+        nextRetryAfter: null,
         updatedAt: new Date().toISOString(),
       });
       continue;
@@ -1676,12 +1991,14 @@ async function discoverExamReposPaginated(
     const url = `https://api.github.com/search/repositories?q=${encodeURIComponent(qDef.q)}${sortParam}&per_page=25&page=${page}`;
     try {
       const res = await fetch(url, { headers, signal: AbortSignal.timeout(15_000) });
-      if (res.status === 403 || res.status === 429) {
-        console.warn(`[GitHubDiscovery] Repo search rate-limited (HTTP ${res.status}) on ${qDef.slug}`);
+      if (res.status === 401 || res.status === 403 || res.status === 429) {
+        console.warn(`[GitHubDiscovery] Repo search rate-limited (HTTP ${res.status}) on ${qDef.slug} — parking cursor.`);
+        await blockGithubSearchCursor(searchCursorKey, existing, page, `repo_search_http_${res.status}`);
         break;
       }
       if (!res.ok) {
-        console.warn(`[GitHubDiscovery] Repo search ${qDef.slug} p.${page} returned HTTP ${res.status}`);
+        console.warn(`[GitHubDiscovery] Repo search ${qDef.slug} p.${page} returned HTTP ${res.status} — parking cursor.`);
+        await blockGithubSearchCursor(searchCursorKey, existing, page, `repo_search_http_${res.status}`);
         continue;
       }
 
@@ -1727,9 +2044,11 @@ async function discoverExamReposPaginated(
         source: "github-datasets",
         subjectCode: "MULTI",
         examBody: "MULTI",
-        nextPage: page + 1,
+        nextPage: exhausted ? 1 : page + 1,
         totalHarvested: (existing?.totalHarvested ?? 0) + addedFromQuery,
         status: exhausted ? "completed" : "active",
+        consecutiveBlocks: 0,
+        nextRetryAfter: null,
         updatedAt: new Date().toISOString(),
       });
       if (!exhausted) hasMoreSearchPages = true;
@@ -1737,6 +2056,7 @@ async function discoverExamReposPaginated(
       await new Promise((r) => setTimeout(r, 1200));
     } catch (err) {
       console.warn(`[GitHubDiscovery] Repo search error on ${qDef.slug}:`, err);
+      await blockGithubSearchCursor(searchCursorKey, existing, page, `repo_search_error:${String(err).slice(0, 100)}`);
     }
   }
 
@@ -1744,7 +2064,7 @@ async function discoverExamReposPaginated(
 }
 
 async function discoverPublicGithubQuestionFiles(
-  cursorMap: Map<string, { nextPage: number; status: string; totalHarvested: number }>,
+  cursorMap: Map<string, CrawlCursorEntry>,
   completedKeys: Set<string>,
   deadlineEpochMs: number,
   maxCandidates = 25
@@ -1764,18 +2084,24 @@ async function discoverPublicGithubQuestionFiles(
 
     const searchCursorKey = `gh-code-search:${qDef.slug}`;
     const existing = cursorMap.get(searchCursorKey);
-    if (existing?.status === "completed") continue;
+    if (isSearchCursorWaitingForRetry(existing, Date.now())) continue;
 
-    const page = Math.max(1, existing?.nextPage ?? 1);
+    let page = Math.max(1, existing?.nextPage ?? 1);
+    if (existing?.status === "completed") {
+      if (!isCompletedSearchRescanDue(existing, Date.now())) continue;
+      page = 1;
+    }
     if (page > 10) {
       await upsertCursor({
         cursorKey: searchCursorKey,
         source: "github-datasets",
         subjectCode: "MULTI",
         examBody: "MULTI",
-        nextPage: page,
+        nextPage: 1,
         totalHarvested: existing?.totalHarvested ?? 0,
         status: "completed",
+        consecutiveBlocks: 0,
+        nextRetryAfter: null,
         updatedAt: new Date().toISOString(),
       });
       continue;
@@ -1786,10 +2112,15 @@ async function discoverPublicGithubQuestionFiles(
       requestsMade++;
       const res = await fetch(url, { headers, signal: AbortSignal.timeout(15_000) });
       if (res.status === 401 || res.status === 403 || res.status === 429) {
-        console.warn(`[GitHubDiscovery] Code search ${qDef.slug} HTTP ${res.status} — stopping code search for this run.`);
+        console.warn(`[GitHubDiscovery] Code search ${qDef.slug} HTTP ${res.status} — parking cursor and stopping code search for this run.`);
+        await blockGithubSearchCursor(searchCursorKey, existing, page, `code_search_http_${res.status}`);
         break;
       }
-      if (!res.ok) continue;
+      if (!res.ok) {
+        console.warn(`[GitHubDiscovery] Code search ${qDef.slug} p.${page} returned HTTP ${res.status} — parking cursor.`);
+        await blockGithubSearchCursor(searchCursorKey, existing, page, `code_search_http_${res.status}`);
+        continue;
+      }
 
       const body = (await res.json()) as {
         items?: Array<{
@@ -1804,7 +2135,7 @@ async function discoverPublicGithubQuestionFiles(
         const fullName = item.repository?.full_name ?? "";
         const relPath = item.path ?? "";
         const desc = item.repository?.description ?? "";
-        if (!fullName || !relPath || !/\.(?:json|jsonl|csv|sql|js|ts)$/i.test(relPath)) continue;
+        if (!fullName || !relPath || !/\.(?:json|jsonl|csv|sql|js|ts|txt)$/i.test(relPath)) continue;
         if (DISCOVERY_EXCLUDED_REPOS.test(fullName) || DISCOVERY_EXCLUDED_PATHS.test(relPath)) continue;
         if (!NIGERIAN_EXAM_DOMAIN_REGEX.test(`${fullName} ${desc} ${relPath}`)) continue;
 
@@ -1826,9 +2157,11 @@ async function discoverPublicGithubQuestionFiles(
         source: "github-datasets",
         subjectCode: "MULTI",
         examBody: "MULTI",
-        nextPage: page + 1,
+        nextPage: exhausted ? 1 : page + 1,
         totalHarvested: (existing?.totalHarvested ?? 0) + added,
         status: exhausted ? "completed" : "active",
+        consecutiveBlocks: 0,
+        nextRetryAfter: null,
         updatedAt: new Date().toISOString(),
       });
       if (!exhausted) hasMoreCodePages = true;
@@ -1837,6 +2170,7 @@ async function discoverPublicGithubQuestionFiles(
       await new Promise((r) => setTimeout(r, 6500));
     } catch (err) {
       console.warn(`[GitHubDiscovery] Code search error on ${qDef.slug}:`, err);
+      await blockGithubSearchCursor(searchCursorKey, existing, page, `code_search_error:${String(err).slice(0, 100)}`);
     }
   }
   return { candidates: discovered, hasMoreCodePages };
@@ -1975,9 +2309,10 @@ export async function harvestGithubDatasets(
         const res = await fetch(rawUrl, { signal: AbortSignal.timeout(30_000) });
         if (!res.ok) continue;
         const text = await res.text();
-        const inferred = inferMetaFromRepoPath(relPath, true);
+        const inferred = inferMetaFromRepoPath(relPath, true, target.defaultExam ?? "JAMB");
         const normalized = parseRawTextByExtension(relPath, text, fileCursorKey, inferred, {
           isPythonDictLiteral: target.isPythonDictLiteral,
+          requireMcq: target.requireMcq,
           rawBaseUrls: buildGithubRawBaseUrls(target.owner, target.repo, target.branch, relPath),
         });
 
@@ -2052,17 +2387,17 @@ export async function harvestGithubDatasets(
       repo,
       branch: repoInfo.defaultBranch,
       pathPrefix: "",
-      allowedFilenameRegex: /\.(?:json|jsonl|csv|py|js|ts|sql)$/i,
+      allowedFilenameRegex: /\.(?:json|jsonl|csv|py|js|ts|sql|txt)$/i,
       excludedPathRegex: DISCOVERY_EXCLUDED_PATHS,
     });
 
     const filteredFiles = candidateFiles
       .filter((p) => !DISCOVERY_EXCLUDED_PATHS.test(p))
       .filter((p) => {
-        if (/\.(?:js|ts)$/i.test(p) && !/(?:data|question|past|bank|aloc|_500|_1000|jamb|waec|neco)/i.test(p)) {
+        if (/\.(?:js|ts)$/i.test(p) && !/(?:data|question|past|bank|aloc|_500|_1000|jamb|waec|neco|jupeb|ijmb|nabteb)/i.test(p)) {
           return false;
         }
-        return /(?:question|exam|past|jamb|waec|neco|wassce|utme|putme|aloc|bank|quiz|cbt|subject|paper|backup|english|math|physics|chem|bio|econ|gov|comm|account|agric|geog|lit|crs|crk|irs|irk|civic|hist|comp|hausa|igbo|yoruba|french|art|music|19\d\d|20\d\d)/i.test(
+        return /(?:question|exam|past|jamb|waec|neco|wassce|utme|putme|aloc|bank|quiz|cbt|subject|paper|backup|english|math|physics|chem|bio|econ|gov|comm|account|agric|geog|lit|crs|crk|irs|irk|civic|hist|comp|hausa|igbo|yoruba|french|art|music|jupeb|ijmb|nabteb|ncee|19\d\d|20\d\d)/i.test(
           p
         );
       })

@@ -86,6 +86,17 @@ export function hasExpectedTargetDom(url: string, status: number, bodyText: stri
     return trimmed.startsWith("[") || trimmed.startsWith("{");
   }
 
+  // Myschool classroom JSON API: accept a genuine JSON envelope instead of expecting HTML cards.
+  if (/myschool\.ng\/api\/web\/v1\/classroom\//i.test(url)) {
+    if (!trimmed.startsWith("{")) return false;
+    try {
+      const parsed = JSON.parse(trimmed) as { status?: number | string; data?: unknown };
+      return Boolean(parsed && (parsed.status === 1 || parsed.status === "1" || parsed.data));
+    } catch {
+      return false;
+    }
+  }
+
   let host = "";
   try {
     host = new URL(url).hostname.toLowerCase();

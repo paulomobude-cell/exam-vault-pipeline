@@ -181,7 +181,186 @@ function parseNeetJeeInlineBlock(rawText: string): {
   return { stem, options };
 }
 
+function parsePythonStringList(raw: unknown): string[] {
+  if (Array.isArray(raw)) return raw.map((v) => String(v ?? ""));
+  if (typeof raw !== "string") return [];
+  const s = raw.trim();
+  if (!s) return [];
+  try {
+    const parsed = JSON.parse(s);
+    if (Array.isArray(parsed)) return parsed.map((v) => String(v ?? ""));
+  } catch {
+    // not JSON; fall through to Python literal parser
+  }
+  const inner = s.replace(/^\s*\[/, "").replace(/\]\s*$/, "");
+  const out: string[] = [];
+  const re = /'((?:\\.|[^'\\])*)'|"((?:\\.|[^"\\])*)"/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(inner)) !== null) {
+    const rawVal = m[1] ?? m[2] ?? "";
+    const unescaped = rawVal
+      .replace(/\\u([0-9a-fA-F]{4})/g, (_all, hex: string) => String.fromCharCode(Number.parseInt(hex, 16)))
+      .replace(/\\(['"\\nrt])/g, (_all, ch: string) =>
+        ch === "n" ? "\n" : ch === "t" ? "\t" : ch === "r" ? "\r" : ch
+      );
+    out.push(unescaped);
+  }
+  if (out.length > 0) return out;
+  return inner
+    .split(",")
+    .map((x) => x.trim().replace(/^['"]|['"]$/g, ""))
+    .filter(Boolean);
+}
+
+function parseFlexibleAnswerKey(raw: unknown, maxLen: number): string | null {
+  if (raw === null || raw === undefined) return null;
+  const s = String(raw).trim();
+  const single = s.match(/^([A-Ja-j])[.).:]?$/);
+  if (single) return single[1].toUpperCase();
+  return parseAnswerIndex(raw, maxLen);
+}
+
+function configFromSplitTag(split: string): string {
+  return String(split ?? "")
+    .split(":")[0]
+    .toLowerCase()
+    .replace(/[^a-z0-9_]+/g, "_");
+}
+
+function mapGlobalMmluRow(
+  row: Record<string, any>,
+  idx: number,
+  split: string
+): RawHarvestedQuestion | null {
+  const stem = cleanText(row.question);
+  const options = [
+    { key: "A", textMd: cleanText(row.option_a) },
+    { key: "B", textMd: cleanText(row.option_b) },
+    { key: "C", textMd: cleanText(row.option_c) },
+    { key: "D", textMd: cleanText(row.option_d) },
+  ].filter((o) => o.textMd.length > 0);
+  if (stem.length < 8 || options.length < 2) return null;
+  const config = configFromSplitTag(split) || "xx";
+  return {
+    sourceId: `global:gmmlu:${split}:${row.sample_id ?? idx}`,
+    sourceUrl: "https://huggingface.co/datasets/CohereLabs/Global-MMLU",
+    examBody: "MMLU",
+    examVariant: `GLOBAL_MMLU_${config.toUpperCase()}`,
+    examYear: 0,
+    questionNumber: idx + 1,
+    subjectCode: mapMmluSubject(String(row.subject ?? row.subject_category ?? "")),
+    paperType: "OBJ",
+    stemMd: stem,
+    options,
+    answerKey: parseFlexibleAnswerKey(row.answer, options.length),
+    explanationMd: null,
+  };
+}
+
+function mapMmmluRow(
+  row: Record<string, any>,
+  idx: number,
+  split: string
+): RawHarvestedQuestion | null {
+  const stem = cleanText(row.Question ?? row.question);
+  const options = [
+    { key: "A", textMd: cleanText(row.A ?? row.a) },
+    { key: "B", textMd: cleanText(row.B ?? row.b) },
+    { key: "C", textMd: cleanText(row.C ?? row.c) },
+    { key: "D", textMd: cleanText(row.D ?? row.d) },
+  ].filter((o) => o.textMd.length > 0);
+  if (stem.length < 8 || options.length < 2) return null;
+  const config = configFromSplitTag(split) || "xx";
+  return {
+    sourceId: `global:mmmlu:${split}:${row["Unnamed: 0"] ?? row.id ?? idx}`,
+    sourceUrl: "https://huggingface.co/datasets/openai/MMMLU",
+    examBody: "MMLU",
+    examVariant: `MMMLU_${config.toUpperCase()}`,
+    examYear: 0,
+    questionNumber: idx + 1,
+    subjectCode: mapMmluSubject(String(row.Subject ?? row.subject ?? "")),
+    paperType: "OBJ",
+    stemMd: stem,
+    options,
+    answerKey: parseFlexibleAnswerKey(row.Answer ?? row.answer, options.length),
+    explanationMd: null,
+  };
+}
+
+function mapAfriMmluRow(
+  row: Record<string, any>,
+  idx: number,
+  split: string
+): RawHarvestedQuestion | null {
+  const stem = cleanText(row.question);
+  const choices = parsePythonStringList(row.choices ?? row.options);
+  const options = buildOptionsFromArray(choices, 5);
+  if (stem.length < 8 || options.length < 2) return null;
+  const config = configFromSplitTag(split) || "xx";
+  return {
+    sourceId: `global:afrimmlu:${split}:${idx}`,
+    sourceUrl: "https://huggingface.co/datasets/masakhane/afrimmlu",
+    examBody: "MMLU",
+    examVariant: `AFRIMMLU_${config.toUpperCase()}`,
+    examYear: 0,
+    questionNumber: idx + 1,
+    subjectCode: mapMmluSubject(String(row.subject ?? "")),
+    paperType: "OBJ",
+    stemMd: stem,
+    options,
+    answerKey: parseFlexibleAnswerKey(row.answer, options.length),
+    explanationMd: null,
+  };
+}
+
 export const GLOBAL_EXAM_DATASETS: GlobalExamDatasetSpec[] = [
+  // Wave 6 Lane 1 — Nigerian/African-language HuggingFace corpora first.
+  {
+    slug: "global-mmlu-nigeria",
+    dataset: "CohereLabs/Global-MMLU",
+    configs: ["ha", "ig", "yo"],
+    splits: ["test"],
+    examBody: "MMLU",
+    examVariant: "GLOBAL_MMLU_NG",
+    mapper: mapGlobalMmluRow,
+  },
+  {
+    slug: "mmmlu-nigeria",
+    dataset: "openai/MMMLU",
+    configs: ["YO_NG", "SW_KE"],
+    splits: ["test"],
+    examBody: "MMLU",
+    examVariant: "MMMLU_NG",
+    mapper: mapMmmluRow,
+  },
+  {
+    slug: "afrimmlu-nigeria",
+    dataset: "masakhane/afrimmlu",
+    configs: ["hau", "ibo", "yor"],
+    splits: ["dev", "test", "validation"],
+    examBody: "MMLU",
+    examVariant: "AFRIMMLU_NG",
+    mapper: mapAfriMmluRow,
+  },
+  // Wave 6 Lane 2 — broader African-language queue so the pipeline never idles.
+  {
+    slug: "global-mmlu-africa",
+    dataset: "CohereLabs/Global-MMLU",
+    configs: ["sw", "am", "mg", "ny", "sn", "so"],
+    splits: ["test"],
+    examBody: "MMLU",
+    examVariant: "GLOBAL_MMLU_AFRICA",
+    mapper: mapGlobalMmluRow,
+  },
+  {
+    slug: "afrimmlu-africa",
+    dataset: "masakhane/afrimmlu",
+    configs: ["swa", "amh", "ewe", "kin", "lin", "lug", "orm", "sna", "sot", "twi", "wol", "xho", "zul"],
+    splits: ["dev", "test", "validation"],
+    examBody: "MMLU",
+    examVariant: "AFRIMMLU_AFRICA",
+    mapper: mapAfriMmluRow,
+  },
   {
     slug: "sciq",
     dataset: "allenai/sciq",
@@ -1480,7 +1659,15 @@ export async function harvestGlobalExams(
     const matchingFiles = files
       .filter((f) => spec.configs.includes(f.config))
       .filter((f) => !spec.splits || spec.splits.includes(f.split))
-      .sort((a, b) => `${a.config}/${a.split}/${a.filename}`.localeCompare(`${b.config}/${b.split}/${b.filename}`));
+      .sort((a, b) => {
+        const aCfg = spec.configs.indexOf(a.config);
+        const bCfg = spec.configs.indexOf(b.config);
+        if (aCfg !== bCfg) return aCfg - bCfg;
+        const aSplit = spec.splits ? spec.splits.indexOf(a.split) : 0;
+        const bSplit = spec.splits ? spec.splits.indexOf(b.split) : 0;
+        if (aSplit !== bSplit) return aSplit - bSplit;
+        return a.filename.localeCompare(b.filename);
+      });
 
     if (matchingFiles.length === 0) continue;
 

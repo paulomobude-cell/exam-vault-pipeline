@@ -3,6 +3,7 @@ import { execFileSync } from "node:child_process";
 import { PublicTelemetry } from "./lib/types.js";
 import { loadProxyHealthLedgerSync, loadRuntimeConfigSync } from "./lib/http.js";
 import { getCircuitOpenUntilSync, isHostCircuitOpenSync } from "./lib/waf-circuit.js";
+import { getCursorCircuitOpenUntil, isCursorRunnable } from "./lib/cursor-state.js";
 
 const ISSUE_TITLE = "📊 Exam Vault Autonomous Ingestion Monitor";
 
@@ -22,16 +23,15 @@ async function main() {
   const waybackRetryIso = getCircuitOpenUntilSync("web.archive.org");
 
   const allActiveCursors = (telemetry.cursors ?? []).filter((c) => c.status === "active");
-  const runnableActiveCursors = allActiveCursors.filter((c) => {
-    if (c.cursorKey.startsWith("wayback:") && waybackCircuitOpen) return false;
-    return true;
-  });
+  const runnableActiveCursors = allActiveCursors.filter((c) => isCursorRunnable(c));
+  const circuitPausedCursors = allActiveCursors.filter((c) => !isCursorRunnable(c));
   const blockedCursors = (telemetry.cursors ?? []).filter((c) => c.status === "blocked");
   const quarantinedCursors = (telemetry.cursors ?? []).filter((c) => c.status === "asn_quarantined");
 
   const nextWakeCandidates = [
     ...blockedCursors.map((c) => c.nextRetryAfter),
     ...quarantinedCursors.map((c) => c.nextRetryAfter),
+    ...circuitPausedCursors.map((c) => getCursorCircuitOpenUntil(c)),
     waybackRetryIso,
   ]
     .filter((t): t is string => Boolean(t))
@@ -39,8 +39,12 @@ async function main() {
   const nextWakeIso = nextWakeCandidates[0];
 
   const recentRuns = telemetry.recentRuns ?? [];
-  const consecutiveZeroYieldRuns = recentRuns.slice(0, 2).length === 2 &&
-    recentRuns.slice(0, 2).every((r) => (r.itemsFetched ?? 0) === 0);
+  let consecutiveZeroYieldRuns = 0;
+  for (const r of recentRuns) {
+    if ((r.itemsFetched ?? 0) === 0) consecutiveZeroYieldRuns++;
+    else break;
+  }
+  const hasRelayWork = runnableActiveCursors.length > 0 || telemetry.lastRunStatus === "continuing";
 
   const proxySummaryLine =
     proxyLedger && proxyLedger.poolSize > 0
@@ -59,19 +63,21 @@ async function main() {
       : "";
 
   const statusBadge =
-    telemetry.lastRunStatus === "continuing" && !consecutiveZeroYieldRuns
-      ? "🔵 CONTINUOUS HARVEST LOOP ACTIVE"
-      : telemetry.lastRunStatus === "standby_cooldown" || consecutiveZeroYieldRuns
-        ? `🟡 SMART STANDBY (NEXT WAKE -> ${nextWakeIso ?? "scheduled 30m cron"})`
-        : telemetry.lastRunStatus === "degraded"
-          ? "🔴 DEGRADED (AUTO-TUNER RECOVERING)"
+    telemetry.lastRunStatus === "degraded"
+      ? "🔴 DEGRADED (AUTO-TUNER RECOVERING)"
+      : hasRelayWork
+        ? consecutiveZeroYieldRuns > 0
+          ? `🟠 CONTINUOUS LOOP ACTIVE — RELAY BACKOFF (zero-yield streak ${consecutiveZeroYieldRuns}, ${runnableActiveCursors.length} runnable)`
+          : "🔵 CONTINUOUS HARVEST LOOP ACTIVE"
+        : telemetry.lastRunStatus === "standby_cooldown"
+          ? `🟡 SMART STANDBY (NEXT WAKE -> ${nextWakeIso ?? "scheduled 30m cron"})`
           : "🟢 HEALTHY";
 
   const markdownBody = `## ${statusBadge}
 **Last Heartbeat:** \`${telemetry.updatedAt}\`
 **Autonomous Proxy Hunter:** ${proxySummaryLine}
 **Failover Engine:** \`Curated + Paginated GitHub Discovery -> Zero-WAF WP-JSON Portals -> Wayback Archive Fallback\`
-**Cursor States:** \`${runnableActiveCursors.length} runnable active\` (\`${allActiveCursors.length} total active\`) · \`${blockedCursors.length} cooling down\` · \`${quarantinedCursors.length} ASN-quarantined\`${waybackCircuitOpen ? ` · \`web.archive.org circuit open until ${waybackRetryIso}\`` : ""}
+**Cursor States:** \`${runnableActiveCursors.length} runnable active\` (\`${allActiveCursors.length} total active\`, \`${circuitPausedCursors.length} circuit-paused\`) · \`${blockedCursors.length} cooling down\` · \`${quarantinedCursors.length} ASN-quarantined\`${waybackCircuitOpen ? ` · \`web.archive.org circuit open until ${waybackRetryIso}\`` : ""}
 **Last Auto-Tune Action:** \`${runtimeCfg.lastTuningAction}\`
 
 ### Vault Totals (Committed in \`vault/\`)
@@ -86,9 +92,9 @@ async function main() {
 | **Portable SQL Batch Files (\`vault/sql-batches/\`)** | **${telemetry.totals.sqlBatchFiles.toLocaleString()}** |
 
 ### Appearances by Exam Body
-| JAMB | WAEC | NECO | POST-UTME |
-| ---: | ---: | ---: | ---: |
-| ${(telemetry.byExamBody.JAMB ?? 0).toLocaleString()} | ${(telemetry.byExamBody.WAEC ?? 0).toLocaleString()} | ${(telemetry.byExamBody.NECO ?? 0).toLocaleString()} | ${(telemetry.byExamBody.POST_UTME ?? 0).toLocaleString()} |
+| JAMB | WAEC | NECO | POST-UTME | JUPEB | IJMB | NABTEB | NCEE |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| ${(telemetry.byExamBody.JAMB ?? 0).toLocaleString()} | ${(telemetry.byExamBody.WAEC ?? 0).toLocaleString()} | ${(telemetry.byExamBody.NECO ?? 0).toLocaleString()} | ${(telemetry.byExamBody.POST_UTME ?? 0).toLocaleString()} | ${(telemetry.byExamBody.JUPEB ?? 0).toLocaleString()} | ${(telemetry.byExamBody.IJMB ?? 0).toLocaleString()} | ${(telemetry.byExamBody.NABTEB ?? 0).toLocaleString()} | ${(telemetry.byExamBody.NCEE ?? 0).toLocaleString()} |
 ${proxyTableBlock}
 ### Subject Breakdown
 | Subject | Canonical Qs | With Key | Appearances |
@@ -102,7 +108,7 @@ ${(telemetry.bySubject ?? [])
   .join("\n")}
 
 ---
-*Zero-Secret GitHub-Actions Harvester: Discovers open Nigerian exam datasets across GitHub & WP-JSON portals, respects persistent WAF circuit breakers, and chains next run after \`${runtimeCfg.loopBreakSeconds}s\` only while runnable work yields progress.*
+*Zero-Secret GitHub-Actions Harvester: Discovers open Nigerian exam datasets across GitHub & WP-JSON portals, respects persistent WAF circuit breakers, and chains the next run after \`${runtimeCfg.loopBreakSeconds}s\` (progressively backed off during zero-yield streaks) while runnable work exists.*
 `;
 
   if (process.env.GH_TOKEN) {
@@ -134,30 +140,54 @@ ${(telemetry.bySubject ?? [])
 
   const isHarvesterJob = process.env.GITHUB_ACTIONS === "true" && Boolean(process.env.MAX_RUNTIME_MINUTES);
   if (isHarvesterJob && process.env.GH_TOKEN && runtimeCfg.continuousLoopEnabled) {
-    const shouldRelay =
-      !consecutiveZeroYieldRuns &&
-      (runnableActiveCursors.length > 0 || telemetry.lastRunStatus === "continuing");
+    // Never hard-stop the relay while runnable work exists. Zero-yield runs only
+    // stretch the break exponentially (up to 15 min) so transient blocks can clear.
+    if (hasRelayWork) {
+      const baseBreakSec = Math.max(30, runtimeCfg.loopBreakSeconds);
+      const backoffMultiplier =
+        consecutiveZeroYieldRuns > 0 ? Math.min(16, 2 ** Math.min(consecutiveZeroYieldRuns, 4)) : 1;
+      let breakSec = Math.min(900, baseBreakSec * backoffMultiplier);
 
-    if (shouldRelay) {
-      const breakSec = Math.max(30, runtimeCfg.loopBreakSeconds);
+      // Stay inside the 65-minute workflow timeout: shrink the break to the
+      // remaining job budget so the relay dispatch always gets a chance to run.
+      const startedAtSec = Number(process.env.HARVEST_STARTED_AT ?? "");
+      if (Number.isFinite(startedAtSec) && startedAtSec > 0) {
+        const elapsedMs = Date.now() - startedAtSec * 1000;
+        const safetyBudgetMs = 62 * 60_000;
+        const remainingSleepMs = Math.max(0, safetyBudgetMs - elapsedMs - 15_000);
+        if (remainingSleepMs < breakSec * 1000) {
+          breakSec = Math.max(0, Math.floor(remainingSleepMs / 1000));
+        }
+      } else {
+        // Without a job-start timestamp keep the break conservative so the
+        // 65-minute workflow timeout can never kill the relay dispatch.
+        breakSec = Math.min(breakSec, 300);
+      }
+
       console.log(
-        `[SmartRelay] ${runnableActiveCursors.length} runnable active cursor(s) ready. Sleeping ${breakSec}s break then dispatching next leg...`
+        `[SmartRelay] ${runnableActiveCursors.length} runnable active cursor(s), lastRunStatus=${telemetry.lastRunStatus}, zeroYieldStreak=${consecutiveZeroYieldRuns}. Sleeping ${breakSec}s then dispatching next leg...`
       );
-      await new Promise((r) => setTimeout(r, breakSec * 1000));
+      if (breakSec > 0) await new Promise((r) => setTimeout(r, breakSec * 1000));
 
-      try {
-        execFileSync("gh", ["workflow", "run", "ingest-exams.yml", "--repo", repo, "--ref", "main"], {
-          stdio: "inherit",
-        });
-      } catch (err) {
-        console.warn("[SmartRelay] Dispatch warning:", err);
+      let dispatched = false;
+      for (let attempt = 1; attempt <= 3 && !dispatched; attempt++) {
+        try {
+          execFileSync("gh", ["workflow", "run", "ingest-exams.yml", "--repo", repo, "--ref", "main"], {
+            stdio: "inherit",
+          });
+          dispatched = true;
+        } catch (err) {
+          console.warn(`[SmartRelay] Dispatch attempt ${attempt}/3 warning:`, err);
+          if (attempt < 3) await new Promise((r) => setTimeout(r, attempt * 5000));
+        }
+      }
+      if (!dispatched) {
+        console.warn("[SmartRelay] All dispatch attempts failed; scheduled cron will recover.");
       }
     } else {
-      const reason = consecutiveZeroYieldRuns
-        ? "2 consecutive zero-yield runs detected"
-        : `0 runnable active cursors (${blockedCursors.length} cooling down, ${quarantinedCursors.length} ASN-quarantined${waybackCircuitOpen ? ", web.archive.org circuit open" : ""})`;
+      const reason = `0 runnable active cursors (${allActiveCursors.length} active, ${circuitPausedCursors.length} circuit-paused, ${blockedCursors.length} cooling down, ${quarantinedCursors.length} ASN-quarantined${waybackCircuitOpen ? ", web.archive.org circuit open" : ""})`;
       console.log(
-        `[SmartStandby] Pausing tight self-relay (${reason}; earliest retry: ${nextWakeIso ?? "next scheduled cron"}).`
+        `[SmartStandby] No runnable work (${reason}; earliest retry: ${nextWakeIso ?? "next scheduled cron"}).`
       );
     }
   }

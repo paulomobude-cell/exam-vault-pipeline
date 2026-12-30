@@ -1,10 +1,9 @@
 import pLimit from "p-limit";
 import { ExamBody, RawHarvestedQuestion } from "../lib/types.js";
 import {
+  fetchJsonWithHeaders,
   isHostCircuitOpen,
   loadRuntimeConfigSync,
-  recordHostOutcome,
-  USER_AGENT_POOL,
 } from "../lib/http.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody } from "../lib/normalize.js";
 import { loadCursors, recordCursorBlock, upsertCursor, VaultIngestor } from "../lib/git-vault.js";
@@ -71,7 +70,7 @@ interface MyschoolApiQuestion {
 }
 
 interface MyschoolApiResponse {
-  status?: number;
+  status?: number | string;
   data?: {
     practice_questions?: {
       current_page?: number;
@@ -154,57 +153,59 @@ export async function fetchMyschoolApiPage(
   queryParams: string,
   fallbackExamBody: ExamBody,
   pageNum: number
-): Promise<{ items: RawHarvestedQuestion[]; hasNextPage: boolean; lastPage: number; blocked: boolean }> {
+): Promise<{
+  items: RawHarvestedQuestion[];
+  rawCount: number;
+  total: number;
+  hasNextPage: boolean;
+  lastPage: number;
+  blocked: boolean;
+  notFound: boolean;
+}> {
   const qs = queryParams ? `${queryParams}&page=${pageNum}` : `page=${pageNum}`;
   const url = `${MYSCHOOL_API_BASE}/${subjectSlug}?${qs}`;
-  const ua = USER_AGENT_POOL[pageNum % USER_AGENT_POOL.length];
-  try {
-    const res = await fetch(url, {
-      headers: {
-        "User-Agent": ua,
-        Accept: "application/json",
-        Referer: `https://myschool.ng/classroom/${subjectSlug}`,
-      },
-      signal: AbortSignal.timeout(18_000),
-    });
+  const { data, status, blocked } = await fetchJsonWithHeaders<MyschoolApiResponse>(
+    url,
+    {
+      Referer: `https://myschool.ng/classroom/${subjectSlug}`,
+    },
+    undefined,
+    { allowPlaywrightFallback: false }
+  );
 
-    if (res.status === 403 || res.status === 429 || res.status === 503) {
-      recordHostOutcome(url, true);
-      return { items: [], hasNextPage: false, lastPage: 0, blocked: true };
-    }
-    if (res.status === 404) {
-      return { items: [], hasNextPage: false, lastPage: 0, blocked: false };
-    }
-    if (!res.ok) {
-      return { items: [], hasNextPage: false, lastPage: 0, blocked: false };
-    }
-
-    const ct = (res.headers.get("content-type") ?? "").toLowerCase();
-    if (!ct.includes("application/json")) {
-      recordHostOutcome(url, true);
-      return { items: [], hasNextPage: false, lastPage: 0, blocked: true };
-    }
-
-    const json = (await res.json()) as MyschoolApiResponse;
-    recordHostOutcome(url, false);
-
-    const pq = json.data?.practice_questions;
-    const rawList = pq?.data ?? [];
-    const items: RawHarvestedQuestion[] = [];
-    for (const q of rawList) {
-      const mapped = mapMyschoolApiQuestion(q, subjectCode, subjectSlug, fallbackExamBody);
-      if (mapped) items.push(mapped);
-    }
-
-    const lastPage = Number(pq?.last_page ?? pageNum);
-    const hasNextPage = Boolean(pq?.next_page_url) || pageNum < lastPage;
-    return { items, hasNextPage, lastPage, blocked: false };
-  } catch {
-    return { items: [], hasNextPage: false, lastPage: 0, blocked: true };
+  if (blocked) {
+    return { items: [], rawCount: 0, total: 0, hasNextPage: false, lastPage: 0, blocked: true, notFound: false };
   }
+  if (status === 404) {
+    return { items: [], rawCount: 0, total: 0, hasNextPage: false, lastPage: 0, blocked: false, notFound: true };
+  }
+  if (!data || typeof data !== "object") {
+    return { items: [], rawCount: 0, total: 0, hasNextPage: false, lastPage: 0, blocked: true, notFound: false };
+  }
+  const apiStatus = data.status;
+  if (apiStatus !== undefined && apiStatus !== null && Number(apiStatus) !== 1) {
+    // A 200 response with a non-success envelope is not a real end-of-stream signal.
+    return { items: [], rawCount: 0, total: 0, hasNextPage: false, lastPage: 0, blocked: true, notFound: false };
+  }
+  const pq = data.data?.practice_questions;
+  if (!pq || !Array.isArray(pq.data)) {
+    return { items: [], rawCount: 0, total: 0, hasNextPage: false, lastPage: 0, blocked: true, notFound: false };
+  }
+
+  const rawList = pq.data;
+  const items: RawHarvestedQuestion[] = [];
+  for (const q of rawList) {
+    const mapped = mapMyschoolApiQuestion(q, subjectCode, subjectSlug, fallbackExamBody);
+    if (mapped) items.push(mapped);
+  }
+
+  const lastPage = Number(pq.last_page ?? pageNum);
+  const total = Number(pq.total ?? rawList.length);
+  const hasNextPage = Boolean(pq.next_page_url) || (lastPage > 0 && pageNum < lastPage);
+  return { items, rawCount: rawList.length, total, hasNextPage, lastPage, blocked: false, notFound: false };
 }
 
-interface ClassroomStream {
+export interface ClassroomStream {
   cursorKey: string;
   subjectSlug: string;
   subjectCode: string;
@@ -212,7 +213,7 @@ interface ClassroomStream {
   fallbackExamBody: ExamBody;
 }
 
-function buildClassroomStreams(subjectFilter?: string): ClassroomStream[] {
+export function buildClassroomStreams(subjectFilter?: string): ClassroomStream[] {
   const subjects = subjectFilter
     ? CLASSROOM_SUBJECTS.filter(
         (s) => s.code === subjectFilter.toUpperCase() || s.slug === subjectFilter.toLowerCase()
@@ -220,7 +221,49 @@ function buildClassroomStreams(subjectFilter?: string): ClassroomStream[] {
     : CLASSROOM_SUBJECTS;
 
   const streams: ClassroomStream[] = [];
-  // Phase 1: All pages for the 7 subjects absent from the 2025 SQLite dump (omit exam_type — exam_type=all returns 0!)
+
+  // Wave 6 Lane 1 — targeted archive gap fills (myschool.ng API supports
+  // exam_type=neco|waec|jamb plus exam_year and type=theory filters).
+  // 1) NECO is the biggest Nigerian gap (2015–2023 and 2025 near-zero).
+  for (const s of subjects) {
+    streams.push({
+      cursorKey: `classroom-archive:neco:${s.slug}`,
+      subjectSlug: s.slug,
+      subjectCode: s.code,
+      queryParams: "exam_type=neco",
+      fallbackExamBody: "NECO",
+    });
+  }
+  // 2) WAEC theory (objective is already dense in the 2025 SQLite dump).
+  for (const s of subjects) {
+    streams.push({
+      cursorKey: `classroom-archive:waec-theory:${s.slug}`,
+      subjectSlug: s.slug,
+      subjectCode: s.code,
+      queryParams: "exam_type=waec&type=theory",
+      fallbackExamBody: "WAEC",
+    });
+  }
+  // 3) WAEC 2025 (missing from the 2025 dump) and JAMB 2025.
+  for (const s of subjects) {
+    streams.push({
+      cursorKey: `classroom-archive:waec-y2025:${s.slug}`,
+      subjectSlug: s.slug,
+      subjectCode: s.code,
+      queryParams: "exam_type=waec&exam_year=2025",
+      fallbackExamBody: "WAEC",
+    });
+  }
+  for (const s of subjects) {
+    streams.push({
+      cursorKey: `classroom-archive:jamb-y2025:${s.slug}`,
+      subjectSlug: s.slug,
+      subjectCode: s.code,
+      queryParams: "exam_type=jamb&exam_year=2025",
+      fallbackExamBody: "JAMB",
+    });
+  }
+  // 4) All-years catch-up for the 7 subjects absent from the 2025 SQLite dump.
   for (const s of subjects.filter((x) => x.missingIn2025Dump)) {
     streams.push({
       cursorKey: `classroom-api-v2:${s.slug}:full`,
@@ -228,16 +271,6 @@ function buildClassroomStreams(subjectFilter?: string): ClassroomStream[] {
       subjectCode: s.code,
       queryParams: "",
       fallbackExamBody: "WAEC",
-    });
-  }
-  // Phase 2: Brand-new 2026 questions across all 37 subjects (not in 2025 SQLite dump)
-  for (const s of subjects) {
-    streams.push({
-      cursorKey: `classroom-api:${s.slug}:y2026`,
-      subjectSlug: s.slug,
-      subjectCode: s.code,
-      queryParams: "exam_year=2026",
-      fallbackExamBody: "JAMB",
     });
   }
   return streams;
@@ -262,32 +295,38 @@ export async function harvestPublicClassroom(
   let keyConflicts = 0;
   let hasMoreWork = false;
 
+  if (isHostCircuitOpen("https://myschool.ng")) {
+    console.log("[MyschoolAPI] myschool.ng circuit is open — skipping classroom archive this leg.");
+    return { pagesCrawled, fetched, newCanonical, clonesLinked, keyConflicts, hasMoreWork: false };
+  }
+
   const streams = buildClassroomStreams(options.subjectFilter);
   const maxPages = Math.min(Math.max(options.maxPagesThisRun, 120), 250);
   const concurrency = 2;
   const limit = pLimit(concurrency);
+  let hostBlocked = false;
 
   for (const stream of streams) {
-    if (isHostCircuitOpen("https://myschool.ng")) break;
+    if (hostBlocked || isHostCircuitOpen("https://myschool.ng")) break;
     if (pagesCrawled >= maxPages || Date.now() >= options.deadlineEpochMs) {
       hasMoreWork = true;
       break;
     }
 
     const existing = cursorMap.get(stream.cursorKey);
-    if (
-      existing?.status === "completed" ||
-      existing?.status === "blocked" ||
-      existing?.status === "asn_quarantined"
-    ) {
+    if (existing && existing.status !== "active") {
       continue;
+    }
+    if (existing?.nextRetryAfter) {
+      const retryMs = Date.parse(existing.nextRetryAfter);
+      if (Number.isFinite(retryMs) && retryMs > Date.now()) continue;
     }
 
     let pageNum = Math.max(1, existing?.nextPage ?? 1);
     let cumulative = existing?.totalHarvested ?? 0;
 
     while (pagesCrawled < maxPages && Date.now() < options.deadlineEpochMs) {
-      const remaining = Math.min(concurrency * 3, maxPages - pagesCrawled);
+      const remaining = Math.min(concurrency * 2, maxPages - pagesCrawled);
       const batchPages = Array.from({ length: remaining }, (_, i) => pageNum + i);
 
       const results = await Promise.all(
@@ -311,6 +350,7 @@ export async function harvestPublicClassroom(
       );
 
       let hitBlock = false;
+      let hitNotFound = false;
       let reachedEnd = false;
       let lastSuccessfulPage = pageNum - 1;
       const batchItems: RawHarvestedQuestion[] = [];
@@ -320,8 +360,13 @@ export async function harvestPublicClassroom(
           hitBlock = true;
           break;
         }
+        if (res.notFound) {
+          hitNotFound = true;
+          reachedEnd = true;
+          break;
+        }
         pagesCrawled++;
-        if (res.items.length === 0) {
+        if (res.rawCount === 0) {
           reachedEnd = true;
           break;
         }
@@ -354,19 +399,41 @@ export async function harvestPublicClassroom(
             examBody: stream.fallbackExamBody,
             nextPage: Math.max(pageNum, lastSuccessfulPage + 1),
             totalHarvested: cumulative,
+            lastError: "myschool_api_waf_or_network_block",
           },
           existing
         );
+        hostBlocked = true;
+        hasMoreWork = false;
+        break;
+      }
+
+      if (hitNotFound) {
+        await upsertCursor({
+          cursorKey: stream.cursorKey,
+          source: "public-classroom",
+          subjectCode: stream.subjectCode,
+          examBody: stream.fallbackExamBody,
+          nextPage: pageNum,
+          totalHarvested: cumulative,
+          status: "completed",
+          consecutiveBlocks: 0,
+          nextRetryAfter: null,
+          lastError: "subject_endpoint_404",
+          updatedAt: new Date().toISOString(),
+        });
+        console.log(`[MyschoolAPI] ${stream.cursorKey} endpoint returned 404 — marking completed.`);
         break;
       }
 
       const nextPage = lastSuccessfulPage + 1;
+      const effectiveNextPage = reachedEnd ? Math.max(1, lastSuccessfulPage) : nextPage;
       await upsertCursor({
         cursorKey: stream.cursorKey,
         source: "public-classroom",
         subjectCode: stream.subjectCode,
         examBody: stream.fallbackExamBody,
-        nextPage: reachedEnd ? Math.max(1, lastSuccessfulPage) : nextPage,
+        nextPage: effectiveNextPage,
         totalHarvested: cumulative,
         status: reachedEnd ? "completed" : "active",
         consecutiveBlocks: 0,
@@ -378,6 +445,7 @@ export async function harvestPublicClassroom(
       pageNum = nextPage;
     }
 
+    if (hostBlocked) break;
     if (pagesCrawled >= maxPages || Date.now() >= options.deadlineEpochMs) {
       hasMoreWork = true;
       break;
