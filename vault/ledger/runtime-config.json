@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T16:21:52.410Z",
+  "updatedAt": "2026-12-30T16:35:29.726Z",
   "cleanRevision": "3.8.0-clean-diagrams-phy",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 0,
+  "userAgentIndex": 1,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
@@ -28,5 +28,5 @@
     "myschoolgist",
     "assure"
   ],
-  "lastTuningAction": "Hunted 11 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,geonode,monosans). | Unlocked 2 cooled-down cursor(s) & rotated UA to #0."
+  "lastTuningAction": "Hunted 11 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode,proxyscrape-v4). | Unlocked 2 cooled-down cursor(s) & rotated UA to #1."
 }

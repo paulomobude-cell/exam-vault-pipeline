@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:25:15.787Z",
+  "updatedAt": "2026-12-30T16:40:52.814Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -8604,9 +8604,9 @@
       "totalHarvested": 7,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T16:22:27.986Z",
-      "updatedAt": "2026-12-30T15:52:27.986Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T18:35:30.988Z",
+      "updatedAt": "2026-12-30T16:35:30.988Z"
     },
     {
       "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -10549,9 +10549,9 @@
       "gapStrikes": 0,
       "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T16:22:51.618Z",
-      "updatedAt": "2026-12-30T15:52:51.618Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T18:35:55.305Z",
+      "updatedAt": "2026-12-30T16:35:55.305Z"
     },
     {
       "cursorKey": "gh-code-search:ssce-question-options",
@@ -10602,9 +10602,44 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T16:40:57.041Z",
       "updatedAt": "2026-12-30T16:10:57.041Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:accounts-principles-of-accounts",
+      "source": "public-classroom",
+      "subjectCode": "ACC",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T16:38:03.943Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:christian-religious-knowledge-crk",
+      "source": "public-classroom",
+      "subjectCode": "CRS",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T17:10:05.179Z",
+      "updatedAt": "2026-12-30T16:40:05.179Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52791458971_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T16:40:38.464Z"
+    },
     {
       "runId": "gh_52789006022_1",
       "source": "all",
@@ -10844,16 +10879,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-29T23:16:20.101Z"
-    },
-    {
-      "runId": "gh_52632347333_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T23:05:38.548Z"
     }
   ]
 }
