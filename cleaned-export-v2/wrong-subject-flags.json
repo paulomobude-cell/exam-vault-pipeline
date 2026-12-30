@@ -1302,6 +1302,20 @@
     "stemPreview": "Figure 3 is a Microsoft Excel Worksheet. Use it to answer questions 20 and 21 ."
   },
   {
+    "id": "q_eng_9d224485-9e9",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem missing gap and target word (allayed)",
+    "stemPreview": "The recent policy of the Central Bank about introducing higher denominations of the Naira has NOT allayed our fears about inflation; it has "
+  },
+  {
+    "id": "q_eng_f7ddc301-4ac",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem garbled/missing gap and target word (compromising synonym)",
+    "stemPreview": "The Senate President was impeached for being too compromising with the executive and will replace him with a more official."
+  },
+  {
     "id": "q_fdn_0055513b-e7a",
     "currentSubjectCode": "FDN",
     "paperType": "OBJ",
