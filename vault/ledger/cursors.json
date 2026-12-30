@@ -9379,5 +9379,65 @@
     "totalHarvested": 2,
     "status": "completed",
     "updatedAt": "2026-12-30T00:15:49.450Z"
+  },
+  {
+    "cursorKey": "global:winogrande:winogrande_xl:test:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 2,
+    "totalHarvested": 1767,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:27:51.133Z"
+  },
+  {
+    "cursorKey": "global:winogrande:winogrande_xl:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 10,
+    "totalHarvested": 40398,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:28:17.609Z"
+  },
+  {
+    "cursorKey": "global:winogrande:winogrande_xl:validation:2",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 2,
+    "totalHarvested": 1267,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:28:18.954Z"
+  },
+  {
+    "cursorKey": "global-ds:winogrande:__ALL__",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "SAT",
+    "nextPage": 1,
+    "totalHarvested": 3,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:28:18.956Z"
+  },
+  {
+    "cursorKey": "global:pubmedqa:pqa_labeled:train:0",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "USMLE",
+    "nextPage": 2,
+    "totalHarvested": 1000,
+    "status": "completed",
+    "updatedAt": "2026-12-30T00:28:22.846Z"
+  },
+  {
+    "cursorKey": "global:pubmedqa:pqa_unlabeled:train:1",
+    "source": "global-exams",
+    "subjectCode": "MULTI",
+    "examBody": "USMLE",
+    "nextPage": 4,
+    "totalHarvested": 15000,
+    "status": "active",
+    "updatedAt": "2026-12-30T00:28:32.959Z"
   }
 ]
