@@ -3150,6 +3150,34 @@
     "stemPreview": "Given that r = (10 N , 200&ordm;) and n = (16 N , 020&ordm;), find (3r - 2n)."
   },
   {
+    "id": "q_geo_11a09147-3ac",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: truncated stem omits the actual question",
+    "stemPreview": "Study the map of joja district and use it to answer this question"
+  },
+  {
+    "id": "q_geo_30824ac2-175",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: truncated stem omits the actual question",
+    "stemPreview": "Study the map of the Jada district and use it to answer this question"
+  },
+  {
+    "id": "q_geo_6a9acb23-b9d",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem omits the actual question and has no verified answer",
+    "stemPreview": "The table above shows the temperature and rainfall distribution of station Z. Study and use it to answer questions 11 to 13."
+  },
+  {
+    "id": "q_geo_bb4dc897-f12",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: truncated stem omits the actual question",
+    "stemPreview": "Study the map of Jada districts and use it to answer this question"
+  },
+  {
     "id": "q_hau_00c26c51-b01",
     "currentSubjectCode": "HAU",
     "paperType": "OBJ",
