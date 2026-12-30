@@ -10398,11 +10398,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "replay_rate_limited",
+    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-30T21:02:21.827Z",
-    "updatedAt": "2026-12-30T19:02:21.827Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T05:08:45.817Z",
+    "updatedAt": "2026-12-30T21:08:45.817Z"
   },
   {
     "cursorKey": "classroom-archive:neco:agricultural-science",
@@ -11525,5 +11525,31 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-30T21:31:48.049Z",
     "updatedAt": "2026-12-30T21:01:48.049Z"
+  },
+  {
+    "cursorKey": "gh-code-search:waec-examtype-json",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T21:38:24.175Z",
+    "updatedAt": "2026-12-30T21:08:24.175Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-y2025:literature-in-english",
+    "source": "public-classroom",
+    "subjectCode": "LIT",
+    "examBody": "WAEC",
+    "nextPage": 3,
+    "totalHarvested": 10,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T21:39:49.792Z",
+    "updatedAt": "2026-12-30T21:09:49.792Z"
   }
 ]
