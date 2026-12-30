@@ -16,15 +16,21 @@ Machine-readable registry: [`processed-export-ledger.json`](./processed-export-l
   - **`807`** broken items (`615` missing diagram/map + `192` dup options `<4` unique) quarantined in `cleaned-export-v2/broken-quarantine.json`.
   - **`354`** invalid items (short stem / OBJ `<4` options) quarantined in `cleaned-export-v2/quarantine-invalid.json`.
 
+- **Wave 3 (`cleaned-export-v3/`, 4.0.0-wave3-clean-pre-label):**
+  - Scope: **`JAMB`, `WAEC`, `NECO`, `POST_UTME` only** (BECE held back).
+  - Built from the `71,362` Nigeria-only verified vault questions that were NOT in Wave 1/2 clean exports, filtered first against all `241,712` Wave 1+2 clean questions, then cleaned only net-new survivors.
+  - **`25,435`** net-new OBJ questions staged in `cleaned-export-v3/batches/*.json`; **`341`** net-new Theory/Practical in `cleaned-export-v3/theory/theory-questions.json` (pending manual `eduprepTaxonomy` labeling).
+  - `1,859` already-quarantined Wave 1/2 rows and `1,550` BECE-only items excluded.
+
 ## Excluded From Export (Keep Collecting in `vault/`)
 
-The harvester should **continue collecting** these exam bodies into `vault/`, but they are **not** included in `cleaned-export/` or `cleaned-export-v2/` yet:
+The harvester should **continue collecting** these exam bodies into `vault/`, but they are **not** included in `cleaned-export/`, `cleaned-export-v2/` or `cleaned-export-v3/` yet:
 - `BECE`
 - `GMAT_GRE`, `MMLU`, `RACE`, `ARC`, `SCIQ`, `SAT`, `USMLE`
 
 ## Rules for Future Runs
 
-1. Skip IDs in `processed-export-ledger.json -> alreadyProcessedIds` and `wave2QueuedIds`.
+1. Skip IDs in `processed-export-ledger.json -> alreadyProcessedIds`, `wave2QueuedIds`, and `wave3QueuedIds`.
 2. Deduplicate using `(subjectCode, examBody, examYear, questionNumber)` and `(normalizedStem, examYear)` — **never** collapse identical stems from different years.
 3. Compare against live `eduprep-db` (read-only) before starting manual topic/subtopic labeling.
-4. Keep `cleaned-export/` and `cleaned-export-v2/` isolated from `vault/`.
+4. Keep `cleaned-export/`, `cleaned-export-v2/` and `cleaned-export-v3/` isolated from `vault/`.

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "4.0.0-wave3-clean-pre-label",
+  "targetExamBodies": [
+    "JAMB",
+    "NECO",
+    "POST_UTME",
+    "WAEC"
+  ],
+  "excludedBodiesHeldBackInVault": [
+    "BECE"
+  ],
+  "comparedAgainstExports": [
+    "cleaned-export/ (Wave 1)",
+    "cleaned-export-v2/ (Wave 2)"
+  ],
+  "duplicateRule": {
+    "sameStemDifferentYear": "KEPT (net-new)",
+    "sameSubjectBodyYearPosition": "DUPLICATE (dropped/collapsed)",
+    "sameNormalizedStemYear": "DUPLICATE (dropped/collapsed)",
+    "nearDuplicateVsExportsSameYear": "bigram Jaccard >= 0.85 + identical digit/negation signature -> DUPLICATE",
+    "legacyQuarantinedRows": "excluded (already rejected as broken/invalid in earlier waves)"
+  },
+  "funnel": {
+    "vault_total": 1235296,
+    "nigeria_only_total": 311762,
+    "already_in_wave1_or_wave2_clean": 240400,
+    "candidate_not_in_exports": 71362,
+    "dup_export_same_year_position": 21690,
+    "kept_same_stem_diff_year_vs_export": 1253,
+    "dup_export_near_same_year": 899,
+    "dup_export_same_stem_year": 9932,
+    "excluded_legacy_quarantine": 1859,
+    "fixed_duplicate_extra_options": 47,
+    "excluded_non_nigeria_scope": 923534,
+    "excluded_bece_only_held_back": 1550,
+    "dup_internal_same_stem_year": 2243,
+    "dup_internal_same_year_position": 7413,
+    "final_net_new_obj": 25435,
+    "final_net_new_theory_practical": 341,
+    "final_total_net_new": 25776
+  },
+  "legacyQuarantineBreakdown": {
+    "wave1_broken_quarantine": 1119,
+    "wave2_invalid_quarantine": 350,
+    "wave2_broken_quarantine": 390
+  },
+  "beceOnlyHeldBackBySubject": {
+    "CRS": 240,
+    "CSC": 239,
+    "ISC": 235,
+    "SOC": 231,
+    "ENG": 210,
+    "MTH": 198,
+    "TDR": 118,
+    "ART": 40,
+    "FRE": 39
+  },
+  "finalByExamBody": {
+    "JAMB": 17949,
+    "WAEC": 8709,
+    "POST_UTME": 89,
+    "NECO": 70
+  },
+  "finalTopSources": {
+    "hf:asogwa": 18944,
+    "gh-tree:sam-oye-json": 7532,
+    "gh-tree:wisdom209-jamb": 4782,
+    "gh-tree:ExamGenius": 4166,
+    "gh-tree:calix02-UTME-HOST": 4050,
+    "gh:CampusGuide": 3221,
+    "gh-disc:KodenOps/myexamprep": 2211,
+    "schoolngr:economics": 2105,
+    "gh-tree:exam-prep-ng": 2101,
+    "schoolngr:literature-in-english": 1946,
+    "schoolngr:government": 1860,
+    "schoolngr:physics": 1643,
+    "gh:aceutme": 1631,
+    "gh-disc:RUTH-BOT-TECH/aceutme": 1629,
+    "schoolngr:accounts-principles-of-accounts": 1628,
+    "gh-tree:ogunmuyiwa-alocpack-v2": 1563,
+    "gh-tree:ogunmuyiwa-alocpack": 1561,
+    "acadmate:jamb": 1556,
+    "schoolngr:biology": 1534,
+    "schoolngr:mathematics": 1295,
+    "gh-tree:aloc-official-sql-v2": 1285,
+    "schoolngr:agricultural-science": 1256,
+    "schoolngr:geography": 1163,
+    "gh-tree:lahan-jamb-js": 1130,
+    "schoolngr:chemistry": 981
+  }
+}

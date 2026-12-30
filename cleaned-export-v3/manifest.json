@@ -1,0 +1,272 @@
+{
+  "schemaVersion": "4.0.0-wave3-clean-pre-label",
+  "isolatedFromHarvester": true,
+  "exportedAt": "2026-12-30T11:13:27.396680+00:00",
+  "targetExamBodies": [
+    "JAMB",
+    "NECO",
+    "POST_UTME",
+    "WAEC"
+  ],
+  "excludedBodiesHeldBackInVault": [
+    "BECE"
+  ],
+  "totals": {
+    "netNewObjQuestions": 25435,
+    "netNewTheoryPracticalQuestions": 341,
+    "totalNetNewWave3": 25776,
+    "batchFiles": 31,
+    "passagesLinked": 226,
+    "missingPassageRefs": 0,
+    "quarantinedInvalid": 0,
+    "fixedDuplicateExtraOptions": 47,
+    "withAssets": 1263,
+    "yearZero": 171,
+    "rawNotInExportsCandidates": 71362,
+    "excludedLegacyQuarantine": 1859,
+    "excludedBeceOnlyHeldBack": 1550,
+    "dedupedOutVsExports": 32521,
+    "dedupedOutInternal": 9656
+  },
+  "subjects": [
+    {
+      "subjectCode": "LIT",
+      "objQuestions": 2379,
+      "theoryPracticalQuestions": 15,
+      "totalNetNew": 2394,
+      "batchFiles": [
+        "batches/LIT-batch-001.json",
+        "batches/LIT-batch-002.json"
+      ]
+    },
+    {
+      "subjectCode": "ECO",
+      "objQuestions": 2295,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 2295,
+      "batchFiles": [
+        "batches/ECO-batch-001.json",
+        "batches/ECO-batch-002.json"
+      ]
+    },
+    {
+      "subjectCode": "PHY",
+      "objQuestions": 2225,
+      "theoryPracticalQuestions": 47,
+      "totalNetNew": 2272,
+      "batchFiles": [
+        "batches/PHY-batch-001.json",
+        "batches/PHY-batch-002.json"
+      ]
+    },
+    {
+      "subjectCode": "MTH",
+      "objQuestions": 1979,
+      "theoryPracticalQuestions": 95,
+      "totalNetNew": 2074,
+      "batchFiles": [
+        "batches/MTH-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "GOV",
+      "objQuestions": 2063,
+      "theoryPracticalQuestions": 8,
+      "totalNetNew": 2071,
+      "batchFiles": [
+        "batches/GOV-batch-001.json",
+        "batches/GOV-batch-002.json"
+      ]
+    },
+    {
+      "subjectCode": "ENG",
+      "objQuestions": 2016,
+      "theoryPracticalQuestions": 8,
+      "totalNetNew": 2024,
+      "batchFiles": [
+        "batches/ENG-batch-001.json",
+        "batches/ENG-batch-002.json"
+      ]
+    },
+    {
+      "subjectCode": "CHM",
+      "objQuestions": 1820,
+      "theoryPracticalQuestions": 53,
+      "totalNetNew": 1873,
+      "batchFiles": [
+        "batches/CHM-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "ACC",
+      "objQuestions": 1778,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 1778,
+      "batchFiles": [
+        "batches/ACC-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "BIO",
+      "objQuestions": 1754,
+      "theoryPracticalQuestions": 13,
+      "totalNetNew": 1767,
+      "batchFiles": [
+        "batches/BIO-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "AGR",
+      "objQuestions": 1297,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 1297,
+      "batchFiles": [
+        "batches/AGR-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "GEO",
+      "objQuestions": 1241,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 1241,
+      "batchFiles": [
+        "batches/GEO-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "CRS",
+      "objQuestions": 1067,
+      "theoryPracticalQuestions": 102,
+      "totalNetNew": 1169,
+      "batchFiles": [
+        "batches/CRS-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "COM",
+      "objQuestions": 1073,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 1073,
+      "batchFiles": [
+        "batches/COM-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "HIS",
+      "objQuestions": 627,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 627,
+      "batchFiles": [
+        "batches/HIS-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "IRS",
+      "objQuestions": 346,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 346,
+      "batchFiles": [
+        "batches/IRS-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "HMG",
+      "objQuestions": 295,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 295,
+      "batchFiles": [
+        "batches/HMG-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "HAU",
+      "objQuestions": 279,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 279,
+      "batchFiles": [
+        "batches/HAU-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "PHE",
+      "objQuestions": 275,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 275,
+      "batchFiles": [
+        "batches/PHE-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "CSC",
+      "objQuestions": 257,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 257,
+      "batchFiles": [
+        "batches/CSC-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "IGB",
+      "objQuestions": 135,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 135,
+      "batchFiles": [
+        "batches/IGB-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "FRE",
+      "objQuestions": 131,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 131,
+      "batchFiles": [
+        "batches/FRE-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "ART",
+      "objQuestions": 71,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 71,
+      "batchFiles": [
+        "batches/ART-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "CIV",
+      "objQuestions": 12,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 12,
+      "batchFiles": [
+        "batches/CIV-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "ARB",
+      "objQuestions": 9,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 9,
+      "batchFiles": [
+        "batches/ARB-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "MUS",
+      "objQuestions": 7,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 7,
+      "batchFiles": [
+        "batches/MUS-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "ISC",
+      "objQuestions": 4,
+      "theoryPracticalQuestions": 0,
+      "totalNetNew": 4,
+      "batchFiles": [
+        "batches/ISC-batch-001.json"
+      ]
+    }
+  ]
+}
