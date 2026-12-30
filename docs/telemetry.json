@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T23:08:15.064Z",
+  "updatedAt": "2026-12-30T23:17:58.558Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370752,
     "withAnswerKey": 1010255,
-    "keyConflicts": 94104,
+    "keyConflicts": 94096,
     "missingKey": 360497,
-    "totalAppearances": 1908118,
-    "deduplicatedClonesSaved": 537366,
+    "totalAppearances": 1908143,
+    "deduplicatedClonesSaved": 537391,
     "passages": 173571,
     "diagramAssets": 8477,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462227,
-    "WAEC": 154682,
+    "WAEC": 154707,
     "NECO": 33621,
     "POST_UTME": 1751,
     "MMLU": 270574,
@@ -245,7 +245,7 @@
       "canonical": 1369,
       "withAnswerKey": 1273,
       "keyConflicts": 0,
-      "appearances": 1466
+      "appearances": 1491
     },
     {
       "subjectCode": "HMG",
@@ -11928,11 +11928,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "wayback_paused:replay_rate_limited",
+      "lastError": "cdx_http_503",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T23:08:06.316Z",
-      "updatedAt": "2026-12-30T22:36:58.359Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T01:14:52.394Z",
+      "updatedAt": "2026-12-30T23:14:52.394Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:christian-religious-knowledge-crk",
@@ -12128,9 +12128,45 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T23:37:28.733Z",
       "updatedAt": "2026-12-30T23:07:28.733Z"
+    },
+    {
+      "cursorKey": "gh-code-search:waec-sql-dump",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "MULTI",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T23:44:44.270Z",
+      "updatedAt": "2026-12-30T23:14:44.270Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-y2025:catering-craft-practice",
+      "source": "public-classroom",
+      "subjectCode": "FDN",
+      "examBody": "WAEC",
+      "nextPage": 6,
+      "totalHarvested": 25,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T23:47:04.268Z",
+      "updatedAt": "2026-12-30T23:17:04.268Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52859298410_1",
+      "source": "all",
+      "itemsFetched": 25,
+      "newCanonical": 0,
+      "clonesLinked": 25,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T23:17:43.499Z"
+    },
     {
       "runId": "gh_52857643444_1",
       "source": "all",
@@ -12370,16 +12406,6 @@
       "keyConflicts": 2,
       "status": "continuing",
       "timestamp": "2026-12-30T19:20:39.574Z"
-    },
-    {
-      "runId": "gh_52817502745_1",
-      "source": "all",
-      "itemsFetched": 10,
-      "newCanonical": 0,
-      "clonesLinked": 10,
-      "keyConflicts": 1,
-      "status": "continuing",
-      "timestamp": "2026-12-30T19:04:28.282Z"
     }
   ]
 }

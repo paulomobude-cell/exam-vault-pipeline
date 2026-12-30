@@ -11657,11 +11657,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "wayback_paused:replay_rate_limited",
+    "lastError": "cdx_http_503",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T23:08:06.316Z",
-    "updatedAt": "2026-12-30T22:36:58.359Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T01:14:52.394Z",
+    "updatedAt": "2026-12-30T23:14:52.394Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:christian-religious-knowledge-crk",
@@ -11857,5 +11857,31 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-30T23:37:28.733Z",
     "updatedAt": "2026-12-30T23:07:28.733Z"
+  },
+  {
+    "cursorKey": "gh-code-search:waec-sql-dump",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T23:44:44.270Z",
+    "updatedAt": "2026-12-30T23:14:44.270Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-y2025:catering-craft-practice",
+    "source": "public-classroom",
+    "subjectCode": "FDN",
+    "examBody": "WAEC",
+    "nextPage": 6,
+    "totalHarvested": 25,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T23:47:04.268Z",
+    "updatedAt": "2026-12-30T23:17:04.268Z"
   }
 ]
