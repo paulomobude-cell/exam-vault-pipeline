@@ -1165,10 +1165,10 @@
     "examBody": "NECO",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T14:51:08.178Z"
+    "status": "blocked",
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-30T23:56:00.321Z",
+    "updatedAt": "2026-12-30T15:56:00.321Z"
   },
   {
     "cursorKey": "gh-repo-search:waec-past-questions",
@@ -8328,10 +8328,11 @@
     "examBody": "MULTI",
     "nextPage": 3,
     "totalHarvested": 7,
-    "status": "active",
-    "consecutiveBlocks": 0,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T15:16:12.290Z"
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T16:22:27.986Z",
+    "updatedAt": "2026-12-30T15:52:27.986Z"
   },
   {
     "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -9531,10 +9532,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T15:46:18.980Z",
-    "updatedAt": "2026-12-30T15:16:18.980Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T15:51:38.562Z"
   },
   {
     "cursorKey": "wayback:myschool-phy",
@@ -9604,13 +9605,13 @@
     "source": "public-classroom",
     "subjectCode": "ENG",
     "examBody": "NECO",
-    "nextPage": 1,
-    "totalHarvested": 0,
+    "nextPage": 55,
+    "totalHarvested": 270,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T15:51:01.144Z",
-    "updatedAt": "2026-12-30T15:21:01.144Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-30T17:56:00.213Z",
+    "updatedAt": "2026-12-30T15:56:00.213Z"
   },
   {
     "cursorKey": "global:mmmlu-nigeria:SW_KE:test:1",
@@ -10262,5 +10263,20 @@
     "totalHarvested": 39,
     "status": "completed",
     "updatedAt": "2026-12-30T15:41:07.226Z"
+  },
+  {
+    "cursorKey": "wayback:myschool-bio",
+    "source": "github-datasets",
+    "subjectCode": "BIO",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "zeroYieldPages": 0,
+    "gapStrikes": 0,
+    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T16:22:51.618Z",
+    "updatedAt": "2026-12-30T15:52:51.618Z"
   }
 ]
