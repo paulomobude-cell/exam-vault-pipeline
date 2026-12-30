@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-30T18:38:50.150Z",
-  "totalCanonicalQuestions": 1369686,
-  "captureVerified": 1353731,
+  "auditedAt": "2026-12-30T18:51:20.471Z",
+  "totalCanonicalQuestions": 1369783,
+  "captureVerified": 1353828,
   "missingDiagram": 2512,
   "missingPassage": 281,
   "ocrCorrupted": 12579,
@@ -9,8 +9,8 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "total": 397542,
-      "captureVerified": 396362,
+      "total": 397573,
+      "captureVerified": 396393,
       "missingDiagram": 40,
       "missingPassage": 217,
       "ocrCorrupted": 626,
@@ -72,8 +72,8 @@
     },
     {
       "subjectCode": "SOC",
-      "total": 34489,
-      "captureVerified": 34430,
+      "total": 34525,
+      "captureVerified": 34466,
       "missingDiagram": 4,
       "missingPassage": 1,
       "ocrCorrupted": 48,
@@ -162,8 +162,8 @@
     },
     {
       "subjectCode": "CSC",
-      "total": 11300,
-      "captureVerified": 11174,
+      "total": 11330,
+      "captureVerified": 11204,
       "missingDiagram": 16,
       "missingPassage": 0,
       "ocrCorrupted": 107,

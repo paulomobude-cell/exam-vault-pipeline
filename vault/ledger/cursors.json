@@ -719,8 +719,8 @@
     "nextPage": 4,
     "totalHarvested": 0,
     "status": "blocked",
-    "updatedAt": "2026-12-30T18:07:17.684Z",
-    "nextRetryAfter": "2026-12-30T18:42:16.892Z",
+    "updatedAt": "2026-12-30T18:48:01.246Z",
+    "nextRetryAfter": "2026-12-30T19:22:34.926Z",
     "lastError": "wayback_paused:replay_rate_limited"
   },
   {
@@ -762,11 +762,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "replay_rate_limited",
+    "lastError": "wayback_paused:replay_rate_limited",
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T18:42:16.892Z",
-    "updatedAt": "2026-12-30T18:07:17.674Z"
+    "nextRetryAfter": "2026-12-30T19:22:34.926Z",
+    "updatedAt": "2026-12-30T18:48:01.246Z"
   },
   {
     "cursorKey": "gh:ThinkRight:jamb-insider",
@@ -8360,8 +8360,8 @@
     "status": "blocked",
     "gapStrikes": 1,
     "zeroYieldPages": 1,
-    "updatedAt": "2026-12-30T18:07:17.684Z",
-    "nextRetryAfter": "2026-12-30T18:42:16.892Z",
+    "updatedAt": "2026-12-30T18:48:01.246Z",
+    "nextRetryAfter": "2026-12-30T19:22:34.926Z",
     "lastError": "wayback_paused:replay_rate_limited"
   },
   {
@@ -10278,11 +10278,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+    "lastError": "replay_rate_limited",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-30T18:35:55.305Z",
-    "updatedAt": "2026-12-30T16:35:55.305Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T02:48:01.198Z",
+    "updatedAt": "2026-12-30T18:48:01.198Z"
   },
   {
     "cursorKey": "gh-code-search:ssce-question-options",
@@ -10370,8 +10370,8 @@
     "lastError": "wayback_paused:replay_rate_limited",
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T18:42:16.892Z",
-    "updatedAt": "2026-12-30T18:07:17.684Z"
+    "nextRetryAfter": "2026-12-30T19:22:34.926Z",
+    "updatedAt": "2026-12-30T18:48:01.246Z"
   },
   {
     "cursorKey": "gh-code-search:neco-question-options",
@@ -10812,5 +10812,100 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-30T19:11:43.680Z",
     "updatedAt": "2026-12-30T18:36:45.936Z"
+  },
+  {
+    "cursorKey": "gh-code-search:wassce-question-options",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 2,
+    "totalHarvested": 20,
+    "status": "active",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-30T18:47:27.111Z"
+  },
+  {
+    "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/social-studies-2020.json",
+    "source": "github-datasets",
+    "subjectCode": "SOC",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 40,
+    "status": "completed",
+    "updatedAt": "2026-12-30T18:47:36.316Z"
+  },
+  {
+    "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/social-studies-2024.json",
+    "source": "github-datasets",
+    "subjectCode": "SOC",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 45,
+    "status": "completed",
+    "updatedAt": "2026-12-30T18:47:36.445Z"
+  },
+  {
+    "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/social-studies-2022.json",
+    "source": "github-datasets",
+    "subjectCode": "SOC",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 43,
+    "status": "completed",
+    "updatedAt": "2026-12-30T18:47:36.590Z"
+  },
+  {
+    "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/english-language-2021.json",
+    "source": "github-datasets",
+    "subjectCode": "ENG",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 49,
+    "status": "completed",
+    "updatedAt": "2026-12-30T18:47:42.966Z"
+  },
+  {
+    "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/english-language-2022.json",
+    "source": "github-datasets",
+    "subjectCode": "ENG",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 50,
+    "status": "completed",
+    "updatedAt": "2026-12-30T18:47:43.151Z"
+  },
+  {
+    "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/social-studies-2023.json",
+    "source": "github-datasets",
+    "subjectCode": "SOC",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 44,
+    "status": "completed",
+    "updatedAt": "2026-12-30T18:47:43.321Z"
+  },
+  {
+    "cursorKey": "gh-search:Samkarya/online-exam-questions:nigeria/WASSCE/gsm-repairs/internetConcepts.json",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "WAEC",
+    "nextPage": 1,
+    "totalHarvested": 30,
+    "status": "completed",
+    "updatedAt": "2026-12-30T18:47:43.699Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-theory:literature-in-english",
+    "source": "public-classroom",
+    "subjectCode": "LIT",
+    "examBody": "WAEC",
+    "nextPage": 7,
+    "totalHarvested": 30,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T19:20:36.819Z",
+    "updatedAt": "2026-12-30T18:50:36.819Z"
   }
 ]
