@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:20:55.093Z",
+  "updatedAt": "2026-12-30T19:29:57.373Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -7,15 +7,15 @@
     "withAnswerKey": 1009959,
     "keyConflicts": 110565,
     "missingKey": 360311,
-    "totalAppearances": 1903782,
-    "deduplicatedClonesSaved": 533512,
+    "totalAppearances": 1903807,
+    "deduplicatedClonesSaved": 533537,
     "passages": 173571,
     "diagramAssets": 8461,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462067,
-    "WAEC": 150531,
+    "WAEC": 150556,
     "NECO": 33621,
     "POST_UTME": 1726,
     "MMLU": 270574,
@@ -126,7 +126,7 @@
       "canonical": 18208,
       "withAnswerKey": 16103,
       "keyConflicts": 0,
-      "appearances": 36327
+      "appearances": 36352
     },
     {
       "subjectCode": "ACC",
@@ -990,8 +990,8 @@
       "nextPage": 4,
       "totalHarvested": 0,
       "status": "blocked",
-      "updatedAt": "2026-12-30T18:48:01.246Z",
-      "nextRetryAfter": "2026-12-30T19:22:34.926Z",
+      "updatedAt": "2026-12-30T19:26:59.010Z",
+      "nextRetryAfter": "2026-12-30T19:57:09.673Z",
       "lastError": "wayback_paused:replay_rate_limited"
     },
     {
@@ -1033,11 +1033,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "wayback_paused:replay_rate_limited",
+      "lastError": "replay_rate_limited",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T19:22:34.926Z",
-      "updatedAt": "2026-12-30T18:48:01.246Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T21:26:59.006Z",
+      "updatedAt": "2026-12-30T19:26:59.006Z"
     },
     {
       "cursorKey": "gh:ThinkRight:jamb-insider",
@@ -8631,8 +8631,8 @@
       "status": "blocked",
       "gapStrikes": 1,
       "zeroYieldPages": 1,
-      "updatedAt": "2026-12-30T18:48:01.246Z",
-      "nextRetryAfter": "2026-12-30T19:22:34.926Z",
+      "updatedAt": "2026-12-30T19:26:59.010Z",
+      "nextRetryAfter": "2026-12-30T19:57:09.673Z",
       "lastError": "wayback_paused:replay_rate_limited"
     },
     {
@@ -10641,8 +10641,8 @@
       "lastError": "wayback_paused:replay_rate_limited",
       "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T19:22:34.926Z",
-      "updatedAt": "2026-12-30T18:48:01.246Z"
+      "nextRetryAfter": "2026-12-30T19:57:09.673Z",
+      "updatedAt": "2026-12-30T19:26:59.010Z"
     },
     {
       "cursorKey": "gh-code-search:neco-question-options",
@@ -11091,10 +11091,11 @@
       "examBody": "MULTI",
       "nextPage": 3,
       "totalHarvested": 30,
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T19:14:44.580Z"
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T19:56:49.173Z",
+      "updatedAt": "2026-12-30T19:26:49.173Z"
     },
     {
       "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/social-studies-2020.json",
@@ -11171,13 +11172,13 @@
       "source": "public-classroom",
       "subjectCode": "LIT",
       "examBody": "WAEC",
-      "nextPage": 7,
-      "totalHarvested": 30,
+      "nextPage": 12,
+      "totalHarvested": 55,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T19:20:36.819Z",
-      "updatedAt": "2026-12-30T18:50:36.819Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T21:29:19.144Z",
+      "updatedAt": "2026-12-30T19:29:19.144Z"
     },
     {
       "cursorKey": "gh-code-search:post-utme-options",
@@ -11274,6 +11275,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52822586326_1",
+      "source": "all",
+      "itemsFetched": 25,
+      "newCanonical": 0,
+      "clonesLinked": 25,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T19:29:48.009Z"
+    },
     {
       "runId": "gh_52819691640_1",
       "source": "all",
@@ -11513,16 +11524,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T01:39:43.348Z"
-    },
-    {
-      "runId": "gh_52654173736_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T01:31:24.126Z"
     }
   ]
 }
