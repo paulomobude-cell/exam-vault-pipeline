@@ -11013,9 +11013,9 @@
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-30T22:12:00.652Z",
-    "updatedAt": "2026-12-30T20:12:00.652Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T06:18:06.983Z",
+    "updatedAt": "2026-12-30T22:18:06.983Z"
   },
   {
     "cursorKey": "classroom-archive:waec-theory:commerce",
@@ -11505,11 +11505,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
+    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-30T22:09:35.521Z",
-    "updatedAt": "2026-12-30T21:39:35.528Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T00:18:28.781Z",
+    "updatedAt": "2026-12-30T22:18:28.781Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:government",
@@ -11818,5 +11818,18 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-30T22:32:57.752Z",
     "updatedAt": "2026-12-30T22:02:57.752Z"
+  },
+  {
+    "cursorKey": "classroom-archive:waec-y2025:insurance",
+    "source": "public-classroom",
+    "subjectCode": "COM",
+    "examBody": "WAEC",
+    "nextPage": 11,
+    "totalHarvested": 50,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-30T22:49:33.659Z",
+    "updatedAt": "2026-12-30T22:19:33.659Z"
   }
 ]

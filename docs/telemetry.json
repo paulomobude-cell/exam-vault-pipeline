@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T22:12:34.473Z",
+  "updatedAt": "2026-12-30T22:20:30.716Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370700,
     "withAnswerKey": 1010203,
-    "keyConflicts": 94679,
+    "keyConflicts": 94382,
     "missingKey": 360497,
-    "totalAppearances": 1907929,
-    "deduplicatedClonesSaved": 537229,
+    "totalAppearances": 1907979,
+    "deduplicatedClonesSaved": 537279,
     "passages": 173571,
     "diagramAssets": 8477,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462227,
-    "WAEC": 154493,
+    "WAEC": 154543,
     "NECO": 33621,
     "POST_UTME": 1751,
     "MMLU": 270574,
@@ -119,7 +119,7 @@
       "canonical": 19103,
       "withAnswerKey": 16465,
       "keyConflicts": 0,
-      "appearances": 39222
+      "appearances": 39272
     },
     {
       "subjectCode": "LIT",
@@ -11284,9 +11284,9 @@
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T22:12:00.652Z",
-      "updatedAt": "2026-12-30T20:12:00.652Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T06:18:06.983Z",
+      "updatedAt": "2026-12-30T22:18:06.983Z"
     },
     {
       "cursorKey": "classroom-archive:waec-theory:commerce",
@@ -11776,11 +11776,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T22:09:35.521Z",
-      "updatedAt": "2026-12-30T21:39:35.528Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T00:18:28.781Z",
+      "updatedAt": "2026-12-30T22:18:28.781Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:government",
@@ -12089,9 +12089,32 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T22:32:57.752Z",
       "updatedAt": "2026-12-30T22:02:57.752Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-y2025:insurance",
+      "source": "public-classroom",
+      "subjectCode": "COM",
+      "examBody": "WAEC",
+      "nextPage": 11,
+      "totalHarvested": 50,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T22:49:33.659Z",
+      "updatedAt": "2026-12-30T22:19:33.659Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52850797696_1",
+      "source": "all",
+      "itemsFetched": 50,
+      "newCanonical": 0,
+      "clonesLinked": 50,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T22:20:15.043Z"
+    },
     {
       "runId": "gh_52849460016_1",
       "source": "all",
@@ -12331,16 +12354,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T17:55:51.004Z"
-    },
-    {
-      "runId": "gh_52801358081_1",
-      "source": "all",
-      "itemsFetched": 50,
-      "newCanonical": 0,
-      "clonesLinked": 50,
-      "keyConflicts": 1,
-      "status": "continuing",
-      "timestamp": "2026-12-30T17:36:51.402Z"
     }
   ]
 }
