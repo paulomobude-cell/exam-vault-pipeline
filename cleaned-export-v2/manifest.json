@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 25077,
-    "remainingToLabelObj": 136369,
+    "manuallyLabeledObj": 25127,
+    "remainingToLabelObj": 136319,
     "wrongSubjectFlags": 840,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 25174,
-    "remainingToLabelTotal": 144016,
+    "manuallyLabeledTotal": 25224,
+    "remainingToLabelTotal": 143966,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -201,12 +201,12 @@
         "batches/LIT-batch-005.json"
       ],
       "brokenQuarantined": 7,
-      "manuallyLabeledObj": 0,
-      "remainingToLabelObj": 8196,
+      "manuallyLabeledObj": 50,
+      "remainingToLabelObj": 8146,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 1050,
-      "manuallyLabeledTotal": 0,
-      "remainingToLabelTotal": 9246
+      "manuallyLabeledTotal": 50,
+      "remainingToLabelTotal": 9196
     },
     {
       "subjectCode": "COM",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-30T19:55:26.852777+00:00"
+  "updatedAt": "2026-12-30T19:57:58.704639+00:00"
 }
