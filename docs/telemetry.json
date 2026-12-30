@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T22:20:30.716Z",
+  "updatedAt": "2026-12-30T22:29:19.216Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370700,
     "withAnswerKey": 1010203,
-    "keyConflicts": 94382,
+    "keyConflicts": 94258,
     "missingKey": 360497,
     "totalAppearances": 1907979,
     "deduplicatedClonesSaved": 537279,
@@ -11191,9 +11191,9 @@
       "totalHarvested": 2,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T22:26:04.825Z",
-      "updatedAt": "2026-12-30T21:56:04.825Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T00:26:14.255Z",
+      "updatedAt": "2026-12-30T22:26:14.255Z"
     },
     {
       "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/integrated-science-2020.json",
@@ -11311,9 +11311,9 @@
       "gapStrikes": 0,
       "lastError": "replay_rate_limited",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T22:23:44.386Z",
-      "updatedAt": "2026-12-30T20:23:44.386Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T06:26:22.708Z",
+      "updatedAt": "2026-12-30T22:26:22.708Z"
     },
     {
       "cursorKey": "classroom-archive:waec-theory:accounts-principles-of-accounts",
@@ -11878,10 +11878,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T22:17:29.026Z",
-      "updatedAt": "2026-12-30T21:47:29.026Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T22:25:24.568Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
@@ -11912,11 +11912,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+      "lastError": "wayback_paused:replay_rate_limited",
       "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T22:18:06.854Z",
-      "updatedAt": "2026-12-30T21:48:06.854Z"
+      "nextRetryAfter": "2026-12-30T22:57:42.052Z",
+      "updatedAt": "2026-12-30T22:26:22.714Z"
     },
     {
       "cursorKey": "wayback:assure-ng",
@@ -12102,9 +12102,32 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T22:49:33.659Z",
       "updatedAt": "2026-12-30T22:19:33.659Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-y2025:yoruba",
+      "source": "public-classroom",
+      "subjectCode": "YOR",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T22:58:24.986Z",
+      "updatedAt": "2026-12-30T22:28:24.986Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52852074969_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T22:29:04.176Z"
+    },
     {
       "runId": "gh_52850797696_1",
       "source": "all",
@@ -12344,16 +12367,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T18:14:26.607Z"
-    },
-    {
-      "runId": "gh_52804332017_1",
-      "source": "all",
-      "itemsFetched": 1149,
-      "newCanonical": 19,
-      "clonesLinked": 1130,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T17:55:51.004Z"
     }
   ]
 }
