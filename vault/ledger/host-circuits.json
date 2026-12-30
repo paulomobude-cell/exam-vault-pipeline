@@ -2,11 +2,11 @@
   "myschool.ng": {
     "host": "myschool.ng",
     "consecutiveWafBlocks": 1,
-    "totalWafBlocks": 11,
-    "openUntilEpochMs": 1798602975023,
-    "updatedAt": "2026-12-30T03:24:16.214Z",
+    "totalWafBlocks": 12,
+    "openUntilEpochMs": 1798631097765,
+    "updatedAt": "2026-12-30T11:13:42.928Z",
     "lastStatus": 403,
-    "lastReason": "tripped_after_2_blocks"
+    "lastReason": "tripped_after_4_blocks"
   },
   "web.archive.org": {
     "host": "web.archive.org",
@@ -17,12 +17,21 @@
     "lastStatus": 429,
     "lastReason": "replay_429"
   },
+  "www.assure.ng": {
+    "host": "www.assure.ng",
+    "consecutiveWafBlocks": 0,
+    "totalWafBlocks": 0,
+    "openUntilEpochMs": 0,
+    "updatedAt": "2026-12-30T11:16:28.533Z",
+    "lastStatus": 200,
+    "lastReason": "ok"
+  },
   "www.waeconline.org.ng": {
     "host": "www.waeconline.org.ng",
     "consecutiveWafBlocks": 0,
     "totalWafBlocks": 0,
     "openUntilEpochMs": 0,
-    "updatedAt": "2026-12-30T03:42:26.912Z",
+    "updatedAt": "2026-12-30T11:12:37.777Z",
     "lastStatus": 200,
     "lastReason": "ok"
   }

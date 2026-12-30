@@ -1,8 +1,8 @@
 {
-  "auditedAt": "2026-12-30T03:43:24.470Z",
-  "totalCanonicalQuestions": 1237476,
-  "captureVerified": 1224655,
-  "missingDiagram": 2418,
+  "auditedAt": "2026-12-30T11:16:57.874Z",
+  "totalCanonicalQuestions": 1237504,
+  "captureVerified": 1224682,
+  "missingDiagram": 2419,
   "missingPassage": 260,
   "ocrCorrupted": 9612,
   "incompleteOptions": 531,
@@ -189,9 +189,9 @@
     },
     {
       "subjectCode": "CIV",
-      "total": 3920,
-      "captureVerified": 3916,
-      "missingDiagram": 4,
+      "total": 3948,
+      "captureVerified": 3943,
+      "missingDiagram": 5,
       "missingPassage": 0,
       "ocrCorrupted": 0,
       "incompleteOptions": 0

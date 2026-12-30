@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T03:43:39.376Z",
+  "updatedAt": "2026-12-30T11:17:10.599Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1237476,
-    "withAnswerKey": 880559,
-    "keyConflicts": 105635,
-    "missingKey": 356917,
-    "totalAppearances": 1709034,
-    "deduplicatedClonesSaved": 471558,
+    "canonicalQuestions": 1237504,
+    "withAnswerKey": 880578,
+    "keyConflicts": 105645,
+    "missingKey": 356926,
+    "totalAppearances": 1709340,
+    "deduplicatedClonesSaved": 471836,
     "passages": 173571,
-    "diagramAssets": 8451,
+    "diagramAssets": 8453,
     "sqlBatchFiles": 333
   },
   "byExamBody": {
     "JAMB": 424067,
-    "WAEC": 146623,
+    "WAEC": 146929,
     "NECO": 31697,
     "POST_UTME": 1726,
     "MMLU": 131454,
@@ -145,7 +145,7 @@
       "canonical": 15725,
       "withAnswerKey": 1317,
       "keyConflicts": 0,
-      "appearances": 17127
+      "appearances": 17327
     },
     {
       "subjectCode": "HIS",
@@ -170,10 +170,10 @@
     },
     {
       "subjectCode": "CIV",
-      "canonical": 3920,
-      "withAnswerKey": 2952,
+      "canonical": 3948,
+      "withAnswerKey": 2971,
       "keyConflicts": 0,
-      "appearances": 7090
+      "appearances": 7196
     },
     {
       "subjectCode": "SOC",
@@ -725,10 +725,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
-      "updatedAt": "2026-12-29T09:26:12.705Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T11:46:15.796Z",
+      "updatedAt": "2026-12-30T11:16:15.796Z"
     },
     {
       "cursorKey": "assure:neco",
@@ -737,10 +737,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
-      "updatedAt": "2026-12-29T09:26:12.705Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T11:46:28.548Z",
+      "updatedAt": "2026-12-30T11:16:28.548Z"
     },
     {
       "cursorKey": "assure:jamb",
@@ -821,10 +821,10 @@
       "examBody": "POST_UTME",
       "nextPage": 2,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
-      "updatedAt": "2026-12-29T09:26:12.705Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T11:43:55.013Z",
+      "updatedAt": "2026-12-30T11:13:55.013Z"
     },
     {
       "cursorKey": "myschoolgist:jamb-questions",
@@ -833,10 +833,10 @@
       "examBody": "JAMB",
       "nextPage": 2,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
-      "updatedAt": "2026-12-29T09:26:12.705Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T11:44:37.312Z",
+      "updatedAt": "2026-12-30T11:14:37.312Z"
     },
     {
       "cursorKey": "myschoolgist:waec-questions",
@@ -845,10 +845,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-30T09:26:12.704Z",
-      "updatedAt": "2026-12-29T09:26:12.705Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T11:45:18.468Z",
+      "updatedAt": "2026-12-30T11:15:18.468Z"
     },
     {
       "cursorKey": "gh-tree:sam-oye-json:__ALL__",
@@ -1168,7 +1168,7 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
+      "status": "blocked",
       "consecutiveBlocks": 3,
       "nextRetryAfter": "2026-12-30T12:06:03.385Z",
       "updatedAt": "2026-12-29T12:06:03.385Z"
@@ -1362,7 +1362,7 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
+      "status": "blocked",
       "consecutiveBlocks": 3,
       "nextRetryAfter": "2026-12-30T13:49:59.654Z",
       "updatedAt": "2026-12-29T13:49:59.654Z"
@@ -1424,7 +1424,7 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
+      "status": "blocked",
       "consecutiveBlocks": 3,
       "nextRetryAfter": "2026-12-30T13:54:35.172Z",
       "updatedAt": "2026-12-29T13:54:35.172Z"
@@ -1496,7 +1496,7 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
+      "status": "blocked",
       "consecutiveBlocks": 3,
       "nextRetryAfter": "2026-12-30T13:58:46.147Z",
       "updatedAt": "2026-12-29T13:58:46.147Z"
@@ -6586,10 +6586,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T03:33:42.588Z"
+      "updatedAt": "2026-12-30T11:12:49.077Z"
     },
     {
       "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6598,10 +6598,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T03:33:42.588Z"
+      "updatedAt": "2026-12-30T11:12:50.302Z"
     },
     {
       "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7450,10 +7450,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T03:33:42.588Z"
+      "updatedAt": "2026-12-30T11:12:51.547Z"
     },
     {
       "cursorKey": "classroom-api:english-language:y2026",
@@ -8808,10 +8808,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T03:33:42.588Z"
+      "updatedAt": "2026-12-30T11:12:45.311Z"
     },
     {
       "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8820,10 +8820,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T03:33:42.588Z"
+      "updatedAt": "2026-12-30T11:12:46.573Z"
     },
     {
       "cursorKey": "classroom-api-v2:home-management:full",
@@ -8832,10 +8832,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T03:33:42.588Z"
+      "updatedAt": "2026-12-30T11:12:47.819Z"
     },
     {
       "cursorKey": "classroom-api:chemistry:y2026",
@@ -9832,27 +9832,49 @@
       "source": "public-classroom",
       "subjectCode": "CIV",
       "examBody": "JAMB",
-      "nextPage": 123,
-      "totalHarvested": 610,
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T05:24:16.219Z",
-      "updatedAt": "2026-12-30T03:24:16.219Z"
+      "nextPage": 144,
+      "totalHarvested": 716,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T11:13:33.259Z"
     },
     {
       "cursorKey": "classroom-api:further-mathematics:y2026",
       "source": "public-classroom",
       "subjectCode": "FUR_MTH",
       "examBody": "JAMB",
+      "nextPage": 41,
+      "totalHarvested": 200,
+      "status": "blocked",
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T13:13:42.523Z",
+      "updatedAt": "2026-12-30T11:13:42.523Z"
+    },
+    {
+      "cursorKey": "classroom-api:islamic-religious-knowledge-irk:y2026",
+      "source": "public-classroom",
+      "subjectCode": "IRS",
+      "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T01:51:39.007Z",
-      "updatedAt": "2026-12-30T03:22:32.127Z"
+      "nextRetryAfter": "2026-12-30T11:43:43.740Z",
+      "updatedAt": "2026-12-30T11:13:43.740Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52736749440_1",
+      "source": "all",
+      "itemsFetched": 306,
+      "newCanonical": 28,
+      "clonesLinked": 278,
+      "keyConflicts": 10,
+      "status": "continuing",
+      "timestamp": "2026-12-30T11:16:57.883Z"
+    },
     {
       "runId": "gh_52672256575_1",
       "source": "all",
@@ -10092,16 +10114,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-29T19:31:59.986Z"
-    },
-    {
-      "runId": "gh_52595571898_1",
-      "source": "all",
-      "itemsFetched": 26208,
-      "newCanonical": 25764,
-      "clonesLinked": 444,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T19:26:47.591Z"
     }
   ]
 }
