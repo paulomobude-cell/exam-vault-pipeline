@@ -1,5 +1,15 @@
 [
   {
+    "runId": "gh_52789006022_1",
+    "source": "all",
+    "itemsFetched": 45,
+    "newCanonical": 0,
+    "clonesLinked": 45,
+    "keyConflicts": 5,
+    "status": "continuing",
+    "timestamp": "2026-12-30T16:25:04.074Z"
+  },
+  {
     "runId": "gh_52786242535_1",
     "source": "all",
     "itemsFetched": 297,
@@ -988,15 +998,5 @@
     "keyConflicts": 0,
     "status": "continuing",
     "timestamp": "2026-12-29T07:29:13.327Z"
-  },
-  {
-    "runId": "gh_52462801600_1",
-    "source": "github-datasets",
-    "itemsFetched": 0,
-    "newCanonical": 0,
-    "clonesLinked": 0,
-    "keyConflicts": 0,
-    "status": "standby_cooldown",
-    "timestamp": "2026-12-29T06:20:39.186Z"
   }
 ]

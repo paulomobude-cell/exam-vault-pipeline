@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T16:11:55.844Z",
+  "updatedAt": "2026-12-30T16:25:15.787Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1369653,
     "withAnswerKey": 1009544,
-    "keyConflicts": 115169,
+    "keyConflicts": 115174,
     "missingKey": 360109,
-    "totalAppearances": 1899728,
-    "deduplicatedClonesSaved": 530075,
+    "totalAppearances": 1899773,
+    "deduplicatedClonesSaved": 530120,
     "passages": 173571,
     "diagramAssets": 8454,
     "sqlBatchFiles": 368
@@ -16,7 +16,7 @@
   "byExamBody": {
     "JAMB": 461767,
     "WAEC": 146929,
-    "NECO": 33469,
+    "NECO": 33514,
     "POST_UTME": 1726,
     "MMLU": 270574,
     "A_LEVEL": 468,
@@ -91,7 +91,7 @@
       "canonical": 26009,
       "withAnswerKey": 24023,
       "keyConflicts": 0,
-      "appearances": 54961
+      "appearances": 55006
     },
     {
       "subjectCode": "CRS",
@@ -9805,10 +9805,11 @@
       "examBody": "MULTI",
       "nextPage": 2,
       "totalHarvested": 2,
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T16:06:44.968Z"
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T16:51:53.543Z",
+      "updatedAt": "2026-12-30T16:21:53.543Z"
     },
     {
       "cursorKey": "wayback:myschool-phy",
@@ -9819,11 +9820,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_http_503",
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T16:17:28.577Z",
-      "updatedAt": "2026-12-30T15:16:27.241Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T18:22:17.730Z",
+      "updatedAt": "2026-12-30T16:22:17.730Z"
     },
     {
       "cursorKey": "classroom-archive:neco:hausa",
@@ -10089,13 +10090,13 @@
       "source": "public-classroom",
       "subjectCode": "ECO",
       "examBody": "NECO",
-      "nextPage": 38,
-      "totalHarvested": 185,
+      "nextPage": 47,
+      "totalHarvested": 230,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T16:10:28.053Z",
-      "updatedAt": "2026-12-30T15:40:28.053Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T18:24:38.306Z",
+      "updatedAt": "2026-12-30T16:24:38.306Z"
     },
     {
       "cursorKey": "global:global-mmlu-africa:ny:test:3",
@@ -10605,6 +10606,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52789006022_1",
+      "source": "all",
+      "itemsFetched": 45,
+      "newCanonical": 0,
+      "clonesLinked": 45,
+      "keyConflicts": 5,
+      "status": "continuing",
+      "timestamp": "2026-12-30T16:25:04.074Z"
+    },
+    {
       "runId": "gh_52786242535_1",
       "source": "all",
       "itemsFetched": 297,
@@ -10843,16 +10854,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-29T23:05:38.548Z"
-    },
-    {
-      "runId": "gh_52630784099_1",
-      "source": "all",
-      "itemsFetched": 268,
-      "newCanonical": 51,
-      "clonesLinked": 207,
-      "keyConflicts": 43,
-      "status": "continuing",
-      "timestamp": "2026-12-29T22:57:05.217Z"
     }
   ]
 }
