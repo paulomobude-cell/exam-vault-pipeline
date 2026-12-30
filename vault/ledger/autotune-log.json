@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-30T21:25:18.270Z",
+    "changes": [
+      "Hunted 5 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode).",
+      "Unlocked 5 cooled-down cursor(s) & rotated UA to #3."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-30T21:25:18.270Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 3,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Hunted 5 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode). | Unlocked 5 cooled-down cursor(s) & rotated UA to #3."
+    }
+  },
+  {
     "timestamp": "2026-12-30T21:16:31.102Z",
     "changes": [
       "Hunted 11 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4,geonode).",
@@ -2821,37 +2860,6 @@
         "public-classroom"
       ],
       "lastTuningAction": "Compacted cursor ledger (-459 completed/banned entries)."
-    }
-  },
-  {
-    "timestamp": "2026-12-29T09:31:58.420Z",
-    "changes": [
-      "Compacted cursor ledger (-36 completed/banned entries)."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-29T09:31:58.420Z",
-      "cleanRevision": "3.8.0-clean-diagrams-phy",
-      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 1,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "github-datasets",
-        "wp-portals",
-        "passnownow",
-        "myschoolgist",
-        "assure",
-        "public-classroom"
-      ],
-      "lastTuningAction": "Compacted cursor ledger (-36 completed/banned entries)."
     }
   }
 ]

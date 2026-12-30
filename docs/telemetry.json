@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T21:19:52.972Z",
+  "updatedAt": "2026-12-30T21:33:22.556Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1370482,
-    "withAnswerKey": 1010007,
-    "keyConflicts": 96967,
-    "missingKey": 360475,
-    "totalAppearances": 1906894,
-    "deduplicatedClonesSaved": 536412,
+    "canonicalQuestions": 1370500,
+    "withAnswerKey": 1010015,
+    "keyConflicts": 96261,
+    "missingKey": 360485,
+    "totalAppearances": 1907092,
+    "deduplicatedClonesSaved": 536592,
     "passages": 173571,
     "diagramAssets": 8473,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462067,
-    "WAEC": 153643,
+    "WAEC": 153841,
     "NECO": 33621,
     "POST_UTME": 1726,
     "MMLU": 270574,
@@ -81,17 +81,17 @@
     },
     {
       "subjectCode": "GOV",
-      "canonical": 44391,
+      "canonical": 44401,
       "withAnswerKey": 41588,
       "keyConflicts": 0,
-      "appearances": 80727
+      "appearances": 80790
     },
     {
       "subjectCode": "ECO",
-      "canonical": 26018,
-      "withAnswerKey": 24024,
+      "canonical": 26026,
+      "withAnswerKey": 24032,
       "keyConflicts": 0,
-      "appearances": 55468
+      "appearances": 55493
     },
     {
       "subjectCode": "CRS",
@@ -133,7 +133,7 @@
       "canonical": 16478,
       "withAnswerKey": 15660,
       "keyConflicts": 0,
-      "appearances": 31257
+      "appearances": 31367
     },
     {
       "subjectCode": "PHE",
@@ -8634,9 +8634,9 @@
       "status": "blocked",
       "gapStrikes": 1,
       "zeroYieldPages": 1,
-      "updatedAt": "2026-12-30T20:48:05.106Z",
-      "nextRetryAfter": "2026-12-30T21:20:10.333Z",
-      "lastError": "wayback_paused:replay_rate_limited"
+      "updatedAt": "2026-12-30T21:25:41.944Z",
+      "nextRetryAfter": "2026-12-30T21:55:41.938Z",
+      "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout"
     },
     {
       "cursorKey": "classroom-api-v2:hausa:full",
@@ -10641,11 +10641,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "wayback_paused:replay_rate_limited",
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T21:20:10.333Z",
-      "updatedAt": "2026-12-30T20:48:05.106Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T23:25:41.938Z",
+      "updatedAt": "2026-12-30T21:25:41.938Z"
     },
     {
       "cursorKey": "gh-code-search:neco-question-options",
@@ -11064,13 +11064,12 @@
       "source": "public-classroom",
       "subjectCode": "GOV",
       "examBody": "WAEC",
-      "nextPage": 70,
-      "totalHarvested": 345,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T21:19:50.023Z",
-      "updatedAt": "2026-12-30T19:19:50.023Z"
+      "nextPage": 82,
+      "totalHarvested": 408,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T21:28:51.459Z"
     },
     {
       "cursorKey": "wayback:myschool-acc",
@@ -11390,11 +11389,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "wayback_paused:replay_rate_limited",
+      "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T21:20:10.333Z",
-      "updatedAt": "2026-12-30T20:48:05.106Z"
+      "nextRetryAfter": "2026-12-30T21:55:41.938Z",
+      "updatedAt": "2026-12-30T21:25:41.944Z"
     },
     {
       "cursorKey": "classroom-archive:waec-theory:geography",
@@ -11761,13 +11760,12 @@
       "source": "public-classroom",
       "subjectCode": "ECO",
       "examBody": "WAEC",
-      "nextPage": 6,
-      "totalHarvested": 25,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T21:21:50.461Z",
-      "updatedAt": "2026-12-30T20:51:50.461Z"
+      "nextPage": 12,
+      "totalHarvested": 58,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T21:30:05.598Z"
     },
     {
       "cursorKey": "wayback:nigerianscholars-pq",
@@ -11830,10 +11828,11 @@
       "examBody": "MULTI",
       "nextPage": 2,
       "totalHarvested": 2,
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T21:16:33.425Z"
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T21:55:19.474Z",
+      "updatedAt": "2026-12-30T21:25:19.474Z"
     },
     {
       "cursorKey": "gh-code-search:waec-question-csv",
@@ -11860,9 +11859,32 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T21:48:54.756Z",
       "updatedAt": "2026-12-30T21:18:54.756Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-y2025:accounts-principles-of-accounts",
+      "source": "public-classroom",
+      "subjectCode": "ACC",
+      "examBody": "WAEC",
+      "nextPage": 23,
+      "totalHarvested": 110,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T22:02:47.726Z",
+      "updatedAt": "2026-12-30T21:32:47.726Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52842399819_1",
+      "source": "all",
+      "itemsFetched": 206,
+      "newCanonical": 18,
+      "clonesLinked": 180,
+      "keyConflicts": 21,
+      "status": "continuing",
+      "timestamp": "2026-12-30T21:33:13.144Z"
+    },
     {
       "runId": "gh_52840820781_1",
       "source": "all",
@@ -12102,16 +12124,6 @@
       "keyConflicts": 5,
       "status": "continuing",
       "timestamp": "2026-12-30T16:25:04.074Z"
-    },
-    {
-      "runId": "gh_52786242535_1",
-      "source": "all",
-      "itemsFetched": 297,
-      "newCanonical": 2,
-      "clonesLinked": 295,
-      "keyConflicts": 23,
-      "status": "continuing",
-      "timestamp": "2026-12-30T16:11:38.266Z"
     }
   ]
 }
