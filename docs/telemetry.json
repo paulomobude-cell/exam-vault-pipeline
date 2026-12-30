@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-30T00:42:31.332Z",
+  "updatedAt": "2026-12-30T00:51:26.529Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1090724,
+    "canonicalQuestions": 1128730,
     "withAnswerKey": 880558,
     "keyConflicts": 107961,
-    "missingKey": 210166,
-    "totalAppearances": 1538714,
-    "deduplicatedClonesSaved": 447990,
-    "passages": 148050,
+    "missingKey": 248172,
+    "totalAppearances": 1593714,
+    "deduplicatedClonesSaved": 464984,
+    "passages": 151615,
     "diagramAssets": 8451,
-    "sqlBatchFiles": 306
+    "sqlBatchFiles": 313
   },
   "byExamBody": {
     "JAMB": 424037,
@@ -20,7 +20,7 @@
     "POST_UTME": 1726,
     "MMLU": 131454,
     "A_LEVEL": 468,
-    "RACE": 161864,
+    "RACE": 216864,
     "BECE": 1570,
     "SCIQ": 13679,
     "ARC": 23708,
@@ -37,10 +37,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 250114,
+      "canonical": 288120,
       "withAnswerKey": 222967,
       "keyConflicts": 0,
-      "appearances": 323956
+      "appearances": 378956
     },
     {
       "subjectCode": "BIO",
@@ -6586,10 +6586,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:41:19.917Z"
+      "updatedAt": "2026-12-30T00:50:02.084Z"
     },
     {
       "cursorKey": "classroom-api:food-and-nutrition:y2026",
@@ -6598,10 +6598,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:41:21.151Z"
+      "updatedAt": "2026-12-30T00:50:02.084Z"
     },
     {
       "cursorKey": "hf:asogwa001:nigerian-national-exams-pq:v1",
@@ -7450,10 +7450,10 @@
       "examBody": "JAMB",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:41:22.399Z"
+      "updatedAt": "2026-12-30T00:50:02.084Z"
     },
     {
       "cursorKey": "classroom-api:english-language:y2026",
@@ -8808,10 +8808,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:41:16.191Z"
+      "updatedAt": "2026-12-30T00:50:02.084Z"
     },
     {
       "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8820,10 +8820,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:41:17.411Z"
+      "updatedAt": "2026-12-30T00:50:02.084Z"
     },
     {
       "cursorKey": "classroom-api-v2:home-management:full",
@@ -8832,10 +8832,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "completed",
+      "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T00:41:18.631Z"
+      "updatedAt": "2026-12-30T00:50:02.084Z"
     },
     {
       "cursorKey": "classroom-api:chemistry:y2026",
@@ -9724,10 +9724,10 @@
       "source": "global-exams",
       "subjectCode": "MULTI",
       "examBody": "RACE",
-      "nextPage": 3,
-      "totalHarvested": 9999,
+      "nextPage": 14,
+      "totalHarvested": 64999,
       "status": "active",
-      "updatedAt": "2026-12-30T00:41:05.800Z"
+      "updatedAt": "2026-12-30T00:50:32.555Z"
     },
     {
       "cursorKey": "classroom-api:accounts-principles-of-accounts:y2026",
@@ -9779,6 +9779,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52648439452_1",
+      "source": "all",
+      "itemsFetched": 55000,
+      "newCanonical": 38006,
+      "clonesLinked": 16994,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T00:51:15.690Z"
+    },
     {
       "runId": "gh_52646970726_1",
       "source": "all",
@@ -10018,16 +10028,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-29T17:42:59.152Z"
-    },
-    {
-      "runId": "gh_52575737145_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-29T17:34:52.498Z"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T00:40:09.602Z",
+  "updatedAt": "2026-12-30T00:50:02.086Z",
   "cleanRevision": "3.8.0-clean-diagrams-phy",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 0,
+  "userAgentIndex": 1,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
