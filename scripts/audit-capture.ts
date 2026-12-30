@@ -34,10 +34,17 @@ const DIAGRAM_REF_REGEX =
   /\b(?:diagram|figure|fig\.?|graph|chart|circuit|map|sketch|illustration|micrograph|histogram|waveform|spectrum|vector\s+diagram)\b.*\b(?:above|below|shown|illustrated|drawn|depicted|given)\b|\b(?:above|below)\s+(?:illustrates|shows|depicts|represents)\b|\blabelled\s+(?:I|II|III|IV|V|P|Q|R|S|X|Y|Z)\b/i;
 
 const PASSAGE_REF_REGEX =
-  /\b(?:in\s+the\s+passage|according\s+to\s+the\s+passage|read\s+the\s+passage|numbered\s+gap|gap\s+\d+|extract\s+above|comprehension)\b/i;
+  /\b(?:in\s+the\s+passage|according\s+to\s+the\s+passage|read\s+the\s+passage|from\s+the\s+passage|based\s+on\s+the\s+passage|numbered\s+gap|gap\s+\d+|extract\s+above)\b/i;
 
+// Note: `${}^{2}` / `${}_{17}` are valid OCR'd LaTeX nuclear/chemistry notations, not corruption.
 const OCR_CORRUPT_REGEX =
-  /\*{2,}\s*incomplete\b|\bextbf\{|\bextit\{|\$\{\}\^|\b[a-z]+_[a-z]+_\{\s*\}/i;
+  /\*{2,}\s*incomplete\b|\bextbf\{|\bextit\{|\b[a-z]+_[a-z]+_\{\s*\}/i;
+
+// A TeX math span is a $...$ pair (including multi-line \\begin{array} blocks).
+// Standalone '$' (currency: $21, L$ 329,600, 'below $ Cash book balance') is not a math delimiter.
+const MATH_SPAN_REGEX = /\$[^$]{1,5000}\$/g;
+const UNMATCHED_MATH_OPENER_REGEX = /(?<!\\)\$\s*(?:\\[A-Za-z]|\{)/;
+const UNMATCHED_MATH_CLOSER_REGEX = /(?:\}|\\[A-Za-z])\s*(?<!\\)\$/;
 
 async function readJsonl<T>(filePath: string): Promise<T[]> {
   if (!fsSync.existsSync(filePath)) return [];
@@ -51,8 +58,10 @@ async function readJsonl<T>(filePath: string): Promise<T[]> {
 }
 
 function hasBalancedMathDelimiters(text: string): boolean {
-  const dollars = (text.match(/(?<!\\)\$/g) ?? []).length;
-  if (dollars % 2 !== 0) return false;
+  const nonMathText = text.replace(MATH_SPAN_REGEX, " ");
+  if (UNMATCHED_MATH_OPENER_REGEX.test(nonMathText) || UNMATCHED_MATH_CLOSER_REGEX.test(nonMathText)) {
+    return false;
+  }
   let depth = 0;
   for (let i = 0; i < text.length; i++) {
     if (text[i] === "{" && text[i - 1] !== "\\") depth++;
@@ -78,9 +87,11 @@ export function classifyQuestionCapture(
 
   if (q.paperType === "OBJ") {
     if (opts.length < 2) return "incomplete_options";
-    const normOpts = opts.map((o) => o.textMd.toLowerCase().replace(/\s+/g, " ").trim());
+    // Case-sensitive comparison preserves meaningful genotype (TT/Tt/tt) and
+    // phonetic-stress (CAL-cu-la-tor vs cal-cu-LA-tor) distinctions.
+    const normOpts = opts.map((o) => o.textMd.replace(/\s+/g, " ").trim());
     const uniqueOpts = new Set(normOpts);
-    if (opts.length >= 4 && uniqueOpts.size <= 2) return "incomplete_options";
+    if (opts.length >= 4 && uniqueOpts.size < 4) return "incomplete_options";
   }
 
   if (DIAGRAM_REF_REGEX.test(stem)) {

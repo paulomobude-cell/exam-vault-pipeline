@@ -1158,8 +1158,6 @@ Persia was ruled by one man. In Athens, however, all citizens helped to rule. Em
 The Athenian army attacked and Greek citizens fought bravely. The power of the mighty Persians was offset by the love that the Athenians had for their city. Athenians defeated the Persians in both archery and combat. Greek soldiers seized Persian ships and burned them and the Persians fled in terror. Herodotus, a famous historian, reports that 6400 Persians died, compared to only 192 Athenians. Darius took drastic steps to __________ the rebellious Athenians.', '[{"key":"A","textMd":"weaken"},{"key":"B","textMd":"destroy"},{"key":"C","textMd":"calm"},{"key":"D","textMd":"irritate"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:19:06.889Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cda4cde0-ce2', 'q_eng_79d3721b-64d', 'JAMB', 'MAIN', '', '', 2023, 221, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2111cf62-b7a', 'q_eng_79d3721b-64d', 'JAMB', 'MAIN', '', '', 2023, 222, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1c772449-b65', 'ENG', 'OBJ', NULL, NULL, 'What sort of life, according to the passage, will drive people like aimless sheep back to cave dwelling?', '[{"key":"A","textMd":"life without hope"},{"key":"B","textMd":"life without risks"},{"key":"C","textMd":"life without ambition"},{"key":"D","textMd":"life without science and technology"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:19:06.891Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b87e4ce2-274', 'q_eng_1c772449-b65', 'JAMB', 'MAIN', '', '', 2023, 223, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b048298a-408', 'q_eng_4e5de54f-6ea', 'JAMB', 'MAIN', '', '', 2023, 224, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7d1f48d9-8aa', 'q_eng_15dc1092-8df', 'JAMB', 'MAIN', '', '', 2024, 1, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf3b0c96-174', 'q_eng_bdb06347-8f3', 'JAMB', 'MAIN', '', '', 2024, 2, 'A');
@@ -1205,8 +1203,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9504c832-b0b', 'ENG', 'OBJ', NULL, NULL, 'Agriculture remains a fundamental pillar of economic stability in many developing nations. Despite technological advancements, the sector is characterized by outdated practices, which hamper productivity. Governments in these regions often neglect agricultural reforms, focusing more on industrialization. Consequently, food security issues persist, leaving many countries dependent on imports. Experts argue that revitalizing the sector requires a multi-faceted approach, balancing modernization with sustainability.
 The passage recommends that agricultural development should be based on', '[{"key":"A","textMd":"mix of approaches"},{"key":"B","textMd":"Modernization alone"},{"key":"C","textMd":"Sustainability only"},{"key":"D","textMd":"Globalization alone"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:19:06.895Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c52b9771-fbe', 'q_eng_9504c832-b0b', 'JAMB', 'MAIN', '', '', 2024, 18, 'A');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_2e633a27-82b', 'ENG', 'OBJ', NULL, NULL, 'Another word for the word *destined* according to the passage would be', '[{"key":"A","textMd":"desired"},{"key":"B","textMd":"stage managed"},{"key":"C","textMd":"predetermined"},{"key":"D","textMd":"assumed"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:19:06.896Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a2b22ca2-eb8', 'q_eng_2e633a27-82b', 'JAMB', 'MAIN', '', '', 2024, 19, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_115196ed-bc4', 'q_eng_81cbbe82-399', 'JAMB', 'MAIN', '', '', 2024, 20, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd0e17c2-6e2', 'q_eng_fd731c75-ee4', 'JAMB', 'MAIN', '', '', 2024, 21, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7e9f9807-b8a', 'q_eng_c7b1a5ec-9b6', 'JAMB', 'MAIN', '', '', 2024, 22, 'C');
@@ -4383,16 +4379,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  
  Mark', '[{"key":"A","textMd":"There is"},{"key":"B","textMd":"There are"},{"key":"C","textMd":"There have being"},{"key":"D","textMd":"There were"}]', '', '', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:19:21.956Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a16cbcf2-911', 'q_eng_819e9f66-f79', 'WAEC', 'WASSCE_GH', '', '', 2009, 57, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5450a4d3-e6a', 'ENG', 'OBJ', NULL, NULL, 'can you tell me ...... to lose a dear one?
-
- 
- 
- 
- 
- 
- 
- Mark', '[{"key":"A","textMd":"what is it"},{"key":"B","textMd":"how is it"},{"key":"C","textMd":"what is it"},{"key":"D","textMd":"how it is"}]', '', '', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:19:21.956Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe222a2b-0a1', 'q_eng_5450a4d3-e6a', 'WAEC', 'WASSCE_GH', '', '', 2009, 58, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_6d63b41b-e90', 'ENG', 'OBJ', NULL, NULL, 'The boy knows what he should say, .....?
 
  
@@ -4861,16 +4847,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  
  Mark', '[{"key":"A","textMd":"leave"},{"key":"B","textMd":"have to leave"},{"key":"C","textMd":"left"},{"key":"D","textMd":"will leave"}]', '', '', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:19:21.964Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe9f149a-64f', 'q_eng_7485db37-7f8', 'WAEC', 'WASSCE_GH', '', '', 2011, 42, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9c3f29c4-469', 'ENG', 'OBJ', NULL, NULL, 'Mrs. Ofori purchased...
-
- 
- 
- 
- 
- 
- 
- Mark', '[{"key":"A","textMd":"a pure leather bag imported"},{"key":"B","textMd":"an imported pure leather bag"},{"key":"C","textMd":"a leather bag imported pure"},{"key":"D","textMd":"an imported pure leather bag"}]', '', '', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:19:21.964Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_47dfd92f-895', 'q_eng_9c3f29c4-469', 'WAEC', 'WASSCE_GH', '', '', 2011, 43, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_97455544-3f7', 'ENG', 'OBJ', NULL, NULL, 'It has been rough so far ...?
 
  
@@ -7624,16 +7600,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  
  Mark', '[{"key":"A","textMd":"singular"},{"key":"B","textMd":"central"},{"key":"C","textMd":"actual"},{"key":"D","textMd":"chosen"}]', '', '', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:19:22.016Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_25522cc4-a67', 'q_eng_89d11cd4-e16', 'WAEC', 'WASSCE_GH', '', '', 2016, 23, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_8242435a-f24', 'ENG', 'OBJ', NULL, NULL, 'Abena made __derogatory__ remarks about the standard of my work.
-
- 
- 
- 
- 
- 
- 
- Mark', '[{"key":"A","textMd":"uncomplimentary"},{"key":"B","textMd":"senseless"},{"key":"C","textMd":"ignorant"},{"key":"D","textMd":"senseless"}]', '', '', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:19:22.016Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c802b820-df7', 'q_eng_8242435a-f24', 'WAEC', 'WASSCE_GH', '', '', 2016, 24, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_280e6218-f47', 'ENG', 'OBJ', NULL, NULL, 'We took along with us a gift that is __typical__ of our region
 
  
@@ -11410,16 +11376,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  
  Mark', '[{"key":"A","textMd":"liver-fluke"},{"key":"B","textMd":"roundworm"},{"key":"C","textMd":"tapeworm"},{"key":"D","textMd":"tick"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:19:40.824Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a9b3580-803', 'q_isc_478b75b3-05d', 'WAEC', 'WASSCE_GH', '', '', 2018, 28, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0481ed81-127', 'ISC', 'OBJ', NULL, NULL, 'In a simple machine, the force that overcomes the resistance is
-
- 
- 
- 
- 
- 
- 
- Mark', '[{"key":"A","textMd":"effort"},{"key":"B","textMd":"effort"},{"key":"C","textMd":"load"},{"key":"D","textMd":"pivot"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:19:40.824Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bedda446-90d', 'q_isc_0481ed81-127', 'WAEC', 'WASSCE_GH', '', '', 2018, 29, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_af823f2e-643', 'ISC', 'OBJ', NULL, NULL, 'A molar solution of KHSO_{4} contains
 
  [K = 39, H = 1, S = 32, O = 16]
@@ -15271,23 +15227,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  
  Solution', '[{"key":"A","textMd":"*y* = <mfrac>\n <mn>-2</mn>\n <mn>3</mn>\n </mfrac>\n *x*"},{"key":"B","textMd":"*y* = <mfrac>\n <mn>3</mn>\n <mn>2</mn>\n </mfrac>\n *x*"},{"key":"C","textMd":"*y* = <mfrac>\n <mn>2</mn>\n <mn>3</mn>\n </mfrac>\n *x* - 2"},{"key":"D","textMd":"*y* = <mfrac>\n <mn>3</mn>\n <mn>2</mn>\n </mfrac>\n *x* - 3"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:19:56.190Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4820d8af-e70', 'q_mth_25afe7b0-113', 'WAEC', 'WASSCE_GH', '', '', 2020, 20, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_76d155b9-dce', 'MTH', 'OBJ', NULL, NULL, 'The expresson <mfrac>
- <mn>5x + 3</mn>
- <mn>6x(x + 1)</mn>
- </mfrac>
- will be undefined when *x* equals
-
- 
- 
- 
- 
- 
- 
- Mark 
- 
- 
- Solution', '[{"key":"A","textMd":"{-3, 0}."},{"key":"B","textMd":"{-3, -1}."},{"key":"C","textMd":"{0, -1)."},{"key":"D","textMd":"{0, 1}."}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:19:56.190Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c954fbcc-730', 'q_mth_76d155b9-dce', 'WAEC', 'WASSCE_GH', '', '', 2020, 21, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_9962ac9d-f5b', 'MTH', 'OBJ', NULL, NULL, 'A man is five times as old as his son. In four years time, the product of their ages would be 340. If the son''s age is *y*, express the product of their ages in terms of *y*.
 
  
@@ -15568,31 +15507,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  Solution', '[{"key":"A","textMd":"100°"},{"key":"B","textMd":"90°"},{"key":"C","textMd":"60°"},{"key":"D","textMd":"45°"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:19:56.446Z');
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_a267c3a3-b97', 'q_mth_378eb0dc-53e', 'stem', 'vault/assets/MTH/q_mth_378eb0dc-53e-0.webp', 400, 172, 'MTH exam diagram');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c9aeeed-393', 'q_mth_378eb0dc-53e', 'WAEC', 'WASSCE_GH', '', '', 2020, 41, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_06dafcbb-926', 'MTH', 'OBJ', NULL, NULL, '*x* 
- 6.20 
- 6.85 
- 7.5 
- 
- 
- *y* 
- 3.9 
- 5.2 
- 6.5 
- 
- 
- The points on a linear graph are as shown in the table. Find the gradient (slope) of the line.
-
- 
- 
- 
- 
- 
- 
- Mark 
- 
- 
- Solution', '[{"key":"A","textMd":"<mfrac>\n <mn>1</mn>\n <mn>2</mn>\n </mfrac>"},{"key":"B","textMd":"1"},{"key":"C","textMd":"2"},{"key":"D","textMd":"2 <mfrac>\n <mn>1</mn>\n <mn>2</mn>\n </mfrac>"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:19:56.446Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ca2dee2d-df1', 'q_mth_06dafcbb-926', 'WAEC', 'WASSCE_GH', '', '', 2020, 42, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_586dc91c-5a4', 'MTH', 'OBJ', NULL, NULL, 'In the diagram, *O* is the centre of the circle, *PQ* and *RS* are tangents to the circle.
 
  Find the value of (*m* + *n*).
@@ -15848,25 +15762,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  
  Mark', '[{"key":"A","textMd":"Light energy to chemical energy"},{"key":"B","textMd":"Chemical energy to heat energy"},{"key":"C","textMd":"Electrical energy to heat energy"},{"key":"D","textMd":"Electrical energy to light energy"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:19:56.769Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d0bfdb9-d30', 'q_isc_b801a506-abf', 'WAEC', 'WASSCE_GH', '', '', 2020, 11, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_cc9fd7bb-192', 'ISC', 'OBJ', NULL, NULL, 'Which of the following characteristics are associated with local breeds of fowl?
-
- I. Resistant to diseases
-
-II. High foraging ability
-
-III. Susceptible to adverse weather conditions
-
- 
- 
- 
- 
- 
- 
- Mark 
- 
- 
- Solution', '[{"key":"A","textMd":"I and II only"},{"key":"B","textMd":"I and III only"},{"key":"C","textMd":"I and III only"},{"key":"D","textMd":"I, II and III"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:19:56.769Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e5ca7ec1-9ef', 'q_isc_cc9fd7bb-192', 'WAEC', 'WASSCE_GH', '', '', 2020, 12, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_1117c19b-99c', 'ISC', 'OBJ', NULL, NULL, 'Temporary hardness of water is removed by heating because
 
  
@@ -19737,19 +19632,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  
  Solution', '[{"key":"A","textMd":"15 %"},{"key":"B","textMd":"6 %"},{"key":"C","textMd":"9 %"},{"key":"D","textMd":"12 %"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:20:13.024Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e33542ad-050', 'q_mth_9a88f6c2-e22', 'WAEC', 'WASSCE_GH', '', '', 2022, 18, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_b657e3ad-af7', 'MTH', 'OBJ', NULL, NULL, 'The graph of *y* = *x*^{2} + 4*x* - 6 is drawn and a linear graph is drawn on the axes such that the intersection of the two graphs gives the solution to the equation *x*^{2} + 4*x* - 7 = 0. Find the equation for the linear graph.
-
- 
- 
- 
- 
- 
- 
- Mark 
- 
- 
- Solution', '[{"key":"A","textMd":"*x* = 1"},{"key":"B","textMd":"*x* = -1"},{"key":"C","textMd":"*y* = 1"},{"key":"D","textMd":"*y* = 1"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:20:13.024Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c3d15c8-815', 'q_mth_b657e3ad-af7', 'WAEC', 'WASSCE_GH', '', '', 2022, 19, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_6e3873fc-af6', 'MTH', 'OBJ', NULL, NULL, 'The interior angle of a regular polygon is twice the exterior angle. How many sides has the polygon?
 
  
@@ -26374,26 +26256,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  
  Mark', '[{"key":"A","textMd":"osmosis"},{"key":"B","textMd":"diffusion"},{"key":"C","textMd":"capillarity"},{"key":"D","textMd":"transpiration"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:20:39.259Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_88c2e14f-c02', 'q_isc_60d52073-7d8', 'WAEC', 'WASSCE_GH', '', '', 2025, 5, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_b2e3af1d-221', 'ISC', 'OBJ', NULL, NULL, 'An example of soil micronutrient is
-
- 
- 
- 
- 
- 
- 
- Mark', '[{"key":"A","textMd":"nitrogen"},{"key":"B","textMd":"iron"},{"key":"C","textMd":"iron"},{"key":"D","textMd":"sulphur"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:20:39.259Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_caad6c78-ec7', 'q_isc_b2e3af1d-221', 'WAEC', 'WASSCE_GH', '', '', 2025, 6, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_72e31ffb-7f8', 'ISC', 'OBJ', NULL, NULL, 'Which of the following systems in the human body is directly affected when carbon monoxide is inhaled?
-
- 
- 
- 
- 
- 
- 
- Mark', '[{"key":"A","textMd":"Respiratory"},{"key":"B","textMd":"Excretory"},{"key":"C","textMd":"Circulatory"},{"key":"D","textMd":"Circulatory"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:20:39.260Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_35b4e17b-8ab', 'q_isc_72e31ffb-7f8', 'WAEC', 'WASSCE_GH', '', '', 2025, 7, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_91d24c6c-029', 'ISC', 'OBJ', NULL, NULL, 'The part of the human brain that controls body temperature is
 
  
@@ -26520,22 +26382,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  
  Mark', '[{"key":"A","textMd":"chlorine"},{"key":"B","textMd":"carbon dioxide"},{"key":"C","textMd":"carbon monoxide"},{"key":"D","textMd":"hydrogen"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:20:39.260Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bec09926-10e', 'q_isc_42c330c5-2a1', 'WAEC', 'WASSCE_GH', '', '', 2025, 19, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_03fdcf6c-39b', 'ISC', 'OBJ', NULL, NULL, 'Which of the following statements about the image formed in a pinhole camera are **correct**? The image is
-
- I. inverted.
-
-II. upright.
-
-III. real.
-
- 
- 
- 
- 
- 
- 
- Mark', '[{"key":"A","textMd":"II and III only"},{"key":"B","textMd":"I and III only"},{"key":"C","textMd":"I and II only"},{"key":"D","textMd":"I and II only"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:20:39.260Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c878d37-cff', 'q_isc_03fdcf6c-39b', 'WAEC', 'WASSCE_GH', '', '', 2025, 20, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_e93b6da0-ec7', 'ISC', 'OBJ', NULL, NULL, 'Which of the following traits in humans is an example of continuous variation?
 
  
@@ -26556,22 +26402,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  
  Mark', '[{"key":"A","textMd":"Na + Cl₂ → NaCl"},{"key":"B","textMd":"Mg + O₂ → MgO"},{"key":"C","textMd":"K + O₂ → K₂O"},{"key":"D","textMd":"2Na + Cl₂ → 2NaCl"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:20:39.261Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ebdb2c6b-5d4', 'q_isc_2eaa6e4a-b76', 'WAEC', 'WASSCE_GH', '', '', 2025, 22, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_c38e45e6-2a6', 'ISC', 'OBJ', NULL, NULL, 'The instruments used to measure the mass of a body include
-
- I. top pan balance.
-
-II. spring balance.
-
-III. electronic balance.
-
- 
- 
- 
- 
- 
- 
- Mark', '[{"key":"A","textMd":"II and III only"},{"key":"B","textMd":"I and III only"},{"key":"C","textMd":"I and III only"},{"key":"D","textMd":"I and II only"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:20:39.261Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de630bb0-cfe', 'q_isc_c38e45e6-2a6', 'WAEC', 'WASSCE_GH', '', '', 2025, 23, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_a76abbf7-c40', 'ISC', 'OBJ', NULL, NULL, 'Which of the following animals is a non-ruminant herbivore?
 
  
@@ -27015,19 +26845,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  
  Solution', '[{"key":"A","textMd":"65"},{"key":"B","textMd":"62"},{"key":"C","textMd":"69"},{"key":"D","textMd":"72"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:20:39.334Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ee231d4-93e', 'q_mth_242fa54a-453', 'WAEC', 'WASSCE_GH', '', '', 2025, 11, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_893f7e41-4b0', 'MTH', 'OBJ', NULL, NULL, 'Factorize 5*p*^{2} + 4*pq* - 15*pr* - 12*qr*.
-
- 
- 
- 
- 
- 
- 
- Mark 
- 
- 
- Solution', '[{"key":"A","textMd":"(*p* + 3*r*)(5*p* + 4*q*)"},{"key":"B","textMd":"(*p* - 3*r*)(5*p* + 4*q*)"},{"key":"C","textMd":"(*p* + 3*r*)(5*p* + 4*q*)"},{"key":"D","textMd":"(*p* - 3*r*)(5*p* - 4*q*)"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:20:39.334Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b592e47-b8b', 'q_mth_893f7e41-4b0', 'WAEC', 'WASSCE_GH', '', '', 2025, 12, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_8576105d-8f8', 'MTH', 'OBJ', NULL, NULL, 'A school has a total population of 1,800 students. Out of this number <mfrac>
  <mn>4</mn>
  <mn>9</mn>
@@ -35586,8 +35403,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce50d6ba-9b4', 'q_mth_8970f04d-ebe', 'WAEC', 'WASSCE_GH', '', '', 2020, 1, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_7fc417bd-2f7', 'MTH', 'OBJ', NULL, NULL, 'If X = {x:x < 7} and Y = {y:y is a factor of 24} are subsets of µ = {1, 2, 3, ......, 10}, find X ∩ Y.', '[{"key":"A","textMd":"{1, 2, 3, 4, 6}"},{"key":"B","textMd":"{2, 3, 4, 6}"},{"key":"C","textMd":"{1, 2, 3, 4, 6, 8}"},{"key":"D","textMd":"{2, 3, 4, 6, 8}"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.814Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8c7f7e7a-11d', 'q_mth_7fc417bd-2f7', 'WAEC', 'WASSCE_GH', '', '', 2020, 2, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e975c2e9-5fe', 'MTH', 'OBJ', NULL, NULL, 'Simplify: $$\left[\left(\frac{16}{9}\right)^{-\frac{3}{2}} \times 16^{-\frac{3}{4}}\right]^{\frac{1}{3}}$$', '[{"key":"A","textMd":"$\\frac{1}{4}$"},{"key":"B","textMd":"$\\frac{3}{4}$"},{"key":"C","textMd":"$\\frac{9}{16}$"},{"key":"D","textMd":"$\\frac{3}{8}$"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.814Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b4dd005c-fc1', 'q_mth_e975c2e9-5fe', 'WAEC', 'WASSCE_GH', '', '', 2020, 3, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_8ad92047-e0c', 'MTH', 'OBJ', NULL, NULL, 'Find the least value of x which satisfies the equation 4x = 7 (mod 9)', '[{"key":"A","textMd":"6"},{"key":"B","textMd":"5"},{"key":"C","textMd":"4"},{"key":"D","textMd":"7"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.815Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98be8c86-cd1', 'q_mth_8ad92047-e0c', 'WAEC', 'WASSCE_GH', '', '', 2020, 4, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_5fb28fd7-e7b', 'MTH', 'OBJ', NULL, NULL, 'Express 1 + 2 log₁₀3 in the form log₁₀q', '[{"key":"A","textMd":"log₁₀90"},{"key":"B","textMd":"log₁₀19"},{"key":"C","textMd":"log₁₀9"},{"key":"D","textMd":"log₁₀6"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.815Z');
@@ -35621,8 +35436,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30e5d151-29b', 'q_mth_d4aefde7-d7c', 'WAEC', 'WASSCE_GH', '', '', 2020, 19, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_ddc74909-26a', 'MTH', 'OBJ', NULL, NULL, 'Find the equation of the line parallel to 2y = 3(x - 2) and passes through the point (2, 3).', '[{"key":"A","textMd":"$y=\\frac{3}{2}x - 3$"},{"key":"B","textMd":"$y=\\frac{2}{3}x - 2$"},{"key":"C","textMd":"$y=\\frac{3}{2}x$"},{"key":"D","textMd":"$y=-\\frac{2}{3}x$"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.816Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_acb57d26-48a', 'q_mth_ddc74909-26a', 'WAEC', 'WASSCE_GH', '', '', 2020, 20, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_5f383873-f67', 'MTH', 'OBJ', NULL, NULL, 'The expresson $\frac{5x + 3}{6x(x + 1)}$ will be undefined when x equals', '[{"key":"A","textMd":"{-3, 0}."},{"key":"B","textMd":"{0, 1}."},{"key":"C","textMd":"{0, -1)."},{"key":"D","textMd":"{-3, -1}."}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.816Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be1971cf-e4a', 'q_mth_5f383873-f67', 'WAEC', 'WASSCE_GH', '', '', 2020, 21, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_43fc02f1-f84', 'MTH', 'OBJ', NULL, NULL, 'A man is five times as old as his son. In four years time, the product of their ages would be 340. If the son''s age is y, express the product of their ages in terms of y.', '[{"key":"A","textMd":"5y² + 24y - 324 = 0"},{"key":"B","textMd":"5y² - 16y - 330 = 0"},{"key":"C","textMd":"5y² + 24y - 308 = 0"},{"key":"D","textMd":"5y² - 16y - 380 = 0"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.816Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eddee5aa-81d', 'q_mth_43fc02f1-f84', 'WAEC', 'WASSCE_GH', '', '', 2020, 22, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_62f8a1e3-633', 'MTH', 'OBJ', NULL, NULL, 'Simplify: a/b - b/a - c/b.', '[{"key":"A","textMd":"$\\frac{ab-bc-ac}{ab}$"},{"key":"B","textMd":"$\\frac{a-b+c}{ab}$"},{"key":"C","textMd":"$\\frac{a^2-b^2+ac}{ab}$"},{"key":"D","textMd":"$\\frac{a^2-b^2-ac}{ab}$"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.816Z');
@@ -35661,8 +35474,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d4b2120-499', 'q_mth_cf8a2461-31b', 'WAEC', 'WASSCE_GH', '', '', 2020, 40, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_c709047c-604', 'MTH', 'OBJ', NULL, NULL, '**DIAGRAM WILL BE PROVIDED** In the diagram, PQ is a straight line. If m = $\frac{1}{2}(x + y + z)$, find the value of m.', '[{"key":"A","textMd":"90°"},{"key":"B","textMd":"100°"},{"key":"C","textMd":"45°"},{"key":"D","textMd":"60°"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.818Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b43cd989-b76', 'q_mth_c709047c-604', 'WAEC', 'WASSCE_GH', '', '', 2020, 41, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_26ccc69d-33e', 'MTH', 'OBJ', NULL, NULL, '**TABLE WILL BE PROVIDED** The points on a linear graph are as shown in the table. Find the gradient (slope) of the line.', '[{"key":"A","textMd":"$2\\frac{1}{2}$"},{"key":"B","textMd":"2"},{"key":"C","textMd":"$\\frac{1}{2}$"},{"key":"D","textMd":"1"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.818Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0618124d-46e', 'q_mth_26ccc69d-33e', 'WAEC', 'WASSCE_GH', '', '', 2020, 42, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_34c94587-ec2', 'MTH', 'OBJ', NULL, NULL, '**DIAGRAM WILL BE PROVIDED** In the diagram, O is the centre of the circle, PQ and RS are tangents to the circle. Find the value of (m + n).', '[{"key":"A","textMd":"90°"},{"key":"B","textMd":"60°"},{"key":"C","textMd":"75°"},{"key":"D","textMd":"120°"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.818Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7157fa63-03c', 'q_mth_34c94587-ec2', 'WAEC', 'WASSCE_GH', '', '', 2020, 43, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_6869bba4-275', 'MTH', 'OBJ', NULL, NULL, '**DIAGRAM WILL BE PROVIDED** In the diagram, O is the centre of the circle. If ∠ NLM = 74°, ∠ LMN = 39° and ∠ LOM = x, find the value of x.', '[{"key":"A","textMd":"106°"},{"key":"B","textMd":"113°"},{"key":"C","textMd":"126°"},{"key":"D","textMd":"134°"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.818Z');
@@ -35672,10 +35483,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b617470d-4ff', 'q_mth_8232b8e8-60d', 'WAEC', 'WASSCE_GH', '', '', 2020, 46, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_62a8385d-886', 'MTH', 'OBJ', NULL, NULL, 'The interquartile range of a distribution is 7. If the 25th percentile is 16, find the upper quartile.', '[{"key":"A","textMd":"35"},{"key":"B","textMd":"23"},{"key":"C","textMd":"30"},{"key":"D","textMd":"9"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.818Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_df82f5ca-5ba', 'q_mth_62a8385d-886', 'WAEC', 'WASSCE_GH', '', '', 2020, 47, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_8b64f6bb-5d3', 'MTH', 'OBJ', NULL, NULL, '**DIAGRAM WILL BE PROVIDED** The graphs of the equations y = 2x + 5 and y = 2x² + x - 1 are shown. Use the information to answer the question below Find the points of intersection of the two graphs.', '[{"key":"A","textMd":"(2.0, 7.5) and (-1.5, 2.5)"},{"key":"B","textMd":"(2.0, 8.0) and (-1.5, 2.5)"},{"key":"C","textMd":"(2.0, 8.5) and (-1.5, 2.0)"},{"key":"D","textMd":"(2.0, 9.0) and (-1.5, 2.0)"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.819Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_57609caa-63d', 'q_mth_8b64f6bb-5d3', 'WAEC', 'WASSCE_GH', '', '', 2020, 48, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_d022ca23-cd5', 'MTH', 'OBJ', NULL, NULL, '**DIAGRAM WILL BE PROVIDED** The graphs of the equations y = 2x + 5 and y = 2x² + x - 1 are shown. Use the information to answer the question below If x = -2.5, what is the value of y on the curve?', '[{"key":"A","textMd":"y = 8.0"},{"key":"B","textMd":"y = 8.5"},{"key":"C","textMd":"y = 9.0"},{"key":"D","textMd":"y = 9.5"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.819Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_77470d35-b5f', 'q_mth_d022ca23-cd5', 'WAEC', 'WASSCE_GH', '', '', 2020, 49, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_814afb88-4e7', 'MTH', 'OBJ', NULL, NULL, 'If (x + 2) is a factor of x² + px - 10, find the value of p.', '[{"key":"A","textMd":"3"},{"key":"B","textMd":"-3"},{"key":"C","textMd":"7"},{"key":"D","textMd":"-7"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.819Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aff07296-57b', 'q_mth_814afb88-4e7', 'WAEC', 'WASSCE_GH', '', '', 2020, 50, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_558153bb-a67', 'MTH', 'OBJ', NULL, NULL, 'Correct 0.00798516 to three significant figures.', '[{"key":"A","textMd":"0.008"},{"key":"B","textMd":"0.0109"},{"key":"C","textMd":"0.08"},{"key":"D","textMd":"0.00799"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.819Z');
@@ -35718,8 +35525,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb5aeef3-2b1', 'q_mth_3227251d-9f1', 'WAEC', 'WASSCE_GH', '', '', 2021, 19, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_082f967d-b02', 'MTH', 'OBJ', NULL, NULL, 'In a $\triangle LMN$, $|LM| = 6$ cm, $\angle LMN = 90^\circ$, $\angle LNM = x$ and $\sin x = \frac{3}{5}$. Find the area of $\triangle LMN$.', '[{"key":"A","textMd":"60 cm$^2$"},{"key":"B","textMd":"48 cm$^2$"},{"key":"C","textMd":"24 cm$^2$"},{"key":"D","textMd":"30 cm$^2$"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.820Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec192fca-56e', 'q_mth_082f967d-b02', 'WAEC', 'WASSCE_GH', '', '', 2021, 20, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e408e245-8cd', 'MTH', 'OBJ', NULL, NULL, '**DIAGRAM WILL BE PROVIDED.** Consider the statements: P: = All students offering Literature(L) also offer History(H); Q: = Students offering History(H) do not offer Geography(G). Which of the Venn diagram correctly illustrate the two statements?', '[{"key":"A","textMd":"**DIAGRAM HERE**"},{"key":"B","textMd":"**DIAGRAM HERE**"},{"key":"C","textMd":"**DIAGRAM HERE**"},{"key":"D","textMd":"**DIAGRAM HERE**"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.820Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5470e573-ee5', 'q_mth_e408e245-8cd', 'WAEC', 'WASSCE_GH', '', '', 2021, 21, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c914a4a-b6d', 'q_mth_6a1b397a-feb', 'WAEC', 'WASSCE_GH', '', '', 2021, 22, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_778f8f0f-3f6', 'MTH', 'OBJ', NULL, NULL, 'If $\tan \theta = \frac{3}{4}$, $180^\circ < \theta < 270^\circ$, find the value of $\cos \theta$.', '[{"key":"A","textMd":"$-\\frac{4}{5}$"},{"key":"B","textMd":"$-\\frac{3}{5}$"},{"key":"C","textMd":"$\\frac{4}{5}$"},{"key":"D","textMd":"$\\frac{3}{5}$"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.821Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66cd10d0-781', 'q_mth_778f8f0f-3f6', 'WAEC', 'WASSCE_GH', '', '', 2021, 23, NULL);
@@ -35813,8 +35618,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8a55586-29b', 'q_mth_b09b1bd4-3ed', 'WAEC', 'WASSCE_GH', '', '', 2022, 17, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_16bf31a7-d85', 'MTH', 'OBJ', NULL, NULL, 'A market woman demands GH₵ 15.00 for a tin of local rice. After some bargaining with a customer, she sells 5 tins for GH₵ 66.00. By what percentage did she reduce her original price?', '[{"key":"A","textMd":"12%"},{"key":"B","textMd":"15%"},{"key":"C","textMd":"6%"},{"key":"D","textMd":"9%"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.826Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1eb44e0-2ba', 'q_mth_16bf31a7-d85', 'WAEC', 'WASSCE_GH', '', '', 2022, 18, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_7b608724-00a', 'MTH', 'OBJ', NULL, NULL, 'The graph of $y = x^{2} + 4x - 6$ is drawn and a linear graph is drawn on the axes such that the intersection of the two graphs gives the solution to the equation $x^{2} + 4x - 7 = 0$. Find the equation for the linear graph.', '[{"key":"A","textMd":"$x = 1$"},{"key":"B","textMd":"$y = -1$"},{"key":"C","textMd":"$y = 1$"},{"key":"D","textMd":"$x = -1$"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.826Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fd59763f-de0', 'q_mth_7b608724-00a', 'WAEC', 'WASSCE_GH', '', '', 2022, 19, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_3612b73a-06a', 'MTH', 'OBJ', NULL, NULL, 'The interior angle of a regular polygon is twice the exterior angle. How many sides has the polygon?', '[{"key":"A","textMd":"9"},{"key":"B","textMd":"6"},{"key":"C","textMd":"8"},{"key":"D","textMd":"5"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.826Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7d30fe51-e17', 'q_mth_3612b73a-06a', 'WAEC', 'WASSCE_GH', '', '', 2022, 20, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_76c28cd2-34d', 'MTH', 'OBJ', NULL, NULL, 'Metuh is nine times as old as his cousin, Fafa. In six years time, he will be five times as old as Fafa. Find Fafa''s present age.', '[{"key":"A","textMd":"5 years"},{"key":"B","textMd":"8 years"},{"key":"C","textMd":"7 years"},{"key":"D","textMd":"6 years"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.826Z');
@@ -36020,8 +35823,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c86fceac-29f', 'q_mth_7851a489-44d', 'WAEC', 'WASSCE_GH', '', '', 2024, 21, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_9bee666b-bb7', 'MTH', 'OBJ', NULL, NULL, 'Given that 6 ⊗ 7 = y (modulo 8), find the value of y.', '[{"key":"A","textMd":"3"},{"key":"B","textMd":"4"},{"key":"C","textMd":"5"},{"key":"D","textMd":"2"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.835Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_363c1923-391', 'q_mth_9bee666b-bb7', 'WAEC', 'WASSCE_GH', '', '', 2024, 22, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_700bd545-35d', 'MTH', 'OBJ', NULL, NULL, 'Express 0.0063075 correct to three significant figures.', '[{"key":"A","textMd":"0.006"},{"key":"B","textMd":"0.00631"},{"key":"C","textMd":"0.0063"},{"key":"D","textMd":"0.006"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.835Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_046cc0c3-9a7', 'q_mth_700bd545-35d', 'WAEC', 'WASSCE_GH', '', '', 2024, 23, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_3767f4dc-f30', 'MTH', 'OBJ', NULL, NULL, 'Given statements p and q, the statement p ∨ q is false only if', '[{"key":"A","textMd":"p is true and q is true"},{"key":"B","textMd":"p is false and q is false"},{"key":"C","textMd":"p is true and q is false"},{"key":"D","textMd":"p is false and q is true"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.835Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b2f9a7d-32c', 'q_mth_3767f4dc-f30', 'WAEC', 'WASSCE_GH', '', '', 2024, 24, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_4b362f55-160', 'MTH', 'OBJ', NULL, NULL, 'What is the gradient of the equation of the line?', '[{"key":"A","textMd":"\"1/2"},{"key":"B","textMd":"1"},{"key":"C","textMd":"2"},{"key":"D","textMd":"−2"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.835Z');
@@ -36050,10 +35851,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c04d9cdc-bc8', 'q_mth_7e9f6ff0-de3', 'WAEC', 'WASSCE_GH', '', '', 2024, 36, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_ea1105eb-c77', 'MTH', 'OBJ', NULL, NULL, 'Mr. Abban invested USD 1,200.00 for 3 years at 5% per annum compound interest. Find the interest earned at the end of three years.', '[{"key":"A","textMd":"USD 189.15"},{"key":"B","textMd":"USD 180.00"},{"key":"C","textMd":"USD 1,380.00"},{"key":"D","textMd":"USD 1,389.15"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.836Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b30ace25-80c', 'q_mth_ea1105eb-c77', 'WAEC', 'WASSCE_GH', '', '', 2024, 37, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_c89495e1-c89', 'MTH', 'OBJ', NULL, NULL, 'DIAGRAM WILL BE PROVIDED In the diagram PR is tangent to the circle at Q. The centre of the circle is O and ∠QOS = 108°. Use the information to answer the question below Find ∠OSQ.', '[{"key":"A","textMd":"42°"},{"key":"B","textMd":"36°"},{"key":"C","textMd":"18°"},{"key":"D","textMd":"72°"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.836Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ca1aa2b2-83c', 'q_mth_c89495e1-c89', 'WAEC', 'WASSCE_GH', '', '', 2024, 38, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_c50a3c14-5e9', 'MTH', 'OBJ', NULL, NULL, 'DIAGRAM WILL BE PROVIDED In the diagram PR is tangent to the circle at Q. The centre of the circle is O and ∠QOS = 108°. Use the information to answer the question below Find ∠SQR.', '[{"key":"A","textMd":"36°"},{"key":"B","textMd":"42°"},{"key":"C","textMd":"54°"},{"key":"D","textMd":"72°"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.837Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d4c4b52-03c', 'q_mth_c50a3c14-5e9', 'WAEC', 'WASSCE_GH', '', '', 2024, 39, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_68bd3e6c-8f1', 'MTH', 'OBJ', NULL, NULL, 'Find the value of x that satisfies the equation: 2/3 (x + 5) = 1 − (x − 7)/2.', '[{"key":"A","textMd":"2"},{"key":"B","textMd":"1"},{"key":"C","textMd":"4"},{"key":"D","textMd":"3"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.837Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_406e3a16-d9a', 'q_mth_68bd3e6c-8f1', 'WAEC', 'WASSCE_GH', '', '', 2024, 40, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_0ed47922-2c0', 'MTH', 'OBJ', NULL, NULL, 'A closed cuboid has length 12 cm, width 7 cm and height 5 cm. Calculate the total surface area.', '[{"key":"A","textMd":"420 cm²"},{"key":"B","textMd":"358 cm²"},{"key":"C","textMd":"179 cm²"},{"key":"D","textMd":"210 cm²"}]', '', '', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:21:14.837Z');
@@ -36330,8 +36127,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2c33ab91-d87', 'q_eco_23221aac-502', 'WAEC', 'WASSCE_GH', '', '', 2025, 26, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eco_6870c14b-f8c', 'ECO', 'OBJ', NULL, NULL, 'Other things being equal, the size of a country''s population will increase as a result of', '[{"key":"A","textMd":"a higher rate of immigration."},{"key":"B","textMd":"a reduction in fertility rate."},{"key":"C","textMd":"an increase in mortality rate."},{"key":"D","textMd":"a higher rate of emigration."}]', '', '', 'eco/general', 2, 'unverified', 'historical', '2026-12-29T16:21:18.091Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a581a33b-e7f', 'q_eco_6870c14b-f8c', 'WAEC', 'WASSCE_GH', '', '', 2025, 27, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eco_b4efb2e1-7d1', 'ECO', 'OBJ', NULL, NULL, '[Image Required] Use the diagram showing output against labour. The curve shown in the diagram is', '[{"key":"A","textMd":"a total product curve."},{"key":"B","textMd":"a production possibility curve."},{"key":"C","textMd":"a marginal cost curve."},{"key":"D","textMd":"an average product curve."}]', '', '', 'eco/general', 2, 'unverified', 'historical', '2026-12-29T16:21:18.092Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2538d842-03b', 'q_eco_b4efb2e1-7d1', 'WAEC', 'WASSCE_GH', '', '', 2025, 28, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ef52906b-b73', 'q_eco_0acd9fe6-4e2', 'WAEC', 'WASSCE_GH', '', '', 2025, 29, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eco_5cdf93db-f24', 'ECO', 'OBJ', NULL, NULL, 'A fall in the demand for rice may occur if there is', '[{"key":"A","textMd":"an increase in income of buyers."},{"key":"B","textMd":"an anticipated decrease in its price."},{"key":"C","textMd":"an appreciation in its price."},{"key":"D","textMd":"a decrease in tax on rice production."}]', '', '', 'eco/general', 2, 'unverified', 'historical', '2026-12-29T16:21:18.092Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_880bb1b5-ccf', 'q_eco_5cdf93db-f24', 'WAEC', 'WASSCE_GH', '', '', 2025, 30, NULL);
@@ -38250,8 +38045,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_91e7743a-74d', 'q_isc_b28e8b84-886', 'WAEC', 'WASSCE_GH', '', '', 2025, 1, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_f3d79c8a-5b9', 'ISC', 'OBJ', NULL, NULL, 'The main practice which is carried out in the nursery just before seedlings are transplanted is', '[{"key":"A","textMd":"shading."},{"key":"B","textMd":"hardening-off."},{"key":"C","textMd":"pricking-out."},{"key":"D","textMd":"thinning."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:21:24.422Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a41907a5-5e1', 'q_isc_f3d79c8a-5b9', 'WAEC', 'WASSCE_GH', '', '', 2025, 2, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_72132a66-52c', 'ISC', 'OBJ', NULL, NULL, 'The diagram below is an electrical circuit showing two resistors connected in parallel. Determine the effective resistance of the combination.', '[{"key":"A","textMd":"6.00 Ω"},{"key":"B","textMd":"1.20 Ω"},{"key":"C","textMd":"0.83 Ω"},{"key":"D","textMd":"5.00 Ω"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:21:24.422Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff582d0d-ad2', 'q_isc_72132a66-52c', 'WAEC', 'WASSCE_GH', '', '', 2025, 3, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_0cb700f0-aec', 'ISC', 'OBJ', NULL, NULL, 'The following statements are examples of application of biotechnology in Agriculture except', '[{"key":"A","textMd":"development of pest-resistant crops."},{"key":"B","textMd":"improving upon colour and size of a flower."},{"key":"C","textMd":"introduction of foreign genes into livestock."},{"key":"D","textMd":"crossing animals with desired characteristics."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:21:24.422Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd73bcd8-578', 'q_isc_0cb700f0-aec', 'WAEC', 'WASSCE_GH', '', '', 2025, 4, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_952804cb-e09', 'ISC', 'OBJ', NULL, NULL, 'The movement of water into root hairs is by', '[{"key":"A","textMd":"transpiration."},{"key":"B","textMd":"diffusion."},{"key":"C","textMd":"capillarity."},{"key":"D","textMd":"osmosis."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:21:24.422Z');
@@ -38287,7 +38080,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_20bf8629-c20', 'q_isc_e93b6da0-ec7', 'WAEC', 'WASSCE_GH', '', '', 2025, 21, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_1f27fb07-714', 'ISC', 'OBJ', NULL, NULL, 'Which of the following chemical equations is balanced?', '[{"key":"A","textMd":"K + O2 → K2O"},{"key":"B","textMd":"Mg + O2 → MgO"},{"key":"C","textMd":"Na + Cl2 → NaCl"},{"key":"D","textMd":"H2 + Cl2 → 2 HCl"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:21:24.423Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9c9c7f3a-4bf', 'q_isc_1f27fb07-714', 'WAEC', 'WASSCE_GH', '', '', 2025, 22, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c68093bb-3dd', 'q_isc_c38e45e6-2a6', 'WAEC', 'WASSCE_GH', '', '', 2025, 23, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_3537756b-262', 'ISC', 'OBJ', NULL, NULL, 'Which of the following animals is a non-ruminant herbivore?', '[{"key":"A","textMd":"Rabbit"},{"key":"B","textMd":"Cattle"},{"key":"C","textMd":"Pig"},{"key":"D","textMd":"Poultry"}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:21:24.424Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fea483e3-556', 'q_isc_3537756b-262', 'WAEC', 'WASSCE_GH', '', '', 2025, 24, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_isc_043c8f58-97f', 'ISC', 'OBJ', NULL, NULL, 'The energy needed for natural cycles to operate is obtained from', '[{"key":"A","textMd":"decomposers."},{"key":"B","textMd":"the air."},{"key":"C","textMd":"the sun."},{"key":"D","textMd":"fossils."}]', '', '', 'isc/general', 2, 'unverified', 'historical', '2026-12-29T16:21:24.424Z');

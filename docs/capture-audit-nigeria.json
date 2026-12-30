@@ -1,0 +1,37 @@
+{
+  "auditedAt": "2026-12-30T09:46:47.128Z",
+  "examBodies": [
+    "JAMB",
+    "WAEC",
+    "NECO",
+    "POST_UTME",
+    "BECE"
+  ],
+  "scopedNigerianQuestions": 313942,
+  "skippedMixedOrForeign": 923534,
+  "originalGaps": {
+    "ocr_corrupted": 111,
+    "incomplete_options": 436,
+    "missing_diagram": 1423,
+    "missing_passage": 278
+  },
+  "repairedOcr": 26,
+  "recoveredPassages": 12,
+  "recoveredOptions": 29,
+  "recoveredAsogwaDiagrams": 0,
+  "recoveredSchoolNgrDiagrams": 1,
+  "quarantined": 2180,
+  "quarantinedByReason": {
+    "ocr_corrupted": 85,
+    "incomplete_options": 407,
+    "missing_diagram": 1422,
+    "missing_passage": 266
+  },
+  "remainingGaps": {
+    "ocr_corrupted": 0,
+    "incomplete_options": 0,
+    "missing_diagram": 0,
+    "missing_passage": 0,
+    "capture_verified": 311762
+  }
+}

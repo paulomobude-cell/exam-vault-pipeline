@@ -961,14 +961,12 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ba93821d-ccf', 'q_lit_6a1174b2-794', 'JAMB', 'MAIN', '', '', 2020, 12, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c53fe5fc-d1f', 'q_lit_7bcac3a2-823', 'JAMB', 'MAIN', '', '', 2020, 13, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_19faf96a-cc1', 'q_lit_bc198bfd-5af', 'JAMB', 'MAIN', '', '', 2020, 14, 'D');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7fb30c75-cba', 'q_lit_2cf13c62-2d9', 'JAMB', 'MAIN', '', '', 2020, 15, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b6af259f-ffd', 'q_lit_0674e9cb-356', 'JAMB', 'MAIN', '', '', 2020, 16, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_08066be0-c10', 'q_lit_eb2ee012-e79', 'JAMB', 'MAIN', '', '', 2020, 17, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3fcbf109-d92', 'q_lit_729d7e97-b50', 'JAMB', 'MAIN', '', '', 2020, 18, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee29a78e-f3e', 'q_lit_e3fcec23-9b3', 'JAMB', 'MAIN', '', '', 2020, 19, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1b2bf09-aae', 'q_lit_8bb1305d-971', 'JAMB', 'MAIN', '', '', 2020, 20, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f6d86a0-a97', 'q_lit_b24c0cff-f9e', 'JAMB', 'MAIN', '', '', 2020, 21, 'A');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eabe663f-dd4', 'q_lit_1bb98954-262', 'JAMB', 'MAIN', '', '', 2020, 22, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_51d1d9a2-c30', 'q_lit_f7ff518b-d72', 'JAMB', 'MAIN', '', '', 2020, 23, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d01d694-f59', 'q_lit_3b37276d-99d', 'JAMB', 'MAIN', '', '', 2020, 24, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4149839-b02', 'q_lit_1298ca18-83d', 'JAMB', 'MAIN', '', '', 2020, 25, 'D');
@@ -1189,14 +1187,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  It does not praise colonialism; instead, it condemns the historical injustice done to Africa.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.060Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc120022-646', 'q_lit_d6a9b53c-fdf', 'JAMB', 'MAIN', '', '', 2021, 5, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_9e333581-457', 'LIT', 'THEORY', NULL, 'Read the passage and answer the question.
-
-<p>In ''the leader and the led ''Niyi osundare writes</p><p>''But the impalas at his lethal appetite,''</p><p>''A little bit of a lion,''</p><p>''A little bit of a lamb'',</p>', 'The figure of speech used in the above line is', '[]', 'B', 'A simile is a figure of speech that compares two things using words such as “like” or “as.”
-
- In the line, the leader is compared to “a lion” and “a lamb” to describe different qualities of character.
-
- The comparison helps to show both strength and gentleness in the description.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.060Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4011e18f-2b9', 'q_lit_9e333581-457', 'JAMB', 'MAIN', '', '', 2021, 6, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_6a87239d-a23', 'LIT', 'THEORY', NULL, 'This question is based on selected African and Non-African poems.', 'In ''D.H Lawrence ''s ''Bat '' the poets expresses', '[]', 'D', 'In Bat, D. H. Lawrence describes bats in a fearful and unpleasant manner.
 
  At first, the poet mistakes the bats for swallows, but later realizes they are bats and reacts with horror and disgust.
@@ -1423,14 +1413,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  Therefore, the opinion about women being “cursed” is her personal sentiment, not the writer’s direct opinion.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.063Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_47a0163a-200', 'q_lit_cf1b5702-e82', 'JAMB', 'MAIN', '', '', 2021, 39, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_aa399cfa-8d0', 'LIT', 'THEORY', NULL, 'Read the passage and answer the question.
-
-<p>Season of mists and mellow fruitfulness close bosom friend of the mating sun conspiring with him how to load and bless with the fruit the vines that round the thatch eves run; </p><p>To bend with apples and moss'' d cottage trees And fill all fruit with ripeness to the core; </p><p>To swell the gourd, and plump the hazel shells With a sweet kernel;</p><p>To set budding more, and still more later flowers for the bees, until they think warm days will never cease, for summer has o ;er brimm'' d their clammy cells.</p>', 'The most important figure of speech in the passage is', '[]', 'B', 'The season of autumn is described like a human being.
-
- It is called the “close bosom friend” of the sun and is said to “conspire” with the sun.
-
- Human qualities and actions are given to a season, which is the main feature of personification.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.063Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a1dd3cbb-45b', 'q_lit_aa399cfa-8d0', 'JAMB', 'MAIN', '', '', 2021, 40, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_4253ecb5-def', 'LIT', 'THEORY', NULL, 'The question is based on Midsummer Night''s Dream by William Shakespeare.
 
 <p><br></p>', '*''Let me play the lion too, I will roar, that I will do any man''s heart good to hear me; I will roar that I will make a duke say'' let him roar again, let him roar again''.*
@@ -1988,36 +1970,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  It plays a fundamental role in shaping the tone, mood, and voice of a literary work.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.275Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_92a93767-65d', 'q_lit_4a4408d6-e16', 'JAMB', 'MAIN', '', '', 2024, 10, 'A');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_de8e6b39-d0e', 'LIT', 'THEORY', NULL, 'This question is based on general literacy appreciation.
-
-<p><br></p>', '**“The fair breeze blew, the foam flew,**
-
- **The furrow followed free.**
-
- **We were the first that ever burst Into their silent sea...”**
-
- **‘The Rime of the Ancient Mariner’ by S.T. Coleridge**
-
- The dominant figure of speech in the above passage is', '[]', 'C', 'The passage repeats consonant sounds like “f” in “fair breeze blew, the foam flew.”
-
- This repetition of beginning sounds is called alliteration.
-
- It gives the lines a smooth and musical effect.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.275Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_33fc5bd5-ad9', 'q_lit_de8e6b39-d0e', 'JAMB', 'MAIN', '', '', 2024, 11, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_11d6fd7c-c91', 'LIT', 'THEORY', NULL, 'This question is based on general literacy appreciation.', '**“Hail to thee, blithe spirit!**
-
- **Bird thou wert,**
-
- **That from Heaven, or near it,**
-
- **In profuse strains of unpremeditated art...”**
-
- **''To a Skylark’ by P.B. Shelley**
-
- The main figure of speech in the above passage is', '[]', 'A', 'Apostrophe is a literary device where the speaker addresses someone absent, dead, or non-human as if they were present or could respond. 
-
- In this passage, the speaker directly addresses the skylark, a bird, as if it were a sentient being capable of understanding and interacting with the speaker.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.275Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a46c7457-8c6', 'q_lit_11d6fd7c-c91', 'JAMB', 'MAIN', '', '', 2024, 12, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_74f5931c-429', 'LIT', 'THEORY', NULL, 'Read the passage and answer the question.
 
 <p><i>This question is based on general literacy appreciation.</i></p><p>''The story of my life, which I am about to record, is one full of striking incidents.</p><p>Keener pangs, deeper joys, and more singular vicissitudes—few have been led in God’s providence to experience.</p><p>As I look back on it through the vista of more than sixty years and scene it rises before me an ever fresh wonder fills my mind.</p><p>I delight to recall it,</p><p>I dwell on it as did the Jews on the marvelous history from there rescue from the bondage of Egypt'',</p><p>Black slave Narratives J.F. Bayliss (ed)</p>', 'The literary term used for this kind of writing is:', '[]', 'D', 'The passage is written by the person telling the story of his own life.
@@ -2066,22 +2018,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  This shows acceptance mixed with a little sadness, which is why it is called uneasy acceptance.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.276Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_490b1639-60e', 'q_lit_be47169c-6b4', 'JAMB', 'MAIN', '', '', 2024, 17, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_bc334c8d-881', 'LIT', 'THEORY', NULL, 'Read the passage and answer the question.
-
-<p><i>This question is based on general literacy appreciation.</i></p><p>“He taught history classes in the room next to hers. </p><p>He was quiet, clean, and sincere.</p><p>They could talk together and were friends long before she felt toleration for his personal habits that she identified as Love.</p><p>He was a dreamy, unambitious person who walked over the earth unhurriedly, as if conscious of every step and print his footsteps would leave in the Walker.”</p>', 'The person described in the passage is', '[]', 'A', 'The person described in the passage is characterized as dreamy and unambitious, which aligns with the traits of a lackadaisical individual.
-
- Being lackadaisical implies a relaxed, slow-paced, and unhurried approach to life, as reflected in the description, "He walked over the earth unhurriedly, as if conscious of every step and print his footsteps would leave.".', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.276Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e825333f-57b', 'q_lit_bc334c8d-881', 'JAMB', 'MAIN', '', '', 2024, 18, 'A');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_c0ac9e73-5d7', 'LIT', 'THEORY', NULL, 'Read the passage and answer the question.
-
-<p><i>This question is based on general literary appreciation.</i></p><p>“There is something new for example about my hands, a certain way of picking up my pipe or my fork.</p><p>Or else it is the fork which now has a certain way of getting itself picked up, I don’t know.</p><p>Just now, when I was on the point of coming into my room, I stopped short because I felt in my hand a cold object which attracted my attention by means of a sort of personality.</p><p>I opened my hand and looked I was simply holding the door knob.”</p><p>Nausea by Jean Paul Sartre</p>', 'The style of writing in the passage can be described as:', '[]', 'A', 'The passage shows the character deeply thinking about his feelings and actions.
-
- He carefully examines ordinary things like his hand and the door knob.
-
- This focus on inner thoughts and personal reflection makes the style introspective.
-
- The writer allows readers to enter the character’s mind and emotions.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.276Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7a43505-cf1', 'q_lit_c0ac9e73-5d7', 'JAMB', 'MAIN', '', '', 2024, 19, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_2a66f238-774', 'LIT', 'THEORY', NULL, 'Read the passage and answer the question.
 
 <p><i>The question is based on general literacy appreciation</i>.</p><p>“We have come to the crossroads.</p><p> And I must either leave or come with you.</p><p>I lingered over the choice. But in the darkness of my doubts, you lifted the lamp of love.</p><p>And I saw in your face the road that I should take.”</p><p>‘The Mesh’ by Kwesi Brew</p>', 'The poem ends on a note of', '[]', 'C', 'At first, the speaker is confused and unsure about the choice to make.
@@ -2336,12 +2272,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  The expression describes', '[]', 'B', 'The description of the rain-soaked face, the drenched bedclothes, and the stillness refers to the scene where Heathcliff is found dead in his room after leaving the window open.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.367Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be0f1194-9c8', 'q_lit_8b821b2e-ea4', 'JAMB', 'MAIN', '', '', 2025, 23, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_02fcc71d-883', 'LIT', 'THEORY', NULL, 'This question is based on Wuthering Heights by Emily Bronte.', '*"The hours crept anxiously by: another evening came." *
-
- What figure of speech is used in the given line?', '[]', 'D', 'The line “The hours crept anxiously by” gives human qualities (creeping anxiously) to hours, which cannot literally creep or feel anxiety. 
-
- This makes it personification.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.367Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83a49c20-b25', 'q_lit_02fcc71d-883', 'JAMB', 'MAIN', '', '', 2025, 24, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_f68d6657-55b', 'LIT', 'THEORY', NULL, 'This question is based on selected African and Non-African Poems.', '_________is a motif in the poem "Black Woman" by Leopold Sedar Senghor.', '[]', 'C', 'In “Black Woman” by Léopold Sédar Senghor, blackness is a recurring motif because the poet repeatedly celebrates the beauty, dignity, and richness of the Black woman’s skin.
 
  Throughout the poem, her blackness symbolizes African identity, pride, and cultural heritage, making it a central theme and repeated image in the poem.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.367Z');
@@ -3745,16 +3675,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  so -6 ≤ x ≤ 3.', 'mth/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.710Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95a18cef-73f', 'q_mth_85e167c7-b33', 'JAMB', 'MAIN', '', '', 2003, 10, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_ef978dae-9d4', 'MTH', 'THEORY', NULL, NULL, 'The graph of the function y = x^{2} + 4 and a straight line PQ are drawn to solve the equation x^{2} - 3x + 2 = 0. 
-
- What is the equation of PQ?', '[]', 'A', 'To use y = x² + 4, rewrite x² − 3x + 2 = 0.
-
- Move 4 to both sides by adding and subtracting 4.
-
- x² + 4 = 3x + 2.
-
- So the straight line PQ is y = 3x − 2.', 'mth/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.710Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad0edd68-6e4', 'q_mth_ef978dae-9d4', 'JAMB', 'MAIN', '', '', 2003, 11, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_9a5d3675-735', 'MTH', 'THEORY', NULL, NULL, 'The length a person can jump is inversely proportional to his weight. 
 
  If a 20 kg person can jump 1.5 m, find the constant of proportionality', '[]', 'B', 'Since length is inversely proportional to weight, write L = k / W.
@@ -5472,37 +5392,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  = (8+2-1) / 4 = 9/4', 'mth/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.874Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_70dcf578-225', 'q_mth_9ef07631-b74', 'JAMB', 'MAIN', '', '', 2005, 28, 'A');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_094b339e-83a', 'MTH', 'THEORY', NULL, '<p><br></p>', 'Find the area of the figure bounded by the given pair of curves y = x^{2} - x + 3 and y = 3', '[]', 'D', 'Step 1: Points of intersection
-
- Set equal: 
-
- x^{2} − x + 3 = 3 
-
- x^{2} − x = 0 
-
- x(x−1) = 0 
-
- So , x = 0 and x =1 
-
- Step 2: Area between the curves
-
- Upper curve: y = 3 
-
- Lower curve: y = x^{2} − x + 3 
-
- 
-
- Step 3: Integrate
-
- 
- 
-
- Evaluate from 0 to 1: 
-
- 
-
- Find common denominator:', 'mth/general', 2, 'verified', 'historical', '2026-12-29T09:49:09.875Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83e4b7a8-78d', 'q_mth_094b339e-83a', 'JAMB', 'MAIN', '', '', 2005, 29, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_c362d0ec-644', 'MTH', 'THEORY', NULL, '<p><br></p>', 'The modal height and range of heights 1.35, 1.25, 1.35, 1.40, 1.35, 1.50, 1.35, 1.50, and 1.20 are m and r, respectively.
 
  Find m+2r.', '[]', 'C', '1.35, 1.25, 1.35, 1.40, 1.35, 1.50, 1.35, 1.50, and 1.20
@@ -9653,8 +9542,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a50a653-9c2', 'q_mth_d5ad6603-d69', 'JAMB', 'MAIN', '', '', 2013, 4, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_82a1fff6-287', 'MTH', 'THEORY', NULL, NULL, 'If log_{10}4 = 0.6021, evaluate log_{10}4^{1/3}', '[]', 'B', '', 'mth/general', 2, 'verified', 'historical', '2026-12-29T09:49:10.570Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_797b0053-0f4', 'q_mth_82a1fff6-287', 'JAMB', 'MAIN', '', '', 2013, 5, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_02515d54-a8e', 'MTH', 'THEORY', NULL, NULL, 'if P = {x : x is odd, −1<x≤20 } and Q is {y : y is prime, −2 < y ≤ 25 , find P ∩ Q', '[]', 'A', '', 'mth/general', 2, 'verified', 'historical', '2026-12-29T09:49:10.570Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4047538-8ce', 'q_mth_02515d54-a8e', 'JAMB', 'MAIN', '', '', 2013, 6, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_30d7502b-f72', 'MTH', 'THEORY', NULL, NULL, 'If x - 4 is a factor of x^{2} - x - k, then k is', '[]', 'D', '', 'mth/general', 2, 'verified', 'historical', '2026-12-29T09:49:10.570Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cdc81d65-cf8', 'q_mth_30d7502b-f72', 'JAMB', 'MAIN', '', '', 2013, 8, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_de348c2d-3c0', 'MTH', 'THEORY', NULL, NULL, 'The remainder when 6p^{3} - p^{2} - 47p + 30 is divided by p - 3 is', '[]', 'B', '', 'mth/general', 2, 'verified', 'historical', '2026-12-29T09:49:10.570Z');
@@ -16741,16 +16628,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  Gamma ray ( 𝛾 ) → energy emission, no change in Z or A', 'phy/general', 2, 'verified', 'historical', '2026-12-29T09:49:11.635Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ac5f5d03-240', 'q_phy_7c807a3b-fc6', 'JAMB', 'MAIN', '', '', 2001, 26, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cee0e870-48d', 'q_phy_978d77a3-7c2', 'JAMB', 'MAIN', '', '', 2001, 27, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_3a173f36-ac1', 'PHY', 'THEORY', NULL, NULL, 'The current through a resistor in an a.c circuit is given as 2 sin wt. Determine the d.c. equivalent of the current', '[]', 'B', 'Given
-
- i(t) = 2 sin ωt (AC current)
-
- We are asked to find the DC equivalent (i.e., rms current or average power equivalent for DC)
-
- Step 1: Recall DC equivalent of AC
-
- The DC equivalent current is the RMS (root-mean-square) value of the AC current :', 'phy/general', 2, 'verified', 'historical', '2026-12-29T09:49:11.635Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b4e5b15-dc4', 'q_phy_3a173f36-ac1', 'JAMB', 'MAIN', '', '', 2001, 28, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_79daa916-e8e', 'PHY', 'THEORY', NULL, NULL, 'The primary coil of a transformer has N turns and is connected to a 120 V a.c. power line. If the secondary coils has 1 000 turns and a terminal voltage of 1 200 volts, what is the value of N?', '[]', 'B', 'Primary voltage: V_{p} =120V 
 
  Secondary voltage: V_{8} =1200V 
@@ -19430,14 +19307,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b2e55e9-498', 'q_phy_62ffc5b7-407', 'JAMB', 'MAIN', '', '', 2007, 14, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59b8a5d8-db7', 'q_phy_1a9d6f3d-385', 'JAMB', 'MAIN', '', '', 2007, 15, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a724dd8-ffe', 'q_phy_bb5e3115-a28', 'JAMB', 'MAIN', '', '', 2007, 16, 'D');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_7d6d2fc9-6f3', 'PHY', 'THEORY', NULL, NULL, 'A 3000W electric cooker is to be used on a 200V mains circuit. Which of the fuses below can be used safely with the cooker?', '[]', 'D', 'First find the current drawn by the cooker:
-
- 
-
- The fuse rating should be just above the operating current (15A).
-
- The closest suitable fuse is 20A.', 'phy/general', 2, 'verified', 'historical', '2026-12-29T09:49:12.164Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e695280d-ac9', 'q_phy_7d6d2fc9-6f3', 'JAMB', 'MAIN', '', '', 2007, 17, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_5050efb8-47a', 'PHY', 'THEORY', NULL, NULL, 'A galvanometer has a resistance of 5Ω. By using a shunt wire of resistance 0.05Ω,
 
  The galvanometer could be converted to an ammeter capable of reading 2Amp. 
@@ -25034,8 +24903,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  F = 3.6 × 10 ^{−3} N', 'phy/general', 2, 'verified', 'historical', '2026-12-29T09:49:13.530Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_61c4940f-9c8', 'q_phy_e26e2aa8-024', 'JAMB', 'MAIN', '', '', 2023, 70, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_93dc9fe0-03b', 'PHY', 'THEORY', NULL, NULL, 'The instantaneous value of the current in an AC circuit is given as I = 10sinwt. What is the r.m.s value of the current?', '[]', 'B', '', 'phy/general', 2, 'verified', 'historical', '2026-12-29T09:49:13.530Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4999f19-dba', 'q_phy_93dc9fe0-03b', 'JAMB', 'MAIN', '', '', 2023, 71, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_b61f396b-f14', 'PHY', 'THEORY', NULL, NULL, 'Calculate the power rating of an electrical device which has a resistance of 20Ω and draws a maximum current of 10A.', '[]', 'B', 'The power rating of the electrical device can be calculated using the formula P = I²R, where P is the power, I is the current, and R is the resistance. 
 
  Given I = 10A and R = 20Ω, the power P is:

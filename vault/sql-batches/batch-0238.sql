@@ -2911,20 +2911,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  The dominant device in this extract is', '[{"key":"A","textMd":"rhetorical emphasis"},{"key":"B","textMd":"progressive repetition"},{"key":"C","textMd":"progressive amplification"},{"key":"D","textMd":"bold contrast"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-30T00:00:14.538Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_29245edb-f45', 'q_lit_9a98ac8d-b2f', 'JAMB', 'MAIN', '', '', 2026, 79474, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_d5228e28-533', 'LIT', 'OBJ', NULL, NULL, 'This question is based on General Literature Principles and Literary Appreciation
-
-
-
- &#39;A slight breeze murmured in the air. Grasses swayed as if in resentment. Over the horizon, just beneath the spectrum of the ascending sun, horizontal bands of red cloud hung menacingly above the tips of the trees and the morning air smelled of burnt clay.
-
-
-
- The Victims by Isidore Okpewho
-
-
-
- Effect in the above passage is achieved through the use of', '[{"key":"A","textMd":"visual images"},{"key":"B","textMd":"detailed description"},{"key":"C","textMd":"adequate punctuation"},{"key":"D","textMd":"subdued tone"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-30T00:00:14.538Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a493d5e3-14d', 'q_lit_d5228e28-533', 'JAMB', 'MAIN', '', '', 2026, 79475, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_ba52c523-29f', 'LIT', 'OBJ', NULL, NULL, 'This question is based on General Literature Principles and Literary Appreciation
 
 

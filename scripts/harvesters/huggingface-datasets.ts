@@ -85,7 +85,7 @@ function extractInlineImgUrls(html: string): string[] {
   return out;
 }
 
-function resolvePhotoUrls(photo: string, editorImages: string, questionHtml: string): string[] {
+export function resolvePhotoUrls(photo: string, editorImages: string, questionHtml: string): string[] {
   const urls: string[] = [];
   const seen = new Set<string>();
   const add = (u: string) => {

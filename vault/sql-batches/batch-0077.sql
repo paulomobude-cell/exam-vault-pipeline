@@ -82,7 +82,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a8ce2742-9f9', 'q_phe_6e12b2ba-563', 'JAMB', 'MAIN', '', '', 2023, 68299, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d5f1f52f-d0f', 'q_phe_c4727b2f-403', 'JAMB', 'MAIN', '', '', 2023, 68301, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a65e1b71-c0f', 'q_phe_8a07bc01-05d', 'JAMB', 'MAIN', '', '', 2023, 68302, 'D');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc9dee76-420', 'q_phe_3032a6d8-e4d', 'JAMB', 'MAIN', '', '', 2023, 68303, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9669c1b6-b5c', 'q_phe_28635b40-ef3', 'JAMB', 'MAIN', '', '', 2023, 68304, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3bf6a9a2-7b7', 'q_phe_26a4b342-575', 'JAMB', 'MAIN', '', '', 2023, 68305, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5589c347-ffa', 'q_phe_725b41ff-50b', 'JAMB', 'MAIN', '', '', 2023, 68306, 'D');
@@ -623,10 +622,7 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_146e773c-0e7', 'q_irs_b2fea35c-830', 'JAMB', 'MAIN', '', '', 2023, 68465, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_05732962-870', 'q_irs_27b5edb4-c72', 'JAMB', 'MAIN', '', '', 2023, 68467, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_14abaed4-7be', 'q_irs_a7cffade-504', 'JAMB', 'MAIN', '', '', 2023, 68468, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bad412e8-34d', 'q_irs_cd720691-bda', 'JAMB', 'MAIN', '', '', 2023, 68469, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_792d1d83-524', 'q_irs_dd0ab4cf-6d6', 'JAMB', 'MAIN', '', '', 2023, 68470, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_irs_67ea7fd3-8c5', 'IRS', 'OBJ', NULL, NULL, 'The Qur&#39;an is to Muhammad(S.A.W.) as Suhuf is to', '[{"key":"A","textMd":"Isa(A.S)"},{"key":"B","textMd":"Daud(A.S)"},{"key":"C","textMd":"Daud(A.S)"},{"key":"D","textMd":"Yusuf(A.S)"}]', 'B', 'The Qur&#39;an was revealed to Prophet Muhammad (S.A.W.), and the Suhuf (Scrolls) were revealed to Prophet Ibrahim (A.S). Therefore, the Qur&#39;an is to Muhammad (S.A.W.) as Suhuf is to Ibrahim (A.S).', 'irs/general', 2, 'verified', 'historical', '2026-12-29T16:48:56.977Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0e506a8-02a', 'q_irs_67ea7fd3-8c5', 'JAMB', 'MAIN', '', '', 2023, 68471, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_966205ad-152', 'q_irs_3d40a897-9d0', 'JAMB', 'MAIN', '', '', 2023, 68472, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_irs_83d9bfd0-9a6', 'IRS', 'OBJ', NULL, NULL, 'Talaq al-Bida&#39;ah takes effect when divorce is pronounced', '[{"key":"A","textMd":"when the wife is still in her marital home"},{"key":"B","textMd":"when the wife is purified of her menses"},{"key":"C","textMd":"verbally or in writing"},{"key":"D","textMd":"three times simultaneously"}]', 'D', 'Talaq al-Bida&#39;ah, also known as the innovated divorce, takes effect when divorce is pronounced three times simultaneously. This practice is considered to be against the teachings of Prophet Muhammad (S.A.W) as it does not allow for the period of reconciliation that is recommended in Islam.', 'irs/general', 2, 'verified', 'historical', '2026-12-29T16:48:56.977Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c57092ff-cc0', 'q_irs_83d9bfd0-9a6', 'JAMB', 'MAIN', '', '', 2023, 68473, 'D');
@@ -663,7 +659,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a3a30b46-996', 'q_his_fe34162c-9b5', 'JAMB', 'MAIN', '', '', 2023, 68500, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_863ab6dc-9a1', 'q_his_454d6b1b-d49', 'JAMB', 'MAIN', '', '', 2023, 68501, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_867ece74-012', 'q_his_5cbd50ec-a11', 'JAMB', 'MAIN', '', '', 2023, 68502, 'A');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a431c1db-256', 'q_his_4075c364-aee', 'JAMB', 'MAIN', '', '', 2023, 68503, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a79eb94a-d2b', 'q_his_0641133d-4bd', 'JAMB', 'MAIN', '', '', 2023, 68504, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2fc6d957-9ac', 'q_his_10d6d0bd-504', 'JAMB', 'MAIN', '', '', 2023, 68505, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cdf39907-368', 'q_his_b4412567-ba5', 'JAMB', 'MAIN', '', '', 2023, 68506, 'D');
@@ -672,7 +667,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c777eaf9-b0b', 'q_his_9a8d02d5-c98', 'JAMB', 'MAIN', '', '', 2023, 68508, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_caf206fc-6e8', 'q_his_a49d33ad-5b6', 'JAMB', 'MAIN', '', '', 2023, 68509, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b317b560-ff6', 'q_his_d953623f-a67', 'JAMB', 'MAIN', '', '', 2023, 68510, 'D');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9abae891-b8f', 'q_his_5da2d6f3-fc1', 'JAMB', 'MAIN', '', '', 2023, 68512, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2010aaf-93d', 'q_his_4f39089a-68c', 'JAMB', 'MAIN', '', '', 2023, 68513, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_367ca03f-245', 'q_his_9efcc4ae-237', 'JAMB', 'MAIN', '', '', 2023, 68514, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea579502-7ad', 'q_his_41ddc7ec-fa0', 'JAMB', 'MAIN', '', '', 2023, 68515, 'D');
@@ -1422,7 +1416,6 @@ INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, 
  *A good moral, my lord: it is not enough to speak, but to speak true.*', 'c90b491ffeea52c45a5d8ccc', '2026-12-29T16:48:58.664Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f144fb11-f6c', 'q_lit_3981c486-136', 'WAEC', 'MAIN', '', '', 2023, 68796, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5db312cb-441', 'q_geo_fa3e266e-577', 'WAEC', 'MAIN', '', '', 2023, 68797, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62e42f78-d28', 'q_geo_4d36dcaf-71d', 'WAEC', 'MAIN', '', '', 2023, 68798, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8fc4561c-d8b', 'q_lit_a894db71-c20', 'WAEC', 'MAIN', '', '', 2023, 68799, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mkt_aa0d0464-6f4', 'MKT', 'THEORY', NULL, NULL, '(a). State **five** functions of a wholesaler
 
@@ -3740,7 +3733,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6edc125-76c', 'q_fur_mth_1bb9e58c-cb7', 'WAEC', 'MAIN', '', '', 2023, 69109, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_1019efd7-a53', 'COM', 'OBJ', NULL, NULL, 'Which of the following is **not** a factor of production?', '[{"key":"A","textMd":"Capital"},{"key":"B","textMd":"Staffing"},{"key":"C","textMd":"Labour"},{"key":"D","textMd":"Land"}]', 'B', 'In economics, the four main factors of production are land, labor, capital, and entrepreneurship. Staffing is not considered a factor of production. It is rather a function of management that involves recruiting, selecting, training and developing employees.', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:48:59.327Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2d12a902-a56', 'q_com_1019efd7-a53', 'WAEC', 'MAIN', '', '', 2023, 69110, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62f7caed-82c', 'q_com_57aa34ec-e84', 'WAEC', 'MAIN', '', '', 2023, 69111, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fur_mth_2a5a45cd-200', 'FUR_MTH', 'OBJ', NULL, NULL, 'An exponential sequence (G.P.) is given by 8&radic;2, 16&radic;2, 32&radic;2, ... . Find the n$^{th}$ term of the sequence', '[{"key":"A","textMd":"$8\\sqrt2^n$"},{"key":"B","textMd":"$2^{(n+2)}\\sqrt2$"},{"key":"C","textMd":"$\\sqrt2^{(n+3)}$"},{"key":"D","textMd":"$8n\\sqrt2$"}]', 'B', '8&radic;2, 16&radic;2, 32&radic;2, ..
 
 
@@ -3939,276 +3931,6 @@ Is the firm operating is the long-run or short-run? Explain your answer.
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_d274bfbc-3ba', 'q_eco_e8cbb57e-e56', 'stem', 'vault/assets/ECO/q_eco_e8cbb57e-e56-0.webp', 400, 300, 'ECO exam diagram');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2a8ca31-312', 'q_eco_e8cbb57e-e56', 'WAEC', 'MAIN', '', '', 2023, 69123, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2c2cab4f-7c7', 'q_mth_af7cf97a-b7c', 'WAEC', 'MAIN', '', '', 2023, 69124, 'D');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eco_bfb7de87-dc0', 'ECO', 'THEORY', NULL, NULL, 'a.
-
-
-
- i.** Table 1** below represents the output levels of a firm producing hand sanitizer. Use the information to answer the questions that follow.
-
-
-
-**Table 1**
-
-
-
- 
-
-
-
- 
- 
- 
- Output (units) 
- 0 
- 10 
- 18 
- 28 
- 36 
- 45 
- 
- 
- 
-
- 
-
-If the cost function of the firm is given as C = 30 + 4q, where C is the total cost and q is the units produced, calculate the:
-
-
-
-total cost in dollars of producing:
-
-
-
-18 units
-
-
-
- ii. **Table 1** below represents the output levels of a firm producing hand sanitizer. Use the information to answer the questions that follow.
-
-
-
-**Table 1**
-
-
-
- 
-
-
-
- 
- 
- 
- Output (units) 
- 0 
- 10 
- 18 
- 28 
- 36 
- 45 
- 
- 
- 
-
- 
-
-If the cost function of the firm is given as C = 30 + 4q, where C is the total cost and q is the units produced, calculate the:
-
-
-
-total cost in dollars of producing:
-
-36 units
-
-
-
- b. 
-
-
-
- i. Average costs in dollars of producing:
-
-28 units
-
-
-
- ii. Average costs in dollars of producing:
-
-45 units
-
-
-
- c. What is the marginal cost in dollars of producing 28 units?
-
-
-
- d. Determine the profit made from producing 45 units when the market price is fixed at $5.00 per unit.
-
-
-
- e. Determine the fixed cost of the firm. Explain your answer.', '[]', '', 'ai. 
-
-
-
- C = 30 + 4q
-
-when q = 18units
-
-
-
-C = 30 + 4(18)
-
-= 30 + 72
-
-= 102 dollars
-
-
-
- aii. 
-
-
-
- C = 30 + 4q
-
-when q = 36 units
-
-
-
-C = 30 + 4(36)
-
-= 30 + 144
-
-= 174 dollars
-
-
-
- bi. 
-
-
-
- At 28 units
-
-
-
- Average cost = $\frac{Total Cost}{Quantity}$
-
-
-
- 
-
-NOTE: TC = C = 30 + 4q
-
-
-
-Therefore, AC =$\frac{30+4q}{q}$
-
-
-
- = $\frac{30+4(28)}{q}$
-
-
-
- =$\frac{142}{28}$
-
-
-
- 
-
-= 5.07 dollars
-
-
-
- bii. 
-
-
-
- At 45 units
-
-
-
- Average cost = $\frac{Total Cost}{Quantity}$
-
-
-
- 
-
-NOTE: TC = C = 30 + 4q
-
- 
-
-
-
- Therefore, AC =$\frac{30+4q}{q}$
-
-
-
- 
-
-= $\frac{30+4(45)}{45}$
-
-
-
- 
-
-
-
- =$\frac{210}{45}$
-
-= 4.66 dollars
-
-
-
- 
-
-
-
- c. 
-
-
-
- Marginal cost at 28 units produced = Total cost at 28 units - Total cost at 18 units
-
-
-
- =$\frac{30+4(28)-30+4(18)}{28-18}$
-
-
-
- = $\frac{142-102}{10}$
-
-
-
- 
-
-= $4.00
-
-
-
- d. 
-
-
-
- Profit (&pi;) = Total sales at 45 units - Total cost at 45 units
-
-= ($5 x 45) - ( 30 + 4(45))
-
-= 225 - 210
-
-= $15.00
-
-
-
- e. 
-
-
-
- Fixed cost is zero. Fixed cost is a cost that does not change, i.e when q = 0 then C = 30 +4(0)
-
-= C = 30 + 4(0)
-
-= 30 + 0
-
-= $30', 'eco/general', 2, 'unverified', 'historical', '2026-12-29T16:48:59.518Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1918119e-120', 'q_eco_bfb7de87-dc0', 'WAEC', 'MAIN', '', '', 2023, 69125, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_d655e03a-aa5', 'MTH', 'OBJ', NULL, NULL, 'A number is chosen at random from 40 and 50 **inclusive**. Find the probability that the number is prime.', '[{"key":"A","textMd":"$\\frac{8}{11}$"},{"key":"B","textMd":"$\\frac{3}{11}$"},{"key":"C","textMd":"$\\frac{4}{11}$"},{"key":"D","textMd":"$\\frac{5}{11}$"}]', 'B', 'Total numbers from 40 to 50 **inclusive** = 11 (40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50).
 
 
@@ -4511,7 +4233,6 @@ i. raw materials
 
 - Generation of employment: the concentration of many industries in an area leads to the creation of many job opportunities.', 'eco/general', 2, 'unverified', 'historical', '2026-12-29T16:48:59.519Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c3e2fb22-449', 'q_eco_d11e03bf-9ed', 'WAEC', 'MAIN', '', '', 2023, 69133, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6402819f-382', 'q_com_23a319c6-ddd', 'WAEC', 'MAIN', '', '', 2023, 69134, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eco_afd31965-3bf', 'ECO', 'THEORY', NULL, NULL, 'a. Define Gross Domestic Product (GDP)
 
 
@@ -5033,7 +4754,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 Police officers holding batons impounded the banker&#39;s car.', '[{"key":"A","textMd":"collected"},{"key":"B","textMd":"banned"},{"key":"C","textMd":"banished"},{"key":"D","textMd":"seized"}]', 'D', 'The word &#39;impounded&#39; in the context of the sentence means to seize or take possession of. Therefore, the correct option is &#39;seized&#39;', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:49:00.278Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0de62ecb-d8a', 'q_eng_d9ca20f3-d1f', 'WAEC', 'MAIN', '', '', 2023, 69193, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_757dd8d1-a1a', 'q_acc_f6cd52e1-c91', 'WAEC', 'MAIN', '', '', 2023, 69194, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c0f8ce2-2e5', 'q_fur_mth_29bb909a-2c2', 'WAEC', 'MAIN', '', '', 2023, 69195, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_da014104-129', 'ENG', 'OBJ', NULL, NULL, 'From the words lettered A to D below each of the. following sentences, choose the word or group of words that is nearest in meaning to the underlined word as it is used in the sentence
 
 The English teacher is always cheerful.', '[{"key":"A","textMd":"careful"},{"key":"B","textMd":"gleeful"},{"key":"C","textMd":"satisfied"},{"key":"D","textMd":"zealous"}]', 'B', 'The word &#39;cheerful&#39; means being in good spirits, happy or gleeful. Therefore, the correct option is &#39;gleeful&#39;.', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:49:00.278Z');
@@ -5507,12 +5227,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d069d0b-713', 'q_acc_b9b1f9cc-8ea', 'WAEC', 'MAIN', '', '', 2023, 69255, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_378f9ec2-61f', 'ENG', 'THEORY', 'pas_1382859d4e27e9c8c1fc898e', NULL, 'In what age range would you place Mma Koku?', '[]', '', 'Mma Koku is described as an &#39;early septuagarian&#39; in the passage. A septuagarian is someone who is in their seventies. Therefore, Mma Koku is in her early seventies.', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:49:00.290Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_806456df-1ac', 'q_eng_378f9ec2-61f', 'WAEC', 'MAIN', '', '', 2023, 69256, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4107cffc-895', 'ENG', 'THEORY', 'pas_1382859d4e27e9c8c1fc898e', NULL, '...sky stops weeping...
-
-
-
- What figure of speech is contained in the expression above?', '[]', '', 'The expression &#39;sky stops weeping&#39; is a figure of speech known as personification. Personification is a figure of speech in which a thing, an idea or an animal is given human attributes. The non-human entities are portrayed in such a way that we feel they have the ability to act like human beings. In this case, the sky is given the human attribute of weeping, which means raining.', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:49:00.290Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8cbb6a8-df4', 'q_eng_4107cffc-895', 'WAEC', 'MAIN', '', '', 2023, 69257, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_d6d6a9b4-954', 'ENG', 'THEORY', 'pas_1382859d4e27e9c8c1fc898e', NULL, '...before he leaves for the city...
 
 
@@ -6100,8 +5814,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cbc6f856-c7d', 'q_com_ed5f8ef1-c84', 'WAEC', 'MAIN', '', '', 2023, 69308, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2ede50f1-5b4', 'q_com_4bd4cee2-27e', 'WAEC', 'MAIN', '', '', 2023, 69309, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5b7a49e4-e14', 'q_com_23f6cb50-a2d', 'WAEC', 'MAIN', '', '', 2023, 69310, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_fd1264ac-5aa', 'COM', 'OBJ', NULL, NULL, 'Which of the following is **not** a form of sales promotion?', '[{"key":"A","textMd":"Cash on delivery"},{"key":"B","textMd":"Cash on delivery"},{"key":"C","textMd":"Free samples"},{"key":"D","textMd":"Buy one get one free"}]', 'B', 'The forms of sales promotion are: free sample, special price sales, premium offer, competitions, trade fairs, special discounts, co-operative advert, free goods.', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:49:00.674Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_93e66163-ae1', 'q_com_fd1264ac-5aa', 'WAEC', 'MAIN', '', '', 2023, 69311, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_e032bb37-5af', 'MTH', 'THEORY', NULL, NULL, 'a. M = {n: 2n - 3 ≤ 37} Where n is a counting number. i). write down all the elements in M.
 
 ii. If a number is selected at random from M what is the probability that it is a:
@@ -11162,170 +10874,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  4. **Lack of Righteousness and Fervency** (James 5:16b-18): James emphasizes the effectiveness of the prayers of a righteous person. Lack of righteousness and fervency in prayer can hinder its efficacy. Genuine and fervent prayers, exemplified by the persistent and passionate prayer of Elijah, are more likely to produce powerful results. A lack of righteousness and fervency may impede the impact of prayer.', 'crs/general', 2, 'unverified', 'historical', '2026-12-29T16:49:01.814Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc993955-dd7', 'q_crs_bf34764e-50d', 'WAEC', 'MAIN', '', '', 2023, 69486, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_fc7480df-e13', 'PHY', 'THEORY', NULL, NULL, 'ai. Why are parabolic mirrors suitable for use in the headlamps of vehicles?
-
-
-
- ii. Draw a ray diagram to illustrate the answer in 10(a)(i).
-
-
-
- bi. State **two** applications of echoes.
-
-
-
- 
-
-
-
- ii. An observer standing at a point, P, on the same horizontal ground as the foot, H, of a tower, shouts, and 1.20 s later, he hears the echo. He then moved to another point, Q, 40 m from P, and shouted again but the echo was heard after 1.45 s. Calculate the:
-
-I. distance between P and H;
-
-II. speed of sound in air.
-
-
-
- ci. Define the term absolute refractive index of a medium.
-
-
-
- ii. A piece of coin falls accidentally into a tank containing two immiscible liquids A and B as illustrated in Fig. 10.0 above.
-
-
-
- 
-
-
-
- Calculate the displacement of the coin when viewed vertically from above.
-
-[refractive index of A = 1.3, refractive index of B = 1.4]', '[]', '', 'ai. Parabolic mirrors, due to their ability to efficiently collect and focus incoming parallel light rays, are suitable for use in vehicle headlamps, ensuring a concentrated and directed beam of light for improved visibility and reduced glare.
-
-
-
- ii. 
-
-
-
- bi. &ndash; Sonar Systems: Sonar (Sound Navigation and Ranging) systems use echoes to determine the depth and location of objects underwater. A sound signal is emitted, and the time it takes for the signal to bounce off an object and return as an echo is used to calculate the distance to the object. Sonar is commonly used in marine navigation, fishing, and underwater mapping.
-
-
-
-- Medical Imaging: In medical ultrasound imaging, echoes are used to create images of the interior of the body. High-frequency sound waves are directed into the body, and the echoes that bounce back from different tissues are used to generate detailed images of organs, blood vessels, and developing fetuses during pregnancy.
-
-
-
-- Architectural Design: Architects and engineers use echoes to evaluate the acoustics of buildings and design spaces with optimal sound qualities. The controlled use of echoes can enhance the sound in concert halls, auditoriums, and theaters, providing a more enjoyable listening experience for audiences.
-
-
-
-- Geological Surveys: Seismic surveys use echoes generated by controlled explosions or mechanical sources to map subsurface geological features. By analyzing the time it takes for seismic waves to reflect off different rock layers, geologists can infer the composition and structure of the Earth&#39;s subsurface.
-
-
-
-- Surveying and Distance Measurement: Echoes are used in surveying and distance measurement equipment like total stations and laser rangefinders. A laser or light signal is emitted, and the time it takes for the light to bounce off a target and return is used to measure distances accurately.
-
-
-
-- Echo Sounding in Navigation: In addition to sonar, echo sounding is used in navigation to determine water depth, especially in shallow or coastal areas. A sound signal is sent to the seabed, and the time it takes for the echo to return helps sailors and navigators avoid underwater hazards.
-
-
-
-- Musical Effects: Musicians and audio engineers often use echoes and reverb effects in music production. These effects add depth and dimension to music by simulating the reflection of sound in different environments. Echoes and reverb are commonly used in recording studios, live concerts, and digital audio effects.
-
-
-
- 
-
-
-
- ii. V = $\frac{2d}{t}$
-
-
-
- Case1: V = $\frac{2d}{1.2}$ 
-
-
-
- Case2: V = $\frac{2(40 + d)}{1.45}$
-
-
-
- Equating case 1 and 2
-
-
-
- $\frac{2d}{1.2}$ = $\frac{2(40 + d)}{1.45}$
-
-
-
- 2.9d = 96 + 2.4d
-
-
-
- 2.9d - 2.4d = 96
-
-
-
- 0.5d = 96
-
-
-
- d = $\frac{96}{0.5}$
-
-
-
- = 192m
-
-
-
- &there4; Distance between P and H = 192m
-
-
-
- put d = 192m into case(1)
-
-
-
- 
-
-
-
- V = $\frac{2d}{1.2}$ 
-
-
-
- V = $\frac{2\times192}{1.2}$ = 320m/s
-
-
-
- ci. The absolute refractive index of a medium is the ratio of the speed of light in a vacuum to the speed of light in the medium. It is a measure of how much a medium slows down light.
-
-
-
- ii. Displacement = real depth - $\frac{real depth}{refractive index }$ ( n = $\frac{real depth}{apparentdepth }$)
-
-
-
- = real depth( 1 - $\frac{1}{n}$)
-
-
-
- For liquid A, displacement,d = 8 (1 - $\frac{1}{1.3}$) = 9.23cm
-
-
-
- For liquid B, displacement,d = 40( 1 - $\frac{1}{1.4}$) = 2.29cm
-
-
-
- &there4; Total displacement = 9.23 + 2.29 = 11.52cm
-
-
-
- &there4; the apparent position of the coin is 11.52cm from the bottom.', 'phy/general', 2, 'unverified', 'historical', '2026-12-29T16:49:01.893Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_387cb8c1-82d', 'q_phy_fc7480df-e13', 'WAEC', 'MAIN', '', '', 2023, 69487, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_590f644e-454', 'CRS', 'THEORY', NULL, NULL, '(a) Highlight Peter&#39;s advice to elders and the youth of the church on how to promote good relationships.
 
 (b) Indicate three ways by which conflict retards the growth of the church.', '[]', '', 'Peter provides advice to both elders and young people in the church in his first epistle (1 Peter). Peter advises elders to shepherd the flock of God among them. This involves providing guidance, care, and protection to the members of the community Elders are encouraged to serve willingly and eagerly, not out of compulsion or for personal gain. The emphasis is on a genuine desire to serve the community with a servant&#39;s heart (1 Peter. Elders are also urged to be examples to the flock. This involves living lives worthy of emulation by modelling the Christian virtues they preach and demonstrating the principles of faith and love. Peter stresses the importance of humility and instructs elders to clothe themselves with humility in their interactions with one another and with the congregation. Humility fosters unity and positive relationships. Elders are also encouraged to cast their anxieties on God, trusting in His care and provision. This advice acknowledges the challenges and responsibilities that come with leadership and emphasizes reliance on God&#39;s support (1 Peter 5:7).
@@ -17197,24 +16745,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_da18bdc3-da8', 'q_bio_a825fae8-3ec', 'JAMB', 'MAIN', '', '', 2024, 69874, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d710d5c-010', 'q_eng_0c39310e-bfb', 'JAMB', 'MAIN', '', '', 2024, 69875, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe4bb340-555', 'q_eng_d1456365-324', 'JAMB', 'MAIN', '', '', 2024, 69878, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_bio_97d8322e-2b5', 'BIO', 'OBJ', NULL, NULL, '**I**
-
-
-
- **6 X + 6 H$_2$O &rarr; C$_6$H$_{12}$O$_6$ + 6O$_2$ **
-
-
-
- ** III chlorophyll II IV**
-
-
-
- Use the diagram above to answer question that follows
-
-
-
- The part labelled I is', '[{"key":"A","textMd":"enzyme"},{"key":"B","textMd":"water"},{"key":"C","textMd":"sunlight"},{"key":"D","textMd":"chemical"}]', 'C', 'The chemical reaction represents photosynthesis, a process through which green plants manufacture their food in the presence of **sunlight, **making use of Carbon(IV) oxide and Water.', 'bio/general', 2, 'verified', 'historical', '2026-12-29T16:49:06.641Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_83d6b973-ce6', 'q_bio_97d8322e-2b5', 'JAMB', 'MAIN', '', '', 2024, 69879, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_51b645cf-b9d', 'MTH', 'OBJ', NULL, NULL, 'The solution of the simultaneous inequalities $2x - 2 \leq$ y and $ 2y - 2 \leq$ x is represented by 
 
 
@@ -18567,24 +18097,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6cf9642e-c74', 'q_mth_949628eb-a7e', 'JAMB', 'MAIN', '', '', 2024, 70192, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5659b2e5-26c', 'q_bio_8e645855-621', 'JAMB', 'MAIN', '', '', 2024, 70193, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16320ed0-f69', 'q_chm_2908bef1-92a', 'JAMB', 'MAIN', '', '', 2024, 70194, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_b05eb105-1c2', 'MTH', 'OBJ', NULL, NULL, 'PQR is a triangle such that |PQ| = |QR| = 8cm and QPR = 60&ordm;. Find the area of $\angle$ PQR', '[{"key":"A","textMd":"16$\\sqrt{3}cm^2$"},{"key":"B","textMd":"16$\\sqrt{2}cm^2$"},{"key":"C","textMd":"8$\\sqrt{3}cm^2$"},{"key":"D","textMd":"16$\\sqrt{2}cm^2$"}]', 'A', 'The area of a triangle given two sides and the included angle = $\frac{1}{2}$ x a x b x Sin$\theta$
-
-
-
- a = b = 8cm 
-
-
-
- $\theta$ = 60&ordm;
-
-
-
- Area = $\frac{1}{2}$ x 8 x 8 x Sin 60&ordm; = $\frac{1}{2}$ x 64 x $\frac{\sqrt{3}}{2}$ ( Sin 60&ordm; = $\frac{\sqrt{3}}{2}$ )
-
-
-
- = $\frac{64\sqrt{3}}{4}$ = 16$\sqrt{3}cm^2$', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:49:07.811Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8bf444b-b3d', 'q_mth_b05eb105-1c2', 'JAMB', 'MAIN', '', '', 2024, 70195, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_417a3590-4aa', 'ENG', 'OBJ', NULL, NULL, '**Choose the appropriate stress pattern from the options. The stressed syllables are written in capital letters. **
 
 
@@ -21076,16 +20588,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c049712-03b', 'q_csc_1aaa1418-94b', 'JAMB', 'MAIN', '', '', 2024, 70975, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_csc_63b6e386-825', 'CSC', 'OBJ', NULL, NULL, 'Which toolbar in word processing packages provides options for adjusting paragraph alignment, indentation,and spacing.', '[{"key":"A","textMd":"Review Toolbar"},{"key":"B","textMd":"Insert Toolbar"},{"key":"C","textMd":"View Toolbar"},{"key":"D","textMd":"Formatting Toolbar"}]', 'D', 'The formatting toolbar is specifically designed for controlling the appearance of your paragraphs. This includes options for setting alignment (left, right, center, justified), adjusting indentation (left and right), and modifying spacing settings (before and after paragraphs, line spacing).', 'csc/general', 2, 'verified', 'historical', '2026-12-29T16:49:12.109Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d45cc93-e84', 'q_csc_63b6e386-825', 'JAMB', 'MAIN', '', '', 2024, 70976, 'D');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_csc_90cb39e8-9ea', 'CSC', 'OBJ', NULL, NULL, 'How can you add speaker notes to a PowerPoint slide?
-
-
-
-
-
-You can add speaker notes by clicking on "View" and then selecting "Notes Page" to open the notes pane where you can
-
-e your notes.', '[{"key":"A","textMd":"Click on"},{"key":"B","textMd":"Click on"},{"key":"C","textMd":"Click on"},{"key":"D","textMd":"Click on"}]', 'D', '', 'csc/general', 2, 'verified', 'historical', '2026-12-29T16:49:12.109Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a965f0a-2b9', 'q_csc_90cb39e8-9ea', 'JAMB', 'MAIN', '', '', 2024, 70977, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dd3a6ced-70f', 'q_csc_e16730d3-cad', 'JAMB', 'MAIN', '', '', 2024, 70978, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_368c2ec1-6c6', 'q_eco_bfd7f8ee-7d5', 'JAMB', 'MAIN', '', '', 2024, 70979, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6807ae56-911', 'q_eco_ebd08ac3-ecb', 'JAMB', 'MAIN', '', '', 2024, 70980, 'C');
@@ -21101,7 +20603,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_86ae17cf-cbd', 'q_csc_f0d2a7a1-490', 'JAMB', 'MAIN', '', '', 2024, 70990, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_409a42f8-533', 'q_csc_ad714e09-197', 'JAMB', 'MAIN', '', '', 2024, 70991, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d47f965a-d9a', 'q_csc_67416cc3-452', 'JAMB', 'MAIN', '', '', 2024, 70993, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d24004bb-107', 'q_csc_b73eb151-c35', 'JAMB', 'MAIN', '', '', 2024, 70994, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_035544ca-2ab', 'q_csc_7c19e774-f4d', 'JAMB', 'MAIN', '', '', 2024, 70996, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_428e3d3c-d03', 'q_csc_66efc079-66c', 'JAMB', 'MAIN', '', '', 2024, 70997, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee864499-ad4', 'q_csc_4e80aa96-eb0', 'JAMB', 'MAIN', '', '', 2024, 70998, 'D');
@@ -21118,8 +20619,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_32fff6ea-3cc', 'q_com_fe38729e-bdd', 'JAMB', 'MAIN', '', '', 2024, 71009, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_687ee64b-fab', 'q_csc_ca94fd86-cd0', 'JAMB', 'MAIN', '', '', 2024, 71010, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e2a602a-9ee', 'q_com_48907f99-94a', 'JAMB', 'MAIN', '', '', 2024, 71011, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3717bca7-b1e', 'q_csc_816b542b-162', 'JAMB', 'MAIN', '', '', 2024, 71012, 'A');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a131c6d-399', 'q_csc_55e09655-5ea', 'JAMB', 'MAIN', '', '', 2024, 71013, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0e076123-344', 'q_com_d546c505-f35', 'JAMB', 'MAIN', '', '', 2024, 71014, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1ca45e8-d82', 'q_com_d4312de2-116', 'JAMB', 'MAIN', '', '', 2024, 71015, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8cbd7fce-ff6', 'q_com_9f273889-60d', 'JAMB', 'MAIN', '', '', 2024, 71016, 'A');
@@ -21227,32 +20726,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  Finally, join together the two, we have **2,3-dimethyl pent-2-ene**', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:49:12.114Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95e682c8-70f', 'q_chm_86ddcfdb-d1e', 'JAMB', 'MAIN', '', '', 2024, 71057, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_98d65d16-2e8', 'CHM', 'OBJ', NULL, NULL, 'H$_2$SO$_4$
-
-
-
- C$_2$H$_5$OH &rarr; C$_2$H$_4$
-
-
-
- 170$^0$C
-
-
-
- The reaction above illustrates', '[{"key":"A","textMd":"oxidation"},{"key":"B","textMd":"esterification"},{"key":"C","textMd":"dehydration"},{"key":"D","textMd":"polymerization"}]', 'C', 'The dehydration of ethanol is a chemical reaction that produces ethene and water from ethanol: 
-
-
-
- The chemical equation for the dehydration of ethanol is:
-
-
-
- CH$_3$CH$_2$OH + H$_2$SO$_4$ &rarr; CH$_2$=CH$_2$ + H$_2$O
-
-
-
- The reaction is performed by heating ethanol with concentrated sulfuric acid at around 170°C. Sulfuric acid is a dehydrating agent, meaning it absorbs water.', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:49:12.114Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4ac2fc1f-b35', 'q_chm_98d65d16-2e8', 'JAMB', 'MAIN', '', '', 2024, 71058, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fre_b2fee5c3-d03', 'FRE', 'OBJ', NULL, NULL, 'Jevais &agrave; Lagos _____ les vacances.', '[{"key":"A","textMd":"pendant"},{"key":"B","textMd":"Par"},{"key":"C","textMd":"''contre"},{"key":"D","textMd":"depuis"}]', 'A', 'The correct answer is pendant
 
 The correct sentence would be: "Je vais &agrave; Lagos pendant les vacances." Which translates to "I am going to Lagos during the holidays." "Pendant" is a preposition that indicates an action that occurs during a specific period of time, in this case, the holidays.
@@ -21417,7 +20890,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15cacb42-d44', 'q_his_ec4d36b7-80e', 'JAMB', 'MAIN', '', '', 2024, 71116, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8ceabf7d-75c', 'q_his_41978865-05d', 'JAMB', 'MAIN', '', '', 2024, 71117, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b3c5a7c9-570', 'q_his_e8eabeee-c6d', 'JAMB', 'MAIN', '', '', 2024, 71118, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_edf46b0e-4ea', 'q_his_ea7385b1-8b5', 'JAMB', 'MAIN', '', '', 2024, 71119, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c5bf3d89-ae6', 'q_his_3f647760-18f', 'JAMB', 'MAIN', '', '', 2024, 71120, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_his_3d3eb38a-5d2', 'HIS', 'OBJ', NULL, NULL, 'One of the key factors that led to military intervention in Nigeria&#39;s First Republic was', '[{"key":"A","textMd":"Widespread corruption and political instability"},{"key":"B","textMd":"External military threats"},{"key":"C","textMd":"The refusal of political leaders to implement Western education"},{"key":"D","textMd":"The lack of interest in independence"}]', 'A', 'The correct answer is Widespread corruption and political instability. One of the key factors that led to military intervention in Nigeria&#39;s First Republic was the widespread corruption and political instability that undermined the democratic process.', 'his/general', 2, 'verified', 'historical', '2026-12-29T16:49:12.118Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_443af0fe-0e7', 'q_his_3d3eb38a-5d2', 'JAMB', 'MAIN', '', '', 2024, 71121, 'A');
@@ -21742,7 +21214,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a961cfb-478', 'q_csc_f5484f9b-22a', 'JAMB', 'MAIN', '', '', 2024, 71373, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bfa17884-f56', 'q_csc_5f7f983a-e90', 'JAMB', 'MAIN', '', '', 2024, 71374, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de1d8d37-1ca', 'q_csc_f601d1b1-e35', 'JAMB', 'MAIN', '', '', 2024, 71375, 'A');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ffb7c7a-4ff', 'q_csc_b73eb151-c35', 'JAMB', 'MAIN', '', '', 2024, 71376, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5c6620d2-a26', 'q_csc_45123a4d-f80', 'JAMB', 'MAIN', '', '', 2024, 71377, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_606bd648-507', 'q_csc_ad714e09-197', 'JAMB', 'MAIN', '', '', 2024, 71378, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_csc_147caa24-258', 'CSC', 'OBJ', NULL, NULL, 'What does the &#39;%&#39; operator represent in programming languages?', '[{"key":"A","textMd":"Assignment"},{"key":"B","textMd":"Modulus"},{"key":"C","textMd":"Concatenation"},{"key":"D","textMd":"Exponentiation"}]', 'B', 'The &#39;%&#39; operator calculates the modulus or remainder of a division operation in programming.', 'csc/general', 2, 'verified', 'historical', '2026-12-29T16:49:12.140Z');
@@ -23520,138 +22991,6 @@ INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, 
 
 
  The plan was worth it, though I still lament the amount of money it gulped.', 'c7402f1a00e073518fb852cd', '2026-12-29T16:49:13.997Z');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e46a06e7-882', 'ENG', 'THEORY', 'pas_c7402f1a00e073518fb852cd', NULL, '(a) What was the writer&#39;s plan for his son?
-
-
-
- (b) Why was the writer dissatisfied with his son&#39;s performance?
-
-
-
- (c) State **two** challenges that the writer faced while growing up.
-
-
-
- (d) What is the writer&#39;s attitude to life?
-
-
-
- (e) State **two** pieces of evidence that suggest that the writer&#39;s children were well cared for.
-
-
-
- (f) ...*no expenses*
-
-
-
- (i) What is the grammatical name given to this expression as it is used in the passage?
-
-
-
- (ii) What is its function?
-
-
-
- (g) *His lack of push was a weight on my shoulders. *What figure of speech is used in the expression above?
-
-
-
- (h) For each of the following words, find another word or phrase which means the same and which can replace it as it is used in the passage:
-
-
-
- (i) scuttled
-
-
-
- (ii) ostentatiously 
-
-
-
- (iii) reputable
-
-
-
- (iv) sprang
-
-
-
- (v) well-groomed
-
-
-
- (vi) reminiscences', '[]', '', '**(a) What was the writer&#39;s plan for his son?**
-
-The writer planned to use his son&#39;s love for parties as a motivation for academic success.
-
-
-
- **(b) Why was the writer dissatisfied with his son&#39;s performance?**
-
-The writer was dissatisfied because his son consistently placed tenth in class for two years and was not putting in enough effort to improve.
-
-
-
- **(c) State two challenges that the writer faced while growing up.**
-
-
-
- 
- His parents were separated, and he was mistreated by his stepmother. 
- He had to work on his father&#39;s farm to raise money for his school fees. 
- 
-
- **(d) What is the writer&#39;s attitude to life?**
-
-The writer believes in hard work, perseverance and self-discipline. He also values modesty and does not believe in extravagant living.
-
-
-
- **(e) State two pieces of evidence that suggest that the writer&#39;s children were well cared for.**
-
-
-
- 
- They attended one of the best schools. 
- They were always well-groomed. 
- 
-
- **(f) ...no expense**
-
-**(i) What is the grammatical name given to this expression as it is used in the passage?**
-
-It is a noun phrase.
-
-
-
- **(ii) What is its function?**
-
-It functions as the object of the verb "had spared."
-
-
-
- **(g) His lack of push was a weight on my shoulders.**
-
-**What figure of speech is used in the expression above?**
-
-Metaphor.
-
-
-
- **(h) For each of the following words, find another word or phrase which means the same and which can replace it as it is used in the passage:**
-
-(i) **scuttled** &ndash; disrupted, ruined, thwarted, shattered, spoilt, upset, wrecked, destroyed, foiled
-
-(ii) **ostentatiously** &ndash; extravagantly, flamboyantly, lavishly, showily, flashily.
-
-(iii) **reputable** &ndash; prestigious, famous, well-known, highly regarded, popular, well-recognised.
-
-(iv) **sprang** &ndash; arose, originated, stemmed, derived, emanated, emerged, came.
-
-(v) **well-groomed** &ndash; neat, well-dressed, clean, presentable, kempt
-
-(vi) **reminiscences** &ndash; memories, recollections, flashbacks, reflections, thoughts.', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:49:13.997Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_12a3ead7-dd4', 'q_eng_e46a06e7-882', 'WAEC', 'MAIN', '', '', 2024, 71812, NULL);
 INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, content_hash, created_at) VALUES ('pas_052b722195047e0ff633e2e5', 'ENG', 'comprehension', NULL, '**SECTION C: SUMMARY**
 
 
@@ -23839,7 +23178,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_382ba862-8f5', 'q_gov_017157a0-0a6', 'WAEC', 'MAIN', '', '', 2024, 71856, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0dc2cc5b-3c1', 'q_gov_88b17995-80e', 'WAEC', 'MAIN', '', '', 2024, 71857, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_192624c0-fa5', 'q_gov_2dad13a5-983', 'WAEC', 'MAIN', '', '', 2024, 71858, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_23cb58e5-d0e', 'q_mth_4f47cdae-e04', 'WAEC', 'MAIN', '', '', 2024, 71859, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d729bd64-6bc', 'q_gov_28fac800-fb9', 'WAEC', 'MAIN', '', '', 2024, 71860, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15072cf9-697', 'q_gov_581cc34c-9e9', 'WAEC', 'MAIN', '', '', 2024, 71861, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1851f7d5-7d6', 'q_gov_336164ec-141', 'WAEC', 'MAIN', '', '', 2024, 71862, 'B');
@@ -23908,14 +23246,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_604fa1f2-e40', 'q_bio_4bfbc83f-127', 'WAEC', 'MAIN', '', '', 2024, 71901, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_414ab2f7-ef3', 'q_bio_e4d37fee-d08', 'WAEC', 'MAIN', '', '', 2024, 71902, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee9d37a6-459', 'q_bio_ec16d27c-da5', 'WAEC', 'MAIN', '', '', 2024, 71903, 'A');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_bio_62c94529-1d0', 'BIO', 'OBJ', NULL, NULL, 'The illustration below is a food chain. Study it and answer questions 29 and 30.
-
- ** Grasses &rarr; Grasshoppers &rarr; Lizards &rarr; Hawks**
-
-
-
- Which of the following statements is not correct about the food chain? The number of', '[{"key":"A","textMd":"grasses eaten by grasshoppers is greater than the number of grasshoppers."},{"key":"B","textMd":"grasses eaten by grasshoppers is fewer than the number of grasshoppers."},{"key":"C","textMd":"grasshoppers eaten by lizards is greater than the number\r\nof lizards."},{"key":"D","textMd":"lizards eaten by hawks is greater than the number of hawks."}]', 'B', 'In a food chain, energy is transferred from one trophic level to the next, with each level typically having fewer individual than the previous ones.In a food chain, producers have more energy than primary consumers. Producers are the first level in a food chain, and they produce their own food using energy from the sun. Primary consumers are the next level up in the food chain, and they eat the producers.', 'bio/general', 2, 'verified', 'historical', '2026-12-29T16:49:14.875Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5f5da3a-db1', 'q_bio_62c94529-1d0', 'WAEC', 'MAIN', '', '', 2024, 71904, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_bio_673453c4-d3f', 'BIO', 'OBJ', NULL, NULL, '**Grasses &rarr; Grasshoppers &rarr; Lizards &rarr; Hawks**
 
 
@@ -26737,7 +26067,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  (iii) Sum of the interior angles of the polygon. = (n - 2)180 = (10 - 2)180 = 8 x 180 = 1,440.', 'mth/general', 2, 'unverified', 'historical', '2026-12-29T16:49:15.943Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_652aaf63-21d', 'q_mth_7c4f3648-56c', 'WAEC', 'MAIN', '', '', 2024, 71983, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dda380cc-907', 'q_lit_ad0c146a-8b5', 'WAEC', 'MAIN', '', '', 2024, 71984, 'A');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2485102e-93f', 'q_lit_cbaab7ab-be3', 'WAEC', 'MAIN', '', '', 2024, 71985, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_bio_82b8f047-5a6', 'BIO', 'PRACTICAL', NULL, NULL, '**SECTION B**
 
 
@@ -28741,147 +28070,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  (ii) It refers to the opposition to the flow of current offered by the cells and batteries themselves resulting in the generation of heat.', 'phy/general', 2, 'unverified', 'historical', '2026-12-29T16:49:17.154Z');
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_17713888-471', 'q_phy_141b6791-22d', 'stem', 'vault/assets/PHY/q_phy_141b6791-22d-0.webp', 400, 319, 'PHY exam diagram');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_166ada00-030', 'q_phy_141b6791-22d', 'WAEC', 'MAIN', '', '', 2024, 72108, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_dd25217b-09f', 'PHY', 'PRACTICAL', NULL, NULL, '**ALTERNATIVE B**
-
-
-
- (a) You are provided with a variable DC power supply E, a key, an ammeter, a voltmeter and other necessary materials
-
-
-
- (i) Set up a circuit as shown in the diagram above with E = 3.0V
-
-
-
- (ii) Close the key.
-
-
-
- (iii) Record the voltmeter reading, V
-
-
-
- (iv) Read the corresponding ammeter reading, I
-
-
-
- (v) Evaluate V$^{-1}$ and I$^{-1}$
-
-
-
- (vi) Repeat the procedure for the four other values of E = 4.5V, 6.0V, 7.5V and 9.0V.
-
-
-
- (vii) Tabulate your readings.
-
-
-
- (viii) Plot a graph with I$^{-1}$ on the vertical axis and V$^{-1}$ on the horizontal axis starting with both axes from the origin. (0, 0)
-
-
-
- (ix) Determine the slope, s of the graph.
-
-
-
- (x) Also, determine the intercept, c on the vertical axis
-
-
-
- (xi) What does the slope, s represent?
-
-
-
- (xii) State two precautions taken to ensure accurate results.
-
-
-
- (b) State two methods by which an electric current can be produced
-
-
-
- (i) State Ohm&#39;s law.', '[]', '', '(vii) 
-
-
-
- 
- 
- 
- E(V) 
- V(V) 
- I(A) 
- V$^{-1}$(V$^{-1}$) 
- 
- I$^{-1}$(I$^{-1}$)
-
-
- 
- 
- 
- 3.00 
- 2.86 
- 1.43 
- 0.350 
- 0.699 
- 
- 
- 4.50 
- 4.28 
- 2.14 
- 0.234 
- 0.467 
- 
- 
- 6.00 
- 5.70 
- 2.86 
- 0.175 
- 0.350 
- 
- 
- 7.50 
- 7.14 
- 3.57 
- 0.140 
- 0.280 
- 
- 
- 9.00 
- 8.57 
- 4.28 
- 0.117 
- 0.234 
- 
- 
- 
-
- (viii) SEE THE GRAPH ABOVE
-
-
-
- (ix) Slope = $\frac{&Delta; I^{-1}}{&Delta; V^{-1}}$ = $\frac{0.6 - 0.3}{0.3 - 0.15}$ = $\frac{0.3}{0.15}$ = 2
-
-
-
- (x) Intercept, c = 0.01
-
-
-
- (xi) Slope, s represents external resistance of the circuit
-
-
-
- (xii) I. I ensured tight connections II. I avoided error due to parallax on the ammeter/voltmeter
-
-
-
- b(i) I. Use of cell II. hydropower
-
-
-
- (ii) Ohm&#39;s law states that the current passing through a metallic conductor is directly proportional to the potential difference applied at both ends provided temperature remains constant.', 'phy/general', 2, 'unverified', 'historical', '2026-12-29T16:49:17.155Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c4c14aaa-a61', 'q_phy_dd25217b-09f', 'WAEC', 'MAIN', '', '', 2024, 72109, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_ac866a62-ecf', 'PHY', 'PRACTICAL', NULL, NULL, '(a) You are provided with two metre rules, two retort stands, a mass, m = 100g, thread, and other necessary apparatus
 
 
@@ -32935,155 +32123,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c7c8d86b-fdf', 'q_civ_8b116927-6fd', 'WAEC', 'MAIN', '', '', 2024, 72395, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_80b2022f-045', 'q_civ_aec3c12c-17a', 'WAEC', 'MAIN', '', '', 2024, 72396, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e23f521-854', 'q_civ_ec17e6f3-083', 'WAEC', 'MAIN', '', '', 2024, 72397, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_dpr_023cca3f-be5', 'DPR', 'THEORY', NULL, NULL, 'The Local Area Network (LAN) in a certain school is connected to the internet. The school also has a management system (MIS) which is used to enroll staff and students in the school. The system requires that users be authenticated before access is granted. Students are also allowed to use computers in the network during their leisure time.
-
-
-
-a(i) State two problems associated with an uncontrolled access to the internet by the students
-
-(ii) How can the problems stated in 4a(i) be prevented?
-
-(b) Give one reason for users&#39; authentication before access to the system is granted
-
-(c) To use the mIS, a staff is expected to log in using a registered username and password.
-
-Table below shows login activities and the login steps to the to the MIS. Specify te correct order or steps in the login process in column Y using the letter A-E attached to the login activities in column X.
-
- 
-
-
-
- 
- 
- 
- **X: Login Activity** 
- **Y: Login Step** 
- 
- 
- A: system authenticates username and password 
- (i) 
- 
- 
- B: click on login 
- (ii) 
- 
- 
- C: enter password 
- (iii) 
- 
- 
- D: (access granted/denied) 
- (iv) 
- 
- 
- E: enter username 
- (v)', '[]', '', '**a(i) Problems Associated with an uncontrolled access to the Internet by students**
-
-
-
- 
- Chatting during classes / Using social media. 
- Virus download. 
- Purchasing items online. 
- Playing games to the detriment of their studies/during classes 
- Watching videos/movies. 
- Playing music 
- 
-
- **(ii) Ways of solving the problems stated in 4a(i) **
-
-
-
- 
- Use of web nannies 
- Use of virus detection software 
- Supervised access by a teacher/technologist/adult 
- Use of filtering software/Content filtering software to block access to inappropriate or harmful websites. 
- Parental controls: Utilize parental control settings available in operating systems, browsers, and routers to Safe search settings: Enable safe search settings in search engines to filter out explicit content. 
- Implementing firewalls / Network - Level Firewalls / Application-Level Firewalls: Use firewalls that specifically manage the traffic of individual applications and services. 
- Time Management Tools - Screen Time Limits - Scheduled Access - Secure Networks - Wi-Fi Security. 
- VPNs (Virtual Private Networks) and Encrypted connections. 
- Monitoring software. 
- Activity monitors. 
- Alerts and Notifications. 
- Digital Literacy Education. 
- Online safety training. 
- 
-
- 
- Critical thinking Skills. 
- Promoting responsible use. 
- Internet etiquette. 
- Encourage balanced use. 
- Establishing clear policies/acceptable use policies. 
- Penalties/Consequences for misuse. 
- Parental and educator involvement. 
- Environmental and supportive strategies. 
- Encouraging healthy online habits. 
- Collaborative approaches. 
- Promote alternative activities. 
- Regular review and adaptation. 
- Stay updated on trends and risks. 
- Cybersecurity Updates: Keep abreast of the latest cybersecurity threats and protective measures. 
- Evolving Technologies: Adapt strategies as new technologies and digital platforms emerge. 
- Regular Policy Review. 
- Explore New Solutions that can enhance internet safety and control. 
- 
-
- **(b) Reason for user authentication be- fore access to the system is granted**
-
-
-
- 
- prevent impersonation 
- prevent unauthorized access 
- ensure only registered users have access 
- ensure data integrity/ safety 
- Support remote and mobile access 
- 
-
- **(c) Steps in using the ****MIS**
-
-
-
- 
-
-
-
- 
- 
- 
- 
- **X: Login Activity**
-
-
- 
- 
- **Y: Login Step**
-
-
- 
- 
- 
- A: system authenticates username and password 
- (i) E 
- 
- 
- B: click on login 
- (ii) C 
- 
- 
- C: enter password 
- (iii) B 
- 
- 
- D: (access granted/denied) 
- (iv) B 
- 
- 
- E: enter username 
- (v) D', 'dpr/general', 2, 'unverified', 'historical', '2026-12-29T16:49:18.846Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2db6906e-686', 'q_dpr_023cca3f-be5', 'WAEC', 'MAIN', '', '', 2024, 72398, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_33439c03-f35', 'q_crs_84ec6997-21b', 'WAEC', 'MAIN', '', '', 2024, 72399, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a14a8b6e-71b', 'q_crs_e27c3f36-1b9', 'WAEC', 'MAIN', '', '', 2024, 72400, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f0b28543-6c4', 'q_crs_0680dbe2-891', 'WAEC', 'MAIN', '', '', 2024, 72401, 'C');
@@ -33411,46 +32450,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb6e1c61-68f', 'q_yor_6c288d90-b45', 'WAEC', 'MAIN', '', '', 2024, 72481, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_yor_d8b92ea3-5e1', 'YOR', 'OBJ', NULL, NULL, 'Ohun in&iacute; &ograve;k&uacute; ni &agrave; ń p&egrave; n&iacute;', '[{"key":"A","textMd":"oro"},{"key":"B","textMd":"ogún"},{"key":"C","textMd":"olá"},{"key":"D","textMd":"ikógun"}]', 'B', '', 'yor/general', 2, 'verified', 'historical', '2026-12-29T16:49:19.090Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c906584f-e08', 'q_yor_d8b92ea3-5e1', 'WAEC', 'MAIN', '', '', 2024, 72482, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eco_e2e4d150-1a8', 'ECO', 'OBJ', NULL, NULL, 'The table below shows the supply and demand schedule for apples. Use it to answer question 17
-
-
-
- 
- 
- 
- Price ($) 
- Quantity demanded 
- Quantity supplied 
- 
- 
- 10 
- 50 
- 25 
- 
- 
- 20 
- 35 
- 35 
- 
- 
- 30 
- 20 
- 45 
- 
- 
- 40 
- 5 
- 55 
- 
- 
- 
-
- 
-
-
-
- At what price is excess supply equal to 25?', '[{"key":"A","textMd":"$10"},{"key":"B","textMd":"$30"},{"key":"C","textMd":"$30"},{"key":"D","textMd":"$40"}]', 'C', 'C: When the price is &euro;30, demand is 20 units and supply is 45units making excess supply of 25 units more than demand.', 'eco/general', 2, 'verified', 'historical', '2026-12-29T16:49:19.090Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e370cf8c-017', 'q_eco_e2e4d150-1a8', 'WAEC', 'MAIN', '', '', 2024, 72483, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_yor_ba470cf1-c10', 'YOR', 'OBJ', NULL, NULL, '&Auml;j&oacute;t&agrave;p&aacute; ni a m&aacute;a ń j&oacute;', '[{"key":"A","textMd":"gángan"},{"key":"B","textMd":"kęríkeri"},{"key":"C","textMd":"bènhbé"},{"key":"D","textMd":"bàtá"}]', 'D', '', 'yor/general', 2, 'verified', 'historical', '2026-12-29T16:49:19.090Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7c20b3ec-30f', 'q_yor_ba470cf1-c10', 'WAEC', 'MAIN', '', '', 2024, 72484, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8d304e0-545', 'q_eco_ac83f8cf-edb', 'WAEC', 'MAIN', '', '', 2024, 72485, 'A');
@@ -35501,7 +34500,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (vii) it recognizes the composition of the forms /tiers /levels of government0', 'civ/general', 2, 'unverified', 'historical', '2026-12-29T16:49:19.953Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e2a5d49-429', 'q_civ_7b12e6ff-982', 'WAEC', 'MAIN', '', '', 2024, 72703, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_710eecbf-1a0', 'q_agr_08ad15a9-497', 'WAEC', 'MAIN', '', '', 2024, 72704, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2b4a284-7bb', 'q_agr_91ac2697-477', 'WAEC', 'MAIN', '', '', 2024, 72705, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_481f91c9-88a', 'q_agr_7fdda87f-4bf', 'WAEC', 'MAIN', '', '', 2024, 72706, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_agr_c2c7506a-52b', 'AGR', 'OBJ', NULL, NULL, 'The diagram above illustrates a management practice in poultry production,use it to answer question 40 to 42.
@@ -36314,12 +35312,10 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_485e1f09-6ab', 'q_acc_c6a912fa-618', 'WAEC', 'MAIN', '', '', 2024, 72754, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7d52939e-bf6', 'q_acc_3ffb3095-72f', 'WAEC', 'MAIN', '', '', 2024, 72755, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f246f26-0a5', 'q_acc_245a50ec-a58', 'WAEC', 'MAIN', '', '', 2024, 72756, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5b71cf2d-d85', 'q_geo_b8dee3c6-3a8', 'WAEC', 'MAIN', '', '', 2024, 72757, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e8c86f08-5f5', 'q_acc_66feb9cb-fe6', 'WAEC', 'MAIN', '', '', 2024, 72758, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_384a89c4-be5', 'q_acc_cd08521c-416', 'WAEC', 'MAIN', '', '', 2024, 72759, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_acc_6afbc3f2-fdb', 'ACC', 'OBJ', NULL, NULL, 'A debit balance of D 61,000 on a customer&#39;s bank statement means that', '[{"key":"A","textMd":"the customer''s bank balance is D 61,000."},{"key":"B","textMd":"the customer owes the bank D 61,000."},{"key":"C","textMd":"a customer''s cheque of D 61,000 is yet to be cleared by the bank."},{"key":"D","textMd":"a direct deposit of D 61,000 was made by a customer."}]', 'B', 'A customer&#39;s account with the bank is supposed to have credit balance. Thus, a debit balance indicates that the customer is owing the bank.', 'acc/general', 2, 'verified', 'historical', '2026-12-29T16:49:20.704Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_480b1546-5cd', 'q_acc_6afbc3f2-fdb', 'WAEC', 'MAIN', '', '', 2024, 72760, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_09df8677-07e', 'q_geo_f0e0d10e-9a2', 'WAEC', 'MAIN', '', '', 2024, 72761, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bdff8873-55f', 'q_acc_0dc1ce19-c36', 'WAEC', 'MAIN', '', '', 2024, 72762, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_acc_69bd280c-22c', 'ACC', 'OBJ', NULL, NULL, 'Use the following information to answer this question. 
 
@@ -36337,86 +35333,6 @@ Trade creditors 31/12/2022 24,000
 
  The balance sheet as at 31/12/2022 will show current liability of', '[{"key":"A","textMd":"GH¢ 59,000."},{"key":"B","textMd":"GH¢ 24,000."},{"key":"C","textMd":"GH¢ 22,200."},{"key":"D","textMd":"GH¢ 1,000."}]', 'B', 'The balance on the purchases control account at the end is the creditors balance that is shown in the balance sheet.', 'acc/general', 2, 'verified', 'historical', '2026-12-29T16:49:20.704Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00dad2bd-4db', 'q_acc_69bd280c-22c', 'WAEC', 'MAIN', '', '', 2024, 72763, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_geo_ace9bfbf-189', 'GEO', 'OBJ', NULL, NULL, 'The table below shows the temperature and rainfall distribution of Station F.
-
-
-
- Study and use it to answer this question
-
-
-
- 
-
-
-
- station F
-
-
-
- 
- 
- 
- month 
- Jan 
- Feb 
- Mar 
- Apr 
- May 
- Jun 
- Jul 
- Aug 
- Sep 
- Oct 
- Nov 
- Dec 
- 
- 
- Temperature 
- 23 
- 24 
- 29 
- 34 
- 36 
- 35 
- 33 
- 31 
- 33 
- 32 
- 28 
- 23 
- 
- 
- Rainfall(mm) 
- 0 
- 0 
- 0 
- 10 
- 108 
- 133 
- 187 
- 201 
- 187 
- 5 
- 0 
- 0 
- 
- 
- 
-
- 
-
-
-
- What is the annual range of temperature for station F', '[{"key":"A","textMd":"36$^0$c"},{"key":"B","textMd":"23$^0$c"},{"key":"C","textMd":"13$^0$c"},{"key":"D","textMd":"3$^0$c"}]', 'C', 'annual range of temperature 
-
-
-
- =highest temperature _lowest temperature 
-
-
-
- =36\3$^0$c_23$^0$c=13$^0$c', 'geo/general', 2, 'verified', 'historical', '2026-12-29T16:49:20.705Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_33b5a9c3-d2f', 'q_geo_ace9bfbf-189', 'WAEC', 'MAIN', '', '', 2024, 72764, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dfa60c18-557', 'q_acc_d33c820d-d43', 'WAEC', 'MAIN', '', '', 2024, 72765, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_acc_20b697ad-9b5', 'ACC', 'OBJ', NULL, NULL, 'Use the following information to answer this question.
 
@@ -39322,121 +38238,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  length =9.8 cm (±)', 'geo/general', 2, 'unverified', 'historical', '2026-12-29T16:49:21.091Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4bf0d5a9-546', 'q_geo_a02dc36d-69f', 'WAEC', 'MAIN', '', '', 2024, 72890, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_geo_596f1b37-2cf', 'GEO', 'THEORY', NULL, NULL, 'The table G below shows the value of commodities exported by a country in the year 2020. Study and use the question that follows 
-
-
-
- Table G
-
-
-
- 
- 
- 
- 
- exported commodities 
-
-
- 
- 
- value of commodities in US dollars 
-
-
-
- 
-
-
- 
- 
- 
- Cocoa 
- 729 
- 
- 
- Diamond 
- 400 
- 
- 
- Gold 
- 900 
- 
- 
- Crude oil 
- 196 
- 
- 
- 
-
- 
-
-
-
- (a) Using a radius scale of 1 cm to represent 10 units, draw proportional circles to represent the value of exported commodities by the country in a year 2020,[ use the square root method ]
-
-
-
- (b) calculate the percentage of the value of gold exported in the year 2020.', '[]', '', '(a) Drawing of proportional circles
-
-
-
- Calculation of square root values for each exported commodity
-
-
-
- Cocoa = &radic;729 ÷ 27
-
-
-
- Diamond = &radic;400
-
-
-
- Gold = &radic;900 = 30
-
-
-
- Crude oil = &radic;196 = 14
-
-
-
- Calculation of circle radii using the given scale
-
-
-
- cocoa = $\frac{27}{10} $ =2.7cm
-
-
-
- diamond = $\frac{20}{10} $ =2cm
-
-
-
- gold = $\frac{30}{10} $ =3cm
-
-
-
- crude oil = $\frac{14}{10} $ =1.4cm
-
-
-
- 
-
-
-
- The percentage of gold exported in the year 2020 
-
-
-
- The total value of exported commodities 
-
-
-
- = $729 +$400 + $900 +$196 + $2225 
-
-
-
- : Gold = $\frac{$900}{$2225} \times 100% $ =40.45%', 'geo/general', 2, 'unverified', 'historical', '2026-12-29T16:49:21.091Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a389534-15f', 'q_geo_596f1b37-2cf', 'WAEC', 'MAIN', '', '', 2024, 72892, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_geo_6570e620-b4f', 'GEO', 'THEORY', NULL, NULL, 'List three processes of wind erosion 
 
 
@@ -41331,48 +40132,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_238d078d-956', 'q_com_57f5d2c1-63d', 'WAEC', 'MAIN', '', '', 2024, 72965, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_101f52b4-cf0', 'q_com_143cf744-22d', 'WAEC', 'MAIN', '', '', 2024, 72966, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_64206286-d86', 'q_com_aa40ac83-de2', 'WAEC', 'MAIN', '', '', 2024, 72967, 'A');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_0f7a5c75-21b', 'COM', 'OBJ', NULL, NULL, 'use the information below to answer this question 
-
-
-
- opening stock 22,000.00
-
-
-
- purchases 20,000.00
-
-
-
- Debtor 12,000.00 
-
-
-
- Creditors 8,000.00
-
-
-
- Closing stock 8,000.00
-
-
-
- overdraft 5,000.00
-
-
-
- 
-
-
-
- The value of current liabilities is', '[{"key":"A","textMd":"D10,000.00"},{"key":"B","textMd":"D13,000.00"},{"key":"C","textMd":"D13,000.00"},{"key":"D","textMd":"D15,000.00"}]', 'C', 'Current liabilities: 8,000
-
-
-
- creditors; 5,000
-
-
-
- overdraft = 12,000', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:49:21.101Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a94ba5f9-80c', 'q_com_0f7a5c75-21b', 'WAEC', 'MAIN', '', '', 2024, 72968, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_b80b5b53-149', 'COM', 'OBJ', NULL, NULL, 'One of the aims of customers&#39; association is to advocate for', '[{"key":"A","textMd":"low-income tax"},{"key":"B","textMd":"high wages"},{"key":"C","textMd":"high prices of product"},{"key":"D","textMd":"Good quality product"}]', 'C', 'consumers association is formed to fight against the exploration of consumers either in terms of high prices or quality products and services.', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:49:21.101Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c6c48b53-315', 'q_com_b80b5b53-149', 'WAEC', 'MAIN', '', '', 2024, 72969, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_b1940575-8c2', 'COM', 'OBJ', NULL, NULL, 'Pre-financing production is a wholesaler&#39;s function to', '[{"key":"A","textMd":"manufactures"},{"key":"B","textMd":"retailers"},{"key":"C","textMd":"distributors"},{"key":"D","textMd":"consumers"}]', 'A', 'The wholesalers sometimes give the producer money ahead so as to encourage continuous production. This is called pre-financing', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:49:21.101Z');
@@ -45770,7 +44529,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f99b0c40-77d', 'q_eng_049465d2-ecf', 'JAMB', 'MAIN', '', '', 2003, 55, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_136d1a5b-e01', 'ENG', 'OBJ', NULL, NULL, 'As Obande does not know anyone in this city, he hopes that some kind ____ will put him up for the night', '[{"key":"A","textMd":"men"},{"key":"B","textMd":"individuals"},{"key":"C","textMd":"man"},{"key":"D","textMd":"inhabitants"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:49:47.440Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c09b56ba-f9c', 'q_eng_136d1a5b-e01', 'JAMB', 'MAIN', '', '', 2003, 56, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a4302ec9-53d', 'q_eng_9822fb94-635', 'JAMB', 'MAIN', '', '', 2003, 57, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_0668d879-864', 'ENG', 'OBJ', NULL, NULL, 'How is the new editor ____ on with his work?', '[{"key":"A","textMd":"pushing"},{"key":"B","textMd":"going"},{"key":"C","textMd":"getting"},{"key":"D","textMd":"moving"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:49:47.441Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_12f5b618-2a4', 'q_eng_0668d879-864', 'JAMB', 'MAIN', '', '', 2003, 58, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_46f4617a-507', 'ENG', 'OBJ', NULL, NULL, 'Nowadays, many graduates are not well disposed to teaching ____', '[{"key":"A","textMd":"do they?"},{"key":"B","textMd":"they are?"},{"key":"C","textMd":"aren''t they?"},{"key":"D","textMd":"are they?"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:49:47.441Z');
@@ -46257,7 +45015,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a198e4ee-bb0', 'q_eng_4b40f73e-90b', 'JAMB', 'MAIN', '', '', 2006, 52, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6bfa83a-b06', 'q_eng_84801cca-486', 'JAMB', 'MAIN', '', '', 2006, 53, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_73cd76d1-dba', 'q_eng_71c2513c-611', 'JAMB', 'MAIN', '', '', 2006, 54, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a1a3bd4-75f', 'q_eng_9df2b7c1-ee3', 'JAMB', 'MAIN', '', '', 2006, 55, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_41698c26-486', 'q_eng_d1b3cb44-6ea', 'JAMB', 'MAIN', '', '', 2006, 56, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b65b057-e67', 'q_eng_b3509dcf-580', 'JAMB', 'MAIN', '', '', 2006, 57, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e9cca5dc-980', 'q_eng_4a814e06-b89', 'JAMB', 'MAIN', '', '', 2006, 58, 'B');
@@ -46429,7 +45186,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b54a416b-f40', 'q_eng_a5c5a629-768', 'JAMB', 'MAIN', '', '', 2007, 66, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_69ff5eb4-148', 'q_eng_6000ab43-e33', 'JAMB', 'MAIN', '', '', 2007, 67, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8b85fbb4-737', 'q_eng_51b182c2-a83', 'JAMB', 'MAIN', '', '', 2007, 68, 'A');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_deba0de8-edb', 'q_eng_0c02082e-638', 'JAMB', 'MAIN', '', '', 2007, 69, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_79fd4109-13b', 'q_eng_51b182c2-a83', 'JAMB', 'MAIN', '', '', 2007, 70, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f44d78a9-6f4', 'ENG', 'OBJ', NULL, NULL, 'Choose the option that has the same vowel sound as the underlined letter(s). pear', '[{"key":"A","textMd":"dear"},{"key":"B","textMd":"year"},{"key":"C","textMd":"there"},{"key":"D","textMd":"near"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:49:52.545Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b206c121-346', 'q_eng_f44d78a9-6f4', 'JAMB', 'MAIN', '', '', 2007, 71, 'C');

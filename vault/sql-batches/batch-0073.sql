@@ -914,7 +914,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5f1700f9-2ca', 'q_agr_3c55471d-127', 'WAEC', 'MAIN', '', '', 2015, 45973, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_75d840e8-5e2', 'q_acc_2ab167b4-760', 'WAEC', 'MAIN', '', '', 2016, 45974, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16aee006-f16', 'q_agr_e921cbf1-6ea', 'WAEC', 'MAIN', '', '', 2015, 45975, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a7257bc1-7cd', 'q_acc_2ada9d73-693', 'WAEC', 'MAIN', '', '', 2016, 45976, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_734cf0eb-b6c', 'q_acc_745c61cc-974', 'WAEC', 'MAIN', '', '', 2016, 45978, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b77da508-8fc', 'q_acc_d3c482ec-882', 'WAEC', 'MAIN', '', '', 2016, 45979, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d8ac671e-136', 'q_acc_47b5e5de-1e2', 'WAEC', 'MAIN', '', '', 2016, 45980, 'C');
@@ -1288,12 +1287,6 @@ Electricity in arrears as at June 30, 2012 amounted to', '[{"key":"A","textMd":"
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_546a18cf-cf2', 'q_acc_010d1ca6-fa1', 'WAEC', 'MAIN', '', '', 2015, 46075, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4abd562d-02d', 'q_mth_23ea8642-b4f', 'WAEC', 'MAIN', '', '', 2016, 46076, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_60116fef-7a3', 'q_acc_fd94a6f2-c1f', 'WAEC', 'MAIN', '', '', 2015, 46077, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_fb982a6c-ccd', 'MTH', 'OBJ', NULL, NULL, 'On a map, 1cm represent 5km. Find the area on the map that represents 100km^{2}.', '[{"key":"A","textMd":"2cm^{2}"},{"key":"B","textMd":"4cm^{2}"},{"key":"C","textMd":"8cm^{2}"},{"key":"D","textMd":"8cm^{2}"}]', 'B', 'On a map, 1cm represents 5km. Then it follows that 1cm^{2} represents 25km^{2}. Acm^{2} represents 100km^{2}. By apparent cross-multiplication, 1cm^{2} x 100km^{2} = Acm^{2}x 25km^{2}
-
-
-
-therefore A = $\frac{100}{25}$ = 4cm^{2}', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:44:11.518Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8c7c114-942', 'q_mth_fb982a6c-ccd', 'WAEC', 'MAIN', '', '', 2016, 46078, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_741623a1-4f2', 'q_agr_13a18330-0ee', 'WAEC', 'MAIN', '', '', 2015, 46079, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb442664-28c', 'q_agr_c5657700-38c', 'WAEC', 'MAIN', '', '', 2015, 46080, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06bce5f1-e39', 'q_agr_f0bbe77d-498', 'WAEC', 'MAIN', '', '', 2015, 46081, 'C');
@@ -1702,8 +1695,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 This statement made Moses aware of the fact that', '[{"key":"A","textMd":"some Israelites did not like him"},{"key":"B","textMd":"God was sending him to Midian"},{"key":"C","textMd":"Pharaoh was looking for his arrest"},{"key":"D","textMd":"his killing of an Egyptian was known"}]', 'D', 'REF: Exodus 2:14', 'crs/general', 2, 'verified', 'historical', '2026-12-29T16:44:13.762Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6109ed46-3a2', 'q_crs_71f13f03-f97', 'WAEC', 'MAIN', '', '', 2015, 46206, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_514854cb-d94', 'q_mth_8a173a79-a96', 'WAEC', 'MAIN', '', '', 2016, 46207, 'B');
-INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_99e189f6-0db', 'q_mth_8d3667be-911', 'stem', 'vault/assets/MTH/q_mth_8d3667be-911-0.webp', 300, 138, 'MTH exam diagram');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3081fc0b-e4d', 'q_mth_8d3667be-911', 'WAEC', 'MAIN', '', '', 2016, 46208, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cfc99d6b-107', 'q_mth_4a1bfd89-ac2', 'WAEC', 'MAIN', '', '', 2016, 46209, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3246d004-034', 'q_crs_04c4d6e8-0d8', 'WAEC', 'MAIN', '', '', 2015, 46210, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0f3ed1ed-856', 'q_mth_aaf4f831-446', 'WAEC', 'MAIN', '', '', 2016, 46211, 'A');
@@ -2133,7 +2124,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_65196a9d-0ae', 'q_mth_5f527a15-1f4', 'JAMB', 'MAIN', '', '', 2017, 46359, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_deaf5a37-e63', 'q_mth_9b9b8106-cdb', 'JAMB', 'MAIN', '', '', 2017, 46360, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_62cc202a-1e3', 'q_mth_fe0fe3ac-708', 'JAMB', 'MAIN', '', '', 2017, 46361, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d8a4ad2-303', 'q_mth_7bb3166e-2b3', 'JAMB', 'MAIN', '', '', 2017, 46362, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5681001f-e80', 'q_mth_c2f06df9-597', 'JAMB', 'MAIN', '', '', 2017, 46363, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9af29cb1-248', 'q_mth_dba3db56-e1d', 'JAMB', 'MAIN', '', '', 2017, 46364, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_7dc11e66-9fc', 'MTH', 'OBJ', NULL, NULL, 'If &alpha; and &beta; are the roots of the equation 3x2 + 5x - 2 = 0, find the value of 1/&alpha; + 1/&beta;', '[{"key":"A","textMd":"$\\frac{-5}{3}$"},{"key":"B","textMd":"$\\frac{-2}{3}$"},{"key":"C","textMd":"$\\frac{1}{2}$"},{"key":"D","textMd":"$\\frac{5}{2}$"}]', 'D', '1/&alpha; + 1/&beta; = &beta;+&alpha;/&alpha;&beta;
@@ -2986,16 +2976,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
 What is the reason that caused Odarley&#39;s mother to send her away from home?', '[{"key":"A","textMd":"she chose to go to the street"},{"key":"B","textMd":"her mother remarried"},{"key":"C","textMd":"she steals her mother things"},{"key":"D","textMd":"she wants to poison her boyfriend"}]', 'B', 'It was later revealed later that she was sent away from home as a result of her mother remarrying.', 'lit/general', 2, 'verified', 'historical', '2026-12-29T16:44:16.349Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4d987a54-c0f', 'q_lit_79f4c3dc-bad', 'JAMB', 'MAIN', '', '', 2017, 46606, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_1513a616-eaf', 'CHM', 'OBJ', NULL, NULL, 'Ca(OH)2(s) + 2NH4Cl(s) &rarr; CaCl2(s) + 2H2O(l) + X. In the reaction above X is', '[{"key":"A","textMd":"NO_{2}"},{"key":"B","textMd":"NH_{3}"},{"key":"C","textMd":"N_{2}O"},{"key":"D","textMd":"NO_{2}"}]', 'B', 'Balancing the chemical equation.
-
-
-
-Ca[OH]2 + 2NH4Cl &rarr; CaCl2 + 2H2O + 2NH3
-
-
-
-X = NH3', 'chm/general', 2, 'verified', 'historical', '2026-12-29T16:44:16.350Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d51b00f3-a1e', 'q_chm_1513a616-eaf', 'JAMB', 'MAIN', '', '', 2017, 46607, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_06eb3ba3-930', 'q_chm_5a1374d4-ae8', 'JAMB', 'MAIN', '', '', 2017, 46608, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8b224545-12d', 'q_lit_0d99f5fd-7ca', 'JAMB', 'MAIN', '', '', 2017, 46609, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_faa290c9-e04', 'LIT', 'OBJ', NULL, NULL, '**This question is based on Frank Ogodo Ogbeche&#39;s Harvest of Corruption**
@@ -3043,7 +3023,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3880565d-ab3', 'q_acc_58bb8f0b-9e0', 'JAMB', 'MAIN', '', '', 2017, 46631, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_de26fed1-7ba', 'q_eco_451817ef-bac', 'JAMB', 'MAIN', '', '', 2017, 46632, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a104564c-4a2', 'q_eco_c9978574-b2b', 'JAMB', 'MAIN', '', '', 2017, 46633, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7726e16e-54c', 'q_eco_7f6838f8-4b7', 'JAMB', 'MAIN', '', '', 2017, 46634, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dfeba5f1-3b7', 'q_eco_4871890d-563', 'JAMB', 'MAIN', '', '', 2017, 46635, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98cd7348-486', 'q_eco_c8e3d5e7-1f7', 'JAMB', 'MAIN', '', '', 2017, 46636, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d9f8e5a3-577', 'q_eco_32f0f356-732', 'JAMB', 'MAIN', '', '', 2017, 46637, 'B');
@@ -3225,8 +3204,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6538755c-e67', 'q_geo_999f48f1-408', 'JAMB', 'MAIN', '', '', 2017, 46811, 'A');
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_4b545919-974', 'q_geo_c880a5d5-077', 'stem', 'vault/assets/GEO/q_geo_c880a5d5-077-0.webp', 300, 199, 'GEO exam diagram');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_60302800-cce', 'q_geo_c880a5d5-077', 'JAMB', 'MAIN', '', '', 2017, 46812, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_geo_de30b1c5-84c', 'GEO', 'OBJ', NULL, NULL, 'It is noon in place X, what is the time in a place 45^{o}E', '[{"key":"A","textMd":"1 pm"},{"key":"B","textMd":"3 am"},{"key":"C","textMd":"3 pm"},{"key":"D","textMd":"1 pm"}]', 'C', '360^{o} makes a circle, earths single rotation takes 24 hours, 360^{o} divided by 24 hours gives 15^{o}. So in 1 hour, the earth covers 15^{o}. Therefore 45^{o} equals 3 hours. In time calculation when you move eastern you gain (addition). The question says noon. SO we move eastwards and gain 15^{o} = 1 hour, 45^{o} = 3 hours, being noon. We gain so three hours place noon equals 3 pm', 'geo/general', 2, 'verified', 'historical', '2026-12-29T16:44:20.392Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48df0d2d-7db', 'q_geo_de30b1c5-84c', 'JAMB', 'MAIN', '', '', 2017, 46814, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_37ca85ef-b86', 'q_geo_a5a74aa7-1a2', 'JAMB', 'MAIN', '', '', 2017, 46815, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_17fec141-e8d', 'q_geo_6eaa847d-f55', 'JAMB', 'MAIN', '', '', 2017, 46816, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_567167de-75e', 'q_geo_1e70c8c3-cad', 'JAMB', 'MAIN', '', '', 2017, 46817, 'D');
@@ -3972,8 +3949,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2ccc744b-511', 'q_bio_afe5bd07-9b9', 'JAMB', 'MAIN', '', '', 2018, 47186, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b342c334-a99', 'q_bio_8d9a080d-d42', 'JAMB', 'MAIN', '', '', 2018, 47187, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b4ad5499-a23', 'q_bio_e14c8e13-1b0', 'JAMB', 'MAIN', '', '', 2018, 47188, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_967627f1-783', 'q_bio_fc04a3fc-a3a', 'JAMB', 'MAIN', '', '', 2018, 47189, 'A');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1436ffc-3fd', 'q_bio_d42c7cfc-296', 'JAMB', 'MAIN', '', '', 2018, 47190, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_25992307-a46', 'q_bio_afba8808-1e9', 'JAMB', 'MAIN', '', '', 2018, 47191, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb06ceb9-344', 'q_bio_f2376d03-9c8', 'JAMB', 'MAIN', '', '', 2018, 47192, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_68572d64-f50', 'q_bio_8b536813-f13', 'JAMB', 'MAIN', '', '', 2018, 47193, 'B');
@@ -4038,7 +4013,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fc2ebd32-5c0', 'q_geo_37b47b35-e72', 'JAMB', 'MAIN', '', '', 2018, 47245, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_1671ba31-05f', 'CRS', 'OBJ', NULL, NULL, 'In answer to the Syrophenician woman&#39;s request to cast the demon out of her daughter, Jesus first said_____________', '[{"key":"A","textMd":"do not give dogs what is holy"},{"key":"B","textMd":"It is not right to take the children’s bread and throw it to the dogs"},{"key":"C","textMd":"truly, I say to you, not even in Israel have I found such faith"},{"key":"D","textMd":"O woman, great is your faith! Be it done for you as you desire"}]', 'B', 'Mark 7 vs 27', 'crs/general', 2, 'verified', 'historical', '2026-12-29T16:44:23.199Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a0558741-109', 'q_crs_1671ba31-05f', 'JAMB', 'MAIN', '', '', 2018, 47246, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7ac69eec-b79', 'q_geo_8971e699-63e', 'JAMB', 'MAIN', '', '', 2018, 47247, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_76955443-5f1', 'CRS', 'OBJ', NULL, NULL, 'God&#39;s pardon of the people of Nineveh teaches a lesson on the benefits of____________', '[{"key":"A","textMd":"repentance"},{"key":"B","textMd":"forgiveness"},{"key":"C","textMd":"Justice"},{"key":"D","textMd":"Tolerance"}]', 'A', 'Jonah 3vs10&hellip;&hellip;Then God saw their works, that they tuned from their evil ways; and God relented from the disaster that He had said He would bring upon them, and He did not do it.', 'crs/general', 2, 'verified', 'historical', '2026-12-29T16:44:23.199Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4f92bf7c-a7c', 'q_crs_76955443-5f1', 'JAMB', 'MAIN', '', '', 2018, 47248, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c1b55632-f02', 'q_geo_f6953262-bdb', 'JAMB', 'MAIN', '', '', 2018, 47249, 'C');
@@ -5870,7 +5844,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_475cd2d3-bb8', 'q_com_e027f363-746', 'JAMB', 'MAIN', '', '', 2018, 47805, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_acc_75b81e59-e0d', 'ACC', 'OBJ', NULL, NULL, 'A partnership&rsquo;s internal regulation are set out by________---', '[{"key":"A","textMd":"A constitution"},{"key":"B","textMd":"A law"},{"key":"C","textMd":"A deed"},{"key":"D","textMd":"An article"}]', 'C', 'A partnership deed is a written agreement among the partners specifying rules and regulations and is signed by all the partners and stamped as per stamp act with an aim to prevent possible disputes and disagreements among the partners at future dates', 'acc/general', 2, 'verified', 'historical', '2026-12-29T16:44:27.376Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6b12598b-4be', 'q_acc_75b81e59-e0d', 'JAMB', 'MAIN', '', '', 2018, 47806, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7723d412-25d', 'q_acc_a89091fa-e64', 'JAMB', 'MAIN', '', '', 2018, 47807, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_da95efd4-d20', 'q_acc_9db322e0-f78', 'JAMB', 'MAIN', '', '', 2018, 47808, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7caf4989-3d4', 'q_acc_1494708b-16c', 'JAMB', 'MAIN', '', '', 2018, 47809, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_00ad3a90-a39', 'q_com_ab1316e5-35d', 'JAMB', 'MAIN', '', '', 2018, 47810, 'A');
@@ -6115,7 +6088,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d85079bb-b11', 'q_irs_4702d5c4-b9f', 'JAMB', 'MAIN', '', '', 2018, 47860, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c29d8432-99f', 'q_irs_a17bf817-0ad', 'JAMB', 'MAIN', '', '', 2018, 47861, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a786240a-e5a', 'q_irs_20aaa3a4-810', 'JAMB', 'MAIN', '', '', 2018, 47862, 'A');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1afbb988-034', 'q_irs_b66ae613-e3b', 'JAMB', 'MAIN', '', '', 2018, 47863, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84f65631-94a', 'q_irs_31622a19-4a1', 'JAMB', 'MAIN', '', '', 2018, 47865, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_744df306-69c', 'q_irs_53aadb32-65a', 'JAMB', 'MAIN', '', '', 2018, 47866, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_irs_97a31d25-121', 'IRS', 'OBJ', NULL, NULL, 'A pilgrim circumnutates around the Ha&rsquo;abah _____', '[{"key":"A","textMd":"Three times"},{"key":"B","textMd":"Six times"},{"key":"C","textMd":"Seven times"},{"key":"D","textMd":"Eight times"}]', 'C', '', 'irs/general', 2, 'verified', 'historical', '2026-12-29T16:44:27.455Z');
@@ -6393,7 +6365,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1eccf213-808', 'q_art_d4019e36-48b', 'JAMB', 'MAIN', '', '', 2018, 48039, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_092c39c6-fe4', 'q_art_07c8f43c-f73', 'JAMB', 'MAIN', '', '', 2018, 48040, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b43081c1-23b', 'q_art_d6c4d29d-0f5', 'JAMB', 'MAIN', '', '', 2018, 48041, 'D');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48c6670b-ca4', 'q_art_820fc52f-a21', 'JAMB', 'MAIN', '', '', 2018, 48042, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_461e4975-dc8', 'q_art_c5827d9e-b1c', 'JAMB', 'MAIN', '', '', 2018, 48043, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_826f0aef-81a', 'q_art_e6e79e7a-7dd', 'JAMB', 'MAIN', '', '', 2018, 48044, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_53e7cc7f-177', 'q_art_f6ea541f-1a5', 'JAMB', 'MAIN', '', '', 2018, 48045, 'D');
@@ -6434,10 +6405,8 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_34e0fcd2-e35', 'q_mus_4f757064-c24', 'JAMB', 'MAIN', '', '', 2018, 48079, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f4852035-b22', 'q_mus_95895cda-b4f', 'JAMB', 'MAIN', '', '', 2018, 48080, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4c42661e-4c8', 'q_mus_968fa276-c47', 'JAMB', 'MAIN', '', '', 2018, 48081, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f01f74de-008', 'q_mus_182fed56-2ee', 'JAMB', 'MAIN', '', '', 2018, 48082, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_da31f690-6b3', 'q_mus_debe9a8d-b69', 'JAMB', 'MAIN', '', '', 2018, 48083, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e571120-cf8', 'q_mus_361cee96-b1a', 'JAMB', 'MAIN', '', '', 2018, 48084, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_93f15aee-be9', 'q_mus_4680e968-619', 'JAMB', 'MAIN', '', '', 2018, 48085, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5d635dd0-a23', 'q_mus_8c5327ea-e82', 'JAMB', 'MAIN', '', '', 2018, 48086, 'B');
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_c639cc68-1fe', 'q_mus_f2e18c22-e1d', 'stem', 'vault/assets/MUS/q_mus_f2e18c22-e1d-0.webp', 400, 104, 'MUS exam diagram');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_13d80240-be7', 'q_mus_f2e18c22-e1d', 'JAMB', 'MAIN', '', '', 2018, 48087, 'D');
@@ -6461,8 +6430,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a9ac7672-709', 'q_mus_d241ecd0-986', 'JAMB', 'MAIN', '', '', 2018, 48103, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b3824bc3-853', 'q_mus_2d933846-c39', 'JAMB', 'MAIN', '', '', 2018, 48104, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea84f0b3-774', 'q_mus_a8b73436-b12', 'JAMB', 'MAIN', '', '', 2018, 48105, 'A');
-INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_9106cb27-994', 'q_mus_083def8c-751', 'stem', 'vault/assets/MUS/q_mus_083def8c-751-0.webp', 400, 97, 'MUS exam diagram');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d76fbdc0-6fb', 'q_mus_083def8c-751', 'JAMB', 'MAIN', '', '', 2018, 48106, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82ece7e2-f7b', 'q_mus_b6a44a4f-907', 'JAMB', 'MAIN', '', '', 2018, 48107, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_35600fba-58e', 'q_mus_61d15ab1-6c6', 'JAMB', 'MAIN', '', '', 2018, 48108, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2e4d04d-2c5', 'q_mus_67946975-d08', 'JAMB', 'MAIN', '', '', 2018, 48109, 'B');
@@ -6586,8 +6553,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_87fd3d94-6ac', 'q_fre_bc951909-bb7', 'JAMB', 'MAIN', '', '', 2011, 48171, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fre_aba349fa-300', 'FRE', 'OBJ', NULL, NULL, 'Lequel de ces pays a une fronti&eacute;re avec le Togo?', '[{"key":"A","textMd":"Liberia"},{"key":"B","textMd":"Bénin"},{"key":"C","textMd":"Nigeria"},{"key":"D","textMd":"Niger"}]', 'B', '', 'fre/general', 2, 'verified', 'historical', '2026-12-29T16:44:31.546Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4355b5be-9f6', 'q_fre_aba349fa-300', 'JAMB', 'MAIN', '', '', 2011, 48172, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fre_c8c16794-958', 'FRE', 'OBJ', NULL, NULL, 'Pour ouvir la bo&icirc;te &eacute;lectronique, on doit poss&eacute;der', '[{"key":"A","textMd":"un mot de passé"},{"key":"B","textMd":"une clé"},{"key":"C","textMd":"une clé"},{"key":"D","textMd":"un score"}]', 'A', '', 'fre/general', 2, 'verified', 'historical', '2026-12-29T16:44:31.546Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f1ca22cb-b81', 'q_fre_c8c16794-958', 'JAMB', 'MAIN', '', '', 2011, 48173, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fre_e1bda925-935', 'FRE', 'OBJ', NULL, NULL, 'II est tr&eacute;s rare de trouver dans cette zaone d&eacute;setique les', '[{"key":"A","textMd":"étoiles"},{"key":"B","textMd":"femmes"},{"key":"C","textMd":"fleuves"},{"key":"D","textMd":"ponts"}]', 'D', '', 'fre/general', 2, 'verified', 'historical', '2026-12-29T16:44:31.546Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed104b34-5bc', 'q_fre_e1bda925-935', 'JAMB', 'MAIN', '', '', 2011, 48174, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_fre_a796ebf5-3a8', 'FRE', 'OBJ', NULL, NULL, 'Notre nouvelle ...est tr&eacute;s grande', '[{"key":"A","textMd":"gibier"},{"key":"B","textMd":"voiture"},{"key":"C","textMd":"ordinateur"},{"key":"D","textMd":"chauffeur"}]', 'D', '', 'fre/general', 2, 'verified', 'historical', '2026-12-29T16:44:31.546Z');
@@ -7505,12 +7470,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  He is a doctor but he dabbles _______ politics now and then.', '[{"key":"A","textMd":"in"},{"key":"B","textMd":"through"},{"key":"C","textMd":"on"},{"key":"D","textMd":"into"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:44:34.069Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f9df839e-f09', 'q_eng_8547a354-5a5', 'WAEC', 'MAIN', '', '', 2018, 48432, 'A');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9dbfc9a0-0e3', 'ENG', 'OBJ', NULL, NULL, '**From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences. **
-
-
-
- _______ arrived before the manager.', '[{"key":"A","textMd":"Neither he nor I"},{"key":"B","textMd":"Neither me nor him"},{"key":"C","textMd":"Either I nor him"},{"key":"D","textMd":"Neither me nor him"}]', 'A', 'When using pronouns in compound subjects like this one, we use the subjective case (I, he, she, we, they) rather than the objective case (me, him, her, us, them). So, "Neither he nor I" is correct instead of "Neither me nor him."', 'eng/general', 2, 'verified', 'historical', '2026-12-29T16:44:34.069Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0285d53b-5d3', 'q_eng_9dbfc9a0-0e3', 'WAEC', 'MAIN', '', '', 2018, 48433, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2da1dc91-8f6', 'q_gov_c09fb133-661', 'WAEC', 'MAIN', '', '', 2018, 48434, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f3c9d3ce-410', 'ENG', 'OBJ', NULL, NULL, '**From the words or group of words lettered A to D, choose the word or group of words that best completes each of the following sentences. **
 
@@ -8723,7 +8682,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4641f9a6-6e9', 'q_eng_c03355fe-169', 'WAEC', 'MAIN', '', '', 2017, 48994, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_84646259-c67', 'q_com_c6bf666b-e6b', 'WAEC', 'MAIN', '', '', 2015, 48995, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a8ed123-2ff', 'q_crs_b47b5a1f-c6f', 'JAMB', 'MAIN', '', '', 2017, 48996, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_72b23b7b-63a', 'q_eng_7987af5c-470', 'WAEC', 'MAIN', '', '', 2017, 48997, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4e5f914e-f47', 'ENG', 'OBJ', NULL, NULL, '**From the words lettered A to D below each of the following sentences, choose the word or group of words that is nearest in meaning to underlined word as it used in the sentence. **
 
 
@@ -10934,8 +10892,6 @@ INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, rep
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_56f1c82a-303', 'q_agr_ef63cf8a-a91', 'WAEC', 'MAIN', '', '', 2017, 49721, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c50f8dc1-4a2', 'q_com_0f082638-1a0', 'WAEC', 'MAIN', '', '', 2018, 49722, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d48a04a4-09c', 'q_agr_f7fb9f8a-de5', 'WAEC', 'MAIN', '', '', 2017, 49723, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_d8302a47-2cc', 'COM', 'OBJ', NULL, NULL, '*family income benefit *effected without *capital benefit* pays the sum assured from the date of?', '[{"key":"A","textMd":"death of the assured till a specified period"},{"key":"B","textMd":"survival of the assured till a specified period"},{"key":"C","textMd":"survival of the assured till a specified period"},{"key":"D","textMd":"personal accident insurance"}]', 'B', '', 'com/general', 2, 'verified', 'historical', '2026-12-29T16:44:39.168Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f8f0ad6f-1ae', 'q_com_d8302a47-2cc', 'WAEC', 'MAIN', '', '', 2018, 49724, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c841eb60-849', 'q_agr_6800d364-1cb', 'WAEC', 'MAIN', '', '', 2017, 49725, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2259e590-d36', 'q_phy_e53a1438-af2', 'WAEC', 'MAIN', '', '', 2018, 49726, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7d8af7d-370', 'q_agr_5b5b8ab8-76c', 'WAEC', 'MAIN', '', '', 2017, 49727, 'B');
@@ -12160,19 +12116,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c0032126-861', 'q_civ_09b70444-352', 'WAEC', 'MAIN', '', '', 2017, 50099, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8586837c-f0a', 'q_phy_bb131de0-444', 'WAEC', 'MAIN', '', '', 2017, 50100, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b1e002a8-c1a', 'q_civ_1a74b280-c41', 'WAEC', 'MAIN', '', '', 2017, 50101, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_5b06da28-ec8', 'PHY', 'OBJ', NULL, NULL, 'Radio wave 
- Micro wave 
- Infrared wave 
- P 
- Q 
- R 
- Gamma Ray 
- 
- 
- 
-
- The table above shows the components of electromagnetic spectrum in order of increaasing frequency.Which of the following sets correctly identifies P, Q, R respectively?', '[{"key":"A","textMd":"Visible, ultraviolet, X-ray"},{"key":"B","textMd":"X-ray, visible, ultraviolet"},{"key":"C","textMd":"Ultraviolet, visible, X-ray"},{"key":"D","textMd":"X-ray, ultraviolet, visible"}]', 'A', '', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:44:43.367Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_60f0e37c-47b', 'q_phy_5b06da28-ec8', 'WAEC', 'MAIN', '', '', 2017, 50102, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_07ece899-6dd', 'q_civ_adf9c2c3-03b', 'WAEC', 'MAIN', '', '', 2017, 50103, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_72ae506b-846', 'q_civ_4c2ad311-516', 'WAEC', 'MAIN', '', '', 2017, 50104, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6c8e6d63-a9a', 'q_civ_88abd0a3-9f6', 'WAEC', 'MAIN', '', '', 2017, 50105, 'B');
@@ -12219,7 +12162,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_174847fd-1b8', 'q_fur_mth_26d185a6-761', 'WAEC', 'MAIN', '', '', 2017, 50117, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_361aa2c2-e28', 'q_civ_ede46790-95b', 'WAEC', 'MAIN', '', '', 2017, 50118, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_afeebb02-0b2', 'q_civ_7719ba8e-96a', 'WAEC', 'MAIN', '', '', 2017, 50119, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aeead258-b78', 'q_fur_mth_3e1a3fc1-79f', 'WAEC', 'MAIN', '', '', 2017, 50120, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98671483-ecf', 'q_mth_cd090c42-e6d', 'WAEC', 'MAIN', '', '', 2017, 50121, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_85fed2e4-7c2', 'q_mth_0af1d67a-c0f', 'WAEC', 'MAIN', '', '', 2017, 50122, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cecf37b1-9ec', 'q_fur_mth_ae958827-63e', 'WAEC', 'MAIN', '', '', 2017, 50123, 'B');
@@ -12584,8 +12526,6 @@ INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, 
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b23df080-c6b', 'q_civ_6439e912-c50', 'WAEC', 'MAIN', '', '', 2014, 50350, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_325c910f-f6c', 'q_fur_mth_7b15ee79-a8a', 'WAEC', 'MAIN', '', '', 2018, 50351, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ce1a4e7d-500', 'q_civ_17c67c45-e1b', 'WAEC', 'MAIN', '', '', 2014, 50352, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_civ_ad6ebba7-19a', 'CIV', 'OBJ', 'pas_7516a6d312d398d4ce2471f7', NULL, 'The qoutation above shows that the speaker is concerned about', '[{"key":"A","textMd":"nationalism"},{"key":"B","textMd":"revolution"},{"key":"C","textMd":"tourism"},{"key":"D","textMd":"welfarism"}]', 'D', '', 'civ/general', 2, 'verified', 'historical', '2026-12-29T16:44:44.581Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c252c53-278', 'q_civ_ad6ebba7-19a', 'WAEC', 'MAIN', '', '', 2014, 50353, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab644106-b21', 'q_civ_8366de3d-cbe', 'WAEC', 'MAIN', '', '', 2014, 50354, 'C');
 INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, content_hash, created_at) VALUES ('pas_36d72da273bc68cc9a1a09f6', 'CIV', 'comprehension', NULL, 'Chief Bilisi was a prominent politician and a minister in kantogo republic. he had sponsored several candidates to power and made them to swear an oath of alligiance to him. In return, they awarded contracts and offererd financial and material assistance to him at the expense of the public. This had resulted in the non-provision of social amenities. This were some of the grievance the community had against him for which a mob gathered in front of his house shouting and hauling abusive words at him. They did not stop at that, they vandalized properties and obstructed vehicular movement.', '36d72da273bc68cc9a1a09f6', '2026-12-29T16:44:44.581Z');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_civ_5fbc0f42-9a4', 'CIV', 'OBJ', 'pas_36d72da273bc68cc9a1a09f6', NULL, 'When leaders like chief bilisi place self interest above public goods, the result is that?', '[{"key":"A","textMd":"rebellion becomes inevitable"},{"key":"B","textMd":"corporation of citizens is guaranteed"},{"key":"C","textMd":"international support for the regime is ensured"},{"key":"D","textMd":"society becomes more peaceful and orderly"}]', 'A', '', 'civ/general', 2, 'verified', 'historical', '2026-12-29T16:44:44.581Z');
@@ -13776,7 +13716,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  Adebesin Grace', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:44:44.600Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6092033e-1e0', 'q_eng_dc49e931-540', 'WAEC', 'MAIN', '', '', 2017, 50468, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff8a130e-e8f', 'q_fur_mth_d7d14388-a0f', 'WAEC', 'MAIN', '', '', 2015, 50469, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_49031429-673', 'ENG', 'THEORY', NULL, NULL, 'The electricity supply in your school has been irregular. As the Senior Prefect, write a letter to the Chairman of the parent -Teacher Association (PTA) telling him about the effect of this on the school and the need to provide a stand-by generator for the school.', '[]', '', 'Iju Grammar School,
 
 
@@ -13859,7 +13798,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  Raji Titilola.', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:44:44.600Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_40b27f32-dde', 'q_eng_49031429-673', 'WAEC', 'MAIN', '', '', 2017, 50470, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3d24fb65-82e', 'q_fur_mth_3a0c1ee3-80a', 'WAEC', 'MAIN', '', '', 2015, 50471, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ec718699-d68', 'ENG', 'THEORY', NULL, NULL, 'Your principal is due for retirement at the end of the academic year As the senior prefect, Write a speech which you would deliver to honour him/her as a send-off party.', '[]', '', 'A KEY NOTE ADDRESS DELIVERED BY THE SENIOR PREFECT MASTER DADA MOYINOLWA ON THE OCCASION OF THE RETIREMENT OF THE PRINCIPAL IN PERSON OF MRS ADEGBOYE, D.T, THE 14TH OF JULY 2019 AT IJU SENIOR GRAMMAR SCHOOL OBAWOLE.
 
 
@@ -18800,137 +18738,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  (iv) Minerals: composition: Sodium, Calcium, phosphorous, Magnesium etc. Sources: Bone meal, oystershell, limestone, synthetic minerals, salt licks etc. Functions: Bone, teeth, eggshell formation and development, constituent of blood, acid-base balance.', 'agr/general', 2, 'unverified', 'historical', '2026-12-29T16:44:44.642Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3b58ac1f-214', 'q_agr_26cb28a2-bd2', 'WAEC', 'MAIN', '', '', 1988, 50631, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_80c97b12-beb', 'q_fur_mth_aa404c50-0b5', 'WAEC', 'MAIN', '', '', 2013, 50632, 'D');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eco_5f3275a4-88d', 'ECO', 'THEORY', NULL, NULL, 'The table below shows the composition of exports and imports of a hypothetical country. Use the information in the table to answer the questions that follow.
-
-
-
- 
- 
- 
- Exports 
- Amount $ 
- Imports 
- Amounts $ 
- 
- 
- Crude Oil 
- 120,000,000 
- Rice and Flour 
- 140,000,000 
- 
- 
- Groundnuts 
- 40,000,000 
- Petroleum Product 
- 80,000,000 
- 
- 
- Tourism 
- 45,000,000 
- Vehicles and Accessories 
- 50,000,000 
- 
- 
- Shipping & Insurance 
- 60,000,000 
- Banking Services 
- 60,000,000 
- 
- 
- Bauxite 
- 80,000,000 
- Freight and Insurance 
- 40,000,000 
- 
- 
- 
-
- (a) Calculate the value of visible exports.
-
-
-
- (b) Calculate the balance of trade for the country.
-
-
-
- (c) List the items of invisible exports and imports.
-
-
-
- (d) Calculate the current account balance of the country.
-
-
-
- (e) Is the country developed or developing? Give one reason for your answer.', '[]', '', '(a) Value of visible exports = Crude Oil + Groundnut Oil + Bauxite
-
-
-
- = $120,000,000 + $40,000,000 + $80,000,000
-
-
-
- = $240,000,000
-
-
-
- (b) Balance of trade = total value of visible exports - total value of visible imports
-
-
-
- Visible exports = $240,000,000
-
-
-
- Visible imports = rice and flour + petroleum product + vehicles and accessories
-
-
-
- = $140,000,000 + $80,000,000 + $50,000,000
-
-
-
- = $270,000,000
-
-
-
- Therefore, Balance of trade = $240,000,000 - $270,000,000
-
-
-
- = - $30,000,000
-
-
-
- (c) Invisible imports include tourism, shipping and insurance.
-
-
-
- Invisible imports include banking services and freight and insurance
-
-
-
- (d) Current account balance = value of total exports - value of total imports
-
-
-
- = $345,000,000 - $370,000,000
-
-
-
- = -$25,000,000
-
-
-
- (e) The country is a developing one. This is because;
-
-
-
- (i) Its exports are made up mainly of unprocessed primary products.
-
-(ii) Its imports are made up mainly of finished goods.
-
-(iii) The value of imports exceeds exports.', 'eco/general', 2, 'unverified', 'historical', '2026-12-29T16:44:44.642Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3917b092-8ac', 'q_eco_5f3275a4-88d', 'WAEC', 'MAIN', '', '', 2018, 50633, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_13f320fc-4d8', 'q_fur_mth_a0be900c-a08', 'WAEC', 'MAIN', '', '', 2013, 50634, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_agr_078bd74e-86b', 'AGR', 'THEORY', NULL, NULL, '(a) Describe the process of egg-formation in poultry
 
@@ -23648,92 +23455,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  (ix) It introduced a new electoral system.', 'gov/general', 2, 'unverified', 'historical', '2026-12-29T16:44:44.838Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f2725225-658', 'q_gov_8fdd9dc6-941', 'WAEC', 'MAIN', '', '', 2012, 50735, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9590cbcb-43c', 'q_fur_mth_9309d566-d1c', 'WAEC', 'MAIN', '', '', 2013, 50736, 'B');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9fbed28e-2c7', 'ENG', 'THEORY', NULL, NULL, 'Read the following passage carefully and answer the questions on it.
-
-
-
- Part of my one-year study programme in Britain involved visiting several places of historical importance, especially those related to precolonial African history on which I was researching One was the home of William Wilberforce, the 19th century anti-slave trade statesman. The house had been turned into a museum by one of the several organizations that fought the scourge Among the most outstanding features of the museum were the several statues of slaves in different postures black slaves being captured in their native homes, being chained together, being led to the port for sale, on the slave ship and being forced to work on plantations The sculptures were particularly remarkable in that they illustrated very movingly the bane which Wilberforce threw himself against.
-
-
-
- As a black man I could not help shedding tears when going from room to room on the two floors. Then, there was a period of pandemonium which I. unwittingly, caused. I was on the first floor, about to cross the lobby, when I came face to face with another visitor. a white man. When he saw me, a wave of fright swept through him. His eyes were immediately bloodshot. He shouted out of fright and ran back. Quickly, he made for the staircase, sped down to the ground floor, and took to his heels.
-
-
-
- All this while. I remained still, at a loss as to the cause of his action. He stopped shouting only when he got into the bus that brought his group. Meanwhile. others around him. realizing the cause of his fright, came to tell me that I was
-
-
-
- the cause. They laughed it off when they told me that he had thought I was one of the statues and. had left suddenly turned into a human being. I discovered the reason for his fright when I entered the room which he had just left and found that It one of the statues looked exactly like me. Whoever did the wax model perhaps had my picture. was my height, my shape, my complexion, indeed the exact replica of me.
-
-
-
- I realized what had happened. I was the only black present in the building. The man had not expected a live black person to be in the museum. Thus, the sudden sight of a black person moving around, with the stature and face of one of the statues, should certainly frighten him. I wondered what could have happened if I had pursued him down the staircase.
-
-
-
- (a) In what capacity did the writer visit the museum?
-
-
-
- (b) For what was William Wilberforce famous?
-
-
-
- (c) Why did the writer stand out among the visitors in the museum at that hour?
-
-
-
- (d) Why was the other man frightened?
-
-
-
- (e) by had the man assumed that the writer was a statue that had come alive?
-
-
-
- (f) "a wave of fright swept through him..." (i) What figure of speech is contained in the expression above? (ii) What does it mean?
-
-
-
- (g) "...that brought his group..."
-
-
-
- (i) What grammatical name is given to this expression as it is used in the passage?
-
-
-
- (ii) What is its function?
-
-
-
- (h) For each of the following words, find another word or phrase which means the same and which can replace it as it is used in the passage: (i) organizations; (ii) remarkable; (iii) pandemonium; (iv) replica; (v) pursued.', '[]', '', '(a) He visited the museum as a research student/researcher
-
-
-
- (b) Wilberforce was famous for fighting/opposing slave trade.
-
-
-
- (c) He was the only black visitor at the museum at that hour/then. (d) He thought that one of the statues had turned into a human being.
-
-
-
- (e) He thought so because he had just seen a statue which looked exactly like the writer
-
-
-
- f(i) Metaphor (ii) It means that he became frightened.
-
-
-
- (g)(i) Adjectival/Relative clause (ii) It qualifies (the noun) bus&#39;
-
-
-
- (h)(i) Organizations: bodies, movements, groups (ii) remarkable: striking, notable, outstanding (iii) pandemonium: chaos, commotion, uproar, confusion (iv) replica: model, likeness, resemblance, image (v) pursued: run after, chased (after), gone after, followed', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:44:44.841Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec026d26-ac1', 'q_eng_9fbed28e-2c7', 'WAEC', 'MAIN', '', '', 2012, 50737, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_gov_1eda8b86-24e', 'GOV', 'THEORY', NULL, NULL, '(a) Describe the formation of the Nigeria National Alliance (NNA) of 1964
 
 
@@ -31160,105 +30881,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  = $20', 'eco/general', 2, 'unverified', 'historical', '2026-12-29T16:44:45.363Z');
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_c5e97687-ca3', 'q_eco_f96ac1ab-1ba', 'stem', 'vault/assets/ECO/q_eco_f96ac1ab-1ba-0.webp', 510, 394, 'ECO exam diagram');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a82e0c9-0ed', 'q_eco_f96ac1ab-1ba', 'WAEC', 'MAIN', '', '', 2015, 50904, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eco_6b9b13ca-690', 'ECO', 'THEORY', NULL, NULL, 'The table below shows the incomes and rates of income tax levied on four professionals in an economy.
-
- 
-
-
-
- 
- 
- 
- **Profession** 
- ** Income per month($)** 
- **Tax rate %** 
- **Disposable income ($)** 
- 
- 
- Doctor 
- 8,000 
- 10 
- 
- 
- 
- Engineer 
- 7,000 
- 12 
- 
- 
- 
- Civil servant 
- 5,000 
- 18 
- 
- 
- 
- Nurse 
- 6,000 
- 15 
- 
- 
- 
- 
-
- Use the above data to answer the questions that follows: 
-
-
-
- (a) Calculate the disposable incomes of the four individuals
-
-
-
- (b) What system of taxtation was employed?
-
-
-
- (c) Give reasons for your answer in 2(b)
-
-
-
- (d) With the aid of a diagram, explain the system of taxation employed in 2(b)', '[]', '', '(a) Disposable Income = Income - Tax
-
-(i) Doctor = $8,000 - (10% of $8,000)
-
- = $8,000 - $800
-
- = $7,200
-
-(ii) Engineer= $7,000 - (12% of $7,000)
-
- = $7,000 - $840
-
- = $6,160
-
-(iii) Civil Servant = $5,000 - (18% of $5,000)
-
- = $5,000 - $900
-
- = $4, 100
-
-(iv) Nurse = $6,000 - (15% of $6,000)
-
- = $6,000 - $900
-
- = $5, 100
-
-
-
- (b) Regressive system of taxation
-
-
-
- (c) Regressive because the higher income earners pay lower rate of tax while low income earners pay higher rate of tax.
-
-
-
- (d)
-
- 
-
-In the diagram above, the curve is negatively sloped indicating that higher income earners are levied at lower tax rate and vice versa. A regressive system of taxation is one in which the higher income earners pay a lower rate of tax while the lower income earners pay a higher rate of tax.', 'eco/general', 2, 'unverified', 'historical', '2026-12-29T16:44:45.364Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9e37225e-892', 'q_eco_6b9b13ca-690', 'WAEC', 'MAIN', '', '', 2015, 50905, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_gov_6fd75426-34a', 'GOV', 'THEORY', NULL, NULL, '(a) Define Communism
 
 
@@ -32882,109 +32504,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (viii) Africans who were members of the legislative councils were nominated instead of elected.', 'gov/general', 2, 'unverified', 'historical', '2026-12-29T16:44:45.368Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_385ed434-218', 'q_gov_60df0ea2-1d6', 'WAEC', 'MAIN', '', '', 2008, 50932, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eco_e92cd769-dd4', 'ECO', 'THEORY', NULL, NULL, 'The table below shows an extract from balance of payments for country A. Use the table to answer the questions that follow:
-
-Balance of payments items
-
- 
-
-
-
- 
- 
- 
- 
- **Items of transaction** 
- **Receipts ($)** 
- ** Payment ($)** 
- 
- 
- 1 
- Merchandise (visible trade) 
- 52,000.00 
- 40,000.00 
- 
- 
- 2 
- Shipping, other transport and travel 
- 4,000.00 
- 8,000.00 
- 
- 
- 3 
- Investment income 
- 20,000.00 
- 5,000.00 
- 
- 
- 4 
- Other services 
- 2,500.00 
- 7,500.00 
- 
- 
- 5 
- Unrequired transfers 
- 22,800.00 
- 7,000.00 
- 
- 
- 6 
- Direct investment 
- 50,000.00 
- 26,000.00 
- 
- 
- 7 
- Other long-term capital 
- 254,000.00 
- 289,000.00 
- 
- 
- 8 
- Short-term capital 
- 221,000.00 
- 238,000.00 
- 
- 
- 
-
- Calculate the:
-
-
-
- (a) balance of trade (3 marks)
-
-
-
- (b) balance on current account (8 marks)
-
-
-
- (c) balance on capital account (6 marks)
-
-
-
- (d) balance of payment (3 marks)', '[]', '', '(a) Balance of trade = Export of goods - Imports of goods = $52,000.00 - $40,000.00 = 12,000.00.
-
-
-
- (b) Credit items = $52,000.00 + 4,000.00 + $20,000.00 + $2,500.00 + $22,800.00 = $101,300.00.
-
- Debit items = $40,000.00 + .8,000.00 + $5,000.00 + $7,500.00 + $7,000.00 = $67,500.00.
-
- Balance on current account = $101,300.00 - $67,500.00 = $33,800.00.
-
-
-
- (c) Credit items = $50,000.00 + $254,000.00 + $221,000.00 = $525,000.00.
-
- Debit balance = $26,000.00 + $289,000.00 + $238,000.00 = $553,000.00.
-
- Balance on capital account = $525,000.00 - 553,000.00 = - $28,000.00.
-
- Balance of payments = Balance on current account + Balance on capital account = ($33,800.00) + ($28,000.00) = $33,800.00 - $28,000.00 = $5,800.00.', 'eco/general', 2, 'unverified', 'historical', '2026-12-29T16:44:45.368Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b0d831cf-13c', 'q_eco_e92cd769-dd4', 'WAEC', 'MAIN', '', '', 2014, 50933, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2199cf52-9bb', 'q_gov_60df0ea2-1d6', 'WAEC', 'MAIN', '', '', 2008, 50934, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_agr_fd3d1b35-e6e', 'AGR', 'THEORY', NULL, NULL, '(a) State four roles of government in agricultural production (b) Describe four traditional land ownership system in Nigeria and give one disadvantage of each system.', '[]', '', '(a) Four roles of government in agricultural production are:
 
@@ -35442,95 +34961,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  20 
  40', 'agr/general', 2, 'unverified', 'historical', '2026-12-29T16:44:45.375Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9a73d323-fe7', 'q_agr_a7c99135-d58', 'WAEC', 'MAIN', '', '', 1991, 50981, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eco_2f857ba1-685', 'ECO', 'THEORY', NULL, NULL, 'The table below shows the scale of preference of a student - Mr Smith whose disposable income is $7.00. Use the information in the table to answer the auestoins that follow. 
-
- 
-
-
-
- 
- 
- 
- **Items needed** 
- **Price ($)** 
- 
- 
- Textbook 
- 5.00 
- 
- 
- Shirt 
- 2.00 
- 
- 
- Shoes 
- 3.00 
- 
- 
- Trousers 
- 3.00 
- 
- 
- Notebook 
- 1.00 
- 
- 
- School fees 
- 7.00 
- 
- 
- Mattress 
- 10.00 
- 
- 
- 
-
- (a)(i) What will Mr. Smith spend his money on?
-
-(ii) Explain your answer in 2(a)(i).
-
-
-
- (b)(i) What is the opportunity cost of Mr. Smith&#39;s decision in 2(b)(i)?
-
-(ii) Explain your answer in 2(b)(i).
-
-
-
- (c)(i) If Mr. Smith&#39;s disposable income increases to $10.0, what will he spend it on?
-
-(ii) What is the opportunity cost of the decision in 2(c)(i)?
-
-
-
- (d) Define "scale of preference" and "opportunity cost".
-
-
-
- (e) What is the importance of a scale of preference?', '[]', '', '(a)(i) Textbook and shirt
-
-(ii) Because the textbook and the shirt are the items at the top of his scale of preference which can be purchased with his $7.00
-
-
-
- (b)(i) The shoes, the trouser and the notebook
-
-(ii) Because those three items are the next best alternatives, which can be purchased with $7.00
-
-
-
- (c)(i) Textbook, shirt and shoes
-
-(ii) Trouser, the notebook and pay $6.0 out of his school fees.
-
-
-
- (d) A scale of preference is a list of wants arranged in order of importance. Opportunity cost is the alternative want or commodity forgone
-
-
-
- (e) A scale of preference helps an individual, a firm or a government to make rational use of available resources to satisfy the most important wants.', 'eco/general', 2, 'unverified', 'historical', '2026-12-29T16:44:45.375Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_140b27eb-cea', 'q_eco_2f857ba1-685', 'WAEC', 'MAIN', '', '', 2013, 50982, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eco_277e5d0a-9fd', 'ECO', 'THEORY', NULL, NULL, '(a) What is:
 
 (i) peasant farming? 
@@ -37250,7 +36680,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (iii) Judiciary: The branch that interprets laws and adjudicates disputes', 'gov/general', 2, 'unverified', 'historical', '2026-12-29T16:44:45.383Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_767be388-0af', 'q_gov_55530747-0f9', 'WAEC', 'MAIN', '', '', 2006, 51016, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad8ce302-206', 'q_fur_mth_c061a951-4b0', 'WAEC', 'MAIN', '', '', 2011, 51017, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_83e906f0-10a', 'CRS', 'THEORY', NULL, NULL, '(a) Narrate the story of the healing of the paralytic. [9 marks]
 
 
@@ -38606,84 +38035,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  (h)(i) stringent - strict, severe stiff inflexible, rigid, tight (ii) strategies - plans, measures (iii) courteous respectful well-mannered (iv) essential - important, necessary, useful, crucial (v) yielding - producing, showing (vi) cautioned warned. admonished. reprimanded, called to order.', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:44:45.390Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16a320ea-06f', 'q_eng_d4e45b34-dbe', 'WAEC', 'MAIN', '', '', 2009, 51045, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e7ddd3b8-fd7', 'q_fur_mth_8231a1d2-772', 'WAEC', 'MAIN', '', '', 2011, 51046, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_591b7afc-a47', 'ENG', 'THEORY', NULL, NULL, 'Read the following passage carefully and answer the questions on it. 
-
-
-
- There is a fierce war going on in Africa which has attracted little public attention, but is nonetheless a serious business for all concerned. It is a war of Man versus Baboon. The conflict started when engineers built the magnificent bridge which skirts Victoria Falls and crosses the Zambesi River. That, apparently, gave the baboons the opportunity they were looking for. They swarmed from the jungle across the bridge in such numbers that trains were held up by chattering families of baboons. They swung from the girders and barked defiance at everyone &mdash; driver, guard and passenger.
-
-
-
- Recently, guests at the new tourist hotel at Victoria Falls have complained that trousers and other articles of clothing have been disappearing mysteriously at night. Socks, with suspenders attached, were found dangling from tree-tops in the nearby bush and it was realized that the baboons, not thieves, were the culprits f rom that time baboons became the declared enemy; Guests were entreated not to give them buns on the lawn at tea-time or encourage them in any other way.
-
-
-
- A period of comparative peace followed, and then, a few weeks later, the baboons embarked on a hew campaign at the new international airport at Livingstone. At first they confined themselves to racing across the runways when planes were coming in to land, but when one of them was found asleep in the cockpit of a southbound airliner, it was felt that the time had come for a drastic action. Then the authorities installed electric flares embedded in concrete alongside the runways. Only once did the baboons demonstrate in full force against the glare of the lights, attacking with sticks, stones and fists; but the light stood up to the onslaught , and the attackers retreated.
-
-
-
- The next stage in this strange conflict will be the erection of an electrified fence round the perimeter of the airport. Such shock tactics, it is expected, will result in the baboons conceding defeat and completely abandoning their guerrilla warfare. But grey-headed Matabeles who have dwelt all their lives in the Zambesi Valley shake their heads gloomily . They have a legend that if the baboons disappear from Victoria Falls the river will dry up, and "The smoke that Thunders" will thunder no more.
-
-
-
- (a) What was the reaction of the baboons after the new bridge had been built?
-
-
-
- (b) What incident caused those in control at the airport to deal seriously with the baboons?
-
-
-
- (c) What did the airport authorities do to forestall further intrusion by the baboons?
-
-
-
- (d) What does the writer suggest as the final solution to the baboon problem?
-
-
-
- (e) What fear do the Matabeles have about the efforts to get rid of the baboons?
-
-
-
- (f) "...the lights stood up to the onslaught.. What figure of speech is contained in the expression above?
-
-
-
- (g) "...guests at the new tourist hotel at Victoria Falls..." i) What grammatical name is given to this expression as it is used in the passage? ii) What is its function?
-
-
-
- (h)or each of the following words, find another word or phrase which means the same and which can replace it as it is used in the passage: (i) magnificent; (ii) culprits: (iii) entreated; (iv) drastic; (v) conflict; (vi) gloomily.', '[]', '', '(a) They swarm across the bridge.
-
-
-
- (b) The sleeping of a baboon in the cockpit of a plane OR A baboon slept in the cockpit of a plane
-
-
-
- (c)(i) They installed/put in place electric flares (alongside the runways).
-
-
-
- (d) The erection/building of an electrified fence round the airport.
-
-
-
- (e) They fear that if the baboons are got rid of the river will dry up and "The smoke that Thunders" will cease
-
-
-
- (f) Personification
-
-
-
- (g)(i) Noun phrase (ii) Subject of (the verb) "have complained"
-
-
-
- (h)(i) magnificent - attractive beautiful marvellous wonderful, admirable, impressive. (ii) culpits - offenders, wrongdoers, delinquent. (iii) entreated implored requested, persuaded, asked (iv) drastic - serious, severe, stringent (iv) conflict confrontation, war, fight, strife combat (vi) gloomily - sadly, unhappily, despondently, sorrowfully, in grief, pessimistically.', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:44:45.393Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7c1fcb20-e83', 'q_eng_591b7afc-a47', 'WAEC', 'MAIN', '', '', 2009, 51047, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_42733e81-66e', 'CRS', 'THEORY', NULL, NULL, '(a)&#39;Highlight Peter&#39;s guidelines on Christian living among non-Christians. [9 marks]
 
 
@@ -55320,7 +54671,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (vi) Assisting security agents whenever possible/maintenance of peace and order in the society,', 'crs/general', 2, 'unverified', 'historical', '2026-12-29T16:44:45.788Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ba1c563b-a6c', 'q_crs_1d70551b-76a', 'WAEC', 'MAIN', '', '', 2007, 51405, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_66b3696e-681', 'q_fur_mth_cb703ded-8bb', 'WAEC', 'MAIN', '', '', 2009, 51406, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_gov_867f3d02-e52', 'GOV', 'THEORY', NULL, NULL, '(a) Define public opinion.
 
 
@@ -57100,8 +56450,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (viii) A citizen also found guilty of treasonable felony may forfeit his citizenship.', 'gov/general', 2, 'unverified', 'historical', '2026-12-29T16:44:45.802Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e72448ab-c84', 'q_gov_088202d5-4bb', 'WAEC', 'MAIN', '', '', 1993, 51465, NULL);
-INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_0a4eb803-7f4', 'q_fur_mth_7fe0db04-604', 'stem', 'vault/assets/FUR_MTH/q_fur_mth_7fe0db04-604-0.webp', 400, 259, 'FUR_MTH exam diagram');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1cfd2ce4-b50', 'q_fur_mth_7fe0db04-604', 'WAEC', 'MAIN', '', '', 2009, 51466, 'D');
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_06e339ae-a11', 'q_fur_mth_d2ebcb22-a23', 'stem', 'vault/assets/FUR_MTH/q_fur_mth_d2ebcb22-a23-0.webp', 400, 259, 'FUR_MTH exam diagram');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_edbd5789-2f3', 'q_fur_mth_d2ebcb22-a23', 'WAEC', 'MAIN', '', '', 2009, 51467, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_gov_458a0587-3f4', 'GOV', 'THEORY', NULL, NULL, 'What measures can be taken to make public corporations more efficient?', '[]', '', '***4. Measures taken to make Public Corporations more efficient are: ***
@@ -61224,62 +60572,6 @@ INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, 
 
 
  Joe thought it was a tremendous idea . That night he started treating his wife as if she were a goddess. He couldn&#39;t wait to do things for her. He brought her breakfast in bed and had flowers delivered to her for no apparent reason. They read books to each other at night and Joe listened to her as never before. It was incredible what Joe was doing for his wife. He kept it up for the two full months. After the allotted time, the psychologist gave Joe a call at home. "Joe," he asked, "How&#39;s it going? Did you file for divorce? Are you a happy bachelor once again?" "Divorce?" asked Joe in surprise. "You must be kidding! I&#39;m married to a goddess. I&#39;ve never been happier in my life. I&#39;d never leave my wife in a million years . In fact, I&#39;m discovering new, wonderful things about her every single day. Divorce? Not on your life!" The psychologist hung up wearing a knowing smile.', '34de6cdea3473e4b27460427', '2026-12-29T16:44:46.186Z');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_bd806c3a-8cb', 'ENG', 'THEORY', 'pas_34de6cdea3473e4b27460427', NULL, '(a) Why did Joe consult the psychologist?
-
-
-
- (b) What did Joe think he would achieve by following the psychologist&#39;s advice?
-
-
-
- (c) What is ironical about Joe&#39;s answer to the psychologist&#39;s question towards the end of the passage&#39;
-
-
-
- (d) From this episode, what do you think had really been wrong with Joe&#39;s marriage?
-
-
-
- (e) "... it was a tremendous idea&#39;. ((i) What grammatical name is given to this expression as it is used in the passage?
-
-
-
- (ii) What is its function in the sentence?
-
-
-
- (f) "I&#39;d never leave my wife in a million years" What figure of speech is contained in the sentence above?
-
-
-
- (g) Why do you think the psychologist wore a knowing smile?
-
-
-
- (h) For each of the following words. find another word or phrase which means the same and which can replace it as used in the passage. (i) attractive. (ii) upset; (iii) solution (iv) wonderful; (v) apparent; (vi) allotted.', '[]', '', '(a) Joe consults the psychologist to find out the best way to make his wife as unhappy as possible. 
-
-(b) He thinks that he will make the divorce painful to her. 
-
-(c) What is ironical about Joe&#39;s answer is that Joe, who no longer wanted to live with his wife now wants to live with her forever. 
-
-(d) What has been wrong with Joe&#39;s marriage is that he had not been endearing himself to his wife. 
-
-(e)(i) Noun clause (ii) Object of the verb "Thought" 
-
-(f) Exaggeration / Hyperbole or Overstatement. 
-
-(g) The psychologist wore a knowing smile because he knew that his advice would produce the result he had anticipated and he was not surprised.
-
-(h)(i) Attractive - beautiful, appealing, lovely, good-looking, captivating, charming. 
-
-(ii) Upset - agitated, troubled, worried, perturbed, ravishing. (iii) Solution - answer, remedy. 
-
-(iv) Wonderful -remarkable, extraordinary, unusual, surprising, marvellous. 
-
-(v) Apparent - evident, obvious, known, clear. 
-
-(vi) Allotted - fixed, specified, prescribed, slated, given, agreed, appointed.', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.186Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ca0e5ec-dea', 'q_eng_bd806c3a-8cb', 'WAEC', 'MAIN', '', '', 2000, 51553, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_02452dcb-de9', 'q_fur_mth_7e1be8ae-898', 'WAEC', 'MAIN', '', '', 2008, 51554, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_gov_083e5a07-cdc', 'GOV', 'THEORY', NULL, NULL, 'Discuss the contributions of the Nigerian Youth Movement to Nationalism in Nigeria.', '[]', '', '*** The following were the contributions of the Nigeria Youth Movement to Nationalism in Nigeria: ***
 
@@ -61320,88 +60612,6 @@ INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, 
 
 
  As the journey to the theatre commenced, with my son by my side, I held his hand firmly and smiled. This was the only way I could reassure him that all was going to be well. The stretcher moved on. Then, suddenly, I saw my wife hurrying er catch up with us. As she came along, I told the ward attendants to show down so that she could catch up with us. I took her hand and put it in my son&#39;s. Apparently, this gesture disturbed rather than strengthened her. She burst into tears. Before I could say anything else , to mother and son, the theatre doors were flung open; and the stretcher was wheeled in.', '646d3cbd20c7d59639d0e49a', '2026-12-29T16:44:46.187Z');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f80d768c-10a', 'ENG', 'THEORY', 'pas_646d3cbd20c7d59639d0e49a', NULL, '(a) What did the surgeons seek from the patient?
-
-
-
- (b) In what two ways was the man prepared for the operation.
-
-
-
- 
-
-
-
- (c) What do the man&#39;s words to his eldest son suggest about his state of mind?
-
-
-
- (d) (i) What message did the man intend to convey to his wife by putting her hand in his son&#39;s.
-
-
-
- (ii) What was his wife&#39;s reaction?
-
-
-
- (e) "Before I could say anything else.... &#39;
-
-
-
- (i) What grammatical name is given to this expression as it is used in the passage?
-
-
-
- (ii) What is its function in the sentence).
-
-
-
- (f) ....the inevitable quiet end".
-
-
-
- (i) What figure of speech is used in the expression above?
-
-
-
- (ii) What does it mean?
-
-
-
- (g) How do you know that the patient survived the operation?
-
-
-
- (h) For each of the following words, find another word or phrase which means the same and which can replace it as it is used in the passage. (I) combated; (ii) entreaties; (iii) eventually; (iv) steeled; (v) steer; (vi) gesture.', '[]', '', '(a) The surgeons seek from the patient his consent or permission to perform a surgical operation on him. 
-
-(b) The two major ways the man prepared for the operation are: 
-
-(I) He was prepared physically, (ii) He was prepared mentally, psychologically and spiritually. 
-
-(c) The man&#39;s words suggest that he was prepared for the worst or any eventuality. 
-
-(d) (I) The message he intended to convey to his wife is that she has a son to depend upon. 
-
-(ii) She burst into tears. (e) (i) Adverbial clause of (time) 
-
-(ii) It modifies the verb "were flung open". 
-
-(f)(i) Euphemism (ii) Death. 
-
-(g) I know that the patient survived the operation because he lives to write about it. 
-
-(h)(i) combated - treated, fought, battled, tackled 
-
-(ii) entreaties treatment(s), attempts, efforts, applications. 
-
-(iii) eventually, consequently, finally. 
-
-(iv) steeled strengthened, braced, fortified, toughened. 
-
-(v) steer-guide, direct, pilot. 
-
-(iv) gesture - action, behavior, step, measure.', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.187Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f1fdcba-e65', 'q_eng_f80d768c-10a', 'WAEC', 'MAIN', '', '', 2000, 51556, NULL);
 INSERT OR IGNORE INTO passages (id, subject_code, passage_type, title, body_md, content_hash, created_at) VALUES ('pas_c51076303d90021665840221', 'ENG', 'comprehension', NULL, 'Read the following passage carefully and answer the questions on it.
 
 
@@ -62392,7 +61602,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (vi) There is need for national repentance.', 'crs/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.192Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d2daad61-362', 'q_crs_0be2a0c2-423', 'WAEC', 'MAIN', '', '', 2006, 51590, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_82f3fbb8-432', 'q_fur_mth_6b2e0a46-1e7', 'WAEC', 'MAIN', '', '', 2008, 51591, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_847035fe-8b5', 'CRS', 'THEORY', NULL, NULL, '(a)(i)Outline Jeremiah&#39;s message about the sins of Judah.
 
 
@@ -62697,7 +61906,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (vi) Results of elections should be taken in good faith.', 'crs/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.193Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b27a9aa6-944', 'q_crs_cf8ce27b-69a', 'WAEC', 'MAIN', '', '', 2006, 51597, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_794d3ffb-4c9', 'q_fur_mth_2959f7b8-e2f', 'WAEC', 'MAIN', '', '', 2008, 51598, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_2d230f2d-ec2', 'CRS', 'THEORY', NULL, NULL, '(a) Outline the features of the New Life in Christ as stated by Paul in Colossians.
 
 
@@ -62894,7 +62102,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (vi) They become a motivation to other young people around them.', 'crs/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.197Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7ded1bc-dea', 'q_crs_9e38043c-2db', 'WAEC', 'MAIN', '', '', 2006, 51601, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46eef7d7-b4d', 'q_fur_mth_fb1ac187-96d', 'WAEC', 'MAIN', '', '', 2008, 51602, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_8915d3cf-e2c', 'CRS', 'THEORY', NULL, NULL, '(a) Explain James concept of works in relation to Faith.
 
 
@@ -67871,229 +67078,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (x) The product must be readily available to meet customers demand.', 'com/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.472Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2eb1ff09-2bb', 'q_com_a35880e1-ba3', 'WAEC', 'MAIN', '', '', 2016, 51710, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_chm_e9394832-b0e', 'CHM', 'THEORY', NULL, NULL, '(a) (i) What is diffusion?
-
-
-
- (ii) State Charles&#39; law:
-
-
-
- (iii) Sketch a graph to illustrate Charles&#39; law.
-
-
-
- (iv) A given mass of a gas occupied 150 cm3 at 27 °C and a pressure of 1.013 x 105 Nm$^{-2}$. Calculate the temperature at which its volume will be doubled at the same pressure.
-
-
-
- (v) Arrange the three states of matter in order of increasing: (i) kinetic energy; (ii) forces of cohesion.
-
-
-
- (b) (i) State Le Chatelier&#39;s principle. (ii) A metal M forms two oxides containing 11.1% and 20.0% of oxygen. Show that these figures agree with the law of multiple proportion.
-
-
-
- (c) The table below shows the physical properties of substances A, B and C.
-
-
-
- 
-
-
-
- 
- 
- 
- 
- Substance
-
-
- 
- Melting point/°C 
- Boiling point/°C 
- 
- Solubility in water at 25°C
-
-
- 
- 
- 
- A 
- 30 
- 117 
- Insolube 
- 
- 
- B 
- 31 
- 160 
- Insoluble 
- 
- 
- C 
- 1200 
- 1200 
- Insoluble 
- 
- 
- 
-
- 
-
-
-
- (i) If A and B are miscible when melted and B and C react when heated, describe how a mixture of A, B, and C could be separated.
-
-
-
- (ii) When 25.25g of the mixture A, B and C was separated, 7.52 g of A and 8.48 g of B were recovered. Assuming i there was no loss of components during separation, calculate the percentage by mass of C in the mixture', '[]', '', '(a)(i) Diffusion is the movement of particles from the region of higher concentration to the region of lower concentration
-
-
-
- (ii) Charles&#39; Law states that the volume of a given mass of gas is directly proportional to its absolute temperature at a constant pressure.
-
-
-
- (iii)
-
- 
-
-
-
- OR
-
-
-
- 
-
-
-
- (iv) $\frac{V_1}{T_1} = \frac{V_2}{T_2}$ $T_2 = \frac{T_1V_2}{V_1}$
-
-
-
- $T_2 = \frac{300 \times 300}{150} = 600k$
-
-
-
- (v)(i) Solid < liquid < gas / solid, liquid, gas
-
-
-
- (ii) Gas < liquid < Solid / gas, liquid, solid
-
-
-
- b)(i) In a reversible reaction at equilibrium, if any will of the factors affecting the equilibrium is altered, the position of equilibrium will change so as to annul the effect of the change
-
-
-
- (ii) Oxide I
-
-
-
- % of O$_2$ = 11.1 %
-
-
-
- % by mass of metal = 88.9%
-
-
-
- 11.1 of O$_2$ combined with 88.9 of metal
-
-
-
- 100 of O$_2$ = $\frac{100}{88.9}$ = 800.9g
-
- 
-
-
-
- Oxide II
-
-
-
- % of O$_2$ = 20%
-
-
-
- % by mass of metal = 80%
-
-
-
- 20 of O$_2$ combined with 80 of metal
-
-
-
- 100 of O$_2$ = $\frac{100}{ 80}$ = 400g
-
-
-
- Ratio of metal in both oxides = 800. 9 : 400
-
-
-
- 2 : 1
-
-
-
- 
-
-(c)(i) Add water to mixture A, B and C and stir.
-
-
-
- &mdash; C dissolves
-
-
-
- &mdash; Filter to obtain C as filtrate and A and B as residue
-
-
-
- &mdash; Heat residue until melted.
-
-&mdash; Separate by simple distillation
-
-
-
- &mdash; Evaporate filtrate to dryness to obtain solid C
-
-&mdash; Pure A is collected at 117°C and pure B at 160°C
-
-
-
- 
-
-(ii) Mass of mixture = 25.25g
-
-
-
- Mass A + B = 7.52g + 8.48g
-
-
-
- = 16.00g 
-
-
-
- Mass of C = 25.25 - 16.00g
-
-
-
- = 9.25g
-
-
-
- % of C in mixture = $\frac{9.25}{25.25}$ x 100
-
-
-
- = 36.6%', 'chm/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.473Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed6c9864-cdb', 'q_chm_e9394832-b0e', 'WAEC', 'MAIN', '', '', 2012, 51711, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_3117dedf-4b4', 'COM', 'THEORY', NULL, NULL, '(a) With the aid of a diagram, show the different classes of occupation.
 
 
@@ -68417,7 +67401,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (vi) Some advertisements on commodities like cigarettes, encourage people to consume what is harmful', 'com/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.474Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_252c1326-353', 'q_com_ba24e146-800', 'WAEC', 'MAIN', '', '', 2015, 51718, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_23a2a6af-6e2', 'q_fur_mth_8f4963fe-62d', 'WAEC', 'MAIN', '', '', 2007, 51719, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_012472e4-ae1', 'COM', 'THEORY', NULL, NULL, '(a) What is a contract? 
 
 
@@ -68488,7 +67471,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (vii) ***Act of God:*** Contracts can be terminated by the occurrence of natural events like flooding, earthquake and storm', 'com/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.474Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b63d1be-d8c', 'q_com_012472e4-ae1', 'WAEC', 'MAIN', '', '', 2015, 51720, NULL);
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2297ba3-c80', 'q_fur_mth_2e88150c-0cf', 'WAEC', 'MAIN', '', '', 2007, 51721, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_5a74ce1b-b5b', 'COM', 'THEORY', NULL, NULL, '(a) State five reasons for governments participation in business
 
 
@@ -71433,92 +70415,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_457e7996-fb3', 'CRS', 'THEORY', NULL, NULL, 'How did Paul prove to the Galatians that Christians are children of God?', '[]', '', 'The notion that Christians were children of God was clearly shown in Paul&#39;s teaching on faith. His teaching further showed that the Christian were no longer held under the law. According to him, all Christians are sons of God through faith in Christ Jesus, baptism to them means putting on Christ. To them there is no discrimination (neither Jew nor Greek, neither male nor female, neither slave nor free born) to any believer in Christ Jesus. He held the view that if we all Christ we are all Abraham offspring and heirs, because of the provision of the promise and the covenant. According to Paul, their sonship can be compared to a slave who owns the estate, but could not exercise control because he is held bound by the guardian. At appointed time, God sent His son born of a woman to liberate those who were held under the law. This redemption, enabled them to to be adopted as sons and have their freedom. On our adoption as sons through faith, we receive the spirit of His son in our hearts, since we are redeemed through Christ, we seize to become slaves but sons of God and fellow heirs of the kingdom. .', 'crs/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.498Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c207a3c-993', 'q_crs_457e7996-fb3', 'WAEC', 'MAIN', '', '', 2003, 51807, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6258798c-2b6', 'q_fur_mth_44a138ba-8f9', 'WAEC', 'MAIN', '', '', 2006, 51808, 'D');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ea19bc59-66c', 'ENG', 'THEORY', NULL, NULL, 'Read the following passage carefully and then answer the questions on it.
-
-
-
- The death last month of Chief Dende has opened my eyes. Throughout his life, we were very close friends. We grew up together, attended the same primary and secondary schools, and joined the civil service the same day. Although we benefited from different in-service training programmes and at different times during our respective careers , we were never too distant from each other And we were installed chiefs the same day. Above all, his wife, Adanma, and minehave been good friends over the years.
-
-
-
- All these years, I believed that my friend kept no secret from me. I could, and did occasionally, defend his integrity . Anywhere people discussed him in my hearing, I was ready to take up his case vehemently . Predictably, people stopped discussing him any time I was around. I had assumed, erroneously as it turned out, that people had stopped discussing him because they were sufficiently educated and sincerely convinced about his integrity. Happenings . have since shattered that assumption:
-
-
-
- The first shock came the day after his death. The major national newspapers carried his obituary, as advertised by &#39;his wife Ngozi Dende, and her three children.&#39; If the timing of the advertisement, a day after the event was strange, particularly more puzzling was the advertiser. All my life, I had known only Adanma as his wife and her five children. Besides, the names of &#39;his&#39; three children in the advertisement were entirely different from those of his five children by Adanma.
-
-
-
- Before I recovered from the first shock, the next bombshell fell . Members of the Apata Fraternity, a most dreaded secret cult, which Dende and I had despised while he lived, announced in the dailies that they had the exclusive right to bury their &#39;departed colleague&#39;. The announcement warned all uninitiated persons to keep off In their own interest&#39;. And so it was that members of the fraternity, supporting their claim with a hand-written will by Dende, collected his body from the hospital, performed the last rites on him and buried him in their sacred grove.
-
-
-
- I have learnt, and I am still learning. I have reached the unpleasant conclusion that his critics were most probably right after all . 
-
-
-
- (a) Why was the writer always defending Chief Dende?
-
-
-
- (b) Why was the writer puzzled about the advertisement by Ngozi Dende?
-
-
-
- (c) Why was he also surprised about the advertisement by the Apata Fratenity?
-
-
-
- (d) What lesson can we learn from this passage?
-
-
-
- (e) the next bombshell fell. (i) What figure of speech is the above expression? (ii) What is its meaning?
-
-
-
- (f) &hellip;&hellip;that his critics were most probably right after all (i) What grammatical name is given to the above expression?
-
-
-
- (ii) What is its function in the sentence?
-
-
-
- (g) For each of the following words, find another word or phrase that means the same and can replace it as used in the passage.
-
-
-
- (i) careers; (ii) integrity; (iii) vehemently, (iv) erroneously; (v) shattered; (vi) exclusive.', '[]', '', '(a) The writer was always defending Chief Dende because he believed he would never keep any secret from him or He thought he knew everything about him.
-
-
-
- (b) He only knew Adanma Dende as his friend&#39;s wife.
-
-
-
- (c) The writer and Chief Dende had always despised the Apata Fraternity while Dende was alive.
-
-
-
- (d) One should never trust a friend completely or one should not put one&#39;s trust in people.
-
-
-
- (e)(i) Metaphor (ii) Another shocking news came.
-
-
-
- (f)(i)Adjectival / Relative clause (ii) It qualifies the noun, "conclusion".
-
-
-
- (g) (i) Careers - Professions, (ii) Integrity - honour, (iii) vehemently -strongly
-
-
-
- (iv) erroneously - wrongly, incorrectly, (v) shattered - dashed, destroyed (vi) exclusive - sole', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.500Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e36301fa-15f', 'q_eng_ea19bc59-66c', 'WAEC', 'MAIN', '', '', 1995, 51809, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_crs_6476a9d8-830', 'CRS', 'THEORY', NULL, NULL, '(a) What were Paul&#39;s views in his letter to the Colossians on interpersonal relationships in the Christian family?
 
 
@@ -71538,72 +70434,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
  (b) The husband and wife should act as a role model by religiously playing their expected roles for the children to emulate. The couples should strive to understand themselves by making peace at all times. Fathers should be tolerant with their spouses. Again, parents should be counseling their children and not provoking them to avoid conflict, the family must develop prayer life. Parents should bless their children rather than cursing them, they should exercise prudence in their financial dealings and avoid cursing the children.', 'crs/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.500Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_479873a3-2f4', 'q_crs_6476a9d8-830', 'WAEC', 'MAIN', '', '', 2003, 51810, NULL);
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90cd6fef-c12', 'q_fur_mth_a25a93c8-01e', 'WAEC', 'MAIN', '', '', 2006, 51811, 'A');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_3fcddeb0-9d0', 'ENG', 'THEORY', NULL, NULL, 'Read the following passage carefully and answer the questions on it. 
-
-
-
- 
-
- Years after he had left home for the capital, first as a student and later as a struggling businessman, Oliha returned to his village, having been informed of his father&#39;s failing health. He was amazed that not much had changed since he left as a youth. Every experience shocked him: the coloured water with a strong taste: the eye-sore of a dung-hill on which everyone excreted; the absence of electricity and so on. As he went to bed late in the evening, after a meeting with his younger brothers,on how he would pay his own share of their father&#39;s medical expenses, he prayed for the early arrival of the morning. He decided to leave early and put the trying experience behind him. 
-
- But morning brought him the greatest shock of his life. Informed by his niece that there was a bucket of water for him in the bath, he hurried down there, half-dressed, holding a towel. The bathroom. located by the side of the building, was an improvised rectangular enclosure made of palm fronds. Hissing to himself. he went in and used his clothes and large towel to cover some openings in the enclosure. He started bathing. Then it happened. With every inch of his body thoroughly covered with soap lather, hardly able to open his eyes, he heard someone removing his clothes and towel. With the corner of his half-opened eyes, he saw a man making away with the clothes and towel. Hardly giving the matter thought, naked except for the covering of soap lather. he ran out and gave the thief a hot chase. 
-
- As he ran after the thief. he heard everyone shouting. The lunatic has broken loose again! But as soon as the people saw him,, everyone shouted. &#39;Ah. another mad man has broken loose!&#39; Men. women children all ran away, seeking refuge in their homes. slamming their doors. By the time he realized what was happening daring men were after him. Just as Oliha was about to beat a retreat, he was held by strong muscular men who overpowered him and carried him to the quarters of the village&#39;s foremost occult healer who alone knew how to cure lunatics . 
-
-(a) Why did Oliha return to the village? 
-
-(b) Mention two basic facilities lacking in the village. 
-
-(c) What was the subject of the meeting which Oliha held with his younger brothers? 
-
-(d) Why was it possible for the thief to remove the clothes without Oliha stopping him? 
-
-(e)(i) Why was Oliha taken to the occult healer rather than to his father&#39;s home? 
-
-(ii) What is the irony of the entire event in the passage? 
-
-(f) ... who alone knew how to cure lunatics. (i) What is the grammatical name given to the above expression? 
-
-(ii) What is its function in the sentence? 
-
-(g) the early arrival of morning. (i) What figure of speech is the above expression? (ii) Why do you consider it so? 
-
-(h) For each of the following words, find another word or phrase that means the same and can replace it as used in the passage. 
-
-(i) shocked: (ii) trying; (iii) thoroughly; (iv) refuge; (v) foremost.', '[]', '', '(a) He returned to the village to take care of his father who was ill.
-
-
-
- (b) (i) Electricity (ii) pipe - borne water
-
-
-
- (c) The subject of the meeting with his brothers was how he would pay his own share of their father&#39;s medical expenses.
-
-
-
- (d) He was taking his bath with his eyes covered with soap lather.
-
-
-
- (e)(i) He was taken for a mad man or he was thought to be mad (ii) The irony was that a sane person was taken for a mad person.
-
-
-
- (f)(i) Relative clause (ii) It qualifies the noun, "healer".
-
-
-
- (g) (i) Personification (ii) Morning which is inanimate was described to have arrived early like human being.
-
-
-
- (h) (i) shocked - amazed, surprised (ii) trying - painful, unpleasant, terrible (iii) thoroughly - completely, totally,
-
-
-
- (iv) refuge - safety, protection, shelter (v) foremost - leading, best, famous', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.502Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e19f5007-c10', 'q_eng_3fcddeb0-9d0', 'WAEC', 'MAIN', '', '', 1995, 51812, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b4bb6d02-bd8', 'ENG', 'THEORY', NULL, NULL, 'Read the following passage carefully and answer the questions on it
 
 
@@ -76927,58 +75757,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 
  (iii) Excess amount of CI$_2$ = amount available - amount used = 0.0246 - 0.00951 = 0.015 mole.', 'chm/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.794Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_058f10ff-d6f', 'q_chm_9e0b11b1-9fe', 'WAEC', 'MAIN', '', '', 2010, 51920, NULL);
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f5b9ef3a-45f', 'ENG', 'THEORY', NULL, NULL, 'Read the following passage carefully and answer the questions on it. 
-
- Do the present policies on those who commit crimes reflect a class war? For long, people have alleged that certain laws discriminate against some members of the society while such laws favour others. Besides, some sociologists also claim. that .some members of the society are more prone to some specific crimes than others. So, our opening question is pertinent . 
-
- When we realize that armed robbery and similar offences require the use of brute force, it immediately becomes clear that these are offences almost exclusive to the masculine world. The offences are thus sex bound. Besides, the need to be physically strong and agile tends to exclude the upper middle-age and the elderly; so, age is also a factor, Moreover, members of the working class, who at least have some financial returns to rely on, hardly ever have the urge to resort to violence.. This tends to limit violent crimes to the unemployed, poor and desperate males in their late teens, twenties, or early thirties. Indeed, if elderly citizens are involved, they function as the barons, the financiers, who sit back at home while they let loose the dogs of vandalism and death . They provide the money and tools for the front line criminals. 
-
- Similarly, drug pushing tends to be more prevalent among the weaker sex, especially ladies in their twenties. They are biologically more attractive, and hence more likely to wade through the airport and border post while hiding deadly gramms of hard drugs within one or other of their bodily crevices. Again if older citizens are involved it is more as the barons, shielding the carriers from prosecution if they are caught. So, this is another crime that is largely sex-bound. 
-
- Punishments for offences limited to the citizens on the lower rungs of the socio-economic ladder appear to be harsher. So, robbery with violence attracts death, and pushing hard drugs attracts long jail terms. Meanwhile, pen robbery and large-scale fraud, offences which are invariably specific to the high class officials, do not attract severe penalties. Indeed, most culprits at this level manage to wriggle out of the net of the law. 
-
- There thus appears to be sufficient reasons to answer our original question in the affirmative. 
-
-(a) Mention any two yardsticks used by the writer to categorize those who commit violent crimes. 
-
-(b) What two roles do the barons of the identified crimes play? 
-
-(c) Among what group of people are violent crimes most common? 
-
-(d) (i) Does the writer consider the punishment for the various crimes mentioned in the passage as fair? 
-
-(ii) Support your answer with a brief description of the writer&#39;s argument. 
-
-(e) ...they let loose the dogs of vandalism and death. (I) What figure of speech is the above expression? 
-
-(ii) What does the expression mean? 
-
-(f) For each of the following words, find another word or phrase which means the same and can replace it as used in the passage: (i) pertinent: (ii) agile; (iii) desperate; (iv) prevalent; (v) severe.', '[]', '', '(a)(i) Age (ii) Sex
-
-
-
- (b)(i) The barons provide money and tools for (violent)/armed robbers
-
-
-
- (ii) They shield drug-couriers from being prosecuted when caught.
-
-
-
- (c) The unemployed, the poor and males between teenage age and early thirties
-
-
-
- (d)(i) No (ii) The writer argued that crimes committed by people on the lower socio-economic strata attract severe penalties while offences limited to people from high socio-economic ladder attract less severe penalties.
-
-
-
- (e)(i) Metaphor (ii) They train and send out or make use of people who kill others and destroy lives and property in the society.
-
-
-
- (f)(i) Pertinent - relevant, crucial, necessary (ii) Agile - Active, able, smart (iii) desperate - impatient, lawless prevalent - common, commonly found (v) severe - harsh, serious.', 'eng/general', 2, 'unverified', 'historical', '2026-12-29T16:44:46.798Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3f4e5285-465', 'q_eng_f5b9ef3a-45f', 'WAEC', 'MAIN', '', '', 1992, 51921, NULL);
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_com_8a0a69ab-942', 'COM', 'THEORY', NULL, NULL, '(a) What is channel of distribution?
 
 

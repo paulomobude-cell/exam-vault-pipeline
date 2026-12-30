@@ -1182,7 +1182,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_77342d5f-412', 'q_phy_7e78b437-0e5', 'JAMB', 'MAIN', '', '', 2011, 14404, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f418bae-e66', 'q_bio_944046f9-61b', 'JAMB', 'MAIN', '', '', 2005, 14405, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b50cdea8-97e', 'q_bio_c0097237-2fd', 'JAMB', 'MAIN', '', '', 2005, 14406, 'D');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2bc1d77-f88', 'q_phy_f99d6d28-0a2', 'JAMB', 'MAIN', '', '', 2011, 14407, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_818f3989-16f', 'q_bio_88293501-f92', 'JAMB', 'MAIN', '', '', 2005, 14408, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4b327cbe-4d1', 'q_bio_34cabc2b-97e', 'JAMB', 'MAIN', '', '', 2005, 14409, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e3f66df-313', 'q_bio_b4a1b31e-a15', 'JAMB', 'MAIN', '', '', 2005, 14410, 'B');
@@ -1840,38 +1839,6 @@ INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, rep
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_81a5c434-ff4', 'q_geo_94105aa7-214', 'JAMB', 'MAIN', '', '', 2001, 14724, 'A');
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_4144a538-44a', 'q_geo_be4a8a05-5cf', 'stem', 'vault/assets/GEO/q_geo_be4a8a05-5cf-0.webp', 300, 183, 'GEO exam diagram');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aaacc80d-346', 'q_geo_be4a8a05-5cf', 'JAMB', 'MAIN', '', '', 2001, 14725, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_geo_06c820c8-697', 'GEO', 'OBJ', NULL, NULL, '**
-
-Textile Industry - 7.2^{o}
-
-Petroleum Industry - 172.8^{o}
-
-Iron and Steel Industry - 115.2^{o}
-
-Cosmetics Industry - 43.2^{o}
-
-Automobile Industry - 21.6^{o}** 
-
-**The table above shows the employment distribution in a town with the share of the different pie chart. Total number of workers in the town is 25,000.**
-
-What is the total number of workers in the petroleum industry?', '[{"key":"A","textMd":"3,000"},{"key":"B","textMd":"10,000"},{"key":"C","textMd":"25,000"},{"key":"D","textMd":"12,000"}]', 'D', '', 'geo/general', 2, 'verified', 'historical', '2026-12-29T16:28:25.553Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ec4c1550-ea8', 'q_geo_06c820c8-697', 'JAMB', 'MAIN', '', '', 2002, 14726, 'D');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_geo_bfd78814-034', 'GEO', 'OBJ', NULL, NULL, '**
-
-Textile Industry - 7.2^{o}
-
-Petroleum Industry - 172.8^{o}
-
-Iron and Steel Industry - 115.2^{o}
-
-Cosmetics Industry - 43.2^{o}
-
-Automobile Industry - 21.6^{o}** 
-
-**The table above shows the employment distribution in a town with the share of the different pie chart. Total number of workers in the town is 25,000.**
-
-The proportion of workers in the iron and steel industry in relation to the total number of workers in the town is', '[{"key":"A","textMd":"0.06"},{"key":"B","textMd":"0.12"},{"key":"C","textMd":"0.26"},{"key":"D","textMd":"0.32"}]', 'D', '', 'geo/general', 2, 'verified', 'historical', '2026-12-29T16:28:25.553Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b7193d3-eb1', 'q_geo_bfd78814-034', 'JAMB', 'MAIN', '', '', 2002, 14727, 'D');
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_4e805adc-5dc', 'q_geo_1ca54e01-2b6', 'stem', 'vault/assets/GEO/q_geo_1ca54e01-2b6-0.webp', 300, 183, 'GEO exam diagram');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ed112fea-326', 'q_geo_1ca54e01-2b6', 'JAMB', 'MAIN', '', '', 2002, 14728, 'B');
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_83c0af93-706', 'q_geo_73d585e1-c5b', 'stem', 'vault/assets/GEO/q_geo_73d585e1-c5b-0.webp', 300, 183, 'GEO exam diagram');
@@ -6859,7 +6826,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cd6071e3-b68', 'q_agr_1241aa0f-fca', 'WAEC', 'MAIN', '', '', 1999, 17975, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_47694295-401', 'q_gov_5be91db3-937', 'WAEC', 'MAIN', '', '', 1997, 17976, 'E');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7acb8893-40b', 'q_agr_b96f182d-00b', 'WAEC', 'MAIN', '', '', 1999, 17977, 'D');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71f4a4f5-36a', 'q_agr_382e3777-bf3', 'WAEC', 'MAIN', '', '', 1999, 17978, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f499048d-176', 'q_agr_5cde6e09-c9f', 'WAEC', 'MAIN', '', '', 1999, 17979, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d5bc7da6-138', 'q_gov_ddeb3413-d9f', 'WAEC', 'MAIN', '', '', 1997, 17980, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90eed8ee-268', 'q_agr_0a8ec604-d19', 'WAEC', 'MAIN', '', '', 1999, 17981, 'C');
@@ -7303,7 +7269,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9680eed7-5d5', 'q_agr_12fb0176-453', 'WAEC', 'MAIN', '', '', 2004, 18402, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_55500e0a-f82', 'q_agr_95d3d60f-be2', 'WAEC', 'MAIN', '', '', 2004, 18403, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_90d7a8e1-c8a', 'q_agr_9e381c0c-93b', 'WAEC', 'MAIN', '', '', 2004, 18404, 'D');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f780b414-c1c', 'q_agr_3ca3affd-0b1', 'WAEC', 'MAIN', '', '', 2004, 18405, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c5b54248-365', 'q_agr_7c5d1085-d90', 'WAEC', 'MAIN', '', '', 2004, 18406, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71ece347-1af', 'q_agr_5d833086-d45', 'WAEC', 'MAIN', '', '', 2004, 18407, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_162f1bb3-464', 'q_agr_2dd9c6e5-d8a', 'WAEC', 'MAIN', '', '', 2004, 18408, 'C');
@@ -8183,7 +8148,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2f91803-ee3', 'q_agr_60a4a3f0-057', 'WAEC', 'MAIN', '', '', 2011, 19227, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ff883b5e-975', 'q_agr_a12361a7-4b0', 'WAEC', 'MAIN', '', '', 2011, 19228, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_707b540a-6cf', 'q_agr_d77ac101-00f', 'WAEC', 'MAIN', '', '', 2011, 19229, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1dc1aa57-fdd', 'q_eco_3243e42c-b0b', 'WAEC', 'MAIN', '', '', 1996, 19230, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4fa4bcc4-9ba', 'q_gov_f7acf065-c3f', 'WAEC', 'MAIN', '', '', 2002, 19231, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3113867-40a', 'q_agr_70511ac6-a1d', 'WAEC', 'MAIN', '', '', 2011, 19232, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a96158ff-702', 'q_eco_b7a7f768-8c8', 'WAEC', 'MAIN', '', '', 1996, 19233, 'D');
@@ -11523,20 +11487,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cb2072c4-c47', 'q_geo_74054297-854', 'WAEC', 'MAIN', '', '', 1991, 22193, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fd26925b-10e', 'q_eco_c53e34e9-6bf', 'WAEC', 'MAIN', '', '', 2009, 22194, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1e6b1b43-449', 'q_eco_37470d1e-46a', 'WAEC', 'MAIN', '', '', 2009, 22195, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_8eca231b-1cc', 'MTH', 'OBJ', NULL, NULL, 'In the diagram above, O is the centre of the circle through points L, M and N, if &ang;MLN = 74o and &ang;MNL = 39o, calculate &ang;LON.', '[{"key":"A","textMd":"67^{o}"},{"key":"B","textMd":"100^{o}"},{"key":"C","textMd":"113^{o}"},{"key":"D","textMd":"126^{o}"},{"key":"E","textMd":"134^{o}"}]', 'E', 'From the diagram, < LMN = 180° - (74° + 39°) (sum of angle in a triangle)
-
-
-
- = 67°
-
-
-
- < LON = 2 x 67° (angle subtended at the centre is twice the angle at the circumference)
-
-
-
- = 134°', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:29:02.029Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c6ccb24b-81e', 'q_mth_8eca231b-1cc', 'WAEC', 'MAIN', '', '', 1988, 22196, 'E');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_461b441f-bc7', 'q_eco_2c02d734-fca', 'WAEC', 'MAIN', '', '', 2009, 22197, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_97f40413-dcd', 'q_eco_89cbe81c-7bb', 'WAEC', 'MAIN', '', '', 2009, 22198, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4ca029a8-1b2', 'q_mth_1688ce74-8f2', 'WAEC', 'MAIN', '', '', 1988, 22199, 'D');
@@ -11716,10 +11666,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 (7 + b)(5 - b)', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:29:02.214Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15733159-740', 'q_mth_5ca44e25-318', 'WAEC', 'MAIN', '', '', 1989, 22346, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5352e450-df9', 'q_mth_8b373a5d-6cc', 'WAEC', 'MAIN', '', '', 1989, 22347, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_26e5772c-71b', 'MTH', 'OBJ', NULL, NULL, 'The graph above is that of a quadratic function y = 2x^{2} - x - 6
-
-The roots of the equation are', '[{"key":"A","textMd":"1.5, 2"},{"key":"B","textMd":"-1.5, 2"},{"key":"C","textMd":"1, -6"},{"key":"D","textMd":"1, 6"},{"key":"E","textMd":"-1, 6"}]', 'B', 'The roots are; x = -1.5 and 2', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:29:03.028Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_16a685f2-0d9', 'q_mth_26e5772c-71b', 'WAEC', 'MAIN', '', '', 1989, 22348, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_43565be0-3cf', 'MTH', 'OBJ', NULL, NULL, 'Factorize the following expression; 2x^{2} + x - 15', '[{"key":"A","textMd":"(2x+5)(x-3)"},{"key":"B","textMd":"(2x-5)(x+3)"},{"key":"C","textMd":"(2x-5)(x-3)"},{"key":"D","textMd":"(2x-3)(x+5)"},{"key":"E","textMd":"(2x+5)(x+3)"}]', 'B', '2x ^{2} + x - 15; 2x ^{2} + 6x - 5x - 15
 
 
@@ -11844,7 +11790,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8b5409be-d6f', 'q_com_9c23d9e5-db4', 'WAEC', 'MAIN', '', '', 2000, 22385, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_253e1443-cd8', 'q_com_badec4b7-a5c', 'WAEC', 'MAIN', '', '', 2000, 22386, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_968fb531-2bd', 'q_com_960a44e8-b60', 'WAEC', 'MAIN', '', '', 2000, 22387, 'A');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f3a82c2-bec', 'q_com_dadeaa0a-660', 'WAEC', 'MAIN', '', '', 2000, 22388, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0de7769d-b26', 'q_com_8dec1458-71a', 'WAEC', 'MAIN', '', '', 2000, 22389, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_477c49a7-cb8', 'q_com_3c22b43f-c37', 'WAEC', 'MAIN', '', '', 2000, 22390, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0a62ec9f-3f2', 'q_com_9d12334c-07d', 'WAEC', 'MAIN', '', '', 2000, 22391, 'B');
@@ -13335,13 +13280,10 @@ results: 75o, 76o, 72o, 73o, 74o, 79o, 72o, 72o, 77o,
 
 72o, 71o, 70o, 78o, 73o. Find the mode', '[{"key":"A","textMd":"79^{o}"},{"key":"B","textMd":"78^{o}"},{"key":"C","textMd":"74^{o}"},{"key":"D","textMd":"73^{o}"},{"key":"E","textMd":"72^{o}"}]', 'E', 'mode = 72&ordm;', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:29:13.045Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_680c482e-65a', 'q_mth_33ae4f26-003', 'WAEC', 'MAIN', '', '', 1992, 23179, 'E');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_32229f52-5d7', 'q_mth_8190ecbb-0c0', 'WAEC', 'MAIN', '', '', 1992, 23180, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5b2bb42-76f', 'q_mth_06246f77-9f2', 'WAEC', 'MAIN', '', '', 1992, 23181, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d1d08f26-fea', 'q_mth_b93c0849-1ba', 'WAEC', 'MAIN', '', '', 1992, 23182, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e16a2af-743', 'q_mth_4c753a9c-f10', 'WAEC', 'MAIN', '', '', 1992, 23183, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5643ed7a-636', 'q_mth_303d2953-d41', 'WAEC', 'MAIN', '', '', 1992, 23184, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_651c2df3-f26', 'q_mth_5b83cdb9-d6d', 'WAEC', 'MAIN', '', '', 1992, 23185, 'D');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4ed52bc-afd', 'q_mth_102a7a9c-49a', 'WAEC', 'MAIN', '', '', 1992, 23186, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_5a0683da-64c', 'MTH', 'OBJ', NULL, NULL, 'S = {1, 2, 3, 4, 5, 6}, T = {2,4,5,7} and R = {1,4, 5}, and (S&cap;T) &cup; R', '[{"key":"A","textMd":"{1, 4, 5}"},{"key":"B","textMd":"{2, 4, 5}"},{"key":"C","textMd":"{1, 2, 4, 5}"},{"key":"D","textMd":"{2, 3, 4, 5}"},{"key":"E","textMd":"{1, 2, 3, 4, 5}"}]', 'C', 'S = {1, 2, 3, 4, 5, 6}; T = {2, 4, 5, 7}; R = {1, 4, 5}
 
 
@@ -13575,7 +13517,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8a2f9ed4-d5a', 'q_mth_335256d9-aeb', 'WAEC', 'MAIN', '', '', 1993, 23224, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52fa840f-304', 'q_mth_8cc3643e-760', 'WAEC', 'MAIN', '', '', 1993, 23225, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d026a2e1-d1f', 'q_mth_c15cb36f-8ac', 'WAEC', 'MAIN', '', '', 1993, 23226, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb7ea71a-812', 'q_mth_4199dd57-283', 'WAEC', 'MAIN', '', '', 1993, 23227, 'E');
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_74d36fe4-6a6', 'q_mth_6396b2a5-d0f', 'stem', 'vault/assets/MTH/q_mth_6396b2a5-d0f-0.webp', 300, 300, 'MTH exam diagram');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7875765e-e15', 'q_mth_6396b2a5-d0f', 'WAEC', 'MAIN', '', '', 1993, 23228, 'E');
 INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_32501992-463', 'q_mth_a5928c6f-804', 'stem', 'vault/assets/MTH/q_mth_a5928c6f-804-0.webp', 300, 300, 'MTH exam diagram');
@@ -15654,48 +15595,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_634196d7-94e', 'q_phy_b2d1aa3c-c3c', 'WAEC', 'MAIN', '', '', 1990, 24148, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ea30790-277', 'q_eng_9058b89d-353', 'WAEC', 'MAIN', '', '', 1995, 24149, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cdaa2141-e26', 'q_eng_56123c46-43e', 'WAEC', 'MAIN', '', '', 1995, 24150, 'A');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_60b95335-4fd', 'PHY', 'OBJ', NULL, NULL, 'If the frequency of the ac. circuit illustrated above is 500/&pi; Hz what would be the reactance in the circuit? 
-
-
-
- (Inductance (L) = 0.9H, Capacitance (C) = $2 \times 10^{-6}$', '[{"key":"A","textMd":"0.0009Ω/π"},{"key":"B","textMd":"100Ω"},{"key":"C","textMd":"1030Ω"},{"key":"D","textMd":"400Ω"},{"key":"E","textMd":"2500Ω"}]', 'D', 'Given Data: Frequency (F) = $\frac{500}{&pi;}$ , Inductance (L) = 0.9H, Capacitance (C) = $2 \times 10^{-6}$
-
-
-
- Total circuit reactance = Inductive reactance ( X$_L$ ) - Capacitive reactance ( X$_C$ )
-
-
-
- when ( X$_L$ ) > ( X$_C$ )
-
-
-
- Inductive reactance ( X$_L$ ) = 2&pi;FL = 2 $\times$ &pi; $\times$ $\frac{500}{&pi;}$ $\times$ 0.9 = 900&Omega;
-
-
-
- Capacitive reactance ( X$_C$ ) = $\frac{1}{2&pi;FC}$ = $\frac{1}{2 \times &pi; \times 500/&pi; \times 2 \times 10^{-6}}$
-
-
-
- = $\frac{1}{2 \times 10^{-3}}$ = $\frac{1}{0.002}$ 
-
-
-
- = 500&Omega;
-
-
-
- 
-
-
-
- Total circuit reactance = ( X$_L$ ) - ( X$_C$ ) = (900 - 500)&Omega;
-
-
-
- =400&Omega;', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:29:24.868Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a3272543-2ff', 'q_phy_60b95335-4fd', 'WAEC', 'MAIN', '', '', 1990, 24151, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d0f3e554-874', 'q_phy_2d819032-0ed', 'WAEC', 'MAIN', '', '', 1990, 24152, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d3ce49c1-987', 'q_phy_5d3c0e9a-779', 'WAEC', 'MAIN', '', '', 1990, 24153, 'E');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f425ba21-b2a', 'q_phy_0cfce4dd-0a9', 'WAEC', 'MAIN', '', '', 1990, 24154, 'A');
@@ -17241,8 +17140,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_34a2476e-cd9', 'q_phy_48977fd7-23b', 'WAEC', 'MAIN', '', '', 1993, 25025, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54b9b52c-c47', 'q_phy_aafaf344-49d', 'WAEC', 'MAIN', '', '', 1993, 25026, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_54a202c3-88b', 'q_phy_3a58ce08-ade', 'WAEC', 'MAIN', '', '', 1993, 25027, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_dba52164-fa0', 'PHY', 'OBJ', NULL, NULL, 'The vector diagram shown below represents the resistance R, the capacitive reactance X_{c}, the inductive reactance X_{c} and the impedance, Z in an R-L-C circuit. The current in the circuit will be maximum when', '[{"key":"A","textMd":"X_{c} = X_{c}"},{"key":"B","textMd":"X_{L} = X_{L}"},{"key":"C","textMd":"R = X_{L}"},{"key":"D","textMd":"R =X"}]', 'A', '', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:29:26.423Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_50f124a7-323', 'q_phy_dba52164-fa0', 'WAEC', 'MAIN', '', '', 1993, 25028, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_08b28c60-f49', 'PHY', 'OBJ', NULL, NULL, 'In a purely resistive a.c. circuit, the current I = I_{o} sin wt and voltage, V = V_{o} sin wt. Calculate the instantaneous power dissipated in the circuit in time t.', '[{"key":"A","textMd":"I_{o} V_{o}"},{"key":"B","textMd":"2I_{o} V_{o}sin wt"},{"key":"C","textMd":"(I_{o} V_{o})/2"},{"key":"D","textMd":"I_{o} V_{o} sin^{2}wt"},{"key":"E","textMd":"I^{2}_{o} V^{2}_{o}"}]', 'D', '', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:29:26.423Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fac17491-165', 'q_phy_08b28c60-f49', 'WAEC', 'MAIN', '', '', 1993, 25029, 'D');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_1c6327e3-aa5', 'PHY', 'OBJ', NULL, NULL, 'A point charge of 1.0 x 10^{-7} C experiences force of 0.01 N in a uniform electric field. Calculate the magnitude of the strength of the field', '[{"key":"A","textMd":"10^{6} Vm^{-1}"},{"key":"B","textMd":"10^{5} Vm^{-1}"},{"key":"C","textMd":"10^{-5} Vm^{-1}"},{"key":"D","textMd":"10^{2} Vm^{-1}"},{"key":"E","textMd":"10^{9} Vm^{-1}"}]', 'B', 'F = qE
@@ -17263,10 +17160,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71722cf1-5ee', 'q_phy_0453cfc5-53d', 'WAEC', 'MAIN', '', '', 1993, 25042, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_05ec05b9-47d', 'PHY', 'OBJ', NULL, NULL, 'How long does it take a 750 W heater operating at full rating to raise the temperature of 1 kg of water from 40^{o}C to 70^{o}C? (Take the specific heat capacity of water as 4200 J kg^{-1} K^{-1} and neglect heat losses).', '[{"key":"A","textMd":"84s"},{"key":"B","textMd":"112s"},{"key":"C","textMd":"168s"},{"key":"D","textMd":"280s"},{"key":"E","textMd":"616s"}]', 'C', 'div class="eq-c">pt = mcθΔ; t = mcθΔ / p = 1 x 4200 x (70 - 40) / 750 = 168s', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:29:26.425Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5932e53a-851', 'q_phy_05ec05b9-47d', 'WAEC', 'MAIN', '', '', 1993, 25043, 'C');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_b909f35d-e67', 'PHY', 'OBJ', NULL, NULL, '24 Na → 24 mg^{4} + X + energy 11 &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp 2 &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp 
-
-The equation above represents a nuclear decay of sodium isotope. What is X?', '[{"key":"A","textMd":"Alpha particle"},{"key":"B","textMd":"Beta particle"},{"key":"C","textMd":"Gamma ray"},{"key":"D","textMd":"X-ray"},{"key":"E","textMd":"Neutron"}]', 'B', '', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:29:26.425Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab2ed122-b1b', 'q_phy_b909f35d-e67', 'WAEC', 'MAIN', '', '', 1993, 25044, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d56b7be8-9fe', 'q_phy_e4de5085-126', 'WAEC', 'MAIN', '', '', 1993, 25045, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_53a12793-8ca', 'q_phy_572ea9de-bab', 'WAEC', 'MAIN', '', '', 1993, 25046, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_27fe7ac9-c69', 'PHY', 'OBJ', NULL, NULL, 'A radioactive substance has a half-life of 20 hours. What fraction of the original radioactive nuclide will remain after 80 hours?', '[{"key":"A","textMd":"1/32"},{"key":"B","textMd":"$\\frac{1}{16}$"},{"key":"C","textMd":"$\\frac{1}{8}$"},{"key":"D","textMd":"$\\frac{1}{4}$"},{"key":"E","textMd":"$\\frac{1}{2}$"}]', 'B', 'Fraction remaining = ($\frac{1}{2}$)$^{\frac{t}{T_{\frac{1}{2}}}}$
@@ -18330,8 +18223,6 @@ INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, rep
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6efce6d6-8a7', 'q_phy_1aaf6b9c-db0', 'WAEC', 'MAIN', '', '', 1999, 25497, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e15e881e-e9e', 'q_phy_bb94596f-671', 'WAEC', 'MAIN', '', '', 1999, 25498, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_173c474a-d58', 'q_phy_e0e5851c-82c', 'WAEC', 'MAIN', '', '', 1999, 25499, 'A');
-INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_22e7d4a6-11c', 'PHY', 'OBJ', NULL, NULL, 'A resistance wire of length 2 m and of uniform cross-sectional area 5.0 x 10^{-7} m^{2} has a resistance of 2.2 Ω Calculate its resistivity', '[{"key":"A","textMd":"1.8 x 10^{-7}Ωm"},{"key":"B","textMd":"5.5 x 10^{-7}Ωm"},{"key":"C","textMd":"1.8 x 10^{-7}Ωm"},{"key":"D","textMd":"5.8 x 10^{7}Ωm"}]', 'B', '', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:29:27.820Z');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_28ab31aa-59e', 'q_phy_22e7d4a6-11c', 'WAEC', 'MAIN', '', '', 1999, 25500, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6e3ceb8f-075', 'q_phy_7088ace4-ea8', 'WAEC', 'MAIN', '', '', 1999, 25501, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4b5f6c64-a23', 'q_phy_da7e39b7-0d8', 'WAEC', 'MAIN', '', '', 1999, 25502, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_13514603-c2b', 'q_phy_85e5c484-2fc', 'WAEC', 'MAIN', '', '', 1999, 25503, 'A');
@@ -20279,7 +20170,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6b07e5c2-d56', 'q_mth_0b4f4437-e7e', 'WAEC', 'MAIN', '', '', 2001, 26489, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c3e85c6c-0aa', 'q_mth_76000ec9-ae5', 'WAEC', 'MAIN', '', '', 2001, 26491, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d16eb187-112', 'q_mth_fe1e88ed-75a', 'WAEC', 'MAIN', '', '', 2001, 26492, 'D');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98bcd150-a34', 'q_mth_3c275dcf-345', 'WAEC', 'MAIN', '', '', 2001, 26493, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5731791c-f0e', 'q_mth_fd73d557-995', 'WAEC', 'MAIN', '', '', 2001, 26494, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_15f758c9-210', 'q_mth_35cb1aa4-6fe', 'WAEC', 'MAIN', '', '', 2001, 26495, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4b620c7-b73', 'q_mth_bfc5e587-3c8', 'WAEC', 'MAIN', '', '', 2001, 26496, 'D');
@@ -21883,7 +21773,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f1d2fe8-58c', 'q_mth_b6acaf44-2b3', 'JAMB', 'MAIN', '', '', 2014, 27033, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_739b9f5d-005', 'q_mth_43660b90-53f', 'JAMB', 'MAIN', '', '', 2014, 27034, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2720c2ed-289', 'q_mth_f0e0be69-418', 'JAMB', 'MAIN', '', '', 2014, 27035, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_185e89aa-83d', 'q_mth_c92a806b-b72', 'JAMB', 'MAIN', '', '', 2014, 27036, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dc9ec3f1-313', 'q_mth_6f7d1d94-22d', 'JAMB', 'MAIN', '', '', 2014, 27037, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8924c247-3ec', 'q_mth_c74b5797-356', 'JAMB', 'MAIN', '', '', 2013, 27038, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a68a346c-58c', 'q_mth_e170a126-b47', 'JAMB', 'MAIN', '', '', 2013, 27039, 'C');
@@ -21901,7 +21790,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 = 0.2007', 'mth/general', 2, 'verified', 'historical', '2026-12-29T16:29:54.729Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0448df0c-2de', 'q_mth_53274aa7-e6d', 'JAMB', 'MAIN', '', '', 2013, 27043, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_58efff44-251', 'q_mth_9cd8ef9e-ff7', 'JAMB', 'MAIN', '', '', 2013, 27044, 'A');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6977f0c0-bf6', 'q_mth_3cb76f96-8bf', 'JAMB', 'MAIN', '', '', 2013, 27045, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2cdfd49d-db8', 'q_mth_4554cc06-90a', 'JAMB', 'MAIN', '', '', 2013, 27046, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_63a7e2c7-69e', 'q_mth_c97a9964-526', 'JAMB', 'MAIN', '', '', 2013, 27047, 'B');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_mth_97d4c6d1-936', 'MTH', 'OBJ', NULL, NULL, 'The remainder when 6p^{3} - p^{2} - 47p + 30 is divided by p - 3 is', '[{"key":"A","textMd":"21"},{"key":"B","textMd":"42"},{"key":"C","textMd":"63"},{"key":"D","textMd":"18"}]', 'B', 'Let f(p) = 6p^{3} - p^{2} - 47p + 30
@@ -21950,7 +21838,6 @@ T_{3} = $\frac{3(3) + 1}{(3) + 1} = \frac{10}{4}$', 'mth/general', 2, 'verified'
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3681a6b8-ec7', 'q_mth_9df82042-6c3', 'JAMB', 'MAIN', '', '', 2013, 27054, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ee3bcfc7-bf2', 'q_mth_237ced62-b89', 'JAMB', 'MAIN', '', '', 2013, 27055, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_75bb38d0-904', 'q_mth_4aa977e3-aa1', 'JAMB', 'MAIN', '', '', 2013, 27056, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b44b3c17-643', 'q_mth_c47edf6f-999', 'JAMB', 'MAIN', '', '', 2013, 27057, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_417575bf-ab6', 'q_mth_6e9fdd8a-99b', 'JAMB', 'MAIN', '', '', 2013, 27058, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_233ae0b7-55d', 'q_mth_7653449e-60f', 'JAMB', 'MAIN', '', '', 2013, 27059, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_783a02c1-0d6', 'q_gov_b5d03e53-fdc', 'JAMB', 'MAIN', '', '', 2013, 27060, 'A');
@@ -22039,7 +21926,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b943bc15-f91', 'q_phy_d65cce47-9c3', 'JAMB', 'MAIN', '', '', 2013, 27122, 'C');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_8d595333-6f4', 'PHY', 'OBJ', NULL, NULL, 'A train with an initial velocity of 20ms^{-1} is subjected to a uniform deceleration of 2m^{-2}. The time required to bring the train to a complete halt is?', '[{"key":"A","textMd":"5s"},{"key":"B","textMd":"10s"},{"key":"C","textMd":"20s"},{"key":"D","textMd":"40s"}]', 'B', 't = $\frac{v - u}{a}$ = $\frac{0 - 20}{-2}$ = 10s', 'phy/general', 2, 'verified', 'historical', '2026-12-29T16:29:54.734Z');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bcdc80f3-446', 'q_phy_8d595333-6f4', 'JAMB', 'MAIN', '', '', 2013, 27124, 'B');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_967afe4a-f38', 'q_mth_18b7d607-02a', 'JAMB', 'MAIN', '', '', 2013, 27125, 'A');
 INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_phy_e413897e-896', 'PHY', 'OBJ', NULL, NULL, 'Calculate the apparent weight loss of a man weighing 70kg in an elevator moving downwards with an acceleration of 1.5ms^{-2}. 
 
 
@@ -22655,7 +22541,6 @@ INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4583833f-cf7', 'q_chm_2939a491-9bf', 'JAMB', 'MAIN', '', '', 2012, 27472, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_01059d70-1d4', 'q_chm_35df1a8b-01d', 'JAMB', 'MAIN', '', '', 2012, 27473, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aed81bb3-1f0', 'q_chm_77aa11f7-63a', 'JAMB', 'MAIN', '', '', 2012, 27474, 'D');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d3cb71e-672', 'q_chm_c4331cb5-e03', 'JAMB', 'MAIN', '', '', 2012, 27475, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f785e15e-1d5', 'q_chm_33b8ee34-f80', 'JAMB', 'MAIN', '', '', 2012, 27476, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1e55c18d-84f', 'q_chm_9ec7ff9c-4eb', 'JAMB', 'MAIN', '', '', 2012, 27477, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2d2bec2-6d3', 'q_chm_9823fc33-517', 'JAMB', 'MAIN', '', '', 2012, 27478, 'B');
@@ -22676,7 +22561,6 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c2b077e3-293', 'q_chm_c63b9090-167', 'JAMB', 'MAIN', '', '', 2012, 27489, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be64df67-c22', 'q_chm_9391a573-aac', 'JAMB', 'MAIN', '', '', 2012, 27490, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e13d12e8-c86', 'q_chm_2c055561-0f2', 'JAMB', 'MAIN', '', '', 2012, 27491, 'C');
-INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8e00e4f7-6a8', 'q_chm_f9748510-610', 'JAMB', 'MAIN', '', '', 2012, 27492, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_da5dcc6d-5fc', 'q_chm_b60a20d3-7f2', 'JAMB', 'MAIN', '', '', 2012, 27493, 'D');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b140eb03-df1', 'q_chm_7ad540ae-2f9', 'JAMB', 'MAIN', '', '', 2012, 27494, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_22022a60-cb9', 'q_chm_80806fb8-4d2', 'JAMB', 'MAIN', '', '', 2012, 27495, 'C');
