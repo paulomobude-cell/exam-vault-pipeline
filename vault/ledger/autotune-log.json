@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-30T18:24:19.509Z",
+    "changes": [
+      "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,geonode,monosans).",
+      "Unlocked 2 cooled-down cursor(s) & rotated UA to #3."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-30T18:24:19.509Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 3,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,geonode,monosans). | Unlocked 2 cooled-down cursor(s) & rotated UA to #3."
+    }
+  },
+  {
     "timestamp": "2026-12-30T18:06:59.919Z",
     "changes": [
       "Hunted 12 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4).",
@@ -2680,39 +2719,6 @@
         "passnownow"
       ],
       "lastTuningAction": "Hunted 18 high-throughput proxies (12 myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode). | Unlocked 82 cursor(s) with v3.7 HTTP-200 WAF fix & UA #2."
-    }
-  },
-  {
-    "timestamp": "2026-12-28T18:26:41.478Z",
-    "changes": [
-      "Sanitized vault (-834 synthetic Rila Qs, rebuilt 15 clean SQL batches).",
-      "Hunted 12 live HTTPS proxies (0 WAF-piercers across monosans,proxyscrape-v4).",
-      "Unlocked 82 cursor(s) with rotated proxy pool & UA #1.",
-      "Updated priority queue to [inbox -> github-datasets -> myschoolgist -> assure -> public-classroom -> passnownow]."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-28T18:26:41.478Z",
-      "cleanRevision": "3.4.0-rila-purged",
-      "proxyHunterBootstrapRev": "3.6.0-auto-hunter",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 1,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "github-datasets",
-        "myschoolgist",
-        "assure",
-        "public-classroom",
-        "passnownow"
-      ],
-      "lastTuningAction": "Sanitized vault (-834 synthetic Rila Qs, rebuilt 15 clean SQL batches). | Hunted 12 live HTTPS proxies (0 WAF-piercers across monosans,proxyscrape-v4). | Unlocked 82 cursor(s) with rotated proxy pool & UA #1. | Updated priority queue to [inbox -> github-datasets -> myschoolgist -> assure -> public-classroom -> passnownow]."
     }
   }
 ]

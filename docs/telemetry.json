@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:14:49.433Z",
+  "updatedAt": "2026-12-30T18:26:57.051Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -7,16 +7,16 @@
     "withAnswerKey": 1009544,
     "keyConflicts": 115175,
     "missingKey": 360142,
-    "totalAppearances": 1902212,
-    "deduplicatedClonesSaved": 532526,
+    "totalAppearances": 1902238,
+    "deduplicatedClonesSaved": 532552,
     "passages": 173571,
     "diagramAssets": 8461,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 461767,
-    "WAEC": 149317,
-    "NECO": 33565,
+    "WAEC": 149327,
+    "NECO": 33581,
     "POST_UTME": 1726,
     "MMLU": 270574,
     "A_LEVEL": 468,
@@ -84,7 +84,7 @@
       "canonical": 44387,
       "withAnswerKey": 41584,
       "keyConflicts": 0,
-      "appearances": 80547
+      "appearances": 80557
     },
     {
       "subjectCode": "ECO",
@@ -168,7 +168,7 @@
       "canonical": 11300,
       "withAnswerKey": 10843,
       "keyConflicts": 0,
-      "appearances": 13242
+      "appearances": 13258
     },
     {
       "subjectCode": "IRS",
@@ -9825,9 +9825,9 @@
       "gapStrikes": 0,
       "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T18:22:17.730Z",
-      "updatedAt": "2026-12-30T16:22:17.730Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T02:24:42.337Z",
+      "updatedAt": "2026-12-30T18:24:42.337Z"
     },
     {
       "cursorKey": "classroom-archive:neco:hausa",
@@ -10652,10 +10652,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "active",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T17:46:16.367Z"
+      "status": "blocked",
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-30T20:24:21.121Z",
+      "updatedAt": "2026-12-30T18:24:21.121Z"
     },
     {
       "cursorKey": "wayback:myschool-com",
@@ -10749,13 +10749,12 @@
       "source": "public-classroom",
       "subjectCode": "CSC",
       "examBody": "NECO",
-      "nextPage": 11,
-      "totalHarvested": 50,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T18:06:21.419Z",
-      "updatedAt": "2026-12-30T17:36:21.419Z"
+      "nextPage": 14,
+      "totalHarvested": 66,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T18:25:02.791Z"
     },
     {
       "cursorKey": "classroom-archive:neco:data-processing",
@@ -11062,15 +11061,26 @@
       "source": "public-classroom",
       "subjectCode": "GOV",
       "examBody": "WAEC",
-      "nextPage": 44,
-      "totalHarvested": 215,
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T18:13:38.623Z"
+      "nextPage": 46,
+      "totalHarvested": 225,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-30T18:56:00.727Z",
+      "updatedAt": "2026-12-30T18:26:00.727Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52811056704_1",
+      "source": "all",
+      "itemsFetched": 26,
+      "newCanonical": 0,
+      "clonesLinked": 26,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T18:26:39.666Z"
+    },
     {
       "runId": "gh_52807802891_1",
       "source": "all",
@@ -11310,16 +11320,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T00:51:15.690Z"
-    },
-    {
-      "runId": "gh_52646970726_1",
-      "source": "all",
-      "itemsFetched": 56538,
-      "newCanonical": 54167,
-      "clonesLinked": 2371,
-      "keyConflicts": 48,
-      "status": "continuing",
-      "timestamp": "2026-12-30T00:42:15.481Z"
     }
   ]
 }
