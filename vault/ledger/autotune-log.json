@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-30T17:47:04.377Z",
+    "changes": [
+      "Hunted 3 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode).",
+      "Unlocked 5 cooled-down cursor(s) & rotated UA to #1."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-30T17:47:04.377Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 1,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Hunted 3 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode). | Unlocked 5 cooled-down cursor(s) & rotated UA to #1."
+    }
+  },
+  {
     "timestamp": "2026-12-30T17:29:25.369Z",
     "changes": [
       "Hunted 5 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across geonode,proxyscrape-v4).",
@@ -2663,35 +2702,6 @@
         "public-classroom"
       ],
       "lastTuningAction": "Compacted cursor ledger (removed 14 completed sub-file / retired entries)."
-    }
-  },
-  {
-    "timestamp": "2026-12-28T16:54:54.138Z",
-    "changes": [
-      "Compacted cursor ledger (removed 320 completed sub-file / retired entries).",
-      "Updated priority queue to [inbox -> github-datasets -> myschoolgist -> assure -> passnownow -> public-classroom]."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-28T16:54:54.138Z",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 0,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "github-datasets",
-        "myschoolgist",
-        "assure",
-        "passnownow",
-        "public-classroom"
-      ],
-      "lastTuningAction": "Compacted cursor ledger (removed 320 completed sub-file / retired entries). | Updated priority queue to [inbox -> github-datasets -> myschoolgist -> assure -> passnownow -> public-classroom]."
     }
   }
 ]

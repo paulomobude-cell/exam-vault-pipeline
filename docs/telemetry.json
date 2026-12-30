@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-30T17:37:04.906Z",
+  "updatedAt": "2026-12-30T17:56:10.844Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1369653,
+    "canonicalQuestions": 1369672,
     "withAnswerKey": 1009544,
     "keyConflicts": 115175,
-    "missingKey": 360109,
-    "totalAppearances": 1899823,
-    "deduplicatedClonesSaved": 530170,
+    "missingKey": 360128,
+    "totalAppearances": 1900972,
+    "deduplicatedClonesSaved": 531300,
     "passages": 173571,
-    "diagramAssets": 8454,
+    "diagramAssets": 8461,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 461767,
-    "WAEC": 146929,
+    "WAEC": 148078,
     "NECO": 33564,
     "POST_UTME": 1726,
     "MMLU": 270574,
@@ -39,10 +39,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 397540,
+      "canonical": 397542,
       "withAnswerKey": 223642,
       "keyConflicts": 0,
-      "appearances": 498816
+      "appearances": 499151
     },
     {
       "subjectCode": "BIO",
@@ -53,10 +53,10 @@
     },
     {
       "subjectCode": "MTH",
-      "canonical": 173953,
+      "canonical": 173968,
       "withAnswerKey": 152226,
       "keyConflicts": 0,
-      "appearances": 217264
+      "appearances": 217783
     },
     {
       "subjectCode": "ISC",
@@ -74,10 +74,10 @@
     },
     {
       "subjectCode": "PHY",
-      "canonical": 58648,
+      "canonical": 58650,
       "withAnswerKey": 35779,
       "keyConflicts": 0,
-      "appearances": 83587
+      "appearances": 83882
     },
     {
       "subjectCode": "GOV",
@@ -1003,11 +1003,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+      "lastError": "cdx_http_503",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T17:34:13.853Z",
-      "updatedAt": "2026-12-30T15:34:13.853Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T01:48:02.637Z",
+      "updatedAt": "2026-12-30T17:48:02.637Z"
     },
     {
       "cursorKey": "wayback:myschool-chm",
@@ -7485,9 +7485,9 @@
       "totalHarvested": 88,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-30T17:33:50.352Z",
-      "updatedAt": "2026-12-30T15:33:50.352Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T01:47:53.929Z",
+      "updatedAt": "2026-12-30T17:47:53.929Z"
     },
     {
       "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
@@ -10650,10 +10650,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T17:36:33.182Z",
-      "updatedAt": "2026-12-30T17:06:33.182Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:46:16.367Z"
     },
     {
       "cursorKey": "wayback:myschool-com",
@@ -10664,11 +10664,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "replay_rate_limited",
+      "lastError": "wayback_paused:cdx_http_503",
       "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T17:37:31.449Z",
-      "updatedAt": "2026-12-30T17:06:50.908Z"
+      "nextRetryAfter": "2026-12-30T18:49:24.683Z",
+      "updatedAt": "2026-12-30T17:48:02.643Z"
     },
     {
       "cursorKey": "classroom-archive:neco:agricultural-science",
@@ -10689,11 +10689,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T17:40:10.165Z",
-      "updatedAt": "2026-12-30T17:10:10.165Z"
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:48:32.536Z"
     },
     {
       "cursorKey": "classroom-archive:neco:civic-education",
@@ -10755,9 +10754,283 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-30T18:06:21.419Z",
       "updatedAt": "2026-12-30T17:36:21.419Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:data-processing",
+      "source": "public-classroom",
+      "subjectCode": "DPR",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:48:54.325Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:fine-arts",
+      "source": "public-classroom",
+      "subjectCode": "ART",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:48:58.545Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:music",
+      "source": "public-classroom",
+      "subjectCode": "MUS",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:02.362Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:french",
+      "source": "public-classroom",
+      "subjectCode": "FRE",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:06.647Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:animal-husbandry",
+      "source": "public-classroom",
+      "subjectCode": "AGR",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:11.223Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:insurance",
+      "source": "public-classroom",
+      "subjectCode": "COM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:15.353Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:yoruba",
+      "source": "public-classroom",
+      "subjectCode": "YOR",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:19.899Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:book-keeping",
+      "source": "public-classroom",
+      "subjectCode": "ACC",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:24.450Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:catering-craft-practice",
+      "source": "public-classroom",
+      "subjectCode": "FDN",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:29.060Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:marketing",
+      "source": "public-classroom",
+      "subjectCode": "MKT",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:33.588Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:physical-education",
+      "source": "public-classroom",
+      "subjectCode": "PHE",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:37.867Z"
+    },
+    {
+      "cursorKey": "classroom-archive:neco:office-practice",
+      "source": "public-classroom",
+      "subjectCode": "COM",
+      "examBody": "NECO",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:42.017Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:igbo",
+      "source": "public-classroom",
+      "subjectCode": "IGB",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:46.614Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:arabic",
+      "source": "public-classroom",
+      "subjectCode": "ARB",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:50.702Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:home-economics",
+      "source": "public-classroom",
+      "subjectCode": "HMG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:54.905Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:hausa",
+      "source": "public-classroom",
+      "subjectCode": "HAU",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:49:58.679Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:technical-drawing",
+      "source": "public-classroom",
+      "subjectCode": "TDR",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:50:02.906Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:food-and-nutrition",
+      "source": "public-classroom",
+      "subjectCode": "FDN",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:50:07.014Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:home-management",
+      "source": "public-classroom",
+      "subjectCode": "HMG",
+      "examBody": "WAEC",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:50:11.108Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:english-language",
+      "source": "public-classroom",
+      "subjectCode": "ENG",
+      "examBody": "WAEC",
+      "nextPage": 67,
+      "totalHarvested": 335,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:51:33.753Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:mathematics",
+      "source": "public-classroom",
+      "subjectCode": "MTH",
+      "examBody": "WAEC",
+      "nextPage": 104,
+      "totalHarvested": 519,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:53:58.022Z"
+    },
+    {
+      "cursorKey": "classroom-archive:waec-theory:physics",
+      "source": "public-classroom",
+      "subjectCode": "PHY",
+      "examBody": "WAEC",
+      "nextPage": 60,
+      "totalHarvested": 295,
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-30T17:55:08.004Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52804332017_1",
+      "source": "all",
+      "itemsFetched": 1149,
+      "newCanonical": 19,
+      "clonesLinked": 1130,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-30T17:55:51.004Z"
+    },
     {
       "runId": "gh_52801358081_1",
       "source": "all",
@@ -10997,16 +11270,6 @@
       "keyConflicts": 2556,
       "status": "continuing",
       "timestamp": "2026-12-30T00:32:38.667Z"
-    },
-    {
-      "runId": "gh_52643229459_1",
-      "source": "all",
-      "itemsFetched": 56965,
-      "newCanonical": 52352,
-      "clonesLinked": 4613,
-      "keyConflicts": 3334,
-      "status": "continuing",
-      "timestamp": "2026-12-30T00:19:46.804Z"
     }
   ]
 }

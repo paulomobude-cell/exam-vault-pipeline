@@ -1,34 +1,34 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-30T17:37:04.906Z`
+* **Last Heartbeat:** `2026-12-30T17:56:10.844Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **1,369,653** |
+| **Unique Canonical Questions (`vault/questions/`)** | **1,369,672** |
 | **Questions with Published Answer Key** | **1,009,544** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,899,823** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **530,170** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,900,972** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **531,300** |
 | **Shared Passages (`vault/passages/`)** | **173,571** |
-| **Downloaded WebP Diagrams (`vault/assets/`)** | **8,454** |
+| **Downloaded WebP Diagrams (`vault/assets/`)** | **8,461** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **368** |
 
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME | BECE | RACE | MMLU | NEET | GMAT-GRE | USMLE | SAT | SCIENCEQA | LSAT | ARC | OLYMPIAD | SCIQ | JUPEB | JEE | IJMB | A-LEVEL | AP |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 461,767 | 146,929 | 33,564 | 1,726 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
+| 461,767 | 148,078 | 33,564 | 1,726 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
 | :--- | ---: | ---: | ---: |
-| **ENG** | 397,540 | 223,642 | 498,816 |
+| **ENG** | 397,542 | 223,642 | 499,151 |
 | **BIO** | 263,389 | 184,304 | 317,947 |
-| **MTH** | 173,953 | 152,226 | 217,264 |
+| **MTH** | 173,968 | 152,226 | 217,783 |
 | **ISC** | 105,058 | 103,243 | 156,947 |
 | **CHM** | 73,801 | 48,654 | 101,570 |
-| **PHY** | 58,648 | 35,779 | 83,587 |
+| **PHY** | 58,650 | 35,779 | 83,882 |
 | **GOV** | 44,387 | 41,584 | 80,332 |
 | **ECO** | 26,009 | 24,023 | 55,006 |
 | **CRS** | 21,473 | 19,720 | 52,384 |

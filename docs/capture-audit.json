@@ -1,17 +1,17 @@
 {
-  "auditedAt": "2026-12-30T17:36:51.396Z",
-  "totalCanonicalQuestions": 1369653,
-  "captureVerified": 1353701,
-  "missingDiagram": 2509,
+  "auditedAt": "2026-12-30T17:55:50.994Z",
+  "totalCanonicalQuestions": 1369672,
+  "captureVerified": 1353719,
+  "missingDiagram": 2510,
   "missingPassage": 281,
   "ocrCorrupted": 12579,
   "incompleteOptions": 583,
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "total": 397540,
-      "captureVerified": 396361,
-      "missingDiagram": 39,
+      "total": 397542,
+      "captureVerified": 396362,
+      "missingDiagram": 40,
       "missingPassage": 217,
       "ocrCorrupted": 626,
       "incompleteOptions": 297
@@ -27,8 +27,8 @@
     },
     {
       "subjectCode": "MTH",
-      "total": 173953,
-      "captureVerified": 168512,
+      "total": 173968,
+      "captureVerified": 168527,
       "missingDiagram": 481,
       "missingPassage": 1,
       "ocrCorrupted": 4885,
@@ -54,8 +54,8 @@
     },
     {
       "subjectCode": "PHY",
-      "total": 58648,
-      "captureVerified": 58084,
+      "total": 58650,
+      "captureVerified": 58086,
       "missingDiagram": 540,
       "missingPassage": 0,
       "ocrCorrupted": 16,
