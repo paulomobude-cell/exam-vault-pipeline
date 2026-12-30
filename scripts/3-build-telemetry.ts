@@ -7,15 +7,12 @@ import {
   PassageRecord,
   PublicTelemetry,
 } from "./lib/types.js";
-import { loadCursors, loadRunHistory, readAllJsonlInDir } from "./lib/git-vault.js";
+import { forEachJsonlInDir, loadCursors, loadRunHistory } from "./lib/git-vault.js";
 
 export async function buildAndWritePublicTelemetry(
   status: PublicTelemetry["lastRunStatus"] = "healthy",
   lastSource: string | null = null
 ): Promise<PublicTelemetry> {
-  const allQuestions = await readAllJsonlInDir<CanonicalQuestionRecord>("questions");
-  const passages = await readAllJsonlInDir<PassageRecord>("passages");
-  const appearances = await readAllJsonlInDir<AppearanceRecord>("appearances");
   const cursors = await loadCursors();
   const recentRuns = await loadRunHistory();
 
@@ -24,6 +21,7 @@ export async function buildAndWritePublicTelemetry(
     ? (await fs.readdir(sqlDir)).filter((f) => f.endsWith(".sql")).length
     : 0;
 
+  let totalQuestions = 0;
   let withAnswerKey = 0;
   let missingKey = 0;
   let diagramAssets = 0;
@@ -33,7 +31,10 @@ export async function buildAndWritePublicTelemetry(
     { subjectCode: string; canonical: number; withAnswerKey: number; keyConflicts: number; appearances: number }
   >();
 
-  for (const q of allQuestions) {
+  // Stream every shard instead of loading millions of JSON records at once.
+  // At 1.3M+ canonical questions the in-memory arrays pushed Node past its heap limit.
+  await forEachJsonlInDir<CanonicalQuestionRecord>("questions", undefined, (q) => {
+    totalQuestions++;
     const hasKey = Boolean(q.verifiedAnswer && q.verifiedAnswer.trim().length > 0);
     if (hasKey) withAnswerKey++;
     else missingKey++;
@@ -49,14 +50,21 @@ export async function buildAndWritePublicTelemetry(
     cur.canonical++;
     if (hasKey) cur.withAnswerKey++;
     subjectMap.set(q.subjectCode, cur);
-  }
+  });
 
   const byExamBody: Record<string, number> = { JAMB: 0, WAEC: 0, NECO: 0, POST_UTME: 0 };
-  for (const ap of appearances) {
+  let totalAppearances = 0;
+  await forEachJsonlInDir<AppearanceRecord>("appearances", undefined, (ap) => {
+    totalAppearances++;
     byExamBody[ap.examBody] = (byExamBody[ap.examBody] ?? 0) + 1;
     const cur = subjectMap.get(ap.subjectCode);
     if (cur) cur.appearances++;
-  }
+  });
+
+  let totalPassages = 0;
+  await forEachJsonlInDir<PassageRecord>("passages", undefined, () => {
+    totalPassages++;
+  });
 
   const totalKeyConflicts = recentRuns.reduce((acc, r) => acc + (r.keyConflicts ?? 0), 0);
   const bySubject = Array.from(subjectMap.values()).sort((a, b) => b.appearances - a.appearances);
@@ -66,13 +74,13 @@ export async function buildAndWritePublicTelemetry(
     lastRunStatus: status,
     lastSource,
     totals: {
-      canonicalQuestions: allQuestions.length,
+      canonicalQuestions: totalQuestions,
       withAnswerKey,
       keyConflicts: totalKeyConflicts,
       missingKey,
-      totalAppearances: appearances.length,
-      deduplicatedClonesSaved: Math.max(0, appearances.length - allQuestions.length),
-      passages: passages.length,
+      totalAppearances,
+      deduplicatedClonesSaved: Math.max(0, totalAppearances - totalQuestions),
+      passages: totalPassages,
       diagramAssets,
       sqlBatchFiles,
     },

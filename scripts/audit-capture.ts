@@ -1,8 +1,9 @@
 import fs from "node:fs/promises";
 import fsSync from "node:fs";
 import path from "node:path";
-import { AppearanceRecord, CanonicalQuestionRecord, PassageRecord } from "./lib/types.js";
+import { CanonicalQuestionRecord, PassageRecord } from "./lib/types.js";
 import { buildAndWritePublicTelemetry } from "./3-build-telemetry.js";
+import { forEachJsonlFile } from "./lib/git-vault.js";
 
 export type CaptureAuditStatus =
   | "capture_verified"
@@ -38,17 +39,6 @@ const PASSAGE_REF_REGEX =
 
 const OCR_CORRUPT_REGEX =
   /\*{2,}\s*incomplete\b|\bextbf\{|\bextit\{|\$\{\}\^|\b[a-z]+_[a-z]+_\{\s*\}/i;
-
-async function readJsonl<T>(filePath: string): Promise<T[]> {
-  if (!fsSync.existsSync(filePath)) return [];
-  const raw = await fs.readFile(filePath, "utf8");
-  const out: T[] = [];
-  for (const line of raw.split("\n")) {
-    const t = line.trim();
-    if (t) out.push(JSON.parse(t) as T);
-  }
-  return out;
-}
 
 function hasBalancedMathDelimiters(text: string): boolean {
   const dollars = (text.match(/(?<!\\)\$/g) ?? []).length;
@@ -99,17 +89,15 @@ export function classifyQuestionCapture(
 }
 
 export async function runCaptureAudit(): Promise<CaptureAuditSummary> {
-  const passages = await readJsonl<PassageRecord>(path.resolve("vault/passages/MULTI-001.jsonl"));
   const knownPassageIds = new Set<string>();
   const pasDir = path.resolve("vault/passages");
   if (fsSync.existsSync(pasDir)) {
     for (const f of (await fs.readdir(pasDir)).filter((x) => x.endsWith(".jsonl"))) {
-      for (const p of await readJsonl<PassageRecord>(path.join(pasDir, f))) {
+      await forEachJsonlFile<PassageRecord>(path.join(pasDir, f), (p) => {
         knownPassageIds.add(p.id);
-      }
+      });
     }
   }
-  void passages;
 
   const qDir = path.resolve("vault/questions");
   const files = fsSync.existsSync(qDir)
@@ -137,8 +125,7 @@ export async function runCaptureAudit(): Promise<CaptureAuditSummary> {
   let incompleteOptions = 0;
 
   for (const file of files) {
-    const questions = await readJsonl<CanonicalQuestionRecord>(path.join(qDir, file));
-    for (const q of questions) {
+    await forEachJsonlFile<CanonicalQuestionRecord>(path.join(qDir, file), (q) => {
       totalCanonicalQuestions++;
       const status = classifyQuestionCapture(q, knownPassageIds);
       const row = bySubjMap.get(q.subjectCode) ?? {
@@ -168,7 +155,7 @@ export async function runCaptureAudit(): Promise<CaptureAuditSummary> {
         row.incompleteOptions++;
       }
       bySubjMap.set(q.subjectCode, row);
-    }
+    });
   }
 
   const bySubject = Array.from(bySubjMap.values()).sort((a, b) => b.total - a.total);

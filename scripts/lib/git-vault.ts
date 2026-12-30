@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import fsSync from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
+import * as readline from "node:readline";
 import sharp from "sharp";
 import {
   AppearanceRecord,
@@ -73,22 +74,55 @@ export async function appendShardedJsonl(subDir: string, prefix: string, record:
   return appendShardedJsonlBatch(subDir, prefix, [record]);
 }
 
-export async function readAllJsonlInDir<T>(subDir: string, prefixFilter?: string): Promise<T[]> {
+/**
+ * Stream one JSONL file line by line so large vault shards never have to be
+ * materialized as a single string + array in memory.
+ */
+export async function forEachJsonlFile<T>(
+  filePath: string,
+  onRecord: (rec: T) => void | Promise<void>
+): Promise<number> {
+  if (!fsSync.existsSync(filePath)) return 0;
+  const input = fsSync.createReadStream(filePath, { encoding: "utf8" });
+  const rl = readline.createInterface({ input, crlfDelay: Infinity });
+  let count = 0;
+  try {
+    for await (const line of rl) {
+      const trimmed = line.trim();
+      if (!trimmed) continue;
+      await onRecord(JSON.parse(trimmed) as T);
+      count++;
+    }
+  } finally {
+    rl.close();
+    input.destroy();
+  }
+  return count;
+}
+
+export async function forEachJsonlInDir<T>(
+  subDir: string,
+  prefixFilter: string | undefined,
+  onRecord: (rec: T) => void | Promise<void>
+): Promise<number> {
   const dir = path.resolve("vault", subDir);
-  if (!fsSync.existsSync(dir)) return [];
+  if (!fsSync.existsSync(dir)) return 0;
   const files = (await fs.readdir(dir))
     .filter((f) => f.endsWith(".jsonl") && (!prefixFilter || f.startsWith(`${prefixFilter}-`)))
     .sort();
 
-  const out: T[] = [];
+  let total = 0;
   for (const file of files) {
-    const raw = await fs.readFile(path.join(dir, file), "utf8");
-    for (const line of raw.split("\n")) {
-      const trimmed = line.trim();
-      if (!trimmed) continue;
-      out.push(JSON.parse(trimmed) as T);
-    }
+    total += await forEachJsonlFile<T>(path.join(dir, file), onRecord);
   }
+  return total;
+}
+
+export async function readAllJsonlInDir<T>(subDir: string, prefixFilter?: string): Promise<T[]> {
+  const out: T[] = [];
+  await forEachJsonlInDir<T>(subDir, prefixFilter, (rec) => {
+    out.push(rec);
+  });
   return out;
 }
 
@@ -312,31 +346,31 @@ export class VaultIngestor {
     if (this.initializedSubjects.has(subjectCode)) return;
     this.initializedSubjects.add(subjectCode);
 
-    const fps = await readAllJsonlInDir<QuestionFingerprint>("fingerprints", subjectCode);
-    this.fingerprintsBySubj.set(subjectCode, fps);
+    const fps: QuestionFingerprint[] = [];
     const exactMap = new Map<string, QuestionFingerprint>();
     const bandIndex = new SimHashBandIndex();
-    for (const fp of fps) {
+    await forEachJsonlInDir<QuestionFingerprint>("fingerprints", subjectCode, (fp) => {
+      fps.push(fp);
       exactMap.set(fp.exactHash, fp);
       bandIndex.add(fp);
-    }
+    });
+    this.fingerprintsBySubj.set(subjectCode, fps);
     this.exactMapBySubj.set(subjectCode, exactMap);
     this.bandIndexBySubj.set(subjectCode, bandIndex);
 
-    const existingQuestions = await readAllJsonlInDir<CanonicalQuestionRecord>("questions", subjectCode);
-    for (const q of existingQuestions) {
+    await forEachJsonlInDir<CanonicalQuestionRecord>("questions", subjectCode, (q) => {
       if (Array.isArray(q.assets) && q.assets.length > 0) {
         this.canonicalHasAssets.add(q.id);
       }
-    }
+    });
 
-    const apps = await readAllJsonlInDir<AppearanceRecord>("appearances", subjectCode);
-    for (const a of apps) {
+    await forEachJsonlInDir<AppearanceRecord>("appearances", subjectCode, (a) => {
       if (a.sourceId) this.knownSourceIds.add(a.sourceId);
-    }
+    });
 
-    const passages = await readAllJsonlInDir<PassageRecord>("passages", subjectCode);
-    for (const p of passages) this.knownPassageHashes.add(p.contentHash);
+    await forEachJsonlInDir<PassageRecord>("passages", subjectCode, (p) => {
+      this.knownPassageHashes.add(p.contentHash);
+    });
   }
 
   async ingestBatch(items: RawHarvestedQuestion[]): Promise<{
