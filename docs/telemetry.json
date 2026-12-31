@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T03:26:30.229Z",
+  "updatedAt": "2026-12-31T03:36:01.350Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1371233,
-    "withAnswerKey": 1010644,
-    "keyConflicts": 84789,
+    "canonicalQuestions": 1371234,
+    "withAnswerKey": 1010645,
+    "keyConflicts": 84790,
     "missingKey": 360589,
-    "totalAppearances": 1912604,
-    "deduplicatedClonesSaved": 541371,
+    "totalAppearances": 1912619,
+    "deduplicatedClonesSaved": 541385,
     "passages": 173571,
     "diagramAssets": 8514,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 464500,
+    "JAMB": 464515,
     "WAEC": 156863,
     "NECO": 33653,
     "POST_UTME": 1751,
@@ -214,10 +214,10 @@
     },
     {
       "subjectCode": "ART",
-      "canonical": 2161,
-      "withAnswerKey": 2096,
+      "canonical": 2162,
+      "withAnswerKey": 2097,
       "keyConflicts": 0,
-      "appearances": 3334
+      "appearances": 3349
     },
     {
       "subjectCode": "MKT",
@@ -8610,9 +8610,9 @@
       "totalHarvested": 19,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T03:24:01.956Z",
-      "updatedAt": "2026-12-31T02:54:01.956Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T05:34:10.679Z",
+      "updatedAt": "2026-12-31T03:34:10.679Z"
     },
     {
       "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -12595,13 +12595,12 @@
       "source": "public-classroom",
       "subjectCode": "ART",
       "examBody": "JAMB",
-      "nextPage": 14,
-      "totalHarvested": 65,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 16,
+      "totalHarvested": 80,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T03:18:32.082Z"
+      "updatedAt": "2026-12-31T03:35:05.055Z"
     },
     {
       "cursorKey": "classroom-archive:jamb-y2025:music",
@@ -12725,6 +12724,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52893975162_1",
+      "source": "all",
+      "itemsFetched": 15,
+      "newCanonical": 1,
+      "clonesLinked": 14,
+      "keyConflicts": 1,
+      "status": "continuing",
+      "timestamp": "2026-12-31T03:35:45.621Z"
+    },
     {
       "runId": "gh_52892091081_1",
       "source": "all",
@@ -12964,16 +12973,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T22:48:35.605Z"
-    },
-    {
-      "runId": "gh_52853603338_1",
-      "source": "all",
-      "itemsFetched": 20,
-      "newCanonical": 0,
-      "clonesLinked": 20,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T22:39:43.489Z"
     }
   ]
 }
