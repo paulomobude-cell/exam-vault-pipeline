@@ -11606,10 +11606,11 @@
     "examBody": "MULTI",
     "nextPage": 3,
     "totalHarvested": 8,
-    "status": "active",
-    "consecutiveBlocks": 0,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T01:41:34.763Z"
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T02:35:55.359Z",
+    "updatedAt": "2026-12-31T02:05:55.359Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
@@ -11862,10 +11863,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T01:55:12.106Z",
-    "updatedAt": "2026-12-30T23:55:12.106Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:05:05.708Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:catering-craft-practice",
@@ -12155,9 +12156,9 @@
     "totalHarvested": 10,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T02:02:38.864Z",
-    "updatedAt": "2026-12-31T01:32:38.864Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T04:07:27.354Z",
+    "updatedAt": "2026-12-31T02:07:27.354Z"
   },
   {
     "cursorKey": "classroom-archive:jamb-y2025:accounts-principles-of-accounts",
