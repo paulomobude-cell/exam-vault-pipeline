@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T01:45:48.679Z",
+  "updatedAt": "2026-12-31T01:58:09.776Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1370929,
-    "withAnswerKey": 1010432,
-    "keyConflicts": 90995,
+    "canonicalQuestions": 1370960,
+    "withAnswerKey": 1010463,
+    "keyConflicts": 86820,
     "missingKey": 360497,
-    "totalAppearances": 1910861,
-    "deduplicatedClonesSaved": 539932,
+    "totalAppearances": 1910901,
+    "deduplicatedClonesSaved": 539941,
     "passages": 173571,
     "diagramAssets": 8497,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 463142,
+    "JAMB": 463182,
     "WAEC": 156510,
     "NECO": 33621,
     "POST_UTME": 1751,
@@ -123,10 +123,10 @@
     },
     {
       "subjectCode": "LIT",
-      "canonical": 18259,
-      "withAnswerKey": 16146,
+      "canonical": 18290,
+      "withAnswerKey": 16177,
       "keyConflicts": 0,
-      "appearances": 36462
+      "appearances": 36502
     },
     {
       "subjectCode": "ACC",
@@ -1006,11 +1006,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_http_503",
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T01:48:02.637Z",
-      "updatedAt": "2026-12-30T17:48:02.637Z"
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2026-12-31T09:54:21.864Z",
+      "updatedAt": "2026-12-31T01:54:21.864Z"
     },
     {
       "cursorKey": "wayback:myschool-chm",
@@ -7491,9 +7491,9 @@
       "totalHarvested": 88,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T01:47:53.929Z",
-      "updatedAt": "2026-12-30T17:47:53.929Z"
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2026-12-31T09:53:57.614Z",
+      "updatedAt": "2026-12-31T01:53:57.614Z"
     },
     {
       "cursorKey": "gh-search:HexAI-inc/Base10:waec-tutor/data/waec_questions.json",
@@ -12375,10 +12375,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T01:44:11.865Z",
-      "updatedAt": "2026-12-31T01:14:11.865Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T01:53:07.978Z"
     },
     {
       "cursorKey": "classroom-archive:jamb-y2025:economics",
@@ -12409,13 +12409,13 @@
       "source": "public-classroom",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 7,
-      "totalHarvested": 30,
+      "nextPage": 15,
+      "totalHarvested": 70,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T01:48:31.737Z",
-      "updatedAt": "2026-12-31T01:18:31.737Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T03:57:11.041Z",
+      "updatedAt": "2026-12-31T01:57:11.041Z"
     },
     {
       "cursorKey": "classroom-archive:jamb-y2025:commerce",
@@ -12445,6 +12445,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52881236881_1",
+      "source": "all",
+      "itemsFetched": 40,
+      "newCanonical": 31,
+      "clonesLinked": 9,
+      "keyConflicts": 4,
+      "status": "continuing",
+      "timestamp": "2026-12-31T01:57:53.846Z"
+    },
     {
       "runId": "gh_52879647314_1",
       "source": "all",
@@ -12684,16 +12694,6 @@
       "keyConflicts": 21,
       "status": "continuing",
       "timestamp": "2026-12-30T21:33:13.144Z"
-    },
-    {
-      "runId": "gh_52840820781_1",
-      "source": "all",
-      "itemsFetched": 35,
-      "newCanonical": 1,
-      "clonesLinked": 34,
-      "keyConflicts": 21,
-      "status": "continuing",
-      "timestamp": "2026-12-30T21:19:38.034Z"
     }
   ]
 }
