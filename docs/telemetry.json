@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T07:23:54.535Z",
+  "updatedAt": "2026-12-31T07:32:36.298Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1371489,
     "withAnswerKey": 1010900,
-    "keyConflicts": 40672,
+    "keyConflicts": 39191,
     "missingKey": 360589,
     "totalAppearances": 1913201,
     "deduplicatedClonesSaved": 541712,
@@ -9813,10 +9813,11 @@
       "examBody": "MULTI",
       "nextPage": 5,
       "totalHarvested": 2,
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T07:22:52.365Z"
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T08:01:42.013Z",
+      "updatedAt": "2026-12-31T07:31:42.013Z"
     },
     {
       "cursorKey": "wayback:myschool-phy",
@@ -12773,6 +12774,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52923347510_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-31T07:32:23.640Z"
+    },
+    {
       "runId": "gh_52922169078_1",
       "source": "all",
       "itemsFetched": 0,
@@ -13011,16 +13022,6 @@
       "keyConflicts": 4,
       "status": "continuing",
       "timestamp": "2026-12-31T01:45:33.372Z"
-    },
-    {
-      "runId": "gh_52878188010_1",
-      "source": "all",
-      "itemsFetched": 10,
-      "newCanonical": 1,
-      "clonesLinked": 9,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-31T01:33:18.983Z"
     }
   ]
 }

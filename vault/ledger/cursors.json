@@ -9541,10 +9541,11 @@
     "examBody": "MULTI",
     "nextPage": 5,
     "totalHarvested": 2,
-    "status": "active",
-    "consecutiveBlocks": 0,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T07:22:52.365Z"
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T08:01:42.013Z",
+    "updatedAt": "2026-12-31T07:31:42.013Z"
   },
   {
     "cursorKey": "wayback:myschool-phy",
