@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T05:54:56.362Z",
-  "lastRunStatus": "continuing",
+  "updatedAt": "2026-12-31T06:02:32.222Z",
+  "lastRunStatus": "standby_cooldown",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1371489,
@@ -12373,10 +12373,11 @@
       "examBody": "MULTI",
       "nextPage": 2,
       "totalHarvested": 2,
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T04:29:37.928Z"
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T06:31:55.094Z",
+      "updatedAt": "2026-12-31T06:01:55.094Z"
     },
     {
       "cursorKey": "classroom-archive:jamb-y2025:economics",
@@ -12773,6 +12774,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52912025519_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "standby_cooldown",
+      "timestamp": "2026-12-31T06:02:24.114Z"
+    },
+    {
       "runId": "gh_52910602893_1",
       "source": "all",
       "itemsFetched": 60,
@@ -13011,16 +13022,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-31T01:06:33.047Z"
-    },
-    {
-      "runId": "gh_52873405427_1",
-      "source": "all",
-      "itemsFetched": 84,
-      "newCanonical": 65,
-      "clonesLinked": 19,
-      "keyConflicts": 8,
-      "status": "continuing",
-      "timestamp": "2026-12-31T00:56:24.740Z"
     }
   ]
 }
