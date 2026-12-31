@@ -1,5 +1,43 @@
 [
   {
+    "timestamp": "2026-12-31T07:42:37.255Z",
+    "changes": [
+      "Unlocked 6 cooled-down cursor(s) & rotated UA to #3."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-31T07:42:37.255Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 3,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Unlocked 6 cooled-down cursor(s) & rotated UA to #3."
+    }
+  },
+  {
     "timestamp": "2026-12-31T07:22:42.418Z",
     "changes": [
       "Quarantined 5 unproxied datacenter cursor(s) for 24h.",
@@ -3085,44 +3123,6 @@
         "assure"
       ],
       "lastTuningAction": "Unlocked 1 cooled-down cursor(s) & rotated UA to #2."
-    }
-  },
-  {
-    "timestamp": "2026-12-30T00:50:02.086Z",
-    "changes": [
-      "Healed 6 zero-harvest captive-200 web cursor(s) back to 'active' p.1."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-30T00:50:02.086Z",
-      "cleanRevision": "3.8.0-clean-diagrams-phy",
-      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 1,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "huggingface-datasets",
-        "global-exams",
-        "smartest-ng",
-        "kuulchat-wassce",
-        "ghlearner-wassce",
-        "acadmate-ng",
-        "github-datasets",
-        "schoolngr",
-        "public-classroom",
-        "wp-portals",
-        "passnownow",
-        "myschoolgist",
-        "assure"
-      ],
-      "lastTuningAction": "Healed 6 zero-harvest captive-200 web cursor(s) back to 'active' p.1."
     }
   }
 ]
