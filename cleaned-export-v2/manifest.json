@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 37712,
-    "remainingToLabelObj": 123734,
+    "manuallyLabeledObj": 38305,
+    "remainingToLabelObj": 123141,
     "wrongSubjectFlags": 874,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 37809,
-    "remainingToLabelTotal": 131381,
+    "manuallyLabeledTotal": 38402,
+    "remainingToLabelTotal": 130788,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -72,12 +72,12 @@
         "batches/PHY-batch-009.json"
       ],
       "brokenQuarantined": 134,
-      "manuallyLabeledObj": 1450,
-      "remainingToLabelObj": 15216,
+      "manuallyLabeledObj": 1600,
+      "remainingToLabelObj": 15066,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 780,
-      "manuallyLabeledTotal": 1450,
-      "remainingToLabelTotal": 15996
+      "manuallyLabeledTotal": 1600,
+      "remainingToLabelTotal": 15846
     },
     {
       "subjectCode": "MTH",
@@ -96,12 +96,12 @@
         "batches/MTH-batch-009.json"
       ],
       "brokenQuarantined": 367,
-      "manuallyLabeledObj": 1450,
-      "remainingToLabelObj": 14794,
+      "manuallyLabeledObj": 1593,
+      "remainingToLabelObj": 14651,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 759,
-      "manuallyLabeledTotal": 1450,
-      "remainingToLabelTotal": 15553
+      "manuallyLabeledTotal": 1593,
+      "remainingToLabelTotal": 15410
     },
     {
       "subjectCode": "CHM",
@@ -118,12 +118,12 @@
         "batches/CHM-batch-007.json"
       ],
       "brokenQuarantined": 40,
-      "manuallyLabeledObj": 1250,
-      "remainingToLabelObj": 11716,
+      "manuallyLabeledObj": 1400,
+      "remainingToLabelObj": 11566,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 666,
-      "manuallyLabeledTotal": 1250,
-      "remainingToLabelTotal": 12382
+      "manuallyLabeledTotal": 1400,
+      "remainingToLabelTotal": 12232
     },
     {
       "subjectCode": "BIO",
@@ -140,12 +140,12 @@
         "batches/BIO-batch-007.json"
       ],
       "brokenQuarantined": 43,
-      "manuallyLabeledObj": 1193,
-      "remainingToLabelObj": 11007,
+      "manuallyLabeledObj": 1343,
+      "remainingToLabelObj": 10857,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 518,
-      "manuallyLabeledTotal": 1193,
-      "remainingToLabelTotal": 11525
+      "manuallyLabeledTotal": 1343,
+      "remainingToLabelTotal": 11375
     },
     {
       "subjectCode": "CRS",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T02:23:15.141350+00:00"
+  "updatedAt": "2026-12-31T02:23:38.947000+00:00"
 }
