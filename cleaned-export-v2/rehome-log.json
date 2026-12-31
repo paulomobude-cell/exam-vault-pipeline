@@ -1,5 +1,57 @@
 [
   {
+    "id": "q_acc_26d7e3d9-f4e",
+    "currentSubjectCode": "ACC",
+    "targetSubjectId": "cmve6bxww02dc2qqad0wwmf8e",
+    "targetSubjectName": "Commerce",
+    "targetSubjectSlug": "commerce",
+    "targetTopicId": "cmve6by6802g02qqankwhkrwh",
+    "targetTopicTitle": "Elements of Business Management",
+    "targetSubTopicId": "cmve6by6g02g22qqapv6e23bm",
+    "targetSubTopicTitle": "Functions (planning, organizing, staffing, coordinating, motivating, communicating, controlling etc.)",
+    "note": "Commerce: portfolio analysis/business management question was in ACC.",
+    "stemPreview": "What is the strategy where management views business units as investments for profit?"
+  },
+  {
+    "id": "q_acc_2ec17d80-d49",
+    "currentSubjectCode": "ACC",
+    "targetSubjectId": "cmve6bvts01gt2qqadpwdolsk",
+    "targetSubjectName": "Computer Studies",
+    "targetSubjectSlug": "computer-studies",
+    "targetTopicId": "cmve6bvuv01hp2qqa36bfwthc",
+    "targetTopicTitle": "Data and Information",
+    "targetSubTopicId": "cmve6bvv101ht2qqagouhjtjv",
+    "targetSubTopicTitle": "Data representation.",
+    "note": "Computer Studies: bits/byte data representation question was in ACC.",
+    "stemPreview": "Use the following information to answer the \n$\\begin{array}{c|c} July & 1 & \\text{cash in hand, N420, Cash at Bank} & N6,500 \\\\ & 2 & \\text{"
+  },
+  {
+    "id": "q_acc_484bf06c-dd4",
+    "currentSubjectCode": "ACC",
+    "targetSubjectId": "cmve6bxww02dc2qqad0wwmf8e",
+    "targetSubjectName": "Commerce",
+    "targetSubjectSlug": "commerce",
+    "targetTopicId": "cmve6by6802g02qqankwhkrwh",
+    "targetTopicTitle": "Elements of Business Management",
+    "targetSubTopicId": "cmve6by6i02g42qqan85325zd",
+    "targetSubTopicTitle": "Business resources (man, money, materials, machines and opportunities/goodwill)",
+    "note": "Commerce: factors for entrepreneurial success/business resources question was in ACC.",
+    "stemPreview": "Which of the following factors can make an entrepreneur successful?"
+  },
+  {
+    "id": "q_acc_a17c3ae4-a5b",
+    "currentSubjectCode": "ACC",
+    "targetSubjectId": "cmve6bxww02dc2qqad0wwmf8e",
+    "targetSubjectName": "Commerce",
+    "targetSubjectSlug": "commerce",
+    "targetTopicId": "cmve6bxxb02di2qqaw9zn0jz1",
+    "targetTopicTitle": "Occupation",
+    "targetSubTopicId": "cmve6bxxi02dk2qqacedotoju",
+    "targetSubTopicTitle": "Meaning and importance",
+    "note": "Commerce: classification of occupation question was in ACC.",
+    "stemPreview": "Mrs. Okoro who lives in the riverine community of Rivers State makes her living through crabbing and fishing. This type of occupation is?"
+  },
+  {
     "id": "q_agr_03cd8411-067",
     "currentSubjectCode": "AGR",
     "targetSubjectId": "cmuygfi460004zqrjkmhd7xmh",

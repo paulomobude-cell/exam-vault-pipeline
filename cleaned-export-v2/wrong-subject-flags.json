@@ -1,5 +1,3246 @@
 [
   {
+    "id": "q_acc_0065e110-a8f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, total factory cost before adjusting for work in progress is"
+  },
+  {
+    "id": "q_acc_016359d3-c03",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an extract that is not present",
+    "stemPreview": "Using the extract shown, total reserves are"
+  },
+  {
+    "id": "q_acc_02235a00-4de",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record that is not present",
+    "stemPreview": "Using the stock record shown and FIFO, the total cost of goods issued in January is"
+  },
+  {
+    "id": "q_acc_02c53d38-ab4",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Keme's drawings data that is not present",
+    "stemPreview": "The interest on Keme's drawings is calculated as?"
+  },
+  {
+    "id": "q_acc_032d8d88-1e2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to table information that is not present",
+    "stemPreview": "Use the information in the table to answer the question.\nWhat is the balance of cash with the petty cashier at the end of period 1?"
+  },
+  {
+    "id": "q_acc_035a6be8-d61",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cash book debit side that is not present",
+    "stemPreview": "Using the cash book debit side shown, total cash received including the opening balance is"
+  },
+  {
+    "id": "q_acc_047163f7-5bd",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to provision account that is not present",
+    "stemPreview": "Using the provision account shown, if the required provision at 31 December is N20,000, the charge to the profit and loss account is"
+  },
+  {
+    "id": "q_acc_04e2a3c8-e71",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, the cost of raw materials consumed is"
+  },
+  {
+    "id": "q_acc_06416417-a4c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record that is not present",
+    "stemPreview": "Using the stock record shown and FIFO, the value of closing stock is"
+  },
+  {
+    "id": "q_acc_065ca05a-165",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "Using the trial balance shown, the total of the debit column is"
+  },
+  {
+    "id": "q_acc_06b4878d-f69",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sales account that is not present",
+    "stemPreview": "Using the sales account shown, total sales for the period are"
+  },
+  {
+    "id": "q_acc_07292ec5-f45",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a rent account that is not present",
+    "stemPreview": "Using the rent account shown, the rent charged to the profit and loss account is"
+  },
+  {
+    "id": "q_acc_07b97e40-cd3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spreadsheet extract that is not present",
+    "stemPreview": "Using the spreadsheet extract shown, the formula =SUM(B2:B4) would return"
+  },
+  {
+    "id": "q_acc_082d689e-921",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spreadsheet extract that is not present",
+    "stemPreview": "Using the spreadsheet extract shown, =MAX(C2:C4) would return"
+  },
+  {
+    "id": "q_acc_09751970-3a4",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to results that are not present",
+    "stemPreview": "Using the results shown, the company income tax is"
+  },
+  {
+    "id": "q_acc_0a9ce144-af8",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: salaries data/scenario needed to compute charge for 2017 is not provided",
+    "stemPreview": "The salaries that would be charged to Profit and Loss Account for the year 2017 is"
+  },
+  {
+    "id": "q_acc_0ac4b1fa-664",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to share application data that is not present",
+    "stemPreview": "The total amount of money received on application was"
+  },
+  {
+    "id": "q_acc_0adf2850-274",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, Musa's interest on capital is"
+  },
+  {
+    "id": "q_acc_0bdd8fc8-18f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to purchases ledger information that is not present",
+    "stemPreview": "Using the purchases ledger information shown, if purchases were overstated by N5,000 in the day book, the correct closing balance would be"
+  },
+  {
+    "id": "q_acc_0ccb2cde-bec",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, if Ibrahim made no drawings and introduced no capital, his profit for the year is"
+  },
+  {
+    "id": "q_acc_0d7c794b-7ab",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, the joint bank balance at the end before settlement is"
+  },
+  {
+    "id": "q_acc_0d8fae5e-e94",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing gross profit margin/COGS data needed to determine purchases",
+    "stemPreview": "Tayo Enterprises: Opening stock ₦8,000, Sales ₦150,000, Closing stock ₦7,000. Purchases are"
+  },
+  {
+    "id": "q_acc_0df19fa8-104",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above whose data are not present",
+    "stemPreview": "In the case above, the amount credited to ordinary share capital is"
+  },
+  {
+    "id": "q_acc_0e3f14c0-bea",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to partnership data that are not present",
+    "stemPreview": "Using the data shown and a residual profit of N257,000, Musa's share is"
+  },
+  {
+    "id": "q_acc_0e6e7dc7-54c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The total of the trial balance is"
+  },
+  {
+    "id": "q_acc_0e9b0bd5-e59",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to partnership data that are not present",
+    "stemPreview": "Using the data shown and a residual profit of N257,000, Ngozi's share is"
+  },
+  {
+    "id": "q_acc_1058a974-a19",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "What will be the equity of the business?"
+  },
+  {
+    "id": "q_acc_110abb15-8ce",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "In the data shown, carriage on raw materials is added to"
+  },
+  {
+    "id": "q_acc_113626e1-d9e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The adjusted cash book balance is"
+  },
+  {
+    "id": "q_acc_11cab5cd-46d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an adjustments table that is not present",
+    "stemPreview": "Using the adjustments table shown, Tunde Traders' adjusted net profit is"
+  },
+  {
+    "id": "q_acc_11dd7a95-dc4",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to branch data that is not present",
+    "stemPreview": "Using the branch data shown, the stock shortage at cost is"
+  },
+  {
+    "id": "q_acc_1251a392-112",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to joint venture data that is not present",
+    "stemPreview": "Using the data shown, the profit on the venture is"
+  },
+  {
+    "id": "q_acc_12b50e51-ee3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer the question below"
+  },
+  {
+    "id": "q_acc_13cb7f3c-a23",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to bar data that is not present",
+    "stemPreview": "Using the bar data shown, the bar profit is transferred to the"
+  },
+  {
+    "id": "q_acc_14849e41-192",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a two-column summary that is not present",
+    "stemPreview": "In the two-column summary shown, the bank balance will appear in the balance sheet as"
+  },
+  {
+    "id": "q_acc_15d94d53-988",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table, the capital at the end of the year is"
+  },
+  {
+    "id": "q_acc_1694c79b-bce",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a branch current account that is not present",
+    "stemPreview": "Using the branch current account shown, the closing balance is"
+  },
+  {
+    "id": "q_acc_1741fb40-80b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a vote summary that is not present",
+    "stemPreview": "Using the vote summary shown, the personnel vote shows"
+  },
+  {
+    "id": "q_acc_1757ed6a-b7c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The gross profit on manufacture is"
+  },
+  {
+    "id": "q_acc_175ff8b8-bca",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, the gross profit of Department B is"
+  },
+  {
+    "id": "q_acc_1768a7c4-202",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to depreciation data that is not present",
+    "stemPreview": "The accumulated depreciation as at 31/12/2013 is"
+  },
+  {
+    "id": "q_acc_1779635c-314",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to trial balance data that is not present",
+    "stemPreview": "What is the total debit for the trial balance?"
+  },
+  {
+    "id": "q_acc_187e0d27-940",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "In the case above, the net book value at 31 December 2026 is"
+  },
+  {
+    "id": "q_acc_18fb72d2-d7c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record that is not present",
+    "stemPreview": "Using the stock record shown and FIFO, the cost of the 120 units issued on Jan 29 is"
+  },
+  {
+    "id": "q_acc_193e76e8-d76",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Using the data shown, the staff ratio of Department A to Department B is"
+  },
+  {
+    "id": "q_acc_1a37d08b-430",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to deficit above that is not present",
+    "stemPreview": "If the deficit above is financed half by domestic borrowing and half by foreign borrowing, domestic borrowing is"
+  },
+  {
+    "id": "q_acc_1b53570e-089",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem does not state what is to be computed and table is garbled",
+    "stemPreview": "Use the following information to answer questions the question below 01/01/17 31/12/17 Trade creditors 630,000 780,000 Stock 540,000 480,000"
+  },
+  {
+    "id": "q_acc_1bd7c0a6-f61",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no data provided to compute stock turnover period",
+    "stemPreview": "The stock turnover period is"
+  },
+  {
+    "id": "q_acc_1bde6d8e-46d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to sales ledger information that is not present",
+    "stemPreview": "Using the sales ledger information shown, if the list of individual debtors totals N274,000, the difference to be investigated is"
+  },
+  {
+    "id": "q_acc_1c08b08e-c69",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to current account data that is not present",
+    "stemPreview": "Using the current account data shown, Ola's closing current account balance is"
+  },
+  {
+    "id": "q_acc_1cbc42af-853",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, Ngozi's total appropriation (salary, interest and profit share of N102,800) is"
+  },
+  {
+    "id": "q_acc_1cef232f-4b6",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown (cash book overdraft of N40,000), the balance as per bank statement is"
+  },
+  {
+    "id": "q_acc_1dfb041c-cdd",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance extract that is not present",
+    "stemPreview": "Using the trial balance extract shown, the cost of purchases including carriage inwards is"
+  },
+  {
+    "id": "q_acc_1e391639-ec5",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to subscription data that is not present",
+    "stemPreview": "Using the data shown, the subscriptions income for the year is"
+  },
+  {
+    "id": "q_acc_1e9e360c-d98",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to departmental data that are not present",
+    "stemPreview": "Using the data shown, the gross profit percentage of Department B is"
+  },
+  {
+    "id": "q_acc_1f4baa67-467",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Find the value of the total assets?"
+  },
+  {
+    "id": "q_acc_200055f4-b16",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data for Chidi and Dele that is not present",
+    "stemPreview": "Using the data shown for Chidi and Dele, total cash contributed to the joint bank is"
+  },
+  {
+    "id": "q_acc_2019ff31-c19",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The drawings for the period stand at"
+  },
+  {
+    "id": "q_acc_206cc56e-104",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "Using the trial balance shown with closing stock of N180,000, cost of sales is"
+  },
+  {
+    "id": "q_acc_20905048-b79",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance extract that is not present",
+    "stemPreview": "Using the trial balance extract shown, net purchases are"
+  },
+  {
+    "id": "q_acc_2092e3f3-a35",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The cost of goods available for sale is"
+  },
+  {
+    "id": "q_acc_20ae31c7-d95",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a revenue table that is not present",
+    "stemPreview": "Using the revenue table shown, the largest source of revenue is"
+  },
+  {
+    "id": "q_acc_21cd2c43-5b3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to vote summary that is not present",
+    "stemPreview": "Using the vote summary shown, the capital vote shows"
+  },
+  {
+    "id": "q_acc_2203ab90-3b8",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sales day book that is not present",
+    "stemPreview": "Using the sales day book shown, the amount debited to Kemi's account is"
+  },
+  {
+    "id": "q_acc_2363e13f-2bc",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to tables that are not present",
+    "stemPreview": "Using both tables shown, total shared expenses apportioned to Department B are"
+  },
+  {
+    "id": "q_acc_23ed4595-815",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, if Ibrahim's drawings were N60,000, his profit for the year is"
+  },
+  {
+    "id": "q_acc_23f55dc0-ff1",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to branch data that are not present",
+    "stemPreview": "Using the branch data shown, the stock shortage at invoice price is"
+  },
+  {
+    "id": "q_acc_246d6511-079",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to purchases ledger information that is not present",
+    "stemPreview": "Using the purchases ledger information shown, the closing balance of the purchases ledger control account is"
+  },
+  {
+    "id": "q_acc_257830ed-350",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: opening capital is not provided, so closing capital cannot be determined",
+    "stemPreview": "The balance sheet of a sole trader shows a net profit of ₦80,000. If drawings were ₦20,000 and additional capital introduced was ₦10,000, wh"
+  },
+  {
+    "id": "q_acc_257bd7fa-aeb",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to branch data that is not present",
+    "stemPreview": "Using the branch data shown, the gross profit on branch sales (at 20% of selling price) is"
+  },
+  {
+    "id": "q_acc_25e680b1-23d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for prime cost not present",
+    "stemPreview": "Prime cost is"
+  },
+  {
+    "id": "q_acc_263c9930-27b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem does not state what is to be computed",
+    "stemPreview": "Kwamenah bought goods worth Le 50,000 from Doe and Sons Limited on the following terms: 3% trade discount: 10% cash discount. Kwamenah retur"
+  },
+  {
+    "id": "q_acc_26d7e3d9-f4e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "Commerce: portfolio analysis/business management question was in ACC.",
+    "stemPreview": "What is the strategy where management views business units as investments for profit?"
+  },
+  {
+    "id": "q_acc_26ee9c60-c32",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to trial balance that is not present",
+    "stemPreview": "The incorrect trial balance shown has errors because"
+  },
+  {
+    "id": "q_acc_27037333-2f9",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The balance at the end of the period is"
+  },
+  {
+    "id": "q_acc_27299ff1-703",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to balances that are not present",
+    "stemPreview": "Using the balances shown, total fixed assets are"
+  },
+  {
+    "id": "q_acc_273a39f8-e75",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to current account data that is not present",
+    "stemPreview": "In the current account data shown, interest on drawings is"
+  },
+  {
+    "id": "q_acc_27d5f837-c1d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table, the total liabilities of Ade Ventures are"
+  },
+  {
+    "id": "q_acc_280d8ace-22f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a machine whose data are not present",
+    "stemPreview": "Using the same machine, the net book value at the end of year 2 is"
+  },
+  {
+    "id": "q_acc_282ca4bc-4c5",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "Using the trial balance shown with closing stock of N180,000, net profit is"
+  },
+  {
+    "id": "q_acc_28b6bc21-c55",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record that is not present",
+    "stemPreview": "Using the stock record shown and FIFO, the cost of the 150 units issued on Jan 15 is"
+  },
+  {
+    "id": "q_acc_29a74b2e-987",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: income and expenditure data needed to compute total expenses is not provided",
+    "stemPreview": "Total expenses debited to Income and Expenditure Account for 2018 was"
+  },
+  {
+    "id": "q_acc_2a7506e1-507",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above whose data are not present",
+    "stemPreview": "In the case above, the amount charged to the profit and loss account is"
+  },
+  {
+    "id": "q_acc_2a914c99-358",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a commission received account that is not present",
+    "stemPreview": "Using the commission received account shown, the total commission for the period is"
+  },
+  {
+    "id": "q_acc_2b43ef5e-bfc",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, Ibrahim's capital at 31 December is"
+  },
+  {
+    "id": "q_acc_2b6caa4b-4de",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a prior case/stock record that is not present",
+    "stemPreview": "In the same case, if all 500 units were bought for N11,500, the cost of the 350 units sold under FIFO is"
+  },
+  {
+    "id": "q_acc_2c25effe-d2d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance and closing stock that are not present",
+    "stemPreview": "Using the trial balance and closing stock shown, net sales are"
+  },
+  {
+    "id": "q_acc_2d5a9b3c-49d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a capital account that is not present",
+    "stemPreview": "The capital account shown indicates that the owner brought into the business"
+  },
+  {
+    "id": "q_acc_2d9ad266-b35",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table shown, the effect of the undercast sales day book on draft profit is to"
+  },
+  {
+    "id": "q_acc_2db60c56-2fc",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, Chidi's share of profit (3:2) is"
+  },
+  {
+    "id": "q_acc_2dfed684-6d2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to trial balance that is not present",
+    "stemPreview": "Using the trial balance shown, net purchases are"
+  },
+  {
+    "id": "q_acc_2e18cc67-897",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to expenditure data that is not present",
+    "stemPreview": "Use the following information to answer the question The health department of Banjul Local Government incurred the following expenditure in "
+  },
+  {
+    "id": "q_acc_2e3aa19c-12d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer the question below"
+  },
+  {
+    "id": "q_acc_2e7f540b-323",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data from the previous question that is not present",
+    "stemPreview": "Using the data from the previous question, what is the value of fixed assets?"
+  },
+  {
+    "id": "q_acc_2ea5769b-877",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table, the capital of Ade Ventures is"
+  },
+  {
+    "id": "q_acc_2ec17d80-d49",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "Computer Studies: bits/byte data representation question was in ACC.",
+    "stemPreview": "Use the following information to answer the \n$\\begin{array}{c|c} July & 1 & \\text{cash in hand, N420, Cash at Bank} & N6,500 \\\\ & 2 & \\text{"
+  },
+  {
+    "id": "q_acc_2f1e729d-32f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem does not state what is to be computed",
+    "stemPreview": "Subscription owing $ 6,000 (31/12/2014); Subscription in advance $ 4,000 (31/12/2014); Cash received as subscription during the year was $ 8"
+  },
+  {
+    "id": "q_acc_2f7d9b48-468",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a purchases account that is not present",
+    "stemPreview": "Using the purchases account shown, the net purchases balance is"
+  },
+  {
+    "id": "q_acc_2fa62079-b02",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to statements i-iii that are not present",
+    "stemPreview": "Where there is provision for depreciation, fixed asset is shown in the balance sheet at"
+  },
+  {
+    "id": "q_acc_309565d5-408",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a purchases day book that is not present",
+    "stemPreview": "Using the purchases day book shown, the amount credited to Dangote Stores' account is"
+  },
+  {
+    "id": "q_acc_30af7b95-71f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "Using the trial balance shown, total expenses (wages and rent) are"
+  },
+  {
+    "id": "q_acc_3160ef62-44b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to closing stock items that are not present",
+    "stemPreview": "The total value of closing stock found by applying the lower of cost and NRV to each item separately is"
+  },
+  {
+    "id": "q_acc_32c1ffca-d31",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "If the errors in the trial balance shown are corrected, the correct debit total would be"
+  },
+  {
+    "id": "q_acc_3358b39c-a96",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a petty cash summary that is not present",
+    "stemPreview": "Using the petty cash summary shown, the amount needed to restore the imprest is"
+  },
+  {
+    "id": "q_acc_33ee140c-620",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer this question.\nWhat is the Gross Profit on percentage of sale?"
+  },
+  {
+    "id": "q_acc_355499fa-5e2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an extract that is not present",
+    "stemPreview": "Using the extract shown, the annual debenture interest is"
+  },
+  {
+    "id": "q_acc_3569a8cc-e6f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The cost of raw materials consumed is"
+  },
+  {
+    "id": "q_acc_359cc095-39b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, each venturer's share of profit is"
+  },
+  {
+    "id": "q_acc_35ab8fc6-aac",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stationery data/figures needed to determine balance sheet amount are not provided",
+    "stemPreview": "The stationery that would be shown in the Balance Sheet as at 31st December 2017 is"
+  },
+  {
+    "id": "q_acc_378b4930-f1f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The market value of goods produced is"
+  },
+  {
+    "id": "q_acc_37e5377c-ced",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no financial data provided to compute shareholders' fund",
+    "stemPreview": "Calculate the shareholders' fund."
+  },
+  {
+    "id": "q_acc_392c2db3-be2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to current account data that is not present",
+    "stemPreview": "Using the current account data shown, the total credits to Ola's current account (including the opening balance) are"
+  },
+  {
+    "id": "q_acc_396cd53e-232",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Calculate the balance in the bank statement"
+  },
+  {
+    "id": "q_acc_3a08e053-97b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to revenue table that is not present",
+    "stemPreview": "Using the revenue table shown, total state revenue is"
+  },
+  {
+    "id": "q_acc_3a13572b-fc5",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data for Ade and Bayo that is not present",
+    "stemPreview": "Using the data shown for Ade and Bayo, total expenses paid by both venturers are"
+  },
+  {
+    "id": "q_acc_3b6b530d-6ee",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an analytical petty cash book that is not present",
+    "stemPreview": "Using the analytical petty cash book shown, the total of the travel column is"
+  },
+  {
+    "id": "q_acc_3c2520af-d8e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to joint venture data that are not present",
+    "stemPreview": "Using the data shown, Chidi receives from the joint bank on closing"
+  },
+  {
+    "id": "q_acc_3cb889c9-bcf",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to branch data above that is not present",
+    "stemPreview": "If the branch above actually made gross profit of N230,000, the possible stock loss at selling price is"
+  },
+  {
+    "id": "q_acc_3cc6cc51-f73",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a branch current account that is not present",
+    "stemPreview": "Using the branch current account shown, total debits before balancing are"
+  },
+  {
+    "id": "q_acc_3d038660-026",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to ledger balances that are not present",
+    "stemPreview": "Using the same ledger balances, the total credit balances are"
+  },
+  {
+    "id": "q_acc_3df53552-e15",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, closing stocks of raw materials and work in progress together are"
+  },
+  {
+    "id": "q_acc_3f950bdb-e7c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to dividend and profit data that are not present",
+    "stemPreview": "If no profit is to be retained, proposed ordinary shares dividend is"
+  },
+  {
+    "id": "q_acc_3fd0dc3f-6d6",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a petty cash summary that is not present",
+    "stemPreview": "Using the petty cash summary shown, the balance in hand before reimbursement is"
+  },
+  {
+    "id": "q_acc_404290d2-d78",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to closing stock items that are not present",
+    "stemPreview": "Using the closing stock items shown, item B must be written down by"
+  },
+  {
+    "id": "q_acc_40a0bdc4-ebb",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spreadsheet extract that is not present",
+    "stemPreview": "In the spreadsheet extract shown, the formula to find the value of pens in D2 is"
+  },
+  {
+    "id": "q_acc_40abb345-9e7",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a returns inwards journal that is not present",
+    "stemPreview": "Using the returns inwards journal shown, Obi's account will be"
+  },
+  {
+    "id": "q_acc_413abfda-014",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to joint venture data that are not present",
+    "stemPreview": "Using the data shown for Ade and Bayo, total sales of the venture are"
+  },
+  {
+    "id": "q_acc_4204c816-bd1",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to partnership data that are not present",
+    "stemPreview": "Using the data shown, total interest on capital for both partners is"
+  },
+  {
+    "id": "q_acc_430e793f-6d9",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a revenue table that is not present",
+    "stemPreview": "Using the revenue table shown, internally generated revenue as a percentage of total revenue is"
+  },
+  {
+    "id": "q_acc_439fa5e7-e3f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, subscriptions in arrears at the year end are shown in the balance sheet as a"
+  },
+  {
+    "id": "q_acc_441127c8-547",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cash book debit side that is not present",
+    "stemPreview": "Using the cash book debit side shown, total bank receipts including the opening balance are"
+  },
+  {
+    "id": "q_acc_44133b05-25a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to apportionment data that is not present",
+    "stemPreview": "The lighting charge to be apportioned to Zema is"
+  },
+  {
+    "id": "q_acc_441fbd73-183",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "In the case above, the total share premium is"
+  },
+  {
+    "id": "q_acc_44289445-885",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to rent received account that is not present",
+    "stemPreview": "The rent received account shown is an example of a"
+  },
+  {
+    "id": "q_acc_444e4d4a-8e9",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Net profit for the above data is"
+  },
+  {
+    "id": "q_acc_4490515d-548",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an account that is not present",
+    "stemPreview": "Yusuf's account shown is kept in the"
+  },
+  {
+    "id": "q_acc_45220cdf-af7",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the commission scenario above that is not present",
+    "stemPreview": "If the commission above were 10% of profit before charging the commission, it would be"
+  },
+  {
+    "id": "q_acc_45487937-d94",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a receipts and payments account that is not present",
+    "stemPreview": "Using the receipts and payments account shown, the bar profit (no stocks) is"
+  },
+  {
+    "id": "q_acc_4616fa9a-016",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to financial data for Buba (Nig.) Plc that is not present",
+    "stemPreview": "The accounts of Buba (Nig.) Plc showed the following for the year ended December 31, 1993: The turnover of accounts receivable is"
+  },
+  {
+    "id": "q_acc_461e2afe-a5b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Using the data shown, Ibrahim's working capital at 31 December is"
+  },
+  {
+    "id": "q_acc_4714457c-a11",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a drawings account that is not present",
+    "stemPreview": "Using the drawings account shown, the total drawings for the period are"
+  },
+  {
+    "id": "q_acc_484bf06c-dd4",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "Commerce: factors for entrepreneurial success/business resources question was in ACC.",
+    "stemPreview": "Which of the following factors can make an entrepreneur successful?"
+  },
+  {
+    "id": "q_acc_49427e4b-4fe",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing data needed to compute the amount charged to profit and loss",
+    "stemPreview": "Determine how much to be charged to profit and loss account."
+  },
+  {
+    "id": "q_acc_4945ca02-5c8",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: several listed expenditure items have no amounts, so recurrent expenditure cannot be computed",
+    "stemPreview": "Use the following information to answer the question below\nNzemaman Local Government incurred the following expenditure in the year 2015. \nC"
+  },
+  {
+    "id": "q_acc_496ddb50-55a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cash book that is not present",
+    "stemPreview": "In the cash book debit side shown, Adamu's debt before discount was"
+  },
+  {
+    "id": "q_acc_49a8d7bf-a6b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to items shown that are not present",
+    "stemPreview": "If the cash book showed N100,000 Dr before the items shown, the adjusted cash book balance is"
+  },
+  {
+    "id": "q_acc_49ba2042-b80",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cash book that is not present",
+    "stemPreview": "Using the cash book debit side shown, the discount allowed for March is"
+  },
+  {
+    "id": "q_acc_4ba9fe15-767",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a branch current account that is not present",
+    "stemPreview": "In the branch current account shown, the branch net profit is"
+  },
+  {
+    "id": "q_acc_4c916648-7b2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the members and subscription data above that are not present",
+    "stemPreview": "If 190 of the 200 members above paid during the year, the arrears at the year end are"
+  },
+  {
+    "id": "q_acc_4c9fee0e-909",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for purchase consideration not present",
+    "stemPreview": "The purchase consideration was"
+  },
+  {
+    "id": "q_acc_4d2bf911-a1a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to company results that are not present",
+    "stemPreview": "Using the results shown, profit available to ordinary shareholders is"
+  },
+  {
+    "id": "q_acc_4d776eb7-3ef",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "What is the figure for purchases?"
+  },
+  {
+    "id": "q_acc_4e536a36-4ee",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a two-column summary that is not present",
+    "stemPreview": "Using the two-column summary shown, the closing bank position is"
+  },
+  {
+    "id": "q_acc_4ed95e41-68f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an example that is not present",
+    "stemPreview": "The contra entry in the example above is"
+  },
+  {
+    "id": "q_acc_4f2689db-d43",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no data provided to compute mark-up",
+    "stemPreview": "The mark-up is"
+  },
+  {
+    "id": "q_acc_502824a2-90f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the information to answer this question.\nWhat is the opening cash balance"
+  },
+  {
+    "id": "q_acc_508a8583-46d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to sales ledger information that is not present",
+    "stemPreview": "Using the sales ledger information shown, the total credit entries (excluding the balance c/d) are"
+  },
+  {
+    "id": "q_acc_51828809-64b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to same machine data that is not present",
+    "stemPreview": "Using the same machine, depreciation in year 2 is"
+  },
+  {
+    "id": "q_acc_52a1a09e-691",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a capital account that is not present",
+    "stemPreview": "Using the capital account shown, the closing capital is"
+  },
+  {
+    "id": "q_acc_5502000c-c8d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "In the trial balance with the missing capital shown, the debit balances add up to"
+  },
+  {
+    "id": "q_acc_5514e9ec-026",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no data provided to compute payment to creditors",
+    "stemPreview": "Payment to creditors is"
+  },
+  {
+    "id": "q_acc_55633d7e-7a4",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case that is not present",
+    "stemPreview": "In the case above, the factory profit is"
+  },
+  {
+    "id": "q_acc_55966888-5c3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to provision account that is not present",
+    "stemPreview": "Using the provision account shown, if the required provision at 31 December is N11,000, the profit and loss account will show"
+  },
+  {
+    "id": "q_acc_55ddab73-307",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Ola's account that is not present",
+    "stemPreview": "In Ola's account shown, the balance on the account is"
+  },
+  {
+    "id": "q_acc_579f2ea3-f2d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to cash account that is not present",
+    "stemPreview": "Using the cash account shown, the total payments are"
+  },
+  {
+    "id": "q_acc_58f0c56d-525",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a suspense account that is not present",
+    "stemPreview": "Using the suspense account shown, the original difference in the trial balance was"
+  },
+  {
+    "id": "q_acc_594ccb67-b5f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The total expenditure for the period is"
+  },
+  {
+    "id": "q_acc_5a743e11-98a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a customer account that is not present",
+    "stemPreview": "Using Chika's account shown, the balance brought down on 1 October is"
+  },
+  {
+    "id": "q_acc_5b25d09a-ca3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an account that is not shown",
+    "stemPreview": "Kunle's account shown"
+  },
+  {
+    "id": "q_acc_5b5ca5ff-f05",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing asset cost and depreciation data for the straight-line calculation",
+    "stemPreview": "Using the straight-line method, the depreciation of the asset in the first year was"
+  },
+  {
+    "id": "q_acc_5b6b97aa-e0d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: question prompt missing; only data table and options given",
+    "stemPreview": "Use the following Information to answer this question.\n<table class='tbn'><tbody><tr><td> Stock of finished goods: Jan 1stDec 31stStock of R"
+  },
+  {
+    "id": "q_acc_5b871963-9d8",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an error that is not present",
+    "stemPreview": "Correcting the drawings error above will"
+  },
+  {
+    "id": "q_acc_5bc5269c-33d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a suspense account that is not present",
+    "stemPreview": "Using the suspense account shown, the missing figure for 'Rent undercast' is"
+  },
+  {
+    "id": "q_acc_5c4a0486-223",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a machinery account that is not present",
+    "stemPreview": "Using the machinery account shown, the closing balance is"
+  },
+  {
+    "id": "q_acc_5cccef2a-7e1",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bank summary that is not present",
+    "stemPreview": "Using the bank summary shown, total payments out of the bank are"
+  },
+  {
+    "id": "q_acc_5cfc816c-576",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to transactions that are not present",
+    "stemPreview": "Use the following information to answer the question The following transactions relate to Osei Enterprises for the year ended 31st December "
+  },
+  {
+    "id": "q_acc_5d405fe6-a1a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spreadsheet extract that is not present",
+    "stemPreview": "Using the spreadsheet extract shown, the value of pens is"
+  },
+  {
+    "id": "q_acc_5d530e8b-830",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bank summary that is not present",
+    "stemPreview": "Using the bank summary shown, total receipts into the bank (excluding the opening balance) are"
+  },
+  {
+    "id": "q_acc_5f480309-503",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to tables that are not present",
+    "stemPreview": "Using both tables shown, total shared expenses apportioned to Department A are"
+  },
+  {
+    "id": "q_acc_5f66aabc-bf3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data for 1995 that is not present",
+    "stemPreview": "The amount of capital expenditure for 1995 was"
+  },
+  {
+    "id": "q_acc_60105427-c65",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: inventory purchase data needed for periodic weighted average is not provided",
+    "stemPreview": "Calculate the price per unit of closing stock using the periodic weighted method."
+  },
+  {
+    "id": "q_acc_606ac3f3-a5a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record that is not present",
+    "stemPreview": "Using the stock record shown, the total units issued in January are"
+  },
+  {
+    "id": "q_acc_6142509d-561",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record table that is not present",
+    "stemPreview": "Using the stock record shown and LIFO (perpetual), the cost of the 120 units issued on Jan 29 is"
+  },
+  {
+    "id": "q_acc_6214d594-2b1",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case whose data are not present",
+    "stemPreview": "In the same case under periodic weighted average, closing stock is"
+  },
+  {
+    "id": "q_acc_626470f7-607",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to schedule that is not present",
+    "stemPreview": "Using the schedule shown, depreciation in year 2 is"
+  },
+  {
+    "id": "q_acc_629f6cb6-0d4",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to bank account that is not present",
+    "stemPreview": "Using the bank account shown, the closing balance is"
+  },
+  {
+    "id": "q_acc_62ba28bc-277",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data for 1995 that is not present",
+    "stemPreview": "The amount of revenue expenditure for 1995 was"
+  },
+  {
+    "id": "q_acc_63e9f145-bed",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for bad debt provision not present",
+    "stemPreview": "The provision for bad debt is"
+  },
+  {
+    "id": "q_acc_64a6ea38-89b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Chika's account that is not present",
+    "stemPreview": "Using Chika's account shown, the total credits are"
+  },
+  {
+    "id": "q_acc_64f08b24-905",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to joint venture data that are not present",
+    "stemPreview": "Using the data shown for Chidi and Dele, the profit on the venture is"
+  },
+  {
+    "id": "q_acc_654c1f73-2f3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer the question below"
+  },
+  {
+    "id": "q_acc_65f086b2-5f3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to tables that are not present",
+    "stemPreview": "Using both tables shown, the total shared expenses are"
+  },
+  {
+    "id": "q_acc_67531911-9b5",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to cash account that is not present",
+    "stemPreview": "Using the cash account shown, the total receipts are"
+  },
+  {
+    "id": "q_acc_675976fe-29c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing departmental sales and cost data needed to compute cost of goods",
+    "stemPreview": "Expenses are to be shared in the ratio of sales.\nThe cost of goods for department B is"
+  },
+  {
+    "id": "q_acc_675d2276-d7b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Yusuf's account that is not present",
+    "stemPreview": "Using Yusuf's account shown, the balance owed to Yusuf at the end of October is"
+  },
+  {
+    "id": "q_acc_69411384-f74",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the case above that is not present",
+    "stemPreview": "In the case above, the closing finished goods stock shown in the balance sheet is"
+  },
+  {
+    "id": "q_acc_6a506c93-2aa",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to tables that are not present",
+    "stemPreview": "Using both tables shown, the net profit of Department B is"
+  },
+  {
+    "id": "q_acc_6aca206b-697",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a capital account that is not present",
+    "stemPreview": "Using the capital account shown, the total capital introduced is"
+  },
+  {
+    "id": "q_acc_6ace7925-b34",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a loss above whose data are not present",
+    "stemPreview": "If the loss above is shared 3:2, the venturer with the larger share bears"
+  },
+  {
+    "id": "q_acc_6b0ab8a8-8c7",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to manufacturing data that are not present",
+    "stemPreview": "Using the data shown, the cost of goods manufactured (production cost) is"
+  },
+  {
+    "id": "q_acc_6ba567f2-b73",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a wages account that is not present",
+    "stemPreview": "Using the wages account shown, the total wages for the quarter is"
+  },
+  {
+    "id": "q_acc_6c376ab2-786",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no cash book data provided to compute cash balance",
+    "stemPreview": "What is the cash balance?"
+  },
+  {
+    "id": "q_acc_6c4e8f3e-1c9",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing data needed to compute the amount charged to profit and loss",
+    "stemPreview": "The amount to be charged to the profit and loss account is"
+  },
+  {
+    "id": "q_acc_6c8e1dab-28a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, Ibrahim's capital at 1 January is"
+  },
+  {
+    "id": "q_acc_6c972276-15f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a depreciation schedule that is not present",
+    "stemPreview": "Using the schedule shown, depreciation in year 3 would be"
+  },
+  {
+    "id": "q_acc_6cd52e8e-e09",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a motor van account that is not present",
+    "stemPreview": "The motor van account shown was opened by the transaction"
+  },
+  {
+    "id": "q_acc_6d61d3a7-ef6",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to receipts and payments account that is not present",
+    "stemPreview": "Using the receipts and payments account shown, total receipts during the year (excluding the opening balance) are"
+  },
+  {
+    "id": "q_acc_6e46cedd-823",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an analytical petty cash book that is not present",
+    "stemPreview": "Using the analytical petty cash book shown, the balance before reimbursement is"
+  },
+  {
+    "id": "q_acc_6e5c8c9d-e5c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to balances that are not present",
+    "stemPreview": "Using the balances shown, working capital is"
+  },
+  {
+    "id": "q_acc_6f19571a-e26",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to partnership data that is not present",
+    "stemPreview": "Use the following information to answer the question below Ata. Bubu and Chikum were in partnership sharing profits and losses in proportion"
+  },
+  {
+    "id": "q_acc_6f287148-e27",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "In the trial balance shown, the item 'Stock 1 Jan' represents"
+  },
+  {
+    "id": "q_acc_6fa719fa-4f9",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to balances that are not present",
+    "stemPreview": "Using the balances shown, total current assets are"
+  },
+  {
+    "id": "q_acc_6fe0a467-0b4",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a rent account that is not present",
+    "stemPreview": "Using the rent account shown, if annual rent is N120,000, the amount accrued at 31 December is"
+  },
+  {
+    "id": "q_acc_702387e0-f61",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing asset cost and depreciation data for the reducing balance calculation",
+    "stemPreview": "Using the reducing balance method, the depreciation charged for year 2003 was"
+  },
+  {
+    "id": "q_acc_70bea6e0-d49",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an extract that is not present",
+    "stemPreview": "Using the extract shown, capital employed (equity plus debentures) is"
+  },
+  {
+    "id": "q_acc_71345707-642",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the imprest details above that are not present",
+    "stemPreview": "If the imprest above is N10,000, the balance in hand before reimbursement is"
+  },
+  {
+    "id": "q_acc_71392824-08e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer question below"
+  },
+  {
+    "id": "q_acc_7187be02-578",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to departmental data that are not present",
+    "stemPreview": "Using the data shown, the advertising apportioned to Department A is"
+  },
+  {
+    "id": "q_acc_7203019a-0b8",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for accumulated fund not present",
+    "stemPreview": "What is the accumulated fund?"
+  },
+  {
+    "id": "q_acc_72080bf3-823",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to figures that are not present",
+    "stemPreview": "Using the same figures, gross profit is"
+  },
+  {
+    "id": "q_acc_747d4b46-1f0",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record that is not present",
+    "stemPreview": "Using the stock record shown and LIFO (perpetual), closing stock is valued at"
+  },
+  {
+    "id": "q_acc_748e6518-999",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to returns inwards journal that is not present",
+    "stemPreview": "Using the returns inwards journal shown, the total is"
+  },
+  {
+    "id": "q_acc_74b3b9b6-ea7",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for liability not present",
+    "stemPreview": "The liability is"
+  },
+  {
+    "id": "q_acc_7536bfda-b2b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case that is not present",
+    "stemPreview": "In the case above, the loading is"
+  },
+  {
+    "id": "q_acc_758cae38-2ef",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, starting from the cash book balance, the balance as per bank statement is"
+  },
+  {
+    "id": "q_acc_76312fe7-15e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing electricity expense/accrual data needed for 2017 charge",
+    "stemPreview": "The electricity that would be charged to Profit and Loss Account for the year 2017 is"
+  },
+  {
+    "id": "q_acc_7654cb7a-2e0",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data from previous question that is not included",
+    "stemPreview": "Using the data from the previous question, what is the depreciation charged to department T?"
+  },
+  {
+    "id": "q_acc_76d942c0-317",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a suspense account that is not present",
+    "stemPreview": "Using the suspense account shown, the original trial balance difference was"
+  },
+  {
+    "id": "q_acc_774ad28b-573",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "Using the trial balance shown, the total of the credit column is"
+  },
+  {
+    "id": "q_acc_77f3faa2-8fb",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data in a previous question that is not present",
+    "stemPreview": "In the question above, if Partners X and Y share profits in the ratio 3:2, how much divisible profit does Partner X receive?"
+  },
+  {
+    "id": "q_acc_785815f8-8e7",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a provision for depreciation account that is not present",
+    "stemPreview": "Using the provision for depreciation account shown, the closing balance is"
+  },
+  {
+    "id": "q_acc_79950f95-5ef",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Miliki State data that is not present",
+    "stemPreview": "The following information was extracted from the books of Miliki State.\nCapital expenditure is"
+  },
+  {
+    "id": "q_acc_7a6bc22d-63f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above whose data are not present",
+    "stemPreview": "In the case above, the interest charged to the profit and loss account is"
+  },
+  {
+    "id": "q_acc_7ac829df-fcc",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to balances that are not present",
+    "stemPreview": "Using the balances shown, the bank loan is classified as a"
+  },
+  {
+    "id": "q_acc_7ad190d6-899",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: capital contributions of Tunde and Bola are not provided",
+    "stemPreview": "Tunde and Bola’s profit-sharing ratio based on capital contributions is"
+  },
+  {
+    "id": "q_acc_7b4f4490-26f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing share call data needed to compute the amount received on second call",
+    "stemPreview": "What would be the total amount received on second call?"
+  },
+  {
+    "id": "q_acc_7b937e34-b19",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "In the case above, the debtor's account is credited with"
+  },
+  {
+    "id": "q_acc_7c417d51-222",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to tables that are not present",
+    "stemPreview": "Using both tables shown, the advertising apportioned to Department B is"
+  },
+  {
+    "id": "q_acc_7e45d82e-342",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: materials/inventory data needed to compute cost of materials available is not provided",
+    "stemPreview": "What is the cost of materials available for use during the period?"
+  },
+  {
+    "id": "q_acc_7f608b98-b5c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no financial data provided to compute net current assets",
+    "stemPreview": "Determine the net current assets."
+  },
+  {
+    "id": "q_acc_7f7d7297-1e0",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to facts above whose data are not present",
+    "stemPreview": "Using the same facts, the amount recorded as discount allowed is"
+  },
+  {
+    "id": "q_acc_80799372-df7",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spreadsheet extract that is not present",
+    "stemPreview": "Using the spreadsheet extract shown, the total quantity of items is"
+  },
+  {
+    "id": "q_acc_8098a814-cb1",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record that is not present",
+    "stemPreview": "Using the stock record shown, the total cost of goods received in January is"
+  },
+  {
+    "id": "q_acc_80b00725-dfd",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spreadsheet extract that is not present",
+    "stemPreview": "Using the spreadsheet extract shown, the formula to total the values in column D (rows 2 to 4) is"
+  },
+  {
+    "id": "q_acc_80b7c972-789",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Bayo's account that is not present",
+    "stemPreview": "Using Bayo's account shown, the amount still owed to Bayo is"
+  },
+  {
+    "id": "q_acc_80bd1f4c-f35",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for accumulated fund not present",
+    "stemPreview": "The accumulated fund is"
+  },
+  {
+    "id": "q_acc_80eba26a-903",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to amswer the question that follows"
+  },
+  {
+    "id": "q_acc_8253c40a-7a4",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case that is not present",
+    "stemPreview": "In the case above, B's new share is"
+  },
+  {
+    "id": "q_acc_82af36d5-7ad",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a suspense account that is not present",
+    "stemPreview": "Using the suspense account shown, after the two corrections the suspense account balance is"
+  },
+  {
+    "id": "q_acc_82ea0bd7-30c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table shown, the effect of correcting rent debited to premises on draft profit is to"
+  },
+  {
+    "id": "q_acc_83d664d5-363",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to branch data that is not present",
+    "stemPreview": "Using the branch data shown, the expected closing stock at invoice price is"
+  },
+  {
+    "id": "q_acc_841c22f8-161",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to results that are not present",
+    "stemPreview": "Using the results shown, profit after tax is"
+  },
+  {
+    "id": "q_acc_8464d945-441",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an analytical petty cash book that is not present",
+    "stemPreview": "Using the analytical petty cash book shown, the amount needed to restore the imprest is"
+  },
+  {
+    "id": "q_acc_859ecbd1-372",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to joint venture data that is not present",
+    "stemPreview": "Using the data shown, total costs of the venture are"
+  },
+  {
+    "id": "q_acc_85f50bd0-32a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "Using the trial balance shown, total non-current (fixed) assets are"
+  },
+  {
+    "id": "q_acc_8604d5f6-911",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for capital not present",
+    "stemPreview": "The capital is"
+  },
+  {
+    "id": "q_acc_8780f80f-8aa",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a schedule that is not present",
+    "stemPreview": "Using the schedule shown, the closing net book value at the end of year 2 is"
+  },
+  {
+    "id": "q_acc_87d0d388-c3a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem does not state what is to be computed",
+    "stemPreview": "Use the following information to answeer questions below Kako Ltd bought a machine for D 1,200,000 on 1st January 2018. Depreciation was pro"
+  },
+  {
+    "id": "q_acc_88fcd561-631",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spreadsheet extract that is not present",
+    "stemPreview": "Using the spreadsheet extract shown, the value of files is"
+  },
+  {
+    "id": "q_acc_8957e65d-c4d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, the gross profit of Department A is"
+  },
+  {
+    "id": "q_acc_89a545ab-a5e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the information to answer this question.\nCalculate the subscriptions in the Income and expenditure account"
+  },
+  {
+    "id": "q_acc_8aa34dfe-e3f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Calculate the value of credit sales"
+  },
+  {
+    "id": "q_acc_8bd87d6c-156",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, subscriptions in advance at the year end are shown in the balance sheet as a"
+  },
+  {
+    "id": "q_acc_8c771276-aae",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above whose data are not present",
+    "stemPreview": "In the case above, the department's net result after apportioned costs is"
+  },
+  {
+    "id": "q_acc_8df0f752-f29",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for net profit not present",
+    "stemPreview": "What is the net profit?"
+  },
+  {
+    "id": "q_acc_8e0fbb79-108",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, Ngozi's interest on capital is"
+  },
+  {
+    "id": "q_acc_8e3e6abb-e64",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cash book credit side that is not present",
+    "stemPreview": "Using the cash book credit side shown, total cash payments are"
+  },
+  {
+    "id": "q_acc_8eb27804-1a2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to receipts and payments account that is not present",
+    "stemPreview": "In the receipts and payments account shown, the new equipment of N100,000 will appear in the income and expenditure account as"
+  },
+  {
+    "id": "q_acc_8f2563c4-71d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a partner above/data that is not present",
+    "stemPreview": "Under the Partnership Act default rule, the partner above (with no agreement on rate) would receive"
+  },
+  {
+    "id": "q_acc_8f84d8a5-659",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer the question"
+  },
+  {
+    "id": "q_acc_9089c88e-83d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to items that are not present",
+    "stemPreview": "Using the items shown, the total to be credited in the cash book is"
+  },
+  {
+    "id": "q_acc_91e6492e-b38",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an insurance account that is not present",
+    "stemPreview": "Using the insurance account shown, the insurance expense for the year is"
+  },
+  {
+    "id": "q_acc_91f6d6d4-a07",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to insurance account that is not present",
+    "stemPreview": "Using the insurance account shown, the amount prepaid at 31 December (for January to March of next year) is"
+  },
+  {
+    "id": "q_acc_920a8209-f67",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, the depreciation on shop fittings (no additions or disposals) is"
+  },
+  {
+    "id": "q_acc_9275e927-58a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no data provided to compute interest on drawings",
+    "stemPreview": "Interest on drawings amounted to"
+  },
+  {
+    "id": "q_acc_93a2fd94-f78",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "In the case above, the junior partner's total reward is"
+  },
+  {
+    "id": "q_acc_93daaade-dfd",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "Using the same case, A's total receipts from the venture are"
+  },
+  {
+    "id": "q_acc_94c02da3-a3d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table shown, the effect of posting the discount received on draft profit is to"
+  },
+  {
+    "id": "q_acc_94c78a09-eb2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to cash book transactions that are not present",
+    "stemPreview": "Use the following information to answer the question The following transactions were recorded in the cash book of Ibusah for the month of Fe"
+  },
+  {
+    "id": "q_acc_950577b8-18a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, Department B's share of floor area is"
+  },
+  {
+    "id": "q_acc_951443fc-e79",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to facts above whose data are not present",
+    "stemPreview": "Using the same facts, the amount credited to the sales account is"
+  },
+  {
+    "id": "q_acc_95280236-c54",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the fire details above that are not present",
+    "stemPreview": "If goods worth N10,000 were saved from the fire above, the stock loss claim is"
+  },
+  {
+    "id": "q_acc_959d22c9-07a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option A duplicates the stem; correct option text is missing",
+    "stemPreview": "The accounting entries for goods stolen in branch will be to debit"
+  },
+  {
+    "id": "q_acc_966c887f-350",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "If the errors in the trial balance shown are corrected, the correct credit total would be"
+  },
+  {
+    "id": "q_acc_9725d777-269",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing opening investment and fund balance data needed to compute ending fund balance",
+    "stemPreview": "If 1/3 of the investment is sold for ₦2,000 and ₦5,000 is realized from accounts receivable, what will be the ending fund balance?"
+  },
+  {
+    "id": "q_acc_977827e1-061",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The share premium account would be"
+  },
+  {
+    "id": "q_acc_97c9994f-158",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, starting from the bank statement balance, the balance as per cash book is"
+  },
+  {
+    "id": "q_acc_990d2df1-ab9",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to tables that are not present",
+    "stemPreview": "Using both tables shown, the canteen cost apportioned to Department A is"
+  },
+  {
+    "id": "q_acc_99abba16-1b9",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record table that is not present",
+    "stemPreview": "Using the stock record shown and weighted average, the average cost per unit after the Jan 8 receipt is"
+  },
+  {
+    "id": "q_acc_9a60bc22-356",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to department above that is not present",
+    "stemPreview": "If the department above is closed and the fixed costs of N70,000 remain, the total profit of the business will"
+  },
+  {
+    "id": "q_acc_9a9bae00-fe7",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to stock transactions in previous question that are not included",
+    "stemPreview": "Using the simple average method for the stock transactions in the previous question, what is the value of the closing stock?"
+  },
+  {
+    "id": "q_acc_9b357b16-7b2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, Department A's share of total sales is"
+  },
+  {
+    "id": "q_acc_9bbd1b4b-2f1",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the information to answer this question.\nThe figure ₦1000 represent what in the balance sheet."
+  },
+  {
+    "id": "q_acc_9c46eb67-28e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to transactions that are not present and does not state what to compute",
+    "stemPreview": "Use the following information to answer questions below Bola a grocer, keep petty cash on imprest system, the float being GH⊄ 8,000. These t"
+  },
+  {
+    "id": "q_acc_9c9240ac-4a6",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to branch data that are not present",
+    "stemPreview": "Using the branch data shown, the cost of goods sent to the branch is"
+  },
+  {
+    "id": "q_acc_9d3c2f04-cb4",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to sales ledger information that is not present",
+    "stemPreview": "Using the sales ledger information shown, the total of the debit side (before balancing) is"
+  },
+  {
+    "id": "q_acc_9dc3c7a7-945",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cash book that is not present",
+    "stemPreview": "Using the cash book credit side shown, the discount received is"
+  },
+  {
+    "id": "q_acc_9e349971-050",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: question prompt is missing after the branch data, so the required figure is not stated",
+    "stemPreview": "N \r\n \r\n \r\n \r\n Stock at branch 1st January at cost \n\n\r\n \r\n 400 \r\n \r\n \r\n \r\n Goods sent to branch at cost\n\n\r\n \r\n 8000 \r\n \r\n \r\n \r\n Returns to he"
+  },
+  {
+    "id": "q_acc_a165c29c-4f4",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "In the case above, net debtors shown in the balance sheet are"
+  },
+  {
+    "id": "q_acc_a17c3ae4-a5b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "Commerce: classification of occupation question was in ACC.",
+    "stemPreview": "Mrs. Okoro who lives in the riverine community of Rivers State makes her living through crabbing and fishing. This type of occupation is?"
+  },
+  {
+    "id": "q_acc_a1fd546d-644",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data for a trial balance that is not present",
+    "stemPreview": "What is the trial balance total for the above data?"
+  },
+  {
+    "id": "q_acc_a21af2d1-f28",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a loan account that is not present",
+    "stemPreview": "Using the loan account shown, the amount still owed to Unity Bank at the end of December is"
+  },
+  {
+    "id": "q_acc_a29c5b18-c65",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: bank reconciliation data needed for the calculation are not present",
+    "stemPreview": "Calculate the balance as per bank statement at the end of the year"
+  },
+  {
+    "id": "q_acc_a2a6464a-2c3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to dividend data that is not present",
+    "stemPreview": "The dividend per ordinary share for the year is"
+  },
+  {
+    "id": "q_acc_a2d737ea-801",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for goodwill calculation not present",
+    "stemPreview": "How much was paid for goodwill?"
+  },
+  {
+    "id": "q_acc_a39ebccc-145",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the case above that is not present",
+    "stemPreview": "In the case above, the insurance expense for the year (with no opening prepayment) is"
+  },
+  {
+    "id": "q_acc_a45d6147-eb2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to raw material stock data that is not present",
+    "stemPreview": "What is the closing stock of raw material?"
+  },
+  {
+    "id": "q_acc_a46f162f-8b8",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "In the same case under LIFO (periodic), closing stock is"
+  },
+  {
+    "id": "q_acc_a489c2a2-3e3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer the questions below"
+  },
+  {
+    "id": "q_acc_a5209a41-95c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table above that is not present",
+    "stemPreview": "What is the closing stock of raw material with reference to the table above?"
+  },
+  {
+    "id": "q_acc_a539584b-cea",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing debtors and discount data needed to compute the provision",
+    "stemPreview": "Determine the amount provided for discount allowed on debtors."
+  },
+  {
+    "id": "q_acc_a552b337-265",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing stock data needed to value closing stock under FIFO",
+    "stemPreview": "Using FIFO method, what is the value of the closing stock?"
+  },
+  {
+    "id": "q_acc_a55a77c4-97f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for gross profit not present",
+    "stemPreview": "The gross profit is"
+  },
+  {
+    "id": "q_acc_a5ab667a-647",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "Using the trial balance shown with closing stock of N180,000, total current assets are"
+  },
+  {
+    "id": "q_acc_a63f3401-dc0",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "Using the trial balance shown and a net profit of N240,000, closing capital is"
+  },
+  {
+    "id": "q_acc_a66830ec-da6",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a disposal account that is not present",
+    "stemPreview": "Using the disposal account shown, the profit or loss on disposal is"
+  },
+  {
+    "id": "q_acc_a7e43653-a66",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a petty cash summary that is not present",
+    "stemPreview": "Using the petty cash summary shown, the total spent is"
+  },
+  {
+    "id": "q_acc_a89404b3-ab0",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer this question."
+  },
+  {
+    "id": "q_acc_a8e9c08a-b2e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for sundry expenses not present",
+    "stemPreview": "How much is sundry expenses?"
+  },
+  {
+    "id": "q_acc_a968c6e4-f33",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem does not state what is to be computed",
+    "stemPreview": "Tei Ltd offered 1,560 units of magazines at N60 each. Trade discount is 10% and cash discount is 10% within 30 days and 5% within 60 days."
+  },
+  {
+    "id": "q_acc_a9bcb8e1-f1e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Chika's account that is not present",
+    "stemPreview": "Using Chika's account shown, the total debits are"
+  },
+  {
+    "id": "q_acc_ab08459e-0a5",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no trial balance data provided",
+    "stemPreview": "Determine the total of the trial balance."
+  },
+  {
+    "id": "q_acc_abe06871-380",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sales day book that is not present",
+    "stemPreview": "Using the sales day book shown, the total is posted to the"
+  },
+  {
+    "id": "q_acc_abeea5d2-3d6",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a rent account that is not present",
+    "stemPreview": "Using the rent account shown, the rent expense charged to the business for the quarter is"
+  },
+  {
+    "id": "q_acc_ac1da02b-cb7",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Rent expenses for the year 2005 is"
+  },
+  {
+    "id": "q_acc_add80981-3d4",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data for Tayo Enterprises that is not present",
+    "stemPreview": "Purchases for Tayo Enterprises with above data are"
+  },
+  {
+    "id": "q_acc_aea123d0-140",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer questions below"
+  },
+  {
+    "id": "q_acc_aea94746-e62",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to bar data that is not present",
+    "stemPreview": "Using the bar data shown, the cost of bar sales is"
+  },
+  {
+    "id": "q_acc_aedc265c-4af",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table, the total assets of Ade Ventures are"
+  },
+  {
+    "id": "q_acc_af65e8c7-123",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "In the case above, closing stock of finished goods is valued at"
+  },
+  {
+    "id": "q_acc_b076eb71-23b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, the department with the higher gross profit margin is"
+  },
+  {
+    "id": "q_acc_b0c93205-27f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Find the salary charged to Zera product."
+  },
+  {
+    "id": "q_acc_b0ec6da4-566",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to departmental data that are not present",
+    "stemPreview": "Using the data shown, the total gross profit of the supermarket is"
+  },
+  {
+    "id": "q_acc_b10f50d5-aea",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of adjustments that is not present",
+    "stemPreview": "Using the table shown, the total current liabilities arising from the adjustments is"
+  },
+  {
+    "id": "q_acc_b17bb926-fac",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to facts that are not present",
+    "stemPreview": "Using the same facts, B's share is"
+  },
+  {
+    "id": "q_acc_b1a9a709-285",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to items that are not present",
+    "stemPreview": "Using the items shown, the amount to be debited in the cash book is"
+  },
+  {
+    "id": "q_acc_b1e61e88-5ba",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for cost of goods manufactured not present",
+    "stemPreview": "Cost of goods manufactured is"
+  },
+  {
+    "id": "q_acc_b1ece01d-2cf",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to bar data that are not present",
+    "stemPreview": "Using the bar data shown, the bar profit after barman's wages is"
+  },
+  {
+    "id": "q_acc_b254eea7-f64",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to tables that are not present",
+    "stemPreview": "Using both tables shown, the net profit of Department A is"
+  },
+  {
+    "id": "q_acc_b26d8415-4cc",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to sales ledger information that is not present",
+    "stemPreview": "Using the sales ledger information shown, the closing balance of the sales ledger control account is"
+  },
+  {
+    "id": "q_acc_b350cb22-bdc",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bank summary that is not present",
+    "stemPreview": "In the bank summary shown, the drawings of N60,000 are"
+  },
+  {
+    "id": "q_acc_b353227e-3b9",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to closing stock items that are not present",
+    "stemPreview": "Using the closing stock items shown, the value of stock at the lower of cost and NRV (item by item) is"
+  },
+  {
+    "id": "q_acc_b3ae8f53-02c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing data needed to calculate the closing stock figure",
+    "stemPreview": "Calculate the stock figure to be included in the balance sheet at the year end."
+  },
+  {
+    "id": "q_acc_b4336303-ec8",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "Using the trial balance shown, the capital (the balancing figure) is"
+  },
+  {
+    "id": "q_acc_b60655c7-951",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for net sales not present",
+    "stemPreview": "The net sales is"
+  },
+  {
+    "id": "q_acc_b6405c36-ff1",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: machine cost and depreciation data needed to compute net book value are not provided",
+    "stemPreview": "The net book value of the machine as at 31st December 2017 was"
+  },
+  {
+    "id": "q_acc_b6500db3-8d2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The net book value at the time of sale was"
+  },
+  {
+    "id": "q_acc_b6b83344-a0a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "Using the trial balance shown with closing stock of N180,000, working capital is"
+  },
+  {
+    "id": "q_acc_b6da874d-057",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Capital expenditure for the year was"
+  },
+  {
+    "id": "q_acc_b7129b00-6c7",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Miliki State data that is not present",
+    "stemPreview": "The following information was extracted from the books of Miliki State.\nRecurrent expenditure is"
+  },
+  {
+    "id": "q_acc_b8ad5b99-94b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an example that is not present",
+    "stemPreview": "In the same example, liabilities are"
+  },
+  {
+    "id": "q_acc_b9b5c641-bdc",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer this question.\nCalculate the net profit on percentage of expenses."
+  },
+  {
+    "id": "q_acc_bba65c61-bc9",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a returns inwards journal that is not present",
+    "stemPreview": "In the returns inwards journal shown, CN11 and CN12 refer to"
+  },
+  {
+    "id": "q_acc_bba667e2-07c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, Ade's total entitlement (costs paid + profit share) is"
+  },
+  {
+    "id": "q_acc_bcb56338-b77",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sales day book that is not present",
+    "stemPreview": "Using the sales day book shown, the total credit sales for May are"
+  },
+  {
+    "id": "q_acc_bcd17391-3c3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: numerical data/table for net working capital not present",
+    "stemPreview": "What is the net working capital?"
+  },
+  {
+    "id": "q_acc_bd7676be-cec",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cash book credit side that is not present",
+    "stemPreview": "Using the cash book credit side shown, total bank payments are"
+  },
+  {
+    "id": "q_acc_bdea6f26-70d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to asset disposal data that is not present",
+    "stemPreview": "The asset disposal account at the end fo the third year is"
+  },
+  {
+    "id": "q_acc_beaf4f37-0b0",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no financial data provided to compute the surplus",
+    "stemPreview": "The surplus for the year 2018 was"
+  },
+  {
+    "id": "q_acc_bfd24441-0ef",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, Ade holds sales proceeds of N520,000 against his entitlement of N530,000. Settlement requires"
+  },
+  {
+    "id": "q_acc_bfe6a8a9-aa8",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Determine the capital of the business"
+  },
+  {
+    "id": "q_acc_c080f149-827",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for profit on sale not present",
+    "stemPreview": "The prof it on sale was"
+  },
+  {
+    "id": "q_acc_c08a38c5-56d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a vote summary that is not present",
+    "stemPreview": "Using the vote summary shown, the total approved estimate is"
+  },
+  {
+    "id": "q_acc_c0cdbef2-d11",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing depreciation data needed to compute the yearly amount",
+    "stemPreview": "The yearly depreciation using the straight line method would be"
+  },
+  {
+    "id": "q_acc_c0ee6ef3-2e8",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "What is the adjusted cash book balance?"
+  },
+  {
+    "id": "q_acc_c0f37a6c-409",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, the total interest on drawings is"
+  },
+  {
+    "id": "q_acc_c137d201-54c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a receipts and payments account that is not present",
+    "stemPreview": "Using the receipts and payments account shown, the closing cash balance is"
+  },
+  {
+    "id": "q_acc_c1cf3a1f-3fd",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a two-column summary that is not present",
+    "stemPreview": "Using the two-column summary shown, the closing cash balance is"
+  },
+  {
+    "id": "q_acc_c1dfb03b-232",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to purchases ledger information that is not present",
+    "stemPreview": "Using the purchases ledger information shown, the total debit entries (excluding the balance c/d) are"
+  },
+  {
+    "id": "q_acc_c297ffd7-1e5",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer this question.\nWhat was the gross profit?"
+  },
+  {
+    "id": "q_acc_c2d47905-bb8",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record that is not present",
+    "stemPreview": "Using the stock record shown and FIFO, the units in stock after the Jan 15 issue are"
+  },
+  {
+    "id": "q_acc_c2e160e1-729",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The amount of recurrent expenditure was"
+  },
+  {
+    "id": "q_acc_c41ddce3-787",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing stock data needed to value closing stock under simple average",
+    "stemPreview": "What is the value of closing stock using simple average?"
+  },
+  {
+    "id": "q_acc_c44477e8-bdf",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to branch data that is not present",
+    "stemPreview": "Using the branch data shown, the closing stock at cost is"
+  },
+  {
+    "id": "q_acc_c44b7bc4-449",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table shown, the total current assets arising from accruals and prepayments is"
+  },
+  {
+    "id": "q_acc_c47731a7-399",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing asset cost and depreciation data for the reducing balance calculation",
+    "stemPreview": "Using the reducing balance method, the depreciation charged for year 2002 was"
+  },
+  {
+    "id": "q_acc_c49d9b0a-d49",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data for the Cosmetics Department that is not present",
+    "stemPreview": "The cost of sales for Cosmetics Department was"
+  },
+  {
+    "id": "q_acc_c55ad5a4-b34",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer the question below"
+  },
+  {
+    "id": "q_acc_c66afe2c-816",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spreadsheet extract that is not present",
+    "stemPreview": "Using the spreadsheet extract shown, the value of paper is"
+  },
+  {
+    "id": "q_acc_c6b3e27f-df6",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for mark-up not present",
+    "stemPreview": "The mark-up is"
+  },
+  {
+    "id": "q_acc_c6c23475-e10",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to trial balance that is not present",
+    "stemPreview": "Using the trial balance shown, total expenses in the profit and loss account (wages, rent, carriage outwards, general) are"
+  },
+  {
+    "id": "q_acc_c721e53e-6c6",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: options are accounting concepts unrelated to the nominal ledger account stem",
+    "stemPreview": "Which of the following accounts are found in the nominal ledger?\nI. Advertising\nll.Motor repairs\nlll. Additions to the motor vehicle"
+  },
+  {
+    "id": "q_acc_c7973686-509",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem does not state what is to be computed",
+    "stemPreview": "Use the following information to answer this question. GH¢ Trade creditors 1/1/2022 35,000 Payment to suppliers in 2022 30,000 Discounts rec"
+  },
+  {
+    "id": "q_acc_c8d0fa5b-8d3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the information to answer questions below"
+  },
+  {
+    "id": "q_acc_c9174445-e6c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, the capital ratio of Musa to Ngozi is"
+  },
+  {
+    "id": "q_acc_c9583ac8-113",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The balance as per bank statement is"
+  },
+  {
+    "id": "q_acc_c996f540-8af",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to departmental tables that are not present",
+    "stemPreview": "Using both tables shown, the total net profit of the supermarket is"
+  },
+  {
+    "id": "q_acc_ca0b339a-b20",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem does not state what is to be computed",
+    "stemPreview": "Use the following information to answer this question. The margin for a business is 2/5 and the cost of sales is $ 120,000."
+  },
+  {
+    "id": "q_acc_cb814997-625",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an extract that is not present",
+    "stemPreview": "Using the extract shown, total equity (shareholders' funds) is"
+  },
+  {
+    "id": "q_acc_cbb64be7-d4f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an extract that is not present",
+    "stemPreview": "Using the extract shown, total share capital (ordinary and preference) issued is"
+  },
+  {
+    "id": "q_acc_cc2c8db1-79d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a vote summary that is not present",
+    "stemPreview": "Using the vote summary shown, total actual expenditure is"
+  },
+  {
+    "id": "q_acc_ccfb3834-c7c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to results that are not present",
+    "stemPreview": "Using the results shown, earnings per share is"
+  },
+  {
+    "id": "q_acc_cdaf513e-bef",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to earlier asset data that is not present",
+    "stemPreview": "If the scrap value is now N15, 000, what will be the yearly depreciation using straight line method?"
+  },
+  {
+    "id": "q_acc_ce35ff25-3df",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stock purchase data needed for periodic simple average is not provided",
+    "stemPreview": "Using the periodic simple average method, the cost per unit is"
+  },
+  {
+    "id": "q_acc_ce5f8608-d87",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to current account data that is not present",
+    "stemPreview": "Using the current account data shown, Ola's total debits are"
+  },
+  {
+    "id": "q_acc_ceca3bc0-a63",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Cost of raw materials consumed is"
+  },
+  {
+    "id": "q_acc_cf7a9fea-61c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for working capital not present",
+    "stemPreview": "Determine the working capital."
+  },
+  {
+    "id": "q_acc_cfba97c4-fcd",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the information below to answer the question that follows"
+  },
+  {
+    "id": "q_acc_cfc97c5f-8a3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: fixed cost data needed for the calculation are not present",
+    "stemPreview": "If output rises to 20,000 units, the fixed cost per unit falls to"
+  },
+  {
+    "id": "q_acc_cfd5f875-aab",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Using the data shown, prime cost is"
+  },
+  {
+    "id": "q_acc_d14fd304-976",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to departmental tables that are not present",
+    "stemPreview": "Using both tables shown, the rent apportioned to Department A is"
+  },
+  {
+    "id": "q_acc_d196393d-f84",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an account that is not present",
+    "stemPreview": "The rent received account shown has a"
+  },
+  {
+    "id": "q_acc_d1fa4407-04c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem does not state what is to be computed",
+    "stemPreview": "Use the following information to answer questions below Teteh and Kukuma are in partnership with capital balances of #300,000 and #200,000 r"
+  },
+  {
+    "id": "q_acc_d3b81660-541",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record that is not present",
+    "stemPreview": "Using the stock record shown, the closing stock quantity at 31 January is"
+  },
+  {
+    "id": "q_acc_d527e996-fe3",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "If actual closing stock in the case above is found to be N55,000, the stock lost or stolen is"
+  },
+  {
+    "id": "q_acc_d636d56c-51a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "The balance of profit and loss account will be"
+  },
+  {
+    "id": "q_acc_d74b6604-474",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an asset whose data are not present",
+    "stemPreview": "Using the same asset, year 2 depreciation by sum of the years' digits is"
+  },
+  {
+    "id": "q_acc_d77f14e2-20a",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "The value of goods sent to branch is"
+  },
+  {
+    "id": "q_acc_d7a74444-03f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to dividend and profit data that are not present",
+    "stemPreview": "If no profit is to be retained, proposed preference shares dividend is"
+  },
+  {
+    "id": "q_acc_d8c00d4c-93e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: receipts and payments data needed for the calculation are not present",
+    "stemPreview": "Calculate the total figure for the receipts and payments account."
+  },
+  {
+    "id": "q_acc_da413d72-691",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for gross profit not present",
+    "stemPreview": "Determine the gross profit"
+  },
+  {
+    "id": "q_acc_da7ae88f-bef",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that are not present",
+    "stemPreview": "Using the data shown, Bayo's entitlement is"
+  },
+  {
+    "id": "q_acc_da7b0700-9cf",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for goodwill calculation not present",
+    "stemPreview": "The amount of goodwill was"
+  },
+  {
+    "id": "q_acc_daf1c9dc-f81",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, if Ibrahim also introduced additional capital of N30,000 (with drawings N60,000), his profit is"
+  },
+  {
+    "id": "q_acc_db03b5d7-845",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an extract that is not present",
+    "stemPreview": "Using the extract shown, the 8% debentures are classified as"
+  },
+  {
+    "id": "q_acc_db9e9324-2fa",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cash book that is not present",
+    "stemPreview": "Using both sides of the March cash book shown, the closing bank balance is"
+  },
+  {
+    "id": "q_acc_dbb26338-62c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cash account that is not present",
+    "stemPreview": "Using the cash account shown, the balance carried down is"
+  },
+  {
+    "id": "q_acc_dc55fe7f-074",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "Dept A in the case above has sales of N400,000. Gross profit is"
+  },
+  {
+    "id": "q_acc_dc9f31bf-cf2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "In the data shown, royalties paid are classified as a"
+  },
+  {
+    "id": "q_acc_dce07750-2d2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to inventory data that is not present",
+    "stemPreview": "Determine the amount for the beginning inventory"
+  },
+  {
+    "id": "q_acc_dee50cc4-5c7",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trial balance that is not present",
+    "stemPreview": "Using the trial balance shown with closing stock of N180,000, gross profit is"
+  },
+  {
+    "id": "q_acc_df09d0ec-417",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record table that is not present",
+    "stemPreview": "Using the stock record shown and LIFO (perpetual), the cost of the 150 units issued on Jan 15 is"
+  },
+  {
+    "id": "q_acc_df537601-2b1",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no financial data provided to compute opening capital",
+    "stemPreview": "What is the capital at the start?"
+  },
+  {
+    "id": "q_acc_e0de4b94-94d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "In the case above, A's capital is debited with"
+  },
+  {
+    "id": "q_acc_e1603bd4-2e1",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an invoice that is not present",
+    "stemPreview": "Using the invoice shown, the amount recorded in the sales day book is"
+  },
+  {
+    "id": "q_acc_e38ff82c-5f0",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Ola's account that is not present",
+    "stemPreview": "Using Ola's account shown, Ola still owes the business"
+  },
+  {
+    "id": "q_acc_e417ff67-c4b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cash book that is not present",
+    "stemPreview": "In the cash book credit side shown, the amount owed to Ezra before settlement was"
+  },
+  {
+    "id": "q_acc_e523104b-281",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer the questions"
+  },
+  {
+    "id": "q_acc_e56c7a9c-d4c",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spreadsheet extract that is not present",
+    "stemPreview": "Using the spreadsheet extract shown, the total value of all items is"
+  },
+  {
+    "id": "q_acc_e5798ca2-eef",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, total factory overheads are"
+  },
+  {
+    "id": "q_acc_e80f4727-cb2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing asset cost and depreciation data for the straight-line calculation",
+    "stemPreview": "Using the straight line method, the depreciation charged for year 2002 was"
+  },
+  {
+    "id": "q_acc_e8339975-f42",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a petty cash book that is not present",
+    "stemPreview": "Using the analytical petty cash book shown, the total expenditure is"
+  },
+  {
+    "id": "q_acc_e8f90f01-aac",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "In the case above, net profit before correction was"
+  },
+  {
+    "id": "q_acc_e901fdca-4d5",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to branch data that is not present",
+    "stemPreview": "Using the branch data shown, the opening stock at cost is"
+  },
+  {
+    "id": "q_acc_ecc96f4b-5e8",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to trial balance extract that is not present",
+    "stemPreview": "Using the trial balance extract shown, net sales are"
+  },
+  {
+    "id": "q_acc_ece0d9be-102",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use of following information to answer questions below"
+  },
+  {
+    "id": "q_acc_ee03188d-039",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cash book that is not present",
+    "stemPreview": "Using both sides of the March cash book shown, the closing cash balance is"
+  },
+  {
+    "id": "q_acc_ee26c449-396",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to departmental data that are not present",
+    "stemPreview": "Using the data shown, the gross profit percentage of Department A is"
+  },
+  {
+    "id": "q_acc_ef8ec0cb-2f7",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to same facts that are not present",
+    "stemPreview": "Using the same facts, the discount allowed is"
+  },
+  {
+    "id": "q_acc_efb81120-343",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bank summary that is not present",
+    "stemPreview": "Using the bank summary shown, Ronke's closing bank balance is"
+  },
+  {
+    "id": "q_acc_f0a36dd1-461",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stock record that is not present",
+    "stemPreview": "Using the stock record shown, opening stock plus receipts at cost total"
+  },
+  {
+    "id": "q_acc_f1926038-15f",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to joint venture data that are not present",
+    "stemPreview": "Using the data shown, Dele receives from the joint bank on closing"
+  },
+  {
+    "id": "q_acc_f21e73f3-4e1",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Use the information in the table to answer the question.\nDetermine the current liabilities."
+  },
+  {
+    "id": "q_acc_f2583a2f-845",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for prime cost not present",
+    "stemPreview": "The prime cost is"
+  },
+  {
+    "id": "q_acc_f27c6efc-791",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to balances that are not present",
+    "stemPreview": "Using the balances shown, capital employed (fixed assets + working capital) is"
+  },
+  {
+    "id": "q_acc_f35680a7-ada",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table shown, the bad debt of N7,000 will"
+  },
+  {
+    "id": "q_acc_f3d1249b-bc0",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a case above that is not present",
+    "stemPreview": "For the tenant in the case above, the N10,000 is"
+  },
+  {
+    "id": "q_acc_f3f34200-8a2",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an extract that is not present",
+    "stemPreview": "Using the extract shown, the annual preference dividend is"
+  },
+  {
+    "id": "q_acc_f4d8905f-dd9",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, if net profit is N400,000, the residual profit to be shared is"
+  },
+  {
+    "id": "q_acc_f5802db0-d7e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table shown, the corrected net profit is"
+  },
+  {
+    "id": "q_acc_f68d710d-365",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a purchases day book that is not present",
+    "stemPreview": "Using the purchases day book shown, the total credit purchases for July are"
+  },
+  {
+    "id": "q_acc_f6a2ac35-9bc",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to branch data that is not present",
+    "stemPreview": "Using the branch data shown, the loading on goods sent is"
+  },
+  {
+    "id": "q_acc_f8397100-d6e",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: subscription data needed to compute I&E amount is not provided",
+    "stemPreview": "Subscriptions credited to Income and Expenditure Account for 2018 was"
+  },
+  {
+    "id": "q_acc_f922272c-d38",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the case above that is not present",
+    "stemPreview": "In the case above, if the computer is left in purchases, gross profit will be"
+  },
+  {
+    "id": "q_acc_fb586162-395",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a disposal account that is not present",
+    "stemPreview": "Using the disposal account shown, the net book value of the machine at disposal was"
+  },
+  {
+    "id": "q_acc_fcd82a35-c24",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a motor van account that is not present",
+    "stemPreview": "The corresponding (double) entry for the motor van account shown is in the"
+  },
+  {
+    "id": "q_acc_fe0afa32-ffd",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to balances that are not present",
+    "stemPreview": "Using the balances shown, the capital (net assets) is"
+  },
+  {
+    "id": "q_acc_fe67afae-853",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to disposal data that is not present",
+    "stemPreview": "Accumulated depreciation at the time of sale was"
+  },
+  {
+    "id": "q_acc_fe760f89-b96",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data that is not present",
+    "stemPreview": "Using the data shown, Dele's share of profit is"
+  },
+  {
+    "id": "q_acc_fe8f94e9-a4b",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing depreciation data needed to compute the asset value",
+    "stemPreview": "What was the asset value at the beginning of the third year?"
+  },
+  {
+    "id": "q_acc_fed6d9eb-f0d",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing net assets data needed to determine purchase price",
+    "stemPreview": "If the business is purchased at a price including goodwill of N20,000, what must have been the purchase price?"
+  },
+  {
+    "id": "q_acc_ffd766b7-715",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to information that is not present",
+    "stemPreview": "Use the following information to answer the question that follows"
+  },
+  {
+    "id": "q_acc_ffd8bbf2-4a6",
+    "currentSubjectCode": "ACC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an error above that is not present",
+    "stemPreview": "To correct the error above, the journal entry is"
+  },
+  {
     "id": "q_agr_00829984-36c",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
