@@ -15015,11 +15015,452 @@
     "stemPreview": "KPKC Ltd bought 60 packs of beverages at # 150 each and sold them at a 20% mark-up"
   },
   {
+    "id": "q_mth_00772040-eb6",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an isosceles triangle diagram that is not present and side labels are garbled",
+    "stemPreview": "Find the value of $x$ in this triangle: <polygon points='10,90 90,90 50,20' stroke='white' fill='none'/><text x='45' y='95'>10</text><text x"
+  },
+  {
+    "id": "q_mth_020937bf-8f5",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to point S/diagram not present, so ∠PRS is undefined",
+    "stemPreview": "In triangle PQR, ∠RPS = 50°, ∠RPQ = 30°, PQ = QR. Find ∠PRS."
+  },
+  {
+    "id": "q_mth_02ef33c3-91b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows the shoe sizes of $35$ pupils. What is the modal shoe size?"
+  },
+  {
+    "id": "q_mth_034359c7-2e3",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram/graph that is not present",
+    "stemPreview": "If the diagram is the graph of y = x<sup style='font-size: smaller;'>2</sup>, the shaded area is"
+  },
+  {
+    "id": "q_mth_0412c498-5ad",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of books read that is not present",
+    "stemPreview": "The table shows the number of books read by pupils in a month. How many pupils read more than $3$ books?"
+  },
+  {
+    "id": "q_mth_041dcf19-3de",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cone diagram that is not present",
+    "stemPreview": "Find the volume of the cone shown. (Take π = 22/7)"
+  },
+  {
+    "id": "q_mth_044bf0cd-e8e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circle diagram that is not present (radius not given)",
+    "stemPreview": "Find the circumference of the circle shown. (Take $\\pi = \\frac{22}{7}$.)"
+  },
+  {
+    "id": "q_mth_059d29d7-df4",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a shaded sector diagram that is not present",
+    "stemPreview": "Find the area of the shaded sector. (Take $\\pi = \\frac{22}{7}$.)"
+  },
+  {
+    "id": "q_mth_05f4aed5-619",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, find the total of all the bars."
+  },
+  {
+    "id": "q_mth_07105b4f-227",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure and angle x that are not defined",
+    "stemPreview": "Given the quadrilateral RSTO inscribed in the circle with O as centre. Find the size angle x and given RST = 60<sup style='font-size: smalle"
+  },
+  {
+    "id": "q_mth_074453a0-e1e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart of rice sales, on how many days were more than $20$ bags sold?"
+  },
+  {
+    "id": "q_mth_07784f02-bed",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to construction sketches that are not present",
+    "stemPreview": "Which of the sketches above gives a correct method for constructed an angle of 120<sup style='font-size: smaller;'>o</sup> at the point P?"
+  },
+  {
+    "id": "q_mth_07dd3004-166",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "The histogram shows the distribution of marks. How many observations are there altogether?"
+  },
+  {
+    "id": "q_mth_083d6f29-6c3",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of parallel lines that is not present",
+    "stemPreview": "The two lines are parallel. Find $x$."
+  },
+  {
+    "id": "q_mth_08763698-996",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive, how many candidates scored between $20$ and $40$?"
+  },
+  {
+    "id": "q_mth_08d8a038-20a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cuboid diagram that is not present",
+    "stemPreview": "Find the length of the diagonal of the cuboid shown."
+  },
+  {
+    "id": "q_mth_0991c474-fc5",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem incomplete/ambiguous",
+    "stemPreview": "The formula Q = 1.5 + 0.5n gives the cost Q(in Naira)of feeding n people one additional person"
+  },
+  {
+    "id": "q_mth_0a3a2379-ab7",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a triangle diagram above that is not present",
+    "stemPreview": "If the area of $\\bigtriangleup$PQR above is 12$\\sqrt{3}$cm2, find the value of q?"
+  },
+  {
+    "id": "q_mth_0a3c1adb-d96",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure and angle value that are not present",
+    "stemPreview": "TQ is tangent to circle XYTR, < YXT = 32<sup style='font-size: smaller;'>o</sup>, RTQ = 40<sup style='font-size: smaller;'>o</sup>. fIND < Y"
+  },
+  {
+    "id": "q_mth_0b457b51-994",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: correct value ±√270 is not among the options",
+    "stemPreview": "If a + b = 16 and 2ab = -7, find all possible values of a - b."
+  },
+  {
+    "id": "q_mth_0c2ddf81-f18",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem incomplete; the condition on p is missing",
+    "stemPreview": "Find the values of p for which the equation x2 - (p - 2)x + 2p + 1 = 0"
+  },
+  {
+    "id": "q_mth_0cd5a124-293",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bead distribution table that is not present",
+    "stemPreview": "The distribution of colours of beads in a bowl is given above. What is the probability that a bead selected at random will be blue or white?"
+  },
+  {
+    "id": "q_mth_0d6252f8-b66",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: only three of the four quadrilateral angles are given",
+    "stemPreview": "The interior angles of a quadrilateral are (x + 15)o, (2x - 45)o and (x + 10)o. Find the value of the least interior angle."
+  },
+  {
+    "id": "q_mth_0d6cd53f-509",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a tree diagram that is not present",
+    "stemPreview": "The tree diagram shows the chance of rain and of a student being late. Find the probability that the student is late."
+  },
+  {
+    "id": "q_mth_0ece36b5-b60",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows the scores of students. Which is the modal class?"
+  },
+  {
+    "id": "q_mth_0f2b3f4a-e25",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, in what percentage of matches did the team fail to score?"
+  },
+  {
+    "id": "q_mth_0f300771-053",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: equation stem is incomplete (left-hand side missing)",
+    "stemPreview": "Solve the equation = 25x+4"
+  },
+  {
+    "id": "q_mth_0f316af2-9e1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "From the table of books read, how many pupils were surveyed?"
+  },
+  {
+    "id": "q_mth_0f4a5500-377",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table below shows the number of pupils in each age group in a class. What is the probability that a pupil chosen at random is at least 1"
+  },
+  {
+    "id": "q_mth_100f9a1b-b92",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: trig expression after sin^2 is missing/truncated",
+    "stemPreview": "If A + B = 180°, find sin²"
+  },
+  {
+    "id": "q_mth_106b880f-33a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of students' marks that is not present",
+    "stemPreview": "Estimate the median of the $20$ students' marks in the table, to $1$ decimal place."
+  },
+  {
+    "id": "q_mth_1080d233-b3c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: set definitions corrupted/incomplete (E and F)",
+    "stemPreview": "If U = (1, 2, 3, 6, 7, 8, 9, 10) is the universal set. E = (10, 4, 6, 8, 10) and F = is odd. Find (E ∩ F), where means x 1x2 = 26, x the com"
+  },
+  {
+    "id": "q_mth_1083fbf7-2c8",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of calls that is not present",
+    "stemPreview": "The table shows the number of calls received by an office on $10$ days. Find the standard deviation."
+  },
+  {
+    "id": "q_mth_1084e7b6-877",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows scores and frequencies. The mean score is $29.5$. Find $x$."
+  },
+  {
+    "id": "q_mth_11fcd90c-238",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a number line diagram that is not present",
+    "stemPreview": "Which inequality has the solution set shown on the number line?"
+  },
+  {
+    "id": "q_mth_1289c485-1f4",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a binary operation table that is not present",
+    "stemPreview": "Using the table for $\\ast$ on $\\{a, b, c, d\\}$ (identity $c$), which element is its own inverse apart from $c$?"
+  },
+  {
+    "id": "q_mth_137fd8f0-949",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The pie chart shows how a worker spends her monthly income of $\\text{₦}36,000$. How much does she spend on food?"
+  },
+  {
+    "id": "q_mth_138010b0-a3a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram/figure PTRS that is not present",
+    "stemPreview": "PQR is the diagram of a semicircle RSP with centre at Q and radius of length 3.5cm. If QPT = 60o. Find the perimeter of the figure PTRS. $\\p"
+  },
+  {
+    "id": "q_mth_13ffbbfd-a4b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: neither k+1 nor 1−2k is a factor of 2k²−k−1",
+    "stemPreview": "Solve for k if k + 1 and 1 - 2k are factors of 2k^2 - k - 1."
+  },
+  {
+    "id": "q_mth_141e9934-3fb",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure that is not present",
+    "stemPreview": "In the figure below, /MX/ = 8cm, /XN/ = 12cm, /NZ/ = 4cm and ∠ XMN = ∠ XZY. Calculate /YM/\n<img src='https://www.schoolngr.com/eattachments/"
+  },
+  {
+    "id": "q_mth_145d67b7-90d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: stopping-distance motion question was in MTH.",
+    "stemPreview": "A car moving at 20 m/s decelerates to rest in 4 s. Find the distance travelled."
+  },
+  {
+    "id": "q_mth_14962f9c-afd",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cylinder diagram that is not present",
+    "stemPreview": "Find the volume of the cylinder shown. (Take π = 22/7)"
+  },
+  {
+    "id": "q_mth_153dc0f2-508",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "Using the graph find the values of p and q if px + qy $\\geq$ 4"
+  },
+  {
+    "id": "q_mth_156bc015-754",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks for r but formula and options use v",
+    "stemPreview": "Make r the subject of S = 6/v - w/2. (REPLACEMENT - Original had unclear formula)"
+  },
+  {
+    "id": "q_mth_157db974-4ff",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure/circle diagram that is not present",
+    "stemPreview": "In the fiqure where PQRTU is a circle, ISTI = IRSI and angle TSR = 52$^{\\circ}$. Find the angle marked m."
+  },
+  {
+    "id": "q_mth_161c3bf3-a5b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of monthly spending that is not present",
+    "stemPreview": "The table shows a family's monthly spending (in naira). Find the sector angle for transport in a pie chart."
+  },
+  {
+    "id": "q_mth_1696af9a-043",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "From the Venn diagram, find the probability that a student chosen at random takes Maths only."
+  },
+  {
+    "id": "q_mth_16a07ee6-707",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is truncated after giving QS and RS and does not state what is required",
+    "stemPreview": "QRS is a triangle with QS = 12 cm, RS = 5 cm,"
+  },
+  {
+    "id": "q_mth_1708bc33-b53",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: malformed stem names lines but gives only one line equation; missing data",
+    "stemPreview": "What is the locus of points equidistant from the lines *ax + by + c* = 0?"
+  },
+  {
+    "id": "q_mth_17b463ae-06b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart below shows the scores of some students in a test. Use it to answer questions 4 and 5. \\$ 2014\\_q\\_4 \\$. . If one student is s"
+  },
+  {
+    "id": "q_mth_18d0bd26-611",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "From the histogram of leaf lengths, what fraction of the leaves are at least $60$ mm long?"
+  },
+  {
+    "id": "q_mth_19aef416-c47",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem truncated, requested quantity is missing",
+    "stemPreview": "A cone with the sector angle of 45° is cut out of a circle of radius r of the cone."
+  },
+  {
+    "id": "q_mth_19f07279-e25",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: friction/force question was in MTH.",
+    "stemPreview": "A body of mass 3 kg on a rough horizontal surface with coefficient of friction 0.2 needs a force of (g = 10 m/s²)"
+  },
+  {
+    "id": "q_mth_1a67bee7-e96",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram that is not present",
+    "stemPreview": "Is the diagram, MN, PQ and RS are three intersecting straight lines. Which of the following statements is/are true? i. t = y ii. x + y + z +"
+  },
+  {
+    "id": "q_mth_1ab4dbe7-402",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: inequality expression is incomplete",
+    "stemPreview": "Solve the inequalities −6 ≤ 4 − 2 < 5 −"
+  },
+  {
+    "id": "q_mth_1abeaac7-485",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing coordinates of the two points",
+    "stemPreview": "Find the distance between the points and"
+  },
+  {
+    "id": "q_mth_1ac863fd-4d2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: resultant of two forces question was in MTH.",
+    "stemPreview": "Two forces of 6 N and 8 N act at right angles. The angle the resultant makes with the 8 N force is"
+  },
+  {
+    "id": "q_mth_1af1c23e-3d0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sector diagram that is not present",
+    "stemPreview": "Find the area of the sector shown. (Take π = 22/7)"
+  },
+  {
+    "id": "q_mth_1b6db6f7-19c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a curve/graph that is not present",
+    "stemPreview": "Use the quadratic equation curve to answer this question. What is the 80th percentile?"
+  },
+  {
+    "id": "q_mth_1bfa7c4e-b99",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: first equation garbled",
+    "stemPreview": "Solve the simultaneous equations $\\frac{2}{x} - {\\frac{2}{x}}$ = 2, $\\frac{4}{x} + {\\frac{3}{y}}$ = 10"
+  },
+  {
     "id": "q_mth_1d84f128-1a5",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: truncated stem ('What is the modal goal') missing data/table; option A is missing and options are B-E only",
     "stemPreview": "What is the modal goal"
+  },
+  {
+    "id": "q_mth_1e02d315-7bf",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table for $\\ast$ on $\\{p, q, r\\}$, find the identity element."
+  },
+  {
+    "id": "q_mth_1e09e341-994",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circle diagram that is not present",
+    "stemPreview": "The circle shown is the locus of points equidistant from its centre. Find its equation."
+  },
+  {
+    "id": "q_mth_1f7851a9-36d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: simple-pendulum period question was in MTH.",
+    "stemPreview": "Find the length of a simple pendulum with period 2 seconds, given g = 9.8 m/s²."
   },
   {
     "id": "q_mth_1fc3bba3-e1a",
@@ -15029,11 +15470,1670 @@
     "stemPreview": "Simplify √(16 + √144)."
   },
   {
+    "id": "q_mth_1fc88bd0-f2b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of students' marks that is not present",
+    "stemPreview": "Estimate the mode of the $20$ students' marks in the table, to $1$ decimal place."
+  },
+  {
+    "id": "q_mth_212d92bf-04a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "Which of the following equations represents the graph above?"
+  },
+  {
+    "id": "q_mth_21357f61-6c2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present; asks for undefined u and key conflicts with given equation",
+    "stemPreview": "The graph of the equations y = 2x + 5 and y = 2x$^2$ + x - 1 are shown. Use the information above to answer this question. \n\n\r\n\r\n If x = -2."
+  },
+  {
+    "id": "q_mth_21750536-d8a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows the masses of $20$ people. Estimate the mean mass."
+  },
+  {
+    "id": "q_mth_2185643e-559",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table below show the marks obtained in a given test. Find the mean mark"
+  },
+  {
+    "id": "q_mth_231ccd17-222",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: point D is garbled as D(-1.5) with missing coordinate punctuation",
+    "stemPreview": "Find the distance between the points $C(3,3)$ and $D(-1.5)$."
+  },
+  {
+    "id": "q_mth_2346dae2-b55",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "What is the difference between the highest and the lowest values on the bar chart?"
+  },
+  {
+    "id": "q_mth_23510a3e-ff8",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a grouped frequency distribution table that is not present",
+    "stemPreview": "Find the variance of the grouped distribution shown."
+  },
+  {
+    "id": "q_mth_23a53052-a83",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sketch of the curve that is not present",
+    "stemPreview": "The sketch is the curve of y = ax<sup style='font-size: smaller;'>2</sup> + bx + c. Find a, b and c respectively"
+  },
+  {
+    "id": "q_mth_240ffbe7-677",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart shows the favourite subjects of a group of students. How many students were surveyed?"
+  },
+  {
+    "id": "q_mth_245db81b-acd",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure that is not present",
+    "stemPreview": "Find the area of the figure given"
+  },
+  {
+    "id": "q_mth_2652adc8-9b5",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem garbled",
+    "stemPreview": "An $(n-2)^2$ sided figure has n diagonals, find the number n of diagonals for a 25 sided figure"
+  },
+  {
+    "id": "q_mth_275f0f83-1c8",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pictogram that is not present",
+    "stemPreview": "From the pictogram, how many more loaves were sold on Friday than on Thursday?"
+  },
+  {
+    "id": "q_mth_28f60e1c-c36",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "Using the above graph, if 10<sup style='font-size: smaller;'>o</sup> < x < 60<sup style='font-size: smaller;'>o</sup>, what is the value of "
+  },
+  {
+    "id": "q_mth_2a4b1b06-a4b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The response of 160 pupils in a school asked to indicate their favourite subjects is given in the bar chart below. What percentage of the pu"
+  },
+  {
+    "id": "q_mth_2a6351f4-19a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: equation as written is inconsistent (LHS involves only sqrt(3), RHS has sqrt(2))",
+    "stemPreview": "Find m such that (m + $\\sqrt{3}$)(1 - $\\sqrt{3}$)^{2} = 6 - 2$\\sqrt{2}$"
+  },
+  {
+    "id": "q_mth_2ad98a3c-e5d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: frequency table is garbled and incomplete so the number of failed students cannot be determined",
+    "stemPreview": "Marks²³ 4 5 6 7 8 No. of students³ 1 5² 4²³ from the table above, if the pass mark is 5, how many students failed the test?"
+  },
+  {
+    "id": "q_mth_2b54c003-e84",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a previous question that is not present",
+    "stemPreview": "In the question above, how far horizontally does it travel?"
+  },
+  {
+    "id": "q_mth_2c2c1120-034",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart shows the number of times the word a, and, in, it, he, to appear in a paragraph in a book. What is the ratio of the least freq"
+  },
+  {
+    "id": "q_mth_2cf9f492-295",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled algebraic expressions/options in stem",
+    "stemPreview": "If u = x + 3 and v = x - 6, find uv + v and express u in terms of v when uv + v = 0."
+  },
+  {
+    "id": "q_mth_2dd569b6-0b2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: age expression is garbled as x-100, which would give x-90 in 10 years, not among the options",
+    "stemPreview": "Mr. A us bow $x-100$ year. How old will Mr. A be in 10 years from now?"
+  },
+  {
+    "id": "q_mth_2df55f27-7c3",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "From the histogram of marks, what percentage of the students scored less than $20$?"
+  },
+  {
+    "id": "q_mth_2e247fbe-49f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a grouped distribution table that is not present",
+    "stemPreview": "Using mid-values, find the standard deviation of the grouped distribution shown, correct to $2$ decimal places."
+  },
+  {
+    "id": "q_mth_2efede0e-4df",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a triangle diagram that is not present",
+    "stemPreview": "Find the hypotenuse $x$ of the right-angled triangle shown."
+  },
+  {
+    "id": "q_mth_2ffa60eb-8c9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: equilibrium of forces/triangle of forces question was in MTH.",
+    "stemPreview": "Three forces in equilibrium can be represented by"
+  },
+  {
+    "id": "q_mth_30049f00-242",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, in how many matches did the team score at least $2$ goals?"
+  },
+  {
+    "id": "q_mth_315aa0dd-7a4",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph shows $y = a\\sin x$ for $0^\\circ \\le x \\le 360^\\circ$. Find $a$."
+  },
+  {
+    "id": "q_mth_32f16d32-0b1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the table, solve $x \\ast b = a$."
+  },
+  {
+    "id": "q_mth_333615eb-107",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of children per family that is not present",
+    "stemPreview": "The table shows the number of children in $30$ families. Find the mean number of children per family."
+  },
+  {
+    "id": "q_mth_33a596e7-541",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "Study the given histogram above and answer the question that follows.\n\nWhat is the total number of students that scored <b>at most</b> 50 ma"
+  },
+  {
+    "id": "q_mth_33b918aa-086",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: variable y is absent from the given matrix equation, which is inconsistent as written",
+    "stemPreview": "Find y, if $\\begin{pmatrix} 5 & -6 \\\\ 2 & -7 \\end{pmatrix}\\begin{pmatrix} 5 \\\\ 2 \\end{pmatrix} = \\begin{pmatrix} 7 \\\\ -11 \\end{pmatrix}$"
+  },
+  {
+    "id": "q_mth_33e45a8d-164",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a tree diagram that is not present",
+    "stemPreview": "In the tree diagram, find the value of $x$."
+  },
+  {
+    "id": "q_mth_34311b62-c6a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "From the graph determine the roots of the equation y = 2x<sup style='font-size: smaller;'>2</sup> + x - 6"
+  },
+  {
+    "id": "q_mth_38c66942-574",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "In a class of 30 students, the marks scored in an examination are displayed in the histogram. What percentage of the student scored more tha"
+  },
+  {
+    "id": "q_mth_38cf3011-6d7",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure that is not present",
+    "stemPreview": "If PS = SR and PQ||SR, what is the size of ∠PQR?"
+  },
+  {
+    "id": "q_mth_39d0b1a9-a52",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: slopes are already perpendicular, so k is not determined",
+    "stemPreview": "Find k if the line y = 3x + k is perpendicular to y = -1/3x + 2."
+  },
+  {
+    "id": "q_mth_3aac1bed-0d9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: incomplete trigonometric expression (missing function/operation before angles)",
+    "stemPreview": "Evaluate (45º + 30º ) in surd form"
+  },
+  {
+    "id": "q_mth_3ab7bc4c-f04",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram and angle values that are not present",
+    "stemPreview": "In diagram, PQ || ST and < PQR = 120<sup style='font-size: smaller;'>o</sup>, < RST = 130<sup style='font-size: smaller;'>o</sup>, find the "
+  },
+  {
+    "id": "q_mth_3b8106e9-35b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows a grouped distribution. Using mid-values, find the variance."
+  },
+  {
+    "id": "q_mth_3bb431c7-fbf",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: power/work computation question was in MTH.",
+    "stemPreview": "Power is the rate of doing work. A machine does 600 J in 30 s. Its power is"
+  },
+  {
+    "id": "q_mth_3c891f99-70e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "The ogive shows the marks of $80$ students. Estimate the median mark."
+  },
+  {
+    "id": "q_mth_3d5be2a3-f2e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "From the histogram of workers' ages, what percentage of the workers are aged $35$ or over?"
+  },
+  {
+    "id": "q_mth_3d94f87f-3c4",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pictogram that is not present",
+    "stemPreview": "The pictogram shows the number of loaves of bread sold by a bakery. How many loaves were sold on Saturday?"
+  },
+  {
+    "id": "q_mth_3de90872-15e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a triangle diagram/data that is missing",
+    "stemPreview": "In $\\bigtriangleup$XYZ, determine the cosine of angle Z."
+  },
+  {
+    "id": "q_mth_3e15c9a4-33e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an undefined geometry figure (points V,U,S,T) not present",
+    "stemPreview": "P moves such that ∠VUS = 50° and ST is the locus of P parallel to UV. Find ∠UST."
+  },
+  {
+    "id": "q_mth_3f52ac0d-64e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The pie chart below illustrate the amount of private time a student spends in a week studying various subjects. Find the value of k"
+  },
+  {
+    "id": "q_mth_3fe322e9-a6b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "From the histogram of frequency density, how many observations are in the class $15 - 20$?"
+  },
+  {
+    "id": "q_mth_3ff53eef-9a1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a geometry diagram that is not present",
+    "stemPreview": "Two parallel lines are cut by a transversal as shown. Find $p$."
+  },
+  {
+    "id": "q_mth_4019a117-557",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of triangle POR that is not present",
+    "stemPreview": "The triangle POR is"
+  },
+  {
+    "id": "q_mth_408472f3-c92",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cuboid figure that is not present",
+    "stemPreview": "Find the volume of the cuboid shown."
+  },
+  {
+    "id": "q_mth_40f0d8b1-da7",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: equation contains 2y and 3x with no relation for y, so x is underdetermined as written",
+    "stemPreview": "What is the value of x satisfying 4^(2y)/4^(3x) = 2? (REPLACEMENT - Original had insufficient data)"
+  },
+  {
+    "id": "q_mth_4140426c-5c2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "From the table below, find the median and range of the data respectively."
+  },
+  {
+    "id": "q_mth_415b5db3-510",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: equations garbled",
+    "stemPreview": "Solve the pair of pair of equation for x and y respectively 2x-t - 3y-1 = 4, 4x-1 + y-1 = 1"
+  },
+  {
+    "id": "q_mth_41df5be1-7b9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: trigonometric value/condition for θ is garbled/incomplete",
+    "stemPreview": "If $\\theta$ = $\\frac{3}{2}$ and $\\theta$ is less than 90<sup style='font-size: smaller;'>o</sup>, calculate tan $\\frac{(90 - \\theta)}{cos^2\\"
+  },
+  {
+    "id": "q_mth_42301abc-565",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram that is not present",
+    "stemPreview": "In diagram below, QR//TU, ∠PQR = 80° and ∠PSU = 95°. Calculate ∠SUT."
+  },
+  {
+    "id": "q_mth_4236ab9d-f5d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem missing the expression set equal to 15",
+    "stemPreview": "If = 15, find the value of x"
+  },
+  {
+    "id": "q_mth_426d5f51-4f6",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled inequalities in stem (operator/right-hand side missing)",
+    "stemPreview": "Find the range of values of $x$ satisfying the inequalities $2 x-5<7$ and $25+2 x>15$"
+  },
+  {
+    "id": "q_mth_433c4fe5-a8d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a multiplication table that is not present",
+    "stemPreview": "&otimes; \r\n k \r\n l \r\n m \r\n \r\n \r\n k \r\n l \r\n m \r\n k \r\n \r\n \r\n l \r\n m \r\n k \r\n l \r\n \r\n \r\n m \r\n k \r\n l \r\n m \r\n \r\n \r\n \r\n\r\n \n\r\nThe identity element "
+  },
+  {
+    "id": "q_mth_434d9524-5d4",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart below shows the allotment of time(in minutes) per week for selected subjects in a certain school. What is the total time alloc"
+  },
+  {
+    "id": "q_mth_43893488-519",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive, what percentage of the candidates scored less than $40$?"
+  },
+  {
+    "id": "q_mth_44138809-8f0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure and angle value that are not present",
+    "stemPreview": "In the figures, PQ is a tangent to the circle at R and UT is parallel to PQ. if < TRQ = x<sup style='font-size: smaller;'>o</sup>, find < UR"
+  },
+  {
+    "id": "q_mth_44de25d5-1de",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "For the symmetrical distribution of $10$, $20$ and $30$ in the table, find the standard deviation, correct to $2$ decimal places."
+  },
+  {
+    "id": "q_mth_45096719-5d0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive, if the pass mark is $20$, what percentage of the candidates passed?"
+  },
+  {
+    "id": "q_mth_45125d41-443",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The pie chart shows how students travel to school. If $30$ students walk, how many students are there altogether?"
+  },
+  {
+    "id": "q_mth_45991134-df2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "From the venn diagram below, the complement of the set P∩Q is given by"
+  },
+  {
+    "id": "q_mth_468e8c02-ee0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The pie chart below represents 400 fruits on display n a grocery store. How many apples are in the store"
+  },
+  {
+    "id": "q_mth_46a72632-db6",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The pie chart shows how a worker spends her monthly income. Find $x$."
+  },
+  {
+    "id": "q_mth_46c54bb0-393",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of candidates' marks that is not present",
+    "stemPreview": "The table shows the marks of $40$ candidates. What percentage scored $60$ or more?"
+  },
+  {
+    "id": "q_mth_46d49f49-5c5",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled stem about polygon diagonals (formula/quantity unclear)",
+    "stemPreview": "An (n-2)2 sided figure has n diagonal, find the number n of diagonal for a 25 sided Figure"
+  },
+  {
+    "id": "q_mth_46d7d40f-b6d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: equation garbled",
+    "stemPreview": "If p and q are two non zero numbers and 18(p+q) = 918+p)q, which of the following must be true?"
+  },
+  {
+    "id": "q_mth_46e1dcc2-b35",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem incomplete/ambiguous",
+    "stemPreview": "A cone with the sector angle of 45o is cut out of a circle of radius of the cone."
+  },
+  {
+    "id": "q_mth_474dc814-23d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: incomplete stem only says \"With replacement\" and specifies no event or experiment",
+    "stemPreview": "With replacement"
+  },
+  {
+    "id": "q_mth_4807de87-196",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The pie chart below shows the statistical distribution of 80 students in five subjects in an examination. Calculate how many student offer M"
+  },
+  {
+    "id": "q_mth_49d62d6f-811",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: only three interior angles are given; the fourth angle/data is missing",
+    "stemPreview": "The interior angles of a quadrilateral are (x + 15)<sup style='font-size: smaller;'>o</sup>, (2x - 45)<sup style='font-size: smaller;'>o</su"
+  },
+  {
+    "id": "q_mth_4a55b8a9-5f5",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing relationship for z",
+    "stemPreview": "Three numbers, x, y and z are connected by the relationships y = $\\frac{4x}{9}$ + 1. If x = 99, find z"
+  },
+  {
+    "id": "q_mth_4a83d577-aeb",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem only defines a notation; the expression to evaluate is missing",
+    "stemPreview": "LET(n)/(r) = n!/r!(n-r)"
+  },
+  {
+    "id": "q_mth_4ae978b7-f30",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled surd expression in stem",
+    "stemPreview": "Given that $p=1+\\sqrt{2}$ and $q=1-\\sqrt{2}$, evaluate $\\left(p^{2}-q^{3} \\right) 2 P A$"
+  },
+  {
+    "id": "q_mth_4c3f5aad-467",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: kinetic-energy calculation was in MTH.",
+    "stemPreview": "Find the kinetic energy of a 4 kg mass moving at 5 m/s."
+  },
+  {
+    "id": "q_mth_4c8d8b7d-70e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of die outcomes that is not present",
+    "stemPreview": "The table below represents the outcome of throwing a die 100 times. What is the probability of obtaining at least a 4?"
+  },
+  {
+    "id": "q_mth_4efb91ed-6f6",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the same distribution as #334, which is not present",
+    "stemPreview": "Find the percentage of boxes containing at least 5 defective bolts each. (Using same distribution as #334)"
+  },
+  {
+    "id": "q_mth_526f40d8-fc2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: series notation garbled ('+2' in place of continuation)",
+    "stemPreview": "The sum of infinity of the series $1+1 / 3+1 / 9+1 / 27+2$ is"
+  },
+  {
+    "id": "q_mth_52c44847-eb0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cumulative frequency curve that is not present",
+    "stemPreview": "Use the cumulative frequency curve to answer the question. Estimate the median of the date represented on the graph."
+  },
+  {
+    "id": "q_mth_5491ac38-5ae",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem omits relationship and given line does not pass through stated point",
+    "stemPreview": "A straight line 2x+3y=6, passes through the point (-1,2). Find the equation of the line."
+  },
+  {
+    "id": "q_mth_54ef154e-a00",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph below is correctly represented by"
+  },
+  {
+    "id": "q_mth_5762d3ad-f8d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of ages that is not present",
+    "stemPreview": "The table shows the ages of people at a meeting. How many people are younger than $30$?"
+  },
+  {
+    "id": "q_mth_583b4ef7-8bb",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem garbled",
+    "stemPreview": "Which is the values of the variable $x,A x=3,C x=9$, satisfy the inequalities $0<\\underline{x}+3<2$ ?"
+  },
+  {
+    "id": "q_mth_583fa645-32f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a frequency distribution table that is not present",
+    "stemPreview": "Find the variance of the distribution in the table."
+  },
+  {
+    "id": "q_mth_58a393e3-245",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem does not state what expression involving D is to be evaluated and the examples do not define a unique operation",
+    "stemPreview": "If $3 D 4=6$ and $4 D 6=8$ what is $D =$ ?"
+  },
+  {
+    "id": "q_mth_5a419813-de9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph shows how $y$ changes with $x$. What type of variation does it show?"
+  },
+  {
+    "id": "q_mth_5b759104-c1e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of three intersecting lines that is not present",
+    "stemPreview": "Three straight lines EF, GH and LK interest at O as shown below. If ∠KOF = 52° and ∠LOH = 85°, calculate the size of ∠EOG."
+  },
+  {
+    "id": "q_mth_5baf1562-777",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: area 40 with these dimensions gives perimeter 8√11 ≈ 26.5 cm, not an option; no listed perimeter fits the data",
+    "stemPreview": "Rectangle length (x+3) cm, width (x−1) cm, area 40 cm². Perimeter?"
+  },
+  {
+    "id": "q_mth_5c02865d-3b7",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "The Venn diagram shows the drinks taken by $30$ people. Find the probability that a person chosen at random takes exactly one of the drinks."
+  },
+  {
+    "id": "q_mth_5c6d8c8c-a61",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a frequency table that is not present",
+    "stemPreview": "The table shows values of $x$ and their frequencies. Find the range of the data."
+  },
+  {
+    "id": "q_mth_5c864fc3-05f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: contradictory stem (27 has digit sum 9, not 11)",
+    "stemPreview": "A two-digit number has digits adding to 11 and the number is 27. Find the tens digit."
+  },
+  {
+    "id": "q_mth_5cd25178-6cb",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using class mid-values, find $\\Sigma fx$ for the table of marks."
+  },
+  {
+    "id": "q_mth_5d1ebfd3-6cf",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cone diagram that is not present",
+    "stemPreview": "Find the slant height $l$ of the cone shown."
+  },
+  {
+    "id": "q_mth_5d6a1a72-5ad",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: total number of notebooks/pencils or a second condition is missing, so the number of pencils is underdetermined",
+    "stemPreview": "If a pencil cost N 3.00 and a notebook costs N5 and one bought pencils and notebooks for N25.00 then the number of pencils bought is"
+  },
+  {
+    "id": "q_mth_5dbe84e4-7df",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a triangle/diagram OPQ that is not present",
+    "stemPreview": "Triangle <b>OPQ</b> above is the solution of the inequalities"
+  },
+  {
+    "id": "q_mth_5eaf01de-923",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: momentum calculation was in MTH.",
+    "stemPreview": "Find the momentum of a 5 kg body moving at 6 m/s."
+  },
+  {
+    "id": "q_mth_5fd960e3-822",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: uniformly accelerated motion question was in MTH.",
+    "stemPreview": "A body starts from rest with acceleration 4 m/s². How far does it travel in 3 s?"
+  },
+  {
+    "id": "q_mth_5fdee65d-bb9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled algebraic expression in stem",
+    "stemPreview": "If x = (4/5), find (1 + ² x/² x - 1)."
+  },
+  {
+    "id": "q_mth_602f0604-9f7",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of goals that is not present",
+    "stemPreview": "The table shows the goals scored by a team in $20$ matches. Find the mean number of goals per match."
+  },
+  {
+    "id": "q_mth_60cbc581-999",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: incomplete stem (QRS triangle gives only QR = 12 cm and no full condition/question)",
+    "stemPreview": "QRS is a triangle with QR 12 cm,"
+  },
+  {
+    "id": "q_mth_61cf0192-a1d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sector diagram that is not present",
+    "stemPreview": "Find the perimeter of the sector shown. (Take $\\pi = \\frac{22}{7}$.)"
+  },
+  {
+    "id": "q_mth_6317bd10-2ac",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows the marks of $20$ students. Estimate the mean mark."
+  },
+  {
+    "id": "q_mth_637c6563-ce2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: motion on an inclined plane question was in MTH.",
+    "stemPreview": "A body slides down a smooth plane inclined at 30°. Its acceleration is (g = 10 m/s²)"
+  },
+  {
+    "id": "q_mth_63e23a37-ddb",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows the marks of $30$ students. Estimate the mean mark."
+  },
+  {
+    "id": "q_mth_64827579-683",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a frequency table that is not present",
+    "stemPreview": "For the frequency table shown, find $\\Sigma fx^{2}$."
+  },
+  {
+    "id": "q_mth_64c3efd8-2a4",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem omits the other cut length(s), so the rod length is not determined",
+    "stemPreview": "The smallest section of a rod which can be cut 36cm in length is"
+  },
+  {
+    "id": "q_mth_6568c26a-3da",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a line graph/diagram that is not present",
+    "stemPreview": "Find the equation of the line shown."
+  },
+  {
+    "id": "q_mth_66057c3b-bb0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of shoe sizes that is not present",
+    "stemPreview": "From the table of shoe sizes, find the median shoe size."
+  },
+  {
+    "id": "q_mth_66354aa5-486",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a frequency table that is not present",
+    "stemPreview": "from the table below, if the pass mark is 5, how many students failed the test?"
+  },
+  {
+    "id": "q_mth_67b09990-d21",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: only one remainder condition is given for two unknowns",
+    "stemPreview": "When the expression pm<sup style='font-size: smaller;'>2</sup> + qm + 1 is divided by (m - 1), it has a remainder is 4, Find p and q respect"
+  },
+  {
+    "id": "q_mth_682a523f-e51",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart of siblings, find the standard deviation, correct to $2$ decimal places."
+  },
+  {
+    "id": "q_mth_696a8fd2-074",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows a frequency distribution with mean $3$. Find its variance."
+  },
+  {
+    "id": "q_mth_69e1dce6-3af",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a frequency polygon that is not present",
+    "stemPreview": "The frequency polygon shows the marks of students. What is the frequency of the class with mid-point $25$?"
+  },
+  {
+    "id": "q_mth_6b07629f-eaa",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of calls that is not present",
+    "stemPreview": "From the table of calls, find the variance."
+  },
+  {
+    "id": "q_mth_6be08766-e58",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: index notation garbled as '2 x = 32'",
+    "stemPreview": "If 2<sup style='font-size: smaller;'>x</sup> = 32, then x ?"
+  },
+  {
+    "id": "q_mth_6c398636-1d0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Find the standard deviation of the distribution in the table, correct to $2$ decimal places."
+  },
+  {
+    "id": "q_mth_6cdaf161-ef2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a triangle figure (delta PQR above) that is not present",
+    "stemPreview": "If the area of ΔPQR above is 12√3 cm<sup style='font-size: smaller;'>2</sup>, find the value of q?"
+  },
+  {
+    "id": "q_mth_6d9e40a6-4cc",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, how many goals did the team score in total?"
+  },
+  {
+    "id": "q_mth_6e58728d-1ac",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows the masses of $20$ people (class mid-values $45, 55, 65, 75$). Using $u = \\frac{x - 55}{10}$, find the standard deviation, c"
+  },
+  {
+    "id": "q_mth_6e9ef189-f8c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to points A and B on a grid that is not present",
+    "stemPreview": "The dashed line is the locus of points equidistant from $A$ and $B$ shown on the grid. What is its equation?"
+  },
+  {
+    "id": "q_mth_6f0662d2-d34",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a tree diagram that is not present",
+    "stemPreview": "Using the same tree diagram (with replacement), find the probability of getting one red and one blue ball."
+  },
+  {
+    "id": "q_mth_6f879e1a-d5a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a grid that is not present",
+    "stemPreview": "Use the grid to find the length of $AB$."
+  },
+  {
+    "id": "q_mth_703b0651-086",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled logarithmic expression in stem",
+    "stemPreview": "Express $p$ in terms of $q$ if $\\log _{4} p+2 \\log _{4} \\rho^{-4}-446 / {q}^{2}$"
+  },
+  {
+    "id": "q_mth_710533b0-259",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: determinant entries are garbled/incomplete",
+    "stemPreview": "If | 2 3 | = | 4 1 |. find the value of y. 7"
+  },
+  {
+    "id": "q_mth_713d6966-4da",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "From the table of marks, how many students scored more than $40$?"
+  },
+  {
+    "id": "q_mth_71526399-bcf",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is garbled (\"multiple CCCV from CI\") and the options do not correspond to a determinate operation",
+    "stemPreview": "In Roman numeral multiple CCCV from $CI$."
+  },
+  {
+    "id": "q_mth_718ca050-3e1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The farm in the pie chart has $72$ hectares. How much more land is used for maize than for rice?"
+  },
+  {
+    "id": "q_mth_72124886-ab0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: sides 6x, 8x and 10x form a right-angled triangle for any x; no perimeter, area or other condition is given to determine x",
+    "stemPreview": "The sides of a right-angled triangle are 6x cm, 8x cm, and 10x cm. Find x."
+  },
+  {
+    "id": "q_mth_72878a2e-cae",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a triangle diagram that is not present",
+    "stemPreview": "Find $x$ in the triangle."
+  },
+  {
+    "id": "q_mth_729d6540-f07",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "From the histogram of marks, which is the modal class?"
+  },
+  {
+    "id": "q_mth_72d6f55f-b07",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem and set definitions are corrupted and internally inconsistent",
+    "stemPreview": "If U = {0,2,3,6,7,8,9,10} is the universal set, E = {0,4,6,8,} and F = {x: x2 = 26 ,}, x is odd}. Find (ECF)’ where means the complement of "
+  },
+  {
+    "id": "q_mth_730dbd2b-21a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: principle of moments question was in MTH.",
+    "stemPreview": "A uniform rod of weight 20 N is supported at its midpoint. A weight of 10 N hangs 1 m from the support. What weight 2 m from the support on "
+  },
+  {
+    "id": "q_mth_73431e1f-4dd",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: malformed logarithm expression (log10 0 is undefined; expression appears truncated)",
+    "stemPreview": "Simplify $\\log _{10} 0-\\log _{104}$"
+  },
+  {
+    "id": "q_mth_7392f1f8-633",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive of $80$ students' marks, estimate the interquartile range."
+  },
+  {
+    "id": "q_mth_73976a39-57b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: coordinates of P corrupted/incomplete (\"latoN\")",
+    "stemPreview": "Determine the distance on the earth's surface between two town P (latoN, Long 20oN) and Q(Lat 60oN, Long 25oW) (Radius of the earth = 6400km"
+  },
+  {
+    "id": "q_mth_73efc159-ea8",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: equation is missing its variables and cannot be interpreted",
+    "stemPreview": "If p and q are two non-zero numbers and 18( + ) = (18 + ) , which of the following must be true?"
+  },
+  {
+    "id": "q_mth_74d906f6-8b0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: remainder 6 on division by 3 is impossible; divisor likely corrupted",
+    "stemPreview": "The smallest number such that when it is divided by 3 has a remainder of 6 and when it is divided by 9, has a remainder of 7 is"
+  },
+  {
+    "id": "q_mth_74db11bf-3ca",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table below shows the distribution of recharge cards of four major GSM operators. What is the probability that a recharge card selected "
+  },
+  {
+    "id": "q_mth_756d7fc5-49f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: malformed replacement stem with unresolved symbol Z",
+    "stemPreview": "Find n if log₂4 + log₂Z - log₂n = -1. (REPLACEMENT - Original #14 had unclear log)"
+  },
+  {
+    "id": "q_mth_75cbeb3f-bb9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "From the histogram of marks, how many students scored $30$ or more?"
+  },
+  {
+    "id": "q_mth_762678ac-bfb",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows a distribution of $19$ values. Find its interquartile range."
+  },
+  {
+    "id": "q_mth_7670efa6-d6c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "The histogram shows the lengths of leaves (in mm). What is the width of each class?"
+  },
+  {
+    "id": "q_mth_76b187f4-216",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "From the venn diagram below, the shaded parts represent"
+  },
+  {
+    "id": "q_mth_76ede9f6-fd4",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem incomplete and options unrelated/corrupted",
+    "stemPreview": "What is the length of an arc of a circle that substends 2$\\frac{1}{2}$ radians at the centre when the raduis of the circle = $\\frac{k}{k + 1"
+  },
+  {
+    "id": "q_mth_7924dfcd-364",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram that is not present",
+    "stemPreview": "P, R and S lie on a circle center as shown below while Q lies outside the circle. Find ∠PSO"
+  },
+  {
+    "id": "q_mth_7950820e-122",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a shaded triangular region graph that is not present",
+    "stemPreview": "Which set of inequalities describes the shaded triangular region?"
+  },
+  {
+    "id": "q_mth_79749382-017",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: free-fall motion question was in MTH.",
+    "stemPreview": "A stone is dropped from a height of 45 m. How long does it take to reach the ground? (g = 10 m/s²)"
+  },
+  {
+    "id": "q_mth_7a013fcb-a7c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, find the percentage increase in sales from Monday to Tuesday."
+  },
+  {
+    "id": "q_mth_7b16dbf3-204",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram that is not present",
+    "stemPreview": "Three straight lines EF, GH and LK interest at O as shown above. If ∠ KOF = 52<sup style='font-size: smaller;'>o</sup> and ∠ LOH = 85<sup st"
+  },
+  {
+    "id": "q_mth_7b272f2f-101",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem asks for sector area but gives a function definition",
+    "stemPreview": "If f(x - 2) = 3x<sup style='font-size: smaller;'>2</sup> + 4x + 1. Find the area of the sector"
+  },
+  {
+    "id": "q_mth_7b554a5c-a95",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: Newton second law F=ma question was in MTH.",
+    "stemPreview": "A force of 20 N acts on a mass of 4 kg. Find the acceleration."
+  },
+  {
+    "id": "q_mth_7b8584c5-66b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: conservation of momentum collision question was in MTH.",
+    "stemPreview": "A 2 kg mass moving at 3 m/s collides and sticks to a stationary 1 kg mass. Find their common velocity."
+  },
+  {
+    "id": "q_mth_7bcd2e5f-c2f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of goals that is not present",
+    "stemPreview": "From the table of goals, in how many matches did the team score more than the mean number of goals?"
+  },
+  {
     "id": "q_mth_7bd7d58a-8ab",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: verified answer B (3/2) is wrong; (2/3)^2 x 9/4 = 1 (option D)",
     "stemPreview": "What is (2/3)² × (9/4)?"
+  },
+  {
+    "id": "q_mth_7c2dee84-e1e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "Using the Venn diagram, find n(X intersect Y')."
+  },
+  {
+    "id": "q_mth_7cc8c05e-ad3",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a number line diagram that is not present",
+    "stemPreview": "The number line shows the solution set of an inequality. Which inequality is it?"
+  },
+  {
+    "id": "q_mth_7cd6aec7-523",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table below shows the distribution of marks of students in a test. Find the probability of passing the test if the pass mark is 5"
+  },
+  {
+    "id": "q_mth_7d6f69a5-71a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "Use the ogive of $80$ students' marks to estimate the third quartile, $Q_{3}$."
+  },
+  {
+    "id": "q_mth_7ef9715b-8cf",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to construction sketches that are not present",
+    "stemPreview": "Which of the following is a correct method for constructing an angle of 60<sup style='font-size: smaller;'>o</sup> at Q?"
+  },
+  {
+    "id": "q_mth_7f636357-c14",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for the mode is missing",
+    "stemPreview": "Find the square pf the mode"
+  },
+  {
+    "id": "q_mth_7fe4e6e6-d0b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive of $80$ students' marks, estimate the upper quartile."
+  },
+  {
+    "id": "q_mth_80791d8b-fa5",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "From the table of goals, find the median number of goals."
+  },
+  {
+    "id": "q_mth_80f9b1de-990",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: locus condition/angle is missing",
+    "stemPreview": "What is the locus of the point X which moves relative to two fixed points P and M on a plane such that < PXM = 30<sup style='font-size: smal"
+  },
+  {
+    "id": "q_mth_8547512c-f8e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph of $y$ against $x$ (for $x > 0$) is shown. What type of variation does it represent?"
+  },
+  {
+    "id": "q_mth_857caeb1-a6e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a statement above that is not present",
+    "stemPreview": "In the statement above, which is true?"
+  },
+  {
+    "id": "q_mth_85afe724-6bc",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: projectile motion question was in MTH.",
+    "stemPreview": "A projectile is fired horizontally at 20 m/s from a height of 20 m. How long does it take to land? (g = 10 m/s²)"
+  },
+  {
+    "id": "q_mth_87bbf9b3-a58",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows the scores of $25$ pupils. Find the mean score."
+  },
+  {
+    "id": "q_mth_87c3589b-31e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: vertical motion/time-to-highest-point question was in MTH.",
+    "stemPreview": "A ball is thrown upwards at 30 m/s. How long does it take to reach its highest point? (g = 10 m/s²)"
+  },
+  {
+    "id": "q_mth_88b50640-bbb",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a number line diagram that is not present",
+    "stemPreview": "The dots on the number line show the complete solution set of an inequality, where $x$ is an integer. Which inequality is it?"
+  },
+  {
+    "id": "q_mth_88b87129-d14",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a number line diagram that is not present",
+    "stemPreview": "Which inequality is represented on the number line?"
+  },
+  {
+    "id": "q_mth_88d51a18-3da",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The grades of 36 students in a class test are as shown in the pie chart below. How many students have excellent?"
+  },
+  {
+    "id": "q_mth_88e3ab4c-cba",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: references a binary operation table that is not present",
+    "stemPreview": "Using the table, evaluate $(a \\ast b) \\ast d$."
+  },
+  {
+    "id": "q_mth_89683bc3-264",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem incomplete/missing condition on the quadratic",
+    "stemPreview": "Find the values of p for which the equation x<sup style='font-size: smaller;'>2</sup> - (p - 2)x + 2p + 1 = 0"
+  },
+  {
+    "id": "q_mth_8a1a8c3f-8b3",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart below shows different colours of passing a particular point of a certain street in two minutes. What fraction of the total num"
+  },
+  {
+    "id": "q_mth_8a855952-0d2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of parallel lines that is not present",
+    "stemPreview": "The two lines are parallel. Find $y$."
+  },
+  {
+    "id": "q_mth_8ae9c904-3fa",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows a symmetrical distribution with values $10$, $20$ and $30$. Find its variance."
+  },
+  {
+    "id": "q_mth_8b45a31a-c98",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The pie chart above shows the monthly distribution of a man's salary on food items. If he spent ₦8,000 on rice, how much did he spent on yam"
+  },
+  {
+    "id": "q_mth_8d1ce7c7-c39",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The pie chart shows how a $72$-hectare farm is used. How many hectares are used for cassava?"
+  },
+  {
+    "id": "q_mth_8d884799-543",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem garbled/incomplete",
+    "stemPreview": "The ratio of the price of a loaf of bread to the price of a packet of sugar by 10%. Their new ratio is now"
+  },
+  {
+    "id": "q_mth_8e5c8c59-d9c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is mismatched/incomplete; asks for a sector area with no sector data",
+    "stemPreview": "If f(x - 2) = 3x2 + 4x + 1. Find the area of the sector"
+  },
+  {
+    "id": "q_mth_8e96612c-182",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no option factorises x^2+8x-3 (option C expands to x^2+8x-9)",
+    "stemPreview": "Factorize x^2 + 8x - 3."
+  },
+  {
+    "id": "q_mth_8ec7f865-0ad",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, what percentage of the students chose English?"
+  },
+  {
+    "id": "q_mth_8f975103-45c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "From the table of family sizes, find the median number of children."
+  },
+  {
+    "id": "q_mth_8fd575e4-971",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: interval [1,-1] is malformed and the minimum of x^2-4x+5 is 1, which is not among the options",
+    "stemPreview": "The minimum value of $f(x)=x^{2}-4 x+5$ in the interval $[1,-1]$ is"
+  },
+  {
+    "id": "q_mth_905e2df7-60d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive of $80$ students' marks, estimate the semi-interquartile range."
+  },
+  {
+    "id": "q_mth_906b9007-530",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a frequency table that is not present",
+    "stemPreview": "The table shows a frequency distribution with mean $3$. Find its mean deviation."
+  },
+  {
+    "id": "q_mth_90da48bd-f7f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: number of terms omitted",
+    "stemPreview": "The nth term of a sequence is given 31 - n , find the sum of the first terms of the sequence."
+  },
+  {
+    "id": "q_mth_92ea7dd8-508",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "For the table of masses (mid-values $45, 55, 65, 75$), find the variance."
+  },
+  {
+    "id": "q_mth_93a8d774-9d9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure that is not present",
+    "stemPreview": "Find the area of the figure below [π = 22/7]"
+  },
+  {
+    "id": "q_mth_93b664e6-340",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure that is not present",
+    "stemPreview": "In this figure, PQ = PR = PS and SRT = 68<sup style='font-size: smaller;'>o</sup>. Find QPS"
+  },
+  {
+    "id": "q_mth_9476ec92-8f2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "From the Venn diagram of drinks, a person is known to take tea. Find the probability that the person also takes coffee."
+  },
+  {
+    "id": "q_mth_94c7edf4-3b1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a frequency polygon that is not present",
+    "stemPreview": "From the frequency polygon, how many students are there altogether?"
+  },
+  {
+    "id": "q_mth_958b0de7-ea6",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "The Venn diagram shows the subjects taken by $40$ students. A student is chosen at random. Find the probability that the student takes both "
+  },
+  {
+    "id": "q_mth_95cecd44-577",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/d82a7e4fe1f1d69914f54e335805fa9986a88c51' width='300'/>\nThe pie chart shows the income of a"
+  },
+  {
+    "id": "q_mth_963cf66e-942",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart figure that is not present",
+    "stemPreview": "The figure above is a pie chart which represents the expenditure of a family in a year. If the total income of the family was Le 10,800,000."
+  },
+  {
+    "id": "q_mth_96ef3cab-f27",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a right-angled triangle diagram that is not present",
+    "stemPreview": "Find $x$ in the right-angled triangle shown."
+  },
+  {
+    "id": "q_mth_99538c7f-23d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a parallelogram diagram that is not present",
+    "stemPreview": "In the parallelogram PQRS given, find angle < SQR"
+  },
+  {
+    "id": "q_mth_99bc34fc-4cc",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: references a table of family sizes that is not present",
+    "stemPreview": "From the table of family sizes, what is the mode?"
+  },
+  {
+    "id": "q_mth_9a04e830-0f7",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem expression is garbled and cannot be evaluated",
+    "stemPreview": "Evaluate (230 + 560/60), leaving your answer in surd form."
+  },
+  {
+    "id": "q_mth_9ad083e2-c73",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive, how many candidates scored $20$ or more?"
+  },
+  {
+    "id": "q_mth_9b15ac56-323",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a number line diagram that is not present",
+    "stemPreview": "The number line shows the solution set of which quadratic inequality?"
+  },
+  {
+    "id": "q_mth_9b73977d-444",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "The venn diagram shows the choice of food of a number of visitors to a canteen. How many people took at least two kinds of food?"
+  },
+  {
+    "id": "q_mth_9c9cef4b-f41",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem/options mismatch: options reference undefined m",
+    "stemPreview": "Which of these statements about $y=\\sqrt{8}$ is correct?"
+  },
+  {
+    "id": "q_mth_9d093c54-4be",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: administrative question asks which Mathematics question paper type was given, not an academic taxonomy item",
+    "stemPreview": "Which Mathematics Question Paper Type is given to you?"
+  },
+  {
+    "id": "q_mth_9d6c779e-6d2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "From the Venn diagram, find the probability that a student takes Maths or Physics (or both)."
+  },
+  {
+    "id": "q_mth_9dd7b82b-0c2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: references a table of masses that is not present",
+    "stemPreview": "Estimate the mode of the masses in the table."
+  },
+  {
+    "id": "q_mth_9e2219b3-e6d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cylinder diagram that is not present",
+    "stemPreview": "Find the curved surface area of the cylinder shown. (Take $\\pi = \\frac{22}{7}$.)"
+  },
+  {
+    "id": "q_mth_9e6b5aa6-c53",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a triangle diagram/measurements that are not present",
+    "stemPreview": "Find the area of triangle $PQR$, correct to $1$ decimal place."
+  },
+  {
+    "id": "q_mth_9ef60190-ca5",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: work-done calculation was in MTH.",
+    "stemPreview": "A force of 10 N moves a body 5 m in its direction. Find the work done."
+  },
+  {
+    "id": "q_mth_9f12b5e6-1ab",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart of siblings, what is the modal number of siblings?"
+  },
+  {
+    "id": "q_mth_9f17619a-086",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a triangle diagram that is not present",
+    "stemPreview": "In the same triangle, find cos θ."
+  },
+  {
+    "id": "q_mth_9f5ab203-49a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a shaded region/graph that is not present",
+    "stemPreview": "Which set of inequalities describes the shaded region (boundaries included)?"
+  },
+  {
+    "id": "q_mth_9fd7d4da-f69",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart below shows the scores of some students in a test. Use it to answer questions 4 and 5. \\$ 2014\\_q\\_4 \\$. . How many students t"
+  },
+  {
+    "id": "q_mth_a021c8c7-859",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: malformed replacement stem with unresolved symbol Z",
+    "stemPreview": "Find n if log₂4 + log₂Z - log₂n = -1. (REPLACEMENT - assuming Z=20 from typical JAMB)"
+  },
+  {
+    "id": "q_mth_a043d00c-220",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "From the table of $30$ students' marks, which class contains the median?"
+  },
+  {
+    "id": "q_mth_a16902bf-c76",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "Estimate the mode of the distribution from the histogram."
+  },
+  {
+    "id": "q_mth_a258ce37-117",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The pie chart shows how $120$ students travel to school. How many come by car?"
+  },
+  {
+    "id": "q_mth_a3df50c7-0e3",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: insufficient data; only one side and one angle given",
+    "stemPreview": "In **△LMN, |LM| = 6cm, &ang;LNM = x and sin x = sin x = $\\frac{3}{5}$.**\n\n\r\n\r\n **Find the area of △LMN **"
+  },
+  {
+    "id": "q_mth_a465a5c5-2c1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, how many more students chose Mathematics than Physics?"
+  },
+  {
+    "id": "q_mth_a5106407-05f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: malformed polynomial equation; as written none of the listed values is a root",
+    "stemPreview": "$x^{2}-3 x^{4}+4 x-12=0$ if $x=$"
+  },
+  {
+    "id": "q_mth_a55cae94-275",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: uniform deceleration question was in MTH.",
+    "stemPreview": "A car moving at 20 m/s decelerates uniformly to rest in 4 s. Find the deceleration."
+  },
+  {
+    "id": "q_mth_a6563b98-eff",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: radical grouping in equation is garbled",
+    "stemPreview": "What is the value of x in the equation? 4/3√10x - 4 - 8 = 0"
+  },
+  {
+    "id": "q_mth_a749a81c-7e8",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of ages that is not present",
+    "stemPreview": "The table shows the ages of students in a club. Use it to answer questions 28 and 29.\n\nHow many students are in the club?"
+  },
+  {
+    "id": "q_mth_a8297cd9-3bd",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is garbled/malformed and the intended arithmetic expression cannot be determined",
+    "stemPreview": "What is the product of 27/5 ¸(3)3 and (1/5)"
+  },
+  {
+    "id": "q_mth_a85f6f44-199",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: projectile maximum-height formula question was in MTH.",
+    "stemPreview": "The maximum height of a projectile with vertical speed component u is"
+  },
+  {
+    "id": "q_mth_a8ade084-599",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "Which class interval is the modal class in the histogram?"
+  },
+  {
+    "id": "q_mth_a8ca85ed-d64",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing data table/figure for the 30 plants",
+    "stemPreview": "Estimate the median height of the $30$ plants, to $1$ decimal place."
+  },
+  {
+    "id": "q_mth_a99ad49c-b23",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph of $y = f(x)$ shown crosses the $x$-axis at the marked points. Which could be $f(x)$?"
+  },
+  {
+    "id": "q_mth_a9fdc647-c15",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "The histogram has unequal class widths, so frequency density is plotted. Find the total frequency."
+  },
+  {
+    "id": "q_mth_aa2e20bc-603",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data/table for the scores is missing",
+    "stemPreview": "The mean score is"
+  },
+  {
+    "id": "q_mth_aaf5bd10-5e3",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "From the table of plant heights, which is the modal class?"
+  },
+  {
+    "id": "q_mth_ab1653ad-5cb",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "The ogive shows the marks of $80$ students. Estimate the lower quartile."
+  },
+  {
+    "id": "q_mth_abad4d78-6e1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows values and frequencies with a mean of $3$. Find $k$."
+  },
+  {
+    "id": "q_mth_abbe3d0b-fc5",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Calculate the median age of the frequency distribution in the table below"
+  },
+  {
+    "id": "q_mth_abc6989d-046",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a shaded region graph that is not present",
+    "stemPreview": "Find the maximum value of $P = x + 3y$ over the shaded region shown."
   },
   {
     "id": "q_mth_abcd755b-e14",
@@ -15043,11 +17143,263 @@
     "stemPreview": "Simplify √(72 / √18)."
   },
   {
+    "id": "q_mth_acf86c9b-2b9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing selling price",
+    "stemPreview": "P sold his bicycle to Q at a profit of 10%. How much did the bicycle cost P?"
+  },
+  {
+    "id": "q_mth_ad3e50ff-bca",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cumulative frequency curve that is not present",
+    "stemPreview": "Use the cumulative frequency curve to answer the question. What is the 80th percentile?"
+  },
+  {
+    "id": "q_mth_ade0b308-fe0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph below shows the rainfall pattern of a town in a year. What is the average monthly rainfall?"
+  },
+  {
+    "id": "q_mth_ae0493d6-c08",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "The ogive shows the scores of $50$ candidates. How many candidates scored less than $30$?"
+  },
+  {
+    "id": "q_mth_ae58d470-490",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a geometry figure/diagram that is not present",
+    "stemPreview": "If PQR is a straight line with QS = QR, calculate TPQ, If QT\\\\SR and TQS = 3y<sup style='font-size: smaller;'>o</sup>"
+  },
+  {
+    "id": "q_mth_af74a5e2-6d4",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: data set garbled",
+    "stemPreview": "Find the positive value of x if the standard deviation of the numbers 1, x + 1 is 6"
+  },
+  {
+    "id": "q_mth_af88c2df-cd6",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: distribution of the remaining families is not given",
+    "stemPreview": "The mean number of children per family in a survey of 100 families is 3.2. If 20 families have 2 children each, how many families have 4 chi"
+  },
+  {
+    "id": "q_mth_af9fa486-75d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled logarithmic equations with undefined variable",
+    "stemPreview": "What is the value of $(x+y)$ in the equations $\\log _{3}^{x}=y=\\log _{0}^{2 r-1}$ ?"
+  },
+  {
+    "id": "q_mth_afc9f9f5-36f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: polynomial exponent is corrupted, making the stated factor conditions inconsistent",
+    "stemPreview": "If x – 1 and x + 1 are both factors of the equation x3 + px3 + qx + 6 = 0, evaluate p and q"
+  },
+  {
+    "id": "q_mth_afec794d-d20",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart shows the number of siblings of $20$ pupils (mean $1.6$). Find the variance, correct to $2$ decimal places."
+  },
+  {
+    "id": "q_mth_b0d4d97b-99b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "Which of the following equations represent the graph below?"
+  },
+  {
+    "id": "q_mth_b1926ea8-a39",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a hemisphere diagram that is not present",
+    "stemPreview": "Find the volume of the hemisphere shown, in terms of $\\pi$."
+  },
+  {
+    "id": "q_mth_b2013e01-5f7",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing numerical value for x when y = 2 in the inverse variation statement",
+    "stemPreview": "If x is inversely proportional to y and x = when y = 2, find x if y = 4"
+  },
+  {
+    "id": "q_mth_b23e59e0-440",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of marks that is not present",
+    "stemPreview": "The table shows the marks of $50$ students. Find the cumulative frequency of the class $21 - 30$."
+  },
+  {
+    "id": "q_mth_b248a9fe-55f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: the value of sin x is missing from the stem",
+    "stemPreview": "If sinxo = what is sin (90 - x)o?"
+  },
+  {
+    "id": "q_mth_b2cd1cf7-f41",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: multiplication table is missing/garbled",
+    "stemPreview": "<table class='tbn'><tr><td> âŠ— </td><td> k </td><td> l </td><td> m </td></tr><tr><td> k </td><td> l </td><td> m </td><td> k </td></tr><tr><"
+  },
+  {
+    "id": "q_mth_b42435e5-a61",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: references a table of scores that is not present",
+    "stemPreview": "From the table of scores, find the median score."
+  },
+  {
     "id": "q_mth_b43921c4-9b6",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: verified answer C=4 is wrong; 5x=40x^-2 gives x^3=8, so x=2 (option B)",
     "stemPreview": "Solve $5 x=40 x^{-2}$"
+  },
+  {
+    "id": "q_mth_b45d322c-b8b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph is shown is correctly represented by"
+  },
+  {
+    "id": "q_mth_b54d578b-b66",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pentagon diagram that is not present",
+    "stemPreview": "Find $x$ in the pentagon shown."
+  },
+  {
+    "id": "q_mth_b5dcf078-b4c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "The histogram shows the ages of workers in a factory. How many workers are under $30$?"
+  },
+  {
+    "id": "q_mth_b649a21d-434",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a marks frequency table that is not present",
+    "stemPreview": "The table above gives the distribution of marks obtained by a number of pupils in a class test. Use this information to answer questions 30 "
+  },
+  {
+    "id": "q_mth_b655eada-889",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: number of terms to be summed is omitted",
+    "stemPreview": "The nth term of a sequence is given 3<sup style='font-size: smaller;'>1 - n</sup> , find the sum of the first terms of the sequence."
+  },
+  {
+    "id": "q_mth_b67d9d47-2e6",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: replacement expression is garbled and inconsistent with the options",
+    "stemPreview": "Simplify 3^(1/3) - 1^(1/4) × 2^(1/3) + 1^(2/5). (REPLACEMENT - Original had unclear expression)"
+  },
+  {
+    "id": "q_mth_b6b8e326-fef",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "The histogram below represents the number of candidates that sat for Mathematics examination in a school. How many candidate scored more tha"
+  },
+  {
+    "id": "q_mth_b79f0885-3d3",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The response of 160 pupils in a school asked to indicate their favourite subjects is given in the bar chart above. What percentage of the pu"
+  },
+  {
+    "id": "q_mth_b84a666f-d18",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive of $80$ students' marks, estimate the lower quartile."
+  },
+  {
+    "id": "q_mth_b988072a-260",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cumulative frequency curve graph that is not present",
+    "stemPreview": "The graph below shows the cumulative frequency curve of the distribution of marks in a class test. What percentage of the students scored mo"
+  },
+  {
+    "id": "q_mth_bad39a70-103",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: moment of a force question was in MTH.",
+    "stemPreview": "A force of 10 N acts at a perpendicular distance of 0.5 m from a pivot. Find its moment."
+  },
+  {
+    "id": "q_mth_bb38b013-13e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table above shows the number of pupils in each age group in a class. What is the probability that a pupil chosen at random is at least 1"
+  },
+  {
+    "id": "q_mth_bc6d41d0-7ea",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a curve that is not present",
+    "stemPreview": "Which equation matches the curve shown?"
+  },
+  {
+    "id": "q_mth_bcd05587-f75",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: malformed replacement expression has zero denominator",
+    "stemPreview": "Simplify 1/(√5 + √3 - √5 - √3). (REPLACEMENT - Original #13 had confusing expression)"
+  },
+  {
+    "id": "q_mth_bcd64104-0e6",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a triangle diagram/data that is not present",
+    "stemPreview": "Find the length XY in the triangle above."
+  },
+  {
+    "id": "q_mth_bce6fe15-756",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circle diagram that is not present",
+    "stemPreview": "PT is a tangent to the circle TYZX. YT = YX and < PTX = 50<sup style='font-size: smaller;'>o</sup>. Calculate < TZY"
+  },
+  {
+    "id": "q_mth_bda5a329-67d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram/graph that is not present",
+    "stemPreview": "If the diagram is the graph of y = x2, the shaded area is"
+  },
+  {
+    "id": "q_mth_be93ae61-ec5",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing ratio values in the statement",
+    "stemPreview": "If p: q = : and q: r = : , find : : ."
+  },
+  {
+    "id": "q_mth_bef3956d-8eb",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "In the pie chart shown, what percentage is represented by the largest sector?"
   },
   {
     "id": "q_mth_c1d6f063-294",
@@ -15057,11 +17409,711 @@
     "stemPreview": "Which is a finite set?"
   },
   {
+    "id": "q_mth_c270db26-cda",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: work done by a force question was in MTH.",
+    "stemPreview": "A force of 10 N acts at 60° to the direction of motion over 4 m. Find the work done."
+  },
+  {
+    "id": "q_mth_c3a0ec8f-571",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "From the Venn diagram, find the probability that a student takes neither subject."
+  },
+  {
+    "id": "q_mth_c3a92b5d-7d3",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive, how many candidates scored between $10$ and $30$?"
+  },
+  {
+    "id": "q_mth_c3d96dd0-50e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows the marks of $50$ students. Find the relative frequency of the class $21 - 30$."
+  },
+  {
+    "id": "q_mth_c3e0e7b2-75d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sphere diagram that is not present",
+    "stemPreview": "Find the volume of the sphere shown, in terms of $\\pi$."
+  },
+  {
+    "id": "q_mth_c42f0a70-f55",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "From the histogram of leaf lengths, how many leaves are between $55$ mm and $65$ mm long?"
+  },
+  {
+    "id": "q_mth_c451429e-592",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a frequency polygon that is not present",
+    "stemPreview": "From the frequency polygon, how many students are in classes with mid-points greater than $20$?"
+  },
+  {
+    "id": "q_mth_c453109f-ace",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a number line diagram that is not present",
+    "stemPreview": "The number line shows the solution set of which inequality?"
+  },
+  {
+    "id": "q_mth_c6154b41-f92",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart shows the statistics of the number of passes and failures in an examination in a school from 2001 to 2004. What is the ratio o"
+  },
+  {
+    "id": "q_mth_c6386f2e-85c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of plant heights that is not present",
+    "stemPreview": "The table shows the heights of $30$ plants. Estimate their mean height, correct to $1$ decimal place."
+  },
+  {
+    "id": "q_mth_c63c5ff7-b35",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table below show the marks obtained in a given test. How many student took the test?"
+  },
+  {
+    "id": "q_mth_c66da7b6-e00",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive of $80$ students' marks, $70\\%$ of the students passed. Estimate the pass mark, to $1$ decimal place."
+  },
+  {
+    "id": "q_mth_c6ec2844-8a0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure that is not present",
+    "stemPreview": "In a figure, PQR = 60<sup style='font-size: smaller;'>o</sup>, PRS = 90<sup style='font-size: smaller;'>o</sup>, RPS = 45<sup style='font-si"
+  },
+  {
+    "id": "q_mth_c6f1d8b6-fd3",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure that is not present",
+    "stemPreview": "In this figure, PQ = PR = PS and SRT = 68$^{\\circ}$. Find QPS."
+  },
+  {
+    "id": "q_mth_c752cbd5-dd3",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "Examine M′∩N from the Venn diagram."
+  },
+  {
+    "id": "q_mth_c7a2be7b-a67",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive of $80$ students' marks, estimate the $90$th percentile."
+  },
+  {
+    "id": "q_mth_c86ad3b2-e36",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, what fraction of the students chose Biology?"
+  },
+  {
+    "id": "q_mth_c86b9ff5-65a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circle/tangent diagram that is not present",
+    "stemPreview": "TQ is tangent to circle XYTR, < YXT = 32$^{\\circ}$, RTQ = 40$^{\\circ}$. Find < YTR"
+  },
+  {
+    "id": "q_mth_c8c0fb14-48b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, find the ratio of Wednesday's sales to Friday's sales."
+  },
+  {
+    "id": "q_mth_c8eee3d1-ca4",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing amount/principal data; stem is truncated",
+    "stemPreview": "Find the principal which amounts to ____________"
+  },
+  {
+    "id": "q_mth_c9dba01a-a08",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart shows the number of bags of rice sold by a shop. On which day were the most bags sold?"
+  },
+  {
+    "id": "q_mth_ca750fde-92b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a distribution table that is not present",
+    "stemPreview": "The distribution below shows the number of days a group of 260 students were absent from school in a particular term. How many students were"
+  },
+  {
+    "id": "q_mth_cad0ca6d-351",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of shoe sizes that is not present",
+    "stemPreview": "From the table of shoe sizes, find the mean shoe size, correct to $2$ decimal places."
+  },
+  {
+    "id": "q_mth_cb28d177-7df",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure that is not present",
+    "stemPreview": "In the fiqure where PQRTU is a circle, ISTI = IRSI and angle TSR = 52<sup style='font-size: smaller;'>o</sup>. Find the angle marked m"
+  },
+  {
+    "id": "q_mth_cb9a8638-e55",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows the scores of $25$ pupils in a test. Find $x$."
+  },
+  {
+    "id": "q_mth_ce000380-84a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a data table for the 30 students' marks that is not present",
+    "stemPreview": "Use $L + \\left(\\frac{\\Delta_{1}}{\\Delta_{1} + \\Delta_{2}}\\right)c$ to estimate the mode of the $30$ students' marks, to $1$ decimal place."
+  },
+  {
+    "id": "q_mth_ced212ba-4b6",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem only states setup about circle diameter EC and gives no question or target angle",
+    "stemPreview": "In the diagram, line $\\overline{EC}$ is a diameter of the circle ABCDE."
+  },
+  {
+    "id": "q_mth_cf9dc4a0-484",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph shows that $y$ varies directly as $x$. Find the constant of variation."
+  },
+  {
+    "id": "q_mth_d00a025f-2f1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "The shaded region in the Venn diagram below is"
+  },
+  {
+    "id": "q_mth_d08d1442-1f2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a grouped frequency table that is not present",
+    "stemPreview": "The table shows the classes of a grouped distribution. Find its mean deviation."
+  },
+  {
+    "id": "q_mth_d1d36e72-4c2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart shows the number of goals scored by a team in its matches. How many matches did the team play?"
+  },
+  {
+    "id": "q_mth_d1f57789-c11",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive of $80$ students' marks, estimate the $10$–$90$ percentile range, to $1$ decimal place."
+  },
+  {
+    "id": "q_mth_d1f96fb2-698",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: angle of depression value is missing from the stem",
+    "stemPreview": "A man stands on a tree 150cm high and sees a boat at an angle of depression of Find the distance of the boat from the base of the tree."
+  },
+  {
+    "id": "q_mth_d3251c8a-7bd",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: projectile/time-to-highest-point question was in MTH.",
+    "stemPreview": "A ball is thrown vertically upwards at 20 m/s. How long does it take to reach its highest point? (Take g = 10 m/s².)"
+  },
+  {
+    "id": "q_mth_d32d9d46-229",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table defines the operation $\\ast$ on the set $\\{a, b, c, d\\}$. Find the identity element."
+  },
+  {
+    "id": "q_mth_d38576a1-f2c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a parallel-lines diagram that is not present",
+    "stemPreview": "The lines are parallel. Find $x$."
+  },
+  {
+    "id": "q_mth_d3a20db0-e10",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to four Venn diagram options that are not present",
+    "stemPreview": "Consider the following statements:\nX: Locally manufactured tyres are attractive\nY: Many locally manufactured tyres do not last long.\nDenotin"
+  },
+  {
+    "id": "q_mth_d519ee53-ace",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart shows the number of siblings of $20$ pupils. Find the mean number of siblings."
+  },
+  {
+    "id": "q_mth_d52f44cb-9a7",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: remainder condition garbled/inconsistent",
+    "stemPreview": "When the expression pm2 + qm + 1 is divided by (m - 1), it has a remainder is 4, Find p and q respectively"
+  },
+  {
+    "id": "q_mth_d53bc02f-a36",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/2a40eb2e607acdcdff4c76f7ffd4fd991080b75f' width='300'/>\nIn this fiqure, PQ = PR = PS and SR"
+  },
+  {
+    "id": "q_mth_d6108987-1fc",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram that is not present",
+    "stemPreview": "The diagram is a circle of radius |QR| = 4cm. $\\bar{R}$ is a tangent to the circle at R. If TPO = 120<sup style='font-size: smaller;'>o</sup"
+  },
+  {
+    "id": "q_mth_d66fc8bf-bfc",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem gives side lengths and parallel lines but asks no question or find target",
+    "stemPreview": "In the diagram,|AB| = 12cm, |AE| = 8cm, |DC| = 9cm and BD||DC"
+  },
+  {
+    "id": "q_mth_d6e808e4-f23",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of ages that is not present",
+    "stemPreview": "The table shows the ages of students in a club. Use it to answer questions 28 and 29.\n\nFind the median age"
+  },
+  {
+    "id": "q_mth_d91948b6-630",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "The histogram shows the marks of students in a test. How many students took the test?"
+  },
+  {
+    "id": "q_mth_d970fbbe-f5b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing value of y in the stem",
+    "stemPreview": "Given that x<sup style='font-size: smaller;'>2</sup> + y<sup style='font-size: smaller;'>2</sup> + k = 60 and x = $\\sqrt{10}$ when y = , fin"
+  },
+  {
+    "id": "q_mth_d994ce24-c7e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a locus diagram that is not present",
+    "stemPreview": "The dashed curve shows the locus of a point $P$. Describe it."
+  },
+  {
+    "id": "q_mth_d9aad8fa-ad1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cone diagram that is not present",
+    "stemPreview": "Find the volume of the cone shown, in terms of $\\pi$."
+  },
+  {
+    "id": "q_mth_d9e8f37e-3ae",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure defining the required perimeter that is not present",
+    "stemPreview": "PQR is the diameter of a semicircle RSP with centre at Q and radius 3.5 cm. If ∠PQT = ∠QRT = 60°, find the perimeter of the figure PTRS."
+  },
+  {
+    "id": "q_mth_da27ca83-742",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a frequency distribution/table that is not present",
+    "stemPreview": "What fraction of the observations lie in the first two classes?"
+  },
+  {
+    "id": "q_mth_dad94d31-186",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: frequency table is garbled and missing values so the total cannot be determined",
+    "stemPreview": "Marks 1²³ 4 5 Frequency² 2 8 4 4 The table above show the marks obtained in a given test. How many student took the test?"
+  },
+  {
+    "id": "q_mth_dc9ad99e-890",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table above gives the distribution of marks obtained by a number of pupils in a class test. Use this information to answer questions 30 "
+  },
+  {
+    "id": "q_mth_dce44511-5c0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a marked point on the circle that is not present",
+    "stemPreview": "The circle shown is the locus of points $r$ units from the origin. Using the marked point, find $r$."
+  },
+  {
+    "id": "q_mth_ddb9a0d0-542",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing probabilities/data",
+    "stemPreview": "Team P and Q are involved in a game of football.What is the probability that the game ends in a draw?"
+  },
+  {
+    "id": "q_mth_de082a36-9d4",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram/figure PTRS that is not present",
+    "stemPreview": "PQR is the diagram of a semicircle RSP with centre at Q and radius of length 3.5cm. If QPT = 60<sup style='font-size: smaller;'>o</sup>. Fin"
+  },
+  {
+    "id": "q_mth_de14d949-210",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: both squared expressions are identical as written, so the difference is 0 and no option matches",
+    "stemPreview": "Evaluate (x + $\\frac{1}{x}$ + 1)<sup style='font-size: smaller;'>2</sup> - (x + $\\frac{1}{x}$ + 1)<sup style='font-size: smaller;'>2</sup>"
+  },
+  {
+    "id": "q_mth_def4fdc3-03e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a grouped distribution table that is not present",
+    "stemPreview": "Find the standard deviation of the grouped distribution shown, correct to $2$ decimal places."
+  },
+  {
+    "id": "q_mth_e11d4adf-5fe",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: cyclic-quadrilateral data inconsistent (x=36° gives opposite angles 144°)",
+    "stemPreview": "A cyclic quadrilateral has angles x, 2x, 3x, 4x. What is x?"
+  },
+  {
+    "id": "q_mth_e147ad7a-e51",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem says consider the statements but the statements are missing; options are Venn diagrams",
+    "stemPreview": "consider the statements:"
+  },
+  {
+    "id": "q_mth_e2fe627f-22f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a data table for the 30 students' marks that is not present",
+    "stemPreview": "Use the formula $L + \\left(\\frac{\\frac{N}{2} - F}{f}\\right)c$ to estimate the median of the $30$ students' marks, to $2$ decimal places."
+  },
+  {
+    "id": "q_mth_e3c0b5c6-be1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: cyclic-quadrilateral angle value and figure are missing",
+    "stemPreview": "PQRS is a cyclic quadrilateral with PQ as diameter of the circle. If < PQS = 15<sup style='font-size: smaller;'>o</sup> find < QRS"
+  },
+  {
+    "id": "q_mth_e5451db6-a7d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: resultant of two forces question was in MTH.",
+    "stemPreview": "Two forces of 5 N and 12 N act at right angles. Find the magnitude of their resultant."
+  },
+  {
+    "id": "q_mth_e5bfef08-d51",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Use of English: critical reasoning/reading item was in MTH.",
+    "stemPreview": "A newspaper article reported that \"Children who routinely compete in vigorous after-school sports on hazy days are three times more likely t"
+  },
+  {
+    "id": "q_mth_e6159fab-55a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cuboid diagram that is not present",
+    "stemPreview": "Find the total surface area of the cuboid shown."
+  },
+  {
+    "id": "q_mth_e6553ed7-971",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ogive that is not present",
+    "stemPreview": "From the ogive of $80$ students, how many students scored between the lower and upper quartiles?"
+  },
+  {
+    "id": "q_mth_e675c217-c49",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart below shows the distribution of marks in a class test. If the pass mark is 5, what percentage of students failed the test?"
+  },
+  {
+    "id": "q_mth_e7627ce1-bb4",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: trigonometric value in stem corrupted/incomplete (theta=3/2 only)",
+    "stemPreview": "If $\\theta$ = $\\frac{3}{2}$ and $\\theta$ is less than 90$^{\\circ}$, calculate tan $\\frac{(90 - \\theta)}{cos^2\\theta}$"
+  },
+  {
+    "id": "q_mth_e7e39fbf-156",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: inequality in stem is garbled (right-hand side/operator missing)",
+    "stemPreview": "If a positive integer, list the values of x which satisfy the equation 3x - 4 < 6 and x - 1 > 0"
+  },
+  {
+    "id": "q_mth_e89807ad-30e",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cylinder diagram that is not present",
+    "stemPreview": "Find the curved surface area of the cylinder shown. (Take π = 22/7)"
+  },
+  {
+    "id": "q_mth_e89b9902-6ad",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph of $y = f(x)$ is shown. Use it to solve $f(x) = 0$."
+  },
+  {
+    "id": "q_mth_ea3a4822-393",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a parallel-lines diagram that is not present",
+    "stemPreview": "The lines are parallel. Find $z$."
+  },
+  {
+    "id": "q_mth_ea836e13-44b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem truncated after \"the money became\" with no amount given",
+    "stemPreview": "A sum of money was invested at 8% per annum simple interest. If after 4 years, the money became"
+  },
+  {
+    "id": "q_mth_eaa98159-987",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a distance-time graph diagram that is not present",
+    "stemPreview": "The diagram is the distance time graph of a vehicle. Find its average speed in kilometers per hour during the journey"
+  },
+  {
+    "id": "q_mth_eb1de3b1-ccd",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled stem and options inconsistent",
+    "stemPreview": "An (n - 2)^{2} sided figure has n diagonals. Find the number n diagonals for 25-sided figure"
+  },
+  {
+    "id": "q_mth_eb3c66b6-a80",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "The pie chart shows the distribution of 600 mathematics textbooks... How many textbooks are for the Technical class?"
+  },
+  {
+    "id": "q_mth_eb6b6d1f-c61",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a line graph that is not present",
+    "stemPreview": "The line graph shows noon temperatures for five days. On how many days was the temperature above $29^\\circ$C?"
+  },
+  {
+    "id": "q_mth_ec170df4-b3d",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of triangle ABC above that is not present",
+    "stemPreview": "In Î”ABC above, BC is produced to D, /AB/ = /AC/ and âˆ BAC = 50<sup style='font-size: smaller;'>o</sup>. Find âˆ ACD"
+  },
+  {
+    "id": "q_mth_ec495354-f75",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, how many bags of rice were sold altogether?"
+  },
+  {
+    "id": "q_mth_eca167dd-7e0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of intersecting lines that is not present",
+    "stemPreview": "Three straight lines EF, GH and LK interest at O as shown above. If ∠KOF = 52$^{\\circ}$ and ∠LOH = 85$^{\\circ}$, calculate the size of ∠EOG."
+  },
+  {
     "id": "q_mth_ee763a03-334",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: no option matches (1/sqrt5) + sqrt5 = 6sqrt5/5 (~2.68); verified answer C=6/5 is wrong",
     "stemPreview": "Simplify (1/√5) + (√5)"
+  },
+  {
+    "id": "q_mth_ef131d22-5f6",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "The bar chart shows the data collected. Which category has the highest value?"
+  },
+  {
+    "id": "q_mth_ef8e3519-70f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Venn diagram that is not present",
+    "stemPreview": "Using the venn diagram, find n(x $\\cap$ y<sup style='font-size: smaller;'>1</sup>)"
+  },
+  {
+    "id": "q_mth_f0c715f4-90f",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sector diagram that is not present",
+    "stemPreview": "Find the length $l$ of the arc of the sector shown. (Take $\\pi = \\frac{22}{7}$.)"
+  },
+  {
+    "id": "q_mth_f1e7d74e-ac9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "In the table, the mode is $4$ and is unique. Find the least possible whole-number value of $y$."
+  },
+  {
+    "id": "q_mth_f23638c2-1a9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a number line diagram that is not present",
+    "stemPreview": "Which inequality has the solution shown on the number line?"
+  },
+  {
+    "id": "q_mth_f25250b6-23b",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a frequency table that is not present",
+    "stemPreview": "This table below gives the scores of a group of students in a Further Mathematics Test. Find the mode of the distribution."
+  },
+  {
+    "id": "q_mth_f371acfb-f72",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is garbled/incomplete and cannot be interpreted",
+    "stemPreview": "if 12 = x, find x where e = 12"
+  },
+  {
+    "id": "q_mth_f464d4ed-3b2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a line graph that is not present",
+    "stemPreview": "The line graph shows the noon temperatures ($^\\circ$C) on five days. Between which two consecutive days was the greatest rise in temperature"
+  },
+  {
+    "id": "q_mth_f50ba506-df2",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: only one point is given; the second point is missing",
+    "stemPreview": "Find the distance between the points ($\\frac{1}{2}$, -$\\frac{1}{2}$)."
+  },
+  {
+    "id": "q_mth_f53cbf2e-195",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sector diagram that is not present",
+    "stemPreview": "Find the length of the arc of the sector shown. (Take π = 22/7)"
+  },
+  {
+    "id": "q_mth_f5c065c5-264",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a binary operation table that is not present",
+    "stemPreview": "Using the table for $\\ast$ on $\\{a, b, c, d\\}$ (identity $c$), find the inverse of $d$."
+  },
+  {
+    "id": "q_mth_f69c7657-bcb",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a number line diagram that is not present",
+    "stemPreview": "The number line shows the solution of one of the inequalities below. Which one?"
+  },
+  {
+    "id": "q_mth_f6fb5d4f-b8c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: maximum-height projectile question was in MTH.",
+    "stemPreview": "A ball is thrown vertically upwards at 20 m/s. Find the maximum height reached. (Take g = 10 m/s².)"
+  },
+  {
+    "id": "q_mth_f7bc8531-212",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled stem and options inconsistent",
+    "stemPreview": "An (n-2)² sided figure has n diagonals. Find the number of diagonals for a 25-sided figure."
+  },
+  {
+    "id": "q_mth_f903cb19-7a1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "The histogram below shows the distribution of passengers in taxis of a certain motor park. How many taxis have more than 4 passengers"
+  },
+  {
+    "id": "q_mth_f9092d82-627",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table defines $\\ast$ on $\\{p, q, r\\}$. Is $\\ast$ commutative?"
+  },
+  {
+    "id": "q_mth_faf83727-e32",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem incomplete; the task/operation on the matrices is missing",
+    "stemPreview": "Two matrices $\\mathbf{M}$ and $\\mathrm{N}$ are defined by $M=\\left(\\begin{array}{ccc}3 & 2 & 1 \\\\ 4 & 1 & 1 \\\\ -1 & 2 & 0\\end{array} \\right)"
+  },
+  {
+    "id": "q_mth_fb349352-3c8",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart of siblings, find the median number of siblings."
+  },
+  {
+    "id": "q_mth_fcbd7ed8-5c1",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: impulse of a force question was in MTH.",
+    "stemPreview": "The impulse of a force is"
+  },
+  {
+    "id": "q_mth_fcdbca75-af0",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled arithmetic/decimal expression in stem",
+    "stemPreview": "If 0.0004131 + 0.414 = 0.41P where 1, 4, and 0 are whole numbers, what is the value of P?"
+  },
+  {
+    "id": "q_mth_fd0e89f3-5bb",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cylinder diagram that is not present",
+    "stemPreview": "Find the volume of the cylinder shown. (Take $\\pi = \\frac{22}{7}$.)"
+  },
+  {
+    "id": "q_mth_ffd4d350-7b9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart that is not present",
+    "stemPreview": "From the pie chart of the farm, what fraction of the land is used for yam?"
   },
   {
     "id": "q_mus_8c5327ea-e82",
