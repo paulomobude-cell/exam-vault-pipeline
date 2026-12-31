@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-31T02:33:42.649Z",
+  "updatedAt": "2026-12-31T02:45:55.144Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1371010,
-    "withAnswerKey": 1010513,
-    "keyConflicts": 84716,
-    "missingKey": 360497,
-    "totalAppearances": 1911550,
-    "deduplicatedClonesSaved": 540540,
+    "canonicalQuestions": 1371106,
+    "withAnswerKey": 1010517,
+    "keyConflicts": 84722,
+    "missingKey": 360589,
+    "totalAppearances": 1911747,
+    "deduplicatedClonesSaved": 540641,
     "passages": 173571,
     "diagramAssets": 8507,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 463831,
+    "JAMB": 464016,
     "WAEC": 156510,
-    "NECO": 33621,
+    "NECO": 33633,
     "POST_UTME": 1751,
     "MMLU": 270574,
     "A_LEVEL": 468,
@@ -39,10 +39,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 397720,
+      "canonical": 397812,
       "withAnswerKey": 223789,
       "keyConflicts": 0,
-      "appearances": 500222
+      "appearances": 500322
     },
     {
       "subjectCode": "BIO",
@@ -91,7 +91,7 @@
       "canonical": 26037,
       "withAnswerKey": 24043,
       "keyConflicts": 0,
-      "appearances": 55585
+      "appearances": 55597
     },
     {
       "subjectCode": "CRS",
@@ -105,7 +105,7 @@
       "canonical": 18492,
       "withAnswerKey": 16415,
       "keyConflicts": 0,
-      "appearances": 44354
+      "appearances": 44364
     },
     {
       "subjectCode": "SOC",
@@ -147,7 +147,7 @@
       "canonical": 12061,
       "withAnswerKey": 12010,
       "keyConflicts": 0,
-      "appearances": 21688
+      "appearances": 21698
     },
     {
       "subjectCode": "FUR_MTH",
@@ -214,10 +214,10 @@
     },
     {
       "subjectCode": "ART",
-      "canonical": 2157,
-      "withAnswerKey": 2092,
+      "canonical": 2161,
+      "withAnswerKey": 2096,
       "keyConflicts": 0,
-      "appearances": 3269
+      "appearances": 3334
     },
     {
       "subjectCode": "MKT",
@@ -8606,13 +8606,12 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 3,
-      "totalHarvested": 7,
-      "lastError": "code_search_http_429",
-      "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T02:36:34.212Z",
-      "updatedAt": "2026-12-30T18:36:34.212Z"
+      "nextPage": 4,
+      "totalHarvested": 19,
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:41:41.639Z"
     },
     {
       "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -8633,11 +8632,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 1,
       "gapStrikes": 1,
-      "lastError": "wayback_paused:cdx_http_503",
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T02:31:43.538Z",
-      "updatedAt": "2026-12-31T01:30:27.911Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T10:42:14.974Z",
+      "updatedAt": "2026-12-31T02:42:14.974Z"
     },
     {
       "cursorKey": "classroom-api-v2:hausa:full",
@@ -10096,13 +10095,12 @@
       "source": "public-classroom",
       "subjectCode": "ECO",
       "examBody": "NECO",
-      "nextPage": 53,
-      "totalHarvested": 260,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T02:38:25.405Z",
-      "updatedAt": "2026-12-30T18:38:25.405Z"
+      "nextPage": 55,
+      "totalHarvested": 272,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:42:32.663Z"
     },
     {
       "cursorKey": "global:global-mmlu-africa:ny:test:3",
@@ -11879,9 +11877,9 @@
       "totalHarvested": 8,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T02:35:55.359Z",
-      "updatedAt": "2026-12-31T02:05:55.359Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T04:41:48.374Z",
+      "updatedAt": "2026-12-31T02:41:48.374Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
@@ -12540,9 +12538,84 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-31T03:02:47.439Z",
       "updatedAt": "2026-12-31T02:32:47.439Z"
+    },
+    {
+      "cursorKey": "gh-search:OAEOFFICIAL/test.oae-web:Quizzes/data/history.json",
+      "source": "github-datasets",
+      "subjectCode": "HIS",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 10,
+      "status": "completed",
+      "updatedAt": "2026-12-31T02:41:49.226Z"
+    },
+    {
+      "cursorKey": "gh-search:dskyle77/jamb-bot:data/english/2012.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-31T02:41:53.452Z"
+    },
+    {
+      "cursorKey": "gh-search:dskyle77/jamb-bot:data/english/2011.json",
+      "source": "github-datasets",
+      "subjectCode": "ENG",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 50,
+      "status": "completed",
+      "updatedAt": "2026-12-31T02:41:53.750Z"
+    },
+    {
+      "cursorKey": "gh-search:OAEOFFICIAL/test.oae-web:Quizzes/data/geography.json",
+      "source": "github-datasets",
+      "subjectCode": "GEO",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 10,
+      "status": "completed",
+      "updatedAt": "2026-12-31T02:41:54.065Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:data-processing",
+      "source": "public-classroom",
+      "subjectCode": "DPR",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:42:35.991Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:fine-arts",
+      "source": "public-classroom",
+      "subjectCode": "ART",
+      "examBody": "JAMB",
+      "nextPage": 14,
+      "totalHarvested": 65,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T03:15:21.881Z",
+      "updatedAt": "2026-12-31T02:45:21.881Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52887377672_1",
+      "source": "all",
+      "itemsFetched": 197,
+      "newCanonical": 96,
+      "clonesLinked": 101,
+      "keyConflicts": 6,
+      "status": "continuing",
+      "timestamp": "2026-12-31T02:45:46.555Z"
+    },
     {
       "runId": "gh_52885621452_1",
       "source": "all",
@@ -12782,16 +12855,6 @@
       "keyConflicts": 4,
       "status": "continuing",
       "timestamp": "2026-12-30T22:12:23.319Z"
-    },
-    {
-      "runId": "gh_52847300414_1",
-      "source": "all",
-      "itemsFetched": 725,
-      "newCanonical": 41,
-      "clonesLinked": 526,
-      "keyConflicts": 96,
-      "status": "continuing",
-      "timestamp": "2026-12-30T22:03:41.116Z"
     }
   ]
 }
