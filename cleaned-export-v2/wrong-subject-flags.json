@@ -3731,6 +3731,20 @@
     "stemPreview": "If the temperature at sea level in a particular place is 200C, place 3500m above sea level in the same area will have a temperature of"
   },
   {
+    "id": "q_geo_0ca979b3-c3a",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
+    "stemPreview": "In the pie chart, agriculture contributes about what fraction of GDP?"
+  },
+  {
+    "id": "q_geo_0e90307a-801",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
+    "stemPreview": "According to the bar chart, the month with the highest rainfall is"
+  },
+  {
     "id": "q_geo_11a09147-3ac",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3743,6 +3757,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
     "stemPreview": "According to the bar chart, arrivals in 2022 were what percentage of those in 2019?"
+  },
+  {
+    "id": "q_geo_1bd2f70d-f86",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
+    "stemPreview": "In the pie chart of farm output, the angle of the sector for cassava is"
   },
   {
     "id": "q_geo_215103b8-e67",
@@ -3780,6 +3801,13 @@
     "stemPreview": "In the contour map shown, if a road is to be built from the foot to the summit with the least gradient, it should"
   },
   {
+    "id": "q_geo_42ff5be9-ef4",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a climate graph of Station B but no graph asset is present",
+    "stemPreview": "The climate graph of Station B shows that the rainy season lasts about"
+  },
+  {
     "id": "q_geo_4f7e1656-4a5",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3799,6 +3827,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Government: African Union replaced the OAU in 2002",
     "stemPreview": "The continental organisation of African states, which replaced the OAU in 2002, is"
+  },
+  {
+    "id": "q_geo_6302e803-96a",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
+    "stemPreview": "In the bar chart, the main source of electricity in the country is"
   },
   {
     "id": "q_geo_649a9f0b-788",
@@ -3836,6 +3871,13 @@
     "stemPreview": "Spring tides occur when the Sun, Earth and Moon are in the position shown in"
   },
   {
+    "id": "q_geo_79fd06ca-656",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a population table and its values but no table asset is present",
+    "stemPreview": "Using the table, the population density of Lagos in 2006 was about"
+  },
+  {
     "id": "q_geo_804bad0a-1ac",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3864,6 +3906,34 @@
     "stemPreview": "The record of all a country's transactions with the rest of the world, including services and capital, is called"
   },
   {
+    "id": "q_geo_a1b3d5fc-ed4",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a temperature graph and its values but no graph asset is present",
+    "stemPreview": "The temperature graph shows that the annual range of temperature is"
+  },
+  {
+    "id": "q_geo_b30109ec-847",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Economics: GDP definition",
+    "stemPreview": "Which of the following best defines 'gross domestic product' (GDP)?"
+  },
+  {
+    "id": "q_geo_b3d7df2a-ffd",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a population table and its values but no table asset is present",
+    "stemPreview": "Using the table, the population density of Bayelsa in 2006 was about"
+  },
+  {
+    "id": "q_geo_b528a3a0-350",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar graph and its values but no graph asset is present",
+    "stemPreview": "According to the bar graph, cocoa output rose from 2021 to 2022 by"
+  },
+  {
     "id": "q_geo_b65001ed-e99",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3883,6 +3953,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: truncated stem omits the actual question",
     "stemPreview": "Study the map of Jada districts and use it to answer this question"
+  },
+  {
+    "id": "q_geo_d4b9924e-46b",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar graph and its values but no graph asset is present",
+    "stemPreview": "The total cocoa output shown in the bar graph for the four years is"
   },
   {
     "id": "q_geo_d70910e9-245",
@@ -3918,6 +3995,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a line graph and its values but no graph asset is present",
     "stemPreview": "According to the line graph, the population in 2010 was about how many times that of 1960?"
+  },
+  {
+    "id": "q_geo_f15ddf3e-a50",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
+    "stemPreview": "In the bar chart, renewable sources (hydro and solar) together supply"
   },
   {
     "id": "q_geo_f936a60c-839",
