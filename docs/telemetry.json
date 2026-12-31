@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T04:09:09.136Z",
+  "updatedAt": "2026-12-31T04:21:52.096Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1371254,
-    "withAnswerKey": 1010665,
-    "keyConflicts": 84787,
+    "canonicalQuestions": 1371256,
+    "withAnswerKey": 1010667,
+    "keyConflicts": 83494,
     "missingKey": 360589,
-    "totalAppearances": 1912644,
-    "deduplicatedClonesSaved": 541390,
+    "totalAppearances": 1912684,
+    "deduplicatedClonesSaved": 541428,
     "passages": 173571,
     "diagramAssets": 8514,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 464540,
+    "JAMB": 464580,
     "WAEC": 156863,
     "NECO": 33653,
     "POST_UTME": 1751,
@@ -116,10 +116,10 @@
     },
     {
       "subjectCode": "COM",
-      "canonical": 19106,
-      "withAnswerKey": 16468,
+      "canonical": 19108,
+      "withAnswerKey": 16470,
       "keyConflicts": 0,
-      "appearances": 39443
+      "appearances": 39483
     },
     {
       "subjectCode": "LIT",
@@ -12182,10 +12182,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T04:02:24.162Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T04:46:56.499Z",
+      "updatedAt": "2026-12-31T04:16:56.499Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:physical-education",
@@ -12420,13 +12420,13 @@
       "source": "public-classroom",
       "subjectCode": "COM",
       "examBody": "JAMB",
-      "nextPage": 3,
-      "totalHarvested": 10,
+      "nextPage": 11,
+      "totalHarvested": 50,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T04:07:27.354Z",
-      "updatedAt": "2026-12-31T02:07:27.354Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T12:20:53.052Z",
+      "updatedAt": "2026-12-31T04:20:53.052Z"
     },
     {
       "cursorKey": "classroom-archive:jamb-y2025:accounts-principles-of-accounts",
@@ -12725,6 +12725,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52899218167_1",
+      "source": "all",
+      "itemsFetched": 40,
+      "newCanonical": 2,
+      "clonesLinked": 38,
+      "keyConflicts": 6,
+      "status": "continuing",
+      "timestamp": "2026-12-31T04:21:35.914Z"
+    },
+    {
       "runId": "gh_52897500750_1",
       "source": "all",
       "itemsFetched": 25,
@@ -12963,16 +12973,6 @@
       "keyConflicts": 3,
       "status": "continuing",
       "timestamp": "2026-12-30T23:27:41.234Z"
-    },
-    {
-      "runId": "gh_52859298410_1",
-      "source": "all",
-      "itemsFetched": 25,
-      "newCanonical": 0,
-      "clonesLinked": 25,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T23:17:43.499Z"
     }
   ]
 }

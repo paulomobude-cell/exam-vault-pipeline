@@ -11911,10 +11911,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "active",
-    "consecutiveBlocks": 0,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T04:02:24.162Z"
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T04:46:56.499Z",
+    "updatedAt": "2026-12-31T04:16:56.499Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:physical-education",
@@ -12149,13 +12149,13 @@
     "source": "public-classroom",
     "subjectCode": "COM",
     "examBody": "JAMB",
-    "nextPage": 3,
-    "totalHarvested": 10,
+    "nextPage": 11,
+    "totalHarvested": 50,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T04:07:27.354Z",
-    "updatedAt": "2026-12-31T02:07:27.354Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T12:20:53.052Z",
+    "updatedAt": "2026-12-31T04:20:53.052Z"
   },
   {
     "cursorKey": "classroom-archive:jamb-y2025:accounts-principles-of-accounts",
