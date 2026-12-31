@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:45:25.786Z",
+  "updatedAt": "2026-12-31T15:54:32.725Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -11335,10 +11335,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "active",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T14:13:46.576Z"
+      "status": "asn_quarantined",
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2027-01-01T15:53:42.432Z",
+      "updatedAt": "2026-12-31T15:53:42.432Z"
     },
     {
       "cursorKey": "wayback:myschool-agr",
@@ -55696,6 +55696,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52993533029_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-31T15:54:20.189Z"
+    },
+    {
       "runId": "gh_52990989594_1",
       "source": "all",
       "itemsFetched": 1025,
@@ -55934,16 +55944,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-31T07:15:34.050Z"
-    },
-    {
-      "runId": "gh_52912025519_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "standby_cooldown",
-      "timestamp": "2026-12-31T06:02:24.114Z"
     }
   ]
 }
