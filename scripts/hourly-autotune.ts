@@ -47,6 +47,11 @@ async function main() {
     changes.push(
       `Sanitized (${cleanStats.reroutedBioToPhy} BIO->PHY rerouted, -${cleanStats.purgedQuestions} invalid Qs, ${cleanStats.ngqQuestionsCleaned} ngq Qs cleaned, ${cleanStats.ngqAnswersBackfilled} answer keys backfilled, ${cleanStats.refreshedFingerprints} fingerprints refreshed, +${cleanStats.diagramsLinked} WebP diagrams, ${cleanStats.sqlBatchesRebuilt} SQL batches).`
     );
+  } else if (cleanStats.massPurgeBlocked) {
+    changes.push(
+      `CleanVault HELD by mass-purge guard: would drop ${cleanStats.massPurgeAlert?.invalidQuestions ?? "?"} Qs / ${cleanStats.massPurgeAlert?.invalidAppearances ?? "?"} appearances. Audit vault/ledger/clean-purge-alert.json, re-check the importer for the listed sources, then retry.`
+    );
+    console.warn("[Autotune] CleanVault was blocked by the mass-purge guard — see vault/ledger/clean-purge-alert.json");
   }
 
   // 1. Compact completed gh-tree:<repo>:<subfile> cursors into their repo-level :__ALL__ summaries

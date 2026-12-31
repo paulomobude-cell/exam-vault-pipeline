@@ -62,24 +62,110 @@ async function writeJsonlOrDeleteIfEmpty<T>(filePath: string, rows: T[]): Promis
  *    even if earlier ingestion mislabeled them `THEORY` while carrying a single-letter `A-E` answer key.
  *  - Drops MCQs whose verified single-letter key `A-E` does not match any non-empty option key.
  */
-export function isQuestionQualityValid(q: CanonicalQuestionRecord): boolean {
+export function questionQualityFailureReason(q: CanonicalQuestionRecord): string | null {
   const stem = (q.stemMd ?? "").trim();
-  if (stem.length < 6) return false;
-  if (/\*{2,}\s*incomplete\b/i.test(stem)) return false;
+  if (stem.length < 6) return "short_stem";
+  if (/\*{2,}\s*incomplete\b/i.test(stem)) return "incomplete_ocr";
   // Placeholder-only stems such as "*-73-*" (the real question was a shared
   // passage we never captured) are not answerable standalone.
-  if (/^\*-\s*\d+\s*-\*$/.test(stem)) return false;
+  if (/^\*-\s*\d+\s*-\*$/.test(stem)) return "placeholder_stem";
 
   const nonEmptyOpts = (q.options ?? []).filter((o) => (o.textMd ?? "").trim().length > 0);
   const ans = (q.verifiedAnswer ?? "").trim().toUpperCase();
   const hasMcqLetterKey = /^[A-E]$/.test(ans);
 
-  if (q.paperType === "OBJ" && nonEmptyOpts.length < 2) return false;
-  if (hasMcqLetterKey && nonEmptyOpts.length < 2) return false;
-  if (hasMcqLetterKey && !nonEmptyOpts.some((o) => o.key.trim().toUpperCase() === ans)) return false;
+  if (q.paperType === "OBJ" && nonEmptyOpts.length < 2) return "obj_without_choices";
+  if (hasMcqLetterKey && nonEmptyOpts.length < 2) return "mcq_key_without_choices";
+  if (hasMcqLetterKey && !nonEmptyOpts.some((o) => o.key.trim().toUpperCase() === ans)) {
+    return "key_not_in_choices";
+  }
+  return null;
+}
 
-  q.options = nonEmptyOpts;
+export function isQuestionQualityValid(q: CanonicalQuestionRecord): boolean {
+  if (questionQualityFailureReason(q)) return false;
+  q.options = (q.options ?? []).filter((o) => (o.textMd ?? "").trim().length > 0);
   return true;
+}
+
+/**
+ * Safety rail for destructive cleaning. A sudden drop in question counts is
+ * almost never "a pile of junk": the last time this fired it was 6.5k valid
+ * JAMB questions whose choices lived in a singular `option: {a,b,c,d}` object
+ * the importer never read. Never accept a mass purge without auditing the
+ * affected sources first; see AGENTS.md ("Mass-purge guard").
+ */
+export const MAX_UNATTENDED_PURGE_QUESTIONS = 250;
+
+interface PurgePreflight {
+  totalQuestions: number;
+  invalidQuestions: number;
+  invalidAppearances: number;
+  byReason: Record<string, number>;
+  topSources: Array<{ prefix: string; appearances: number }>;
+  sample: Array<{ id: string; reason: string; stem: string; options: number; answer: string }>;
+}
+
+async function preflightQualityAudit(): Promise<PurgePreflight> {
+  const invalid = new Map<string, { reason: string; question: CanonicalQuestionRecord }>();
+  let totalQuestions = 0;
+  const qDir = path.resolve("vault/questions");
+  if (fsSync.existsSync(qDir)) {
+    for (const file of (await fs.readdir(qDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
+      const subj = extractShardSubject(file);
+      if (!VALID_SENIOR_SUBJECT_CODES.has(subj)) continue;
+      for (const q of await readJsonlFile<CanonicalQuestionRecord>(path.join(qDir, file))) {
+        totalQuestions++;
+        const reason = questionQualityFailureReason(q);
+        if (reason) invalid.set(q.id, { reason, question: q });
+      }
+    }
+  }
+  const byReason: Record<string, number> = {};
+  const bySource: Record<string, number> = {};
+  const invalidWithAppearance = new Set<string>();
+  let invalidAppearances = 0;
+  const appDir = path.resolve("vault/appearances");
+  if (fsSync.existsSync(appDir) && invalid.size > 0) {
+    for (const file of (await fs.readdir(appDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
+      const subj = extractShardSubject(file);
+      if (!VALID_SENIOR_SUBJECT_CODES.has(subj)) continue;
+      for (const a of await readJsonlFile<AppearanceRecord>(path.join(appDir, file))) {
+        const hit = invalid.get(a.canonicalQuestionId);
+        if (!hit) continue;
+        invalidAppearances++;
+        invalidWithAppearance.add(a.canonicalQuestionId);
+        byReason[hit.reason] = (byReason[hit.reason] ?? 0) + 1;
+        const parts = (a.sourceId ?? "unknown").split(":");
+        const prefix = parts.slice(0, 2).join(":");
+        bySource[prefix] = (bySource[prefix] ?? 0) + 1;
+      }
+    }
+  }
+  const topSources = Object.entries(bySource)
+    .sort((x, y) => y[1] - x[1])
+    .slice(0, 12)
+    .map(([prefix, appearances]) => ({ prefix, appearances }));
+  const sample = Array.from(invalidWithAppearance)
+    .slice(0, 10)
+    .map((id) => {
+      const hit = invalid.get(id)!;
+      return {
+        id,
+        reason: hit.reason,
+        stem: (hit.question.stemMd ?? "").slice(0, 140),
+        options: (hit.question.options ?? []).filter((o) => (o.textMd ?? "").trim()).length,
+        answer: hit.question.verifiedAnswer ?? "",
+      };
+    });
+  return {
+    totalQuestions,
+    invalidQuestions: invalidWithAppearance.size,
+    invalidAppearances,
+    byReason,
+    topSources,
+    sample,
+  };
 }
 
 /**
@@ -305,7 +391,7 @@ async function rebuildSqlBatchesFromSanitizedVault(): Promise<number> {
   return batchIdx - 1;
 }
 
-export async function ensureVaultSanitized(options: { force?: boolean; updateTelemetry?: boolean } = {}): Promise<{
+export async function ensureVaultSanitized(options: { force?: boolean; updateTelemetry?: boolean; allowLargePurge?: boolean } = {}): Promise<{
   ran: boolean;
   reroutedBioToPhy: number;
   purgedAppearances: number;
@@ -316,6 +402,8 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
   ngqQuestionsCleaned: number;
   ngqAnswersBackfilled: number;
   refreshedFingerprints: number;
+  massPurgeBlocked: boolean;
+  massPurgeAlert?: PurgePreflight;
 }> {
   const cfg = loadRuntimeConfigSync();
   if (!options.force && cfg.cleanRevision === TARGET_CLEAN_REVISION) {
@@ -330,8 +418,62 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
       ngqQuestionsCleaned: 0,
       ngqAnswersBackfilled: 0,
       refreshedFingerprints: 0,
+      massPurgeBlocked: false,
     };
   }
+
+  // 0. MASS-PURGE GUARD: refuse to silently delete a large share of the vault.
+  // If the cleaning would remove more than MAX_UNATTENDED_PURGE_QUESTIONS
+  // questions, stop before touching any file, dump a per-source/per-reason
+  // audit to vault/ledger/clean-purge-alert.json and return without cleaning.
+  // Never assume the dropped questions are junk: re-check the importer/parser
+  // for the sources listed in the alert, fix it and re-harvest first.
+  // Deliberate re-runs after an audit can opt out with --allow-large-purge
+  // or CLEAN_ALLOW_LARGE_PURGE=1.
+  const allowLargePurge = options.allowLargePurge === true || process.env.CLEAN_ALLOW_LARGE_PURGE === "1";
+  if (!allowLargePurge) {
+    const preflight = await preflightQualityAudit();
+    if (preflight.invalidQuestions > MAX_UNATTENDED_PURGE_QUESTIONS) {
+      const alertPath = path.resolve("vault/ledger/clean-purge-alert.json");
+      await fs.mkdir(path.dirname(alertPath), { recursive: true });
+      await fs.writeFile(
+        alertPath,
+        JSON.stringify(
+          {
+            detectedAt: new Date().toISOString(),
+            revision: TARGET_CLEAN_REVISION,
+            threshold: MAX_UNATTENDED_PURGE_QUESTIONS,
+            message:
+              "Mass-purge guard: cleaning would drop more questions than allowed unattended. Audit the listed sources/reasons, verify whether an importer/parser bug emptied options or keys, fix and re-harvest before retrying.",
+            ...preflight,
+          },
+          null,
+          2
+        ) + "\n",
+        "utf8"
+      );
+      console.warn(
+        `[CleanVault] MASS-PURGE GUARD: blocked cleaning that would drop ${preflight.invalidQuestions} questions / ${preflight.invalidAppearances} appearances. ` +
+          `Reasons: ${JSON.stringify(preflight.byReason)}. Top sources: ${JSON.stringify(preflight.topSources.slice(0, 6))}. ` +
+          `Audit vault/ledger/clean-purge-alert.json, re-check the parser for those sources, re-harvest, then retry (CLEAN_ALLOW_LARGE_PURGE=1 only after the audit).`
+      );
+      return {
+        ran: false,
+        reroutedBioToPhy: 0,
+        purgedAppearances: 0,
+        purgedQuestions: 0,
+        purgedFingerprints: 0,
+        diagramsLinked: 0,
+        sqlBatchesRebuilt: 0,
+        ngqQuestionsCleaned: 0,
+        ngqAnswersBackfilled: 0,
+        refreshedFingerprints: 0,
+        massPurgeBlocked: true,
+        massPurgeAlert: preflight,
+      };
+    }
+  }
+  await fs.unlink(path.resolve("vault/ledger/clean-purge-alert.json")).catch(() => {});
 
   await fs.unlink(path.resolve("vault/ledger/booklets.json")).catch(() => {});
 
@@ -548,13 +690,15 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
     ngqQuestionsCleaned,
     ngqAnswersBackfilled,
     refreshedFingerprints,
+    massPurgeBlocked: false,
   };
 }
 
 const isMainModule = process.argv[1] && path.resolve(process.argv[1]) === path.resolve("scripts/clean-vault.ts");
 if (isMainModule) {
   const force = process.argv.includes("--force");
-  ensureVaultSanitized({ force, updateTelemetry: true }).catch((err) => {
+  const allowLargePurge = process.argv.includes("--allow-large-purge");
+  ensureVaultSanitized({ force, updateTelemetry: true, allowLargePurge }).catch((err) => {
     console.error("[CleanVault] Failed:", err);
     process.exit(1);
   });
