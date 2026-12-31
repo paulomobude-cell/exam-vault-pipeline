@@ -94,7 +94,10 @@ function parseStreamKey(key: string): StreamMeta | null {
   const subjectSlug = parts[3].toLowerCase();
   const examYear = Number.parseInt(parts[4], 10);
   if (!/^(jamb|waec|neco|nabteb)(-gce)?$/.test(examRaw)) return null;
-  if (!Number.isFinite(examYear) || examYear < 1980 || examYear > 2030) return null;
+  // JAMB/WAEC archive papers go back to 1978-1979 (e.g. skolra english/1979);
+  // keep the bound wide enough that seeded cursors never become unparseable
+  // orphans that look runnable to the relay but are skipped by the harvester.
+  if (!Number.isFinite(examYear) || examYear < 1970 || examYear > 2030) return null;
   const subjectCode = normalizeSubjectCode(subjectSlug);
   if (!subjectCode) return null;
 
