@@ -166,7 +166,7 @@ async function main() {
         if (s.hasMoreWork) needsContinuation = true;
       } else if (adapter === "ng-qbanks") {
         const s = await harvestNgQbanks(ingestor, {
-          maxFetchesThisRun: explicitMaxPages ? Math.max(60, maxPages) : 1800,
+          maxFetchesThisRun: explicitMaxPages ? Math.max(60, maxPages) : 3200,
           concurrency: 4,
           deadlineEpochMs,
         });
