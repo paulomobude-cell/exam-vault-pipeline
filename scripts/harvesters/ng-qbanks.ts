@@ -186,70 +186,130 @@ type FetchResult = {
 
 // Cloudflare in front of vantelum.com returns 403 to plain undici fetches
 // from GitHub-hosted runner IPs. A real headless Chromium passes the browser
-// check (and keeps the clearance cookie in one shared context).
+// check (and keeps the clearance cookie in one shared context). Requests are
+// strictly serialised and paced (~1 request / 2.2s): firing four parallel
+// browser navigations at Cloudflare tripped a 403 on the 4th request.
 let vantelumBrowser: Browser | null = null;
 let vantelumContext: BrowserContext | null = null;
 let vantelumUseBrowserOnly = false;
+let vantelumNextRequestAt = 0;
+let vantelumConsecutiveFailures = 0;
+let vantelumQueue: Promise<void> = Promise.resolve();
+
+const VANTELUM_CHALLENGE_RE =
+  /just a moment|checking your browser|cf-browser-verification|challenge-platform|attention required|verify you are human|enable javascript and cookies/i;
+
+function isVantelumChallenge(html: string): boolean {
+  return VANTELUM_CHALLENGE_RE.test(html.slice(0, 9000));
+}
+
+function hasVantelumContent(html: string, url: string): boolean {
+  if (isVantelumChallenge(html)) return false;
+  if (url.includes("/sitemap")) return /<urlset[\s>]/i.test(html) && /<loc>/i.test(html);
+  return /class="q-item/.test(html);
+}
+
+async function ensureVantelumContext(): Promise<BrowserContext> {
+  if (!vantelumBrowser || !vantelumBrowser.isConnected() || !vantelumContext) {
+    vantelumBrowser = await chromium.launch({
+      headless: true,
+      args: ["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+    });
+    vantelumContext = await vantelumBrowser.newContext({
+      userAgent: firstUa(0),
+      locale: "en-GB",
+      viewport: { width: 1366, height: 768 },
+    });
+    await vantelumContext.addInitScript(() => {
+      Object.defineProperty(navigator, "webdriver", { get: () => false });
+    });
+  }
+  return vantelumContext;
+}
 
 async function fetchVantelumViaBrowser(url: string, breaker: HostCircuitBreaker, timeoutMs: number): Promise<FetchResult> {
+  let resolveSlot!: () => void;
+  const prev = vantelumQueue;
+  vantelumQueue = new Promise<void>((resolve) => {
+    resolveSlot = resolve;
+  });
+  await prev;
   try {
-    if (!vantelumBrowser || !vantelumBrowser.isConnected()) {
-      vantelumBrowser = await chromium.launch({
-        headless: true,
-        args: ["--disable-blink-features=AutomationControlled", "--no-sandbox"],
-      });
-      vantelumContext = await vantelumBrowser.newContext({
-        userAgent: firstUa(0),
-        locale: "en-GB",
-        viewport: { width: 1366, height: 768 },
-      });
-      await vantelumContext.addInitScript(() => {
-        Object.defineProperty(navigator, "webdriver", { get: () => false });
-      });
-    }
-    const ctx = vantelumContext!;
-    const page = await ctx.newPage();
-    try {
-      let resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: timeoutMs + 8_000 });
-      let status = resp?.status() ?? 0;
-      await page.waitForTimeout(2_200);
-      let html = await page.content();
-      if (/just a moment|checking your browser|cf-browser-verification|challenge-platform/i.test(html.slice(0, 8000))) {
-        await page.waitForTimeout(4_500);
-        const retry = await page.reload({ waitUntil: "domcontentloaded", timeout: timeoutMs + 8_000 }).catch(() => null);
-        if (retry) status = retry.status();
-        html = await page.content();
+    const waitMs = Math.max(0, vantelumNextRequestAt - Date.now());
+    if (waitMs > 0) await sleep(waitMs);
+    vantelumNextRequestAt = Date.now() + 2_200;
+
+    let lastStatus = 0;
+    let lastHtml = "";
+    let lastError = "";
+
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      let page: Awaited<ReturnType<BrowserContext["newPage"]>> | null = null;
+      try {
+        const ctx = await ensureVantelumContext();
+        page = await ctx.newPage();
+        const resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: timeoutMs + 10_000 });
+        lastStatus = resp?.status() ?? 0;
+        if (lastStatus === 404 || lastStatus === 410) {
+          return { ok: false, status: lastStatus, text: "", kind: "not_found" };
+        }
+        // Give a managed challenge time to solve itself and reload the page.
+        let html = await page.content();
+        for (let w = 0; w < 4 && !hasVantelumContent(html, url); w++) {
+          await page.waitForTimeout(w === 0 ? 1_800 : 3_000);
+          html = await page.content();
+        }
+        lastHtml = html;
+        if (hasVantelumContent(html, url)) {
+          vantelumUseBrowserOnly = true;
+          vantelumConsecutiveFailures = 0;
+          breaker.recordOutcome(url, "ok", 200);
+          return { ok: true, status: 200, text: html, kind: "ok" };
+        }
+        lastError = `challenge/HTTP ${lastStatus}`;
+      } catch (err) {
+        lastStatus = 0;
+        lastError = String((err as Error)?.message ?? err).slice(0, 140);
+      } finally {
+        if (page) await page.close().catch(() => undefined);
       }
-      const kind = classifyHttpResponse(status, html.slice(0, 4096));
-      const ok = status >= 200 && status < 300 && kind === "ok";
-      if (ok) {
-        vantelumUseBrowserOnly = true;
-        breaker.recordOutcome(url, "ok", status);
-      } else if (kind === "waf_block" || kind === "rate_limited") {
-        breaker.recordOutcome(url, kind, status, `browser_http_${status}`);
+      if (attempt < 3) {
+        // Back off before retrying; recreate the context if a challenge seems stuck.
+        if (attempt === 2 && (lastStatus === 403 || /challenge|HTTP 0/i.test(lastError))) {
+          try {
+            await vantelumContext?.close();
+          } catch {
+            // ignore
+          }
+          vantelumContext = null;
+        }
+        await sleep(4_000 * attempt);
       }
-      return {
-        ok,
-        status,
-        text: html,
-        kind,
-        error: ok ? undefined : `browser HTTP ${status}`,
-      };
-    } finally {
-      await page.close().catch(() => undefined);
     }
-  } catch (err) {
+
+    vantelumConsecutiveFailures++;
+    // Trip the host circuit only after repeated failures; a single Cloudflare
+    // hiccup must not block all 500 vantelum cursors for a whole run.
+    const trip = vantelumConsecutiveFailures >= 3;
+    if (trip) breaker.recordOutcome(url, "waf_block", lastStatus, `browser_${lastStatus}`);
     return {
       ok: false,
-      status: 0,
-      text: "",
-      kind: "transient_error",
-      error: `browser: ${String((err as Error)?.message ?? err).slice(0, 140)}`,
+      status: lastStatus,
+      text: lastHtml,
+      kind: trip ? "waf_block" : "transient_error",
+      error: `browser ${lastError || `HTTP ${lastStatus}`} (fail ${vantelumConsecutiveFailures})`,
     };
+  } finally {
+    resolveSlot();
   }
 }
 
 export async function closeNgQbanksBrowser(): Promise<void> {
+  try {
+    await vantelumQueue;
+  } catch {
+    // ignore
+  }
   try {
     await vantelumContext?.close();
   } catch {
@@ -278,8 +338,7 @@ async function fetchPage(
   }
 
   if (hostname === "vantelum.com" && vantelumUseBrowserOnly) {
-    const browserRes = await fetchVantelumViaBrowser(url, breaker, timeoutMs);
-    if (browserRes.ok || browserRes.status !== 0) return browserRes;
+    return await fetchVantelumViaBrowser(url, breaker, timeoutMs);
   }
 
   try {
