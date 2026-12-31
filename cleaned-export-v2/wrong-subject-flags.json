@@ -23415,6 +23415,13 @@
     "stemPreview": "The relief feature marked A - B in the mapped area can best be described as a"
   },
   {
+    "id": "q_geo_00c633ab-669",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a map whose scale is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/5ac8314244c48b438d244e16d1a507fbff3bfcaf' width='300'/>\n\nWhat is the scale of the map in st"
+  },
+  {
     "id": "q_geo_0217c8bc-6ae",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -23709,6 +23716,13 @@
     "stemPreview": "On the sketch map, the dashed line running north to south is"
   },
   {
+    "id": "q_geo_3cdd9983-d60",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a map whose scale is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/9663c4a1432a6bd4924202b1422c2155f61e43b4' width='300'/>\n\nThe scale of the map is __________"
+  },
+  {
     "id": "q_geo_3da13020-3ad",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -23828,6 +23842,13 @@
     "stemPreview": "The banking consolidation of 2005 required Nigerian banks to have a minimum capital base of"
   },
   {
+    "id": "q_geo_5225a655-aa5",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a contour map that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/9663c4a1432a6bd4924202b1422c2155f61e43b4' width='300'/>\n\nThe countour interval on the map i"
+  },
+  {
     "id": "q_geo_536b255f-3e2",
     "currentSubjectCode": "GEO",
     "paperType": "THEORY",
@@ -23933,6 +23954,13 @@
     "stemPreview": "The countries listed in Table X below contributed money as indicated for a joint project in the year 2017. Use the data in the table to answ"
   },
   {
+    "id": "q_geo_6632f9d6-4e9",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a map of NITY district that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/5ac8314244c48b438d244e16d1a507fbff3bfcaf' width='300'/>\n\nThe relief feature on the west of "
+  },
+  {
     "id": "q_geo_6694f1c8-0d8",
     "currentSubjectCode": "GEO",
     "paperType": "THEORY",
@@ -23994,6 +24022,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a climate graph shown but no graph asset is present",
     "stemPreview": "The graph shown is typical of which climate?"
+  },
+  {
+    "id": "q_geo_729d4716-3da",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a contour map that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/5ac8314244c48b438d244e16d1a507fbff3bfcaf' width='300'/>\n\nWhat is the contour interval of th"
   },
   {
     "id": "q_geo_729dd044-413",
@@ -24561,6 +24596,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
     "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question below\n\nThe distance between <b>DAMBO</b> and <b>Ogoh</b> as the crow flies"
+  },
+  {
+    "id": "q_geo_daa1dd44-756",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a map of NITY district whose original scale is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/5ac8314244c48b438d244e16d1a507fbff3bfcaf' width='300'/>\n\nIf the map of NITY DISTRICT is red"
   },
   {
     "id": "q_geo_dadb1a5b-3b4",

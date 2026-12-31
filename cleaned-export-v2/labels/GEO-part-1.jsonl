@@ -5450,13 +5450,13 @@
 {"id": "q_geo_72af543d-bb7", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iub009idnqmqa96e4dd", "subTopicId": "cmw979iv4009sdnqm0ddml332", "wrongSubject": null}
 {"id": "q_geo_0201d694-78b", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iem004gdnqmzmre9ved", "subTopicId": "cmw979iez004idnqms6f2fvvu", "wrongSubject": null}
 {"id": "q_geo_43fa8ff8-847", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979ihs005cdnqm5ufqmdad", "subTopicId": "cmw979iia005gdnqmc4756575", "wrongSubject": null}
-{"id": "q_geo_daa1dd44-756", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979icg003ydnqm08fx1vd7", "subTopicId": "cmw979ics0042dnqm49y9jd3p", "wrongSubject": null}
+{"id": "q_geo_daa1dd44-756", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979icg003ydnqm08fx1vd7", "subTopicId": "cmw979ics0042dnqm49y9jd3p", "wrongSubject": "BROKEN: refers to a map of NITY district whose original scale is not present"}
 {"id": "q_geo_7aff0476-56a", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979ilf006gdnqmiegi3byo", "subTopicId": "cmw979im3006qdnqmvnibwb1j", "wrongSubject": null}
 {"id": "q_geo_84ca743b-a81", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979ir3008ednqmb5jp84y9", "subTopicId": "cmw979iri008kdnqm03my6uat", "wrongSubject": null}
 {"id": "q_geo_d43bced1-f5e", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iv7009udnqmhcxqwpyz", "subTopicId": "cmw979ivl009ydnqmnnkfr5re", "wrongSubject": null}
 {"id": "q_geo_65df0aa7-f42", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iha0054dnqmowy8uy21", "subTopicId": "cmw979iho005adnqmtzxr16hn", "wrongSubject": null}
 {"id": "q_geo_2fe39cca-79d", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979idw0048dnqm6ykz07r5", "subTopicId": "cmw979iei004ednqm9ss2pqtx", "wrongSubject": null}
-{"id": "q_geo_6632f9d6-4e9", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979idw0048dnqm6ykz07r5", "subTopicId": "cmw979iei004ednqm9ss2pqtx", "wrongSubject": null}
+{"id": "q_geo_6632f9d6-4e9", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979idw0048dnqm6ykz07r5", "subTopicId": "cmw979iei004ednqm9ss2pqtx", "wrongSubject": "BROKEN: refers to a map of NITY district that is not present"}
 {"id": "q_geo_3d827ac6-cd4", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979ilf006gdnqmiegi3byo", "subTopicId": "cmw979im3006qdnqmvnibwb1j", "wrongSubject": null}
 {"id": "q_geo_2199620d-760", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iha0054dnqmowy8uy21", "subTopicId": "cmw979iho005adnqmtzxr16hn", "wrongSubject": null}
 {"id": "q_geo_b4ddf55f-1bf", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979ilf006gdnqmiegi3byo", "subTopicId": "cmw979ils006mdnqmfxdhqkzq", "wrongSubject": null}
@@ -5495,9 +5495,9 @@
 {"id": "q_geo_c61f1b29-60c", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979ilf006gdnqmiegi3byo", "subTopicId": "cmw979im3006qdnqmvnibwb1j", "wrongSubject": null}
 {"id": "q_geo_f0164c39-bac", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979icg003ydnqm08fx1vd7", "subTopicId": "cmw979ico0040dnqmykzf78ko", "wrongSubject": null}
 {"id": "q_geo_7f8e3a05-4e8", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979ilf006gdnqmiegi3byo", "subTopicId": "cmw979ils006mdnqmfxdhqkzq", "wrongSubject": null}
-{"id": "q_geo_5225a655-aa5", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979idw0048dnqm6ykz07r5", "subTopicId": "cmw979iei004ednqm9ss2pqtx", "wrongSubject": null}
+{"id": "q_geo_5225a655-aa5", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979idw0048dnqm6ykz07r5", "subTopicId": "cmw979iei004ednqm9ss2pqtx", "wrongSubject": "BROKEN: refers to a contour map that is not present"}
 {"id": "q_geo_71580b79-1a6", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iik005mdnqmad8yh68r", "subTopicId": "cmw979iiv005odnqmzerxkq38", "wrongSubject": null}
-{"id": "q_geo_00c633ab-669", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979icg003ydnqm08fx1vd7", "subTopicId": "cmw979ico0040dnqmykzf78ko", "wrongSubject": null}
+{"id": "q_geo_00c633ab-669", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979icg003ydnqm08fx1vd7", "subTopicId": "cmw979ico0040dnqmykzf78ko", "wrongSubject": "BROKEN: refers to a map whose scale is not present"}
 {"id": "q_geo_48060e12-57d", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979ilf006gdnqmiegi3byo", "subTopicId": "cmw979ilo006kdnqm0cbzdtnj", "wrongSubject": null}
 {"id": "q_geo_1b42d42a-e35", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979idw0048dnqm6ykz07r5", "subTopicId": "cmw979iei004ednqm9ss2pqtx", "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present"}
 {"id": "q_geo_65d07c06-4f5", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979icg003ydnqm08fx1vd7", "subTopicId": "cmw979ico0040dnqmykzf78ko", "wrongSubject": null}
@@ -5509,13 +5509,13 @@
 {"id": "q_geo_11a3f046-45c", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979idw0048dnqm6ykz07r5", "subTopicId": "cmw979iei004ednqm9ss2pqtx", "wrongSubject": null}
 {"id": "q_geo_8f0e4c0d-b55", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979idw0048dnqm6ykz07r5", "subTopicId": "cmw979iei004ednqm9ss2pqtx", "wrongSubject": null}
 {"id": "q_geo_20fcacc5-691", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iha0054dnqmowy8uy21", "subTopicId": "cmw979iho005adnqmtzxr16hn", "wrongSubject": null}
-{"id": "q_geo_729d4716-3da", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979idw0048dnqm6ykz07r5", "subTopicId": "cmw979iei004ednqm9ss2pqtx", "wrongSubject": null}
+{"id": "q_geo_729d4716-3da", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979idw0048dnqm6ykz07r5", "subTopicId": "cmw979iei004ednqm9ss2pqtx", "wrongSubject": "BROKEN: refers to a contour map that is not present"}
 {"id": "q_geo_8135ddff-2bf", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979ivw00a6dnqmf2ce0xop", "subTopicId": "cmw979iwm00aednqmwbwhwbod", "wrongSubject": null}
 {"id": "q_geo_1e851965-c8d", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979ir3008ednqmb5jp84y9", "subTopicId": "cmw979iri008kdnqm03my6uat", "wrongSubject": null}
 {"id": "q_geo_4134876f-283", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iha0054dnqmowy8uy21", "subTopicId": "cmw979iho005adnqmtzxr16hn", "wrongSubject": null}
 {"id": "q_geo_36128f3f-8b6", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979icg003ydnqm08fx1vd7", "subTopicId": "cmw979ico0040dnqmykzf78ko", "wrongSubject": null}
 {"id": "q_geo_bc9c11a5-c7d", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979idw0048dnqm6ykz07r5", "subTopicId": "cmw979iei004ednqm9ss2pqtx", "wrongSubject": null}
-{"id": "q_geo_3cdd9983-d60", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979icg003ydnqm08fx1vd7", "subTopicId": "cmw979ico0040dnqmykzf78ko", "wrongSubject": null}
+{"id": "q_geo_3cdd9983-d60", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979icg003ydnqm08fx1vd7", "subTopicId": "cmw979ico0040dnqmykzf78ko", "wrongSubject": "BROKEN: refers to a map whose scale is not present"}
 {"id": "q_geo_54762ebb-09b", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iha0054dnqmowy8uy21", "subTopicId": "cmw979iho005adnqmtzxr16hn", "wrongSubject": null}
 {"id": "q_geo_c613d5df-40c", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979ita0094dnqm97pb7d0d", "subTopicId": "cmw979itn009adnqm6psbtdun", "wrongSubject": null}
 {"id": "q_geo_967e2e93-f97", "subjectId": "cmve6bwcg01p02qqae4vvdvmo", "topicId": "cmw979iha0054dnqmowy8uy21", "subTopicId": "cmw979iho005adnqmtzxr16hn", "wrongSubject": null}
