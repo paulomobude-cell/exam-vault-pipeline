@@ -3794,6 +3794,13 @@
     "stemPreview": "In the pie chart of farm output, the angle of the sector for cassava is"
   },
   {
+    "id": "q_geo_1bdbad3c-a51",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a levelling book and its values but no table asset is present",
+    "stemPreview": "In the levelling book shown, the height of collimation is"
+  },
+  {
     "id": "q_geo_1f83f3f4-d47",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3829,11 +3836,32 @@
     "stemPreview": "On the sketch map, the straight-line distance from P to Q is 8 cm. The distance on the ground is"
   },
   {
+    "id": "q_geo_2fa43121-b55",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a line graph and its values but no graph asset is present",
+    "stemPreview": "The line graph shows that the population of the country"
+  },
+  {
     "id": "q_geo_30824ac2-175",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: truncated stem omits the actual question",
     "stemPreview": "Study the map of the Jada district and use it to answer this question"
+  },
+  {
+    "id": "q_geo_31d873dc-283",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
+    "stemPreview": "In the pie chart, the angle representing services is about"
+  },
+  {
+    "id": "q_geo_334a3e7c-48c",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a valley contour pattern with a dashed line but no map asset is present",
+    "stemPreview": "In the valley pattern shown, the dashed line represents"
   },
   {
     "id": "q_geo_3b751a9c-a44",
@@ -3862,6 +3890,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a map line X-Y for a cross-section but no map asset is present",
     "stemPreview": "A cross-section drawn along the line X–Y on the map would show"
+  },
+  {
+    "id": "q_geo_4943f97f-9e0",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
+    "stemPreview": "In the pie chart, the angle of the sector for yam is"
   },
   {
     "id": "q_geo_4f530f49-d5e",
@@ -3969,6 +4004,13 @@
     "stemPreview": "The principle by which oil-producing states receive at least 13% of revenue from their resources is called"
   },
   {
+    "id": "q_geo_82d4eeb1-588",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a valley contour pattern and its values but no map asset is present",
+    "stemPreview": "In the valley pattern shown, the lowest contour value is"
+  },
+  {
     "id": "q_geo_8455d9ba-4d4",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3990,6 +4032,13 @@
     "stemPreview": "If the population of an area is 690 million and the land area is 300 000 km 2 ,the population density is approximately?"
   },
   {
+    "id": "q_geo_9631e1c9-f15",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar graph and its values but no graph asset is present",
+    "stemPreview": "The average yearly cocoa output shown in the bar graph is"
+  },
+  {
     "id": "q_geo_9739dc14-7ef",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4009,6 +4058,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a temperature graph and its values but no graph asset is present",
     "stemPreview": "The temperature graph shows that the annual range of temperature is"
+  },
+  {
+    "id": "q_geo_a609010c-461",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a population table and its values but no table asset is present",
+    "stemPreview": "The table shows that Lagos, though small in area, has"
   },
   {
     "id": "q_geo_b30109ec-847",
@@ -4046,6 +4102,13 @@
     "stemPreview": "According to the line graph, the population increased between 2000 and 2010 by"
   },
   {
+    "id": "q_geo_b88661ed-ac1",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
+    "stemPreview": "In the pie chart, the largest share of employment is in"
+  },
+  {
     "id": "q_geo_bb4dc897-f12",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4060,6 +4123,13 @@
     "stemPreview": "In the cross-section shown, the block of crust labelled Q is a"
   },
   {
+    "id": "q_geo_c7328180-bd9",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a compass rose with a hidden direction but no diagram asset is present",
+    "stemPreview": "On the compass rose, the hidden direction marked '?' is"
+  },
+  {
     "id": "q_geo_d3546f81-e28",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4072,6 +4142,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a bar graph and its values but no graph asset is present",
     "stemPreview": "The total cocoa output shown in the bar graph for the four years is"
+  },
+  {
+    "id": "q_geo_d556d2a8-eec",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
+    "stemPreview": "In the bar chart, India and China together have about"
   },
   {
     "id": "q_geo_d70910e9-245",
@@ -4109,11 +4186,25 @@
     "stemPreview": "In the pie chart, the angle of the sector for organic matter is"
   },
   {
+    "id": "q_geo_e183a319-9bb",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
+    "stemPreview": "The pie chart shows that the largest output on the farm is"
+  },
+  {
     "id": "q_geo_e345f07c-edb",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "Economics: GDP sectoral contribution calculation",
     "stemPreview": "If a country's GDP is N200 trillion and agriculture contributes 24% of it, agriculture's contribution is"
+  },
+  {
+    "id": "q_geo_ea768101-b25",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a rainfall chart and its values but no chart asset is present",
+    "stemPreview": "The total rainfall for April and May on the chart is"
   },
   {
     "id": "q_geo_ef60cd1b-e77",
@@ -4135,6 +4226,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
     "stemPreview": "In the bar chart, renewable sources (hydro and solar) together supply"
+  },
+  {
+    "id": "q_geo_f1fb4fbd-b1b",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
+    "stemPreview": "In the pie chart, the angle for the secondary sector is"
   },
   {
     "id": "q_geo_f936a60c-839",
