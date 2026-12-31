@@ -819,6 +819,146 @@
     "stemPreview": "Ben Claude used the term \"environment\" in his book, \"The Two Cultures and the Scientific Revolution\" in what year?"
   },
   {
+    "id": "q_chm_042186ee-167",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: products I-III listed in stem are missing",
+    "stemPreview": "Which or the following products could be formed during incomplete combustion of a hydrocarbon."
+  },
+  {
+    "id": "q_chm_0cebd501-da1",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: chemical structure referenced in stem is missing",
+    "stemPreview": "\\nThe IUPAC nomenclature of the structure above is"
+  },
+  {
+    "id": "q_chm_279cd5da-51e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: statements I-IV referenced in options are missing",
+    "stemPreview": "Calcium chloride is an ionic compound. Which of the following statements account for its ionic character?"
+  },
+  {
+    "id": "q_chm_41985af8-5c6",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: statements i-iv listed in stem are missing",
+    "stemPreview": "The method used to collect gas in the laboratory depends on its?"
+  },
+  {
+    "id": "q_chm_46b05959-251",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: compound structure referenced in stem is missing",
+    "stemPreview": "What is the relative molecular mass of the compound below?"
+  },
+  {
+    "id": "q_chm_506608aa-7d7",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: reaction equation referenced in stem is missing",
+    "stemPreview": "Consider the reaction represented by the following equation:"
+  },
+  {
+    "id": "q_chm_6477f441-7d9",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: properties I-IV listed in stem are missing",
+    "stemPreview": "Which of the following properties indicate that an element is a metal. It"
+  },
+  {
+    "id": "q_chm_729899e5-226",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: equation given but the question (role of NH3) is missing",
+    "stemPreview": "consider the following reaction equation: 2NH$_3 $ .+ 3Cl$_2$ → N2 + 6HCl."
+  },
+  {
+    "id": "q_chm_760a7877-1e5",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: compounds I-III listed in stem are missing",
+    "stemPreview": "Which of the following compounds would release hydrogen when reacted with sodium metal?"
+  },
+  {
+    "id": "q_chm_a2533937-ec8",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: reaction equation referenced in stem is missing",
+    "stemPreview": "Consider the following reaction represented by the following equation:"
+  },
+  {
+    "id": "q_chm_b49ef660-8de",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: properties of the oxide referenced in stem are missing",
+    "stemPreview": "An oxide has the following properties. It"
+  },
+  {
+    "id": "q_chm_c0838a48-0fc",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem gives equation only, the question action is missing",
+    "stemPreview": "consider the reaction represented by the following equation: 2SO$_2$ + O$_2$ ⇌ 2SO$_3$"
+  },
+  {
+    "id": "q_chm_c2075aa7-39e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: combustion equation missing, stem ends at colon",
+    "stemPreview": "Ethane of volume 400 cm$^3$ was completely burnt in excess oxygen according to the following equation:"
+  },
+  {
+    "id": "q_chm_d3fc5237-030",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem gives equation only, the question action is missing",
+    "stemPreview": "Consider the following reaction equation N$_{2}$(g) + 3H$_{2(g)}$ ⇌ 2NH3(g) ∆H = -92kJ"
+  },
+  {
+    "id": "q_chm_d580e406-667",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: energy profile diagram referenced in stem is missing",
+    "stemPreview": "The energy profile diagram illustrates-------------"
+  },
+  {
+    "id": "q_chm_d7706733-b16",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: chemical structure referenced in stem is missing",
+    "stemPreview": "&nbsp;\\nThe IUPAC nomenclature of the structure&nbsp;is?"
+  },
+  {
+    "id": "q_chm_e25936f7-624",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: statements I-IV listed in stem are missing",
+    "stemPreview": "Which of the following statements about liquids is/are true?"
+  },
+  {
+    "id": "q_chm_e488a462-c3d",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: graph referenced in stem is missing",
+    "stemPreview": "In the graph above, y represents&nbsp;"
+  },
+  {
+    "id": "q_chm_e80e4931-38c",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: reaction equation referenced in stem is missing",
+    "stemPreview": "Consider the reaction represented by the following equation:"
+  },
+  {
+    "id": "q_chm_ffb07d81-f22",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: table referenced in stem is missing",
+    "stemPreview": "Consider the following table"
+  },
+  {
     "id": "q_civ_00d74422-f45",
     "currentSubjectCode": "CIV",
     "paperType": "OBJ",

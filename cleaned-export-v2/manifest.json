@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 31377,
-    "remainingToLabelObj": 130069,
-    "wrongSubjectFlags": 840,
+    "manuallyLabeledObj": 32769,
+    "remainingToLabelObj": 128677,
+    "wrongSubjectFlags": 868,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 31474,
-    "remainingToLabelTotal": 137716,
+    "manuallyLabeledTotal": 32866,
+    "remainingToLabelTotal": 136324,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -48,12 +48,12 @@
         "batches/ENG-batch-011.json"
       ],
       "brokenQuarantined": 39,
-      "manuallyLabeledObj": 650,
-      "remainingToLabelObj": 19653,
+      "manuallyLabeledObj": 892,
+      "remainingToLabelObj": 19411,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 1097,
-      "manuallyLabeledTotal": 650,
-      "remainingToLabelTotal": 20750
+      "manuallyLabeledTotal": 892,
+      "remainingToLabelTotal": 20508
     },
     {
       "subjectCode": "PHY",
@@ -118,12 +118,12 @@
         "batches/CHM-batch-007.json"
       ],
       "brokenQuarantined": 40,
-      "manuallyLabeledObj": 600,
-      "remainingToLabelObj": 12366,
+      "manuallyLabeledObj": 750,
+      "remainingToLabelObj": 12216,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 666,
-      "manuallyLabeledTotal": 600,
-      "remainingToLabelTotal": 13032
+      "manuallyLabeledTotal": 750,
+      "remainingToLabelTotal": 12882
     },
     {
       "subjectCode": "BIO",
@@ -161,12 +161,12 @@
         "batches/CRS-batch-006.json"
       ],
       "brokenQuarantined": 0,
-      "manuallyLabeledObj": 550,
-      "remainingToLabelObj": 10095,
+      "manuallyLabeledObj": 750,
+      "remainingToLabelObj": 9895,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 380,
-      "manuallyLabeledTotal": 550,
-      "remainingToLabelTotal": 10475
+      "manuallyLabeledTotal": 750,
+      "remainingToLabelTotal": 10275
     },
     {
       "subjectCode": "GOV",
@@ -181,12 +181,12 @@
         "batches/GOV-batch-005.json"
       ],
       "brokenQuarantined": 1,
-      "manuallyLabeledObj": 550,
-      "remainingToLabelObj": 9320,
+      "manuallyLabeledObj": 750,
+      "remainingToLabelObj": 9120,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 190,
-      "manuallyLabeledTotal": 550,
-      "remainingToLabelTotal": 9510
+      "manuallyLabeledTotal": 750,
+      "remainingToLabelTotal": 9310
     },
     {
       "subjectCode": "LIT",
@@ -220,12 +220,12 @@
         "batches/COM-batch-004.json"
       ],
       "brokenQuarantined": 9,
-      "manuallyLabeledObj": 550,
-      "remainingToLabelObj": 7200,
+      "manuallyLabeledObj": 750,
+      "remainingToLabelObj": 7000,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 408,
-      "manuallyLabeledTotal": 550,
-      "remainingToLabelTotal": 7608
+      "manuallyLabeledTotal": 750,
+      "remainingToLabelTotal": 7408
     },
     {
       "subjectCode": "ECO",
@@ -239,12 +239,12 @@
         "batches/ECO-batch-004.json"
       ],
       "brokenQuarantined": 51,
-      "manuallyLabeledObj": 550,
-      "remainingToLabelObj": 7317,
+      "manuallyLabeledObj": 750,
+      "remainingToLabelObj": 7117,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 103,
-      "manuallyLabeledTotal": 550,
-      "remainingToLabelTotal": 7420
+      "manuallyLabeledTotal": 750,
+      "remainingToLabelTotal": 7220
     },
     {
       "subjectCode": "ACC",
@@ -258,12 +258,12 @@
         "batches/ACC-batch-004.json"
       ],
       "brokenQuarantined": 3,
-      "manuallyLabeledObj": 550,
-      "remainingToLabelObj": 7120,
+      "manuallyLabeledObj": 750,
+      "remainingToLabelObj": 6920,
       "manuallyLabeledTheoryPractical": 78,
       "remainingToLabelTheoryPractical": 0,
-      "manuallyLabeledTotal": 628,
-      "remainingToLabelTotal": 7120
+      "manuallyLabeledTotal": 828,
+      "remainingToLabelTotal": 6920
     },
     {
       "subjectCode": "GEO",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T00:45:32.592603+00:00"
+  "updatedAt": "2026-12-31T01:12:27.306946+00:00"
 }
