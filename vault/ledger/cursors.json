@@ -11604,13 +11604,12 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "lastError": "code_search_http_429",
-    "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T00:45:44.697Z",
-    "updatedAt": "2026-12-30T22:45:44.697Z"
+    "nextPage": 2,
+    "totalHarvested": 6,
+    "status": "active",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T00:54:17.691Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
@@ -11815,9 +11814,9 @@
     "totalHarvested": 255,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T00:48:11.016Z",
-    "updatedAt": "2026-12-30T22:48:11.016Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T08:55:52.619Z",
+    "updatedAt": "2026-12-31T00:55:52.619Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:insurance",
@@ -11914,10 +11913,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "active",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T00:13:43.330Z"
+    "status": "blocked",
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T02:54:24.367Z",
+    "updatedAt": "2026-12-31T00:54:24.367Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:physical-education",
@@ -12087,5 +12086,15 @@
     "consecutiveBlocks": 2,
     "nextRetryAfter": "2026-12-31T02:45:39.452Z",
     "updatedAt": "2026-12-31T00:45:39.452Z"
+  },
+  {
+    "cursorKey": "gh-search:ayomikuolarewaju/jambSample:supabase/migrations/002_seed_questions.sql",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 84,
+    "status": "completed",
+    "updatedAt": "2026-12-31T00:54:38.732Z"
   }
 ]

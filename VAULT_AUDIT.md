@@ -1,13 +1,13 @@
 # 🔎 Capture Completeness Audit (Answer-Key Agnostic)
 
-* **Audited At:** `2026-12-31T00:46:21.620Z`
+* **Audited At:** `2026-12-31T00:56:24.729Z`
 * **Policy:** Answer keys and explanations are **not** required. Questions are audited strictly on stem integrity, option completeness, OCR health, and attached diagram/passage presence.
 
 ## Summary
 | Metric | Count |
 | :--- | ---: |
-| **Total Canonical Questions** | **1,370,827** |
-| **Capture Verified (Self-Contained)** | **1,354,868** |
+| **Total Canonical Questions** | **1,370,892** |
+| **Capture Verified (Self-Contained)** | **1,354,933** |
 | **Missing Diagram (needs WebP asset)** | 2,510 |
 | **Missing Passage (needs context)** | 281 |
 | **OCR Corrupted** | 12,585 |
@@ -16,20 +16,20 @@
 ## By Subject
 | Subject | Total | Capture Verified | Missing Diagram | Missing Passage | OCR Corrupted | Incomplete Options |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **ENG** | 397,711 | 396,531 | 40 | 217 | 626 | 297 |
-| **BIO** | 263,395 | 262,892 | 342 | 5 | 17 | 139 |
-| **MTH** | 174,107 | 168,664 | 478 | 1 | 4,890 | 74 |
+| **ENG** | 397,720 | 396,540 | 40 | 217 | 626 | 297 |
+| **BIO** | 263,405 | 262,902 | 342 | 5 | 17 | 139 |
+| **MTH** | 174,117 | 168,674 | 478 | 1 | 4,890 | 74 |
 | **ISC** | 105,338 | 101,852 | 181 | 2 | 3,285 | 18 |
 | **CHM** | 73,812 | 73,529 | 154 | 1 | 117 | 11 |
-| **PHY** | 58,684 | 58,120 | 540 | 0 | 16 | 8 |
-| **GOV** | 44,401 | 42,321 | 3 | 2 | 2,075 | 0 |
+| **PHY** | 58,694 | 58,130 | 540 | 0 | 16 | 8 |
+| **GOV** | 44,409 | 42,329 | 3 | 2 | 2,075 | 0 |
 | **SOC** | 34,525 | 34,466 | 4 | 1 | 48 | 6 |
-| **ECO** | 26,026 | 25,501 | 116 | 0 | 406 | 3 |
+| **ECO** | 26,034 | 25,509 | 116 | 0 | 406 | 3 |
 | **CRS** | 21,485 | 21,483 | 2 | 0 | 0 | 0 |
 | **PHE** | 21,168 | 21,155 | 6 | 1 | 0 | 6 |
 | **COM** | 19,105 | 18,717 | 10 | 0 | 375 | 3 |
 | **GEO** | 18,490 | 18,312 | 176 | 0 | 0 | 2 |
-| **LIT** | 18,222 | 18,068 | 95 | 49 | 4 | 6 |
+| **LIT** | 18,232 | 18,078 | 95 | 49 | 4 | 6 |
 | **FUR_MTH** | 17,514 | 17,247 | 254 | 0 | 13 | 0 |
 | **ACC** | 16,478 | 15,939 | 1 | 0 | 538 | 0 |
 | **HIS** | 12,057 | 12,001 | 1 | 0 | 55 | 0 |

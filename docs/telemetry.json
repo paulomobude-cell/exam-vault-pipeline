@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T00:46:37.939Z",
+  "updatedAt": "2026-12-31T00:56:34.893Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1370827,
-    "withAnswerKey": 1010330,
-    "keyConflicts": 92991,
+    "canonicalQuestions": 1370892,
+    "withAnswerKey": 1010395,
+    "keyConflicts": 92313,
     "missingKey": 360497,
-    "totalAppearances": 1910453,
-    "deduplicatedClonesSaved": 539626,
+    "totalAppearances": 1910537,
+    "deduplicatedClonesSaved": 539645,
     "passages": 173571,
     "diagramAssets": 8494,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 462807,
+    "JAMB": 462891,
     "WAEC": 156437,
     "NECO": 33621,
     "POST_UTME": 1751,
@@ -39,24 +39,24 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 397711,
-      "withAnswerKey": 223780,
+      "canonical": 397720,
+      "withAnswerKey": 223789,
       "keyConflicts": 0,
-      "appearances": 500210
+      "appearances": 500222
     },
     {
       "subjectCode": "BIO",
-      "canonical": 263395,
-      "withAnswerKey": 184309,
+      "canonical": 263405,
+      "withAnswerKey": 184319,
       "keyConflicts": 0,
-      "appearances": 318265
+      "appearances": 318277
     },
     {
       "subjectCode": "MTH",
-      "canonical": 174107,
-      "withAnswerKey": 152295,
+      "canonical": 174117,
+      "withAnswerKey": 152305,
       "keyConflicts": 0,
-      "appearances": 218042
+      "appearances": 218054
     },
     {
       "subjectCode": "ISC",
@@ -74,24 +74,24 @@
     },
     {
       "subjectCode": "PHY",
-      "canonical": 58684,
-      "withAnswerKey": 35805,
+      "canonical": 58694,
+      "withAnswerKey": 35815,
       "keyConflicts": 0,
-      "appearances": 84138
+      "appearances": 84150
     },
     {
       "subjectCode": "GOV",
-      "canonical": 44401,
-      "withAnswerKey": 41588,
+      "canonical": 44409,
+      "withAnswerKey": 41596,
       "keyConflicts": 0,
-      "appearances": 80790
+      "appearances": 80802
     },
     {
       "subjectCode": "ECO",
-      "canonical": 26026,
-      "withAnswerKey": 24032,
+      "canonical": 26034,
+      "withAnswerKey": 24040,
       "keyConflicts": 0,
-      "appearances": 55493
+      "appearances": 55505
     },
     {
       "subjectCode": "CRS",
@@ -123,10 +123,10 @@
     },
     {
       "subjectCode": "LIT",
-      "canonical": 18222,
-      "withAnswerKey": 16109,
+      "canonical": 18232,
+      "withAnswerKey": 16119,
       "keyConflicts": 0,
-      "appearances": 36420
+      "appearances": 36432
     },
     {
       "subjectCode": "ACC",
@@ -11875,13 +11875,12 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "lastError": "code_search_http_429",
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T00:45:44.697Z",
-      "updatedAt": "2026-12-30T22:45:44.697Z"
+      "nextPage": 2,
+      "totalHarvested": 6,
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T00:54:17.691Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
@@ -12086,9 +12085,9 @@
       "totalHarvested": 255,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T00:48:11.016Z",
-      "updatedAt": "2026-12-30T22:48:11.016Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T08:55:52.619Z",
+      "updatedAt": "2026-12-31T00:55:52.619Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:insurance",
@@ -12185,10 +12184,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "active",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T00:13:43.330Z"
+      "status": "blocked",
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T02:54:24.367Z",
+      "updatedAt": "2026-12-31T00:54:24.367Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:physical-education",
@@ -12358,9 +12357,29 @@
       "consecutiveBlocks": 2,
       "nextRetryAfter": "2026-12-31T02:45:39.452Z",
       "updatedAt": "2026-12-31T00:45:39.452Z"
+    },
+    {
+      "cursorKey": "gh-search:ayomikuolarewaju/jambSample:supabase/migrations/002_seed_questions.sql",
+      "source": "github-datasets",
+      "subjectCode": "MULTI",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 84,
+      "status": "completed",
+      "updatedAt": "2026-12-31T00:54:38.732Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52873405427_1",
+      "source": "all",
+      "itemsFetched": 84,
+      "newCanonical": 65,
+      "clonesLinked": 19,
+      "keyConflicts": 8,
+      "status": "continuing",
+      "timestamp": "2026-12-31T00:56:24.740Z"
+    },
     {
       "runId": "gh_52871425057_1",
       "source": "all",
@@ -12600,16 +12619,6 @@
       "keyConflicts": 58,
       "status": "continuing",
       "timestamp": "2026-12-30T20:40:55.428Z"
-    },
-    {
-      "runId": "gh_52832111224_1",
-      "source": "all",
-      "itemsFetched": 20,
-      "newCanonical": 0,
-      "clonesLinked": 20,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T20:26:52.653Z"
     }
   ]
 }

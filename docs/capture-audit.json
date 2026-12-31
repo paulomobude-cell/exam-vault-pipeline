@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-31T00:46:21.620Z",
-  "totalCanonicalQuestions": 1370827,
-  "captureVerified": 1354868,
+  "auditedAt": "2026-12-31T00:56:24.729Z",
+  "totalCanonicalQuestions": 1370892,
+  "captureVerified": 1354933,
   "missingDiagram": 2510,
   "missingPassage": 281,
   "ocrCorrupted": 12585,
@@ -9,8 +9,8 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "total": 397711,
-      "captureVerified": 396531,
+      "total": 397720,
+      "captureVerified": 396540,
       "missingDiagram": 40,
       "missingPassage": 217,
       "ocrCorrupted": 626,
@@ -18,8 +18,8 @@
     },
     {
       "subjectCode": "BIO",
-      "total": 263395,
-      "captureVerified": 262892,
+      "total": 263405,
+      "captureVerified": 262902,
       "missingDiagram": 342,
       "missingPassage": 5,
       "ocrCorrupted": 17,
@@ -27,8 +27,8 @@
     },
     {
       "subjectCode": "MTH",
-      "total": 174107,
-      "captureVerified": 168664,
+      "total": 174117,
+      "captureVerified": 168674,
       "missingDiagram": 478,
       "missingPassage": 1,
       "ocrCorrupted": 4890,
@@ -54,8 +54,8 @@
     },
     {
       "subjectCode": "PHY",
-      "total": 58684,
-      "captureVerified": 58120,
+      "total": 58694,
+      "captureVerified": 58130,
       "missingDiagram": 540,
       "missingPassage": 0,
       "ocrCorrupted": 16,
@@ -63,8 +63,8 @@
     },
     {
       "subjectCode": "GOV",
-      "total": 44401,
-      "captureVerified": 42321,
+      "total": 44409,
+      "captureVerified": 42329,
       "missingDiagram": 3,
       "missingPassage": 2,
       "ocrCorrupted": 2075,
@@ -81,8 +81,8 @@
     },
     {
       "subjectCode": "ECO",
-      "total": 26026,
-      "captureVerified": 25501,
+      "total": 26034,
+      "captureVerified": 25509,
       "missingDiagram": 116,
       "missingPassage": 0,
       "ocrCorrupted": 406,
@@ -126,8 +126,8 @@
     },
     {
       "subjectCode": "LIT",
-      "total": 18222,
-      "captureVerified": 18068,
+      "total": 18232,
+      "captureVerified": 18078,
       "missingDiagram": 95,
       "missingPassage": 49,
       "ocrCorrupted": 4,
