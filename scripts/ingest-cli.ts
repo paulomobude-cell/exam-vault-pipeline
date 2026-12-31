@@ -9,6 +9,7 @@ import { harvestSmartestNg } from "./harvesters/smartest-ng.js";
 import { harvestKuulchatWassce } from "./harvesters/kuulchat-wassce.js";
 import { harvestGhLearnerWassce } from "./harvesters/ghlearner-wassce.js";
 import { harvestAcadmateNg } from "./harvesters/acadmate-ng.js";
+import { harvestNgQbanks } from "./harvesters/ng-qbanks.js";
 import { harvestSchoolNgrClassroom } from "./harvesters/schoolngr-classroom.js";
 import { harvestWaecElearning } from "./harvesters/waec-elearning.js";
 import { harvestWaybackArchive } from "./harvesters/wayback-archive.js";
@@ -34,6 +35,7 @@ const DIRECT_OPEN_SOURCES = new Set([
   "kuulchat-wassce",
   "ghlearner-wassce",
   "acadmate-ng",
+  "ng-qbanks",
   "schoolngr",
   "public-classroom",
   "wp-portals",
@@ -154,6 +156,17 @@ async function main() {
       } else if (adapter === "acadmate-ng") {
         const s = await harvestAcadmateNg(ingestor, {
           maxPagesThisRun: explicitMaxPages ? maxPages : 200,
+          concurrency: 4,
+          deadlineEpochMs,
+        });
+        itemsFetched += s.fetched;
+        newCanonical += s.newCanonical;
+        clonesLinked += s.clonesLinked;
+        keyConflicts += s.keyConflicts;
+        if (s.hasMoreWork) needsContinuation = true;
+      } else if (adapter === "ng-qbanks") {
+        const s = await harvestNgQbanks(ingestor, {
+          maxFetchesThisRun: explicitMaxPages ? Math.max(60, maxPages) : 900,
           concurrency: 4,
           deadlineEpochMs,
         });

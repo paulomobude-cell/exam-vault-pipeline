@@ -24,6 +24,7 @@ on:
           - kuulchat-wassce
           - ghlearner-wassce
           - acadmate-ng
+          - ng-qbanks
           - github-datasets
           - schoolngr
           - public-classroom

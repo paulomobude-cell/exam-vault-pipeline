@@ -9,6 +9,14 @@ const WP_PORTAL_HOSTS: Record<string, string> = {
   awajis: "awajis.com",
 };
 
+const NG_QBANK_HOSTS: Record<string, string> = {
+  olevel: "olevel.ng",
+  vantelum: "vantelum.com",
+  skolra: "skolra.ng",
+  dantops: "dantopsacademy.com.ng",
+  varsity: "cbt.varsity.ng",
+};
+
 /**
  * Returns the host whose persistent WAF circuit gates this cursor, or null when
  * the cursor does not depend on a circuit-breaker-protected host.
@@ -20,6 +28,10 @@ export function getCursorHost(c: CursorLike): string | null {
   if (key.startsWith("wp-portal:")) {
     const portal = key.split(":")[1] ?? "";
     return WP_PORTAL_HOSTS[portal] ?? null;
+  }
+  if (c.source === "ng-qbanks" || key.startsWith("ngq:")) {
+    const site = key.split(":")[1] ?? "";
+    return NG_QBANK_HOSTS[site] ?? null;
   }
   switch (c.source) {
     case "passnownow":

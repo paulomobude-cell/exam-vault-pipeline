@@ -30,6 +30,7 @@ export type HarvesterSource =
   | "global-exams"
   | "smartest-ng"
   | "acadmate-ng"
+  | "ng-qbanks"
   | "kuulchat-wassce"
   | "ghlearner-wassce"
   | "schoolngr"

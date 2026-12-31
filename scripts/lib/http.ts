@@ -88,6 +88,7 @@ const PROXY_HEALTH_PATH = path.resolve("vault/ledger/proxy-health.json");
 
 const DEFAULT_ADAPTER_ORDER = [
   "inbox",
+  "ng-qbanks",
   "huggingface-datasets",
   "global-exams",
   "smartest-ng",
@@ -104,6 +105,7 @@ const DEFAULT_ADAPTER_ORDER = [
 ];
 
 const AUTO_INJECT_WAVE3_ADAPTERS = [
+  "ng-qbanks",
   "huggingface-datasets",
   "global-exams",
   "smartest-ng",

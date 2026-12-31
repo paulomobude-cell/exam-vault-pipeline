@@ -230,6 +230,7 @@ async function main() {
   // keep the pipeline busy whenever Nigerian sources are blocked/cooling down.
   const baseOrder = [
     "inbox",
+    "ng-qbanks",
     "github-datasets",
     "public-classroom",
     "huggingface-datasets",
@@ -246,6 +247,7 @@ async function main() {
   ];
   const alwaysPriority = new Set([
     "inbox",
+    "ng-qbanks",
     "github-datasets",
     "public-classroom",
     "huggingface-datasets",
