@@ -74,15 +74,15 @@ The following were real audit findings on this repo. They are recorded so no fut
 8. **English general-knowledge items** were initially hidden under English comprehension topics with notes. They belong in their real subjects (AGR, BIO, CHM, PHY, GOV, GEO, etc.) with non-BROKEN rehome notes.
 9. **Applier validation gaps** allowed null subtopics and same-subject notes. These are now hard validation errors; do not weaken them to make a batch pass.
 10. **Remote tail-label audit (10 files, 1,500 OBJ records)**: the newly pulled tail label files still contained 26 null subtopics on subtopic-bearing topics (5 BIO, 1 CRS, 3 GOV, 3 MTH, 14 PHY), 48 items that needed `BROKEN` (wrong verified keys, duplicate correct options, truncated/garbled stems or options, missing tables/documents, ambiguous "all except" items), and 3 ECO items that actually belong to Home Economics. All were fixed by the main agent in the same pass. The 3 Home Economics rehomes follow the existing `Home Economics: ...` note pattern with an actual `subjectId`/`topicId`/`subTopicId` move. Two lessons: (a) audit helpers can cap option display strings around 80 chars — always check the raw question JSON before calling an option truncated; (b) some CRS source batches (`CRS-batch-005/006`) append semantically neutral filler words (`there`/`fully`) to option ends; the 95 labelled items affected in `CRS-tail-part-4/5` (62 + 33) remain answerable, so do not rewrite option text or bulk-mark them BROKEN without a specific ambiguity.
-11. **Deferred GEO chunk (first 100 unlabeled OBJ items)**: hand-labeled all 100 IDs in `.labeling-work/decisions/w2-obj-GEO-000-099.tsv` (expanded via explicit IDs, not index positions). Added 5 canonical `BROKEN` notes (`q_geo_044b609c-607` garbled temperature options / explanation contradicts key; `q_geo_6e51b7e9-d61` assertion stem with no explicit question and mismatched explanation; `q_geo_d70910e9-245` missing River Obe map; `q_geo_92b7f965-a01` population-density figures inconsistent with all options; `q_geo_41aa22fd-031` missing contour map) and 1 true rehome (`q_geo_b65001ed-e99` GDP definition -> Economics `T11/S11.01`, note `Economics: GDP definition`). Kept the clear-answer generated-template items normal, matching accepted-template precedent. GEO backlog remains 1,842 unlabeled OBJ items.
+11. **Deferred GEO chunk (first 100 unlabeled OBJ items)**: hand-labeled all 100 IDs in `.labeling-work/decisions/w2-obj-GEO-000-099.tsv` (expanded via explicit IDs, not index positions). Added 5 canonical `BROKEN` notes (`q_geo_044b609c-607` garbled temperature options / explanation contradicts key; `q_geo_6e51b7e9-d61` assertion stem with no explicit question and mismatched explanation; `q_geo_d70910e9-245` missing River Obe map; `q_geo_92b7f965-a01` population-density figures inconsistent with all options; `q_geo_41aa22fd-031` missing contour map) and 1 true rehome (`q_geo_b65001ed-e99` GDP definition -> Economics `T11/S11.01`, note `Economics: GDP definition`). Kept the clear-answer generated-template items normal, matching accepted-template precedent. GEO backlog remains 1,342 unlabeled OBJ items.
 
 ## 7. Current audited state (2026-12-31)
 
 At the last audited state:
 
-- Labels: **46,698 total** = **46,601 OBJ** + **97 theory**.
-- Remaining: **114,845 OBJ** + **7,647 theory**.
-- Flags: **1,051** = **500 BROKEN** + **551 non-BROKEN**.
+- Labels: **47,198 total** = **47,101 OBJ** + **97 theory**.
+- Remaining: **114,345 OBJ** + **7,647 theory**.
+- Flags: **1,054** = **503 BROKEN** + **551 non-BROKEN**.
 - `crossSubjectRehomed` = **551** = length of `rehome-log.json`.
 - If these numbers change legitimately after new manual labeling, trust the applier output/manifest and update this section in the same commit rather than editing numbers blindly.
 

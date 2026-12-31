@@ -3745,6 +3745,13 @@
     "stemPreview": "If the temperature at sea level in a particular place is 200C, place 3500m above sea level in the same area will have a temperature of"
   },
   {
+    "id": "q_geo_0a208992-858",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station X climate data but no table or graph asset is present",
+    "stemPreview": "Station X is located in"
+  },
+  {
     "id": "q_geo_0ca979b3-c3a",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3920,11 +3927,25 @@
     "stemPreview": "The annual range of temperature at Station X is"
   },
   {
+    "id": "q_geo_36f86f75-9bf",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: junk meta-question asks the candidate's subject and has no geography content",
+    "stemPreview": "Which subject are you doing?"
+  },
+  {
     "id": "q_geo_3b751a9c-a44",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a sketch map with a dashed line but no map asset is present",
     "stemPreview": "On the sketch map, the dashed line running north to south is"
+  },
+  {
+    "id": "q_geo_3da13020-3ad",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to diagram III showing plate movement but no diagram asset is present",
+    "stemPreview": "In diagram III the plates are"
   },
   {
     "id": "q_geo_3fbc6125-f4f",
