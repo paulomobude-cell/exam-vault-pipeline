@@ -1491,11 +1491,53 @@
     "stemPreview": "Select the most accurate completion: The process of preserving food by removing moisture is _____."
   },
   {
+    "id": "q_eng_0c091cf1-92d",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: statistics/bar chart",
+    "stemPreview": "The bar chart represents the distribution of marks scored by students in a Mathematics test.\n\n *Use the chart to answer the question below*\n"
+  },
+  {
+    "id": "q_eng_11cc27f5-63e",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: statistics/ogive",
+    "stemPreview": "The cumulative frequency curve (Ogive) shows the distribution of waiting time of some customers at a filling station. *Use the curve to answ"
+  },
+  {
+    "id": "q_eng_2810a6ec-448",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: circle geometry",
+    "stemPreview": "h,p> \n\n In the diagram, *O* is the centre of the circle. If the radius of the circle is 12 cm and ∠ *PQR* = 45°, calculate, correct to the *"
+  },
+  {
+    "id": "q_eng_52b731e3-eff",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: statistics/bar chart",
+    "stemPreview": "The bar chart represents the distribution of marks scored by students in a Mathematics test.\n\n *Use the chart to answer the question below*\n"
+  },
+  {
+    "id": "q_eng_9924d126-2d5",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: statistics/probability",
+    "stemPreview": "The bar chart represents the distribution of marks scored by students in a Mathematics test.\n\n *Use the chart to answer the question below*\n"
+  },
+  {
     "id": "q_eng_9d224485-9e9",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem missing gap and target word (allayed)",
     "stemPreview": "The recent policy of the Central Bank about introducing higher denominations of the Naira has NOT allayed our fears about inflation; it has "
+  },
+  {
+    "id": "q_eng_abdcd2b4-1f9",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: statistics/ogive",
+    "stemPreview": "The cumulative frequency curve (Ogive) shows the distribution of waiting time of some customers at a filling station. *Use the curve to answ"
   },
   {
     "id": "q_eng_f7ddc301-4ac",

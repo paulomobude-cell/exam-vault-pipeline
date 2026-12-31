@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 36912,
-    "remainingToLabelObj": 124534,
-    "wrongSubjectFlags": 868,
+    "manuallyLabeledObj": 37312,
+    "remainingToLabelObj": 124134,
+    "wrongSubjectFlags": 874,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 37009,
-    "remainingToLabelTotal": 132181,
+    "manuallyLabeledTotal": 37409,
+    "remainingToLabelTotal": 131781,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -48,12 +48,12 @@
         "batches/ENG-batch-011.json"
       ],
       "brokenQuarantined": 39,
-      "manuallyLabeledObj": 1142,
-      "remainingToLabelObj": 19161,
+      "manuallyLabeledObj": 1342,
+      "remainingToLabelObj": 18961,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 1097,
-      "manuallyLabeledTotal": 1142,
-      "remainingToLabelTotal": 20258
+      "manuallyLabeledTotal": 1342,
+      "remainingToLabelTotal": 20058
     },
     {
       "subjectCode": "PHY",
@@ -201,12 +201,12 @@
         "batches/LIT-batch-005.json"
       ],
       "brokenQuarantined": 7,
-      "manuallyLabeledObj": 800,
-      "remainingToLabelObj": 7396,
+      "manuallyLabeledObj": 1000,
+      "remainingToLabelObj": 7196,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 1050,
-      "manuallyLabeledTotal": 800,
-      "remainingToLabelTotal": 8446
+      "manuallyLabeledTotal": 1000,
+      "remainingToLabelTotal": 8246
     },
     {
       "subjectCode": "COM",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T02:10:11.473840+00:00"
+  "updatedAt": "2026-12-31T02:18:52.664531+00:00"
 }
