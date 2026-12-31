@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T16:14:50.868Z",
+  "updatedAt": "2026-12-31T16:23:27.797Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1393082,
     "withAnswerKey": 1034129,
-    "keyConflicts": 19918,
+    "keyConflicts": 12943,
     "missingKey": 358953,
     "totalAppearances": 1976259,
     "deduplicatedClonesSaved": 583177,
@@ -11875,10 +11875,10 @@
       "nextPage": 3,
       "totalHarvested": 8,
       "lastError": "code_search_http_429",
-      "status": "active",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T12:54:26.629Z"
+      "status": "blocked",
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2027-01-01T00:22:35.924Z",
+      "updatedAt": "2026-12-31T16:22:35.924Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
@@ -55696,6 +55696,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52997824185_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-31T16:23:14.920Z"
+    },
+    {
       "runId": "gh_52996607282_1",
       "source": "all",
       "itemsFetched": 30,
@@ -55934,16 +55944,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-31T07:43:20.232Z"
-    },
-    {
-      "runId": "gh_52923347510_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-31T07:32:23.640Z"
     }
   ]
 }

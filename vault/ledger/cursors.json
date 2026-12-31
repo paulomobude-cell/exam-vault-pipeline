@@ -11603,10 +11603,10 @@
     "nextPage": 3,
     "totalHarvested": 8,
     "lastError": "code_search_http_429",
-    "status": "active",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T12:54:26.629Z"
+    "status": "blocked",
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2027-01-01T00:22:35.924Z",
+    "updatedAt": "2026-12-31T16:22:35.924Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
