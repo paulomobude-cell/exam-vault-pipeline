@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 32769,
-    "remainingToLabelObj": 128677,
-    "wrongSubjectFlags": 868,
+    "manuallyLabeledObj": 32919,
+    "remainingToLabelObj": 128527,
+    "wrongSubjectFlags": 869,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 32866,
-    "remainingToLabelTotal": 136324,
+    "manuallyLabeledTotal": 33016,
+    "remainingToLabelTotal": 136174,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -140,12 +140,12 @@
         "batches/BIO-batch-007.json"
       ],
       "brokenQuarantined": 43,
-      "manuallyLabeledObj": 600,
-      "remainingToLabelObj": 11600,
+      "manuallyLabeledObj": 750,
+      "remainingToLabelObj": 11450,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 518,
-      "manuallyLabeledTotal": 600,
-      "remainingToLabelTotal": 12118
+      "manuallyLabeledTotal": 750,
+      "remainingToLabelTotal": 11968
     },
     {
       "subjectCode": "CRS",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T01:12:27.306946+00:00"
+  "updatedAt": "2026-12-31T01:13:04.219947+00:00"
 }

@@ -819,6 +819,13 @@
     "stemPreview": "Ben Claude used the term \"environment\" in his book, \"The Two Cultures and the Scientific Revolution\" in what year?"
   },
   {
+    "id": "q_bio_cbc3ad09-1e8",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is only the food-chain text (Grasses -> Grasshoppers -> Lizards -> Hawks); the question sentence is missing, options are numbers/energy/biomass/biomes",
+    "stemPreview": "Grasses → Grasshoppers → Lizards → Hawks"
+  },
+  {
     "id": "q_chm_042186ee-167",
     "currentSubjectCode": "CHM",
     "paperType": "OBJ",
