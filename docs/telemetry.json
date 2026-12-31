@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:43:43.519Z",
+  "updatedAt": "2026-12-31T03:52:30.788Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -12182,10 +12182,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "active",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T03:08:32.357Z"
+      "status": "asn_quarantined",
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2027-01-01T03:51:29.541Z",
+      "updatedAt": "2026-12-31T03:51:29.541Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:physical-education",
@@ -12725,6 +12725,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52896210717_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-31T03:52:17.774Z"
+    },
+    {
       "runId": "gh_52895161214_1",
       "source": "all",
       "itemsFetched": 0,
@@ -12963,16 +12973,6 @@
       "keyConflicts": 7,
       "status": "continuing",
       "timestamp": "2026-12-30T23:08:02.459Z"
-    },
-    {
-      "runId": "gh_52856388226_1",
-      "source": "all",
-      "itemsFetched": 30,
-      "newCanonical": 0,
-      "clonesLinked": 30,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T22:57:09.699Z"
     }
   ]
 }
