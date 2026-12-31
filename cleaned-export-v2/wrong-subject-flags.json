@@ -3752,6 +3752,13 @@
     "stemPreview": "In the pie chart, agriculture contributes about what fraction of GDP?"
   },
   {
+    "id": "q_geo_0e0dea05-695",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station X rainfall data but no table or graph asset is present",
+    "stemPreview": "At Station X, the wettest month is"
+  },
+  {
     "id": "q_geo_0e90307a-801",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3785,6 +3792,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a levelling book and its values but no table asset is present",
     "stemPreview": "In the levelling book shown, the reduced level of point A is"
+  },
+  {
+    "id": "q_geo_14a8c1f6-87a",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a valley shown and its stream direction but no map asset is present",
+    "stemPreview": "In the valley shown, the stream flows"
   },
   {
     "id": "q_geo_15bd159a-39a",
@@ -3990,6 +4004,13 @@
     "stemPreview": "A trade officer computed the balance of trade for Nigeria last year from visible trade figures: total exports of goods were 480.5 billion na"
   },
   {
+    "id": "q_geo_55500d3d-2f7",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to diagram II showing plate movement but no diagram asset is present",
+    "stemPreview": "Plate movement as shown in diagram II is"
+  },
+  {
     "id": "q_geo_577352e2-0cc",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4088,6 +4109,20 @@
     "stemPreview": "Using the table, the population density of Lagos in 2006 was about"
   },
   {
+    "id": "q_geo_7a65719a-bb1",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a climatic graph above but no graph asset is present",
+    "stemPreview": "The climatic graph above represents"
+  },
+  {
+    "id": "q_geo_7e77fd39-cab",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station B climate data but no table or graph asset is present",
+    "stemPreview": "Station B is most likely located in"
+  },
+  {
     "id": "q_geo_804bad0a-1ac",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4172,6 +4207,13 @@
     "stemPreview": "The average yearly cocoa output shown in the bar graph is"
   },
   {
+    "id": "q_geo_96fce530-f6f",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks for the contour interval of the map shown but no map asset is present",
+    "stemPreview": "The contour interval of the map shown is"
+  },
+  {
     "id": "q_geo_9739dc14-7ef",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4198,6 +4240,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a hill on a map and asks for its summit but no map asset is present",
     "stemPreview": "The summit of the hill shown is most likely to be"
+  },
+  {
+    "id": "q_geo_9ddfc6eb-b4d",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks which climate the graph represents but no graph asset is present",
+    "stemPreview": "Which climate does the graph represent?"
   },
   {
     "id": "q_geo_a109dda5-281",
@@ -4289,6 +4338,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
     "stemPreview": "In the pie chart, water and air together make up"
+  },
+  {
+    "id": "q_geo_c19ee4f4-603",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station B temperature data but no table or graph asset is present",
+    "stemPreview": "At Station B, the hottest month comes"
   },
   {
     "id": "q_geo_c6239701-28b",
@@ -4394,6 +4450,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to Station B temperature data but no table or graph asset is present",
     "stemPreview": "The annual range of temperature at Station B is"
+  },
+  {
+    "id": "q_geo_e33c25fb-f89",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a contour pattern shown but no map asset is present",
+    "stemPreview": "The contour pattern shown represents"
   },
   {
     "id": "q_geo_e345f07c-edb",
