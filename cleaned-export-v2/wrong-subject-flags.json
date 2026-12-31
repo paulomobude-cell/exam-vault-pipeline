@@ -3724,6 +3724,13 @@
     "stemPreview": "Given that r = (10 N , 200&ordm;) and n = (16 N , 020&ordm;), find (3r - 2n)."
   },
   {
+    "id": "q_geo_0217c8bc-6ae",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
+    "stemPreview": "In the bar chart, tourist arrivals fell sharply in"
+  },
+  {
     "id": "q_geo_039664d1-4f5",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3759,6 +3766,13 @@
     "stemPreview": "Study the map of joja district and use it to answer this question"
   },
   {
+    "id": "q_geo_122d03dd-310",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a population table and its values but no table asset is present",
+    "stemPreview": "In the table, the population density of state Q is"
+  },
+  {
     "id": "q_geo_141074a3-73d",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3780,11 +3794,25 @@
     "stemPreview": "In the table, the state with the lowest population density is"
   },
   {
+    "id": "q_geo_17cac73e-766",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a crustal diagram with block Q labelled but no diagram asset is present",
+    "stemPreview": "The block labelled Q in the crustal diagram is a"
+  },
+  {
     "id": "q_geo_1905e8ba-2e4",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
     "stemPreview": "According to the bar chart, arrivals in 2022 were what percentage of those in 2019?"
+  },
+  {
+    "id": "q_geo_19689f15-7d9",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a population table and its values but no table asset is present",
+    "stemPreview": "In the table, the population density of state P is"
   },
   {
     "id": "q_geo_1bd2f70d-f86",
@@ -3864,11 +3892,25 @@
     "stemPreview": "In the valley pattern shown, the dashed line represents"
   },
   {
+    "id": "q_geo_34c34a51-a23",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station X temperature data but no table or graph asset is present",
+    "stemPreview": "The annual range of temperature at Station X is"
+  },
+  {
     "id": "q_geo_3b751a9c-a44",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a sketch map with a dashed line but no map asset is present",
     "stemPreview": "On the sketch map, the dashed line running north to south is"
+  },
+  {
+    "id": "q_geo_3fbc6125-f4f",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station A temperature data but no table or graph asset is present",
+    "stemPreview": "The annual range of temperature at Station A is"
   },
   {
     "id": "q_geo_41aa22fd-031",
@@ -3883,6 +3925,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a climate graph of Station B but no graph asset is present",
     "stemPreview": "The climate graph of Station B shows that the rainy season lasts about"
+  },
+  {
+    "id": "q_geo_46ac54f0-b24",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a meander diagram with labelled points X and Y but no diagram asset is present",
+    "stemPreview": "In the meander diagram, deposition mainly occurs at"
   },
   {
     "id": "q_geo_480eaa8f-2fb",
@@ -4011,11 +4060,32 @@
     "stemPreview": "In the valley pattern shown, the lowest contour value is"
   },
   {
+    "id": "q_geo_83bf3e4d-e2a",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station Z temperature data but no table or graph asset is present",
+    "stemPreview": "The annual range of temperature at Station Z is"
+  },
+  {
     "id": "q_geo_8455d9ba-4d4",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
     "stemPreview": "In the bar chart, the increase in arrivals from 2021 to 2022 was"
+  },
+  {
+    "id": "q_geo_855a721c-ec5",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trade table and its values but no table asset is present",
+    "stemPreview": "In the table, the country had a trade deficit in"
+  },
+  {
+    "id": "q_geo_87cfb7e6-67c",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station Q temperature data but no table or graph asset is present",
+    "stemPreview": "The annual range of temperature at Station Q is"
   },
   {
     "id": "q_geo_8b958384-940",
@@ -4046,6 +4116,20 @@
     "stemPreview": "If the horizontal distance from A to B on the diagram is 2 km, the average gradient between them is"
   },
   {
+    "id": "q_geo_99c082a1-7bb",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a ridge contour pattern and its values but no map asset is present",
+    "stemPreview": "In the ridge pattern shown, the highest contour is"
+  },
+  {
+    "id": "q_geo_9d183143-32f",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a hill on a map and asks for its summit but no map asset is present",
+    "stemPreview": "The summit of the hill shown is most likely to be"
+  },
+  {
     "id": "q_geo_a109dda5-281",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4065,6 +4149,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a population table and its values but no table asset is present",
     "stemPreview": "The table shows that Lagos, though small in area, has"
+  },
+  {
+    "id": "q_geo_b22c2d5c-1bb",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station Y temperature data but no table or graph asset is present",
+    "stemPreview": "The annual range of temperature at Station Y is"
   },
   {
     "id": "q_geo_b30109ec-847",
@@ -4102,6 +4193,13 @@
     "stemPreview": "According to the line graph, the population increased between 2000 and 2010 by"
   },
   {
+    "id": "q_geo_b845c805-4fd",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a population table and its values but no table asset is present",
+    "stemPreview": "Using the table, the dependency ratio of the town is"
+  },
+  {
     "id": "q_geo_b88661ed-ac1",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4116,6 +4214,13 @@
     "stemPreview": "Study the map of Jada districts and use it to answer this question"
   },
   {
+    "id": "q_geo_c0218855-8c0",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
+    "stemPreview": "In the pie chart, water and air together make up"
+  },
+  {
     "id": "q_geo_c700c26d-9ee",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4128,6 +4233,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a compass rose with a hidden direction but no diagram asset is present",
     "stemPreview": "On the compass rose, the hidden direction marked '?' is"
+  },
+  {
+    "id": "q_geo_d0b942b1-ff2",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a contour map and asks where the highest point lies but no map asset is present",
+    "stemPreview": "On the contour map shown, the highest point lies"
   },
   {
     "id": "q_geo_d3546f81-e28",
@@ -4193,11 +4305,25 @@
     "stemPreview": "The pie chart shows that the largest output on the farm is"
   },
   {
+    "id": "q_geo_e2e7ec83-1bf",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station B temperature data but no table or graph asset is present",
+    "stemPreview": "The annual range of temperature at Station B is"
+  },
+  {
     "id": "q_geo_e345f07c-edb",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "Economics: GDP sectoral contribution calculation",
     "stemPreview": "If a country's GDP is N200 trillion and agriculture contributes 24% of it, agriculture's contribution is"
+  },
+  {
+    "id": "q_geo_e7e15b42-c77",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an export table and its values but no table asset is present",
+    "stemPreview": "In the table, exports increased from 2020 to 2022 by"
   },
   {
     "id": "q_geo_ea768101-b25",
@@ -4254,6 +4380,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Economics: definition of demand",
     "stemPreview": "Which of these describes buyers' willingness and ability to buy, which helps guide what businesses produce?"
+  },
+  {
+    "id": "q_geo_ff8aad1b-9fd",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar graph and its values but no graph asset is present",
+    "stemPreview": "The bar graph shows that cocoa output was lowest in"
   },
   {
     "id": "q_gov_10228cbf-45a",
