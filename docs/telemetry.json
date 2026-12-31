@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-31T00:06:25.882Z",
+  "updatedAt": "2026-12-31T00:21:35.581Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370786,
     "withAnswerKey": 1010289,
-    "keyConflicts": 94135,
+    "keyConflicts": 94215,
     "missingKey": 360497,
-    "totalAppearances": 1909048,
-    "deduplicatedClonesSaved": 538262,
+    "totalAppearances": 1910276,
+    "deduplicatedClonesSaved": 539490,
     "passages": 173571,
     "diagramAssets": 8493,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462645,
-    "WAEC": 155194,
+    "WAEC": 156422,
     "NECO": 33621,
     "POST_UTME": 1751,
     "MMLU": 270574,
@@ -133,7 +133,7 @@
       "canonical": 16478,
       "withAnswerKey": 15660,
       "keyConflicts": 0,
-      "appearances": 31494
+      "appearances": 32722
     },
     {
       "subjectCode": "PHE",
@@ -1446,9 +1446,9 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "status": "blocked",
-      "consecutiveBlocks": 4,
-      "nextRetryAfter": "2026-12-30T23:56:00.321Z",
-      "updatedAt": "2026-12-30T15:56:00.321Z"
+      "consecutiveBlocks": 5,
+      "nextRetryAfter": "2026-12-31T08:20:57.402Z",
+      "updatedAt": "2026-12-31T00:20:57.402Z"
     },
     {
       "cursorKey": "gh-repo-search:waec-past-questions",
@@ -1517,10 +1517,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 4,
-      "nextRetryAfter": "2026-12-31T00:10:57.167Z",
-      "updatedAt": "2026-12-30T16:10:57.167Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T00:13:43.330Z"
     },
     {
       "cursorKey": "gh-disc-repo:nasiru4177/My_project:__ALL__",
@@ -11390,11 +11390,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+      "lastError": "cdx_error:TypeError: fetch failed",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T00:10:13.854Z",
-      "updatedAt": "2026-12-30T22:10:13.854Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T08:14:44.781Z",
+      "updatedAt": "2026-12-31T00:14:44.781Z"
     },
     {
       "cursorKey": "classroom-archive:waec-theory:geography",
@@ -11862,13 +11862,12 @@
       "source": "public-classroom",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 38,
-      "totalHarvested": 185,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T00:11:47.913Z",
-      "updatedAt": "2026-12-30T22:11:47.913Z"
+      "nextPage": 288,
+      "totalHarvested": 1435,
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T00:20:57.315Z"
     },
     {
       "cursorKey": "gh-code-search:jamb-sql-dump",
@@ -12161,9 +12160,9 @@
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T23:54:37.656Z",
-      "updatedAt": "2026-12-30T23:24:37.656Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T02:14:32.466Z",
+      "updatedAt": "2026-12-31T00:14:32.466Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:marketing",
@@ -12173,10 +12172,10 @@
       "nextPage": 8,
       "totalHarvested": 35,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-30T23:57:01.820Z",
-      "updatedAt": "2026-12-30T23:27:01.820Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T00:13:43.330Z"
     },
     {
       "cursorKey": "gh-code-search:ijmb-question-options",
@@ -12186,10 +12185,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T00:04:28.261Z",
-      "updatedAt": "2026-12-30T23:34:28.261Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T00:13:43.330Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:physical-education",
@@ -12199,10 +12198,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T00:05:46.882Z",
-      "updatedAt": "2026-12-30T23:35:46.882Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T00:13:43.330Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:office-practice",
@@ -12364,6 +12363,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52867774245_1",
+      "source": "all",
+      "itemsFetched": 1250,
+      "newCanonical": 0,
+      "clonesLinked": 1228,
+      "keyConflicts": 80,
+      "status": "continuing",
+      "timestamp": "2026-12-31T00:21:26.161Z"
+    },
     {
       "runId": "gh_52865210717_1",
       "source": "all",
@@ -12603,16 +12612,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T20:05:21.225Z"
-    },
-    {
-      "runId": "gh_52827128933_1",
-      "source": "all",
-      "itemsFetched": 35,
-      "newCanonical": 0,
-      "clonesLinked": 35,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T19:57:35.511Z"
     }
   ]
 }
