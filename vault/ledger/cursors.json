@@ -1246,10 +1246,10 @@
     "examBody": "POST_UTME",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
-    "consecutiveBlocks": 4,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T00:13:43.330Z"
+    "status": "blocked",
+    "consecutiveBlocks": 5,
+    "nextRetryAfter": "2026-12-31T08:31:52.678Z",
+    "updatedAt": "2026-12-31T00:31:52.678Z"
   },
   {
     "cursorKey": "gh-disc-repo:nasiru4177/My_project:__ALL__",
@@ -10921,9 +10921,9 @@
     "totalHarvested": 2,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T00:26:14.255Z",
-    "updatedAt": "2026-12-30T22:26:14.255Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T08:28:55.448Z",
+    "updatedAt": "2026-12-31T00:28:55.448Z"
   },
   {
     "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/integrated-science-2020.json",
@@ -11508,9 +11508,9 @@
     "gapStrikes": 0,
     "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T00:18:28.781Z",
-    "updatedAt": "2026-12-30T22:18:28.781Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T08:29:18.462Z",
+    "updatedAt": "2026-12-31T00:29:18.462Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:government",
@@ -11591,12 +11591,13 @@
     "source": "public-classroom",
     "subjectCode": "ACC",
     "examBody": "WAEC",
-    "nextPage": 288,
-    "totalHarvested": 1435,
-    "status": "active",
-    "consecutiveBlocks": 0,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T00:20:57.315Z"
+    "nextPage": 290,
+    "totalHarvested": 1445,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T01:01:52.484Z",
+    "updatedAt": "2026-12-31T00:31:52.484Z"
   },
   {
     "cursorKey": "gh-code-search:jamb-sql-dump",
@@ -12036,10 +12037,10 @@
     "nextPage": 21,
     "totalHarvested": 100,
     "lastError": "myschool_api_waf_or_network_block",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T00:18:02.734Z",
-    "updatedAt": "2026-12-30T23:48:02.734Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T00:28:05.840Z"
   },
   {
     "cursorKey": "classroom-archive:jamb-y2025:mathematics",
