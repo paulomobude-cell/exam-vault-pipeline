@@ -9543,9 +9543,9 @@
     "totalHarvested": 2,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T08:01:42.013Z",
-    "updatedAt": "2026-12-31T07:31:42.013Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T10:18:37.949Z",
+    "updatedAt": "2026-12-31T08:18:37.949Z"
   },
   {
     "cursorKey": "wayback:myschool-phy",
@@ -11118,11 +11118,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "cdx_error:TypeError: fetch failed",
-    "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T08:14:44.781Z",
-    "updatedAt": "2026-12-31T00:14:44.781Z"
+    "lastError": "cdx_http_503",
+    "status": "asn_quarantined",
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2027-01-01T08:18:48.142Z",
+    "updatedAt": "2026-12-31T08:18:48.142Z"
   },
   {
     "cursorKey": "classroom-archive:waec-theory:geography",

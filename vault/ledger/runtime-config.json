@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T07:57:02.271Z",
+  "updatedAt": "2026-12-31T08:18:36.370Z",
   "cleanRevision": "3.8.0-clean-diagrams-phy",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 0,
+  "userAgentIndex": 1,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
@@ -28,5 +28,5 @@
     "myschoolgist",
     "assure"
   ],
-  "lastTuningAction": "Unlocked 2 cooled-down cursor(s) & rotated UA to #0."
+  "lastTuningAction": "Unlocked 2 cooled-down cursor(s) & rotated UA to #1."
 }
