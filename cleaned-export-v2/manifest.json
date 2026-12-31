@@ -19,14 +19,14 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 148179,
-    "remainingToLabelObj": 13267,
-    "wrongSubjectFlags": 3791,
+    "manuallyLabeledObj": 154679,
+    "remainingToLabelObj": 6767,
+    "wrongSubjectFlags": 4017,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 148276,
-    "remainingToLabelTotal": 20914,
-    "crossSubjectRehomed": 1703
+    "manuallyLabeledTotal": 154776,
+    "remainingToLabelTotal": 14414,
+    "crossSubjectRehomed": 1880
   },
   "subjects": [
     {
@@ -220,12 +220,12 @@
         "batches/COM-batch-004.json"
       ],
       "brokenQuarantined": 9,
-      "manuallyLabeledObj": 1250,
-      "remainingToLabelObj": 6500,
+      "manuallyLabeledObj": 7750,
+      "remainingToLabelObj": 0,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 408,
-      "manuallyLabeledTotal": 1250,
-      "remainingToLabelTotal": 6908
+      "manuallyLabeledTotal": 7750,
+      "remainingToLabelTotal": 408
     },
     {
       "subjectCode": "ECO",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T10:16:01.177134+00:00"
+  "updatedAt": "2026-12-31T10:18:37.505535+00:00"
 }
