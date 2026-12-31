@@ -3745,6 +3745,13 @@
     "stemPreview": "Which of the following indices is most commonly used as a direct measure of a country's level of development?"
   },
   {
+    "id": "q_geo_2dba2b15-24c",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sketch map and its scale but no map asset is present",
+    "stemPreview": "On the sketch map, the straight-line distance from P to Q is 8 cm. The distance on the ground is"
+  },
+  {
     "id": "q_geo_30824ac2-175",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3757,6 +3764,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: references contour map shown but no map asset is present",
     "stemPreview": "In the contour map shown, if a road is to be built from the foot to the summit with the least gradient, it should"
+  },
+  {
+    "id": "q_geo_4f7e1656-4a5",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Economics:",
+    "stemPreview": "The banking consolidation of 2005 required Nigerian banks to have a minimum capital base of"
   },
   {
     "id": "q_geo_553b894f-13c",
@@ -3792,6 +3806,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: population and area figures give 2,300 persons/km², none of the options",
     "stemPreview": "If the population of an area is 690 million and the land area is 300 000 km 2 ,the population density is approximately?"
+  },
+  {
+    "id": "q_geo_9739dc14-7ef",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: references a diagram for the vertical interval but no diagram asset is present",
+    "stemPreview": "If the horizontal distance from A to B on the diagram is 2 km, the average gradient between them is"
   },
   {
     "id": "q_geo_a109dda5-281",
@@ -3834,6 +3855,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Economics: GDP sectoral contribution calculation",
     "stemPreview": "If a country's GDP is N200 trillion and agriculture contributes 24% of it, agriculture's contribution is"
+  },
+  {
+    "id": "q_geo_f936a60c-839",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sketch map and its scale but no map asset is present",
+    "stemPreview": "On the sketch map, the distance along the railway from X to Y is 6 cm. The actual distance is"
   },
   {
     "id": "q_geo_fd838b5e-577",

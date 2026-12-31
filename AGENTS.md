@@ -80,10 +80,10 @@ The following were real audit findings on this repo. They are recorded so no fut
 
 At the last audited state:
 
-- Labels: **42,548 total** = **42,451 OBJ** + **97 theory**.
-- Remaining: **118,995 OBJ** + **7,647 theory**.
-- Flags: **951** = **404 BROKEN** + **547 non-BROKEN**.
-- `crossSubjectRehomed` = **547** = length of `rehome-log.json`.
+- Labels: **42,848 total** = **42,751 OBJ** + **97 theory**.
+- Remaining: **118,695 OBJ** + **7,647 theory**.
+- Flags: **955** = **407 BROKEN** + **548 non-BROKEN**.
+- `crossSubjectRehomed` = **548** = length of `rehome-log.json`.
 - If these numbers change legitimately after new manual labeling, trust the applier output/manifest and update this section in the same commit rather than editing numbers blindly.
 
 ## 8. Mandatory verification before committing label work

@@ -4784,6 +4784,19 @@
     "stemPreview": "Which of the following indices is most commonly used as a direct measure of a country's level of development?"
   },
   {
+    "id": "q_geo_4f7e1656-4a5",
+    "currentSubjectCode": "GEO",
+    "targetSubjectId": "cmve6bxhw025x2qqax0d9k7i7",
+    "targetSubjectName": "Economics",
+    "targetSubjectSlug": "economics",
+    "targetTopicId": "cmve6bxq0029l2qqau493ulbr",
+    "targetTopicTitle": "Financial Institutions",
+    "targetSubTopicId": "cmve6bxqe029t2qqa1c1tx9oz",
+    "targetSubTopicTitle": "Financial sector regulations",
+    "note": "Economics:",
+    "stemPreview": "The banking consolidation of 2005 required Nigerian banks to have a minimum capital base of"
+  },
+  {
     "id": "q_geo_553b894f-13c",
     "currentSubjectCode": "GEO",
     "targetSubjectId": "cmve6bxhw025x2qqax0d9k7i7",
