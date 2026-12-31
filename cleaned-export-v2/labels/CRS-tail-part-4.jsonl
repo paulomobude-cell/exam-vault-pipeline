@@ -76,7 +76,7 @@
 {"id":"q_crs_d3c22a9a-8f8","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c00b038h2qqad6yw15my","subTopicId":"cmve6c00i038l2qqa8j8wmhx3","wrongSubject":null}
 {"id":"q_crs_b00f38c3-631","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c00l038n2qqayie1skv8","subTopicId":"cmve6c00v038p2qqawy3c4yx5","wrongSubject":null}
 {"id":"q_crs_73f999f7-3a8","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c01o038x2qqapmim63f1","subTopicId":"cmve6c026038z2qqaq4cmfvpv","wrongSubject":null}
-{"id":"q_crs_21cfd739-039","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzww03772qqarj1zvjkt","subTopicId":"cmve6bzx8037b2qqa16v1y3kp","wrongSubject":null}
+{"id":"q_crs_21cfd739-039","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzww03772qqarj1zvjkt","subTopicId":"cmve6bzx8037b2qqa16v1y3kp","wrongSubject":"BROKEN: stem names Elijah but Gehazi served Elisha; 2 Kings 5:26 'Did my spirit not go with you' (C) is Elisha's words"}
 {"id":"q_crs_b3eb61ed-69d","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c038039f2qqa3ewlr16e","subTopicId":"cmve6c03j039n2qqa0l0ud9zh","wrongSubject":null}
 {"id":"q_crs_ef7c0210-614","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzy6037n2qqammxlyjbg","subTopicId":"cmve6bzyl037t2qqa3uld7ry7","wrongSubject":null}
 {"id":"q_crs_086007da-b7f","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c0df03c92qqak5el3k0n","subTopicId":"cmve6c0dm03cb2qqavihg3nec","wrongSubject":null}
@@ -172,7 +172,7 @@
 {"id":"q_crs_abca8f98-8cd","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c06703ab2qqafgx5nqk9","subTopicId":"cmve6c06g03ad2qqaxsg81blp","wrongSubject":null}
 {"id":"q_crs_c2eb39ae-8d6","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c038039f2qqa3ewlr16e","subTopicId":"cmve6c03j039n2qqa0l0ud9zh","wrongSubject":null}
 {"id":"q_crs_16fa7df9-23b","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c0dq03cd2qqa3eyefuh7","subTopicId":"cmve6c0e403cf2qqae8637zoz","wrongSubject":null}
-{"id":"q_crs_a1aa71a4-23e","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c0jd03e52qqasrg3mcno","subTopicId":"cmve6c0jo03e92qqakignx1ev","wrongSubject":null}
+{"id":"q_crs_a1aa71a4-23e","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c0jd03e52qqasrg3mcno","subTopicId":"cmve6c0jo03e92qqakignx1ev","wrongSubject":"BROKEN: stem truncated (missing 'Against whom were the Israelites fighting when...') and key C wrong; original answer B 'The Ammonites' (2 Sam 11:1)"}
 {"id":"q_crs_5f0238e5-95d","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c0ff03cx2qqa94k63ycn","subTopicId":"cmve6c0fl03cz2qqaajlxvieu","wrongSubject":null}
 {"id":"q_crs_b269af11-0e7","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c038039f2qqa3ewlr16e","subTopicId":"cmve6c03d039h2qqaru1jt07k","wrongSubject":null}
 {"id":"q_crs_4729330d-cda","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c06z03aj2qqay3zd34gr","subTopicId":"cmve6c07b03an2qqadplx6n0f","wrongSubject":null}

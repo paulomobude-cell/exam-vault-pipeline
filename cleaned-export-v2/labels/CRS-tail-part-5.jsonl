@@ -32,8 +32,8 @@
 {"id":"q_crs_3f80a5a1-a02","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzu5035h2qqalqhtlz4i","subTopicId":"cmve6bzuh035p2qqa74ebb0dy","wrongSubject":null}
 {"id":"q_crs_0d8e200b-15e","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c01o038x2qqapmim63f1","subTopicId":"cmve6c026038z2qqaq4cmfvpv","wrongSubject":null}
 {"id":"q_crs_921208dd-dc5","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzz803832qqav2ojr0qd","subTopicId":"cmve6bzze03852qqa7d2e8omj","wrongSubject":null}
-{"id":"q_crs_d0a050f8-feb","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c0ce03bz2qqazx6j05ag","subTopicId":"cmve6c0cu03c12qqan02ij7uo","wrongSubject":null}
-{"id":"q_crs_3f7a99a7-413","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzu5035h2qqalqhtlz4i","subTopicId":"cmve6bzuf035n2qqac7rit885","wrongSubject":null}
+{"id":"q_crs_d0a050f8-feb","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c0ce03bz2qqazx6j05ag","subTopicId":"cmve6c0cu03c12qqan02ij7uo","wrongSubject":"BROKEN: verified answer A wrong; Paul says he is the least of the apostles because he persecuted the church (B, 1 Cor 15:9)"}
+{"id":"q_crs_3f7a99a7-413","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzu5035h2qqalqhtlz4i","subTopicId":"cmve6bzuf035n2qqac7rit885","wrongSubject":"BROKEN: verified answer C 'Ephraim and Reuben' wrong; Joshua was of Ephraim and Caleb of Judah, so D 'Judah and Ephraim' is correct (Num 13:6, 8)"}
 {"id":"q_crs_a191b5cb-574","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzuj035r2qqa79sbuj2r","subTopicId":"cmve6bzur035x2qqa4ff8f8if","wrongSubject":null}
 {"id":"q_crs_7347c322-4a2","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzuj035r2qqa79sbuj2r","subTopicId":"cmve6bzuo035v2qqayvu2hcwh","wrongSubject":null}
 {"id":"q_crs_b23117d5-614","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzv103672qqa4bass3be","subTopicId":"cmve6bzvi036l2qqa1vdkl2l0","wrongSubject":null}
@@ -45,7 +45,7 @@
 {"id":"q_crs_f4de92d3-e1f","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c00l038n2qqayie1skv8","subTopicId":"cmve6c00v038p2qqawy3c4yx5","wrongSubject":null}
 {"id":"q_crs_ad6268d1-49a","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzww03772qqarj1zvjkt","subTopicId":"cmve6bzx8037b2qqa16v1y3kp","wrongSubject":null}
 {"id":"q_crs_e2eb2b5b-10e","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c06z03aj2qqay3zd34gr","subTopicId":"cmve6c07h03ap2qqasaped5fg","wrongSubject":null}
-{"id":"q_crs_e9534216-ec7","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c06703ab2qqafgx5nqk9","subTopicId":"cmve6c06g03ad2qqaxsg81blp","wrongSubject":null}
+{"id":"q_crs_e9534216-ec7","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c06703ab2qqafgx5nqk9","subTopicId":"cmve6c06g03ad2qqaxsg81blp","wrongSubject":"BROKEN: verified answer B 'Bethpage' wrong; Jesus lodged in Bethany (D, Matt 21:17; Mark 11:11)"}
 {"id":"q_crs_fe4263a7-83f","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c07n03ar2qqaqli17ezb","subTopicId":"cmve6c08103at2qqadoispkfp","wrongSubject":null}
 {"id":"q_crs_321f60a4-c1f","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c03s039t2qqaye2h17ov","subTopicId":"cmve6c042039v2qqalah9bhqt","wrongSubject":null}
 {"id":"q_crs_98810a4a-083","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c00b038h2qqad6yw15my","subTopicId":"cmve6c00i038l2qqa8j8wmhx3","wrongSubject":null}
@@ -77,7 +77,7 @@
 {"id":"q_crs_a1099110-1f5","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzw6036z2qqankgg1m7t","subTopicId":"cmve6bzwt03752qqap4dhjnuj","wrongSubject":null}
 {"id":"q_crs_a5c28b0c-41b","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bztp03572qqar7fugbqp","subTopicId":"cmve6bzu1035d2qqa3j9m9dul","wrongSubject":null}
 {"id":"q_crs_6c8b9df2-018","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c0ce03bz2qqazx6j05ag","subTopicId":"cmve6c0d503c52qqad1ln99wk","wrongSubject":null}
-{"id":"q_crs_6959872c-0ca","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c038039f2qqa3ewlr16e","subTopicId":null,"wrongSubject":null}
+{"id":"q_crs_6959872c-0ca","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c038039f2qqa3ewlr16e","subTopicId":"cmve6c03d039h2qqaru1jt07k","wrongSubject":null}
 {"id":"q_crs_e465abaa-c44","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6bzu5035h2qqalqhtlz4i","subTopicId":"cmve6bzu9035j2qqat8nkx6h2","wrongSubject":null}
 {"id":"q_crs_e24eab98-89a","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c0e903ch2qqa8u6e7fxp","subTopicId":"cmve6c0ed03cj2qqa7sjcl85p","wrongSubject":null}
 {"id":"q_crs_bdcfd1f1-162","subjectId":"cmve6bzt303512qqa2avb1pqo","topicId":"cmve6c0as03bp2qqafd90yb0n","subTopicId":"cmve6c0bn03bv2qqauvxqmbtl","wrongSubject":null}

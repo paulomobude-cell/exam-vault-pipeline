@@ -73,15 +73,16 @@ The following were real audit findings on this repo. They are recorded so no fut
 7. **Garbled-option item**: `q_eng_0bd28010-d29` (“king of pop”) has options where B contains `"King Sunny Ade\nC Michael Jackson"`, D is `"C"`, and there is no verified answer. It stays in ENG `Vocabulary` (zero subtopics, null `subTopicId`) with a `BROKEN: ...` note; it is not a Music rehome because the item itself is corrupt.
 8. **English general-knowledge items** were initially hidden under English comprehension topics with notes. They belong in their real subjects (AGR, BIO, CHM, PHY, GOV, GEO, etc.) with non-BROKEN rehome notes.
 9. **Applier validation gaps** allowed null subtopics and same-subject notes. These are now hard validation errors; do not weaken them to make a batch pass.
+10. **Remote tail-label audit (10 files, 1,500 OBJ records)**: the newly pulled tail label files still contained 26 null subtopics on subtopic-bearing topics (5 BIO, 1 CRS, 3 GOV, 3 MTH, 14 PHY), 48 items that needed `BROKEN` (wrong verified keys, duplicate correct options, truncated/garbled stems or options, missing tables/documents, ambiguous "all except" items), and 3 ECO items that actually belong to Home Economics. All were fixed by the main agent in the same pass. The 3 Home Economics rehomes follow the existing `Home Economics: ...` note pattern with an actual `subjectId`/`topicId`/`subTopicId` move. Two lessons: (a) audit helpers can cap option display strings around 80 chars — always check the raw question JSON before calling an option truncated; (b) some CRS source batches (`CRS-batch-005/006`) append semantically neutral filler words (`there`/`fully`) to option ends; the 95 labelled items affected in `CRS-tail-part-4/5` (62 + 33) remain answerable, so do not rewrite option text or bulk-mark them BROKEN without a specific ambiguity.
 
 ## 7. Current audited state (2026-12-31)
 
 At the last audited state:
 
-- Labels: **40,948 total** = **40,851 OBJ** + **97 theory**.
-- Remaining: **120,595 OBJ** + **7,647 theory**.
-- Flags: **894** = **351 BROKEN** + **543 non-BROKEN**.
-- `crossSubjectRehomed` = **543** = length of `rehome-log.json`.
+- Labels: **42,448 total** = **42,351 OBJ** + **97 theory**.
+- Remaining: **119,095 OBJ** + **7,647 theory**.
+- Flags: **945** = **399 BROKEN** + **546 non-BROKEN**.
+- `crossSubjectRehomed` = **546** = length of `rehome-log.json`.
 - If these numbers change legitimately after new manual labeling, trust the applier output/manifest and update this section in the same commit rather than editing numbers blindly.
 
 ## 8. Mandatory verification before committing label work

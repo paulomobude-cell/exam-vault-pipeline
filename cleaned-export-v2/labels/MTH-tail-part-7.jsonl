@@ -1,4 +1,4 @@
-{"id":"q_mth_7bd7d58a-8ab","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btw900g12qqaubv4uxgd","wrongSubject":null}
+{"id":"q_mth_7bd7d58a-8ab","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btw900g12qqaubv4uxgd","wrongSubject":"BROKEN: verified answer B (3/2) is wrong; (2/3)^2 x 9/4 = 1 (option D)"}
 {"id":"q_mth_16593674-38c","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6btxw00hb2qqa1cm1j0no","wrongSubject":null}
 {"id":"q_mth_e4078a80-feb","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6btxw00hb2qqa1cm1j0no","wrongSubject":null}
 {"id":"q_mth_59108263-66d","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6bty200hf2qqaptjrgbom","wrongSubject":null}
@@ -14,12 +14,12 @@
 {"id":"q_mth_e571465a-3cb","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6bty200hf2qqaptjrgbom","wrongSubject":null}
 {"id":"q_mth_071670c0-64b","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6btxw00hb2qqa1cm1j0no","wrongSubject":null}
 {"id":"q_mth_5a319897-3d1","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwt00gj2qqab9jhqkip","wrongSubject":null}
-{"id":"q_mth_ee763a03-334","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btx900gx2qqamu5pfbee","wrongSubject":null}
+{"id":"q_mth_ee763a03-334","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btx900gx2qqamu5pfbee","wrongSubject":"BROKEN: no option matches (1/sqrt5) + sqrt5 = 6sqrt5/5 (~2.68); verified answer C=6/5 is wrong"}
 {"id":"q_mth_baefc80c-9f9","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwv00gl2qqa4fc7nawg","wrongSubject":null}
 {"id":"q_mth_c5476754-264","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btx900gx2qqamu5pfbee","wrongSubject":null}
 {"id":"q_mth_8ffc904e-e35","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btx900gx2qqamu5pfbee","wrongSubject":null}
-{"id":"q_mth_1fc3bba3-e1a","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btx900gx2qqamu5pfbee","wrongSubject":null}
-{"id":"q_mth_1d84f128-1a5","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu6a00kr2qqaz9r87bh0","subTopicId":"cmve6bu6j00kt2qqa1gzzecri","wrongSubject":null}
+{"id":"q_mth_1fc3bba3-e1a","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btx900gx2qqamu5pfbee","wrongSubject":"BROKEN: sqrt(16 + sqrt144) = sqrt28 = 2sqrt7 (~5.29); no option matches and verified answer A=4 is wrong"}
+{"id":"q_mth_1d84f128-1a5","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu6a00kr2qqaz9r87bh0","subTopicId":"cmve6bu6j00kt2qqa1gzzecri","wrongSubject":"BROKEN: truncated stem ('What is the modal goal') missing data/table; option A is missing and options are B-E only"}
 {"id":"q_mth_2f9454c8-b66","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btw900g12qqaubv4uxgd","wrongSubject":null}
 {"id":"q_mth_35551fa7-7a2","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6btxw00hb2qqa1cm1j0no","wrongSubject":null}
 {"id":"q_mth_473697cb-b68","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwt00gj2qqab9jhqkip","wrongSubject":null}
@@ -58,7 +58,7 @@
 {"id":"q_mth_eedc7ddd-5f4","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6bty200hf2qqaptjrgbom","wrongSubject":null}
 {"id":"q_mth_2b27ab76-ff3","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6bty200hf2qqaptjrgbom","wrongSubject":null}
 {"id":"q_mth_4bfb7f81-4b7","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6bty200hf2qqaptjrgbom","wrongSubject":null}
-{"id":"q_mth_c1d6f063-294","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxb00gz2qqa0sry0k1m","subTopicId":"cmve6btxh00h12qqaiu3om1z7","wrongSubject":null}
+{"id":"q_mth_c1d6f063-294","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxb00gz2qqa0sry0k1m","subTopicId":"cmve6btxh00h12qqaiu3om1z7","wrongSubject":"BROKEN: verified answer D={1,2,3,...} is an infinite set; the finite set is C (names of colours)"}
 {"id":"q_mth_0795397a-4e6","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6bty200hf2qqaptjrgbom","wrongSubject":null}
 {"id":"q_mth_93f27700-7fa","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btva00fr2qqatmbvl3mu","subTopicId":"cmve6btvp00fv2qqaqzh45sia","wrongSubject":null}
 {"id":"q_mth_e72d6736-12a","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btva00fr2qqatmbvl3mu","subTopicId":"cmve6btvp00fv2qqaqzh45sia","wrongSubject":null}
@@ -68,16 +68,16 @@
 {"id":"q_mth_94a1a10c-42d","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6btxw00hb2qqa1cm1j0no","wrongSubject":null}
 {"id":"q_mth_d3d771d8-59a","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwt00gj2qqab9jhqkip","wrongSubject":null}
 {"id":"q_mth_aa716b2f-6ff","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwv00gl2qqa4fc7nawg","wrongSubject":null}
-{"id":"q_mth_abcd755b-e14","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btx900gx2qqamu5pfbee","wrongSubject":null}
+{"id":"q_mth_abcd755b-e14","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btx900gx2qqamu5pfbee","wrongSubject":"BROKEN: malformed nested radical sqrt(72 / sqrt18) ~4.12; no option matches (option A=2 assumes sqrt72/sqrt18)"}
 {"id":"q_mth_6c42400a-673","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwz00gr2qqazfdu06fq","wrongSubject":null}
 {"id":"q_mth_8f692099-a84","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu5g00kf2qqa7no9k8v9","subTopicId":"cmve6bu5k00kh2qqavmnf7g2n","wrongSubject":null}
 {"id":"q_mth_9bf52ff0-ecd","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwt00gj2qqab9jhqkip","wrongSubject":null}
 {"id":"q_mth_d6bc7a9a-999","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6bty200hf2qqaptjrgbom","wrongSubject":null}
 {"id":"q_mth_4d8050ca-278","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6bty200hf2qqaptjrgbom","wrongSubject":null}
-{"id":"q_mth_b43921c4-9b6","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwv00gl2qqa4fc7nawg","wrongSubject":null}
+{"id":"q_mth_b43921c4-9b6","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwv00gl2qqa4fc7nawg","wrongSubject":"BROKEN: verified answer C=4 is wrong; 5x=40x^-2 gives x^3=8, so x=2 (option B)"}
 {"id":"q_mth_65a42987-de4","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6btxw00hb2qqa1cm1j0no","wrongSubject":null}
 {"id":"q_mth_9ae40449-8ab","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btwl00gd2qqawt0zsxb2","wrongSubject":null}
-{"id":"q_mth_be5a0753-789","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btva00fr2qqatmbvl3mu","subTopicId":null,"wrongSubject":null}
+{"id":"q_mth_be5a0753-789","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btw900g12qqaubv4uxgd","wrongSubject":null}
 {"id":"q_mth_f2281a04-32c","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwt00gj2qqab9jhqkip","wrongSubject":null}
 {"id":"q_mth_10074750-f0f","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwt00gj2qqab9jhqkip","wrongSubject":null}
 {"id":"q_mth_8aa6bac8-374","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwt00gj2qqab9jhqkip","wrongSubject":null}
@@ -103,7 +103,7 @@
 {"id":"q_mth_171f409c-c0b","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btza00i52qqazs5tdpvv","subTopicId":"cmve6btze00i72qqazmicwy1r","wrongSubject":null}
 {"id":"q_mth_1a955d82-c5c","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6bty200hf2qqaptjrgbom","wrongSubject":null}
 {"id":"q_mth_9b909539-2f3","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btw900g12qqaubv4uxgd","wrongSubject":null}
-{"id":"q_mth_101ace88-87a","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btva00fr2qqatmbvl3mu","subTopicId":null,"wrongSubject":null}
+{"id":"q_mth_101ace88-87a","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btw900g12qqaubv4uxgd","wrongSubject":null}
 {"id":"q_mth_aea71efd-0b1","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btw900g12qqaubv4uxgd","wrongSubject":null}
 {"id":"q_mth_6238240f-5f3","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btwl00gd2qqawt0zsxb2","wrongSubject":null}
 {"id":"q_mth_026647fe-fb2","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6btxw00hb2qqa1cm1j0no","wrongSubject":null}
@@ -127,7 +127,7 @@
 {"id":"q_mth_c0140dd0-bb9","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwt00gj2qqab9jhqkip","wrongSubject":null}
 {"id":"q_mth_8279a39b-f08","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btx900gx2qqamu5pfbee","wrongSubject":null}
 {"id":"q_mth_7db03017-2a2","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btw900g12qqaubv4uxgd","wrongSubject":null}
-{"id":"q_mth_88d27c8e-96a","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btva00fr2qqatmbvl3mu","subTopicId":null,"wrongSubject":null}
+{"id":"q_mth_88d27c8e-96a","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btw900g12qqaubv4uxgd","wrongSubject":null}
 {"id":"q_mth_95a5abe7-3ad","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btwo00gh2qqay7sd1l7o","subTopicId":"cmve6btwt00gj2qqab9jhqkip","wrongSubject":null}
 {"id":"q_mth_6a8796ab-dda","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxo00h72qqa1feectzu","subTopicId":"cmve6btxw00hb2qqa1cm1j0no","wrongSubject":null}
 {"id":"q_mth_2b49e33c-170","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu2h00iz2qqaooegy0wy","subTopicId":"cmve6bu2o00j12qqath9ga716","wrongSubject":null}

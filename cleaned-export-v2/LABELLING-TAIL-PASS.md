@@ -58,8 +58,14 @@
 6. **Missing-reference items marked BROKEN**: melting graph (`q_chm_9e5bd025-a57`), “the shell above” projectile (`q_phy_373bc311-968`), and the three-regions stem fragment (`q_gov_745505ac-1d0`).
 7. **King-of-pop** (`q_eng_0bd28010-d29`) has garbled options and no verified answer; it stays in ENG `Vocabulary` (zero subtopics, null `subTopicId`) with `BROKEN: ...` and is not rehomed to Music.
 8. **Applier validation tightened**: null subtopics on topics with subtopics, same-subject non-BROKEN notes, malformed BROKEN notes, and silent cross-subject placement now fail validation. `rehome-log.json` now contains exactly the true cross-subject rehomes and matches `manifest.totals.crossSubjectRehomed`.
+9. **Remote 10-file audit (1,500 OBJ records)**: 77 manual fixes across the newly pulled tail files.
+   - 26 null subtopics filled on subtopic-bearing topics: 5 BIO, 1 CRS, 3 GOV, 3 MTH, 14 PHY.
+   - 48 items marked `BROKEN: ...`: 7 MTH (wrong keys/malformed radical/missing modal table), 11 COM (missing "above document" plus wrong keys for AIDA, ECOWAS, Not Negotiable, issuing house, place utility, specialization, commerce definitions; duplicate division options; cheque/barter ambiguity), 4 ECO (missing budget table, truncated option, cartel quota key, truncated average-product option), 12 GOV (wrong AU/NEPAD/ECOWAS/Zikist keys, malformed rule-of-law stem, ambiguous ICPC/EFCC and all-except items, authority/legitimacy), 3 CHM (thiosulfate oxidation number, balanced-equation law, zinc vs iron/copper), 3 BIO (garbled fossil-fuel options, duplicate tissue definitions, dual nitrogen-cycle roles), 3 PHY (g=10/9.8 weight, duplicate wavelength options), and 5 CRS (wrong Joshua/Caleb, Bethany, Paul, headless David/Uriah stem, Elijah/Gehazi stem).
+   - 3 ECO items rehomed to `home-economics` with non-BROKEN notes: spinach vegetable (`Foods and Nutrition > Nutrition and health`), chin-chin snack (`Meal planning > Snacks and beverages`), ironing removes wrinkles (`Laundry and care of clothes > Washing and finishing process`).
+   - Audit display caveat: helper/audit option strings can be capped near 80 chars; verify raw question JSON before flagging truncation. Re-checked non-issues include `q_chm_bf7b3d4d-195`, `q_gov_6a29eeb3-131`, `q_gov_4996fc0c-002`, `q_gov_3af97498-174`, `q_gov_3db2c3cf-ff3`, `q_gov_1873d6ed-97d`, `q_com_2285c32f-3d9`, `q_crs_2e3a964d-5d5`, `q_eco_5e439eac-093`, `q_eco_de43270c-d57`.
+   - CRS source artifact: `CRS-batch-005/006` append stray `there`/`fully` to some options; 95 tail items affected (62 in part 4, 33 in part 5). The suffix is semantically neutral and items remain answerable, so keep labels and do not rewrite text. `q_crs_65a8d6f5-1ff` ("first Gospel") remains under the closest CRS topic because the snapshot has no general-Gospels node.
 
 ## Post-audit snapshot state (2026-12-31)
 
-- Labels: 40,948 total (40,851 OBJ + 97 theory); remaining 120,595 OBJ + 7,647 theory.
-- Flags: 894 total = 351 `BROKEN: ...` + 543 non-BROKEN; `rehome-log.json` has 543 entries = `crossSubjectRehomed` 543.
+- Labels: 42,448 total (42,351 OBJ + 97 theory); remaining 119,095 OBJ + 7,647 theory.
+- Flags: 945 total = 399 `BROKEN: ...` + 546 non-BROKEN; `rehome-log.json` has 546 entries = `crossSubjectRehomed` 546.

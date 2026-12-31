@@ -819,6 +819,41 @@
     "stemPreview": "Ben Claude used the term \"environment\" in his book, \"The Two Cultures and the Scientific Revolution\" in what year?"
   },
   {
+    "id": "q_bio_880e6cf1-608",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: both A (bacteria break down proteins) and B (bacteria fix nitrogen gas) are valid roles in the nitrogen cycle; two valid options",
+    "stemPreview": "In the nitrogen cycle, what do bacteria do?"
+  },
+  {
+    "id": "q_bio_e0687506-dbe",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: ambiguous near-duplicate definitions in A/B/C; the textbook definition is C (aggregate of similar cells performing the same function), not verified B",
+    "stemPreview": "A tissue can best be defined as ____________"
+  },
+  {
+    "id": "q_bio_f51cca39-33f",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled options ('Ilmestone', 'Flrewood') and verified B wrong; coal (D) is the fossil fuel",
+    "stemPreview": "One example of fossil fuels is ____________"
+  },
+  {
+    "id": "q_chm_5b7e7f7d-db5",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer B (definite proportion) wrong; a balanced chemical equation obeys the law of conservation of mass (A)",
+    "stemPreview": "A balanced chemical obeys the laws of ____________"
+  },
+  {
+    "id": "q_chm_81c8c46a-2c0",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer B (+4) wrong; the oxidation number of sulphur in Na2S2O3 is +2 (A)",
+    "stemPreview": "What is the oxidation number of sulphur in Na₂S₂O₃?"
+  },
+  {
     "id": "q_chm_964bc691-5b8",
     "currentSubjectCode": "CHM",
     "paperType": "OBJ",
@@ -831,6 +866,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem asks \"How long does it take all the solid to melt?\" but no graph, table, passage, or asset is present",
     "stemPreview": "How long does it take all the solid to melt?"
+  },
+  {
+    "id": "q_chm_ad42fae4-c06",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: zinc has a more positive oxidation potential than both iron (A) and copper (B); two valid options",
+    "stemPreview": "Zinc has a more positive oxidation potential than"
   },
   {
     "id": "q_civ_00d74422-f45",
@@ -1127,6 +1169,118 @@
     "stemPreview": "The calendar (rhythm) method of family planning relies on"
   },
   {
+    "id": "q_com_199c0a3e-57a",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: duplicate correct options; C and D are the same division list except for spacing",
+    "stemPreview": "The divisions of production are"
+  },
+  {
+    "id": "q_com_21621fdc-618",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: both C (cheque) and D (barter) are not money; two valid options",
+    "stemPreview": "Which of the following is NOT money?"
+  },
+  {
+    "id": "q_com_573eec86-314",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer D wrong; 'Not Negotiable' means the holder has no better title than the transferor (C)",
+    "stemPreview": "\"Not Negotiable\" on a cheque means"
+  },
+  {
+    "id": "q_com_66f68433-401",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem refers to 'The above document' but no document, passage, or asset is present",
+    "stemPreview": "The above document represents a"
+  },
+  {
+    "id": "q_com_7d9c1c44-5d2",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer B wrong; an ECOWAS objective is to promote trade within the region (C)",
+    "stemPreview": "One of the objectives of ECOWAS is to"
+  },
+  {
+    "id": "q_com_a5cfa0e7-995",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer B wrong; the main concern of commerce is the exchange and distribution of goods and services (C)",
+    "stemPreview": "The main concern of commerce is?"
+  },
+  {
+    "id": "q_com_b0d9072b-6ee",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer A wrong; commerce is the distribution and exchange of goods and services (B)",
+    "stemPreview": "Commerce can be defined as the"
+  },
+  {
+    "id": "q_com_b29047c9-3e8",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer C wrong; an issuing house is an outlet for new shares and bonds (A)",
+    "stemPreview": "An issuing house is an outlet for"
+  },
+  {
+    "id": "q_com_dcc8417d-eb6",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: all AIDA options are truncated to two stages and none gives Awareness/Attention, Interest, Desire, Action; verified D wrong",
+    "stemPreview": "What does AIDA stand for in marketing?"
+  },
+  {
+    "id": "q_com_ed8a9b8d-092",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer B wrong; commerce started as a result of specialization (C)",
+    "stemPreview": "commerce started as a result of?"
+  },
+  {
+    "id": "q_com_ff9f938d-edb",
+    "currentSubjectCode": "COM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer A wrong; distribution creates place utility (B)",
+    "stemPreview": "The distribution of goods creates"
+  },
+  {
+    "id": "q_crs_21cfd739-039",
+    "currentSubjectCode": "CRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem names Elijah but Gehazi served Elisha; 2 Kings 5:26 'Did my spirit not go with you' (C) is Elisha's words",
+    "stemPreview": "How did Elijah know of Gehazi’s covetous act?"
+  },
+  {
+    "id": "q_crs_3f7a99a7-413",
+    "currentSubjectCode": "CRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer C 'Ephraim and Reuben' wrong; Joshua was of Ephraim and Caleb of Judah, so D 'Judah and Ephraim' is correct (Num 13:6, 8)",
+    "stemPreview": "Joshua and Caleb were from the tribe of ____________"
+  },
+  {
+    "id": "q_crs_a1aa71a4-23e",
+    "currentSubjectCode": "CRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem truncated (missing 'Against whom were the Israelites fighting when...') and key C wrong; original answer B 'The Ammonites' (2 Sam 11:1)",
+    "stemPreview": "David committed adultery with Uriah’s wife"
+  },
+  {
+    "id": "q_crs_d0a050f8-feb",
+    "currentSubjectCode": "CRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer A wrong; Paul says he is the least of the apostles because he persecuted the church (B, 1 Cor 15:9)",
+    "stemPreview": "Paul says he is the least of the Apostles because he"
+  },
+  {
+    "id": "q_crs_e9534216-ec7",
+    "currentSubjectCode": "CRS",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer B 'Bethpage' wrong; Jesus lodged in Bethany (D, Matt 21:17; Mark 11:11)",
+    "stemPreview": "Where did Jesus lodge after he cleansed the temple?"
+  },
+  {
     "id": "q_csc_8202f239-c90",
     "currentSubjectCode": "CSC",
     "paperType": "OBJ",
@@ -1337,6 +1491,13 @@
     "stemPreview": "Select the most accurate completion: Food poisoning may result from eating food contaminated by harmful _____."
   },
   {
+    "id": "q_eco_25d5e165-97e",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer A 'Increase production' wrong; a cartel's aim is to regulate output through a quota system (B)",
+    "stemPreview": "One major aim of a cartel is"
+  },
+  {
     "id": "q_eco_329ce570-46c",
     "currentSubjectCode": "ECO",
     "paperType": "OBJ",
@@ -1349,6 +1510,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: first aid",
     "stemPreview": "Choose the correct answer: The first step in treating a fresh minor burn is to cool it with _____."
+  },
+  {
+    "id": "q_eco_3b4678b0-3b3",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks for total revenue from non-tax sources but no budget/table data is present",
+    "stemPreview": "what is the total revenue from non tax sources"
   },
   {
     "id": "q_eco_3bb7cecc-130",
@@ -1391,6 +1559,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: home management",
     "stemPreview": "Select the most accurate completion: The household activity of planning and organising resources is _____."
+  },
+  {
+    "id": "q_eco_596ef72a-25d",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option B is truncated ('Marginal product falls below' is missing 'average product')",
+    "stemPreview": "Average product falls when:"
   },
   {
     "id": "q_eco_59bc7295-ebf",
@@ -1449,6 +1624,13 @@
     "stemPreview": "Select the most accurate completion: A label on packaged food provides information about ingredients and _____."
   },
   {
+    "id": "q_eco_a9012ed3-d9f",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: foods and nutrition (spinach is a vegetable)",
+    "stemPreview": "Which of these is a vegetable?"
+  },
+  {
     "id": "q_eco_aa31a058-85a",
     "currentSubjectCode": "ECO",
     "paperType": "OBJ",
@@ -1477,6 +1659,13 @@
     "stemPreview": "Which statement correctly identifies the household activity of planning and organising resources can be described as _____?"
   },
   {
+    "id": "q_eco_dd6f686d-d94",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: laundry and care of clothes (ironing removes wrinkles)",
+    "stemPreview": "Ironing clothes helps to?"
+  },
+  {
     "id": "q_eco_e2846b3f-9d9",
     "currentSubjectCode": "ECO",
     "paperType": "OBJ",
@@ -1484,11 +1673,25 @@
     "stemPreview": "Which statement correctly identifies the process of transferring heat through direct contact can be described as _____?"
   },
   {
+    "id": "q_eco_e6f59754-111",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option D is truncated ('its shares are easily')",
+    "stemPreview": "A joint stock company enjoys perpetual existence because"
+  },
+  {
     "id": "q_eco_edb8856e-047",
     "currentSubjectCode": "ECO",
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: first aid",
     "stemPreview": "Select the most accurate completion: The first step in treating a fresh minor burn is to cool it with _____."
+  },
+  {
+    "id": "q_eco_f09f805e-47c",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: meal planning (chin-chin is a snack)",
+    "stemPreview": "Which of these is a snack?"
   },
   {
     "id": "q_eco_f5e1984a-2cf",
@@ -3598,11 +3801,95 @@
     "stemPreview": "Which of these describes buyers' willingness and ability to buy, which helps guide what businesses produce?"
   },
   {
+    "id": "q_gov_10228cbf-45a",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: malformed stem ('defined as arbitrary ___') and no option is a valid definition of the rule of law; verified A 'Absence of government' wrong",
+    "stemPreview": "The rule of law is defined as arbitrary ____________"
+  },
+  {
+    "id": "q_gov_1f12afc3-312",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no option matches; the first AU summit was in Durban in July 2002, while verified B (Addis Ababa, Feb 2003) is the first extraordinary summit",
+    "stemPreview": "The first summit of the African Union took place"
+  },
+  {
+    "id": "q_gov_3ce1bdde-33f",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer B 'Legitimacy' wrong; the legal authority to govern is D 'Authority' (legitimacy is acceptance of that authority)",
+    "stemPreview": "What is the term for the legal authority to govern?"
+  },
+  {
+    "id": "q_gov_3f6bf580-c3a",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: both B (ICPC) and D (EFCC) are Nigerian bodies that investigate and prosecute corruption; two valid options",
+    "stemPreview": "Which body in Nigeria prosecutes corruption cases?"
+  },
+  {
+    "id": "q_gov_5467bf3d-b96",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: Willink Commission was set up to investigate minority fears and recommend constitutional safeguards, not to develop Niger Delta boards (a single recommendation only); verified B wrong",
+    "stemPreview": "The Willink Commission of Enquiry was set up to"
+  },
+  {
+    "id": "q_gov_7258616d-4e0",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer B 'minority groups are equally benefited' is not a feature of federalism; D 'secession is constitutionally forbidden' is correct",
+    "stemPreview": "Which of these is a feature of Nigeria federalism?"
+  },
+  {
     "id": "q_gov_745505ac-1d0",
     "currentSubjectCode": "GOV",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem is a fragment (\"catered for the three regions of Nigeria\") and options are unrelated globalisation definitions; answer B is nonsensical",
     "stemPreview": "catered for the three regions of Nigeria"
+  },
+  {
+    "id": "q_gov_aab77a9a-679",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer D 'Cairo' wrong; NEPAD was adopted at the OAU summit in Lusaka (B)",
+    "stemPreview": "The OAU adopted NEPAD during its\nsummit held in ____"
+  },
+  {
+    "id": "q_gov_ab3543e8-6e6",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: ambiguous 'all except' item; A 'supremacy of the central government' and D 'encourages succession/secession' are both not features of federalism",
+    "stemPreview": "The features of federalism include all except"
+  },
+  {
+    "id": "q_gov_bc7503a7-519",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer C ('Encouragement of multi-party') wrong; D 'Militant nationalism' is correct, and options B and C are truncated",
+    "stemPreview": "The Zikist Movement was popular for ____________"
+  },
+  {
+    "id": "q_gov_c26d2c2a-150",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no option has the correct year; the AU was inaugurated in Durban in 2002, while verified A says Durban 2000",
+    "stemPreview": "Where and when was the African Union\ninaugurated?"
+  },
+  {
+    "id": "q_gov_d9464066-dae",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: ambiguous 'all except' item; B red-tapism is a problem, not a principle, and D auxiliary is a civil-service class, not a principle",
+    "stemPreview": "The principles of the civil service are all except"
+  },
+  {
+    "id": "q_gov_e035f10d-978",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no current valid option; Mauritania withdrew from ECOWAS in 2000 (so D is invalid) and Cameroon in C is not an ECOWAS member",
+    "stemPreview": "Which nations are members of both ECOWAS and the UN?"
   },
   {
     "id": "q_gov_e1888dae-981",
@@ -5530,6 +5817,55 @@
     "stemPreview": "KPKC Ltd bought 60 packs of beverages at # 150 each and sold them at a 20% mark-up"
   },
   {
+    "id": "q_mth_1d84f128-1a5",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: truncated stem ('What is the modal goal') missing data/table; option A is missing and options are B-E only",
+    "stemPreview": "What is the modal goal"
+  },
+  {
+    "id": "q_mth_1fc3bba3-e1a",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: sqrt(16 + sqrt144) = sqrt28 = 2sqrt7 (~5.29); no option matches and verified answer A=4 is wrong",
+    "stemPreview": "Simplify √(16 + √144)."
+  },
+  {
+    "id": "q_mth_7bd7d58a-8ab",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer B (3/2) is wrong; (2/3)^2 x 9/4 = 1 (option D)",
+    "stemPreview": "What is (2/3)² × (9/4)?"
+  },
+  {
+    "id": "q_mth_abcd755b-e14",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: malformed nested radical sqrt(72 / sqrt18) ~4.12; no option matches (option A=2 assumes sqrt72/sqrt18)",
+    "stemPreview": "Simplify √(72 / √18)."
+  },
+  {
+    "id": "q_mth_b43921c4-9b6",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer C=4 is wrong; 5x=40x^-2 gives x^3=8, so x=2 (option B)",
+    "stemPreview": "Solve $5 x=40 x^{-2}$"
+  },
+  {
+    "id": "q_mth_c1d6f063-294",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: verified answer D={1,2,3,...} is an infinite set; the finite set is C (names of colours)",
+    "stemPreview": "Which is a finite set?"
+  },
+  {
+    "id": "q_mth_ee763a03-334",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no option matches (1/sqrt5) + sqrt5 = 6sqrt5/5 (~2.68); verified answer C=6/5 is wrong",
+    "stemPreview": "Simplify (1/√5) + (√5)"
+  },
+  {
     "id": "q_mus_8c5327ea-e82",
     "currentSubjectCode": "MUS",
     "paperType": "OBJ",
@@ -5570,6 +5906,27 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem refers to \"the shell above\" but no diagram, passage, or asset is present",
     "stemPreview": "The range of the shell above (g = 10) is:"
+  },
+  {
+    "id": "q_phy_38bf101c-637",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: duplicate correct options; 3 GHz gives wavelength 0.1 m (A), which equals 10 cm (B)",
+    "stemPreview": "A microwave of frequency 3 GHz has wavelength"
+  },
+  {
+    "id": "q_phy_549ace3b-dd0",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: duplicate correct options; wavelength = 2pi/0.1 = 20pi m, so B and D are both correct",
+    "stemPreview": "For y = 5 sin(0.1x − 20t), the wavelength is"
+  },
+  {
+    "id": "q_phy_66b534df-9ad",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: weight of a 5 kg object is 50 N using g = 10 m/s2 (A) or 49 N using g = 9.8 m/s2 (C); both defensible",
+    "stemPreview": "What is the weight of a 5 kg object on Earth?"
   },
   {
     "id": "q_yor_0077d19d-566",

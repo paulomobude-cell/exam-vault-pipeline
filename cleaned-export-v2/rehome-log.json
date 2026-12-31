@@ -1573,6 +1573,19 @@
     "stemPreview": "Select the most accurate completion: A label on packaged food provides information about ingredients and _____."
   },
   {
+    "id": "q_eco_a9012ed3-d9f",
+    "currentSubjectCode": "ECO",
+    "targetSubjectId": "cmve6bwhf01q12qqaqeglj3mq",
+    "targetSubjectName": "Home Economics",
+    "targetSubjectSlug": "home-economics",
+    "targetTopicId": "cmve6bwp001tx2qqastwij7fy",
+    "targetTopicTitle": "Foods and Nutrition",
+    "targetSubTopicId": "cmve6bwp701u12qqa42099l3i",
+    "targetSubTopicTitle": "Nutrition and health",
+    "note": "Home Economics: foods and nutrition (spinach is a vegetable)",
+    "stemPreview": "Which of these is a vegetable?"
+  },
+  {
     "id": "q_eco_aa31a058-85a",
     "currentSubjectCode": "ECO",
     "targetSubjectId": "cmve6bwhf01q12qqaqeglj3mq",
@@ -1625,6 +1638,19 @@
     "stemPreview": "Which statement correctly identifies the household activity of planning and organising resources can be described as _____?"
   },
   {
+    "id": "q_eco_dd6f686d-d94",
+    "currentSubjectCode": "ECO",
+    "targetSubjectId": "cmve6bwhf01q12qqaqeglj3mq",
+    "targetSubjectName": "Home Economics",
+    "targetSubjectSlug": "home-economics",
+    "targetTopicId": "cmve6bwv701xf2qqa9p7ct8j1",
+    "targetTopicTitle": "Laundry and care of clothes",
+    "targetSubTopicId": "cmve6bwvc01xh2qqakmib9f57",
+    "targetSubTopicTitle": "Washing and finishing process: sorting, mending, removal of stains, soaking, washing, rinsing, drying, ironing and airing",
+    "note": "Home Economics: laundry and care of clothes (ironing removes wrinkles)",
+    "stemPreview": "Ironing clothes helps to?"
+  },
+  {
     "id": "q_eco_e2846b3f-9d9",
     "currentSubjectCode": "ECO",
     "targetSubjectId": "cmve6bwhf01q12qqaqeglj3mq",
@@ -1649,6 +1675,19 @@
     "targetSubTopicTitle": "First Aid",
     "note": "Home Economics: first aid",
     "stemPreview": "Select the most accurate completion: The first step in treating a fresh minor burn is to cool it with _____."
+  },
+  {
+    "id": "q_eco_f09f805e-47c",
+    "currentSubjectCode": "ECO",
+    "targetSubjectId": "cmve6bwhf01q12qqaqeglj3mq",
+    "targetSubjectName": "Home Economics",
+    "targetSubjectSlug": "home-economics",
+    "targetTopicId": "cmve6bwpe01u72qqadpzgxoth",
+    "targetTopicTitle": "Meal planning",
+    "targetSubTopicId": "cmve6bwpq01uf2qqalb2xavww",
+    "targetSubTopicTitle": "Snacks and beverages",
+    "note": "Home Economics: meal planning (chin-chin is a snack)",
+    "stemPreview": "Which of these is a snack?"
   },
   {
     "id": "q_eco_f5e1984a-2cf",

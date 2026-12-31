@@ -1,9 +1,9 @@
 {"id":"q_bio_bd66a62d-42e","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv5o013p2qqaysa6f63w","subTopicId":"cmve6bv5w013t2qqa9xhj6csl","wrongSubject":null}
-{"id":"q_bio_8d27dcd9-ed0","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4n01332qqadky0jjp7","subTopicId":null,"wrongSubject":null}
+{"id":"q_bio_8d27dcd9-ed0","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4n01332qqadky0jjp7","subTopicId":"cmve6bv4t01372qqabfi72v86","wrongSubject":null}
 {"id":"q_bio_aa76d0c3-a9b","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv3a012b2qqahormed85","subTopicId":"cmve6bv3j012h2qqanvtd4hdd","wrongSubject":null}
 {"id":"q_bio_68ac5c28-873","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv7m014r2qqacxq16xri","subTopicId":"cmve6bv7s014v2qqa3bo5ex44","wrongSubject":null}
 {"id":"q_bio_5c55b4df-e0b","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv7m014r2qqacxq16xri","subTopicId":"cmve6bv7s014v2qqa3bo5ex44","wrongSubject":null}
-{"id":"q_bio_64e50101-778","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv6b01432qqaqyznl4zv","subTopicId":null,"wrongSubject":null}
+{"id":"q_bio_64e50101-778","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv6b01432qqaqyznl4zv","subTopicId":"cmve6bv6f01452qqaj7rsr9e8","wrongSubject":null}
 {"id":"q_bio_4a6acacb-e81","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv3a012b2qqahormed85","subTopicId":"cmve6bv3h012f2qqa71sn8en4","wrongSubject":null}
 {"id":"q_bio_5c6891a3-32a","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2v01212qqaf2vns5gh","subTopicId":"cmve6bv3801292qqa27g5tw48","wrongSubject":null}
 {"id":"q_bio_db80d60f-a89","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2v01212qqaf2vns5gh","subTopicId":"cmve6bv3801292qqa27g5tw48","wrongSubject":null}
@@ -36,7 +36,7 @@
 {"id":"q_bio_fe25598b-848","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4n01332qqadky0jjp7","subTopicId":"cmve6bv4w01392qqa5rul7fod","wrongSubject":null}
 {"id":"q_bio_05ea6a39-8fc","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bva7016h2qqamxq1vbdv","subTopicId":"cmve6bvad016j2qqa9ws3f68b","wrongSubject":null}
 {"id":"q_bio_8707ec33-d66","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv8f01592qqakmsn9oyn","subTopicId":"cmve6bv8k015d2qqar8860dg6","wrongSubject":null}
-{"id":"q_bio_e0687506-dbe","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv1101112qqafa33ktfb","subTopicId":"cmve6bv1801172qqak00bepb8","wrongSubject":null}
+{"id":"q_bio_e0687506-dbe","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv1101112qqafa33ktfb","subTopicId":"cmve6bv1801172qqak00bepb8","wrongSubject":"BROKEN: ambiguous near-duplicate definitions in A/B/C; the textbook definition is C (aggregate of similar cells performing the same function), not verified B"}
 {"id":"q_bio_015cbc15-710","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2v01212qqaf2vns5gh","subTopicId":"cmve6bv3801292qqa27g5tw48","wrongSubject":null}
 {"id":"q_bio_abc6c4e9-a9e","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv3z012v2qqap8q0bf75","subTopicId":"cmve6bv4l01312qqahkq2497z","wrongSubject":null}
 {"id":"q_bio_4ace5db1-3cf","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv1h01192qqa5gda317u","subTopicId":"cmve6bv1u011b2qqagc8znpef","wrongSubject":null}
@@ -45,7 +45,7 @@
 {"id":"q_bio_7c7190b8-84c","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2c011p2qqabizboi0y","subTopicId":"cmve6bv2l011v2qqa5woeox5w","wrongSubject":null}
 {"id":"q_bio_fdf849ac-744","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv3a012b2qqahormed85","subTopicId":"cmve6bv3j012h2qqanvtd4hdd","wrongSubject":null}
 {"id":"q_bio_572450fc-d7f","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2v01212qqaf2vns5gh","subTopicId":"cmve6bv3101232qqaz5hk31tx","wrongSubject":null}
-{"id":"q_bio_d2642913-f76","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4y013b2qqa1ztpe0do","subTopicId":null,"wrongSubject":null}
+{"id":"q_bio_d2642913-f76","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4y013b2qqa1ztpe0do","subTopicId":"cmve6bv56013h2qqayf5y00p9","wrongSubject":null}
 {"id":"q_bio_94e17746-dc0","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv3a012b2qqahormed85","subTopicId":"cmve6bv3j012h2qqanvtd4hdd","wrongSubject":null}
 {"id":"q_bio_1ea46ce9-0a7","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv3z012v2qqap8q0bf75","subTopicId":"cmve6bv4g012x2qqalyjubgkk","wrongSubject":null}
 {"id":"q_bio_8774dd0b-054","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv1h01192qqa5gda317u","subTopicId":"cmw979i8n0038dnqm8bjy65m9","wrongSubject":null}
@@ -97,7 +97,7 @@
 {"id":"q_bio_fbbb2880-b11","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2c011p2qqabizboi0y","subTopicId":"cmve6bv2l011v2qqa5woeox5w","wrongSubject":null}
 {"id":"q_bio_b691f9dc-938","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2c011p2qqabizboi0y","subTopicId":"cmve6bv2l011v2qqa5woeox5w","wrongSubject":null}
 {"id":"q_bio_75e91004-f27","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv3a012b2qqahormed85","subTopicId":"cmve6bv3h012f2qqa71sn8en4","wrongSubject":null}
-{"id":"q_bio_880e6cf1-608","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv6b01432qqaqyznl4zv","subTopicId":"cmve6bv6h01472qqatfu8h6nf","wrongSubject":null}
+{"id":"q_bio_880e6cf1-608","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv6b01432qqaqyznl4zv","subTopicId":"cmve6bv6h01472qqatfu8h6nf","wrongSubject":"BROKEN: both A (bacteria break down proteins) and B (bacteria fix nitrogen gas) are valid roles in the nitrogen cycle; two valid options"}
 {"id":"q_bio_b5118cc1-5de","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv6b01432qqaqyznl4zv","subTopicId":"cmve6bv6f01452qqaj7rsr9e8","wrongSubject":null}
 {"id":"q_bio_3931532e-86b","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv6b01432qqaqyznl4zv","subTopicId":"cmve6bv6f01452qqaj7rsr9e8","wrongSubject":null}
 {"id":"q_bio_df1ea3bd-c5b","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4y013b2qqa1ztpe0do","subTopicId":"cmve6bv54013f2qqa9tefddnn","wrongSubject":null}
@@ -110,7 +110,7 @@
 {"id":"q_bio_a85152a3-591","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv3z012v2qqap8q0bf75","subTopicId":"cmve6bv4g012x2qqalyjubgkk","wrongSubject":null}
 {"id":"q_bio_bd16b8ac-24b","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2v01212qqaf2vns5gh","subTopicId":"cmve6bv3601272qqa4tx1g2g3","wrongSubject":null}
 {"id":"q_bio_94946bf7-ca1","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4n01332qqadky0jjp7","subTopicId":"cmve6bv4w01392qqa5rul7fod","wrongSubject":null}
-{"id":"q_bio_f51cca39-33f","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv8f01592qqakmsn9oyn","subTopicId":"cmve6bv8r015l2qqaupcyaalq","wrongSubject":null}
+{"id":"q_bio_f51cca39-33f","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv8f01592qqakmsn9oyn","subTopicId":"cmve6bv8r015l2qqaupcyaalq","wrongSubject":"BROKEN: garbled options ('Ilmestone', 'Flrewood') and verified B wrong; coal (D) is the fossil fuel"}
 {"id":"q_bio_893c3d7a-563","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2c011p2qqabizboi0y","subTopicId":"cmve6bv2l011v2qqa5woeox5w","wrongSubject":null}
 {"id":"q_bio_d08de84d-61e","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv1101112qqafa33ktfb","subTopicId":"cmve6bv1801172qqak00bepb8","wrongSubject":null}
 {"id":"q_bio_1f2ca632-720","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2v01212qqaf2vns5gh","subTopicId":"cmve6bv3801292qqa27g5tw48","wrongSubject":null}
@@ -127,7 +127,7 @@
 {"id":"q_bio_7fda934e-7e5","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4y013b2qqa1ztpe0do","subTopicId":"cmve6bv56013h2qqayf5y00p9","wrongSubject":null}
 {"id":"q_bio_fcfb871e-42f","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4y013b2qqa1ztpe0do","subTopicId":"cmve6bv56013h2qqayf5y00p9","wrongSubject":null}
 {"id":"q_bio_81dc02dc-e24","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv5o013p2qqaysa6f63w","subTopicId":"cmve6bv5y013v2qqa7fmteq8z","wrongSubject":null}
-{"id":"q_bio_f06428b5-4ba","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv8001512qqaqwzpfqxh","subTopicId":null,"wrongSubject":null}
+{"id":"q_bio_f06428b5-4ba","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv8001512qqaqwzpfqxh","subTopicId":"cmve6bv8d01572qqaaeay5qfe","wrongSubject":null}
 {"id":"q_bio_e4444339-119","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv5o013p2qqaysa6f63w","subTopicId":"cmve6bv5t013r2qqarjb6qxuc","wrongSubject":null}
 {"id":"q_bio_0d09e288-b10","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4y013b2qqa1ztpe0do","subTopicId":"cmve6bv56013h2qqayf5y00p9","wrongSubject":null}
 {"id":"q_bio_0f21f1c2-e54","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv5o013p2qqaysa6f63w","subTopicId":"cmve6bv5y013v2qqa7fmteq8z","wrongSubject":null}
@@ -144,7 +144,7 @@
 {"id":"q_bio_ca5a0069-4f3","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4n01332qqadky0jjp7","subTopicId":"cmve6bv4w01392qqa5rul7fod","wrongSubject":null}
 {"id":"q_bio_c15fa9a0-2c3","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv1101112qqafa33ktfb","subTopicId":"cmve6bv1601152qqa2tn4wg88","wrongSubject":null}
 {"id":"q_bio_520301e8-983","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv5o013p2qqaysa6f63w","subTopicId":"cmve6bv5w013t2qqa9xhj6csl","wrongSubject":null}
-{"id":"q_bio_e934fd44-218","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4y013b2qqa1ztpe0do","subTopicId":null,"wrongSubject":null}
+{"id":"q_bio_e934fd44-218","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4y013b2qqa1ztpe0do","subTopicId":"cmve6bv56013h2qqayf5y00p9","wrongSubject":null}
 {"id":"q_bio_3ad21d32-ad1","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv3a012b2qqahormed85","subTopicId":"cmve6bv3h012f2qqa71sn8en4","wrongSubject":null}
 {"id":"q_bio_fce1070b-007","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv8u015p2qqafn7di4ls","subTopicId":"cmve6bv8y015r2qqabks8k9vb","wrongSubject":null}
 {"id":"q_bio_34cd25ad-57e","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2c011p2qqabizboi0y","subTopicId":"cmve6bv2l011v2qqa5woeox5w","wrongSubject":null}
