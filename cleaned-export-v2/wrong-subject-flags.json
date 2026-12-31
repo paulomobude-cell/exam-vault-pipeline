@@ -819,6 +819,20 @@
     "stemPreview": "Ben Claude used the term \"environment\" in his book, \"The Two Cultures and the Scientific Revolution\" in what year?"
   },
   {
+    "id": "q_chm_964bc691-5b8",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: nutrition and health (scurvy/vitamin C)",
+    "stemPreview": "Scurvy is caused by lack of _____ in the body"
+  },
+  {
+    "id": "q_chm_9e5bd025-a57",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem asks \"How long does it take all the solid to melt?\" but no graph, table, passage, or asset is present",
+    "stemPreview": "How long does it take all the solid to melt?"
+  },
+  {
     "id": "q_civ_00d74422-f45",
     "currentSubjectCode": "CIV",
     "paperType": "OBJ",
@@ -1351,13 +1365,6 @@
     "stemPreview": "Which statement correctly identifies the removal of dirt and germs from a surface can be described as _____?"
   },
   {
-    "id": "q_eco_41433268-b0e",
-    "currentSubjectCode": "ECO",
-    "paperType": "OBJ",
-    "wrongSubject": "Home Economics: savings",
-    "stemPreview": "Select the most accurate completion: The act of setting aside part of income for future use is _____."
-  },
-  {
     "id": "q_eco_41ce3b78-c50",
     "currentSubjectCode": "ECO",
     "paperType": "OBJ",
@@ -1501,7 +1508,7 @@
     "id": "q_eng_0bd28010-d29",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
-    "wrongSubject": "Music: pop culture",
+    "wrongSubject": "BROKEN: options garbled (B contains \"King Sunny Ade\\nC Michael Jackson\"; D is \"C\") and no verified answer",
     "stemPreview": "Who is regarded as the king of pop?"
   },
   {
@@ -3591,17 +3598,17 @@
     "stemPreview": "Which of these describes buyers' willingness and ability to buy, which helps guide what businesses produce?"
   },
   {
-    "id": "q_gov_74adf015-817",
+    "id": "q_gov_745505ac-1d0",
     "currentSubjectCode": "GOV",
     "paperType": "OBJ",
-    "wrongSubject": "Industrial Relations: US Wagner Act",
-    "stemPreview": "Which listed country modelled its 1944 wartime collective-bargaining regulations on the US Wagner Act?"
+    "wrongSubject": "BROKEN: stem is a fragment (\"catered for the three regions of Nigeria\") and options are unrelated globalisation definitions; answer B is nonsensical",
+    "stemPreview": "catered for the three regions of Nigeria"
   },
   {
     "id": "q_gov_e1888dae-981",
     "currentSubjectCode": "GOV",
     "paperType": "OBJ",
-    "wrongSubject": "General knowledge: African geography",
+    "wrongSubject": "Geography: number of countries in Africa",
     "stemPreview": "How many countries are in Africa?"
   },
   {
@@ -5556,6 +5563,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Government/History: Nigerian nationalism (Herbert Macaulay), not PHE",
     "stemPreview": "Herbert Macaulay is considered as the founder of Nigerian Nationalism. He was a Nigerian nationalist, politician, engineer, architect, journ"
+  },
+  {
+    "id": "q_phy_373bc311-968",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem refers to \"the shell above\" but no diagram, passage, or asset is present",
+    "stemPreview": "The range of the shell above (g = 10) is:"
   },
   {
     "id": "q_yor_0077d19d-566",

@@ -11,11 +11,16 @@ ZERO automated classification — validation & merge only.
 Validation includes:
   - every label ID exists in Wave 2 (OBJ or Theory) and appears exactly once
   - subjectId exists, topicId belongs to subjectId, subTopicId belongs to topicId
+  - a topic that has subtopics MUST have a non-null subTopicId (null is only
+    allowed for legacy topics with zero subtopics, e.g. ENG Vocabulary)
   - a label whose target subject differs from its legacy subjectCode mapping
     must carry a non-BROKEN wrongSubject audit note (manual rehome)
+  - non-BROKEN wrongSubject notes are ONLY allowed for true cross-subject
+    rehomes; a note on a label that stays in its legacy subject is rejected
+  - BROKEN notes must use the canonical `BROKEN: <reason>` prefix
   - any question with a wrongSubject note is surfaced in wrong-subject-flags.json
-  - non-BROKEN wrongSubject labels are logged in rehome-log.json and counted in
-    manifest.totals.crossSubjectRehomed
+  - non-BROKEN wrongSubject labels are true cross-subject rehomes, logged in
+    rehome-log.json and counted in manifest.totals.crossSubjectRehomed
 """
 
 import glob
@@ -112,6 +117,7 @@ def main():
     subj_by_id = {s["id"]: s for s in snap["subjects"]}
     topic_by_id = {t["id"]: t for t in snap["topics"]}
     subtopic_by_id = {st["id"]: st for st in snap["subtopics"]}
+    topics_with_subtopics = {st["topicId"] for st in snap["subtopics"]}
 
     batch_files = sorted(glob.glob(BATCHES_GLOB))
     obj_by_id = {}
@@ -173,23 +179,50 @@ def main():
             if ws is not None and not ws.strip():
                 errors.append(f"{fname}:{lineno}: empty wrongSubject string must be null ({qid})")
                 continue
+            if ws is not None and ws.lower().startswith("broken"):
+                if not ws.startswith("BROKEN: ") or not ws[len("BROKEN: "):].strip():
+                    errors.append(
+                        f"{fname}:{lineno}: BROKEN note must start with 'BROKEN: ' followed by a reason ({qid})"
+                    )
+                    continue
             target_slug = subj_by_id[sid]["slug"]
             allowed_slugs = allowed_slugs_for_code(all_questions[qid].get("subjectCode"))
-            if allowed_slugs and target_slug not in allowed_slugs:
-                if not ws or ws.lower().startswith("broken"):
+            if allowed_slugs is None:
+                errors.append(
+                    f"{fname}:{lineno}: unknown legacy subjectCode "
+                    f"{all_questions[qid].get('subjectCode')!r} ({qid})"
+                )
+                continue
+            is_broken = bool(ws and ws.startswith("BROKEN: "))
+            if target_slug not in allowed_slugs:
+                if not ws or is_broken:
                     errors.append(
                         f"{fname}:{lineno}: silent wrong-subject placement: subjectId {sid} "
                         f"({target_slug}) does not match {all_questions[qid].get('subjectCode')} "
                         f"expected slug(s) {sorted(allowed_slugs)} and no manual wrongSubject audit note ({qid})"
                     )
                     continue
+            elif ws and not is_broken:
+                errors.append(
+                    f"{fname}:{lineno}: same-subject non-BROKEN wrongSubject note is not allowed: "
+                    f"target slug {target_slug!r} is already inside legacy subjectCode "
+                    f"{all_questions[qid].get('subjectCode')} allowed slugs {sorted(allowed_slugs)}; "
+                    f"rehome to the correct subject, or use null / a 'BROKEN: <reason>' note ({qid})"
+                )
+                continue
             if tid not in topic_by_id or topic_by_id[tid]["subjectId"] != sid:
                 errors.append(f"{fname}:{lineno}: topicId {tid} does not belong to subjectId {sid} ({qid})")
                 continue
-            if stid is not None:
-                if stid not in subtopic_by_id or subtopic_by_id[stid]["topicId"] != tid:
-                    errors.append(f"{fname}:{lineno}: subTopicId {stid} does not belong to topicId {tid} ({qid})")
+            if stid is None:
+                if tid in topics_with_subtopics:
+                    errors.append(
+                        f"{fname}:{lineno}: subTopicId is null but topicId {tid} "
+                        f"({topic_by_id[tid]['title']!r}) has subtopics ({qid})"
+                    )
                     continue
+            elif stid not in subtopic_by_id or subtopic_by_id[stid]["topicId"] != tid:
+                errors.append(f"{fname}:{lineno}: subTopicId {stid} does not belong to topicId {tid} ({qid})")
+                continue
             labels_by_id[qid] = rec
 
     if errors:
@@ -269,14 +302,14 @@ def main():
             "wrongSubject": ws,
             "stemPreview": (q.get("stemMd") or "")[:140],
         })
-        if ws.lower().startswith("broken"):
+        if ws.startswith("BROKEN: "):
             continue
-        s_obj = subj_by_id.get(rec.get("subjectId"))
-        t_obj = topic_by_id.get(rec.get("topicId"))
-        st_obj = subtopic_by_id.get(rec.get("subTopicId")) if rec.get("subTopicId") else None
-        allowed_slugs = allowed_slugs_for_code(q.get("subjectCode")) or set()
-        if s_obj and s_obj["slug"] not in allowed_slugs:
-            cross_subject_rehomed += 1
+        s_obj = subj_by_id[rec["subjectId"]]
+        t_obj = topic_by_id[rec["topicId"]]
+        st_obj = subtopic_by_id[rec["subTopicId"]] if rec.get("subTopicId") else None
+        # Validation above guarantees every non-BROKEN note is a true
+        # cross-subject rehome (target slug outside the legacy allowed slugs).
+        cross_subject_rehomed += 1
         rehome_log.append({
             "id": qid,
             "currentSubjectCode": q.get("subjectCode"),

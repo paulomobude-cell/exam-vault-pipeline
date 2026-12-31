@@ -21,12 +21,12 @@
     "fixedDuplicateExtraOptions": 73,
     "manuallyLabeledObj": 40851,
     "remainingToLabelObj": 120595,
-    "wrongSubjectFlags": 892,
+    "wrongSubjectFlags": 894,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
     "manuallyLabeledTotal": 40948,
     "remainingToLabelTotal": 128242,
-    "crossSubjectRehomed": 493
+    "crossSubjectRehomed": 543
   },
   "subjects": [
     {
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T07:09:12.329665+00:00"
+  "updatedAt": "2026-12-31T08:04:00.603869+00:00"
 }
