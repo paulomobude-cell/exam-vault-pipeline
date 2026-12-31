@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 30127,
-    "remainingToLabelObj": 131319,
+    "manuallyLabeledObj": 30777,
+    "remainingToLabelObj": 130669,
     "wrongSubjectFlags": 840,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 30224,
-    "remainingToLabelTotal": 138966,
+    "manuallyLabeledTotal": 30874,
+    "remainingToLabelTotal": 138316,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -48,12 +48,12 @@
         "batches/ENG-batch-011.json"
       ],
       "brokenQuarantined": 39,
-      "manuallyLabeledObj": 400,
-      "remainingToLabelObj": 19903,
+      "manuallyLabeledObj": 650,
+      "remainingToLabelObj": 19653,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 1097,
-      "manuallyLabeledTotal": 400,
-      "remainingToLabelTotal": 21000
+      "manuallyLabeledTotal": 650,
+      "remainingToLabelTotal": 20750
     },
     {
       "subjectCode": "PHY",
@@ -72,12 +72,12 @@
         "batches/PHY-batch-009.json"
       ],
       "brokenQuarantined": 134,
-      "manuallyLabeledObj": 400,
-      "remainingToLabelObj": 16266,
+      "manuallyLabeledObj": 600,
+      "remainingToLabelObj": 16066,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 780,
-      "manuallyLabeledTotal": 400,
-      "remainingToLabelTotal": 17046
+      "manuallyLabeledTotal": 600,
+      "remainingToLabelTotal": 16846
     },
     {
       "subjectCode": "MTH",
@@ -96,12 +96,12 @@
         "batches/MTH-batch-009.json"
       ],
       "brokenQuarantined": 367,
-      "manuallyLabeledObj": 400,
-      "remainingToLabelObj": 15844,
+      "manuallyLabeledObj": 600,
+      "remainingToLabelObj": 15644,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 759,
-      "manuallyLabeledTotal": 400,
-      "remainingToLabelTotal": 16603
+      "manuallyLabeledTotal": 600,
+      "remainingToLabelTotal": 16403
     },
     {
       "subjectCode": "CHM",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T00:21:33.565223+00:00"
+  "updatedAt": "2026-12-31T00:34:00.144743+00:00"
 }
