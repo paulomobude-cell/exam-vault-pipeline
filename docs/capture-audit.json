@@ -1,8 +1,8 @@
 {
-  "auditedAt": "2026-12-31T03:52:17.759Z",
-  "totalCanonicalQuestions": 1371234,
-  "captureVerified": 1355277,
-  "missingDiagram": 2508,
+  "auditedAt": "2026-12-31T04:08:56.172Z",
+  "totalCanonicalQuestions": 1371254,
+  "captureVerified": 1355296,
+  "missingDiagram": 2509,
   "missingPassage": 281,
   "ocrCorrupted": 12585,
   "incompleteOptions": 583,
@@ -126,9 +126,9 @@
     },
     {
       "subjectCode": "LIT",
-      "total": 18290,
-      "captureVerified": 18136,
-      "missingDiagram": 95,
+      "total": 18310,
+      "captureVerified": 18155,
+      "missingDiagram": 96,
       "missingPassage": 49,
       "ocrCorrupted": 4,
       "incompleteOptions": 6

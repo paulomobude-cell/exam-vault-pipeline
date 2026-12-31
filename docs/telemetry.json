@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T03:52:30.788Z",
+  "updatedAt": "2026-12-31T04:09:09.136Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1371234,
-    "withAnswerKey": 1010645,
-    "keyConflicts": 84785,
+    "canonicalQuestions": 1371254,
+    "withAnswerKey": 1010665,
+    "keyConflicts": 84787,
     "missingKey": 360589,
-    "totalAppearances": 1912619,
-    "deduplicatedClonesSaved": 541385,
+    "totalAppearances": 1912644,
+    "deduplicatedClonesSaved": 541390,
     "passages": 173571,
     "diagramAssets": 8514,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 464515,
+    "JAMB": 464540,
     "WAEC": 156863,
     "NECO": 33653,
     "POST_UTME": 1751,
@@ -123,10 +123,10 @@
     },
     {
       "subjectCode": "LIT",
-      "canonical": 18290,
-      "withAnswerKey": 16177,
+      "canonical": 18310,
+      "withAnswerKey": 16197,
       "keyConflicts": 0,
-      "appearances": 36502
+      "appearances": 36527
     },
     {
       "subjectCode": "ACC",
@@ -727,10 +727,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 4,
-      "nextRetryAfter": "2027-01-01T03:42:48.759Z",
-      "updatedAt": "2026-12-31T03:42:48.759Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T04:38:17.986Z",
+      "updatedAt": "2026-12-31T04:08:17.986Z"
     },
     {
       "cursorKey": "assure:neco",
@@ -739,10 +739,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 4,
-      "nextRetryAfter": "2027-01-01T03:42:48.759Z",
-      "updatedAt": "2026-12-31T03:42:48.759Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T04:38:22.704Z",
+      "updatedAt": "2026-12-31T04:08:22.704Z"
     },
     {
       "cursorKey": "assure:jamb",
@@ -823,10 +823,10 @@
       "examBody": "POST_UTME",
       "nextPage": 2,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 4,
-      "nextRetryAfter": "2027-01-01T03:42:48.759Z",
-      "updatedAt": "2026-12-31T03:42:48.759Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T04:36:40.407Z",
+      "updatedAt": "2026-12-31T04:06:40.407Z"
     },
     {
       "cursorKey": "myschoolgist:jamb-questions",
@@ -835,10 +835,10 @@
       "examBody": "JAMB",
       "nextPage": 2,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 4,
-      "nextRetryAfter": "2027-01-01T03:42:48.759Z",
-      "updatedAt": "2026-12-31T03:42:48.759Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T04:37:16.677Z",
+      "updatedAt": "2026-12-31T04:07:16.677Z"
     },
     {
       "cursorKey": "myschoolgist:waec-questions",
@@ -847,10 +847,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 4,
-      "nextRetryAfter": "2027-01-01T03:42:48.759Z",
-      "updatedAt": "2026-12-31T03:42:48.759Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T04:37:53.458Z",
+      "updatedAt": "2026-12-31T04:07:53.458Z"
     },
     {
       "cursorKey": "gh-tree:sam-oye-json:__ALL__",
@@ -1021,11 +1021,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 4,
-      "nextRetryAfter": "2027-01-01T03:43:11.787Z",
-      "updatedAt": "2026-12-31T03:43:11.787Z"
+      "lastError": "replay_rate_limited",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T04:37:00.710Z",
+      "updatedAt": "2026-12-31T04:03:33.081Z"
     },
     {
       "cursorKey": "wayback:myschool-eco",
@@ -12157,10 +12157,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2027-01-01T03:42:49.858Z",
-      "updatedAt": "2026-12-31T03:42:49.858Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T04:33:13.434Z",
+      "updatedAt": "2026-12-31T04:03:13.434Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:marketing",
@@ -12182,10 +12182,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2027-01-01T03:51:29.541Z",
-      "updatedAt": "2026-12-31T03:51:29.541Z"
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T04:02:24.162Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:physical-education",
@@ -12407,13 +12407,13 @@
       "source": "public-classroom",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 15,
-      "totalHarvested": 70,
+      "nextPage": 20,
+      "totalHarvested": 95,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T03:57:11.041Z",
-      "updatedAt": "2026-12-31T01:57:11.041Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T12:05:37.342Z",
+      "updatedAt": "2026-12-31T04:05:37.342Z"
     },
     {
       "cursorKey": "classroom-archive:jamb-y2025:commerce",
@@ -12725,6 +12725,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52897500750_1",
+      "source": "all",
+      "itemsFetched": 25,
+      "newCanonical": 20,
+      "clonesLinked": 5,
+      "keyConflicts": 2,
+      "status": "continuing",
+      "timestamp": "2026-12-31T04:08:56.179Z"
+    },
+    {
       "runId": "gh_52896210717_1",
       "source": "all",
       "itemsFetched": 0,
@@ -12963,16 +12973,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T23:17:43.499Z"
-    },
-    {
-      "runId": "gh_52857643444_1",
-      "source": "all",
-      "itemsFetched": 60,
-      "newCanonical": 52,
-      "clonesLinked": 8,
-      "keyConflicts": 7,
-      "status": "continuing",
-      "timestamp": "2026-12-30T23:08:02.459Z"
     }
   ]
 }

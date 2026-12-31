@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-12-31T04:03:12.171Z",
+    "changes": [
+      "Hunted 6 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode).",
+      "Unlocked 9 cooled-down cursor(s) & rotated UA to #1.",
+      "Updated priority queue to [inbox -> github-datasets -> public-classroom -> huggingface-datasets -> global-exams -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> schoolngr -> wp-portals -> myschoolgist -> assure -> passnownow]."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-31T04:03:12.171Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 1,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "myschoolgist",
+        "assure",
+        "passnownow"
+      ],
+      "lastTuningAction": "Hunted 6 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode). | Unlocked 9 cooled-down cursor(s) & rotated UA to #1. | Updated priority queue to [inbox -> github-datasets -> public-classroom -> huggingface-datasets -> global-exams -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> schoolngr -> wp-portals -> myschoolgist -> assure -> passnownow]."
+    }
+  },
+  {
     "timestamp": "2026-12-31T03:42:48.764Z",
     "changes": [
       "Quarantined 5 unproxied datacenter cursor(s) for 24h.",
@@ -3069,43 +3109,6 @@
         "assure"
       ],
       "lastTuningAction": "Unlocked 1 cooled-down cursor(s) & rotated UA to #1."
-    }
-  },
-  {
-    "timestamp": "2026-12-29T17:03:26.369Z",
-    "changes": [
-      "Healed 3 zero-harvest captive-200 web cursor(s) back to 'active' p.1."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-29T17:03:26.369Z",
-      "cleanRevision": "3.8.0-clean-diagrams-phy",
-      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 0,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "huggingface-datasets",
-        "smartest-ng",
-        "kuulchat-wassce",
-        "ghlearner-wassce",
-        "acadmate-ng",
-        "github-datasets",
-        "schoolngr",
-        "public-classroom",
-        "wp-portals",
-        "passnownow",
-        "myschoolgist",
-        "assure"
-      ],
-      "lastTuningAction": "Healed 3 zero-harvest captive-200 web cursor(s) back to 'active' p.1."
     }
   }
 ]

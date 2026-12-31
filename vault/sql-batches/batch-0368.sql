@@ -24562,3 +24562,200 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_222ba27f-0c5', 'q_art_72d0c52e-fcd', 'JAMB', 'MAIN', '', '', 2025, 75400, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5952c4c2-259', 'q_art_b0fc543d-949', 'JAMB', 'MAIN', '', '', 2025, 75401, 'C');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4120904a-dd3', 'q_art_3798e945-e5f', 'JAMB', 'MAIN', '', '', 2025, 75403, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_9fa1d80b-382', 'LIT', 'OBJ', NULL, NULL, 'This question is based on THE NUN&#39;S PRIEST&#39;S TALE.
+
+
+
+ The final escape of Chanticleer is due to&mdash;', '[{"key":"A","textMd":"The widow''s intervention"},{"key":"B","textMd":"The hens'' distraction"},{"key":"C","textMd":"His flying ability"},{"key":"D","textMd":"His clever use of flattery"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.238Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b60dc1ff-9c1', 'q_lit_9fa1d80b-382', 'JAMB', 'MAIN', '', '', 2025, 75093, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_b3a384c2-6da', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **MARRIAGE OF ANANSEWA**.
+
+
+
+ Who is Aya in relation to Ananse?', '[{"key":"A","textMd":"His neighbour"},{"key":"B","textMd":"His sister"},{"key":"C","textMd":"His mother"},{"key":"D","textMd":"His aunt"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.239Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_855a6509-6a5', 'q_lit_b3a384c2-6da', 'JAMB', 'MAIN', '', '', 2025, 75227, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_25124404-c57', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **NIGHT**.
+
+
+
+ The sea in the poem is presented as:', '[{"key":"A","textMd":"A place of joyful celebration"},{"key":"B","textMd":"A symbol of natural vitality subdued by Night"},{"key":"C","textMd":"A metaphor for human struggle"},{"key":"D","textMd":"A neutral force in the world"}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.239Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ff1e80f-d76', 'q_lit_25124404-c57', 'JAMB', 'MAIN', '', '', 2025, 75229, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_d30b89de-eb9', 'LIT', 'OBJ', NULL, NULL, 'This question is based on General Literature Principles and Literary Appreciation.
+
+
+
+ &#39;You amble on we can no longer
+
+
+
+ wait for nature&#39;s course
+
+
+
+ we must deliver
+
+
+
+ you with force&#39; 
+
+
+
+ **Amelia House, &#39;Our Sun Rises&#39;**
+
+
+
+ The mood in the lines above is one of', '[{"key":"A","textMd":"fear"},{"key":"B","textMd":"indignation"},{"key":"C","textMd":"joy"},{"key":"D","textMd":"sorrow"}]', 'B', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.239Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_77c0be2f-446', 'q_lit_d30b89de-eb9', 'JAMB', 'MAIN', '', '', 2025, 75236, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_286d2d49-0b3', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **NOT MY BUSINESS**.
+
+
+
+ Which literary technique dominates the poem?', '[{"key":"A","textMd":"Allegory"},{"key":"B","textMd":"Limerick"},{"key":"C","textMd":"Hyperbole"},{"key":"D","textMd":"Free verse"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.239Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_50a63321-084', 'q_lit_286d2d49-0b3', 'JAMB', 'MAIN', '', '', 2025, 75239, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_b1fbf451-77a', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **SHE WALKS IN BEAUTY**.
+
+
+
+ The expression "one shade the more, one ray the less" underscores', '[{"key":"A","textMd":"The woman''s dual nature"},{"key":"B","textMd":"Her exaggerated features"},{"key":"C","textMd":"The speaker''s confusion"},{"key":"D","textMd":"The precision and delicacy of her beauty"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.240Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1399a4e7-c4f', 'q_lit_b1fbf451-77a', 'JAMB', 'MAIN', '', '', 2025, 75243, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_297cdeb9-b77', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **REDEMPTION ROAD**.
+
+
+
+ The temporal setting of the novel is?', '[{"key":"A","textMd":"the 1960s and 1970s"},{"key":"B","textMd":"the renaissance"},{"key":"C","textMd":"the 1990s and early 2000s"},{"key":"D","textMd":"the 2010s"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.240Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f89d340d-cf6', 'q_lit_297cdeb9-b77', 'JAMB', 'MAIN', '', '', 2025, 75244, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_4972edf1-d60', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **HEARTY GARLANDS**.
+
+
+
+ What is the occasion that inspires the poem?', '[{"key":"A","textMd":"A retirement send-off"},{"key":"B","textMd":"A political victory"},{"key":"C","textMd":"A birthday celebration"},{"key":"D","textMd":"A funeral tribute"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.240Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c767b44c-7ea', 'q_lit_4972edf1-d60', 'JAMB', 'MAIN', '', '', 2025, 75246, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_ba9c7824-461', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **SO THE PATH DOES NOT DIE**.
+
+
+
+ Which of the following is NOT a reason why Fina struggles in America?', '[{"key":"A","textMd":"Language barrier"},{"key":"B","textMd":"Financial hardship"},{"key":"C","textMd":"Racism"},{"key":"D","textMd":"Cultural isolation"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.240Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c6e69fd-81b', 'q_lit_ba9c7824-461', 'JAMB', 'MAIN', '', '', 2025, 75260, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_c30b8437-07f', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **PATH OF LUCAS**.
+
+
+
+ What does Lucy&#39;s awakening at the novel&#39;s end most strongly symbolise?', '[{"key":"A","textMd":"Rebirth of hope and emotional reconnection"},{"key":"B","textMd":"Reversal of time"},{"key":"C","textMd":"A reward for Lucas''s storytelling"},{"key":"D","textMd":"Scientific success"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.241Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0013156a-978', 'q_lit_c30b8437-07f', 'JAMB', 'MAIN', '', '', 2025, 75267, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_49369867-342', 'LIT', 'OBJ', NULL, NULL, 'In the end, what core message does *Redemption Road* leave the reader with?', '[{"key":"A","textMd":"Justice is always served eventually"},{"key":"B","textMd":"History should be forgotten to move forward"},{"key":"C","textMd":"Only revenge can bring peace"},{"key":"D","textMd":"Healing is possible but depends on courageous confrontation"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.241Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cbefead6-bbc', 'q_lit_49369867-342', 'JAMB', 'MAIN', '', '', 2025, 75274, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f89a5095-9e7', 'q_lit_9a98ac8d-b2f', 'JAMB', 'MAIN', '', '', 2025, 75278, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_0380fb41-034', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **PATH OF LUCAS**.
+
+
+
+ How does the novel challenge conventional ideas of masculinity?', '[{"key":"A","textMd":"By making Lucas physically weak"},{"key":"B","textMd":"By showing Lucas fails as a provider"},{"key":"C","textMd":"By excluding male characters"},{"key":"D","textMd":"By showing a man openly supporting a mentally ill spouse"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.242Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_93fd4ee4-bd8', 'q_lit_0380fb41-034', 'JAMB', 'MAIN', '', '', 2025, 75282, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_bf840cfa-a70', 'LIT', 'OBJ', NULL, NULL, '**Cleopatra **(to her attendants):
+
+
+
+ Give me my robe, put on my crown; I have
+
+
+
+ Immortal longings in me: now no more
+
+
+
+ The juice of Egypt&#39;s grape shall moist this lip...
+
+
+
+ Which thematic concern is most evident in this speech?', '[{"key":"A","textMd":"Death as transcendence"},{"key":"B","textMd":"Political ambition"},{"key":"C","textMd":"Female solidarity"},{"key":"D","textMd":"Rebellion"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.242Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7dde3bb-ee4', 'q_lit_bf840cfa-a70', 'JAMB', 'MAIN', '', '', 2025, 75285, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_8dd69f52-5b2', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **REDEMPTION ROAD**.
+
+
+
+ Why is Bendu&#39;s abandonment of her child in the Duluma camp significant?', '[{"key":"A","textMd":"It highlights her rejection of Cobra''s authority"},{"key":"B","textMd":"It exposes her lack of maternal instinct"},{"key":"C","textMd":"It dramatizes the horrors of war on motherhood and memory"},{"key":"D","textMd":"It foreshadows her suicide"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.243Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_26bd5070-6f7', 'q_lit_8dd69f52-5b2', 'JAMB', 'MAIN', '', '', 2025, 75292, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_cab4f97a-0d3', 'LIT', 'OBJ', NULL, NULL, 'This question is based on General Literature Principles and Literary Appreciation.
+
+
+
+ &#39;A slight breeze murmured in the air. Grasses swayed as if in resentment. Over in the horizon, just beneath the spectrum of the ascending sun, horizontal brands of red cloud hung menacingly above the tips of the trees and morning air smelled of burnt clay.&#39; 
+
+
+
+ ***The Victims*** by Isidore Okpewho
+
+
+
+ Effect in the above passage is achieved through the use of', '[{"key":"A","textMd":"detailed description"},{"key":"B","textMd":"adequate punctuation"},{"key":"C","textMd":"visual images"},{"key":"D","textMd":"subdued tone"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.243Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_74bceca9-7cd', 'q_lit_cab4f97a-0d3', 'JAMB', 'MAIN', '', '', 2025, 75297, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_7f009696-a06', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **THE STONE**.
+
+
+
+ The stone in the poem is primarily a symbol of:', '[{"key":"A","textMd":"Emotional detachment"},{"key":"B","textMd":"Industrial progress"},{"key":"C","textMd":"Wealth and prestige"},{"key":"D","textMd":"Memory and permanence"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.244Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2f35bad2-b6c', 'q_lit_7f009696-a06', 'JAMB', 'MAIN', '', '', 2025, 75300, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_9d48df6c-fba', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **SO THE PATH DOES NOT DIE**.
+
+
+
+ Fina&#39;s insistence on supporting her sister Isa, despite Cammy&#39;s protest, stems from:', '[{"key":"A","textMd":"African communal values"},{"key":"B","textMd":"Political ideology"},{"key":"C","textMd":"Feminist ideology"},{"key":"D","textMd":"Religious guilt"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.244Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2fd5e66-8ed', 'q_lit_9d48df6c-fba', 'JAMB', 'MAIN', '', '', 2025, 75304, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_ef9d6463-e78', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **MARRIAGE OF ANANSEWA**.
+
+
+
+ Where is the play primarily set?', '[{"key":"A","textMd":"Ananse''s home and its surroundings"},{"key":"B","textMd":"Kumasi"},{"key":"C","textMd":"A palace in the North"},{"key":"D","textMd":"Accra"}]', 'A', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.244Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5b0383bc-1f3', 'q_lit_ef9d6463-e78', 'JAMB', 'MAIN', '', '', 2025, 75308, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_2042fcec-fc2', 'LIT', 'OBJ', NULL, NULL, 'This question is based on General Literature Principles and Literary Appreciation.
+
+
+
+ Ocol rejects the old type.
+
+
+
+ He is in love with a modern woman
+
+
+
+ He is in love with a beautiful girl
+
+
+
+ Who speaks English.&#39;
+
+
+
+ **Okot p&#39;Bitek, &#39;Song of Lawino&#39;**
+
+
+
+ The writer of the lines above', '[{"key":"A","textMd":"appraises people who speak English"},{"key":"B","textMd":"shuns the old type of woman"},{"key":"C","textMd":"ridicules Ocol''s value judgment"},{"key":"D","textMd":"is critical of the modern woman"}]', 'C', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:04:47.244Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a5870d0d-01c', 'q_lit_2042fcec-fc2', 'JAMB', 'MAIN', '', '', 2025, 75312, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7ce56e18-e10', 'q_lit_924b9f69-def', 'JAMB', 'MAIN', '', '', 2025, 75314, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f20ccca-aa4', 'q_lit_3b089e42-fd2', 'JAMB', 'MAIN', '', '', 2025, 75316, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_972d2506-d0c', 'q_lit_2bce1831-e3b', 'JAMB', 'MAIN', '', '', 2025, 75320, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_lit_cdcea775-f49', 'LIT', 'OBJ', NULL, NULL, 'This question is based on **ANTONY AND CLEOPATRA**.
+
+
+
+ **Enobarbus**:
+
+
+
+ I am alone the villain of the earth, And feel I am so most.
+
+
+
+ O Antony, Thou mine of bounty, how wouldst thou have paid
+
+
+
+ My better service, when my turpitude Thou dost so crown with gold!
+
+
+
+ What emotion primarily drives Enobarbus in this speech?', '[{"key":"A","textMd":"Pride"},{"key":"B","textMd":"Gratitude"},{"key":"C","textMd":"Revenge"},{"key":"D","textMd":"Guilt"}]', 'D', '', 'lit/general', 2, 'verified', 'historical', '2026-12-31T04:05:37.339Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7fbb89f9-ec4', 'q_lit_cdcea775-f49', 'JAMB', 'MAIN', '', '', 2025, 75321, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6f747786-674', 'q_lit_f52d482a-4eb', 'JAMB', 'MAIN', '', '', 2025, 75322, 'B');
