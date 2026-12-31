@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-31T04:21:35.898Z",
-  "totalCanonicalQuestions": 1371256,
-  "captureVerified": 1355298,
+  "auditedAt": "2026-12-31T04:31:27.273Z",
+  "totalCanonicalQuestions": 1371264,
+  "captureVerified": 1355306,
   "missingDiagram": 2509,
   "missingPassage": 281,
   "ocrCorrupted": 12585,
@@ -162,8 +162,8 @@
     },
     {
       "subjectCode": "CSC",
-      "total": 11343,
-      "captureVerified": 11217,
+      "total": 11351,
+      "captureVerified": 11225,
       "missingDiagram": 16,
       "missingPassage": 0,
       "ocrCorrupted": 107,

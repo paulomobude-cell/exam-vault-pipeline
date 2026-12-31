@@ -12099,13 +12099,12 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "lastError": "code_search_http_429",
+    "nextPage": 2,
+    "totalHarvested": 2,
     "status": "active",
-    "consecutiveBlocks": 1,
+    "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T01:53:07.978Z"
+    "updatedAt": "2026-12-31T04:29:37.928Z"
   },
   {
     "cursorKey": "classroom-archive:jamb-y2025:economics",
@@ -12162,13 +12161,12 @@
     "source": "public-classroom",
     "subjectCode": "ACC",
     "examBody": "JAMB",
-    "nextPage": 14,
-    "totalHarvested": 65,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T04:19:40.594Z",
-    "updatedAt": "2026-12-31T02:19:40.594Z"
+    "nextPage": 16,
+    "totalHarvested": 80,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T04:30:53.552Z"
   },
   {
     "cursorKey": "classroom-archive:jamb-y2025:christian-religious-knowledge-crk",
@@ -12450,5 +12448,15 @@
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
     "updatedAt": "2026-12-31T03:00:03.855Z"
+  },
+  {
+    "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/nabteb.json",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "NABTEB",
+    "nextPage": 1,
+    "totalHarvested": 12,
+    "status": "completed",
+    "updatedAt": "2026-12-31T04:29:45.147Z"
   }
 ]
