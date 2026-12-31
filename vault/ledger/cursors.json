@@ -11860,13 +11860,12 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "lastError": "code_search_http_429",
+    "nextPage": 2,
+    "totalHarvested": 20,
     "status": "active",
-    "consecutiveBlocks": 2,
+    "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T02:05:05.708Z"
+    "updatedAt": "2026-12-31T02:17:14.774Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:catering-craft-practice",
@@ -11888,10 +11887,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T02:14:32.466Z",
-    "updatedAt": "2026-12-31T00:14:32.466Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:16:23.920Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:marketing",
@@ -12165,12 +12164,12 @@
     "source": "public-classroom",
     "subjectCode": "ACC",
     "examBody": "JAMB",
-    "nextPage": 5,
-    "totalHarvested": 20,
+    "nextPage": 14,
+    "totalHarvested": 65,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T02:14:53.552Z",
-    "updatedAt": "2026-12-31T01:44:53.552Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T04:19:40.594Z",
+    "updatedAt": "2026-12-31T02:19:40.594Z"
   }
 ]
