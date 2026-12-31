@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:42:28.392Z",
+  "updatedAt": "2026-12-31T05:54:56.362Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -7,15 +7,15 @@
     "withAnswerKey": 1010900,
     "keyConflicts": 41832,
     "missingKey": 360589,
-    "totalAppearances": 1913141,
-    "deduplicatedClonesSaved": 541652,
+    "totalAppearances": 1913201,
+    "deduplicatedClonesSaved": 541712,
     "passages": 173571,
     "diagramAssets": 8516,
     "sqlBatchFiles": 369
   },
   "byExamBody": {
     "JAMB": 465025,
-    "WAEC": 156863,
+    "WAEC": 156923,
     "NECO": 33653,
     "POST_UTME": 1751,
     "MMLU": 270574,
@@ -127,7 +127,7 @@
       "canonical": 18441,
       "withAnswerKey": 16328,
       "keyConflicts": 0,
-      "appearances": 36727
+      "appearances": 36787
     },
     {
       "subjectCode": "ACC",
@@ -1039,9 +1039,9 @@
       "gapStrikes": 0,
       "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T05:39:35.521Z",
-      "updatedAt": "2026-12-30T21:39:35.521Z"
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2026-12-31T13:50:46.796Z",
+      "updatedAt": "2026-12-31T05:50:46.796Z"
     },
     {
       "cursorKey": "gh:ThinkRight:jamb-insider",
@@ -8609,10 +8609,11 @@
       "examBody": "MULTI",
       "nextPage": 5,
       "totalHarvested": 25,
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T05:40:19.201Z"
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T06:20:23.829Z",
+      "updatedAt": "2026-12-31T05:50:23.829Z"
     },
     {
       "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -11083,8 +11084,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T05:47:28.155Z",
-      "updatedAt": "2026-12-31T05:17:28.163Z"
+      "nextRetryAfter": "2026-12-31T06:20:46.795Z",
+      "updatedAt": "2026-12-31T05:50:46.801Z"
     },
     {
       "cursorKey": "gh-code-search:wassce-question-options",
@@ -11174,13 +11175,13 @@
       "source": "public-classroom",
       "subjectCode": "LIT",
       "examBody": "WAEC",
-      "nextPage": 14,
-      "totalHarvested": 65,
+      "nextPage": 26,
+      "totalHarvested": 125,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T05:40:39.144Z",
-      "updatedAt": "2026-12-30T21:40:39.144Z"
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2026-12-31T13:54:22.226Z",
+      "updatedAt": "2026-12-31T05:54:22.226Z"
     },
     {
       "cursorKey": "gh-code-search:post-utme-options",
@@ -12772,6 +12773,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52910602893_1",
+      "source": "all",
+      "itemsFetched": 60,
+      "newCanonical": 0,
+      "clonesLinked": 60,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-31T05:54:47.092Z"
+    },
+    {
       "runId": "gh_52909347585_1",
       "source": "all",
       "itemsFetched": 430,
@@ -13010,16 +13021,6 @@
       "keyConflicts": 8,
       "status": "continuing",
       "timestamp": "2026-12-31T00:56:24.740Z"
-    },
-    {
-      "runId": "gh_52871425057_1",
-      "source": "all",
-      "itemsFetched": 173,
-      "newCanonical": 41,
-      "clonesLinked": 126,
-      "keyConflicts": 11,
-      "status": "continuing",
-      "timestamp": "2026-12-31T00:46:21.636Z"
     }
   ]
 }

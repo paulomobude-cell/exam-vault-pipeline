@@ -1,7 +1,7 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-31T05:42:28.392Z`
+* **Last Heartbeat:** `2026-12-31T05:54:56.362Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
@@ -9,8 +9,8 @@
 | :--- | ---: |
 | **Unique Canonical Questions (`vault/questions/`)** | **1,371,489** |
 | **Questions with Published Answer Key** | **1,010,900** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,913,141** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **541,652** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,913,201** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **541,712** |
 | **Shared Passages (`vault/passages/`)** | **173,571** |
 | **Downloaded WebP Diagrams (`vault/assets/`)** | **8,516** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **369** |
@@ -18,7 +18,7 @@
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME | BECE | RACE | MMLU | NEET | GMAT-GRE | USMLE | SAT | SCIENCEQA | LSAT | ARC | OLYMPIAD | SCIQ | JUPEB | JEE | IJMB | A-LEVEL | AP | NABTEB |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 465,025 | 156,863 | 33,653 | 1,751 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 | 12 |
+| 465,025 | 156,923 | 33,653 | 1,751 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 | 12 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
@@ -35,7 +35,7 @@
 | **GEO** | 18,492 | 16,415 | 44,364 |
 | **SOC** | 34,525 | 33,167 | 39,542 |
 | **COM** | 19,108 | 16,470 | 39,483 |
-| **LIT** | 18,441 | 16,328 | 36,727 |
+| **LIT** | 18,441 | 16,328 | 36,787 |
 | **ACC** | 16,481 | 15,663 | 33,175 |
 | **PHE** | 21,178 | 20,798 | 25,370 |
 | **HIS** | 12,061 | 12,010 | 21,698 |

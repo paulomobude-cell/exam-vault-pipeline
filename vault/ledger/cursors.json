@@ -767,9 +767,9 @@
     "gapStrikes": 0,
     "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T05:39:35.521Z",
-    "updatedAt": "2026-12-30T21:39:35.521Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T13:50:46.796Z",
+    "updatedAt": "2026-12-31T05:50:46.796Z"
   },
   {
     "cursorKey": "gh:ThinkRight:jamb-insider",
@@ -8337,10 +8337,11 @@
     "examBody": "MULTI",
     "nextPage": 5,
     "totalHarvested": 25,
-    "status": "active",
-    "consecutiveBlocks": 0,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T05:40:19.201Z"
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T06:20:23.829Z",
+    "updatedAt": "2026-12-31T05:50:23.829Z"
   },
   {
     "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -10811,8 +10812,8 @@
     "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T05:47:28.155Z",
-    "updatedAt": "2026-12-31T05:17:28.163Z"
+    "nextRetryAfter": "2026-12-31T06:20:46.795Z",
+    "updatedAt": "2026-12-31T05:50:46.801Z"
   },
   {
     "cursorKey": "gh-code-search:wassce-question-options",
@@ -10902,13 +10903,13 @@
     "source": "public-classroom",
     "subjectCode": "LIT",
     "examBody": "WAEC",
-    "nextPage": 14,
-    "totalHarvested": 65,
+    "nextPage": 26,
+    "totalHarvested": 125,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T05:40:39.144Z",
-    "updatedAt": "2026-12-30T21:40:39.144Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T13:54:22.226Z",
+    "updatedAt": "2026-12-31T05:54:22.226Z"
   },
   {
     "cursorKey": "gh-code-search:post-utme-options",
