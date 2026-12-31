@@ -1,5 +1,46 @@
 [
   {
+    "timestamp": "2026-12-31T14:42:44.174Z",
+    "changes": [
+      "Unlocked 2 cooled-down cursor(s) & rotated UA to #1.",
+      "Updated priority queue to [inbox -> ng-qbanks -> github-datasets -> public-classroom -> huggingface-datasets -> global-exams -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> schoolngr -> wp-portals -> passnownow -> myschoolgist -> assure]."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-31T14:42:44.174Z",
+      "cleanRevision": "3.8.1-ngq-clean",
+      "alocpackRepairRev": "1",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 1,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "ng-qbanks",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Unlocked 2 cooled-down cursor(s) & rotated UA to #1. | Updated priority queue to [inbox -> ng-qbanks -> github-datasets -> public-classroom -> huggingface-datasets -> global-exams -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> schoolngr -> wp-portals -> passnownow -> myschoolgist -> assure]."
+    }
+  },
+  {
     "timestamp": "2026-12-31T14:14:35.176Z",
     "changes": [
       "Hunted 5 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across geonode,monosans).",
@@ -3101,45 +3142,6 @@
         "assure"
       ],
       "lastTuningAction": "Hunted 10 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,geonode,monosans). | Unlocked 2 cooled-down cursor(s) & rotated UA to #3."
-    }
-  },
-  {
-    "timestamp": "2026-12-30T18:06:59.919Z",
-    "changes": [
-      "Hunted 12 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4).",
-      "Unlocked 6 cooled-down cursor(s) & rotated UA to #2."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-30T18:06:59.919Z",
-      "cleanRevision": "3.8.0-clean-diagrams-phy",
-      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 2,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "github-datasets",
-        "public-classroom",
-        "huggingface-datasets",
-        "global-exams",
-        "smartest-ng",
-        "kuulchat-wassce",
-        "ghlearner-wassce",
-        "acadmate-ng",
-        "schoolngr",
-        "wp-portals",
-        "passnownow",
-        "myschoolgist",
-        "assure"
-      ],
-      "lastTuningAction": "Hunted 12 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,proxyscrape-v4). | Unlocked 6 cooled-down cursor(s) & rotated UA to #2."
     }
   }
 ]
