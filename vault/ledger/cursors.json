@@ -11558,9 +11558,9 @@
     "totalHarvested": 2,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T00:36:42.056Z",
-    "updatedAt": "2026-12-30T22:36:42.056Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T08:39:32.994Z",
+    "updatedAt": "2026-12-31T00:39:32.994Z"
   },
   {
     "cursorKey": "gh-code-search:waec-question-csv",
@@ -11899,13 +11899,12 @@
     "source": "public-classroom",
     "subjectCode": "MKT",
     "examBody": "WAEC",
-    "nextPage": 8,
-    "totalHarvested": 35,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "active",
-    "consecutiveBlocks": 1,
+    "nextPage": 10,
+    "totalHarvested": 46,
+    "status": "completed",
+    "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T00:13:43.330Z"
+    "updatedAt": "2026-12-31T00:40:00.818Z"
   },
   {
     "cursorKey": "gh-code-search:ijmb-question-options",
@@ -11927,11 +11926,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "active",
-    "consecutiveBlocks": 1,
+    "status": "completed",
+    "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T00:13:43.330Z"
+    "updatedAt": "2026-12-31T00:40:41.359Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:office-practice",
@@ -12034,13 +12032,12 @@
     "source": "public-classroom",
     "subjectCode": "ENG",
     "examBody": "JAMB",
-    "nextPage": 21,
-    "totalHarvested": 100,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "active",
-    "consecutiveBlocks": 1,
+    "nextPage": 52,
+    "totalHarvested": 257,
+    "status": "completed",
+    "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T00:28:05.840Z"
+    "updatedAt": "2026-12-31T00:42:54.474Z"
   },
   {
     "cursorKey": "classroom-archive:jamb-y2025:mathematics",
@@ -12083,12 +12080,12 @@
     "source": "public-classroom",
     "subjectCode": "BIO",
     "examBody": "JAMB",
-    "nextPage": 11,
-    "totalHarvested": 50,
+    "nextPage": 12,
+    "totalHarvested": 55,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T00:35:51.614Z",
-    "updatedAt": "2026-12-31T00:05:51.614Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T02:45:39.452Z",
+    "updatedAt": "2026-12-31T00:45:39.452Z"
   }
 ]

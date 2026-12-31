@@ -20872,3 +20872,384 @@ INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_053a12d5-69f', 'q_acc_53d67f0f-9fd', 'WAEC', 'MAIN', '', '', 2020, 59245, 'A');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fb9d4c75-3d1', 'q_acc_baeb1137-55d', 'WAEC', 'MAIN', '', '', 2020, 59247, 'B');
 INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9dc1336e-5e7', 'q_acc_839c6ace-b1c', 'WAEC', 'MAIN', '', '', 2020, 59248, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_33160db1-9e1', 'q_mkt_71a9eb0b-28e', 'WAEC', 'MAIN', '', '', 2025, 77124, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8195f343-135', 'q_mkt_f97bc134-77d', 'WAEC', 'MAIN', '', '', 2025, 77125, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cf2f14ea-657', 'q_mkt_c6993bcd-1f4', 'WAEC', 'MAIN', '', '', 2025, 77126, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b664f217-1fe', 'q_mkt_7667f140-7ab', 'WAEC', 'MAIN', '', '', 2025, 77127, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_36ba36c9-f3c', 'q_mkt_492f20b0-36c', 'WAEC', 'MAIN', '', '', 2025, 77128, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e2db0d82-ceb', 'q_eng_f433d139-f15', 'JAMB', 'MAIN', '', '', 2025, 72223, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_34968664-167', 'q_eng_bc7459d6-40a', 'JAMB', 'MAIN', '', '', 2025, 72224, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_95e9f048-c49', 'q_eng_6ae8eaae-cab', 'JAMB', 'MAIN', '', '', 2025, 72225, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5a4b373f-713', 'q_eng_5526edc4-61b', 'JAMB', 'MAIN', '', '', 2025, 72226, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48c95d2e-4df', 'q_eng_5ace43ec-cb0', 'JAMB', 'MAIN', '', '', 2025, 72227, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a4722964-778', 'q_eng_505c1a6a-78a', 'JAMB', 'MAIN', '', '', 2025, 72228, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_53b20ff4-b1e', 'q_eng_c37c72eb-62c', 'JAMB', 'MAIN', '', '', 2025, 72229, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2b0b6c03-f77', 'q_eng_1d0fb7cf-81b', 'JAMB', 'MAIN', '', '', 2025, 72234, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c38809c7-0ea', 'q_eng_6a94f07d-fe7', 'JAMB', 'MAIN', '', '', 2025, 72235, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_aa94e66c-40a', 'q_eng_95eb7f46-aae', 'JAMB', 'MAIN', '', '', 2025, 72236, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7cad70db-c66', 'q_eng_3ede6ca0-8ee', 'JAMB', 'MAIN', '', '', 2025, 72237, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_eb9567e6-d23', 'q_eng_67a581af-677', 'JAMB', 'MAIN', '', '', 2025, 72238, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_675b1f2c-9b9', 'q_eng_17698d4d-dac', 'JAMB', 'MAIN', '', '', 2025, 72239, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_926e5af3-214', 'q_eng_13702f0b-c05', 'JAMB', 'MAIN', '', '', 2025, 72240, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3c11d873-a3e', 'q_eng_be4c73ed-5d5', 'JAMB', 'MAIN', '', '', 2025, 72241, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6a45bead-4c3', 'q_eng_d54e3efe-0d7', 'JAMB', 'MAIN', '', '', 2025, 72247, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1c13394f-f90', 'q_eng_9bcc6cd7-e0e', 'JAMB', 'MAIN', '', '', 2025, 72248, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc6fdccf-f75', 'q_eng_4db9c696-7f7', 'JAMB', 'MAIN', '', '', 2025, 72249, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea5c1ed1-f09', 'q_eng_d653cfc4-114', 'JAMB', 'MAIN', '', '', 2025, 72250, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_da550b60-2e6', 'q_eng_9521a371-726', 'JAMB', 'MAIN', '', '', 2025, 72251, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3bb3ae3b-31a', 'q_eng_661f6ec1-b58', 'JAMB', 'MAIN', '', '', 2025, 72252, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9cc3685f-3cb', 'q_eng_8cc09076-540', 'JAMB', 'MAIN', '', '', 2025, 72253, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b72c53b-d0c', 'q_eng_448bc272-e68', 'JAMB', 'MAIN', '', '', 2025, 72254, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5aa32702-dd3', 'q_eng_3f63ce3b-78f', 'JAMB', 'MAIN', '', '', 2025, 72255, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_469cd19e-d86', 'q_eng_06059673-092', 'JAMB', 'MAIN', '', '', 2025, 72256, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc7c8c13-3ab', 'q_eng_d4edb30d-4cd', 'JAMB', 'MAIN', '', '', 2025, 72257, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e4a83981-8f1', 'q_eng_247996ed-9a6', 'JAMB', 'MAIN', '', '', 2025, 72259, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_21ca5ecb-84a', 'q_eng_2c8ef555-c14', 'JAMB', 'MAIN', '', '', 2025, 72286, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1f483a26-5ca', 'q_eng_6ad142f0-d39', 'JAMB', 'MAIN', '', '', 2025, 72287, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f7085166-969', 'q_eng_2cd3b68c-e4b', 'JAMB', 'MAIN', '', '', 2025, 72288, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43e91e27-5f9', 'q_eng_57996c66-69b', 'JAMB', 'MAIN', '', '', 2025, 72289, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_61b6ceaf-ecf', 'q_eng_577d8d01-def', 'JAMB', 'MAIN', '', '', 2025, 72290, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_59746c1c-ea8', 'q_eng_aa988f97-956', 'JAMB', 'MAIN', '', '', 2025, 72291, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_41a76111-72b', 'q_eng_1002b1ba-bc1', 'JAMB', 'MAIN', '', '', 2025, 72292, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_13d7e054-246', 'q_eng_cc0d67d8-781', 'JAMB', 'MAIN', '', '', 2025, 72293, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48afc5b3-d41', 'q_eng_056aae09-ed6', 'JAMB', 'MAIN', '', '', 2025, 72294, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_caaa66f9-3c9', 'q_eng_8a6e0523-49d', 'JAMB', 'MAIN', '', '', 2025, 72295, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6eae6228-fd2', 'q_eng_11757ffd-38a', 'JAMB', 'MAIN', '', '', 2025, 72296, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e6446ac5-237', 'q_eng_011ff0a2-a38', 'JAMB', 'MAIN', '', '', 2025, 72297, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ae3cdd7e-7df', 'q_eng_df196083-681', 'JAMB', 'MAIN', '', '', 2025, 72298, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c8a178ec-7fe', 'q_eng_42ab91b0-c9a', 'JAMB', 'MAIN', '', '', 2025, 72299, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0e1dd3b7-876', 'q_eng_dd7d3e6f-187', 'JAMB', 'MAIN', '', '', 2025, 72300, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98215729-39c', 'q_eng_14be7018-c92', 'JAMB', 'MAIN', '', '', 2025, 72301, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98324359-404', 'q_eng_27d81d10-11f', 'JAMB', 'MAIN', '', '', 2025, 72302, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b8ba6ca9-4b8', 'q_eng_6115fe28-566', 'JAMB', 'MAIN', '', '', 2025, 72303, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f1280685-491', 'q_eng_0a682eb8-79a', 'JAMB', 'MAIN', '', '', 2025, 72304, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e823f219-e3f', 'q_eng_1f000b8e-614', 'JAMB', 'MAIN', '', '', 2025, 72306, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4921cc00-b70', 'q_eng_173ceb09-a69', 'JAMB', 'MAIN', '', '', 2025, 72308, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f5a1d2c0-800', 'q_eng_fb857eb6-8f8', 'JAMB', 'MAIN', '', '', 2025, 72309, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf44adc4-3b3', 'q_eng_e5df5051-ffc', 'JAMB', 'MAIN', '', '', 2025, 72312, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5acc9b2d-1c6', 'q_eng_1e9c8ed9-b7b', 'JAMB', 'MAIN', '', '', 2025, 72316, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_03d4269a-fce', 'q_eng_84e615ad-283', 'JAMB', 'MAIN', '', '', 2025, 72317, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5faf630d-d24', 'q_eng_32575f9f-b7b', 'JAMB', 'MAIN', '', '', 2025, 72319, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e3f3c1de-b7e', 'q_eng_ab7ccc6d-54b', 'JAMB', 'MAIN', '', '', 2025, 72320, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b6d3c48-975', 'q_eng_0dd0c418-c48', 'JAMB', 'MAIN', '', '', 2025, 72321, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_17e5aabd-344', 'q_eng_2111b560-a97', 'JAMB', 'MAIN', '', '', 2025, 72322, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_632f7aaa-fdd', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabia Alabi Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ The following are current socio-economic realities depicted in the novel except', '[{"key":"A","textMd":"The declining condition of Nigerian universities"},{"key":"B","textMd":"The Japa trend"},{"key":"C","textMd":"Bureaucracy"},{"key":"D","textMd":"The struggles of middle-class professionals"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:22.366Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bb1ec60c-3e3', 'q_eng_632f7aaa-fdd', 'JAMB', 'MAIN', '', '', 2025, 72323, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6db36e0e-65a', 'q_eng_d7179965-3aa', 'JAMB', 'MAIN', '', '', 2025, 74769, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_db02134e-7ca', 'q_eng_6a3c51c9-c53', 'JAMB', 'MAIN', '', '', 2025, 74770, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b18018b7-fb5', 'q_eng_8fe651db-2f9', 'JAMB', 'MAIN', '', '', 2025, 74771, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b3c0db6-4d8', 'q_eng_dbdb8250-ca6', 'JAMB', 'MAIN', '', '', 2025, 74772, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4a8079e4-176', 'q_eng_a8da715c-d42', 'JAMB', 'MAIN', '', '', 2025, 74773, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4dea99f0-a66', 'q_eng_937f26ed-135', 'JAMB', 'MAIN', '', '', 2025, 74774, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_11f375b5-ba4', 'q_eng_5839544b-d6e', 'JAMB', 'MAIN', '', '', 2025, 74775, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46226d57-187', 'q_eng_ca137c53-24c', 'JAMB', 'MAIN', '', '', 2025, 74776, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_605a6812-745', 'q_eng_78d8b7ef-0d8', 'JAMB', 'MAIN', '', '', 2025, 74777, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f22f0981-555', 'q_eng_5cac6762-072', 'JAMB', 'MAIN', '', '', 2025, 74778, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b32847c0-644', 'q_eng_c65dc8cb-77a', 'JAMB', 'MAIN', '', '', 2025, 74779, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d44e55c5-d08', 'q_eng_017151c6-cda', 'JAMB', 'MAIN', '', '', 2025, 74780, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_dbd4c4c1-b95', 'q_eng_f917f56c-ad3', 'JAMB', 'MAIN', '', '', 2025, 74781, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f826140b-84b', 'q_eng_52d1346b-441', 'JAMB', 'MAIN', '', '', 2025, 74782, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f6d7281f-0ef', 'q_eng_8e7d96ba-8bd', 'JAMB', 'MAIN', '', '', 2025, 74783, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_af75dd57-181', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Alabi Garba&#39;s *The Lekki Headmaster*
+
+
+
+ The school nurse, Mrs Titi, fetched a handkerchief and offered it to him because', '[{"key":"A","textMd":"she always went about with an extra handkerchief"},{"key":"B","textMd":"the Physics teacher, Pastor Ope Wande, had prayed over it"},{"key":"C","textMd":"it was all she could do at the moment"},{"key":"D","textMd":"she didn''t have any drug immediately available"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:28.634Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c62a450c-10a', 'q_eng_af75dd57-181', 'JAMB', 'MAIN', '', '', 2025, 74784, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_d571f0f0-8c1', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Alabi Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ "Red-tapism is found everywhere" means', '[{"key":"A","textMd":"Excessive official formality is everywhere"},{"key":"B","textMd":"Red tape worm is found everywhere"},{"key":"C","textMd":"Red tapes are everywhere"},{"key":"D","textMd":"Official formality is everywhere"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:28.635Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f012a0af-94e', 'q_eng_d571f0f0-8c1', 'JAMB', 'MAIN', '', '', 2025, 74785, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4d208588-1fb', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster*
+
+
+
+ &#39;If you beat my height, you can&#39;t beat my eyes&#39; is a statement by', '[{"key":"A","textMd":"Audu"},{"key":"B","textMd":"Ayesoro"},{"key":"C","textMd":"Grace"},{"key":"D","textMd":"Bepo"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:28.635Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4320c1d7-15a', 'q_eng_4d208588-1fb', 'JAMB', 'MAIN', '', '', 2025, 74786, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_d8dfbb91-221', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ How did Sola and her husband travel to London from Manchester every day?', '[{"key":"A","textMd":"by rail"},{"key":"B","textMd":"by road"},{"key":"C","textMd":"by sea"},{"key":"D","textMd":"by air"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:28.636Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5ca6bc3d-2c7', 'q_eng_d8dfbb91-221', 'JAMB', 'MAIN', '', '', 2025, 74787, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_20c5ff19-9fe', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster*
+
+
+
+ "Yes....That is what you paid the extra amount for. If you had followed the normal channel, you would still be there with them."
+
+
+
+ To whom was this said?', '[{"key":"A","textMd":"Bepo"},{"key":"B","textMd":"Mrs Ladele"},{"key":"C","textMd":"Tai"},{"key":"D","textMd":"Mr Ogo"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:28.638Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_97a8a285-835', 'q_eng_20c5ff19-9fe', 'JAMB', 'MAIN', '', '', 2025, 74788, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4a28c8e4-d7b', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ "So, you have taken your madness to this level?"
+
+
+
+ Where was the statement made?', '[{"key":"A","textMd":"In Bepo''s house"},{"key":"B","textMd":"At the airport"},{"key":"C","textMd":"At Stardom School"},{"key":"D","textMd":"At Beesway School"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:28.638Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5c48db53-f41', 'q_eng_4a28c8e4-d7b', 'JAMB', 'MAIN', '', '', 2025, 74789, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_db701206-782', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ Bepo considered establishing a school because', '[{"key":"A","textMd":"he considers it lucrative"},{"key":"B","textMd":"his friends advised him to"},{"key":"C","textMd":"his father was a headmaster"},{"key":"D","textMd":"of his passion for education"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:28.639Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fdb719ab-b91', 'q_eng_db701206-782', 'JAMB', 'MAIN', '', '', 2025, 74790, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_4d8166c2-1cd', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ Bibi&#39;s scream diverted Mrs Ladele&#39;s attention from a movie on', '[{"key":"A","textMd":"socio-economic problems"},{"key":"B","textMd":"politics"},{"key":"C","textMd":"money ritual"},{"key":"D","textMd":"infidelity in marriage"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:28.640Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea738aec-db9', 'q_eng_4d8166c2-1cd', 'JAMB', 'MAIN', '', '', 2025, 74791, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_615814f2-461', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ Bepo&#39;s retirement plan suggests that he was', '[{"key":"A","textMd":"an unambitious man"},{"key":"B","textMd":"an unreasonable man"},{"key":"C","textMd":"a vain fellow"},{"key":"D","textMd":"a thoughtful man"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.062Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_30702e1c-1a6', 'q_eng_615814f2-461', 'JAMB', 'MAIN', '', '', 2025, 74792, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_89743b5e-a0b', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ What did Bepo believe was crucial for success in the transportation business?', '[{"key":"A","textMd":"Finding trustworthy drivers"},{"key":"B","textMd":"Having money to bribe policemen"},{"key":"C","textMd":"Finding expert drivers"},{"key":"D","textMd":"Getting a quality vehicle"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.063Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4980eb6b-4cf', 'q_eng_89743b5e-a0b', 'JAMB', 'MAIN', '', '', 2025, 74793, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b7bf9759-0be', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster. *
+
+
+
+ What was the essence of open days at Stardom Schools?', '[{"key":"A","textMd":"to allow students to rest"},{"key":"B","textMd":"to subject teachers to tests"},{"key":"C","textMd":"to update parents on academic activities"},{"key":"D","textMd":"to give teachers an opportunity to relax"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.066Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e8cb060-b7c', 'q_eng_b7bf9759-0be', 'JAMB', 'MAIN', '', '', 2025, 74794, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_6a3842ed-d7f', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ One of the challenges faced in General Hospitals cited in the novel is', '[{"key":"A","textMd":"large crowds"},{"key":"B","textMd":"bad smell"},{"key":"C","textMd":"theft"},{"key":"D","textMd":"high costs"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.067Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b2f60ee7-a31', 'q_eng_6a3842ed-d7f', 'JAMB', 'MAIN', '', '', 2025, 74795, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1c8b543c-b37', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster*
+
+
+
+ The contestant for the position of a prefect must have spent ... in the school.', '[{"key":"A","textMd":"a session"},{"key":"B","textMd":"three sessions"},{"key":"C","textMd":"four sessions"},{"key":"D","textMd":"two sessions"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.069Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f795045d-3e3', 'q_eng_1c8b543c-b37', 'JAMB', 'MAIN', '', '', 2025, 74796, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_cd5f297e-cad', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ Bibi is always scared of Mr Ayesoro because of his', '[{"key":"A","textMd":"stern look"},{"key":"B","textMd":"maltreatment"},{"key":"C","textMd":"constant abuse"},{"key":"D","textMd":"tribal marks"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.070Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9cce0571-ad9', 'q_eng_cd5f297e-cad', 'JAMB', 'MAIN', '', '', 2025, 74797, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_ae969528-037', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ The stories of Nigerian migrants such as Sola, Hope, Riike and Akindele showed that, for thos who have &#39;ja pa&#39;', '[{"key":"A","textMd":"it is the final goodbye to Nigeria"},{"key":"B","textMd":"those still in Nigeria are wasting their time"},{"key":"C","textMd":"life is not a bed of roses"},{"key":"D","textMd":"there is no cause for alarm"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.072Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_17099748-da4', 'q_eng_ae969528-037', 'JAMB', 'MAIN', '', '', 2025, 74798, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_42da39b8-597', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ Why was the Government teacher named &#39;Owala&#39;?', '[{"key":"A","textMd":"he loved to sing"},{"key":"B","textMd":"he had wild face marks"},{"key":"C","textMd":"he was abusive"},{"key":"D","textMd":"he had a compelling voice"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.075Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e60a55a0-c61', 'q_eng_42da39b8-597', 'JAMB', 'MAIN', '', '', 2025, 74799, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_9a6ecf61-806', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster*
+
+
+
+ How did Stardom Schools curb late-coming?', '[{"key":"A","textMd":"By reducing boarding fees"},{"key":"B","textMd":"By publishing names of latecomers in the school magazine"},{"key":"C","textMd":"Through severe punishment for latecomers"},{"key":"D","textMd":"Through repeated meetings with parents"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.076Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_a7b90f3e-9c3', 'q_eng_9a6ecf61-806', 'JAMB', 'MAIN', '', '', 2025, 74800, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_96e1bd95-622', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ Bepo worked in Stardom for over', '[{"key":"A","textMd":"two decades"},{"key":"B","textMd":"three decades"},{"key":"C","textMd":"five decades"},{"key":"D","textMd":"one decade"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.078Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_71a2baed-ef7', 'q_eng_96e1bd95-622', 'JAMB', 'MAIN', '', '', 2025, 74801, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_30402d0d-b85', 'ENG', 'OBJ', NULL, NULL, 'The question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ What joke did Bepo tell his students concerning his big eyes?', '[{"key":"A","textMd":"his big eyes will always catch whoever was cheating"},{"key":"B","textMd":"he said the eyes were always open even when he slept"},{"key":"C","textMd":"Bepo said he was also an eye-master"},{"key":"D","textMd":"he said his mum ate an owl when she carried his pregnancy"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.080Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ca8055f0-f74', 'q_eng_30402d0d-b85', 'JAMB', 'MAIN', '', '', 2025, 74802, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_943e01c9-ebb', 'ENG', 'OBJ', NULL, NULL, 'This question is based on Kabir Garba&#39;s *The Lekki Headmaster.*
+
+
+
+ "It&#39;s like hanging a snake in the roof and going to bed". Who made this statement in *The Lekki Headmaster*?', '[{"key":"A","textMd":"The chairman"},{"key":"B","textMd":"MD"},{"key":"C","textMd":"Nurse"},{"key":"D","textMd":"Principal"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:41:37.081Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0ae4b3b4-81f', 'q_eng_943e01c9-ebb', 'JAMB', 'MAIN', '', '', 2025, 74803, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_52b485d1-fda', 'q_eng_6df9b618-7f2', 'JAMB', 'MAIN', '', '', 2025, 74804, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2a682973-2fe', 'q_eng_f1e9cb6c-50a', 'JAMB', 'MAIN', '', '', 2025, 74805, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cd73ecc2-7e5', 'q_eng_455c09e6-c7f', 'JAMB', 'MAIN', '', '', 2025, 74806, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_168b2e17-c49', 'q_eng_8011226b-d0c', 'JAMB', 'MAIN', '', '', 2025, 74807, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b4e922f9-996', 'q_eng_4b4e5b68-9cf', 'JAMB', 'MAIN', '', '', 2025, 74808, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2b34f244-8d4', 'q_eng_7e6b757a-6f6', 'JAMB', 'MAIN', '', '', 2025, 74809, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_53f261ec-649', 'q_eng_c726e4d5-015', 'JAMB', 'MAIN', '', '', 2025, 74810, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6b589e6d-f7c', 'q_eng_e9d71ca3-f5f', 'JAMB', 'MAIN', '', '', 2025, 74811, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_77f88bd4-f2f', 'q_eng_5867f99c-80c', 'JAMB', 'MAIN', '', '', 2025, 74812, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_e6628053-f81', 'ENG', 'OBJ', NULL, NULL, 'In each of the following questions, choose the option that best completes the gap(s).
+
+
+
+ Put Chioma&#39;s meat in _____ pack.', '[{"key":"A","textMd":"shiny lunch red new"},{"key":"B","textMd":"new red lunch shiny"},{"key":"C","textMd":"shiny new red lunch"},{"key":"D","textMd":"red new shiny lunch"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:10.139Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ecbab9b1-ef7', 'q_eng_e6628053-f81', 'JAMB', 'MAIN', '', '', 2025, 74813, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3cb7a390-3ab', 'q_eng_1b6be4c0-dae', 'JAMB', 'MAIN', '', '', 2025, 74814, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_98263550-378', 'q_eng_68c8e16c-827', 'JAMB', 'MAIN', '', '', 2025, 74815, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_43f8b44d-d1c', 'q_eng_5ffc3328-310', 'JAMB', 'MAIN', '', '', 2025, 74816, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_121769b2-161', 'q_eng_4ce853b6-06a', 'JAMB', 'MAIN', '', '', 2025, 74817, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7cf09df0-289', 'q_eng_ef4773a3-cc1', 'JAMB', 'MAIN', '', '', 2025, 74818, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_745b31a0-c34', 'q_eng_bd1c3399-430', 'JAMB', 'MAIN', '', '', 2025, 74819, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_efddea51-a3e', 'q_eng_19b1bfec-e6d', 'JAMB', 'MAIN', '', '', 2025, 74820, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_18330910-0f8', 'q_eng_811821e0-a60', 'JAMB', 'MAIN', '', '', 2025, 74821, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_70cd01d6-9d0', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *nearest in meaning *to the word or phrase in italics.
+
+
+
+ The students were *reluctant* to participate in the debate.', '[{"key":"A","textMd":"excited"},{"key":"B","textMd":"happy"},{"key":"C","textMd":"unwilling"},{"key":"D","textMd":"eager"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:10.143Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_f406bb89-2f0', 'q_eng_70cd01d6-9d0', 'JAMB', 'MAIN', '', '', 2025, 74822, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_7caaf47d-86c', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *nearest in meaning *to the word or phrase in italics.
+
+
+
+ Parenting is really *arduous* even though enjoyable.', '[{"key":"A","textMd":"strenuous"},{"key":"B","textMd":"troublesome"},{"key":"C","textMd":"hectic"},{"key":"D","textMd":"severe"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:10.145Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_acfff9fb-00d', 'q_eng_7caaf47d-86c', 'JAMB', 'MAIN', '', '', 2025, 74823, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b3ff7b37-d50', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *nearest in meaning *to the word or phrase in italics.
+
+
+
+ The debater made a very *scurrilous *remark about his opponent.', '[{"key":"A","textMd":"false"},{"key":"B","textMd":"abusive"},{"key":"C","textMd":"fake"},{"key":"D","textMd":"sharp"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:10.145Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_957ecc40-29a', 'q_eng_b3ff7b37-d50', 'JAMB', 'MAIN', '', '', 2025, 74824, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f2bf898d-260', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *nearest in meaning *to the word or phrase in italics.
+
+
+
+ Giwa does *odious *things at times.', '[{"key":"A","textMd":"horrible"},{"key":"B","textMd":"great"},{"key":"C","textMd":"strange"},{"key":"D","textMd":"pleasant"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:10.146Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c651b3f1-4ae', 'q_eng_f2bf898d-260', 'JAMB', 'MAIN', '', '', 2025, 74825, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_5bedadd5-d1e', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *nearest in meaning *to the word or phrase in italics.
+
+
+
+ Gambling is a *pernicious *act.', '[{"key":"A","textMd":"beneficial"},{"key":"B","textMd":"harmless"},{"key":"C","textMd":"noxious"},{"key":"D","textMd":"benign"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:10.148Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_3853fa7f-aa6', 'q_eng_5bedadd5-d1e', 'JAMB', 'MAIN', '', '', 2025, 74826, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_fa033ae7-ff0', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *nearest in meaning *to the word or phrase in italics.
+
+
+
+ The building was haunted by a couple of *spooks*.', '[{"key":"A","textMd":"ghosts"},{"key":"B","textMd":"robbers"},{"key":"C","textMd":"hyenas"},{"key":"D","textMd":"hunters"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:10.149Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_48c41f1e-d9f', 'q_eng_fa033ae7-ff0', 'JAMB', 'MAIN', '', '', 2025, 74827, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1ba5e418-fc6', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *nearest in meaning *to the word or phrase in italics.
+
+
+
+ The scientist made an *astonishing *discovery in the laboratory.', '[{"key":"A","textMd":"common"},{"key":"B","textMd":"amazing"},{"key":"C","textMd":"expected"},{"key":"D","textMd":"ordinary"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:10.152Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fbcc065a-9be', 'q_eng_1ba5e418-fc6', 'JAMB', 'MAIN', '', '', 2025, 74828, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_1e673430-0cb', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *nearest in meaning *to the word or phrase in italics.
+
+
+
+ Between Achebe and Soyinka, it is debatable who is more *enigmatic* a writer.', '[{"key":"A","textMd":"flamboyant"},{"key":"B","textMd":"ludicrous"},{"key":"C","textMd":"inscrutable"},{"key":"D","textMd":"talented"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:10.153Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_257eba44-212', 'q_eng_1e673430-0cb', 'JAMB', 'MAIN', '', '', 2025, 74829, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f0aa8c63-70b', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *nearest in meaning *to the word or phrase in italics.
+
+
+
+ When the landlady noticed the *silhouette *on the wall, she called up her son.', '[{"key":"A","textMd":"outline"},{"key":"B","textMd":"ghost"},{"key":"C","textMd":"speck"},{"key":"D","textMd":"soot"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:10.154Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fce3f926-6cc', 'q_eng_f0aa8c63-70b', 'JAMB', 'MAIN', '', '', 2025, 74830, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_944ba7eb-894', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *opposite in meaning* to the word or phrase in italics. 
+
+
+
+ Musa *vehemently* opposed his son&#39;s political ambition.', '[{"key":"A","textMd":"emphatically"},{"key":"B","textMd":"strongly"},{"key":"C","textMd":"coldly"},{"key":"D","textMd":"carelessly"}]', 'C', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:10.156Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9ed3dace-fd1', 'q_eng_944ba7eb-894', 'JAMB', 'MAIN', '', '', 2025, 74831, 'C');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_d397665c-382', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *opposite in meaning* to the word or phrase in italics. 
+
+
+
+ The *natives *were allowed to stay.', '[{"key":"A","textMd":"immigrants"},{"key":"B","textMd":"foreigners"},{"key":"C","textMd":"indigenes"},{"key":"D","textMd":"visitors"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:43.835Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1bbe94a1-335', 'q_eng_d397665c-382', 'JAMB', 'MAIN', '', '', 2025, 74832, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0859e4ab-21b', 'q_eng_722ab47b-ff9', 'JAMB', 'MAIN', '', '', 2025, 74833, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_60a54715-c27', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *opposite in meaning* to the word or phrase in italics. 
+
+
+
+ In the past, anyone who *angered *the gods would be killed.', '[{"key":"A","textMd":"pleased"},{"key":"B","textMd":"appeased"},{"key":"C","textMd":"begged"},{"key":"D","textMd":"settled"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:43.838Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_857f91b6-1bb', 'q_eng_60a54715-c27', 'JAMB', 'MAIN', '', '', 2025, 74834, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c563dd84-3e8', 'q_eng_56f3712f-06e', 'JAMB', 'MAIN', '', '', 2025, 74835, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_c09d1f10-f1d', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *opposite in meaning* to the word or phrase in italics. 
+
+
+
+ He made a *facile *generalisation.', '[{"key":"A","textMd":"broad"},{"key":"B","textMd":"complex"},{"key":"C","textMd":"quiet"},{"key":"D","textMd":"careful"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:43.839Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ea911ef7-0c3', 'q_eng_c09d1f10-f1d', 'JAMB', 'MAIN', '', '', 2025, 74836, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_a7cf8b1c-25c', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *opposite in meaning* to the word or phrase in italics. 
+
+
+
+ The manager became *flexible* on critical matters.', '[{"key":"A","textMd":"rigid"},{"key":"B","textMd":"evasive"},{"key":"C","textMd":"serious"},{"key":"D","textMd":"unbendable"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:43.841Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cc19623c-b67', 'q_eng_a7cf8b1c-25c', 'JAMB', 'MAIN', '', '', 2025, 74837, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4df8559c-68e', 'q_eng_cbcff3a2-601', 'JAMB', 'MAIN', '', '', 2025, 74838, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_dc7fb645-e8d', 'ENG', 'OBJ', NULL, NULL, 'For this question, choose the option *opposite in meaning* to the word or phrase in italics. 
+
+
+
+ Andrew is the *protagonist *in the play.', '[{"key":"A","textMd":"enemy"},{"key":"B","textMd":"antagonist"},{"key":"C","textMd":"progressive"},{"key":"D","textMd":"opponent"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:43.843Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ab3d12e5-e47', 'q_eng_dc7fb645-e8d', 'JAMB', 'MAIN', '', '', 2025, 74839, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_c97c61ea-0e9', 'q_eng_0ffebd3f-dfe', 'JAMB', 'MAIN', '', '', 2025, 74840, 'B');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_b0943ea5-585', 'ENG', 'OBJ', NULL, NULL, 'For this question, select the option that best explains the information conveyed in the sentence. 
+
+
+
+ Tom&#39;s excuses don&#39;t hold water.', '[{"key":"A","textMd":"The excuses are not logically sound"},{"key":"B","textMd":"The excuses are acceptable by a few"},{"key":"C","textMd":"The excuses are waterproof"},{"key":"D","textMd":"The excuses explain the situation well"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:43.844Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8260ab8f-482', 'q_eng_b0943ea5-585', 'JAMB', 'MAIN', '', '', 2025, 74841, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_fe1377c2-b0e', 'q_eng_5d92f5c7-64d', 'JAMB', 'MAIN', '', '', 2025, 74842, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1dcf9a52-bc6', 'q_eng_338c370b-8ef', 'JAMB', 'MAIN', '', '', 2025, 74843, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1ba43f8a-cfd', 'q_eng_ead93ee9-eaf', 'JAMB', 'MAIN', '', '', 2025, 74844, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_d7fbd8de-f22', 'q_eng_9d4fb115-5b4', 'JAMB', 'MAIN', '', '', 2025, 74845, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46a6de0c-5ed', 'q_eng_3866f97f-ec6', 'JAMB', 'MAIN', '', '', 2025, 74846, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_cd80edba-a26', 'q_eng_46e4e46a-d32', 'JAMB', 'MAIN', '', '', 2025, 74847, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_5e9a5c13-f09', 'q_eng_4f43556e-9bc', 'JAMB', 'MAIN', '', '', 2025, 74848, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_46ec593c-afd', 'q_eng_8d5ed933-66e', 'JAMB', 'MAIN', '', '', 2025, 74849, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_654f9e82-49c', 'ENG', 'OBJ', NULL, NULL, 'For the question, choose the option that has *the same vowel sound* as the ones represented by the letter(s) underlined. 
+
+
+
+ b oo t', '[{"key":"A","textMd":"cold"},{"key":"B","textMd":"food"},{"key":"C","textMd":"top"},{"key":"D","textMd":"book"}]', 'B', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:43.847Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_2bd3da76-048', 'q_eng_654f9e82-49c', 'JAMB', 'MAIN', '', '', 2025, 74850, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_be268281-411', 'q_eng_654f9e82-49c', 'JAMB', 'MAIN', '', '', 2025, 74851, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_9b1d5224-acc', 'q_eng_fdf6a3d8-1f0', 'JAMB', 'MAIN', '', '', 2025, 74852, 'D');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_f80e61ea-d7d', 'ENG', 'OBJ', NULL, NULL, 'For the question, choose the option that has *the same vowel sound* as the ones represented by the letter(s) underlined. 
+
+
+
+ w ou nd', '[{"key":"A","textMd":"foot"},{"key":"B","textMd":"book"},{"key":"C","textMd":"blood"},{"key":"D","textMd":"moon"}]', 'D', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:54.465Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_e0743daa-d9f', 'q_eng_f80e61ea-d7d', 'JAMB', 'MAIN', '', '', 2025, 74853, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8f203649-40f', 'q_eng_1c4504c9-868', 'JAMB', 'MAIN', '', '', 2025, 74854, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bc40abe0-d7c', 'q_eng_78cbbadc-a99', 'JAMB', 'MAIN', '', '', 2025, 74855, 'A');
+INSERT OR IGNORE INTO canonical_questions (id, subject_code, paper_type, passage_id, section_instruction, stem_md, options_json, verified_answer, explanation_md, syllabus_topic_slug, difficulty, key_status, source_kind, created_at) VALUES ('q_eng_fc865082-375', 'ENG', 'OBJ', NULL, NULL, 'For the question, choose the option that has *the same consonant sound* as the ones represented by the letter(s) underlined. 
+
+
+
+ sh adow', '[{"key":"A","textMd":"sure"},{"key":"B","textMd":"match"},{"key":"C","textMd":"chemistry"},{"key":"D","textMd":"scheme"}]', 'A', '', 'eng/general', 2, 'verified', 'historical', '2026-12-31T00:42:54.469Z');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4b6322bb-2ca', 'q_eng_fc865082-375', 'JAMB', 'MAIN', '', '', 2025, 74856, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b50ff17f-a63', 'q_eng_78cbbadc-a99', 'JAMB', 'MAIN', '', '', 2025, 74857, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_bf555ead-560', 'q_eng_75746442-7fc', 'JAMB', 'MAIN', '', '', 2025, 74858, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_75635fa7-022', 'q_eng_6b474506-4d4', 'JAMB', 'MAIN', '', '', 2025, 74859, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0b9426b1-753', 'q_eng_1afed53d-518', 'JAMB', 'MAIN', '', '', 2025, 74860, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ffd3536f-365', 'q_eng_562d99d9-741', 'JAMB', 'MAIN', '', '', 2025, 74861, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_44e10197-d54', 'q_eng_562d99d9-741', 'JAMB', 'MAIN', '', '', 2025, 74862, 'D');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_af9f7d60-c7f', 'q_eng_562d99d9-741', 'JAMB', 'MAIN', '', '', 2025, 74864, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_4e80767d-dcc', 'q_eng_562d99d9-741', 'JAMB', 'MAIN', '', '', 2025, 74865, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_6ca3ea39-fac', 'q_eng_89b2ad78-ef2', 'JAMB', 'MAIN', '', '', 2025, 74866, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_0cc4db19-1d4', 'q_eng_3fdb8525-7b9', 'JAMB', 'MAIN', '', '', 2025, 74867, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_8795c27d-18c', 'q_eng_91453165-5cd', 'JAMB', 'MAIN', '', '', 2025, 74868, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_7b3cde93-20c', 'q_eng_5c69de9b-b2c', 'JAMB', 'MAIN', '', '', 2025, 74869, 'C');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_89da2a63-2cf', 'q_bio_b2edfd68-aa0', 'JAMB', 'MAIN', '', '', 2025, 74470, 'B');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1b4f058b-2ed', 'q_bio_f7811811-cf7', 'JAMB', 'MAIN', '', '', 2025, 74471, 'B');
+INSERT OR IGNORE INTO question_assets (id, canonical_question_id, placement, repo_path, width, height, alt_text) VALUES ('ast_191a49d9-28c', 'q_bio_4b34f0a5-d00', 'stem', 'vault/assets/BIO/q_bio_4b34f0a5-d00-0.webp', 335, 326, 'BIO exam diagram');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_ad183797-94c', 'q_bio_4b34f0a5-d00', 'JAMB', 'MAIN', '', '', 2025, 74473, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_1d9903c9-c39', 'q_bio_e59ce740-ede', 'JAMB', 'MAIN', '', '', 2025, 74474, 'A');
+INSERT OR IGNORE INTO question_appearances (id, canonical_question_id, exam_body, exam_variant, institution_code, faculty_code, exam_year, question_number, printed_answer) VALUES ('app_b31f5f94-e6d', 'q_bio_323d010c-fdc', 'JAMB', 'MAIN', '', '', 2025, 74475, 'A');

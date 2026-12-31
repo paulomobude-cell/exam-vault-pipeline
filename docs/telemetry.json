@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-31T00:32:47.237Z",
+  "updatedAt": "2026-12-31T00:46:37.939Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1370786,
-    "withAnswerKey": 1010289,
-    "keyConflicts": 94216,
+    "canonicalQuestions": 1370827,
+    "withAnswerKey": 1010330,
+    "keyConflicts": 92991,
     "missingKey": 360497,
-    "totalAppearances": 1910286,
-    "deduplicatedClonesSaved": 539500,
+    "totalAppearances": 1910453,
+    "deduplicatedClonesSaved": 539626,
     "passages": 173571,
-    "diagramAssets": 8493,
+    "diagramAssets": 8494,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 462645,
-    "WAEC": 156432,
+    "JAMB": 462807,
+    "WAEC": 156437,
     "NECO": 33621,
     "POST_UTME": 1751,
     "MMLU": 270574,
@@ -39,17 +39,17 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 397670,
-      "withAnswerKey": 223739,
+      "canonical": 397711,
+      "withAnswerKey": 223780,
       "keyConflicts": 0,
-      "appearances": 500053
+      "appearances": 500210
     },
     {
       "subjectCode": "BIO",
       "canonical": 263395,
       "withAnswerKey": 184309,
       "keyConflicts": 0,
-      "appearances": 318260
+      "appearances": 318265
     },
     {
       "subjectCode": "MTH",
@@ -224,7 +224,7 @@
       "canonical": 1126,
       "withAnswerKey": 456,
       "keyConflicts": 0,
-      "appearances": 2052
+      "appearances": 2057
     },
     {
       "subjectCode": "ARB",
@@ -11829,9 +11829,9 @@
       "totalHarvested": 2,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T00:36:42.056Z",
-      "updatedAt": "2026-12-30T22:36:42.056Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T08:39:32.994Z",
+      "updatedAt": "2026-12-31T00:39:32.994Z"
     },
     {
       "cursorKey": "gh-code-search:waec-question-csv",
@@ -12170,13 +12170,12 @@
       "source": "public-classroom",
       "subjectCode": "MKT",
       "examBody": "WAEC",
-      "nextPage": 8,
-      "totalHarvested": 35,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 10,
+      "totalHarvested": 46,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T00:13:43.330Z"
+      "updatedAt": "2026-12-31T00:40:00.818Z"
     },
     {
       "cursorKey": "gh-code-search:ijmb-question-options",
@@ -12198,11 +12197,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T00:13:43.330Z"
+      "updatedAt": "2026-12-31T00:40:41.359Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:office-practice",
@@ -12305,13 +12303,12 @@
       "source": "public-classroom",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 21,
-      "totalHarvested": 100,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 52,
+      "totalHarvested": 257,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T00:28:05.840Z"
+      "updatedAt": "2026-12-31T00:42:54.474Z"
     },
     {
       "cursorKey": "classroom-archive:jamb-y2025:mathematics",
@@ -12354,16 +12351,26 @@
       "source": "public-classroom",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 11,
-      "totalHarvested": 50,
+      "nextPage": 12,
+      "totalHarvested": 55,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T00:35:51.614Z",
-      "updatedAt": "2026-12-31T00:05:51.614Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T02:45:39.452Z",
+      "updatedAt": "2026-12-31T00:45:39.452Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52871425057_1",
+      "source": "all",
+      "itemsFetched": 173,
+      "newCanonical": 41,
+      "clonesLinked": 126,
+      "keyConflicts": 11,
+      "status": "continuing",
+      "timestamp": "2026-12-31T00:46:21.636Z"
+    },
     {
       "runId": "gh_52869826591_1",
       "source": "all",
@@ -12603,16 +12610,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T20:26:52.653Z"
-    },
-    {
-      "runId": "gh_52830204349_1",
-      "source": "all",
-      "itemsFetched": 1235,
-      "newCanonical": 30,
-      "clonesLinked": 1085,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T20:17:15.983Z"
     }
   ]
 }
