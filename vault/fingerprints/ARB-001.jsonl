@@ -632,3 +632,4 @@
 {"canonicalId":"q_arb_8805e9ff-0ed","exactHash":"209959c9e53994f8ec37483a0f139aad","simhashHex":"0000000000000000","numericSig":"N:[6,6,56,56,35,24,36]|NEG:[]","tokens":[],"answerKey":"D"}
 {"canonicalId":"q_arb_9085e3ad-4f0","exactHash":"2eaf5868172675fc0d669797fa84e014","simhashHex":"e9dd8066d8afe402","numericSig":"N:[35,56,56,6,6]|NEG:[]","tokens":["dslr"],"answerKey":"A"}
 {"canonicalId":"q_arb_ce797ace-72b","exactHash":"95c7a3d0f23e38605f9aab355fd49768","simhashHex":"e098171a16e7c9d6","numericSig":"N:[]|NEG:[]","tokens":["translate_they","they_are","are_reading","reading_the","the_quran"],"answerKey":"B"}
+{"canonicalId":"q_arb_d8628a7c-198","exactHash":"0ee76d0330780f3fee8b4ce4ced6087d","simhashHex":"83031220ba72a265","numericSig":"N:[]|NEG:[]","tokens":["read_the","the_passage","passage_and","and_answer","answer_the","the_question","question_that","that_follows"],"answerKey":"C"}
