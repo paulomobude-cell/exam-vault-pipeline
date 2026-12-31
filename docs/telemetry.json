@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-31T03:11:33.307Z",
+  "updatedAt": "2026-12-31T03:26:30.229Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1371228,
-    "withAnswerKey": 1010639,
-    "keyConflicts": 84769,
+    "canonicalQuestions": 1371233,
+    "withAnswerKey": 1010644,
+    "keyConflicts": 84789,
     "missingKey": 360589,
-    "totalAppearances": 1912106,
-    "deduplicatedClonesSaved": 540878,
+    "totalAppearances": 1912604,
+    "deduplicatedClonesSaved": 541371,
     "passages": 173571,
     "diagramAssets": 8514,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 464355,
-    "WAEC": 156510,
+    "JAMB": 464500,
+    "WAEC": 156863,
     "NECO": 33653,
     "POST_UTME": 1751,
     "MMLU": 270574,
@@ -133,7 +133,7 @@
       "canonical": 16481,
       "withAnswerKey": 15663,
       "keyConflicts": 0,
-      "appearances": 32807
+      "appearances": 33160
     },
     {
       "subjectCode": "PHE",
@@ -165,10 +165,10 @@
     },
     {
       "subjectCode": "CSC",
-      "canonical": 11338,
-      "withAnswerKey": 10876,
+      "canonical": 11343,
+      "withAnswerKey": 10881,
       "keyConflicts": 0,
-      "appearances": 13582
+      "appearances": 13727
     },
     {
       "subjectCode": "IRS",
@@ -11861,13 +11861,12 @@
       "source": "public-classroom",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 292,
-      "totalHarvested": 1455,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "active",
-      "consecutiveBlocks": 2,
+      "nextPage": 368,
+      "totalHarvested": 1836,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T03:08:32.357Z"
+      "updatedAt": "2026-12-31T03:23:04.092Z"
     },
     {
       "cursorKey": "gh-code-search:jamb-sql-dump",
@@ -12133,10 +12132,10 @@
       "nextPage": 2,
       "totalHarvested": 20,
       "lastError": "code_search_http_429",
-      "status": "active",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T03:08:32.357Z"
+      "status": "blocked",
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T05:19:21.352Z",
+      "updatedAt": "2026-12-31T03:19:21.352Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:catering-craft-practice",
@@ -12531,13 +12530,13 @@
       "source": "public-classroom",
       "subjectCode": "CSC",
       "examBody": "JAMB",
-      "nextPage": 38,
-      "totalHarvested": 185,
+      "nextPage": 67,
+      "totalHarvested": 330,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "active",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T03:08:32.357Z"
+      "status": "blocked",
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T05:25:43.980Z",
+      "updatedAt": "2026-12-31T03:25:43.980Z"
     },
     {
       "cursorKey": "gh-search:OAEOFFICIAL/test.oae-web:Quizzes/data/history.json",
@@ -12599,10 +12598,10 @@
       "nextPage": 14,
       "totalHarvested": 65,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T03:15:21.881Z",
-      "updatedAt": "2026-12-31T02:45:21.881Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T03:18:32.082Z"
     },
     {
       "cursorKey": "classroom-archive:jamb-y2025:music",
@@ -12726,6 +12725,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52892091081_1",
+      "source": "all",
+      "itemsFetched": 526,
+      "newCanonical": 5,
+      "clonesLinked": 493,
+      "keyConflicts": 20,
+      "status": "continuing",
+      "timestamp": "2026-12-31T03:26:17.614Z"
+    },
     {
       "runId": "gh_52890829407_1",
       "source": "all",
@@ -12965,16 +12974,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T22:39:43.489Z"
-    },
-    {
-      "runId": "gh_52852074969_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T22:29:04.176Z"
     }
   ]
 }

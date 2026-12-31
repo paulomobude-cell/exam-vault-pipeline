@@ -11590,13 +11590,12 @@
     "source": "public-classroom",
     "subjectCode": "ACC",
     "examBody": "WAEC",
-    "nextPage": 292,
-    "totalHarvested": 1455,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "active",
-    "consecutiveBlocks": 2,
+    "nextPage": 368,
+    "totalHarvested": 1836,
+    "status": "completed",
+    "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T03:08:32.357Z"
+    "updatedAt": "2026-12-31T03:23:04.092Z"
   },
   {
     "cursorKey": "gh-code-search:jamb-sql-dump",
@@ -11862,10 +11861,10 @@
     "nextPage": 2,
     "totalHarvested": 20,
     "lastError": "code_search_http_429",
-    "status": "active",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T03:08:32.357Z"
+    "status": "blocked",
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T05:19:21.352Z",
+    "updatedAt": "2026-12-31T03:19:21.352Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:catering-craft-practice",
@@ -12260,13 +12259,13 @@
     "source": "public-classroom",
     "subjectCode": "CSC",
     "examBody": "JAMB",
-    "nextPage": 38,
-    "totalHarvested": 185,
+    "nextPage": 67,
+    "totalHarvested": 330,
     "lastError": "myschool_api_waf_or_network_block",
-    "status": "active",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T03:08:32.357Z"
+    "status": "blocked",
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T05:25:43.980Z",
+    "updatedAt": "2026-12-31T03:25:43.980Z"
   },
   {
     "cursorKey": "gh-search:OAEOFFICIAL/test.oae-web:Quizzes/data/history.json",
@@ -12328,10 +12327,10 @@
     "nextPage": 14,
     "totalHarvested": 65,
     "lastError": "myschool_api_waf_or_network_block",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T03:15:21.881Z",
-    "updatedAt": "2026-12-31T02:45:21.881Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T03:18:32.082Z"
   },
   {
     "cursorKey": "classroom-archive:jamb-y2025:music",
