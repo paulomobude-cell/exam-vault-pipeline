@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T16:04:00.958Z",
+  "updatedAt": "2026-12-31T16:14:50.868Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1393076,
-    "withAnswerKey": 1034123,
-    "keyConflicts": 24458,
+    "canonicalQuestions": 1393082,
+    "withAnswerKey": 1034129,
+    "keyConflicts": 19918,
     "missingKey": 358953,
-    "totalAppearances": 1976229,
-    "deduplicatedClonesSaved": 583153,
+    "totalAppearances": 1976259,
+    "deduplicatedClonesSaved": 583177,
     "passages": 173772,
     "diagramAssets": 9570,
     "sqlBatchFiles": 375
   },
   "byExamBody": {
-    "JAMB": 499511,
+    "JAMB": 499541,
     "WAEC": 182900,
     "NECO": 35948,
     "POST_UTME": 1748,
@@ -40,10 +40,10 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 402786,
-      "withAnswerKey": 228881,
+      "canonical": 402789,
+      "withAnswerKey": 228884,
       "keyConflicts": 0,
-      "appearances": 507078
+      "appearances": 507088
     },
     {
       "subjectCode": "BIO",
@@ -82,10 +82,10 @@
     },
     {
       "subjectCode": "GOV",
-      "canonical": 45150,
-      "withAnswerKey": 42429,
+      "canonical": 45153,
+      "withAnswerKey": 42432,
       "keyConflicts": 0,
-      "appearances": 85731
+      "appearances": 85751
     },
     {
       "subjectCode": "ECO",
@@ -11801,10 +11801,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T14:13:46.576Z"
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T16:43:57.641Z",
+      "updatedAt": "2026-12-31T16:13:57.641Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:literature-in-english",
@@ -31310,13 +31310,13 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T16:13:56.435Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:english:1980",
@@ -32103,26 +32103,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T16:13:57.470Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:government:1979",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T16:13:57.467Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:government:1980",
@@ -55696,6 +55696,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52996607282_1",
+      "source": "all",
+      "itemsFetched": 30,
+      "newCanonical": 6,
+      "clonesLinked": 24,
+      "keyConflicts": 18,
+      "status": "continuing",
+      "timestamp": "2026-12-31T16:14:37.616Z"
+    },
+    {
       "runId": "gh_52994887318_1",
       "source": "all",
       "itemsFetched": 0,
@@ -55934,16 +55944,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-31T07:32:23.640Z"
-    },
-    {
-      "runId": "gh_52922169078_1",
-      "source": "all",
-      "itemsFetched": 0,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-31T07:23:41.756Z"
     }
   ]
 }

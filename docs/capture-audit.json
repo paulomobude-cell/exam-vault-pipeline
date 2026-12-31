@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-31T16:03:48.290Z",
-  "totalCanonicalQuestions": 1393076,
-  "captureVerified": 1376504,
+  "auditedAt": "2026-12-31T16:14:37.605Z",
+  "totalCanonicalQuestions": 1393082,
+  "captureVerified": 1376510,
   "missingDiagram": 2594,
   "missingPassage": 521,
   "ocrCorrupted": 12646,
@@ -9,8 +9,8 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "total": 402786,
-      "captureVerified": 401248,
+      "total": 402789,
+      "captureVerified": 401251,
       "missingDiagram": 40,
       "missingPassage": 446,
       "ocrCorrupted": 626,
@@ -63,8 +63,8 @@
     },
     {
       "subjectCode": "GOV",
-      "total": 45150,
-      "captureVerified": 43070,
+      "total": 45153,
+      "captureVerified": 43073,
       "missingDiagram": 3,
       "missingPassage": 2,
       "ocrCorrupted": 2075,

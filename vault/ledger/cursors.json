@@ -11529,10 +11529,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "active",
-    "consecutiveBlocks": 0,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T14:13:46.576Z"
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T16:43:57.641Z",
+    "updatedAt": "2026-12-31T16:13:57.641Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:literature-in-english",
@@ -31038,13 +31038,13 @@
     "source": "ng-qbanks",
     "subjectCode": "ENG",
     "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "status": "active",
+    "nextPage": 2,
+    "totalHarvested": 10,
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
     "zeroYieldPages": 0,
-    "updatedAt": "2026-12-31T09:03:08.417Z"
+    "updatedAt": "2026-12-31T16:13:56.435Z"
   },
   {
     "cursorKey": "ngq:skolra:jamb:english:1980",
@@ -31831,26 +31831,26 @@
     "source": "ng-qbanks",
     "subjectCode": "GOV",
     "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "status": "active",
+    "nextPage": 2,
+    "totalHarvested": 10,
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
     "zeroYieldPages": 0,
-    "updatedAt": "2026-12-31T09:03:08.417Z"
+    "updatedAt": "2026-12-31T16:13:57.470Z"
   },
   {
     "cursorKey": "ngq:skolra:jamb:government:1979",
     "source": "ng-qbanks",
     "subjectCode": "GOV",
     "examBody": "JAMB",
-    "nextPage": 1,
-    "totalHarvested": 0,
-    "status": "active",
+    "nextPage": 2,
+    "totalHarvested": 10,
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
     "zeroYieldPages": 0,
-    "updatedAt": "2026-12-31T09:03:08.417Z"
+    "updatedAt": "2026-12-31T16:13:57.467Z"
   },
   {
     "cursorKey": "ngq:skolra:jamb:government:1980",
