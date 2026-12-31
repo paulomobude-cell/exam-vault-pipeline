@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T05:02:09.763Z",
+  "updatedAt": "2026-12-31T05:17:04.729Z",
   "cleanRevision": "3.8.0-clean-diagrams-phy",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 1,
+  "userAgentIndex": 2,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
@@ -28,5 +28,5 @@
     "myschoolgist",
     "assure"
   ],
-  "lastTuningAction": "Unlocked 2 cooled-down cursor(s) & rotated UA to #1. | Updated priority queue to [inbox -> github-datasets -> public-classroom -> huggingface-datasets -> global-exams -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> schoolngr -> wp-portals -> passnownow -> myschoolgist -> assure]."
+  "lastTuningAction": "Unlocked 2 cooled-down cursor(s) & rotated UA to #2."
 }
