@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T04:29:35.827Z",
+  "updatedAt": "2026-12-31T04:39:15.090Z",
   "cleanRevision": "3.8.0-clean-diagrams-phy",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 3,
+  "userAgentIndex": 0,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
@@ -24,9 +24,9 @@
     "acadmate-ng",
     "schoolngr",
     "wp-portals",
-    "passnownow",
     "myschoolgist",
-    "assure"
+    "assure",
+    "passnownow"
   ],
-  "lastTuningAction": "Hunted 6 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans). | Unlocked 1 cooled-down cursor(s) & rotated UA to #3."
+  "lastTuningAction": "Hunted 15 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode). | Unlocked 8 cooled-down cursor(s) & rotated UA to #0. | Updated priority queue to [inbox -> github-datasets -> public-classroom -> huggingface-datasets -> global-exams -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> schoolngr -> wp-portals -> myschoolgist -> assure -> passnownow]."
 }
