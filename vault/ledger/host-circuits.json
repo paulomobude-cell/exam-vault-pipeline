@@ -13,7 +13,7 @@
     "consecutiveWafBlocks": 0,
     "totalWafBlocks": 12,
     "openUntilEpochMs": 0,
-    "updatedAt": "2026-12-31T01:05:15.354Z",
+    "updatedAt": "2026-12-31T01:18:15.488Z",
     "lastStatus": 200,
     "lastReason": "ok"
   },
@@ -30,7 +30,7 @@
     "consecutiveWafBlocks": 0,
     "totalWafBlocks": 0,
     "openUntilEpochMs": 0,
-    "updatedAt": "2026-12-30T11:16:28.533Z",
+    "updatedAt": "2026-12-31T01:21:34.504Z",
     "lastStatus": 200,
     "lastReason": "ok"
   },
@@ -39,7 +39,7 @@
     "consecutiveWafBlocks": 0,
     "totalWafBlocks": 0,
     "openUntilEpochMs": 0,
-    "updatedAt": "2026-12-31T01:04:53.388Z",
+    "updatedAt": "2026-12-31T01:14:15.763Z",
     "lastStatus": 200,
     "lastReason": "ok"
   }

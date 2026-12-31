@@ -1,24 +1,24 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-31T01:06:41.568Z`
+* **Last Heartbeat:** `2026-12-31T01:22:06.178Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **1,370,892** |
-| **Questions with Published Answer Key** | **1,010,395** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,910,547** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **539,655** |
+| **Unique Canonical Questions (`vault/questions/`)** | **1,370,925** |
+| **Questions with Published Answer Key** | **1,010,428** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,910,831** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **539,906** |
 | **Shared Passages (`vault/passages/`)** | **173,571** |
-| **Downloaded WebP Diagrams (`vault/assets/`)** | **8,494** |
+| **Downloaded WebP Diagrams (`vault/assets/`)** | **8,495** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **368** |
 
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME | BECE | RACE | MMLU | NEET | GMAT-GRE | USMLE | SAT | SCIENCEQA | LSAT | ARC | OLYMPIAD | SCIQ | JUPEB | JEE | IJMB | A-LEVEL | AP |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 462,891 | 156,447 | 33,621 | 1,751 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
+| 463,112 | 156,510 | 33,621 | 1,751 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
@@ -29,13 +29,13 @@
 | **ISC** | 105,338 | 103,491 | 157,291 |
 | **CHM** | 73,812 | 48,665 | 102,049 |
 | **PHY** | 58,694 | 35,815 | 84,150 |
-| **GOV** | 44,409 | 41,596 | 80,802 |
-| **ECO** | 26,034 | 24,040 | 55,505 |
+| **GOV** | 44,412 | 41,599 | 80,913 |
+| **ECO** | 26,037 | 24,043 | 55,585 |
 | **CRS** | 21,485 | 19,725 | 52,837 |
 | **GEO** | 18,490 | 16,413 | 44,274 |
 | **SOC** | 34,525 | 33,167 | 39,542 |
-| **COM** | 19,105 | 16,467 | 39,350 |
-| **LIT** | 18,232 | 16,119 | 36,432 |
+| **COM** | 19,105 | 16,467 | 39,413 |
+| **LIT** | 18,259 | 16,146 | 36,462 |
 | **ACC** | 16,478 | 15,660 | 32,742 |
 | **PHE** | 21,168 | 20,788 | 25,290 |
 | **HIS** | 12,057 | 12,006 | 21,609 |

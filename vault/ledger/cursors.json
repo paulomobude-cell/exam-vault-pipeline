@@ -457,9 +457,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T01:12:09.621Z",
-    "updatedAt": "2026-12-30T17:12:09.621Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T09:20:40.564Z",
+    "updatedAt": "2026-12-31T01:20:40.564Z"
   },
   {
     "cursorKey": "assure:neco",
@@ -469,9 +469,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T01:12:33.916Z",
-    "updatedAt": "2026-12-30T17:12:33.916Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T09:21:34.516Z",
+    "updatedAt": "2026-12-31T01:21:34.516Z"
   },
   {
     "cursorKey": "assure:jamb",
@@ -553,9 +553,9 @@
     "nextPage": 2,
     "totalHarvested": 0,
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T01:11:02.198Z",
-    "updatedAt": "2026-12-30T17:11:02.198Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T09:19:13.582Z",
+    "updatedAt": "2026-12-31T01:19:13.582Z"
   },
   {
     "cursorKey": "myschoolgist:jamb-questions",
@@ -565,9 +565,9 @@
     "nextPage": 2,
     "totalHarvested": 0,
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T01:11:30.042Z",
-    "updatedAt": "2026-12-30T17:11:30.042Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T09:19:49.515Z",
+    "updatedAt": "2026-12-31T01:19:49.515Z"
   },
   {
     "cursorKey": "myschoolgist:waec-questions",
@@ -577,9 +577,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T01:12:01.011Z",
-    "updatedAt": "2026-12-30T17:12:01.011Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T09:20:35.973Z",
+    "updatedAt": "2026-12-31T01:20:35.973Z"
   },
   {
     "cursorKey": "gh-tree:sam-oye-json:__ALL__",
@@ -11641,11 +11641,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+    "lastError": "cdx_http_503",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T01:04:03.447Z",
-    "updatedAt": "2026-12-30T23:04:03.447Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T09:14:21.096Z",
+    "updatedAt": "2026-12-31T01:14:21.096Z"
   },
   {
     "cursorKey": "wayback:assure-ng",
@@ -11824,13 +11824,12 @@
     "source": "public-classroom",
     "subjectCode": "COM",
     "examBody": "WAEC",
-    "nextPage": 17,
-    "totalHarvested": 80,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "active",
-    "consecutiveBlocks": 2,
+    "nextPage": 35,
+    "totalHarvested": 173,
+    "status": "completed",
+    "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T01:04:00.092Z"
+    "updatedAt": "2026-12-31T01:16:27.773Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:yoruba",
@@ -12097,5 +12096,55 @@
     "totalHarvested": 84,
     "status": "completed",
     "updatedAt": "2026-12-31T00:54:38.732Z"
+  },
+  {
+    "cursorKey": "gh-code-search:nabteb-question-options",
+    "source": "github-datasets",
+    "subjectCode": "MULTI",
+    "examBody": "MULTI",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T01:44:11.865Z",
+    "updatedAt": "2026-12-31T01:14:11.865Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:economics",
+    "source": "public-classroom",
+    "subjectCode": "ECO",
+    "examBody": "JAMB",
+    "nextPage": 16,
+    "totalHarvested": 80,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T01:16:53.624Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:government",
+    "source": "public-classroom",
+    "subjectCode": "GOV",
+    "examBody": "JAMB",
+    "nextPage": 23,
+    "totalHarvested": 111,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T01:17:28.131Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:literature-in-english",
+    "source": "public-classroom",
+    "subjectCode": "LIT",
+    "examBody": "JAMB",
+    "nextPage": 7,
+    "totalHarvested": 30,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T01:48:31.737Z",
+    "updatedAt": "2026-12-31T01:18:31.737Z"
   }
 ]

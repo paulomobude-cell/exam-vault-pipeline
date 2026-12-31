@@ -1,8 +1,8 @@
 {
-  "auditedAt": "2026-12-31T01:06:33.037Z",
-  "totalCanonicalQuestions": 1370892,
-  "captureVerified": 1354933,
-  "missingDiagram": 2510,
+  "auditedAt": "2026-12-31T01:21:57.683Z",
+  "totalCanonicalQuestions": 1370925,
+  "captureVerified": 1354967,
+  "missingDiagram": 2509,
   "missingPassage": 281,
   "ocrCorrupted": 12585,
   "incompleteOptions": 583,
@@ -63,8 +63,8 @@
     },
     {
       "subjectCode": "GOV",
-      "total": 44409,
-      "captureVerified": 42329,
+      "total": 44412,
+      "captureVerified": 42332,
       "missingDiagram": 3,
       "missingPassage": 2,
       "ocrCorrupted": 2075,
@@ -81,9 +81,9 @@
     },
     {
       "subjectCode": "ECO",
-      "total": 26034,
-      "captureVerified": 25509,
-      "missingDiagram": 116,
+      "total": 26037,
+      "captureVerified": 25513,
+      "missingDiagram": 115,
       "missingPassage": 0,
       "ocrCorrupted": 406,
       "incompleteOptions": 3
@@ -126,8 +126,8 @@
     },
     {
       "subjectCode": "LIT",
-      "total": 18232,
-      "captureVerified": 18078,
+      "total": 18259,
+      "captureVerified": 18105,
       "missingDiagram": 95,
       "missingPassage": 49,
       "ocrCorrupted": 4,
