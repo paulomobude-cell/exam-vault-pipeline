@@ -9556,11 +9556,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "replay_rate_limited",
-    "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T16:29:21.838Z",
-    "updatedAt": "2026-12-31T14:29:21.838Z"
+    "lastError": "cdx_error:TypeError: fetch failed",
+    "status": "asn_quarantined",
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2027-01-01T16:32:39.531Z",
+    "updatedAt": "2026-12-31T16:32:39.531Z"
   },
   {
     "cursorKey": "classroom-archive:neco:hausa",
@@ -11011,10 +11011,10 @@
     "nextPage": 2,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T16:29:06.494Z",
-    "updatedAt": "2026-12-31T14:29:06.494Z"
+    "status": "asn_quarantined",
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2027-01-01T16:32:36.571Z",
+    "updatedAt": "2026-12-31T16:32:36.571Z"
   },
   {
     "cursorKey": "classroom-archive:waec-theory:commerce",
