@@ -45,7 +45,7 @@ async function main() {
 
   if (cleanStats.ran) {
     changes.push(
-      `Sanitized v3.8 (${cleanStats.reroutedBioToPhy} BIO->PHY rerouted, -${cleanStats.purgedQuestions} blank-option/incomplete Qs, +${cleanStats.diagramsLinked} WebP diagrams, ${cleanStats.sqlBatchesRebuilt} SQL batches).`
+      `Sanitized (${cleanStats.reroutedBioToPhy} BIO->PHY rerouted, -${cleanStats.purgedQuestions} invalid Qs, ${cleanStats.ngqQuestionsCleaned} ngq Qs cleaned, ${cleanStats.ngqAnswersBackfilled} answer keys backfilled, ${cleanStats.refreshedFingerprints} fingerprints refreshed, +${cleanStats.diagramsLinked} WebP diagrams, ${cleanStats.sqlBatchesRebuilt} SQL batches).`
     );
   }
 
