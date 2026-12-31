@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T15:53:36.999Z",
+  "updatedAt": "2026-12-31T16:02:45.355Z",
   "cleanRevision": "3.8.1-ngq-clean",
   "alocpackRepairRev": "1",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 3,
+  "userAgentIndex": 0,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
@@ -30,5 +30,5 @@
     "myschoolgist",
     "assure"
   ],
-  "lastTuningAction": "Hunted 9 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode,proxyscrape-v4). | Unlocked 4 cooled-down cursor(s) & rotated UA to #3. | Updated priority queue to [inbox -> ng-qbanks -> github-datasets -> public-classroom -> huggingface-datasets -> global-exams -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> schoolngr -> wp-portals -> passnownow -> myschoolgist -> assure]."
+  "lastTuningAction": "Unlocked 15 cooled-down cursor(s) & rotated UA to #0."
 }

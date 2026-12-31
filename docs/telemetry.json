@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:54:32.725Z",
+  "updatedAt": "2026-12-31T16:04:00.958Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
@@ -995,8 +995,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "wayback:myschool-mth",
@@ -1009,9 +1009,9 @@
       "gapStrikes": 0,
       "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T15:54:47.856Z",
-      "updatedAt": "2026-12-31T15:24:47.856Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T18:03:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.023Z"
     },
     {
       "cursorKey": "wayback:myschool-chm",
@@ -1040,8 +1040,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 4,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "gh:ThinkRight:jamb-insider",
@@ -8637,8 +8637,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 0,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "classroom-api-v2:hausa:full",
@@ -10556,8 +10556,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 0,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "gh-code-search:ssce-question-options",
@@ -10568,9 +10568,9 @@
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T15:54:24.520Z",
-      "updatedAt": "2026-12-31T15:24:24.520Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T18:02:51.607Z",
+      "updatedAt": "2026-12-31T16:02:51.607Z"
     },
     {
       "cursorKey": "classroom-archive:neco:government",
@@ -10644,8 +10644,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "gh-code-search:neco-question-options",
@@ -10672,8 +10672,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "classroom-archive:neco:agricultural-science",
@@ -11083,8 +11083,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "gh-code-search:wassce-question-options",
@@ -11312,8 +11312,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "classroom-archive:waec-theory:accounts-principles-of-accounts",
@@ -11352,8 +11352,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "classroom-archive:waec-theory:christian-religious-knowledge-crk",
@@ -11391,8 +11391,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 0,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "classroom-archive:waec-theory:geography",
@@ -11778,8 +11778,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 0,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:government",
@@ -11912,8 +11912,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "wayback:assure-ng",
@@ -11927,8 +11927,8 @@
       "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
       "consecutiveBlocks": 0,
-      "nextRetryAfter": "2026-12-31T15:54:47.855Z",
-      "updatedAt": "2026-12-31T15:24:47.877Z"
+      "nextRetryAfter": "2026-12-31T16:33:14.023Z",
+      "updatedAt": "2026-12-31T16:03:14.059Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:christian-religious-knowledge-crk",
@@ -55696,6 +55696,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52994887318_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-31T16:03:48.302Z"
+    },
+    {
       "runId": "gh_52993533029_1",
       "source": "all",
       "itemsFetched": 0,
@@ -55934,16 +55944,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-31T07:23:41.756Z"
-    },
-    {
-      "runId": "gh_52920393243_1",
-      "source": "all",
-      "itemsFetched": 10,
-      "newCanonical": 0,
-      "clonesLinked": 0,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-31T07:15:34.050Z"
     }
   ]
 }
