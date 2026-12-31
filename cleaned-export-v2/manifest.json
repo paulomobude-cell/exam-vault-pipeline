@@ -19,14 +19,14 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 67404,
-    "remainingToLabelObj": 94042,
-    "wrongSubjectFlags": 2259,
+    "manuallyLabeledObj": 81974,
+    "remainingToLabelObj": 79472,
+    "wrongSubjectFlags": 2500,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 67501,
-    "remainingToLabelTotal": 101689,
-    "crossSubjectRehomed": 1614
+    "manuallyLabeledTotal": 82071,
+    "remainingToLabelTotal": 87119,
+    "crossSubjectRehomed": 1628
   },
   "subjects": [
     {
@@ -72,12 +72,12 @@
         "batches/PHY-batch-009.json"
       ],
       "brokenQuarantined": 134,
-      "manuallyLabeledObj": 2096,
-      "remainingToLabelObj": 14570,
+      "manuallyLabeledObj": 16666,
+      "remainingToLabelObj": 0,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 780,
-      "manuallyLabeledTotal": 2096,
-      "remainingToLabelTotal": 15350
+      "manuallyLabeledTotal": 16666,
+      "remainingToLabelTotal": 780
     },
     {
       "subjectCode": "MTH",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T10:02:21.522347+00:00"
+  "updatedAt": "2026-12-31T10:03:41.116362+00:00"
 }

@@ -15099,11 +15099,361 @@
     "stemPreview": "Herbert Macaulay is considered as the founder of Nigerian Nationalism. He was a Nigerian nationalist, politician, engineer, architect, journ"
   },
   {
+    "id": "q_phy_0091cea5-576",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a previous question that is not present",
+    "stemPreview": "In the question above, the speed of sound is"
+  },
+  {
+    "id": "q_phy_02655dea-26a",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to transistor diagrams that are not present",
+    "stemPreview": "Which of the following diagrams represents correctly an n-p-n transistor? i. ii. iii."
+  },
+  {
+    "id": "q_phy_0491511b-ef6",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "The r.m.s. current in the circuit shown is"
+  },
+  {
+    "id": "q_phy_04bc2e18-350",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows four electromagnetic radiations with their wavelengths. Which is used to cook food?"
+  },
+  {
+    "id": "q_phy_05e56c79-f36",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is not present",
+    "stemPreview": "In the question above, the displacement of the image of the coin is"
+  },
+  {
+    "id": "q_phy_063c84a9-cb9",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a block diagram/data that is not present",
+    "stemPreview": "For the block above, the component of the weight perpendicular to the slope is"
+  },
+  {
+    "id": "q_phy_0a8c1dc4-bdf",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the previous question, which is missing",
+    "stemPreview": "In the question above, if the box slides with $\\mu_{k} = 0.5$, its acceleration is ($g = 10\\text{ m s}^{-2}$)"
+  },
+  {
+    "id": "q_phy_0c21aa95-d2a",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a previous question that is not present",
+    "stemPreview": "In the question above, the distance travelled is"
+  },
+  {
+    "id": "q_phy_0cb4e2ee-ce5",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a heating curve that is not present",
+    "stemPreview": "In the heating curve shown, the section labelled D represents"
+  },
+  {
+    "id": "q_phy_0d216c17-092",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem incomplete; object height is missing",
+    "stemPreview": "The magnification of a lens is 4. If the height of an object.\nwhat is the height of image?"
+  },
+  {
+    "id": "q_phy_0d626a21-30b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph shows the e.m.f. from an a.c. generator. Its peak value and frequency are"
+  },
+  {
+    "id": "q_phy_0e7e10f0-85e",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: thermal conductivity of the vessel material is not given",
+    "stemPreview": "If 1.2 x 10⁶J of heat energy is given off in 1 sec from a vessel maintained at a temperature gradient of 30Km⁻¹, the surface area of the ves"
+  },
+  {
+    "id": "q_phy_0fac7fe3-370",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: the wave equation omits the x/spatial term, so the value of x cannot be determined",
+    "stemPreview": "A progressive wave equation is represented by y = a sin (150 πt - πt/4). if the phase difference of a progressive wave is 45o, the value of "
+  },
+  {
+    "id": "q_phy_1066f619-bdd",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit in the same question that is not present",
+    "stemPreview": "In the same circuit, the current in the $3\\ \\Omega$ resistor is"
+  },
+  {
+    "id": "q_phy_1173cd12-43b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: elements/compounds chemistry question was in PHY.",
+    "stemPreview": "Which of the following consists of two or more different atoms chemically joined?"
+  },
+  {
+    "id": "q_phy_117f1d8b-e78",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure showing the Kainji dam energy-conversion sequence that is not present",
+    "stemPreview": "The fig above represents the main sequence of energy conversion at Kainji dam. What is the efficiency of the system?"
+  },
+  {
+    "id": "q_phy_12733255-44e",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a heating-curve diagram that is not present",
+    "stemPreview": "The diagram is the heating curve for a solid. The portion QR is the"
+  },
+  {
+    "id": "q_phy_153dd4fd-d7b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram showing the two capacitors that is not present",
+    "stemPreview": "In the circuit above, The potential across each capacitor is 100V. The total energy stored in the two capacitors is"
+  },
+  {
+    "id": "q_phy_1546cc67-9cb",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Which two-input gate has the truth table shown?"
+  },
+  {
+    "id": "q_phy_15cfb679-26d",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to diagrams (i, ii, iii) of transistor circuits that are not present",
+    "stemPreview": "Which of the following diagrams represents correctly an n-p-n transistor?\n\ni. <img src='https://www.schoolngr.com/eattachments/d7cf762068039"
+  },
+  {
+    "id": "q_phy_187dad79-7e5",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to \"the question above\", which is missing/unrelated",
+    "stemPreview": "In the question above, the resistance of the lamp filament when working normally is"
+  },
+  {
+    "id": "q_phy_19a13a9f-080",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: atoms in a table-salt molecule chemistry question was in PHY.",
+    "stemPreview": "How many atoms are contained in a molecule of table salt?"
+  },
+  {
+    "id": "q_phy_1b2ed132-6a7",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of balls on an undulating surface that is not present",
+    "stemPreview": "The diagram represents balls on an undulating surface. Which of the following options represents positions of stable equilibrium?"
+  },
+  {
+    "id": "q_phy_1bd0d330-9d7",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the charge on the 4 μF capacitor is"
+  },
+  {
+    "id": "q_phy_1cba83f9-629",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: numerical data in the stem are garbled (volume/area)",
+    "stemPreview": "A metal cube of volume $10 \\mathrm{~mm}^{3}$ is lowered into a measuring cylinder. containing water. If the Internal crosssectional area of "
+  },
+  {
+    "id": "q_phy_1cbae8fd-1af",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is not present",
+    "stemPreview": "In the question above, when the charged body is removed, the leaf"
+  },
+  {
+    "id": "q_phy_1de39ff2-ce2",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to I-V graphs that are not present",
+    "stemPreview": "Which of the current-voltage characteristics shown below is that exhibited an ohmic conductor?"
+  },
+  {
+    "id": "q_phy_1e24c1e2-13d",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: law of conservation of mass chemistry question was in PHY.",
+    "stemPreview": "What does the law of conservation of mass state in a chemical reaction?"
+  },
+  {
+    "id": "q_phy_1e8293b6-d80",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spring figure that is not present; spring constant not given",
+    "stemPreview": "For the spring above, the elastic energy stored at 5 cm extension is:"
+  },
+  {
+    "id": "q_phy_201a7b33-580",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question whose data is not present",
+    "stemPreview": "In the question above, the least pressure the block can exert is"
+  },
+  {
+    "id": "q_phy_225dc2a6-80a",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an s.v.p. graph that is not present",
+    "stemPreview": "From the s.v.p. graph shown, water would boil at about $80^\\circ\\text{C}$ if the external pressure were about"
+  },
+  {
+    "id": "q_phy_24273098-7b8",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the circuit in the previous question, which is not included",
+    "stemPreview": "In the question above, the circuit is connected to a $12\\text{ V}$ supply of negligible internal resistance. The current from the supply is"
+  },
+  {
+    "id": "q_phy_2507ac91-7ed",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: numerical value of g is missing and the barometric height is corrupted (\"73.5m Hg\")",
+    "stemPreview": "The barometric reading at a place is 73.5m Hg. Calculate the pressure at a point 30m below the surface of water contained in a reservoir at "
+  },
+  {
+    "id": "q_phy_25b056f1-292",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is not present",
+    "stemPreview": "In the question above, the acceleration of the block down the plane is"
+  },
+  {
+    "id": "q_phy_2610c50f-9aa",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a laminated-core diagram that is not present",
+    "stemPreview": "In the laminated core shown, the plane of the laminations should be"
+  },
+  {
+    "id": "q_phy_27453095-06f",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a river crossing above that is not present",
+    "stemPreview": "In the crossing above, how far downstream does the boat land?"
+  },
+  {
+    "id": "q_phy_2e31ad95-f69",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram showing the magnet and points II/III that is not present",
+    "stemPreview": "A short bar magnet is placed in earth's magnetic field, as shown above, which of the points II and III are/is possible positions of a neutra"
+  },
+  {
+    "id": "q_phy_2fd84305-e39",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of the coil in a magnetic field that is not present",
+    "stemPreview": "The end view of a coil in a magnetic field is shown. Side A carries current out of the page and side B into the page. The coil will rotate"
+  },
+  {
+    "id": "q_phy_30ac935e-65f",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the cannon in the previous question, which is not present",
+    "stemPreview": "For the cannon in the previous question, the range is:"
+  },
+  {
+    "id": "q_phy_321c938a-254",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to graphs that are not present",
+    "stemPreview": "Two identical cups containing the same volume of water at 45°C and 5°C, are left in a room at 25°C. Which of the following graphs correctly "
+  },
+  {
+    "id": "q_phy_336296cb-565",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question whose data is not present",
+    "stemPreview": "In the question above, the Earth's total field at that place is"
+  },
+  {
+    "id": "q_phy_355f1fc2-d29",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows pressure and volume readings for a gas at constant temperature. The missing volume $x$ is"
+  },
+  {
+    "id": "q_phy_35a67a04-d9e",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "Long after switching on, the p.d. across the capacitor in the circuit above is"
+  },
+  {
+    "id": "q_phy_36585652-355",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of two mirrors that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/8bdc6358557cb2b4a88ce8a67b37df98aaf26937' width='300'/>\nTwo mirrors of the same length are "
+  },
+  {
     "id": "q_phy_373bc311-968",
     "currentSubjectCode": "PHY",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem refers to \"the shell above\" but no diagram, passage, or asset is present",
     "stemPreview": "The range of the shell above (g = 10) is:"
+  },
+  {
+    "id": "q_phy_374d0487-544",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem ends mid-sentence (\"Ade connected the\")",
+    "stemPreview": "Three 4Ω resistors were connected in series by Tola, while Ade connected the"
+  },
+  {
+    "id": "q_phy_375db3fd-837",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph shows the length of a mercury thread against temperature for a thermometer. The length at $0^\\circ\\text{C}$ and the temperature wh"
+  },
+  {
+    "id": "q_phy_37fd2fc4-913",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Q-V graph that is not present",
+    "stemPreview": "From the same $Q$–$V$ graph, the energy stored at $10\\text{ V}$ is"
+  },
+  {
+    "id": "q_phy_382446e1-976",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an incomplete circuit diagram that is not present",
+    "stemPreview": "What must be connected between the points P and Q to establish a steady current through the incomplete circuit diagram illustrated above?"
+  },
+  {
+    "id": "q_phy_383b19d6-2cd",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the total charge supplied by the 10 V battery is"
+  },
+  {
+    "id": "q_phy_384f4f47-965",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "The resistors shown are connected in series. Their total resistance is"
   },
   {
     "id": "q_phy_38bf101c-637",
@@ -15113,6 +15463,146 @@
     "stemPreview": "A microwave of frequency 3 GHz has wavelength"
   },
   {
+    "id": "q_phy_39e5d2aa-e47",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: active transport biology question was in PHY.",
+    "stemPreview": "Which process involves particles moving against a concentration gradient using energy?"
+  },
+  {
+    "id": "q_phy_3a139c03-1a2",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a resistor diagram that is not present",
+    "stemPreview": "The resistors shown are connected in parallel. Their combined resistance is"
+  },
+  {
+    "id": "q_phy_3a4a8a87-f6b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "Just after the switch in the circuit shown is closed, the current in the circuit is"
+  },
+  {
+    "id": "q_phy_3b876adb-978",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data in the previous question, which is not present",
+    "stemPreview": "In the question above, the terminal p.d. of the cell is"
+  },
+  {
+    "id": "q_phy_3bed2dac-e0c",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to \"the question above\", which is missing",
+    "stemPreview": "The value found in the question above is greater than the accepted value because"
+  },
+  {
+    "id": "q_phy_3e99e336-91e",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram/data for the shown circuit that is not present",
+    "stemPreview": "The average power dissipated in the circuit shown is"
+  },
+  {
+    "id": "q_phy_3f84de6e-cb2",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a previous question/context that is not present",
+    "stemPreview": "In the question above, the time at which he hears the third echo (sound reflected from both cliffs) is"
+  },
+  {
+    "id": "q_phy_40785df4-f0a",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cooling curve graph that is not present",
+    "stemPreview": "In an experiment in which a molten substance is allowed to cool, the cooling curve above was obtained. The temperature 60<sup style='font-si"
+  },
+  {
+    "id": "q_phy_424ced6c-1dd",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to previous question that is not included",
+    "stemPreview": "In the question above, if each cell has internal resistance $0.2\\ \\Omega$, the internal resistance of the arrangement is"
+  },
+  {
+    "id": "q_phy_446982b5-ce1",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph above illustrates the motions of two cars P and Q over a period of time t. Which of the following statements about the motion of t"
+  },
+  {
+    "id": "q_phy_44797a36-a3b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a velocity-time graph that is not present",
+    "stemPreview": "From the velocity–time graph, find the total distance travelled."
+  },
+  {
+    "id": "q_phy_44f65830-d86",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cooling curve figure that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/43f40c75143370cd2f275cefe7a77f46d4f19461' width='300'/>\nIn an experiment in which molten na"
+  },
+  {
+    "id": "q_phy_4516fcc4-efa",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the previous question's data, which is not present",
+    "stemPreview": "In the question above, boy B supports"
+  },
+  {
+    "id": "q_phy_4575aac5-a79",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diode question above whose data is not present",
+    "stemPreview": "If the diode in the question above is reversed, the current is"
+  },
+  {
+    "id": "q_phy_461a1258-3f5",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data in the previous question, which is not present",
+    "stemPreview": "In the question above, the wavelength in water is about"
+  },
+  {
+    "id": "q_phy_480b300a-ad6",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a missing diagram and the horizontal force value is garbled",
+    "stemPreview": "A body of mass m = 0.5 kg is suspended by a string and pulled by a horizontal force of 1g N as shown in the 12N diagram: Calculate the tensi"
+  },
+  {
+    "id": "q_phy_48877660-16b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the stone/figure above that is not present",
+    "stemPreview": "The stone above has a mass of $75\\text{ g}$. Its density is"
+  },
+  {
+    "id": "q_phy_4d95257d-ea0",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a velocity-time graph that is not present",
+    "stemPreview": "The velocity–time graph shows a body moving from $t = 0$ to $t = 5\\text{ s}$. Find its acceleration."
+  },
+  {
+    "id": "q_phy_4d9daa34-877",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: molecule/compound chemistry question was in PHY.",
+    "stemPreview": "The smallest unit of a compound that retains its chemical properties is the?"
+  },
+  {
+    "id": "q_phy_50b8dcaf-2fa",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a J-tube diagram that is not present",
+    "stemPreview": "In the J-tube above, Y and X are on the same horizontal level and 30cm<sup style='font-size: smaller;'>3</sup> of air is trapped above Y whe"
+  },
+  {
     "id": "q_phy_549ace3b-dd0",
     "currentSubjectCode": "PHY",
     "paperType": "OBJ",
@@ -15120,11 +15610,1208 @@
     "stemPreview": "For y = 5 sin(0.1x − 20t), the wavelength is"
   },
   {
+    "id": "q_phy_554988a2-3f1",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to graphs that are not present",
+    "stemPreview": "Which of the following graphs of a charge Q against potential difference V across the capacitor is correct?"
+  },
+  {
+    "id": "q_phy_554f97ac-1d6",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a displacement-time graph that is not present",
+    "stemPreview": "From the displacement–time graph, the girl’s velocity between $t = 5\\text{ s}$ and $t = 7\\text{ s}$ is"
+  },
+  {
+    "id": "q_phy_55ae6ac1-1ae",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown (inductor of negligible resistance), the steady current some time after the switch is closed is"
+  },
+  {
+    "id": "q_phy_564ee6fb-7f1",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a previous question that is not present",
+    "stemPreview": "In the question above, the s.v.p. of water is $2.1\\text{ kPa}$ at $18^\\circ\\text{C}$ and $4.2\\text{ kPa}$ at $30^\\circ\\text{C}$. The relativ"
+  },
+  {
+    "id": "q_phy_575d05e0-071",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the potential difference across the 4 μF capacitor is"
+  },
+  {
+    "id": "q_phy_5848c099-217",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a same resonance-tube experiment above whose data is not present",
+    "stemPreview": "In the same resonance-tube experiment, the end correction is"
+  },
+  {
+    "id": "q_phy_585d7c6c-118",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a missing figure and the stated height (10cm) is inconsistent with the diagram/options",
+    "stemPreview": "A 50kg block is dropped from a point 10cm above as shown in the fig above. if the force constant of the spring is 4.0 x 104Nm-1, find the ma"
+  },
+  {
+    "id": "q_phy_588ce643-45f",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to \"the question above\", which is missing",
+    "stemPreview": "In the question above, with a supply of $50\\text{ V}$ r.m.s., the r.m.s. current is"
+  },
+  {
+    "id": "q_phy_5a9f32c2-6fa",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to force-extension graph that is not present",
+    "stemPreview": "The graph shows how the force on a spring varies with its extension. Calculate the work done in stretching the spring by 5 cm."
+  },
+  {
+    "id": "q_phy_5ae749ad-3fb",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: options refer to statements I, II, III and IV that are not present",
+    "stemPreview": "Which statements about Brownian motion are correct?"
+  },
+  {
+    "id": "q_phy_5b19292d-533",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: volume of a cylinder mensuration question was in PHY.",
+    "stemPreview": "The volume of a cylinder of radius $7\\text{ cm}$ and height $10\\text{ cm}$ is ($\\pi = \\frac{22}{7}$)"
+  },
+  {
+    "id": "q_phy_5b41715b-a9e",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: final mass value is misprinted/missing a digit so the data do not match the options",
+    "stemPreview": "In a thermonuclear reaction, the total initial mass is 5.02 x 10-27kg and the total final mass is 0.01 x 10-27kg. The energy released in the"
+  },
+  {
+    "id": "q_phy_5bd9f67b-8a0",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: exponents for the volume, water density and g are missing/corrupted in the stem",
+    "stemPreview": "A body of mass 3kg and volume 4 × 10 <g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,363) scale(0.707)\"><g><use href=\"#mjg-TEX-N"
+  },
+  {
+    "id": "q_phy_5ec9fbf4-cfb",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is not present",
+    "stemPreview": "In the question above, the potential at the surface of the sphere is"
+  },
+  {
+    "id": "q_phy_5f85e7a7-01b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data in the previous question, which is not present",
+    "stemPreview": "In the question above, at ₦50 per kWh, the monthly cost is"
+  },
+  {
+    "id": "q_phy_6056eca6-fac",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Q-V graph that is not present",
+    "stemPreview": "From the $Q$–$V$ graph shown, the capacitance of the capacitor is"
+  },
+  {
+    "id": "q_phy_60f2733e-709",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram that is not present",
+    "stemPreview": "In the solenoid shown, ends P and Q are the left and right ends, and X and Y are points above and below the middle of the coil. If current f"
+  },
+  {
+    "id": "q_phy_635312f5-b23",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a missing J-tube diagram needed for the pressure setup",
+    "stemPreview": "In the J-tube above, Y and X are on the same horizontal level and 30cm3 of air is trapped above Y when the atmospheric pressure is 75cm Hg, "
+  },
+  {
+    "id": "q_phy_644135c0-26b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure that is not present",
+    "stemPreview": "The figure shows 4 forces 3N, 10N, 3√3N and 6N acting on a particle P. The resultant of the four forces is"
+  },
+  {
+    "id": "q_phy_657efd84-52b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the total current drawn from the 12 V cell is"
+  },
+  {
+    "id": "q_phy_6633f4b1-091",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the total power dissipated in the two resistors is"
+  },
+  {
     "id": "q_phy_66b534df-9ad",
     "currentSubjectCode": "PHY",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: weight of a 5 kg object is 50 N using g = 10 m/s2 (A) or 49 N using g = 9.8 m/s2 (C); both defensible",
     "stemPreview": "What is the weight of a 5 kg object on Earth?"
+  },
+  {
+    "id": "q_phy_679dae66-9af",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cooling curve graph that is not present",
+    "stemPreview": "From the cooling curve shown, the temperature of the surroundings is about"
+  },
+  {
+    "id": "q_phy_67b44b0b-fd6",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a force diagram that is not present",
+    "stemPreview": "In a system in equilibrium with forces at point O, if S is 8N, what is the magnitude of force OT?"
+  },
+  {
+    "id": "q_phy_6a90b5d5-7b0",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a missing circuit diagram showing resistor and voltmeter connections",
+    "stemPreview": "Four resistors R1, R2, R3 and R4 are connected in series as shown above, V1, V2, V3 are voltmeters connected as indicated above. Which of th"
+  },
+  {
+    "id": "q_phy_6ad1fcc6-bca",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a displacement-time graph that is not present",
+    "stemPreview": "The displacement–time graph shows a girl’s journey. What is her speed during the first $2\\text{ s}$?"
+  },
+  {
+    "id": "q_phy_6c6a8398-4dc",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a previous question that is not present",
+    "stemPreview": "In the question above, the reaction at $A$ is"
+  },
+  {
+    "id": "q_phy_6c88882e-f13",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to previous case whose data are not present",
+    "stemPreview": "For the stone in the previous case, the horizontal distance travelled before hitting the ground is:"
+  },
+  {
+    "id": "q_phy_6e0c6254-007",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit diagram, the battery has e.m.f. 2 V and internal resistance 1 Ω. The values of V₁ and V₂ are respectively"
+  },
+  {
+    "id": "q_phy_6f7fa879-128",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to previous question that is not included",
+    "stemPreview": "In the question above, how many $0.01\\text{ m}^3$ balloons at $1 \\times 10^5\\text{ Pa}$ can be filled from the cylinder?"
+  },
+  {
+    "id": "q_phy_706696d4-4b2",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the block/figure above that is not present",
+    "stemPreview": "For the block above, the normal reaction of the plane is"
+  },
+  {
+    "id": "q_phy_70926df2-9c8",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph shows load against extension for a wire. Hooke's law is obeyed"
+  },
+  {
+    "id": "q_phy_7204871f-1de",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data in the previous question, which is not present",
+    "stemPreview": "In the question above, the power wasted in the cable is"
+  },
+  {
+    "id": "q_phy_721a8696-21a",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a previous question that is not present",
+    "stemPreview": "In the question above, the stopping distance is"
+  },
+  {
+    "id": "q_phy_74c8f303-355",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: answer options are diagrams that are not present",
+    "stemPreview": "Which of the following diagrams correctly illustrates the passage of white light through a triangular glass prism?"
+  },
+  {
+    "id": "q_phy_76303041-a8f",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: statement III is truncated/incomplete",
+    "stemPreview": "Which of the following statements is/are correct? I. Pure water freezes at 0<sup style='font-size: smaller;'>o</sup>C under normal pressure "
+  },
+  {
+    "id": "q_phy_7637ddf4-dbf",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of sound speeds that is not present",
+    "stemPreview": "The table shows the speed of sound in four media. Which medium is most likely to be a gas?"
+  },
+  {
+    "id": "q_phy_7751a170-c06",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure showing three forces in equilibrium that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/3c6bdfed5c587baf1688c96dd54913e36215ac43' width='300'/>\nConsider the three forces acting at"
+  },
+  {
+    "id": "q_phy_79e4856b-2b5",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the previous question's data, which is not present",
+    "stemPreview": "In the question above, the efficiency is"
+  },
+  {
+    "id": "q_phy_7a11a27f-786",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph shows the number of undecayed nuclei against time for a radioactive sample. The half-life is"
+  },
+  {
+    "id": "q_phy_7acf94cb-6af",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to \"the question above\" which is not present",
+    "stemPreview": "In the question above, if the power were transmitted at $1\\text{ kV}$, the loss would be"
+  },
+  {
+    "id": "q_phy_7efb4cc2-46b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph shows an alternating current. Its peak value and frequency are"
+  },
+  {
+    "id": "q_phy_7f32c11d-a72",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the preceding question/data that are not present",
+    "stemPreview": "In the question above, on a $230\\text{ V}$ supply, the total current is about"
+  },
+  {
+    "id": "q_phy_806baf48-1a5",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a previous question that is not present",
+    "stemPreview": "In the question above, the magnification is"
+  },
+  {
+    "id": "q_phy_80a80216-853",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of voltages that is not present",
+    "stemPreview": "For the voltages shown, the phase angle between the supply voltage and the current is about"
+  },
+  {
+    "id": "q_phy_8211db8e-a4c",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: example of an element chemistry question was in PHY.",
+    "stemPreview": "Which of the following is an example of an element?"
+  },
+  {
+    "id": "q_phy_82271606-e00",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a velocity-time graph that is not present",
+    "stemPreview": "[image]\nFrom the velocity-time graph shown above, which of the following quantities CANNOT be determined?"
+  },
+  {
+    "id": "q_phy_829ecc55-7cd",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: the ground-level energy value is missing from the stem",
+    "stemPreview": "An electron in a hydrogen atom makes a transition from the ground level to the third level. If the energy at the ground level,calculate the "
+  },
+  {
+    "id": "q_phy_83724e36-a95",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure/graph that is not present",
+    "stemPreview": "The figure shows a plot of angles of deviation through a glass prism when light is incident at θ degrees on the prism. The incident angle th"
+  },
+  {
+    "id": "q_phy_8627c522-5a6",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a velocity-time graph that is not present",
+    "stemPreview": "The velocity–time graph shows the motion of a car. What is its acceleration in the first $4\\text{ s}$?"
+  },
+  {
+    "id": "q_phy_862c6628-2be",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a heating curve diagram that is not present",
+    "stemPreview": "In the heating curve shown for a substance heated at a constant rate, the section labelled B represents"
+  },
+  {
+    "id": "q_phy_863ef6cc-c1d",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: fractional distillation of crude oil chemistry question was in PHY.",
+    "stemPreview": "Crude oil is separated into petrol, kerosene and diesel by"
+  },
+  {
+    "id": "q_phy_87460cb6-ba0",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the energy stored in the inductor in the steady state is"
+  },
+  {
+    "id": "q_phy_8827b451-87f",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a solenoid diagram that is not present",
+    "stemPreview": "The red arrows show the current in the front windings of the solenoid. End B of the solenoid is a"
+  },
+  {
+    "id": "q_phy_8eea9bd9-1c9",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to circuit diagrams that are not present",
+    "stemPreview": "Two similar cells are used to light two similar lamps as illustrated in the diagrams above. Inwhich of the circuit diagrams are the lamps br"
+  },
+  {
+    "id": "q_phy_8f6cd2cf-769",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a truth table that is not present",
+    "stemPreview": "Identify the two-input gate whose truth table is shown."
+  },
+  {
+    "id": "q_phy_908c029d-91d",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the stone in the previous question, which is not present",
+    "stemPreview": "In the question above, the relative density of the stone is"
+  },
+  {
+    "id": "q_phy_950a243f-028",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: definition of an element chemistry question was in PHY.",
+    "stemPreview": "A substance made up of only one type of atom is called a(n)?"
+  },
+  {
+    "id": "q_phy_952ba8bf-496",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to previous question that is not included",
+    "stemPreview": "In the question above, if the spring constant of the hairsprings is $1 \\times 10^{-6}\\text{ N m rad}^{-1}$, the deflection is"
+  },
+  {
+    "id": "q_phy_96c63ad1-642",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "The power factor of the circuit shown is"
+  },
+  {
+    "id": "q_phy_9779ffed-8e8",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to circuit diagram that is not present",
+    "stemPreview": "Three 2-&micro;F capacitors are arranged as seen in the circuit above . The effective capacitance between E and F is"
+  },
+  {
+    "id": "q_phy_97d7486a-1dc",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a velocity-time graph that is not present",
+    "stemPreview": "From the velocity–time graph, find the deceleration in the last $4\\text{ s}$."
+  },
+  {
+    "id": "q_phy_97e3bdc7-726",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a force-extension graph that is not present",
+    "stemPreview": "The graph shows force against extension for a spring. The force constant is"
+  },
+  {
+    "id": "q_phy_97fad0fd-a99",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit diagram, the current I is"
+  },
+  {
+    "id": "q_phy_9809de5f-ae0",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a previous question that is not present",
+    "stemPreview": "In the question above, the skidding distance is"
+  },
+  {
+    "id": "q_phy_98c82bf6-f98",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cooling-curve figure that is not present",
+    "stemPreview": "In an experiment in which a molten substance is allowed to cool, the cooling curve shown above was obtained. The temperature 60°C is known a"
+  },
+  {
+    "id": "q_phy_9932e4a6-ff9",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to previous question's body data which is not included",
+    "stemPreview": "In the question above, the density of the body is"
+  },
+  {
+    "id": "q_phy_99630eee-4f5",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to previous question's heater data which is not included",
+    "stemPreview": "In the question above, the power of the heater is"
+  },
+  {
+    "id": "q_phy_9a4ff7a3-9dd",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to previous question's lens data which is not included",
+    "stemPreview": "In the question above, the focal length of the lens is"
+  },
+  {
+    "id": "q_phy_9b0cb728-e54",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a block diagram that is not present",
+    "stemPreview": "Calculate the work done in moving the block to point B. (Distance = 3.2m)"
+  },
+  {
+    "id": "q_phy_9d3a3fe7-153",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: the expansivity/coefficient needed to compute the volume increase is not given",
+    "stemPreview": "A metal of volume 40 cm<sup style='font-size: smaller;'>3</sup> is heated from 30 °c to 90 °c, the increase in volume is"
+  },
+  {
+    "id": "q_phy_9ddb784c-062",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the circuit in the previous question, which is not present",
+    "stemPreview": "In the same circuit, the r.m.s. p.d. across the inductor is"
+  },
+  {
+    "id": "q_phy_9e153e39-c92",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a displacement-time graph that is not present",
+    "stemPreview": "From the displacement–time graph, what is the girl doing between $t = 2\\text{ s}$ and $t = 5\\text{ s}$?"
+  },
+  {
+    "id": "q_phy_9f9b3e55-07e",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data in the previous question, which is not present",
+    "stemPreview": "In the question above, the difference in mercury levels is"
+  },
+  {
+    "id": "q_phy_9ffdaadb-645",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of capacitors that is not present",
+    "stemPreview": "The capacitors shown are connected in series across a battery. Their combined capacitance is"
+  },
+  {
+    "id": "q_phy_a085282e-cb4",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding battery question whose data is not present",
+    "stemPreview": "The efficiency of the battery in the question above is about"
+  },
+  {
+    "id": "q_phy_a0ea153b-13c",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: numerical values of the force and time are missing (\"%n\", \"% seconds\")",
+    "stemPreview": "A constant force of %n acts for a % seconds on a mass of 5kg initially at rest. Calculate the final momentum"
+  },
+  {
+    "id": "q_phy_a255092d-3c4",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the box on the inclined plane in the previous question, which is not included",
+    "stemPreview": "In the question above, if the box is allowed to slide down at constant speed, the force needed to hold it back parallel to the plane is"
+  },
+  {
+    "id": "q_phy_a2702f34-a39",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "Calculate the e.m.f of the cell in the circuit shown if its internal resistance is negligible"
+  },
+  {
+    "id": "q_phy_a339d001-153",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a device shown in a diagram that is not present",
+    "stemPreview": "The device shown converts"
+  },
+  {
+    "id": "q_phy_a5712671-a7c",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: the time taken by the pump is missing from the stem",
+    "stemPreview": "An electric water pump rate 1.5 kW, lifts 200kg of water through a vertical height of 6 meters in seconds. What is the efficiency of the pum"
+  },
+  {
+    "id": "q_phy_a5dc05a2-502",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the potential difference across the 12 μF capacitor is"
+  },
+  {
+    "id": "q_phy_a650f294-179",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the previous question, which is missing",
+    "stemPreview": "In the question above, with $20\\text{ V}$ across the combination, the energy stored in the combination is"
+  },
+  {
+    "id": "q_phy_a753d073-270",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The peak-to-peak value of the voltage shown in the graph is"
+  },
+  {
+    "id": "q_phy_a8cec4be-592",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a velocity-time graph that is not present",
+    "stemPreview": "From the velocity–time graph, how far does the car travel at constant velocity?"
+  },
+  {
+    "id": "q_phy_aa2a1dde-f98",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit diagram above, E is a battery of negligible internal resistance. If its emf is 9.0 V, calculate the current in the circuit."
+  },
+  {
+    "id": "q_phy_acebdc79-2b6",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a stone described above that is not present",
+    "stemPreview": "For the stone above, the time to reach maximum height is:"
+  },
+  {
+    "id": "q_phy_ae57a23d-153",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the shell above, but no figure or data is present",
+    "stemPreview": "The time of flight of the shell above (g = 10) is:"
+  },
+  {
+    "id": "q_phy_b0ad37a4-3c1",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram and readings that are not present",
+    "stemPreview": "Two identical cans A (dull black) and B (shiny) contain equal hot water as shown. The readings show that"
+  },
+  {
+    "id": "q_phy_b0f39f49-5de",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit diagram, the ammeter reads a current of 3A when R is 5Ω and 6A when R is 2Ω. Determine the value of x"
+  },
+  {
+    "id": "q_phy_b4c17204-b25",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a velocity-time graph that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/da0da573d68be14daf32b71bd56560089dab08d2' width='300'/>\n\nThe diagram illustrates the veloci"
+  },
+  {
+    "id": "q_phy_b4e43386-dfd",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is not present",
+    "stemPreview": "In the question above, the tension in the string joining the blocks is"
+  },
+  {
+    "id": "q_phy_b5395303-aa0",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a beam diagram that is not present",
+    "stemPreview": "The beam shown is pivoted at its centre and balanced. Find the weight $W$."
+  },
+  {
+    "id": "q_phy_b5705e94-bce",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: area of a circle mensuration question was in PHY.",
+    "stemPreview": "Find the area of a circle of diameter $14\\text{ cm}$. (Take $\\pi = \\frac{22}{7}$.)"
+  },
+  {
+    "id": "q_phy_b5b31c48-6f7",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a river crossing above that is not present",
+    "stemPreview": "In the crossing above, her resultant speed across the river is"
+  },
+  {
+    "id": "q_phy_b5c7092e-26a",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table above shows the components of electromagnetic spectrum in order of increasingfrequency. Which of the following sets correctly iden"
+  },
+  {
+    "id": "q_phy_b61376d9-0ab",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a waveform figure showing X and Y that is not present",
+    "stemPreview": "The figure above shows two waveforms X and Y. If the frequency of X is 30Hz what is the frequency of Y"
+  },
+  {
+    "id": "q_phy_b61cb8e0-050",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to \"the question above\" which is not present",
+    "stemPreview": "In the question above, the distance of the first image in the other mirror from the object is"
+  },
+  {
+    "id": "q_phy_b7b70e27-efd",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a plank problem above whose data is not present",
+    "stemPreview": "In the plank problem above, the reaction at the other support is"
+  },
+  {
+    "id": "q_phy_b7d9e6e1-8f1",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to diagrams that are not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/e8873e71112aaba7b6c26e0c0f0208822cc95e2a' width='300'/>\nIn which of the following diagrams "
+  },
+  {
+    "id": "q_phy_ba48d017-843",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to previous question's data for magnification which is not included",
+    "stemPreview": "In the question above, the magnification is about"
+  },
+  {
+    "id": "q_phy_bb033fcf-96f",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to \"the question above\" but no preceding question/passage is present",
+    "stemPreview": "In the question above, the image is"
+  },
+  {
+    "id": "q_phy_bc7ebcdc-543",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to \"the question above\" which is not present",
+    "stemPreview": "In the question above, the mechanical power output of the motor (ignoring friction) is"
+  },
+  {
+    "id": "q_phy_bdb40dc2-ef7",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: separation of mixtures chemistry question was in PHY.",
+    "stemPreview": "Which of the following can be separated by physical means?"
+  },
+  {
+    "id": "q_phy_be38b746-6ed",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "If the generator in the graph shown is turned twice as fast, the new peak e.m.f. and period are"
+  },
+  {
+    "id": "q_phy_c0e2dd05-07c",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a ray diagram that is not present",
+    "stemPreview": "Which of the following types of lenses is suitable for correcting the eye defect illustrated by the ray diagram above?"
+  },
+  {
+    "id": "q_phy_c20e90bc-029",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a previous question that is not present",
+    "stemPreview": "In the question above, the energy stored is"
+  },
+  {
+    "id": "q_phy_c285b893-a5b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a velocity-time graph that is not present",
+    "stemPreview": "From the velocity–time graph, find the average speed for the whole journey, to $3$ significant figures."
+  },
+  {
+    "id": "q_phy_c561e705-d9e",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "The ammeter A2 shown in the circuit diagram above reads 3.0 A. Determine the reading of the ammeter A,"
+  },
+  {
+    "id": "q_phy_c6331451-764",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph shows the cooling curve of hot water in a room. It shows that the rate of cooling"
+  },
+  {
+    "id": "q_phy_c82b1fdd-66b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: inconsistent data (124 atoms cannot remain from 100 atoms)",
+    "stemPreview": "A piece of a radioactive material contains 100 atoms. If its half-life is 20 seconds, the time taking for 124 atoms to remain is ___________"
+  },
+  {
+    "id": "q_phy_c9796c02-197",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an alternating current graph that is not present",
+    "stemPreview": "For the alternating current shown in the graph, the r.m.s. value is about"
+  },
+  {
+    "id": "q_phy_caa99659-a87",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The diagram represents the graph of the force F applied in stretching a spiral spring against the corresponding extension X (in m). The forc"
+  },
+  {
+    "id": "q_phy_cbd3bdaa-47e",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to graph that is not present",
+    "stemPreview": "The graph shows the p.d. across a capacitor discharging through a resistor. The time constant of the circuit is about"
+  },
+  {
+    "id": "q_phy_cf115e87-200",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "Use the circuit diagram above to determine the value of R at null deflection. (Wheatstone bridge: 10, 7.5, 12, R)"
+  },
+  {
+    "id": "q_phy_cf2fb446-fa8",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sketched progressive-wave graph that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/f029101ce8c1cfc5921a67f302b0ce162e1c4e1a' width='300'/>\n\nThe sketched graph represents a pr"
+  },
+  {
+    "id": "q_phy_d14a0513-52b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to data from Question 7 that is not present",
+    "stemPreview": "Calculate the amount of work done on the body. (Using data from Question 7)"
+  },
+  {
+    "id": "q_phy_d2f08a14-a90",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is not present",
+    "stemPreview": "In the question above, the p.d. across the $2\\ \\mu\\text{F}$ capacitor is"
+  },
+  {
+    "id": "q_phy_d2fc54aa-f68",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is not present",
+    "stemPreview": "In the question above, the power delivered to the external circuit is"
+  },
+  {
+    "id": "q_phy_d4e74d61-259",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is not present",
+    "stemPreview": "In the question above, the fraction of the block above the water is"
+  },
+  {
+    "id": "q_phy_d62ac334-e3f",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: the mass of the nitrogen-14 nucleus needed for the mass defect is not given",
+    "stemPreview": "The mass of a proton is 1.0089$\\mu$ and that of a neutron is 1.0089$\\mu$. Determine the energy evolved in stabilizing the nucleus of nitroge"
+  },
+  {
+    "id": "q_phy_d62c1dd4-0de",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a missing figure/arrow showing the mirror rotation direction",
+    "stemPreview": "An incident ray XY makes an angle of 15$ ^{\\circ} $ with a fixed line AY which is normal to surface of a plane mirror if the mirrow is turne"
+  },
+  {
+    "id": "q_phy_d784ff01-954",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a transistor circuit diagram that is not present",
+    "stemPreview": "In the circuit diagram of a transistor, the terminals P, Q and R represent"
+  },
+  {
+    "id": "q_phy_d825eaa8-2be",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a missing diagram of the colour-filter arrangement",
+    "stemPreview": "E, F and G are yellow, red and cyan transparent light filters respectively. The color of a white opaque object when viewed through the arran"
+  },
+  {
+    "id": "q_phy_dabc1e0f-dbd",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of a metre rule that is not present",
+    "stemPreview": "The uniform metre rule shown is balanced at the $50\\text{ cm}$ mark. Find the weight $W$."
+  },
+  {
+    "id": "q_phy_db043019-63f",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: the focal-length exponent is corrupted (\"1.0 x 10-nm\"), so the image nature cannot be determined",
+    "stemPreview": "An object is placed at 5.6 x 10-4m in front of a converging lens of focal length 1.0 x 10-nm. The image formed is"
+  },
+  {
+    "id": "q_phy_dbaef5ab-c79",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the golfer above, but no figure or data is present",
+    "stemPreview": "For the golfer above, the maximum height reached is:"
+  },
+  {
+    "id": "q_phy_dd2ec540-3ba",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: the exponent of the linear expansivity is missing (\"1.8 x 10 K\")",
+    "stemPreview": "A brass measuring tape is correct at 20 <g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,363) scale(0.707)\"><g><use href=\"#mjg-TE"
+  },
+  {
+    "id": "q_phy_dd7cec5e-b71",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of two springs in series that is not present",
+    "stemPreview": "For the two springs in series above, the TOTAL extension is:"
+  },
+  {
+    "id": "q_phy_df0effd8-367",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a missing figure of radiation beams between charged plates",
+    "stemPreview": "A beam of radiation is passed between a pair of charged plates as indicated in the fig above. Beam P is undetected While Q is deflected to t"
+  },
+  {
+    "id": "q_phy_dfaacede-9dc",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the previous question, which is missing",
+    "stemPreview": "An electron between the plates in the question above experiences a force of ($e = 1.6 \\times 10^{-19}\\text{ C}$)"
+  },
+  {
+    "id": "q_phy_e03cb8ca-80b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to displacement-time graphs that are not present",
+    "stemPreview": "The figure above shows displacement-time graphs for three different motions. which of the following statements is correct"
+  },
+  {
+    "id": "q_phy_e1b89c05-793",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the previous question on the correcting lens, which is not present",
+    "stemPreview": "In the question above, the power of the correcting lens is"
+  },
+  {
+    "id": "q_phy_e25e0356-d11",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to previous question's telescope data which is not included",
+    "stemPreview": "In the question above, the length of the telescope is"
+  },
+  {
+    "id": "q_phy_e2c78ad4-751",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to \"the question above\", which is missing",
+    "stemPreview": "In the question above, the force needed to keep the rod moving at constant speed is"
+  },
+  {
+    "id": "q_phy_e3287c31-c6c",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the shell above, but no figure or data is present",
+    "stemPreview": "For the shell above, its horizontal component is:"
+  },
+  {
+    "id": "q_phy_e478901f-886",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is not present",
+    "stemPreview": "In the question above, the length of the rod at $50^\\circ\\text{C}$ is"
+  },
+  {
+    "id": "q_phy_e504af54-704",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram that is not present",
+    "stemPreview": "White light falls on a convex lens as shown. Which of the points X and Y is the focus for violet light?"
+  },
+  {
+    "id": "q_phy_e523a386-32f",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: magnetic flux density value is missing from the stem",
+    "stemPreview": "A proton of charge 1.6 x 10<sup style='font-size: smaller;'>19</sup>C is projected into a uniform magnetic field of flux density with a cons"
+  },
+  {
+    "id": "q_phy_e52e60e1-254",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram showing objective and eyepiece lenses that is not present",
+    "stemPreview": "A diagram showing objective and eyepiece lenses represents"
+  },
+  {
+    "id": "q_phy_e541efc0-5e0",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the resistors are connected to a $6\\text{ V}$ battery of negligible internal resistance. The current through the $2\\ \\"
+  },
+  {
+    "id": "q_phy_e647d8a0-f19",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the previous question with mirror data, which is not present",
+    "stemPreview": "In the question above, the magnification of the image is"
+  },
+  {
+    "id": "q_phy_e7416b1b-0fb",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: definition of an atom chemistry question was in PHY.",
+    "stemPreview": "The smallest unit of an element that retains the chemical properties of the element is the"
+  },
+  {
+    "id": "q_phy_e82bca27-154",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: surd rationalization mathematics question was in PHY.",
+    "stemPreview": "Rationalize $ \\frac{2\\sqrt{3}} + \\sqrt{5} \\sqrt{5} - \\sqrt{3} $"
+  },
+  {
+    "id": "q_phy_e880d9a0-513",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is corrupted/concatenated (bullet question merged with beam-rule equilibrium) and missing figure",
+    "stemPreview": "A $0.05 \\mathrm{~kg}$ bullet travelling at $200 \\mathrm{~ms}$ horizontal strike; a thick vertical wall a load of mass $10 \\mathrm{~kg}$ is s"
+  },
+  {
+    "id": "q_phy_e908f18e-568",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question whose data is not present",
+    "stemPreview": "In the question above, the magnification by the objective is"
+  },
+  {
+    "id": "q_phy_e956d5d3-fb6",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the charge on the 6 μF capacitor is"
+  },
+  {
+    "id": "q_phy_e9ac73b0-850",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the previous question with mirror data, which is not present",
+    "stemPreview": "In the question above, the focal length of the mirror is"
+  },
+  {
+    "id": "q_phy_e9d86bee-46b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the power dissipated in the 12 Ω resistor is"
+  },
+  {
+    "id": "q_phy_ea868b57-244",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the previous question, which is missing",
+    "stemPreview": "In the question above, the energy stored before connection was $15\\text{ mJ}$. After sharing, the total energy is"
+  },
+  {
+    "id": "q_phy_eafcdc71-168",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a force-extension graph that is not present",
+    "stemPreview": "From the force–extension graph shown, the energy stored when the extension is $5\\text{ mm}$ is"
+  },
+  {
+    "id": "q_phy_eb4e4d33-9f6",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "Wrong subject: heavy water/hydrogen chemistry question was in PHY.",
+    "stemPreview": "Heavy water is chemically written as"
+  },
+  {
+    "id": "q_phy_ed21c4b0-78d",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a previous question that is not present",
+    "stemPreview": "In the question above, the frequency is about"
+  },
+  {
+    "id": "q_phy_ed4b1b35-f99",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the supply voltage"
+  },
+  {
+    "id": "q_phy_eea8582a-2af",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is not present",
+    "stemPreview": "In the question above, the top of the mirror must be at a height of"
+  },
+  {
+    "id": "q_phy_f27433ec-fb1",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the effective capacitance of the two capacitors is"
+  },
+  {
+    "id": "q_phy_f2fb7061-71d",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a velocity-time graph that is not present",
+    "stemPreview": "From the same velocity–time graph, find the distance travelled in $5\\text{ s}$."
+  },
+  {
+    "id": "q_phy_f4823860-b5b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the preceding question/data that are not present",
+    "stemPreview": "In the question above, how far from the foot of the cliff does the ball land?"
+  },
+  {
+    "id": "q_phy_f647f575-0ed",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure showing three ways of hanging a picture that is not present",
+    "stemPreview": "The figure above shows three different ways of hanging a heavy picture from a hook. the tension in the string will be"
+  },
+  {
+    "id": "q_phy_f6488f43-1a9",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "In the circuit shown, the power dissipated in the 4 Ω resistor is"
+  },
+  {
+    "id": "q_phy_f6ea308d-335",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the diving-board question and data, which are not present",
+    "stemPreview": "In the diving-board question, the force on the bolt is"
+  },
+  {
+    "id": "q_phy_f74ee881-209",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of a stationary wave that is not present",
+    "stemPreview": "The stationary wave shown is set up on a string $1.2\\text{ m}$ long. Its wavelength is"
+  },
+  {
+    "id": "q_phy_f95f91dc-0a5",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a capacitor diagram that is not present",
+    "stemPreview": "The capacitors shown are connected in parallel across a battery. Their combined capacitance is"
+  },
+  {
+    "id": "q_phy_f97263d7-a53",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to heater data in the previous question, which is not included",
+    "stemPreview": "In the question above, the heater warms $0.5\\text{ kg}$ of a liquid by $6\\text{ K}$. The specific heat capacity of the liquid (no losses) is"
+  },
+  {
+    "id": "q_phy_fb5db283-161",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question whose data is not present",
+    "stemPreview": "In the question above, the magnification produced by the lens is"
+  },
+  {
+    "id": "q_phy_fb798328-899",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram that is not present",
+    "stemPreview": "Weights of 2N, 4N and 5N hang one below the other from a fixed support by strings P, Q and R as shown. If the system is in equilibrium, the "
+  },
+  {
+    "id": "q_phy_fc3df089-08b",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure showing the bulb circuit that is not present",
+    "stemPreview": "The figure above shows two similar bulbs X and Y connected to suitable power supply with F as an appropriate fuse rating, if the filament of"
+  },
+  {
+    "id": "q_phy_fc7b1944-cf6",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a V-I graph that is not present",
+    "stemPreview": "From the $V$–$I$ graph for the cell shown, the internal resistance is"
+  },
+  {
+    "id": "q_phy_fddbefa9-4b1",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to previous question's car data which is not included",
+    "stemPreview": "In the question above, the car’s average speed is"
+  },
+  {
+    "id": "q_phy_ff4781ce-125",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/3580c26c9f37022475a094f5b6187acfe436a2af' width='300'/>\nIn the figure, the value of R is"
+  },
+  {
+    "id": "q_phy_ff871da1-cf0",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is incomplete and does not state the supply/condition for the capacitor circuit",
+    "stemPreview": "A capacitor and a resistor are connected in series with eachh other and if hegligible internal resistance. \nThe potential difference across "
+  },
+  {
+    "id": "q_phy_ffeb59ff-01e",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of masses and volumes that is not present",
+    "stemPreview": "The table shows the masses and volumes of four solids. Which solid will float in water?"
   },
   {
     "id": "q_yor_0077d19d-566",
