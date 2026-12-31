@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-31T00:56:34.893Z",
+  "updatedAt": "2026-12-31T01:06:41.568Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1370892,
     "withAnswerKey": 1010395,
-    "keyConflicts": 92313,
+    "keyConflicts": 92311,
     "missingKey": 360497,
-    "totalAppearances": 1910537,
-    "deduplicatedClonesSaved": 539645,
+    "totalAppearances": 1910547,
+    "deduplicatedClonesSaved": 539655,
     "passages": 173571,
     "diagramAssets": 8494,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
     "JAMB": 462891,
-    "WAEC": 156437,
+    "WAEC": 156447,
     "NECO": 33621,
     "POST_UTME": 1751,
     "MMLU": 270574,
@@ -133,7 +133,7 @@
       "canonical": 16478,
       "withAnswerKey": 15660,
       "keyConflicts": 0,
-      "appearances": 32732
+      "appearances": 32742
     },
     {
       "subjectCode": "PHE",
@@ -11862,13 +11862,13 @@
       "source": "public-classroom",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 290,
-      "totalHarvested": 1445,
+      "nextPage": 292,
+      "totalHarvested": 1455,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T01:01:52.484Z",
-      "updatedAt": "2026-12-31T00:31:52.484Z"
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T03:06:10.062Z",
+      "updatedAt": "2026-12-31T01:06:10.062Z"
     },
     {
       "cursorKey": "gh-code-search:jamb-sql-dump",
@@ -11877,10 +11877,11 @@
       "examBody": "MULTI",
       "nextPage": 2,
       "totalHarvested": 6,
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T00:54:17.691Z"
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T01:34:49.075Z",
+      "updatedAt": "2026-12-31T01:04:49.075Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
@@ -12097,10 +12098,10 @@
       "nextPage": 17,
       "totalHarvested": 80,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T00:56:47.162Z",
-      "updatedAt": "2026-12-30T22:56:47.162Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T01:04:00.092Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:yoruba",
@@ -12371,6 +12372,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52874815654_1",
+      "source": "all",
+      "itemsFetched": 10,
+      "newCanonical": 0,
+      "clonesLinked": 10,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-31T01:06:33.047Z"
+    },
+    {
       "runId": "gh_52873405427_1",
       "source": "all",
       "itemsFetched": 84,
@@ -12609,16 +12620,6 @@
       "keyConflicts": 4,
       "status": "continuing",
       "timestamp": "2026-12-30T20:52:32.858Z"
-    },
-    {
-      "runId": "gh_52833707366_1",
-      "source": "all",
-      "itemsFetched": 1164,
-      "newCanonical": 166,
-      "clonesLinked": 975,
-      "keyConflicts": 58,
-      "status": "continuing",
-      "timestamp": "2026-12-30T20:40:55.428Z"
     }
   ]
 }
