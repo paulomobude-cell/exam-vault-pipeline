@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2026-12-31T11:49:43.238Z",
+  "updatedAt": "2026-12-31T12:17:58.540Z",
   "cleanRevision": "3.8.1-ngq-clean",
+  "alocpackRepairRev": "1",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 3,
+  "userAgentIndex": 0,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
@@ -25,9 +26,9 @@
     "acadmate-ng",
     "schoolngr",
     "wp-portals",
-    "passnownow",
     "myschoolgist",
-    "assure"
+    "assure",
+    "passnownow"
   ],
-  "lastTuningAction": "Unlocked 2 cooled-down cursor(s) & rotated UA to #3."
+  "lastTuningAction": "Hunted 4 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across monosans,geonode). | Reset ogunmuyiwa-alocpack repo cursor to re-harvest with the singular `option` object parser fix. | Unlocked 22 cooled-down cursor(s) & rotated UA to #0. | Updated priority queue to [inbox -> ng-qbanks -> github-datasets -> public-classroom -> huggingface-datasets -> global-exams -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> schoolngr -> wp-portals -> myschoolgist -> assure -> passnownow]."
 }
