@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 38705,
-    "remainingToLabelObj": 122741,
+    "manuallyLabeledObj": 39155,
+    "remainingToLabelObj": 122291,
     "wrongSubjectFlags": 874,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 38802,
-    "remainingToLabelTotal": 130388,
+    "manuallyLabeledTotal": 39252,
+    "remainingToLabelTotal": 129938,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -161,12 +161,12 @@
         "batches/CRS-batch-006.json"
       ],
       "brokenQuarantined": 0,
-      "manuallyLabeledObj": 1100,
-      "remainingToLabelObj": 9545,
+      "manuallyLabeledObj": 1250,
+      "remainingToLabelObj": 9395,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 380,
-      "manuallyLabeledTotal": 1100,
-      "remainingToLabelTotal": 9925
+      "manuallyLabeledTotal": 1250,
+      "remainingToLabelTotal": 9775
     },
     {
       "subjectCode": "GOV",
@@ -181,12 +181,12 @@
         "batches/GOV-batch-005.json"
       ],
       "brokenQuarantined": 1,
-      "manuallyLabeledObj": 1100,
-      "remainingToLabelObj": 8770,
+      "manuallyLabeledObj": 1250,
+      "remainingToLabelObj": 8620,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 190,
-      "manuallyLabeledTotal": 1100,
-      "remainingToLabelTotal": 8960
+      "manuallyLabeledTotal": 1250,
+      "remainingToLabelTotal": 8810
     },
     {
       "subjectCode": "LIT",
@@ -201,12 +201,12 @@
         "batches/LIT-batch-005.json"
       ],
       "brokenQuarantined": 7,
-      "manuallyLabeledObj": 1000,
-      "remainingToLabelObj": 7196,
+      "manuallyLabeledObj": 1150,
+      "remainingToLabelObj": 7046,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 1050,
-      "manuallyLabeledTotal": 1000,
-      "remainingToLabelTotal": 8246
+      "manuallyLabeledTotal": 1150,
+      "remainingToLabelTotal": 8096
     },
     {
       "subjectCode": "COM",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T05:43:55.278798+00:00"
+  "updatedAt": "2026-12-31T05:44:37.001185+00:00"
 }
