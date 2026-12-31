@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-31T13:19:37.482Z",
+  "updatedAt": "2026-12-31T13:50:16.853Z",
   "cleanRevision": "3.8.1-ngq-clean",
   "alocpackRepairRev": "1",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 2,
+  "userAgentIndex": 3,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
@@ -30,5 +30,5 @@
     "myschoolgist",
     "assure"
   ],
-  "lastTuningAction": "Quarantined 5 unproxied datacenter cursor(s) for 24h. | Unlocked 13 cooled-down cursor(s) & rotated UA to #2."
+  "lastTuningAction": "Unlocked 2 cooled-down cursor(s) & rotated UA to #3."
 }

@@ -1,41 +1,41 @@
 # 🔎 Capture Completeness Audit (Answer-Key Agnostic)
 
-* **Audited At:** `2026-12-31T13:41:52.150Z`
+* **Audited At:** `2026-12-31T14:05:17.074Z`
 * **Policy:** Answer keys and explanations are **not** required. Questions are audited strictly on stem integrity, option completeness, OCR health, and attached diagram/passage presence.
 
 ## Summary
 | Metric | Count |
 | :--- | ---: |
-| **Total Canonical Questions** | **1,383,735** |
-| **Capture Verified (Self-Contained)** | **1,367,320** |
+| **Total Canonical Questions** | **1,386,827** |
+| **Capture Verified (Self-Contained)** | **1,370,376** |
 | **Missing Diagram (needs WebP asset)** | 2,559 |
-| **Missing Passage (needs context)** | 448 |
+| **Missing Passage (needs context)** | 470 |
 | **OCR Corrupted** | 12,643 |
-| **Incomplete Options** | 765 |
+| **Incomplete Options** | 779 |
 
 ## By Subject
 | Subject | Total | Capture Verified | Missing Diagram | Missing Passage | OCR Corrupted | Incomplete Options |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **ENG** | 400,569 | 399,114 | 40 | 373 | 626 | 416 |
-| **BIO** | 263,918 | 263,409 | 347 | 5 | 17 | 140 |
-| **MTH** | 174,942 | 169,420 | 486 | 1 | 4,901 | 134 |
+| **ENG** | 401,408 | 399,926 | 40 | 395 | 626 | 421 |
+| **BIO** | 264,211 | 263,700 | 347 | 5 | 17 | 142 |
+| **MTH** | 175,370 | 169,841 | 487 | 1 | 4,901 | 140 |
 | **ISC** | 105,343 | 101,857 | 181 | 2 | 3,285 | 18 |
-| **CHM** | 74,626 | 74,332 | 154 | 1 | 128 | 11 |
-| **PHY** | 59,178 | 58,599 | 533 | 0 | 38 | 8 |
-| **GOV** | 44,873 | 42,793 | 3 | 2 | 2,075 | 0 |
+| **CHM** | 74,937 | 74,646 | 151 | 1 | 128 | 11 |
+| **PHY** | 59,507 | 58,928 | 532 | 0 | 38 | 9 |
+| **GOV** | 45,053 | 42,973 | 3 | 2 | 2,075 | 0 |
 | **SOC** | 34,525 | 34,466 | 4 | 1 | 48 | 6 |
-| **ECO** | 26,511 | 25,951 | 141 | 0 | 416 | 3 |
-| **CRS** | 21,733 | 21,731 | 2 | 0 | 0 | 0 |
+| **ECO** | 26,617 | 26,055 | 143 | 0 | 416 | 3 |
+| **CRS** | 21,781 | 21,779 | 2 | 0 | 0 | 0 |
 | **PHE** | 21,230 | 21,217 | 6 | 1 | 0 | 6 |
-| **COM** | 19,873 | 19,483 | 11 | 0 | 376 | 3 |
-| **LIT** | 19,552 | 19,376 | 105 | 60 | 4 | 7 |
-| **GEO** | 18,775 | 18,596 | 177 | 0 | 0 | 2 |
-| **FUR_MTH** | 17,659 | 17,390 | 254 | 0 | 15 | 0 |
-| **ACC** | 17,086 | 16,546 | 1 | 0 | 539 | 0 |
+| **COM** | 20,016 | 19,626 | 11 | 0 | 376 | 3 |
+| **LIT** | 19,657 | 19,481 | 105 | 60 | 4 | 7 |
+| **GEO** | 18,902 | 18,722 | 178 | 0 | 0 | 2 |
+| **FUR_MTH** | 17,669 | 17,400 | 254 | 0 | 15 | 0 |
+| **ACC** | 17,230 | 16,690 | 1 | 0 | 539 | 0 |
 | **HIS** | 12,114 | 12,058 | 1 | 0 | 55 | 0 |
 | **CSC** | 11,727 | 11,601 | 16 | 0 | 107 | 3 |
-| **AGR** | 11,245 | 11,166 | 72 | 0 | 4 | 3 |
-| **IRS** | 7,807 | 7,806 | 0 | 0 | 1 | 0 |
+| **AGR** | 11,260 | 11,181 | 72 | 0 | 4 | 3 |
+| **IRS** | 7,821 | 7,820 | 0 | 0 | 1 | 0 |
 | **CIV** | 4,269 | 4,261 | 8 | 0 | 0 | 0 |
 | **YOR** | 2,705 | 2,703 | 0 | 0 | 1 | 1 |
 | **ART** | 2,300 | 2,295 | 5 | 0 | 0 | 0 |
