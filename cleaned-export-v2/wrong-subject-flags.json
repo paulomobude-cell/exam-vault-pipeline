@@ -3738,11 +3738,25 @@
     "stemPreview": "Study the map of joja district and use it to answer this question"
   },
   {
+    "id": "q_geo_1905e8ba-2e4",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
+    "stemPreview": "According to the bar chart, arrivals in 2022 were what percentage of those in 2019?"
+  },
+  {
     "id": "q_geo_215103b8-e67",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "Economics: life expectancy as development indicator",
     "stemPreview": "Which of the following indices is most commonly used as a direct measure of a country's level of development?"
+  },
+  {
+    "id": "q_geo_2bc0e022-e9f",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
+    "stemPreview": "In the bar chart, the population of China is about how many times that of Nigeria?"
   },
   {
     "id": "q_geo_2dba2b15-24c",
@@ -3778,6 +3792,20 @@
     "paperType": "OBJ",
     "wrongSubject": "Economics: balance of trade calculation",
     "stemPreview": "A trade officer computed the balance of trade for Nigeria last year from visible trade figures: total exports of goods were 480.5 billion na"
+  },
+  {
+    "id": "q_geo_5aed36e6-004",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Government: African Union replaced the OAU in 2002",
+    "stemPreview": "The continental organisation of African states, which replaced the OAU in 2002, is"
+  },
+  {
+    "id": "q_geo_649a9f0b-788",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sketch map and its scale but no map asset is present",
+    "stemPreview": "On the sketch map, the road from P to Q measures 9 cm. The actual length of the road is"
   },
   {
     "id": "q_geo_6a9acb23-b9d",
@@ -3855,6 +3883,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Economics: GDP sectoral contribution calculation",
     "stemPreview": "If a country's GDP is N200 trillion and agriculture contributes 24% of it, agriculture's contribution is"
+  },
+  {
+    "id": "q_geo_ef60cd1b-e77",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a line graph and its values but no graph asset is present",
+    "stemPreview": "According to the line graph, the population in 2010 was about how many times that of 1960?"
   },
   {
     "id": "q_geo_f936a60c-839",

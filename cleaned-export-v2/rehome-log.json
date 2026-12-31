@@ -4810,6 +4810,19 @@
     "stemPreview": "A trade officer computed the balance of trade for Nigeria last year from visible trade figures: total exports of goods were 480.5 billion na"
   },
   {
+    "id": "q_geo_5aed36e6-004",
+    "currentSubjectCode": "GEO",
+    "targetSubjectId": "cmve6bylo02mg2qqa4jnsdhhg",
+    "targetSubjectName": "Government",
+    "targetSubjectSlug": "government",
+    "targetTopicId": "cmve6bz3102ta2qqa79g7mo0y",
+    "targetTopicTitle": "International Organizations",
+    "targetSubTopicId": "cmve6bz3g02te2qqakhd5d0t3",
+    "targetSubTopicTitle": "OAU, AU",
+    "note": "Government: African Union replaced the OAU in 2002",
+    "stemPreview": "The continental organisation of African states, which replaced the OAU in 2002, is"
+  },
+  {
     "id": "q_geo_804bad0a-1ac",
     "currentSubjectCode": "GEO",
     "targetSubjectId": "cmve6bylo02mg2qqa4jnsdhhg",
