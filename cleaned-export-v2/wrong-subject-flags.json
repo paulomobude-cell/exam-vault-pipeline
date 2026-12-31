@@ -3815,11 +3815,25 @@
     "stemPreview": "The table above shows the temperature and rainfall distribution of station Z. Study and use it to answer questions 11 to 13."
   },
   {
+    "id": "q_geo_6e338f7d-13f",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
+    "stemPreview": "In the bar chart, gas supplies how many times as much electricity as hydro?"
+  },
+  {
     "id": "q_geo_6e51b7e9-d61",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem is an assertion with no explicit question and explanation does not match the options",
     "stemPreview": "Sunrise and sunset are not proofs that the Earth is spherical in shape, as they can be observed on other celestial bodies as well."
+  },
+  {
+    "id": "q_geo_729dd044-413",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Diagram I and Diagram II but no diagram asset is present",
+    "stemPreview": "Spring tides occur when the Sun, Earth and Moon are in the position shown in"
   },
   {
     "id": "q_geo_804bad0a-1ac",
@@ -3857,6 +3871,13 @@
     "stemPreview": "The geographical term for the total market value of all goods and services produced within a country over a specific period is"
   },
   {
+    "id": "q_geo_b67ff4ed-e19",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a line graph and its values but no graph asset is present",
+    "stemPreview": "According to the line graph, the population increased between 2000 and 2010 by"
+  },
+  {
     "id": "q_geo_bb4dc897-f12",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3876,6 +3897,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Government: resource control in Nigerian federalism",
     "stemPreview": "The demand by oil-producing communities for greater ownership and benefit from their resources is called"
+  },
+  {
+    "id": "q_geo_ded04be2-c05",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a contour map and asks which side is steeper but no map asset is present",
+    "stemPreview": "The contour map shows that the slope of the hill is steeper on the side of"
   },
   {
     "id": "q_geo_e345f07c-edb",
