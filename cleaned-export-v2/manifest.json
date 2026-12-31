@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 35012,
-    "remainingToLabelObj": 126434,
-    "wrongSubjectFlags": 878,
+    "manuallyLabeledObj": 35612,
+    "remainingToLabelObj": 125834,
+    "wrongSubjectFlags": 897,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 35109,
-    "remainingToLabelTotal": 134081,
+    "manuallyLabeledTotal": 35709,
+    "remainingToLabelTotal": 133481,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -161,12 +161,12 @@
         "batches/CRS-batch-006.json"
       ],
       "brokenQuarantined": 0,
-      "manuallyLabeledObj": 750,
-      "remainingToLabelObj": 9895,
+      "manuallyLabeledObj": 950,
+      "remainingToLabelObj": 9695,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 380,
-      "manuallyLabeledTotal": 750,
-      "remainingToLabelTotal": 10275
+      "manuallyLabeledTotal": 950,
+      "remainingToLabelTotal": 10075
     },
     {
       "subjectCode": "GOV",
@@ -239,12 +239,12 @@
         "batches/ECO-batch-004.json"
       ],
       "brokenQuarantined": 51,
-      "manuallyLabeledObj": 750,
-      "remainingToLabelObj": 7117,
+      "manuallyLabeledObj": 950,
+      "remainingToLabelObj": 6917,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 103,
-      "manuallyLabeledTotal": 750,
-      "remainingToLabelTotal": 7220
+      "manuallyLabeledTotal": 950,
+      "remainingToLabelTotal": 7020
     },
     {
       "subjectCode": "ACC",
@@ -258,12 +258,12 @@
         "batches/ACC-batch-004.json"
       ],
       "brokenQuarantined": 3,
-      "manuallyLabeledObj": 750,
-      "remainingToLabelObj": 6920,
+      "manuallyLabeledObj": 950,
+      "remainingToLabelObj": 6720,
       "manuallyLabeledTheoryPractical": 78,
       "remainingToLabelTheoryPractical": 0,
-      "manuallyLabeledTotal": 828,
-      "remainingToLabelTotal": 6920
+      "manuallyLabeledTotal": 1028,
+      "remainingToLabelTotal": 6720
     },
     {
       "subjectCode": "GEO",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T01:38:30.463775+00:00"
+  "updatedAt": "2026-12-31T01:58:11.543587+00:00"
 }

@@ -1456,6 +1456,55 @@
     "stemPreview": "Which statement correctly identifies the first step in treating a fresh minor burn can be described as to cool it with _____?"
   },
   {
+    "id": "q_eco_202d9895-856",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: stain removal",
+    "stemPreview": "Choose the correct answer: A stain should generally be treated as soon as possible to prevent it from _____."
+  },
+  {
+    "id": "q_eco_237ed885-fba",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: food safety",
+    "stemPreview": "Select the most accurate completion: Food poisoning may result from eating food contaminated by harmful _____."
+  },
+  {
+    "id": "q_eco_329ce570-46c",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: nutrition",
+    "stemPreview": "Select the most accurate completion: The nutrient that is the body's main immediate energy source is _____."
+  },
+  {
+    "id": "q_eco_39c46700-b89",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: first aid",
+    "stemPreview": "Choose the correct answer: The first step in treating a fresh minor burn is to cool it with _____."
+  },
+  {
+    "id": "q_eco_3bb7cecc-130",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: heat transfer",
+    "stemPreview": "Select the most accurate completion: The process of transferring heat through direct contact is _____."
+  },
+  {
+    "id": "q_eco_3c618bf7-f74",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: cleaning",
+    "stemPreview": "Which statement correctly identifies the removal of dirt and germs from a surface can be described as _____?"
+  },
+  {
+    "id": "q_eco_41433268-b0e",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: savings",
+    "stemPreview": "Select the most accurate completion: The act of setting aside part of income for future use is _____."
+  },
+  {
     "id": "q_eco_41ce3b78-c50",
     "currentSubjectCode": "ECO",
     "paperType": "OBJ",
@@ -1468,6 +1517,55 @@
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: nutrition",
     "stemPreview": "Which statement correctly identifies the nutrient that can be described as the body's main immediate energy source can be described as _____"
+  },
+  {
+    "id": "q_eco_54c5e771-bb3",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: food safety",
+    "stemPreview": "In a JAMB-style question, food poisoning may result from eating food contaminated by harmful _____."
+  },
+  {
+    "id": "q_eco_576f136d-3ea",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: home management",
+    "stemPreview": "Select the most accurate completion: The household activity of planning and organising resources is _____."
+  },
+  {
+    "id": "q_eco_59bc7295-ebf",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: nutrition",
+    "stemPreview": "Which statement correctly identifies the mineral needed to form haemoglobin can be described as _____?"
+  },
+  {
+    "id": "q_eco_5e8d61c6-6b9",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: stain removal",
+    "stemPreview": "In a JAMB-style question, a stain should generally be treated as soon as possible to prevent it from _____."
+  },
+  {
+    "id": "q_eco_6177a04b-4df",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: food labels",
+    "stemPreview": "Choose the correct answer: A label on packaged food provides information about ingredients and _____."
+  },
+  {
+    "id": "q_eco_7157a4a0-497",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: food safety",
+    "stemPreview": "Choose the correct answer: Food poisoning may result from eating food contaminated by harmful _____."
+  },
+  {
+    "id": "q_eco_7a719a60-8b1",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: consumer education",
+    "stemPreview": "Select the most accurate completion: The practice of comparing quality and price before buying is _____."
   },
   {
     "id": "q_eco_86ba2945-46f",
@@ -1484,11 +1582,32 @@
     "stemPreview": "Which statement correctly identifies the practice of comparing quality and price before buying can be described as _____?"
   },
   {
+    "id": "q_eco_8dfc00ed-944",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: food labels",
+    "stemPreview": "Select the most accurate completion: A label on packaged food provides information about ingredients and _____."
+  },
+  {
+    "id": "q_eco_aa31a058-85a",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: craft",
+    "stemPreview": "The artifact when completed should be able to hold a normal-size candle. This specification is classified as"
+  },
+  {
     "id": "q_eco_cabf78c2-621",
     "currentSubjectCode": "ECO",
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: food preservation",
     "stemPreview": "Which statement correctly identifies the process of preserving food by removing moisture can be described as _____?"
+  },
+  {
+    "id": "q_eco_cc046bce-397",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: food labels",
+    "stemPreview": "In a JAMB-style question, a label on packaged food provides information about ingredients and _____."
   },
   {
     "id": "q_eco_cc5fd218-76e",
@@ -1503,6 +1622,20 @@
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: heat transfer",
     "stemPreview": "Which statement correctly identifies the process of transferring heat through direct contact can be described as _____?"
+  },
+  {
+    "id": "q_eco_edb8856e-047",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: first aid",
+    "stemPreview": "Select the most accurate completion: The first step in treating a fresh minor burn is to cool it with _____."
+  },
+  {
+    "id": "q_eco_f5e1984a-2cf",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: food preservation",
+    "stemPreview": "Select the most accurate completion: The process of preserving food by removing moisture is _____."
   },
   {
     "id": "q_eng_9d224485-9e9",
