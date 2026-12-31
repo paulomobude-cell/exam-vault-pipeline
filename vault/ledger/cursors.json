@@ -8362,11 +8362,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 1,
     "gapStrikes": 1,
-    "lastError": "cdx_http_503",
+    "lastError": "wayback_paused:cdx_http_503",
     "status": "blocked",
     "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T01:24:46.121Z",
-    "updatedAt": "2026-12-30T23:24:46.121Z"
+    "nextRetryAfter": "2026-12-31T02:31:43.538Z",
+    "updatedAt": "2026-12-31T01:30:27.911Z"
   },
   {
     "cursorKey": "classroom-api-v2:hausa:full",
@@ -11658,9 +11658,9 @@
     "gapStrikes": 0,
     "lastError": "cdx_http_503",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T01:14:52.394Z",
-    "updatedAt": "2026-12-30T23:14:52.394Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T09:30:27.903Z",
+    "updatedAt": "2026-12-31T01:30:27.903Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:christian-religious-knowledge-crk",
@@ -12146,5 +12146,18 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-31T01:48:31.737Z",
     "updatedAt": "2026-12-31T01:18:31.737Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:commerce",
+    "source": "public-classroom",
+    "subjectCode": "COM",
+    "examBody": "JAMB",
+    "nextPage": 3,
+    "totalHarvested": 10,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T02:02:38.864Z",
+    "updatedAt": "2026-12-31T01:32:38.864Z"
   }
 ]

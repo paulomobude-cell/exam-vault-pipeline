@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-31T01:21:57.683Z",
-  "totalCanonicalQuestions": 1370925,
-  "captureVerified": 1354967,
+  "auditedAt": "2026-12-31T01:33:18.973Z",
+  "totalCanonicalQuestions": 1370926,
+  "captureVerified": 1354968,
   "missingDiagram": 2509,
   "missingPassage": 281,
   "ocrCorrupted": 12585,
@@ -108,8 +108,8 @@
     },
     {
       "subjectCode": "COM",
-      "total": 19105,
-      "captureVerified": 18717,
+      "total": 19106,
+      "captureVerified": 18718,
       "missingDiagram": 10,
       "missingPassage": 0,
       "ocrCorrupted": 375,
