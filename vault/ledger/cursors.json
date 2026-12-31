@@ -8337,10 +8337,11 @@
     "examBody": "MULTI",
     "nextPage": 4,
     "totalHarvested": 19,
-    "status": "active",
-    "consecutiveBlocks": 0,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T02:41:41.639Z"
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T03:24:01.956Z",
+    "updatedAt": "2026-12-31T02:54:01.956Z"
   },
   {
     "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -8446,10 +8447,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T11:25:06.170Z"
+    "updatedAt": "2026-12-31T03:00:09.523Z"
   },
   {
     "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8458,10 +8459,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T11:25:06.170Z"
+    "updatedAt": "2026-12-31T03:00:17.196Z"
   },
   {
     "cursorKey": "classroom-api-v2:home-management:full",
@@ -8470,10 +8471,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "active",
+    "status": "completed",
     "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-30T11:25:06.170Z"
+    "updatedAt": "2026-12-31T03:00:31.105Z"
   },
   {
     "cursorKey": "global:scienceqa-img-v2:default:test:0",
@@ -10282,9 +10283,9 @@
     "gapStrikes": 0,
     "lastError": "replay_rate_limited",
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T02:48:01.198Z",
-    "updatedAt": "2026-12-30T18:48:01.198Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T10:54:23.479Z",
+    "updatedAt": "2026-12-31T02:54:23.479Z"
   },
   {
     "cursorKey": "gh-code-search:ssce-question-options",
@@ -12077,13 +12078,12 @@
     "source": "public-classroom",
     "subjectCode": "BIO",
     "examBody": "JAMB",
-    "nextPage": 12,
-    "totalHarvested": 55,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T02:45:39.452Z",
-    "updatedAt": "2026-12-31T00:45:39.452Z"
+    "nextPage": 24,
+    "totalHarvested": 117,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:55:52.997Z"
   },
   {
     "cursorKey": "gh-search:ayomikuolarewaju/jambSample:supabase/migrations/002_seed_questions.sql",
@@ -12332,5 +12332,125 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-31T03:15:21.881Z",
     "updatedAt": "2026-12-31T02:45:21.881Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:music",
+    "source": "public-classroom",
+    "subjectCode": "MUS",
+    "examBody": "JAMB",
+    "nextPage": 8,
+    "totalHarvested": 38,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:56:42.267Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:french",
+    "source": "public-classroom",
+    "subjectCode": "FRE",
+    "examBody": "JAMB",
+    "nextPage": 16,
+    "totalHarvested": 80,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:57:57.205Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:animal-husbandry",
+    "source": "public-classroom",
+    "subjectCode": "AGR",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:58:00.676Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:insurance",
+    "source": "public-classroom",
+    "subjectCode": "COM",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:58:19.628Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:yoruba",
+    "source": "public-classroom",
+    "subjectCode": "YOR",
+    "examBody": "JAMB",
+    "nextPage": 16,
+    "totalHarvested": 79,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:58:51.250Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:book-keeping",
+    "source": "public-classroom",
+    "subjectCode": "ACC",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:58:56.717Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:catering-craft-practice",
+    "source": "public-classroom",
+    "subjectCode": "FDN",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:59:02.020Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:marketing",
+    "source": "public-classroom",
+    "subjectCode": "MKT",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:59:07.852Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:physical-education",
+    "source": "public-classroom",
+    "subjectCode": "PHE",
+    "examBody": "JAMB",
+    "nextPage": 16,
+    "totalHarvested": 80,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:59:56.951Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:office-practice",
+    "source": "public-classroom",
+    "subjectCode": "COM",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T03:00:03.855Z"
   }
 ]

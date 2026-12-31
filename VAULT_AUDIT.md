@@ -1,14 +1,14 @@
 # 🔎 Capture Completeness Audit (Answer-Key Agnostic)
 
-* **Audited At:** `2026-12-31T02:45:46.549Z`
+* **Audited At:** `2026-12-31T03:01:12.356Z`
 * **Policy:** Answer keys and explanations are **not** required. Questions are audited strictly on stem integrity, option completeness, OCR health, and attached diagram/passage presence.
 
 ## Summary
 | Metric | Count |
 | :--- | ---: |
-| **Total Canonical Questions** | **1,371,106** |
-| **Capture Verified (Self-Contained)** | **1,355,148** |
-| **Missing Diagram (needs WebP asset)** | 2,509 |
+| **Total Canonical Questions** | **1,371,228** |
+| **Capture Verified (Self-Contained)** | **1,355,271** |
+| **Missing Diagram (needs WebP asset)** | 2,508 |
 | **Missing Passage (needs context)** | 281 |
 | **OCR Corrupted** | 12,585 |
 | **Incomplete Options** | 583 |
@@ -17,7 +17,7 @@
 | Subject | Total | Capture Verified | Missing Diagram | Missing Passage | OCR Corrupted | Incomplete Options |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
 | **ENG** | 397,812 | 396,632 | 40 | 217 | 626 | 297 |
-| **BIO** | 263,405 | 262,902 | 342 | 5 | 17 | 139 |
+| **BIO** | 263,408 | 262,906 | 341 | 5 | 17 | 139 |
 | **MTH** | 174,117 | 168,674 | 478 | 1 | 4,890 | 74 |
 | **ISC** | 105,338 | 101,852 | 181 | 2 | 3,285 | 18 |
 | **CHM** | 73,812 | 73,529 | 154 | 1 | 117 | 11 |
@@ -26,7 +26,7 @@
 | **SOC** | 34,525 | 34,466 | 4 | 1 | 48 | 6 |
 | **ECO** | 26,037 | 25,513 | 115 | 0 | 406 | 3 |
 | **CRS** | 21,508 | 21,506 | 2 | 0 | 0 | 0 |
-| **PHE** | 21,168 | 21,155 | 6 | 1 | 0 | 6 |
+| **PHE** | 21,178 | 21,165 | 6 | 1 | 0 | 6 |
 | **COM** | 19,106 | 18,718 | 10 | 0 | 375 | 3 |
 | **GEO** | 18,492 | 18,314 | 176 | 0 | 0 | 2 |
 | **LIT** | 18,290 | 18,136 | 95 | 49 | 4 | 6 |
@@ -37,9 +37,9 @@
 | **AGR** | 10,823 | 10,746 | 70 | 0 | 4 | 3 |
 | **IRS** | 7,519 | 7,518 | 0 | 0 | 1 | 0 |
 | **CIV** | 3,948 | 3,943 | 5 | 0 | 0 | 0 |
-| **YOR** | 2,458 | 2,456 | 0 | 0 | 1 | 1 |
+| **YOR** | 2,527 | 2,525 | 0 | 0 | 1 | 1 |
 | **ART** | 2,161 | 2,156 | 5 | 0 | 0 | 0 |
-| **FRE** | 2,034 | 2,031 | 0 | 0 | 1 | 2 |
+| **FRE** | 2,072 | 2,069 | 0 | 0 | 1 | 2 |
 | **HAU** | 1,583 | 1,582 | 0 | 0 | 1 | 0 |
 | **IGB** | 1,517 | 1,515 | 0 | 0 | 1 | 1 |
 | **FDN** | 1,369 | 1,366 | 1 | 0 | 2 | 0 |
@@ -47,5 +47,5 @@
 | **DPR** | 897 | 888 | 8 | 0 | 1 | 0 |
 | **ARB** | 634 | 634 | 0 | 0 | 0 | 0 |
 | **HMG** | 518 | 518 | 0 | 0 | 0 | 0 |
-| **MUS** | 289 | 286 | 0 | 2 | 1 | 0 |
+| **MUS** | 291 | 288 | 0 | 2 | 1 | 0 |
 | **TDR** | 120 | 119 | 1 | 0 | 0 | 0 |

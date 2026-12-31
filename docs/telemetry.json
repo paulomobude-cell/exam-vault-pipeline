@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T02:45:55.144Z",
+  "updatedAt": "2026-12-31T03:01:27.954Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1371106,
-    "withAnswerKey": 1010517,
-    "keyConflicts": 84722,
+    "canonicalQuestions": 1371228,
+    "withAnswerKey": 1010639,
+    "keyConflicts": 84773,
     "missingKey": 360589,
-    "totalAppearances": 1911747,
-    "deduplicatedClonesSaved": 540641,
+    "totalAppearances": 1912086,
+    "deduplicatedClonesSaved": 540858,
     "passages": 173571,
-    "diagramAssets": 8507,
+    "diagramAssets": 8514,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 464016,
+    "JAMB": 464355,
     "WAEC": 156510,
     "NECO": 33633,
     "POST_UTME": 1751,
@@ -46,10 +46,10 @@
     },
     {
       "subjectCode": "BIO",
-      "canonical": 263405,
-      "withAnswerKey": 184319,
+      "canonical": 263408,
+      "withAnswerKey": 184322,
       "keyConflicts": 0,
-      "appearances": 318277
+      "appearances": 318339
     },
     {
       "subjectCode": "MTH",
@@ -137,10 +137,10 @@
     },
     {
       "subjectCode": "PHE",
-      "canonical": 21168,
-      "withAnswerKey": 20788,
+      "canonical": 21178,
+      "withAnswerKey": 20798,
       "keyConflicts": 0,
-      "appearances": 25290
+      "appearances": 25370
     },
     {
       "subjectCode": "HIS",
@@ -186,10 +186,10 @@
     },
     {
       "subjectCode": "FRE",
-      "canonical": 2034,
-      "withAnswerKey": 1994,
+      "canonical": 2072,
+      "withAnswerKey": 2032,
       "keyConflicts": 0,
-      "appearances": 5091
+      "appearances": 5171
     },
     {
       "subjectCode": "HAU",
@@ -207,10 +207,10 @@
     },
     {
       "subjectCode": "YOR",
-      "canonical": 2458,
-      "withAnswerKey": 2236,
+      "canonical": 2527,
+      "withAnswerKey": 2305,
       "keyConflicts": 0,
-      "appearances": 3546
+      "appearances": 3625
     },
     {
       "subjectCode": "ART",
@@ -256,10 +256,10 @@
     },
     {
       "subjectCode": "MUS",
-      "canonical": 289,
-      "withAnswerKey": 289,
+      "canonical": 291,
+      "withAnswerKey": 291,
       "keyConflicts": 0,
-      "appearances": 1145
+      "appearances": 1183
     },
     {
       "subjectCode": "TDR",
@@ -8608,10 +8608,11 @@
       "examBody": "MULTI",
       "nextPage": 4,
       "totalHarvested": 19,
-      "status": "active",
-      "consecutiveBlocks": 0,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T02:41:41.639Z"
+      "lastError": "code_search_http_429",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T03:24:01.956Z",
+      "updatedAt": "2026-12-31T02:54:01.956Z"
     },
     {
       "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -8717,10 +8718,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T11:25:06.170Z"
+      "updatedAt": "2026-12-31T03:00:09.523Z"
     },
     {
       "cursorKey": "classroom-api-v2:food-and-nutrition:full",
@@ -8729,10 +8730,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T11:25:06.170Z"
+      "updatedAt": "2026-12-31T03:00:17.196Z"
     },
     {
       "cursorKey": "classroom-api-v2:home-management:full",
@@ -8741,10 +8742,10 @@
       "examBody": "WAEC",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "updatedAt": "2026-12-30T11:25:06.170Z"
+      "updatedAt": "2026-12-31T03:00:31.105Z"
     },
     {
       "cursorKey": "global:scienceqa-img-v2:default:test:0",
@@ -10553,9 +10554,9 @@
       "gapStrikes": 0,
       "lastError": "replay_rate_limited",
       "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T02:48:01.198Z",
-      "updatedAt": "2026-12-30T18:48:01.198Z"
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2026-12-31T10:54:23.479Z",
+      "updatedAt": "2026-12-31T02:54:23.479Z"
     },
     {
       "cursorKey": "gh-code-search:ssce-question-options",
@@ -12348,13 +12349,12 @@
       "source": "public-classroom",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 12,
-      "totalHarvested": 55,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T02:45:39.452Z",
-      "updatedAt": "2026-12-31T00:45:39.452Z"
+      "nextPage": 24,
+      "totalHarvested": 117,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:55:52.997Z"
     },
     {
       "cursorKey": "gh-search:ayomikuolarewaju/jambSample:supabase/migrations/002_seed_questions.sql",
@@ -12603,9 +12603,139 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-31T03:15:21.881Z",
       "updatedAt": "2026-12-31T02:45:21.881Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:music",
+      "source": "public-classroom",
+      "subjectCode": "MUS",
+      "examBody": "JAMB",
+      "nextPage": 8,
+      "totalHarvested": 38,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:56:42.267Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:french",
+      "source": "public-classroom",
+      "subjectCode": "FRE",
+      "examBody": "JAMB",
+      "nextPage": 16,
+      "totalHarvested": 80,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:57:57.205Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:animal-husbandry",
+      "source": "public-classroom",
+      "subjectCode": "AGR",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:58:00.676Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:insurance",
+      "source": "public-classroom",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:58:19.628Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:yoruba",
+      "source": "public-classroom",
+      "subjectCode": "YOR",
+      "examBody": "JAMB",
+      "nextPage": 16,
+      "totalHarvested": 79,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:58:51.250Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:book-keeping",
+      "source": "public-classroom",
+      "subjectCode": "ACC",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:58:56.717Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:catering-craft-practice",
+      "source": "public-classroom",
+      "subjectCode": "FDN",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:59:02.020Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:marketing",
+      "source": "public-classroom",
+      "subjectCode": "MKT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:59:07.852Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:physical-education",
+      "source": "public-classroom",
+      "subjectCode": "PHE",
+      "examBody": "JAMB",
+      "nextPage": 16,
+      "totalHarvested": 80,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T02:59:56.951Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:office-practice",
+      "source": "public-classroom",
+      "subjectCode": "COM",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 0,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T03:00:03.855Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52888897719_1",
+      "source": "all",
+      "itemsFetched": 339,
+      "newCanonical": 122,
+      "clonesLinked": 217,
+      "keyConflicts": 51,
+      "status": "continuing",
+      "timestamp": "2026-12-31T03:01:12.365Z"
+    },
     {
       "runId": "gh_52887377672_1",
       "source": "all",
@@ -12845,16 +12975,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T22:20:15.043Z"
-    },
-    {
-      "runId": "gh_52849460016_1",
-      "source": "all",
-      "itemsFetched": 75,
-      "newCanonical": 0,
-      "clonesLinked": 75,
-      "keyConflicts": 4,
-      "status": "continuing",
-      "timestamp": "2026-12-30T22:12:23.319Z"
     }
   ]
 }
