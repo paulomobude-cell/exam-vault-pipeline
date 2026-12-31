@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T05:18:19.733Z",
+  "updatedAt": "2026-12-31T05:42:28.392Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1371264,
-    "withAnswerKey": 1010675,
-    "keyConflicts": 48166,
+    "canonicalQuestions": 1371489,
+    "withAnswerKey": 1010900,
+    "keyConflicts": 41832,
     "missingKey": 360589,
-    "totalAppearances": 1912711,
-    "deduplicatedClonesSaved": 541447,
+    "totalAppearances": 1913141,
+    "deduplicatedClonesSaved": 541652,
     "passages": 173571,
     "diagramAssets": 8516,
-    "sqlBatchFiles": 368
+    "sqlBatchFiles": 369
   },
   "byExamBody": {
-    "JAMB": 464595,
+    "JAMB": 465025,
     "WAEC": 156863,
     "NECO": 33653,
     "POST_UTME": 1751,
@@ -54,10 +54,10 @@
     },
     {
       "subjectCode": "MTH",
-      "canonical": 174117,
-      "withAnswerKey": 152305,
+      "canonical": 174161,
+      "withAnswerKey": 152349,
       "keyConflicts": 0,
-      "appearances": 218054
+      "appearances": 218103
     },
     {
       "subjectCode": "ISC",
@@ -82,10 +82,10 @@
     },
     {
       "subjectCode": "GOV",
-      "canonical": 44412,
-      "withAnswerKey": 41599,
+      "canonical": 44457,
+      "withAnswerKey": 41644,
       "keyConflicts": 0,
-      "appearances": 80913
+      "appearances": 81053
     },
     {
       "subjectCode": "ECO",
@@ -124,10 +124,10 @@
     },
     {
       "subjectCode": "LIT",
-      "canonical": 18310,
-      "withAnswerKey": 16197,
+      "canonical": 18441,
+      "withAnswerKey": 16328,
       "keyConflicts": 0,
-      "appearances": 36527
+      "appearances": 36727
     },
     {
       "subjectCode": "ACC",
@@ -166,10 +166,10 @@
     },
     {
       "subjectCode": "CSC",
-      "canonical": 11351,
-      "withAnswerKey": 10889,
+      "canonical": 11356,
+      "withAnswerKey": 10894,
       "keyConflicts": 0,
-      "appearances": 13739
+      "appearances": 13780
     },
     {
       "subjectCode": "IRS",
@@ -8607,13 +8607,12 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 4,
-      "totalHarvested": 19,
-      "lastError": "code_search_http_429",
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T05:34:10.679Z",
-      "updatedAt": "2026-12-31T03:34:10.679Z"
+      "nextPage": 5,
+      "totalHarvested": 25,
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T05:40:19.201Z"
     },
     {
       "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -10670,11 +10669,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 0,
       "gapStrikes": 0,
-      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
-      "status": "asn_quarantined",
-      "consecutiveBlocks": 4,
-      "nextRetryAfter": "2027-01-01T05:17:28.155Z",
-      "updatedAt": "2026-12-31T05:17:28.155Z"
+      "lastError": "cdx_http_503",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T06:41:15.452Z",
+      "updatedAt": "2026-12-31T05:40:40.758Z"
     },
     {
       "cursorKey": "classroom-archive:neco:agricultural-science",
@@ -12134,9 +12133,9 @@
       "totalHarvested": 20,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T05:19:21.352Z",
-      "updatedAt": "2026-12-31T03:19:21.352Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T13:40:25.898Z",
+      "updatedAt": "2026-12-31T05:40:25.898Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:catering-craft-practice",
@@ -12529,13 +12528,12 @@
       "source": "public-classroom",
       "subjectCode": "CSC",
       "examBody": "JAMB",
-      "nextPage": 67,
-      "totalHarvested": 330,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T05:25:43.980Z",
-      "updatedAt": "2026-12-31T03:25:43.980Z"
+      "nextPage": 75,
+      "totalHarvested": 371,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T05:41:33.225Z"
     },
     {
       "cursorKey": "gh-search:OAEOFFICIAL/test.oae-web:Quizzes/data/history.json",
@@ -12730,9 +12728,59 @@
       "totalHarvested": 12,
       "status": "completed",
       "updatedAt": "2026-12-31T04:29:45.147Z"
+    },
+    {
+      "cursorKey": "gh-search:RanaAreeb/GroupXam1:app/exams/jamb/data/mathematics-mock-exam/jamb-mathematics-2013.json",
+      "source": "github-datasets",
+      "subjectCode": "MTH",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 49,
+      "status": "completed",
+      "updatedAt": "2026-12-31T05:40:28.784Z"
+    },
+    {
+      "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/jamb-government-p3.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 40,
+      "status": "completed",
+      "updatedAt": "2026-12-31T05:40:30.134Z"
+    },
+    {
+      "cursorKey": "gh-search:CoreLink-tech/jambnaija:content/jamb/subjects/government/2025.json",
+      "source": "github-datasets",
+      "subjectCode": "GOV",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 100,
+      "status": "completed",
+      "updatedAt": "2026-12-31T05:40:30.286Z"
+    },
+    {
+      "cursorKey": "gh-search:CoreLink-tech/jambnaija:content/jamb/subjects/literature/2020-2021.json",
+      "source": "github-datasets",
+      "subjectCode": "LIT",
+      "examBody": "JAMB",
+      "nextPage": 1,
+      "totalHarvested": 200,
+      "status": "completed",
+      "updatedAt": "2026-12-31T05:40:30.719Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52909347585_1",
+      "source": "all",
+      "itemsFetched": 430,
+      "newCanonical": 225,
+      "clonesLinked": 205,
+      "keyConflicts": 37,
+      "status": "continuing",
+      "timestamp": "2026-12-31T05:42:14.960Z"
+    },
     {
       "runId": "gh_52906642792_1",
       "source": "all",
@@ -12972,16 +13020,6 @@
       "keyConflicts": 11,
       "status": "continuing",
       "timestamp": "2026-12-31T00:46:21.636Z"
-    },
-    {
-      "runId": "gh_52869826591_1",
-      "source": "all",
-      "itemsFetched": 10,
-      "newCanonical": 0,
-      "clonesLinked": 10,
-      "keyConflicts": 1,
-      "status": "continuing",
-      "timestamp": "2026-12-31T00:32:32.331Z"
     }
   ]
 }

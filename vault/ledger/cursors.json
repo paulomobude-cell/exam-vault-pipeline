@@ -8335,13 +8335,12 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 4,
-    "totalHarvested": 19,
-    "lastError": "code_search_http_429",
-    "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T05:34:10.679Z",
-    "updatedAt": "2026-12-31T03:34:10.679Z"
+    "nextPage": 5,
+    "totalHarvested": 25,
+    "status": "active",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T05:40:19.201Z"
   },
   {
     "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -10398,11 +10397,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
-    "status": "asn_quarantined",
-    "consecutiveBlocks": 4,
-    "nextRetryAfter": "2027-01-01T05:17:28.155Z",
-    "updatedAt": "2026-12-31T05:17:28.155Z"
+    "lastError": "cdx_http_503",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T06:41:15.452Z",
+    "updatedAt": "2026-12-31T05:40:40.758Z"
   },
   {
     "cursorKey": "classroom-archive:neco:agricultural-science",
@@ -11862,9 +11861,9 @@
     "totalHarvested": 20,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T05:19:21.352Z",
-    "updatedAt": "2026-12-31T03:19:21.352Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T13:40:25.898Z",
+    "updatedAt": "2026-12-31T05:40:25.898Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:catering-craft-practice",
@@ -12257,13 +12256,12 @@
     "source": "public-classroom",
     "subjectCode": "CSC",
     "examBody": "JAMB",
-    "nextPage": 67,
-    "totalHarvested": 330,
-    "lastError": "myschool_api_waf_or_network_block",
-    "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T05:25:43.980Z",
-    "updatedAt": "2026-12-31T03:25:43.980Z"
+    "nextPage": 75,
+    "totalHarvested": 371,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T05:41:33.225Z"
   },
   {
     "cursorKey": "gh-search:OAEOFFICIAL/test.oae-web:Quizzes/data/history.json",
@@ -12458,5 +12456,45 @@
     "totalHarvested": 12,
     "status": "completed",
     "updatedAt": "2026-12-31T04:29:45.147Z"
+  },
+  {
+    "cursorKey": "gh-search:RanaAreeb/GroupXam1:app/exams/jamb/data/mathematics-mock-exam/jamb-mathematics-2013.json",
+    "source": "github-datasets",
+    "subjectCode": "MTH",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 49,
+    "status": "completed",
+    "updatedAt": "2026-12-31T05:40:28.784Z"
+  },
+  {
+    "cursorKey": "gh-search:abasiono23/Knowzoneai:apps/server/data/exams/jamb-government-p3.json",
+    "source": "github-datasets",
+    "subjectCode": "GOV",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 40,
+    "status": "completed",
+    "updatedAt": "2026-12-31T05:40:30.134Z"
+  },
+  {
+    "cursorKey": "gh-search:CoreLink-tech/jambnaija:content/jamb/subjects/government/2025.json",
+    "source": "github-datasets",
+    "subjectCode": "GOV",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 100,
+    "status": "completed",
+    "updatedAt": "2026-12-31T05:40:30.286Z"
+  },
+  {
+    "cursorKey": "gh-search:CoreLink-tech/jambnaija:content/jamb/subjects/literature/2020-2021.json",
+    "source": "github-datasets",
+    "subjectCode": "LIT",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 200,
+    "status": "completed",
+    "updatedAt": "2026-12-31T05:40:30.719Z"
   }
 ]
