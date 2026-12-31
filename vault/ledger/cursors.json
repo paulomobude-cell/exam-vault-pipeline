@@ -1112,10 +1112,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "blocked",
-    "consecutiveBlocks": 5,
-    "nextRetryAfter": "2026-12-31T07:48:02.877Z",
-    "updatedAt": "2026-12-30T23:48:02.877Z"
+    "status": "asn_quarantined",
+    "consecutiveBlocks": 6,
+    "nextRetryAfter": "2027-01-01T07:57:09.277Z",
+    "updatedAt": "2026-12-31T07:57:09.277Z"
   },
   {
     "cursorKey": "gh-disc-repo:SeniorKhalid/PrepMasterNG:__ALL__",
@@ -11065,10 +11065,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "active",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T07:09:03.375Z"
+    "status": "asn_quarantined",
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2027-01-01T07:57:03.507Z",
+    "updatedAt": "2026-12-31T07:57:03.507Z"
   },
   {
     "cursorKey": "wayback:myschool-agr",
@@ -11531,10 +11531,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T07:44:04.577Z",
-    "updatedAt": "2026-12-30T23:44:04.577Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T07:57:02.266Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:literature-in-english",
