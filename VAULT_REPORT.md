@@ -1,24 +1,24 @@
 # 📊 Live Exam Vault Harvester Report (Zero-AI / Zero-API-Key)
 
 * **Harvester Status:** `CONTINUING`
-* **Last Heartbeat:** `2026-12-31T01:33:34.494Z`
+* **Last Heartbeat:** `2026-12-31T01:45:48.679Z`
 * **Engine:** 100% Deterministic Web + Open-Dataset Harvester & 64-Bit SimHash Deduplicator (Zero Gemini/OpenAI Keys, Zero R2/Cloudflare)
 
 ## Vault Totals
 | Metric | Count |
 | :--- | ---: |
-| **Unique Canonical Questions (`vault/questions/`)** | **1,370,926** |
-| **Questions with Published Answer Key** | **1,010,429** |
-| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,910,841** |
-| **Duplicate Clones Merged (`vault/fingerprints/`)** | **539,915** |
+| **Unique Canonical Questions (`vault/questions/`)** | **1,370,929** |
+| **Questions with Published Answer Key** | **1,010,432** |
+| **Total Exam Appearances Linked (`vault/appearances/`)** | **1,910,861** |
+| **Duplicate Clones Merged (`vault/fingerprints/`)** | **539,932** |
 | **Shared Passages (`vault/passages/`)** | **173,571** |
-| **Downloaded WebP Diagrams (`vault/assets/`)** | **8,495** |
+| **Downloaded WebP Diagrams (`vault/assets/`)** | **8,497** |
 | **Portable SQL Batch Files (`vault/sql-batches/`)** | **368** |
 
 ## Appearances by Exam Body
 | JAMB | WAEC | NECO | POST-UTME | BECE | RACE | MMLU | NEET | GMAT-GRE | USMLE | SAT | SCIENCEQA | LSAT | ARC | OLYMPIAD | SCIQ | JUPEB | JEE | IJMB | A-LEVEL | AP |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 463,122 | 156,510 | 33,621 | 1,751 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
+| 463,142 | 156,510 | 33,621 | 1,751 | 1,570 | 331,544 | 270,574 | 244,158 | 134,222 | 73,700 | 66,067 | 31,540 | 29,401 | 23,708 | 14,625 | 13,679 | 9,410 | 8,317 | 2,386 | 468 | 468 |
 
 ## Subject Inventory
 | Subject | Canonical Qs | With Answer Key | Total Appearances |
@@ -36,7 +36,7 @@
 | **SOC** | 34,525 | 33,167 | 39,542 |
 | **COM** | 19,106 | 16,468 | 39,423 |
 | **LIT** | 18,259 | 16,146 | 36,462 |
-| **ACC** | 16,478 | 15,660 | 32,742 |
+| **ACC** | 16,481 | 15,663 | 32,762 |
 | **PHE** | 21,168 | 20,788 | 25,290 |
 | **HIS** | 12,057 | 12,006 | 21,609 |
 | **FUR_MTH** | 17,514 | 3,088 | 19,704 |

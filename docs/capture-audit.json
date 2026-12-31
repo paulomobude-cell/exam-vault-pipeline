@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-12-31T01:33:18.973Z",
-  "totalCanonicalQuestions": 1370926,
-  "captureVerified": 1354968,
+  "auditedAt": "2026-12-31T01:45:33.356Z",
+  "totalCanonicalQuestions": 1370929,
+  "captureVerified": 1354971,
   "missingDiagram": 2509,
   "missingPassage": 281,
   "ocrCorrupted": 12585,
@@ -144,8 +144,8 @@
     },
     {
       "subjectCode": "ACC",
-      "total": 16478,
-      "captureVerified": 15939,
+      "total": 16481,
+      "captureVerified": 15942,
       "missingDiagram": 1,
       "missingPassage": 0,
       "ocrCorrupted": 538,

@@ -11604,13 +11604,12 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 2,
-    "totalHarvested": 6,
-    "lastError": "code_search_http_429",
-    "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T01:34:49.075Z",
-    "updatedAt": "2026-12-31T01:04:49.075Z"
+    "nextPage": 3,
+    "totalHarvested": 8,
+    "status": "active",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T01:41:34.763Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
@@ -12159,5 +12158,18 @@
     "consecutiveBlocks": 1,
     "nextRetryAfter": "2026-12-31T02:02:38.864Z",
     "updatedAt": "2026-12-31T01:32:38.864Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:accounts-principles-of-accounts",
+    "source": "public-classroom",
+    "subjectCode": "ACC",
+    "examBody": "JAMB",
+    "nextPage": 5,
+    "totalHarvested": 20,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T02:14:53.552Z",
+    "updatedAt": "2026-12-31T01:44:53.552Z"
   }
 ]

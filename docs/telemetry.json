@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T01:33:34.494Z",
+  "updatedAt": "2026-12-31T01:45:48.679Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1370926,
-    "withAnswerKey": 1010429,
-    "keyConflicts": 92426,
+    "canonicalQuestions": 1370929,
+    "withAnswerKey": 1010432,
+    "keyConflicts": 90995,
     "missingKey": 360497,
-    "totalAppearances": 1910841,
-    "deduplicatedClonesSaved": 539915,
+    "totalAppearances": 1910861,
+    "deduplicatedClonesSaved": 539932,
     "passages": 173571,
-    "diagramAssets": 8495,
+    "diagramAssets": 8497,
     "sqlBatchFiles": 368
   },
   "byExamBody": {
-    "JAMB": 463122,
+    "JAMB": 463142,
     "WAEC": 156510,
     "NECO": 33621,
     "POST_UTME": 1751,
@@ -130,10 +130,10 @@
     },
     {
       "subjectCode": "ACC",
-      "canonical": 16478,
-      "withAnswerKey": 15660,
+      "canonical": 16481,
+      "withAnswerKey": 15663,
       "keyConflicts": 0,
-      "appearances": 32742
+      "appearances": 32762
     },
     {
       "subjectCode": "PHE",
@@ -11875,13 +11875,12 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 2,
-      "totalHarvested": 6,
-      "lastError": "code_search_http_429",
-      "status": "blocked",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T01:34:49.075Z",
-      "updatedAt": "2026-12-31T01:04:49.075Z"
+      "nextPage": 3,
+      "totalHarvested": 8,
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T01:41:34.763Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
@@ -12430,9 +12429,32 @@
       "consecutiveBlocks": 1,
       "nextRetryAfter": "2026-12-31T02:02:38.864Z",
       "updatedAt": "2026-12-31T01:32:38.864Z"
+    },
+    {
+      "cursorKey": "classroom-archive:jamb-y2025:accounts-principles-of-accounts",
+      "source": "public-classroom",
+      "subjectCode": "ACC",
+      "examBody": "JAMB",
+      "nextPage": 5,
+      "totalHarvested": 20,
+      "lastError": "myschool_api_waf_or_network_block",
+      "status": "blocked",
+      "consecutiveBlocks": 1,
+      "nextRetryAfter": "2026-12-31T02:14:53.552Z",
+      "updatedAt": "2026-12-31T01:44:53.552Z"
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52879647314_1",
+      "source": "all",
+      "itemsFetched": 20,
+      "newCanonical": 3,
+      "clonesLinked": 17,
+      "keyConflicts": 4,
+      "status": "continuing",
+      "timestamp": "2026-12-31T01:45:33.372Z"
+    },
     {
       "runId": "gh_52878188010_1",
       "source": "all",
@@ -12672,16 +12694,6 @@
       "keyConflicts": 21,
       "status": "continuing",
       "timestamp": "2026-12-30T21:19:38.034Z"
-    },
-    {
-      "runId": "gh_52839500971_1",
-      "source": "all",
-      "itemsFetched": 10,
-      "newCanonical": 3,
-      "clonesLinked": 7,
-      "keyConflicts": 1,
-      "status": "continuing",
-      "timestamp": "2026-12-30T21:10:13.840Z"
     }
   ]
 }
