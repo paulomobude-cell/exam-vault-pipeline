@@ -1721,3 +1721,5 @@
 {"canonicalId":"q_igb_a0f42c62-250","exactHash":"a5f7d9a25a29ad87cab08c353d53ae28","simhashHex":"b6f390140ab5a67f","numericSig":"N:[]|NEG:[]","tokens":["gn_okwu","okwu_igwe","igwe_nigbo"],"answerKey":"C"}
 {"canonicalId":"q_igb_65b0b546-b4f","exactHash":"db4880ae0ccb7d561406856eaaf9ace3","simhashHex":"9825a530f0c46fd1","numericSig":"N:[]|NEG:[]","tokens":["kedu_akara","akara_dansda","dansda_igbo"],"answerKey":"B"}
 {"canonicalId":"q_igb_4f6c8c44-210","exactHash":"5e4185dc24352a958e448abd0e5bd46d","simhashHex":"37624d252003084a","numericSig":"N:[]|NEG:[]","tokens":["nd_okwu","okwu_igbo","igbo_kedu","kedu_ngwaa"],"answerKey":"C"}
+{"canonicalId":"q_igb_015ab821-a60","exactHash":"fe6cb31cc635751c79cfb4d153e2e0d5","simhashHex":"1b960638209e37bd","numericSig":"N:[]|NEG:[]","tokens":["nederede_otu","otu_na","na_nd","nd_mere","mere_jizi","jizi_ar","ar_osisi","osisi_dara","dara_elu"],"answerKey":"D"}
+{"canonicalId":"q_igb_f0857ee8-72e","exactHash":"8cc7cd14d2934b3be955e1b5ec1903d1","simhashHex":"c0da770273d5fede","numericSig":"N:[]|NEG:[]","tokens":["aka_ar","ar_ederede","ederede_ptara"],"answerKey":"B"}
