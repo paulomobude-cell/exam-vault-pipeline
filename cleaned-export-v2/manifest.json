@@ -19,14 +19,14 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 44101,
-    "remainingToLabelObj": 117345,
-    "wrongSubjectFlags": 976,
+    "manuallyLabeledObj": 44601,
+    "remainingToLabelObj": 116845,
+    "wrongSubjectFlags": 996,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 44198,
-    "remainingToLabelTotal": 124992,
-    "crossSubjectRehomed": 550
+    "manuallyLabeledTotal": 44698,
+    "remainingToLabelTotal": 124492,
+    "crossSubjectRehomed": 551
   },
   "subjects": [
     {
@@ -277,12 +277,12 @@
         "batches/GEO-batch-004.json"
       ],
       "brokenQuarantined": 41,
-      "manuallyLabeledObj": 2250,
-      "remainingToLabelObj": 4342,
+      "manuallyLabeledObj": 2750,
+      "remainingToLabelObj": 3842,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 281,
-      "manuallyLabeledTotal": 2250,
-      "remainingToLabelTotal": 4623
+      "manuallyLabeledTotal": 2750,
+      "remainingToLabelTotal": 4123
     },
     {
       "subjectCode": "IRS",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T09:14:45.704998+00:00"
+  "updatedAt": "2026-12-31T09:16:25.688375+00:00"
 }

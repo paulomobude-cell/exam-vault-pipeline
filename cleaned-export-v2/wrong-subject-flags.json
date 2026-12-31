@@ -3724,6 +3724,13 @@
     "stemPreview": "Given that r = (10 N , 200&ordm;) and n = (16 N , 020&ordm;), find (3r - 2n)."
   },
   {
+    "id": "q_geo_039664d1-4f5",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a river profile diagram with section B labelled but no diagram asset is present",
+    "stemPreview": "In the river profile diagram, the section labelled B is the"
+  },
+  {
     "id": "q_geo_044b609c-607",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3752,6 +3759,27 @@
     "stemPreview": "Study the map of joja district and use it to answer this question"
   },
   {
+    "id": "q_geo_141074a3-73d",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a population pyramid shown but no diagram asset is present",
+    "stemPreview": "The population structure shown in the pyramid is typical of"
+  },
+  {
+    "id": "q_geo_14207dbe-53d",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a levelling book and its values but no table asset is present",
+    "stemPreview": "In the levelling book shown, the reduced level of point A is"
+  },
+  {
+    "id": "q_geo_15bd159a-39a",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a population table and its values but no table asset is present",
+    "stemPreview": "In the table, the state with the lowest population density is"
+  },
+  {
     "id": "q_geo_1905e8ba-2e4",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3766,11 +3794,25 @@
     "stemPreview": "In the pie chart of farm output, the angle of the sector for cassava is"
   },
   {
+    "id": "q_geo_1f83f3f4-d47",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a traverse table and its values but no table asset is present",
+    "stemPreview": "In the traverse table, the total length of the traverse ABCA is"
+  },
+  {
     "id": "q_geo_215103b8-e67",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "Economics: life expectancy as development indicator",
     "stemPreview": "Which of the following indices is most commonly used as a direct measure of a country's level of development?"
+  },
+  {
+    "id": "q_geo_24026e69-247",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a climate graph of Station A but no graph asset is present",
+    "stemPreview": "The climate graph of Station A shows that the wettest month is"
   },
   {
     "id": "q_geo_2bc0e022-e9f",
@@ -3794,6 +3836,13 @@
     "stemPreview": "Study the map of the Jada district and use it to answer this question"
   },
   {
+    "id": "q_geo_3b751a9c-a44",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sketch map with a dashed line but no map asset is present",
+    "stemPreview": "On the sketch map, the dashed line running north to south is"
+  },
+  {
     "id": "q_geo_41aa22fd-031",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3808,6 +3857,20 @@
     "stemPreview": "The climate graph of Station B shows that the rainy season lasts about"
   },
   {
+    "id": "q_geo_480eaa8f-2fb",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a map line X-Y for a cross-section but no map asset is present",
+    "stemPreview": "A cross-section drawn along the line X–Y on the map would show"
+  },
+  {
+    "id": "q_geo_4f530f49-d5e",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a compass rose with labelled arrow B but no diagram asset is present",
+    "stemPreview": "On the compass rose shown, the arrow B points in the direction"
+  },
+  {
     "id": "q_geo_4f7e1656-4a5",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3820,6 +3883,20 @@
     "paperType": "OBJ",
     "wrongSubject": "Economics: balance of trade calculation",
     "stemPreview": "A trade officer computed the balance of trade for Nigeria last year from visible trade figures: total exports of goods were 480.5 billion na"
+  },
+  {
+    "id": "q_geo_577352e2-0cc",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a population table and its values but no table asset is present",
+    "stemPreview": "Using the table, the population density of Kano in 2006 was about"
+  },
+  {
+    "id": "q_geo_58f85b2d-cc7",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a contour pattern shown but no diagram asset is present",
+    "stemPreview": "The contour pattern shown, with long oval contours, represents"
   },
   {
     "id": "q_geo_5aed36e6-004",
@@ -3841,6 +3918,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a sketch map and its scale but no map asset is present",
     "stemPreview": "On the sketch map, the road from P to Q measures 9 cm. The actual length of the road is"
+  },
+  {
+    "id": "q_geo_67929b5f-fd4",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
+    "stemPreview": "In the pie chart, maize forms what percentage of total output?"
   },
   {
     "id": "q_geo_6a9acb23-b9d",
@@ -3883,6 +3967,20 @@
     "paperType": "OBJ",
     "wrongSubject": "Government: derivation principle in revenue allocation",
     "stemPreview": "The principle by which oil-producing states receive at least 13% of revenue from their resources is called"
+  },
+  {
+    "id": "q_geo_8455d9ba-4d4",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
+    "stemPreview": "In the bar chart, the increase in arrivals from 2021 to 2022 was"
+  },
+  {
+    "id": "q_geo_8b958384-940",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Government: Africa Day and the OAU/African Union",
+    "stemPreview": "Africa Day, marking the founding of the OAU, is observed on"
   },
   {
     "id": "q_geo_92b7f965-a01",
@@ -3955,6 +4053,20 @@
     "stemPreview": "Study the map of Jada districts and use it to answer this question"
   },
   {
+    "id": "q_geo_c700c26d-9ee",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cross-section diagram with labelled block Q but no diagram asset is present",
+    "stemPreview": "In the cross-section shown, the block of crust labelled Q is a"
+  },
+  {
+    "id": "q_geo_d3546f81-e28",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sketch map showing towns X and Y but no map asset is present",
+    "stemPreview": "On the sketch map, town X lies in which direction from town Y?"
+  },
+  {
     "id": "q_geo_d4b9924e-46b",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3976,11 +4088,25 @@
     "stemPreview": "The demand by oil-producing communities for greater ownership and benefit from their resources is called"
   },
   {
+    "id": "q_geo_dd53387d-8c9",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Diagram I and Diagram II but no diagram asset is present",
+    "stemPreview": "Neap tides occur when the Moon and Sun are positioned as in"
+  },
+  {
     "id": "q_geo_ded04be2-c05",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a contour map and asks which side is steeper but no map asset is present",
     "stemPreview": "The contour map shows that the slope of the hill is steeper on the side of"
+  },
+  {
+    "id": "q_geo_e0685501-ce9",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
+    "stemPreview": "In the pie chart, the angle of the sector for organic matter is"
   },
   {
     "id": "q_geo_e345f07c-edb",
@@ -3997,6 +4123,13 @@
     "stemPreview": "According to the line graph, the population in 2010 was about how many times that of 1960?"
   },
   {
+    "id": "q_geo_f042921e-1ad",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a meander diagram with bank X labelled but no diagram asset is present",
+    "stemPreview": "In the meander diagram, the bank marked X is mainly shaped by"
+  },
+  {
     "id": "q_geo_f15ddf3e-a50",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4009,6 +4142,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a sketch map and its scale but no map asset is present",
     "stemPreview": "On the sketch map, the distance along the railway from X to Y is 6 cm. The actual distance is"
+  },
+  {
+    "id": "q_geo_fc430b55-d60",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a population table and its values but no table asset is present",
+    "stemPreview": "In the table, the proportion of the population aged 0–14 is"
   },
   {
     "id": "q_geo_fd838b5e-577",
