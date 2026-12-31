@@ -3801,6 +3801,13 @@
     "stemPreview": "The block labelled Q in the crustal diagram is a"
   },
   {
+    "id": "q_geo_184af449-77c",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an arrow on a sketch map but no map asset is present",
+    "stemPreview": "The arrow on the right of the sketch map shows"
+  },
+  {
     "id": "q_geo_1905e8ba-2e4",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3927,6 +3934,13 @@
     "stemPreview": "The climate graph of Station B shows that the rainy season lasts about"
   },
   {
+    "id": "q_geo_4667c4d6-1a4",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station A rainfall data but no table or graph asset is present",
+    "stemPreview": "The total annual rainfall of Station A is"
+  },
+  {
     "id": "q_geo_46ac54f0-b24",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3946,6 +3960,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
     "stemPreview": "In the pie chart, the angle of the sector for yam is"
+  },
+  {
+    "id": "q_geo_4c0c97ab-6a6",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trade table and its values but no table asset is present",
+    "stemPreview": "In the table, the balance of trade in 2021 was"
   },
   {
     "id": "q_geo_4f530f49-d5e",
@@ -3990,6 +4011,13 @@
     "stemPreview": "The continental organisation of African states, which replaced the OAU in 2002, is"
   },
   {
+    "id": "q_geo_62bd9ce3-8a9",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station Q rainfall data but no table or graph asset is present",
+    "stemPreview": "The total annual rainfall at Station Q is"
+  },
+  {
     "id": "q_geo_6302e803-96a",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4032,11 +4060,25 @@
     "stemPreview": "Sunrise and sunset are not proofs that the Earth is spherical in shape, as they can be observed on other celestial bodies as well."
   },
   {
+    "id": "q_geo_70ae25c0-046",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a climate graph shown but no graph asset is present",
+    "stemPreview": "The graph shown is typical of which climate?"
+  },
+  {
     "id": "q_geo_729dd044-413",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to Diagram I and Diagram II but no diagram asset is present",
     "stemPreview": "Spring tides occur when the Sun, Earth and Moon are in the position shown in"
+  },
+  {
+    "id": "q_geo_76cf34ff-709",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station P rainfall data but no table or graph asset is present",
+    "stemPreview": "The total annual rainfall at Station P is"
   },
   {
     "id": "q_geo_79fd06ca-656",
@@ -4060,6 +4102,13 @@
     "stemPreview": "In the valley pattern shown, the lowest contour value is"
   },
   {
+    "id": "q_geo_831e379f-580",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a trade table and its values but no table asset is present",
+    "stemPreview": "In the table, the balance of trade in 2022 was"
+  },
+  {
     "id": "q_geo_83bf3e4d-e2a",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4072,6 +4121,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
     "stemPreview": "In the bar chart, the increase in arrivals from 2021 to 2022 was"
+  },
+  {
+    "id": "q_geo_853d0765-b54",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spur contour pattern shown but no map asset is present",
+    "stemPreview": "In the spur pattern shown, the land is highest"
   },
   {
     "id": "q_geo_855a721c-ec5",
@@ -4102,6 +4158,13 @@
     "stemPreview": "If the population of an area is 690 million and the land area is 300 000 km 2 ,the population density is approximately?"
   },
   {
+    "id": "q_geo_938d20c6-d14",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram and its class values but no chart asset is present",
+    "stemPreview": "In the histogram shown, the modal class is"
+  },
+  {
     "id": "q_geo_9631e1c9-f15",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4121,6 +4184,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a ridge contour pattern and its values but no map asset is present",
     "stemPreview": "In the ridge pattern shown, the highest contour is"
+  },
+  {
+    "id": "q_geo_9c48ad5f-7b8",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a rainfall and temperature graph but no graph asset is present",
+    "stemPreview": "The rainfall and temperature graph represents"
   },
   {
     "id": "q_geo_9d183143-32f",
@@ -4221,6 +4291,13 @@
     "stemPreview": "In the pie chart, water and air together make up"
   },
   {
+    "id": "q_geo_c6239701-28b",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station Y rainfall data but no table or graph asset is present",
+    "stemPreview": "The total annual rainfall of Station Y is"
+  },
+  {
     "id": "q_geo_c700c26d-9ee",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4268,6 +4345,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: references mapped area and River Obe but no map asset is present",
     "stemPreview": "The true bearing, to the nearest degree of the highest peak in the mapped area from the center of the bridge across River Obe is?"
+  },
+  {
+    "id": "q_geo_dadb1a5b-3b4",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station B rainfall data but no table or graph asset is present",
+    "stemPreview": "The total annual rainfall of Station B is"
   },
   {
     "id": "q_geo_dd532367-a69",
@@ -4366,6 +4450,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a sketch map and its scale but no map asset is present",
     "stemPreview": "On the sketch map, the distance along the railway from X to Y is 6 cm. The actual distance is"
+  },
+  {
+    "id": "q_geo_fbfafa7e-779",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station Z rainfall data but no table or graph asset is present",
+    "stemPreview": "The total annual rainfall of Station Z is"
   },
   {
     "id": "q_geo_fc430b55-d60",
