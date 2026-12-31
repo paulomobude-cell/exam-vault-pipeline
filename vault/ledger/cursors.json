@@ -456,10 +456,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "blocked",
+    "status": "asn_quarantined",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T15:14:17.498Z",
-    "updatedAt": "2026-12-31T07:14:17.498Z"
+    "nextRetryAfter": "2027-01-01T07:22:42.411Z",
+    "updatedAt": "2026-12-31T07:22:42.411Z"
   },
   {
     "cursorKey": "assure:neco",
@@ -468,10 +468,10 @@
     "examBody": "NECO",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "blocked",
+    "status": "asn_quarantined",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T15:14:54.577Z",
-    "updatedAt": "2026-12-31T07:14:54.577Z"
+    "nextRetryAfter": "2027-01-01T07:22:42.411Z",
+    "updatedAt": "2026-12-31T07:22:42.411Z"
   },
   {
     "cursorKey": "assure:jamb",
@@ -552,10 +552,10 @@
     "examBody": "POST_UTME",
     "nextPage": 2,
     "totalHarvested": 0,
-    "status": "blocked",
+    "status": "asn_quarantined",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T15:12:31.153Z",
-    "updatedAt": "2026-12-31T07:12:31.153Z"
+    "nextRetryAfter": "2027-01-01T07:22:42.411Z",
+    "updatedAt": "2026-12-31T07:22:42.411Z"
   },
   {
     "cursorKey": "myschoolgist:jamb-questions",
@@ -564,10 +564,10 @@
     "examBody": "JAMB",
     "nextPage": 2,
     "totalHarvested": 0,
-    "status": "blocked",
+    "status": "asn_quarantined",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T15:12:53.125Z",
-    "updatedAt": "2026-12-31T07:12:53.125Z"
+    "nextRetryAfter": "2027-01-01T07:22:42.411Z",
+    "updatedAt": "2026-12-31T07:22:42.411Z"
   },
   {
     "cursorKey": "myschoolgist:waec-questions",
@@ -576,10 +576,10 @@
     "examBody": "WAEC",
     "nextPage": 1,
     "totalHarvested": 0,
-    "status": "blocked",
+    "status": "asn_quarantined",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T15:13:24.796Z",
-    "updatedAt": "2026-12-31T07:13:24.796Z"
+    "nextRetryAfter": "2027-01-01T07:22:42.411Z",
+    "updatedAt": "2026-12-31T07:22:42.411Z"
   },
   {
     "cursorKey": "gh-tree:sam-oye-json:__ALL__",
@@ -9539,13 +9539,12 @@
     "source": "github-datasets",
     "subjectCode": "MULTI",
     "examBody": "MULTI",
-    "nextPage": 4,
+    "nextPage": 5,
     "totalHarvested": 2,
-    "lastError": "code_search_http_429",
     "status": "active",
-    "consecutiveBlocks": 3,
+    "consecutiveBlocks": 0,
     "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T07:09:03.375Z"
+    "updatedAt": "2026-12-31T07:22:52.365Z"
   },
   {
     "cursorKey": "wayback:myschool-phy",
@@ -10823,10 +10822,10 @@
     "nextPage": 3,
     "totalHarvested": 30,
     "lastError": "code_search_http_429",
-    "status": "active",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T07:09:03.375Z"
+    "status": "blocked",
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T15:22:59.040Z",
+    "updatedAt": "2026-12-31T07:22:59.040Z"
   },
   {
     "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/social-studies-2020.json",
@@ -11911,10 +11910,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T07:17:06.133Z",
-    "updatedAt": "2026-12-31T05:17:06.133Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T07:22:42.411Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:physical-education",
