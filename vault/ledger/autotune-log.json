@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-31T04:51:45.919Z",
+    "changes": [
+      "Unlocked 2 cooled-down cursor(s) & rotated UA to #1.",
+      "Updated priority queue to [inbox -> github-datasets -> public-classroom -> huggingface-datasets -> global-exams -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> schoolngr -> wp-portals -> passnownow -> myschoolgist -> assure]."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-31T04:51:45.919Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 1,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Unlocked 2 cooled-down cursor(s) & rotated UA to #1. | Updated priority queue to [inbox -> github-datasets -> public-classroom -> huggingface-datasets -> global-exams -> smartest-ng -> kuulchat-wassce -> ghlearner-wassce -> acadmate-ng -> schoolngr -> wp-portals -> passnownow -> myschoolgist -> assure]."
+    }
+  },
+  {
     "timestamp": "2026-12-31T04:39:15.090Z",
     "changes": [
       "Hunted 15 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode).",
@@ -3078,44 +3117,6 @@
         "assure"
       ],
       "lastTuningAction": "Unlocked 1 cooled-down cursor(s) & rotated UA to #0."
-    }
-  },
-  {
-    "timestamp": "2026-12-29T19:12:43.357Z",
-    "changes": [
-      "Unlocked 1 cooled-down cursor(s) & rotated UA to #3."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-29T19:12:43.357Z",
-      "cleanRevision": "3.8.0-clean-diagrams-phy",
-      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 3,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "huggingface-datasets",
-        "global-exams",
-        "smartest-ng",
-        "kuulchat-wassce",
-        "ghlearner-wassce",
-        "acadmate-ng",
-        "github-datasets",
-        "schoolngr",
-        "public-classroom",
-        "wp-portals",
-        "passnownow",
-        "myschoolgist",
-        "assure"
-      ],
-      "lastTuningAction": "Unlocked 1 cooled-down cursor(s) & rotated UA to #3."
     }
   }
 ]

@@ -11606,9 +11606,9 @@
     "totalHarvested": 8,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T04:41:48.374Z",
-    "updatedAt": "2026-12-31T02:41:48.374Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T12:51:47.123Z",
+    "updatedAt": "2026-12-31T04:51:47.123Z"
   },
   {
     "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
@@ -11911,10 +11911,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T04:46:56.499Z",
-    "updatedAt": "2026-12-31T04:16:56.499Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T04:51:45.914Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:physical-education",

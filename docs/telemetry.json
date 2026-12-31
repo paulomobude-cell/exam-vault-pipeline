@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T04:43:51.265Z",
+  "updatedAt": "2026-12-31T04:52:26.441Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1371264,
     "withAnswerKey": 1010675,
-    "keyConflicts": 57129,
+    "keyConflicts": 54627,
     "missingKey": 360589,
     "totalAppearances": 1912711,
     "deduplicatedClonesSaved": 541447,
@@ -11878,9 +11878,9 @@
       "totalHarvested": 8,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T04:41:48.374Z",
-      "updatedAt": "2026-12-31T02:41:48.374Z"
+      "consecutiveBlocks": 3,
+      "nextRetryAfter": "2026-12-31T12:51:47.123Z",
+      "updatedAt": "2026-12-31T04:51:47.123Z"
     },
     {
       "cursorKey": "gh-search:zero7065/Exampadi:src/data/questions/master-bank/postutme.json",
@@ -12183,10 +12183,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T04:46:56.499Z",
-      "updatedAt": "2026-12-31T04:16:56.499Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T04:51:45.914Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:physical-education",
@@ -12734,6 +12734,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52903627211_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-31T04:52:18.086Z"
+    },
+    {
       "runId": "gh_52902043597_1",
       "source": "all",
       "itemsFetched": 0,
@@ -12972,16 +12982,6 @@
       "keyConflicts": 17,
       "status": "continuing",
       "timestamp": "2026-12-31T00:06:16.688Z"
-    },
-    {
-      "runId": "gh_52863620292_1",
-      "source": "all",
-      "itemsFetched": 500,
-      "newCanonical": 2,
-      "clonesLinked": 178,
-      "keyConflicts": 34,
-      "status": "continuing",
-      "timestamp": "2026-12-30T23:48:28.701Z"
     }
   ]
 }
