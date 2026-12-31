@@ -3430,6 +3430,13 @@
     "stemPreview": "Which of these describes buyers' willingness and ability to buy, which helps guide what businesses produce?"
   },
   {
+    "id": "q_gov_74adf015-817",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "Industrial Relations: US Wagner Act",
+    "stemPreview": "Which listed country modelled its 1944 wartime collective-bargaining regulations on the US Wagner Act?"
+  },
+  {
     "id": "q_hau_00c26c51-b01",
     "currentSubjectCode": "HAU",
     "paperType": "OBJ",

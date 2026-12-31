@@ -4537,6 +4537,19 @@
     "stemPreview": "Which of these describes buyers' willingness and ability to buy, which helps guide what businesses produce?"
   },
   {
+    "id": "q_gov_74adf015-817",
+    "currentSubjectCode": "GOV",
+    "targetSubjectId": "cmve6bylo02mg2qqa4jnsdhhg",
+    "targetSubjectName": "Government",
+    "targetSubjectSlug": "government",
+    "targetTopicId": "cmve6byu502p42qqa5ghgu2r5",
+    "targetTopicTitle": "The Civil Service/Public Service",
+    "targetSubTopicId": "cmve6byuc02p62qqadtp32iyo",
+    "targetSubTopicTitle": "Definition, characteristics, functions, structure, control and problems of the civil service.",
+    "note": "Industrial Relations: US Wagner Act",
+    "stemPreview": "Which listed country modelled its 1944 wartime collective-bargaining regulations on the US Wagner Act?"
+  },
+  {
     "id": "q_his_025e90e6-4cb",
     "currentSubjectCode": "HIS",
     "targetSubjectId": "cmve6bz4702tn2qqasnn5vix1",

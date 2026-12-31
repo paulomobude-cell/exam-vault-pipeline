@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 35912,
-    "remainingToLabelObj": 125534,
-    "wrongSubjectFlags": 867,
+    "manuallyLabeledObj": 36312,
+    "remainingToLabelObj": 125134,
+    "wrongSubjectFlags": 868,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 36009,
-    "remainingToLabelTotal": 133181,
+    "manuallyLabeledTotal": 36409,
+    "remainingToLabelTotal": 132781,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -181,12 +181,12 @@
         "batches/GOV-batch-005.json"
       ],
       "brokenQuarantined": 1,
-      "manuallyLabeledObj": 900,
-      "remainingToLabelObj": 8970,
+      "manuallyLabeledObj": 1100,
+      "remainingToLabelObj": 8770,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 190,
-      "manuallyLabeledTotal": 900,
-      "remainingToLabelTotal": 9160
+      "manuallyLabeledTotal": 1100,
+      "remainingToLabelTotal": 8960
     },
     {
       "subjectCode": "LIT",
@@ -220,12 +220,12 @@
         "batches/COM-batch-004.json"
       ],
       "brokenQuarantined": 9,
-      "manuallyLabeledObj": 750,
-      "remainingToLabelObj": 7000,
+      "manuallyLabeledObj": 950,
+      "remainingToLabelObj": 6800,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 408,
-      "manuallyLabeledTotal": 750,
-      "remainingToLabelTotal": 7408
+      "manuallyLabeledTotal": 950,
+      "remainingToLabelTotal": 7208
     },
     {
       "subjectCode": "ECO",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T01:58:58.184167+00:00"
+  "updatedAt": "2026-12-31T02:09:42.200651+00:00"
 }
