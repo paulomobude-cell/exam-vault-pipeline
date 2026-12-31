@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-31T11:42:10.146Z",
+  "updatedAt": "2026-12-31T12:09:31.865Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1370695,
-    "withAnswerKey": 1011743,
-    "keyConflicts": 15304,
+    "canonicalQuestions": 1372622,
+    "withAnswerKey": 1013670,
+    "keyConflicts": 15993,
     "missingKey": 358952,
-    "totalAppearances": 1917149,
-    "deduplicatedClonesSaved": 546454,
-    "passages": 173606,
-    "diagramAssets": 8472,
+    "totalAppearances": 1922645,
+    "deduplicatedClonesSaved": 550023,
+    "passages": 173608,
+    "diagramAssets": 8509,
     "sqlBatchFiles": 369
   },
   "byExamBody": {
-    "JAMB": 457628,
-    "WAEC": 166907,
-    "NECO": 34967,
+    "JAMB": 459883,
+    "WAEC": 169756,
+    "NECO": 35320,
     "POST_UTME": 1748,
     "MMLU": 270571,
     "A_LEVEL": 467,
     "IJMB": 2386,
-    "NABTEB": 369,
+    "NABTEB": 408,
     "RACE": 331365,
     "BECE": 1570,
     "SCIQ": 13679,
@@ -40,24 +40,24 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 396989,
-      "withAnswerKey": 223084,
+      "canonical": 397263,
+      "withAnswerKey": 223358,
       "keyConflicts": 0,
-      "appearances": 497765
+      "appearances": 498243
     },
     {
       "subjectCode": "BIO",
-      "canonical": 263162,
-      "withAnswerKey": 184176,
+      "canonical": 263230,
+      "withAnswerKey": 184244,
       "keyConflicts": 0,
-      "appearances": 318392
+      "appearances": 318740
     },
     {
       "subjectCode": "MTH",
-      "canonical": 173545,
-      "withAnswerKey": 151876,
+      "canonical": 173717,
+      "withAnswerKey": 152048,
       "keyConflicts": 0,
-      "appearances": 216732
+      "appearances": 217038
     },
     {
       "subjectCode": "ISC",
@@ -68,52 +68,52 @@
     },
     {
       "subjectCode": "CHM",
-      "canonical": 73609,
-      "withAnswerKey": 48586,
+      "canonical": 73734,
+      "withAnswerKey": 48711,
       "keyConflicts": 0,
-      "appearances": 101819
+      "appearances": 102186
     },
     {
       "subjectCode": "PHY",
-      "canonical": 58171,
-      "withAnswerKey": 35425,
+      "canonical": 58252,
+      "withAnswerKey": 35506,
       "keyConflicts": 0,
-      "appearances": 83517
+      "appearances": 83839
     },
     {
       "subjectCode": "GOV",
-      "canonical": 44355,
-      "withAnswerKey": 41634,
+      "canonical": 44418,
+      "withAnswerKey": 41697,
       "keyConflicts": 0,
-      "appearances": 81576
+      "appearances": 81851
     },
     {
       "subjectCode": "ECO",
-      "canonical": 26230,
-      "withAnswerKey": 24324,
+      "canonical": 26354,
+      "withAnswerKey": 24448,
       "keyConflicts": 0,
-      "appearances": 56809
+      "appearances": 57208
     },
     {
       "subjectCode": "CRS",
-      "canonical": 21194,
-      "withAnswerKey": 19532,
+      "canonical": 21276,
+      "withAnswerKey": 19614,
       "keyConflicts": 0,
-      "appearances": 53147
+      "appearances": 53546
     },
     {
       "subjectCode": "GEO",
-      "canonical": 18595,
-      "withAnswerKey": 16621,
+      "canonical": 18611,
+      "withAnswerKey": 16637,
       "keyConflicts": 0,
-      "appearances": 44901
+      "appearances": 45012
     },
     {
       "subjectCode": "COM",
-      "canonical": 19484,
-      "withAnswerKey": 16985,
+      "canonical": 19628,
+      "withAnswerKey": 17129,
       "keyConflicts": 0,
-      "appearances": 41171
+      "appearances": 41651
     },
     {
       "subjectCode": "SOC",
@@ -124,17 +124,17 @@
     },
     {
       "subjectCode": "LIT",
-      "canonical": 17939,
-      "withAnswerKey": 15906,
+      "canonical": 18097,
+      "withAnswerKey": 16064,
       "keyConflicts": 0,
-      "appearances": 36072
+      "appearances": 36388
     },
     {
       "subjectCode": "ACC",
-      "canonical": 16629,
-      "withAnswerKey": 15878,
+      "canonical": 16729,
+      "withAnswerKey": 15978,
       "keyConflicts": 0,
-      "appearances": 34214
+      "appearances": 34608
     },
     {
       "subjectCode": "PHE",
@@ -145,45 +145,45 @@
     },
     {
       "subjectCode": "HIS",
-      "canonical": 12108,
-      "withAnswerKey": 12057,
+      "canonical": 12109,
+      "withAnswerKey": 12058,
       "keyConflicts": 0,
-      "appearances": 21798
+      "appearances": 21808
     },
     {
       "subjectCode": "AGR",
-      "canonical": 11026,
-      "withAnswerKey": 9171,
+      "canonical": 11099,
+      "withAnswerKey": 9244,
       "keyConflicts": 0,
-      "appearances": 20005
+      "appearances": 20239
     },
     {
       "subjectCode": "FUR_MTH",
-      "canonical": 17533,
-      "withAnswerKey": 3107,
+      "canonical": 17552,
+      "withAnswerKey": 3126,
       "keyConflicts": 0,
-      "appearances": 19723
+      "appearances": 19743
     },
     {
       "subjectCode": "CSC",
-      "canonical": 11576,
-      "withAnswerKey": 11115,
+      "canonical": 11600,
+      "withAnswerKey": 11139,
       "keyConflicts": 0,
-      "appearances": 14239
+      "appearances": 14329
     },
     {
       "subjectCode": "IRS",
-      "canonical": 7683,
-      "withAnswerKey": 7380,
+      "canonical": 7723,
+      "withAnswerKey": 7420,
       "keyConflicts": 0,
-      "appearances": 12125
+      "appearances": 12255
     },
     {
       "subjectCode": "CIV",
-      "canonical": 4107,
-      "withAnswerKey": 3199,
+      "canonical": 4164,
+      "withAnswerKey": 3256,
       "keyConflicts": 0,
-      "appearances": 7822
+      "appearances": 8000
     },
     {
       "subjectCode": "FRE",
@@ -194,80 +194,80 @@
     },
     {
       "subjectCode": "HAU",
-      "canonical": 1726,
-      "withAnswerKey": 1724,
+      "canonical": 1764,
+      "withAnswerKey": 1762,
       "keyConflicts": 0,
-      "appearances": 5080
+      "appearances": 5120
     },
     {
       "subjectCode": "IGB",
-      "canonical": 1666,
-      "withAnswerKey": 1665,
+      "canonical": 1703,
+      "withAnswerKey": 1702,
       "keyConflicts": 0,
-      "appearances": 4313
+      "appearances": 4353
     },
     {
       "subjectCode": "YOR",
-      "canonical": 2637,
-      "withAnswerKey": 2475,
+      "canonical": 2697,
+      "withAnswerKey": 2535,
       "keyConflicts": 0,
-      "appearances": 3992
+      "appearances": 4151
     },
     {
       "subjectCode": "ART",
-      "canonical": 2252,
-      "withAnswerKey": 2187,
+      "canonical": 2276,
+      "withAnswerKey": 2211,
       "keyConflicts": 0,
-      "appearances": 3589
+      "appearances": 3689
     },
     {
       "subjectCode": "MKT",
-      "canonical": 1226,
-      "withAnswerKey": 580,
+      "canonical": 1343,
+      "withAnswerKey": 697,
       "keyConflicts": 0,
-      "appearances": 2197
+      "appearances": 2357
     },
     {
       "subjectCode": "ARB",
       "canonical": 635,
       "withAnswerKey": 635,
       "keyConflicts": 0,
-      "appearances": 2067
+      "appearances": 2107
     },
     {
       "subjectCode": "FDN",
-      "canonical": 1489,
-      "withAnswerKey": 1393,
+      "canonical": 1506,
+      "withAnswerKey": 1410,
       "keyConflicts": 0,
-      "appearances": 2018
+      "appearances": 2058
     },
     {
       "subjectCode": "DPR",
-      "canonical": 904,
-      "withAnswerKey": 591,
+      "canonical": 906,
+      "withAnswerKey": 593,
       "keyConflicts": 0,
-      "appearances": 1771
+      "appearances": 1791
     },
     {
       "subjectCode": "HMG",
-      "canonical": 549,
-      "withAnswerKey": 506,
+      "canonical": 550,
+      "withAnswerKey": 507,
       "keyConflicts": 0,
-      "appearances": 1398
+      "appearances": 1418
     },
     {
       "subjectCode": "MUS",
       "canonical": 291,
       "withAnswerKey": 291,
       "keyConflicts": 0,
-      "appearances": 1193
+      "appearances": 1203
     },
     {
       "subjectCode": "TDR",
-      "canonical": 189,
-      "withAnswerKey": 69,
+      "canonical": 199,
+      "withAnswerKey": 79,
       "keyConflicts": 0,
-      "appearances": 190
+      "appearances": 200
     }
   ],
   "cursors": [
@@ -8634,11 +8634,11 @@
       "totalHarvested": 0,
       "zeroYieldPages": 1,
       "gapStrikes": 1,
-      "lastError": "wayback_paused:replay_rate_limited",
-      "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T11:45:29.376Z",
-      "updatedAt": "2026-12-31T11:11:14.605Z"
+      "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+      "status": "asn_quarantined",
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2027-01-01T12:08:37.103Z",
+      "updatedAt": "2026-12-31T12:08:37.103Z"
     },
     {
       "cursorKey": "classroom-api-v2:hausa:full",
@@ -11280,13 +11280,12 @@
       "source": "github-datasets",
       "subjectCode": "MULTI",
       "examBody": "MULTI",
-      "nextPage": 1,
+      "nextPage": 2,
       "totalHarvested": 0,
-      "lastError": "code_search_http_429",
-      "status": "blocked",
-      "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T11:43:24.301Z",
-      "updatedAt": "2026-12-31T09:43:24.301Z"
+      "status": "active",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T12:08:07.274Z"
     },
     {
       "cursorKey": "classroom-archive:waec-theory:commerce",
@@ -11336,10 +11335,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "active",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T11:24:45.168Z"
+      "status": "blocked",
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T14:08:14.133Z",
+      "updatedAt": "2026-12-31T12:08:14.133Z"
     },
     {
       "cursorKey": "wayback:myschool-agr",
@@ -12801,13 +12800,13 @@
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:20.987Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:agricultural-science:2020:p1",
@@ -12905,13 +12904,13 @@
       "source": "ng-qbanks",
       "subjectCode": "ART",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:51.932Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:biology:2000:p5",
@@ -13152,26 +13151,26 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:52.299Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:biology:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:26.285Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:biology:2020:p1",
@@ -13503,26 +13502,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:52.619Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:chemistry:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:27.605Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:chemistry:2020:p1",
@@ -13854,26 +13853,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:52.735Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:christian-religious-studies:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:28.066Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:christian-religious-studies:2020:p1",
@@ -14205,13 +14204,13 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:53.025Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:commerce:2020:p1",
@@ -14595,26 +14594,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:53.301Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:economics:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:28.626Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:economics:2020:p1",
@@ -14933,26 +14932,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:53.612Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:english-language:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:35.147Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:english-language:2022:p1",
@@ -15440,26 +15439,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:53.950Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:government:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:36.420Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:government:2020:p1",
@@ -15817,26 +15816,26 @@
       "source": "ng-qbanks",
       "subjectCode": "IRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:54.194Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:islamic-studies:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "IRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:36.641Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:islamic-studies:2023:p1",
@@ -16103,26 +16102,26 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:54.554Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:literature-in-english:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:36.791Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:literature-in-english:2020:p1",
@@ -16428,26 +16427,26 @@
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "JAMB",
-      "nextPage": 1,
+      "nextPage": 2,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "zeroYieldPages": 1,
+      "updatedAt": "2026-12-31T12:00:54.899Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:mathematics:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 2,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:37.195Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:mathematics:2020:p1",
@@ -16792,26 +16791,26 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:55.157Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:physics:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:37.414Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:physics:2020:p1",
@@ -17143,26 +17142,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 2,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:55.403Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:principles-of-accounts:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 4,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:38.081Z"
     },
     {
       "cursorKey": "ngq:olevel:jamb:principles-of-accounts:2020:p1",
@@ -17338,13 +17337,13 @@
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "NABTEB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:55.669Z"
     },
     {
       "cursorKey": "ngq:olevel:nabteb-gce:agricultural-science:2024:p1",
@@ -17377,13 +17376,13 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "NABTEB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:55.989Z"
     },
     {
       "cursorKey": "ngq:olevel:nabteb-gce:biology:2024:p1",
@@ -17507,13 +17506,13 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "NABTEB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:56.321Z"
     },
     {
       "cursorKey": "ngq:olevel:nabteb-gce:commerce:2024:p1",
@@ -17611,13 +17610,13 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "NABTEB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:56.564Z"
     },
     {
       "cursorKey": "ngq:olevel:nabteb-gce:economics:2022:p1",
@@ -17728,13 +17727,13 @@
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "NABTEB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:56.910Z"
     },
     {
       "cursorKey": "ngq:olevel:nabteb-gce:financial-accounting:2025:p1",
@@ -17884,13 +17883,13 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "NABTEB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:57.210Z"
     },
     {
       "cursorKey": "ngq:olevel:nabteb-gce:literature-in-english:2022:p1",
@@ -17962,13 +17961,13 @@
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "NABTEB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 4,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:57.499Z"
     },
     {
       "cursorKey": "ngq:olevel:nabteb-gce:office-practice:2021:p1",
@@ -18066,13 +18065,13 @@
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "NABTEB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:38.083Z"
     },
     {
       "cursorKey": "ngq:olevel:nabteb:agricultural-science:2025:p1",
@@ -19470,13 +19469,13 @@
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 7,
+      "totalHarvested": 39,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:59.410Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:accounting:2020:p1",
@@ -19587,26 +19586,26 @@
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:59.600Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:agricultural-science:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 4,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:38.274Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:agricultural-science:2020:p1",
@@ -19717,13 +19716,13 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:38.588Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:biology:2020:p1",
@@ -19873,26 +19872,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 3,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:00:59.920Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:chemistry:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:38.952Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:chemistry:2020:p1",
@@ -19990,13 +19989,13 @@
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 7,
+      "totalHarvested": 60,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:42.176Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:christian-religious-studies:2020:p1",
@@ -20120,26 +20119,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CIV",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:00.178Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:civic-education:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "CIV",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:39.590Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:civic-education:2020:p1",
@@ -20237,13 +20236,13 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 7,
+      "totalHarvested": 60,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:43.994Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:commerce:2020:p1",
@@ -20445,26 +20444,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 7,
+      "totalHarvested": 59,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:02.862Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:economics:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:42.987Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:economics:2020:p1",
@@ -20575,26 +20574,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:02.946Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:english-language:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:44.007Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:english-language:2020:p1",
@@ -20783,13 +20782,13 @@
       "source": "ng-qbanks",
       "subjectCode": "FUR_MTH",
       "examBody": "NECO",
-      "nextPage": 1,
+      "nextPage": 6,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "zeroYieldPages": 1,
+      "updatedAt": "2026-12-31T11:50:47.703Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:further-mathematics:2021:p1",
@@ -20926,13 +20925,13 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:44.351Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:government:2020:p1",
@@ -21160,26 +21159,26 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:03.237Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:literature-in-english:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:44.634Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:literature-in-english:2020:p1",
@@ -21316,13 +21315,13 @@
       "source": "ng-qbanks",
       "subjectCode": "MKT",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 7,
+      "totalHarvested": 60,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:50.094Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:marketing:2020:p1",
@@ -21433,26 +21432,26 @@
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "NECO",
-      "nextPage": 1,
+      "nextPage": 2,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "zeroYieldPages": 1,
+      "updatedAt": "2026-12-31T12:01:03.519Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:mathematics:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "NECO",
-      "nextPage": 1,
+      "nextPage": 2,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "zeroYieldPages": 1,
+      "updatedAt": "2026-12-31T11:50:45.552Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:mathematics:2020:p1",
@@ -21641,13 +21640,13 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 3,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:46.680Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:physics:2020:p1",
@@ -21771,13 +21770,13 @@
       "source": "ng-qbanks",
       "subjectCode": "TDR",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:47.571Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:technical-drawing:2020:p1",
@@ -21888,13 +21887,13 @@
       "source": "ng-qbanks",
       "subjectCode": "ART",
       "examBody": "NECO",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:48.581Z"
     },
     {
       "cursorKey": "ngq:olevel:neco:visual-art:2020:p1",
@@ -22278,26 +22277,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:03.888Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:accounting:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:48.653Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:accounting:2020:p1",
@@ -22616,26 +22615,26 @@
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:04.097Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:agriculture:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:49.408Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:agriculture:2020:p1",
@@ -23006,26 +23005,26 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:04.503Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:biology:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:49.436Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:biology:2020:p1",
@@ -23175,26 +23174,26 @@
       "source": "ng-qbanks",
       "subjectCode": "FDN",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:04.698Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:catering-craft:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "FDN",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:49.754Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:catering-craft:2020:p1",
@@ -23526,26 +23525,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:05.034Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:chemistry:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:50.328Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:chemistry:2020:p1",
@@ -23877,26 +23876,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:05.304Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:christian-religious-studies:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:50.690Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:christian-religious-studies:2020:p1",
@@ -24033,26 +24032,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CIV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:05.605Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:civic-education:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "CIV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:50.961Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:civic-education:2020:p1",
@@ -24371,26 +24370,26 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:06.063Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:commerce:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:51.290Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:commerce:2020:p1",
@@ -24540,26 +24539,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CSC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:06.262Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:digital-technologies:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "CSC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:51.780Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:digital-technologies:2020:p1",
@@ -24878,26 +24877,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:06.547Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:economics:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:51.860Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:economics:2020:p1",
@@ -25229,26 +25228,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:06.818Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:english-language:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:52.191Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:english-language:2020:p1",
@@ -25372,26 +25371,26 @@
       "source": "ng-qbanks",
       "subjectCode": "FDN",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:07.133Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:foods-and-nutrition:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "FDN",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:52.467Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:foods-and-nutrition:2020:p1",
@@ -25723,26 +25722,26 @@
       "source": "ng-qbanks",
       "subjectCode": "FUR_MTH",
       "examBody": "WAEC",
-      "nextPage": 1,
+      "nextPage": 2,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "zeroYieldPages": 1,
+      "updatedAt": "2026-12-31T12:01:07.447Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:further-mathematics:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "FUR_MTH",
       "examBody": "WAEC",
-      "nextPage": 1,
+      "nextPage": 2,
       "totalHarvested": 0,
-      "status": "active",
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
-      "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "zeroYieldPages": 1,
+      "updatedAt": "2026-12-31T11:50:52.793Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:further-mathematics:2020:p1",
@@ -26048,26 +26047,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GEO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:08.731Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:geography:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "GEO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:53.979Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:geography:2020:p1",
@@ -26399,26 +26398,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:08.773Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:government:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:53.981Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:government:2020:p1",
@@ -26997,26 +26996,26 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:09.099Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:literature-in-english:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:53.983Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:literature-in-english:2020:p1",
@@ -27114,26 +27113,26 @@
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:09.684Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:livestock-farming:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:54.039Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:livestock-farming:2020:p1",
@@ -27270,26 +27269,26 @@
       "source": "ng-qbanks",
       "subjectCode": "MKT",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 5,
+      "totalHarvested": 40,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:11.217Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:marketing:2019:p4",
       "source": "ng-qbanks",
       "subjectCode": "MKT",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 5,
+      "totalHarvested": 40,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:55.739Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:marketing:2020:p1",
@@ -27998,26 +27997,26 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 4,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T12:01:11.207Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:physics:2019:p1",
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:54.593Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:physics:2020:p1",
@@ -28141,13 +28140,13 @@
       "source": "ng-qbanks",
       "subjectCode": "TDR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 5,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:07.540Z"
+      "updatedAt": "2026-12-31T11:50:55.217Z"
     },
     {
       "cursorKey": "ngq:olevel:waec:technical-drawing:2020:p1",
@@ -28622,26 +28621,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:51.002Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:accounts:2019",
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:31.002Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:accounts:2020",
@@ -28739,13 +28738,13 @@
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:31.224Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:agricultural-science:2020",
@@ -29259,26 +29258,26 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:51.195Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:biology:2019",
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:31.530Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:biology:2020",
@@ -29779,26 +29778,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:51.463Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:chemistry:2019",
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:31.836Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:chemistry:2020",
@@ -30143,26 +30142,26 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:51.803Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:commerce:2019",
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:32.123Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:commerce:2020",
@@ -30702,26 +30701,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:52.061Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:crk:2019",
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:32.431Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:crk:2020",
@@ -31209,26 +31208,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:52.357Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:economics:2019",
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:32.710Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:economics:2020",
@@ -31690,26 +31689,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:52.681Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:english:2019",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:33.021Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:english:2020",
@@ -31794,13 +31793,13 @@
       "source": "ng-qbanks",
       "subjectCode": "ART",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:52.975Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:fine-arts:2025",
@@ -32002,26 +32001,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GEO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:53.309Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:geography:2019",
       "source": "ng-qbanks",
       "subjectCode": "GEO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:33.301Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:geography:2020",
@@ -32613,26 +32612,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:53.548Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:government:2019",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:33.606Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:government:2020",
@@ -32782,13 +32781,13 @@
       "source": "ng-qbanks",
       "subjectCode": "HIS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:35.104Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:history:2020",
@@ -32912,26 +32911,26 @@
       "source": "ng-qbanks",
       "subjectCode": "HMG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:53.881Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:home-economics:2019",
       "source": "ng-qbanks",
       "subjectCode": "HMG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:35.116Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:home-economics:2020",
@@ -33146,26 +33145,26 @@
       "source": "ng-qbanks",
       "subjectCode": "IRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:54.165Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:irk:2019",
       "source": "ng-qbanks",
       "subjectCode": "IRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:35.281Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:irk:2020",
@@ -33393,26 +33392,26 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:54.477Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:literature:2019",
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:35.559Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:literature:2021",
@@ -33601,26 +33600,26 @@
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:54.837Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:mathematics:2019",
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:35.998Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:mathematics:2020",
@@ -33705,13 +33704,13 @@
       "source": "ng-qbanks",
       "subjectCode": "MUS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:55.081Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:music:2025",
@@ -34186,26 +34185,26 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:55.427Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:physics:2019",
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:36.205Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:physics:2020",
@@ -34537,26 +34536,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:55.672Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:accounts:2019",
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:36.448Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:accounts:2020",
@@ -35018,26 +35017,26 @@
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:56.015Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:agricultural-science:2019",
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:36.769Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:agricultural-science:2020",
@@ -35135,26 +35134,26 @@
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:56.331Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:animal-husbandry:2019",
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:37.101Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:animal-husbandry:2020",
@@ -35499,26 +35498,26 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:56.571Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:biology:2019",
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:37.408Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:biology:2020",
@@ -35655,26 +35654,26 @@
       "source": "ng-qbanks",
       "subjectCode": "FDN",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:56.865Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:catering-craft:2019",
       "source": "ng-qbanks",
       "subjectCode": "FDN",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:37.706Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:catering-craft:2020",
@@ -35902,26 +35901,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:57.212Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:chemistry:2019",
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:37.974Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:chemistry:2020",
@@ -36058,26 +36057,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CIV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:57.637Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:civic-education:2019",
       "source": "ng-qbanks",
       "subjectCode": "CIV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:38.275Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:civic-education:2020",
@@ -36526,26 +36525,26 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:57.873Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:commerce:2019",
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:38.575Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:commerce:2020",
@@ -36682,26 +36681,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CSC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:58.076Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:computer-studies:2019",
       "source": "ng-qbanks",
       "subjectCode": "CSC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:38.877Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:computer-studies:2020",
@@ -36929,26 +36928,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:58.376Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:crk:2019",
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:39.186Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:crk:2020",
@@ -37059,26 +37058,26 @@
       "source": "ng-qbanks",
       "subjectCode": "DPR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:58.665Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:data-processing:2019",
       "source": "ng-qbanks",
       "subjectCode": "DPR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:39.512Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:data-processing:2020",
@@ -37423,26 +37422,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:58.957Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:economics:2019",
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:39.767Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:economics:2020",
@@ -37683,26 +37682,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:59.286Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:english:2019",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:40.074Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:english:2020",
@@ -37943,26 +37942,26 @@
       "source": "ng-qbanks",
       "subjectCode": "FUR_MTH",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:59.637Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:further-mathematics:2019",
       "source": "ng-qbanks",
       "subjectCode": "FUR_MTH",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:40.791Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:further-mathematics:2020",
@@ -38268,26 +38267,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GEO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:02:59.925Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:geography:2019",
       "source": "ng-qbanks",
       "subjectCode": "GEO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:40.793Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:geography:2020",
@@ -38619,26 +38618,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:03:00.177Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:government:2019",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:41.172Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:government:2020",
@@ -38762,13 +38761,13 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:03:00.471Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:irk:2010",
@@ -38840,13 +38839,13 @@
       "source": "ng-qbanks",
       "subjectCode": "IRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:03:00.831Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:irk:2021",
@@ -39048,26 +39047,26 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:03:01.090Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:literature:2019",
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:41.295Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:literature:2020",
@@ -39178,26 +39177,26 @@
       "source": "ng-qbanks",
       "subjectCode": "MKT",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:03:01.353Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:marketing:2019",
       "source": "ng-qbanks",
       "subjectCode": "MKT",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:41.569Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:marketing:2020",
@@ -39425,26 +39424,26 @@
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:03:01.735Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:mathematics:2019",
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:41.915Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:mathematics:2020",
@@ -39529,13 +39528,13 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:42.175Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:office-practice:2020",
@@ -39958,26 +39957,26 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T12:03:05.124Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:physics:2019",
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T11:52:42.474Z"
     },
     {
       "cursorKey": "ngq:skolra:waec:physics:2020",
@@ -40179,26 +40178,26 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 41,
+      "totalHarvested": 40,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:53:29.168Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:biology:2017",
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 41,
+      "totalHarvested": 40,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:03:53.548Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:biology:2016",
@@ -40738,26 +40737,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:53:41.780Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:chemistry:2017",
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 50,
+      "totalHarvested": 49,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:04:05.204Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:chemistry:2016",
@@ -41284,26 +41283,26 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:53:42.670Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:commerce:2017",
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:04:07.333Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:commerce:2016",
@@ -41687,26 +41686,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:53:43.271Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:crk:2017",
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:04:08.187Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:crk:2016",
@@ -42233,26 +42232,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 41,
+      "totalHarvested": 40,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:54:18.368Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:economics:2017",
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 41,
+      "totalHarvested": 40,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:04:42.676Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:economics:2016",
@@ -42727,26 +42726,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 41,
+      "totalHarvested": 40,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:54:30.957Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:government:2017",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 41,
+      "totalHarvested": 40,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:04:54.388Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:government:2016",
@@ -43182,26 +43181,26 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 41,
+      "totalHarvested": 40,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:54:31.866Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:literature-in-english:2017",
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 41,
+      "totalHarvested": 40,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:04:56.496Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:literature-in-english:2016",
@@ -43741,26 +43740,26 @@
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 50,
+      "totalHarvested": 49,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:54:43.258Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:mathematics:2017",
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:05:09.394Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:mathematics:2016",
@@ -44287,26 +44286,26 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:55:20.176Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:physics:2017",
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:05:43.879Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:physics:2016",
@@ -44833,26 +44832,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:55:31.866Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:principle-of-accounts:2017",
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 49,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:05:55.577Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:principle-of-accounts:2016",
@@ -45249,26 +45248,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 77,
+      "totalHarvested": 76,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:56:04.136Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:use-of-english:2017",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 50,
+      "totalHarvested": 49,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:05:56.532Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:use-of-english:2016",
@@ -45795,26 +45794,26 @@
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 71,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:56:08.474Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:agricultural-science:2017",
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 61,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:06:22.578Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:agricultural-science:2016",
@@ -45938,26 +45937,26 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 67,
+      "totalHarvested": 49,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:56:40.559Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:biology:2017",
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 58,
+      "totalHarvested": 49,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:06:53.484Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:biology:2016",
@@ -46081,26 +46080,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 70,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:56:55.856Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:chemistry:2017",
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 59,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:07:06.406Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:chemistry:2016",
@@ -46224,26 +46223,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CIV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 68,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:57:25.555Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:civic-education:2017",
       "source": "ng-qbanks",
       "subjectCode": "CIV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 61,
+      "totalHarvested": 48,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:07:09.682Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:civic-education:2016",
@@ -46367,26 +46366,26 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 62,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:57:22.866Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:commerce:2017",
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 67,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:07:42.973Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:commerce:2016",
@@ -46510,26 +46509,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 77,
+      "totalHarvested": 49,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:58:12.964Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:crk:2017",
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
+      "nextPage": 53,
+      "totalHarvested": 50,
       "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:07:57.158Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:crk:2016",
@@ -46653,26 +46652,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 66,
+      "totalHarvested": 49,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:58:15.069Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:economics:2017",
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
+      "nextPage": 42,
+      "totalHarvested": 41,
       "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:07:56.773Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:economics:2016",
@@ -46783,39 +46782,39 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "WAEC",
-      "nextPage": 133,
-      "totalHarvested": 129,
-      "status": "active",
+      "nextPage": 151,
+      "totalHarvested": 140,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T11:38:06.662Z"
+      "updatedAt": "2026-12-31T11:50:37.147Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:english-language:2018",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 152,
+      "totalHarvested": 134,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:00:25.348Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:english-language:2017",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
+      "nextPage": 39,
+      "totalHarvested": 38,
       "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:07:56.538Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:english-language:2016",
@@ -46939,26 +46938,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GEO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 74,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:58:54.361Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:geography:2017",
       "source": "ng-qbanks",
       "subjectCode": "GEO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
+      "nextPage": 12,
+      "totalHarvested": 11,
       "status": "active",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:07:57.378Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:geography:2016",
@@ -47082,13 +47081,13 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 61,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:59:26.155Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:government:2017",
@@ -47199,13 +47198,13 @@
       "source": "ng-qbanks",
       "subjectCode": "IRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 64,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:59:31.859Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:islamic-studies:2017",
@@ -47329,26 +47328,26 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "WAEC",
-      "nextPage": 70,
-      "totalHarvested": 36,
-      "status": "active",
+      "nextPage": 81,
+      "totalHarvested": 47,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T11:38:07.393Z"
+      "updatedAt": "2026-12-31T11:50:20.659Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:literature-in-english:2018",
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 81,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:00:31.618Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:literature-in-english:2017",
@@ -47472,26 +47471,26 @@
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "WAEC",
-      "nextPage": 55,
-      "totalHarvested": 39,
-      "status": "active",
+      "nextPage": 78,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T11:38:07.203Z"
+      "updatedAt": "2026-12-31T11:50:19.937Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:mathematics:2018",
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 89,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:01:08.741Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:mathematics:2017",
@@ -47615,26 +47614,26 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "WAEC",
-      "nextPage": 51,
-      "totalHarvested": 39,
-      "status": "active",
+      "nextPage": 65,
+      "totalHarvested": 49,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T11:38:06.820Z"
+      "updatedAt": "2026-12-31T11:50:07.074Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:physics:2018",
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 66,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:00:51.246Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:physics:2017",
@@ -47745,26 +47744,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 57,
+      "totalHarvested": 45,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:50:44.003Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:principles-of-accounts:2018",
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 61,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:01:20.482Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:principles-of-accounts:2017",
@@ -47849,26 +47848,26 @@
       "source": "ng-qbanks",
       "subjectCode": "YOR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 74,
+      "totalHarvested": 61,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T11:50:48.652Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:yoruba:2018",
       "source": "ng-qbanks",
       "subjectCode": "YOR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 71,
+      "totalHarvested": 58,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T12:01:25.267Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:yoruba:2016",
@@ -47901,13 +47900,13 @@
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:11.132Z"
+      "updatedAt": "2026-12-31T12:03:05.121Z"
     },
     {
       "cursorKey": "ngq:varsity:jamb:accounting:2017",
@@ -48031,13 +48030,13 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:11.132Z"
+      "updatedAt": "2026-12-31T12:03:05.117Z"
     },
     {
       "cursorKey": "ngq:varsity:jamb:biology:2017",
@@ -48174,13 +48173,13 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:11.132Z"
+      "updatedAt": "2026-12-31T12:03:05.329Z"
     },
     {
       "cursorKey": "ngq:varsity:jamb:chemistry:2017",
@@ -48291,13 +48290,13 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:11.132Z"
+      "updatedAt": "2026-12-31T12:03:05.487Z"
     },
     {
       "cursorKey": "ngq:varsity:jamb:commerce:2017",
@@ -48395,13 +48394,13 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:11.132Z"
+      "updatedAt": "2026-12-31T12:03:06.207Z"
     },
     {
       "cursorKey": "ngq:varsity:jamb:economics:2017",
@@ -48538,13 +48537,13 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:11.132Z"
+      "updatedAt": "2026-12-31T12:03:06.238Z"
     },
     {
       "cursorKey": "ngq:varsity:jamb:english:2017",
@@ -48655,13 +48654,13 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:11.132Z"
+      "updatedAt": "2026-12-31T12:03:06.313Z"
     },
     {
       "cursorKey": "ngq:varsity:jamb:literature:2017",
@@ -48798,13 +48797,13 @@
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:11.132Z"
+      "updatedAt": "2026-12-31T12:03:06.699Z"
     },
     {
       "cursorKey": "ngq:varsity:jamb:mathematics:2017",
@@ -48941,13 +48940,13 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:11.132Z"
+      "updatedAt": "2026-12-31T12:03:07.248Z"
     },
     {
       "cursorKey": "ngq:varsity:jamb:physics:2017",
@@ -49253,28 +49252,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:50:54.823Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:accounting:2018",
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:11.899Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:accounting:2017",
@@ -49611,28 +49608,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ARB",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:50:56.945Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:arabic-studies:2018",
       "source": "ng-qbanks",
       "subjectCode": "ARB",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:14.019Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:arabic-studies:2016",
@@ -49801,28 +49796,26 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:50:59.008Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:biology:2018",
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:16.226Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:biology:2017",
@@ -50159,28 +50152,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:01.196Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:chemistry:2018",
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:18.322Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:chemistry:2017",
@@ -50517,28 +50508,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:03.570Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:christian-religious-knowledge:2018",
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:20.602Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:christian-religious-knowledge:2017",
@@ -50875,28 +50864,26 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:05.618Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:commerce:2018",
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:22.715Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:commerce:2017",
@@ -51205,28 +51192,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CSC",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:41.853Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:computer-studies:2018",
       "source": "ng-qbanks",
       "subjectCode": "CSC",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:25.002Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:computer-studies:2017",
@@ -51423,28 +51408,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:42.475Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:economics:2018",
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:27.101Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:economics:2017",
@@ -51711,28 +51694,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ART",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:44.579Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:fine-art:2018",
       "source": "ng-qbanks",
       "subjectCode": "ART",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:29.463Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:fine-art:2017",
@@ -51916,28 +51897,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:46.743Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:government:2018",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:31.566Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:government:2017",
@@ -52260,28 +52239,26 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:48.956Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:literature-in-english:2018",
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:33.820Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:literature-in-english:2017",
@@ -52604,28 +52581,26 @@
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:51.141Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:mathematics:2018",
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:36.247Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:mathematics:2017",
@@ -52906,28 +52881,26 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:53.372Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:physics:2018",
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:38.241Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:physics:2017",
@@ -53290,28 +53263,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:55.542Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:use-of-english:2018",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:40.426Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:use-of-english:2017",
@@ -53648,28 +53619,26 @@
       "source": "ng-qbanks",
       "subjectCode": "YOR",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:57.778Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:yoruba:2018",
       "source": "ng-qbanks",
       "subjectCode": "YOR",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:42.569Z"
     },
     {
       "cursorKey": "ngq:vantelum:jamb:yoruba:2016",
@@ -53852,28 +53821,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:51:59.990Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:accounting:2018",
       "source": "ng-qbanks",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:01:44.770Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:accounting:2017",
@@ -53972,28 +53939,26 @@
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:02.144Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:agriculture:2018",
       "source": "ng-qbanks",
       "subjectCode": "AGR",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:21.197Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:agriculture:2017",
@@ -54092,28 +54057,26 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:04.407Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:biology:2018",
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:21.887Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:biology:2017",
@@ -54212,28 +54175,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:06.541Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:chemistry:2018",
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:23.906Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:chemistry:2017",
@@ -54332,28 +54293,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:08.794Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:christian-religious-knowledge:2018",
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:26.074Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:christian-religious-knowledge:2017",
@@ -54452,28 +54411,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CIV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:10.940Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:civic-education:2018",
       "source": "ng-qbanks",
       "subjectCode": "CIV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:28.320Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:civic-education:2017",
@@ -54572,28 +54529,26 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:13.143Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:commerce:2018",
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:30.527Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:commerce:2017",
@@ -54692,14 +54647,13 @@
       "source": "ng-qbanks",
       "subjectCode": "CSC",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:32.648Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:computer-science:2017",
@@ -54798,28 +54752,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:15.346Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:economics:2018",
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:35.182Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:economics:2017",
@@ -54918,28 +54870,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:17.570Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:english:2018",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:37.058Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:english:2017",
@@ -54999,28 +54949,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ART",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:19.742Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:fine-art:2018",
       "source": "ng-qbanks",
       "subjectCode": "ART",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:39.300Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:government:2025",
@@ -55105,28 +55053,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:21.964Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:government:2018",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:41.508Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:government:2017",
@@ -55225,28 +55171,26 @@
       "source": "ng-qbanks",
       "subjectCode": "HAU",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:24.204Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:hausa:2018",
       "source": "ng-qbanks",
       "subjectCode": "HAU",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:43.723Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:hausa:2017",
@@ -55345,28 +55289,26 @@
       "source": "ng-qbanks",
       "subjectCode": "IGB",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:26.391Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:igbo:2018",
       "source": "ng-qbanks",
       "subjectCode": "IGB",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:45.904Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:igbo:2017",
@@ -55465,28 +55407,26 @@
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:28.514Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:insurance:2018",
       "source": "ng-qbanks",
       "subjectCode": "COM",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:48.082Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:insurance:2017",
@@ -55585,28 +55525,26 @@
       "source": "ng-qbanks",
       "subjectCode": "IRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:30.751Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:islamic-religion-studies:2018",
       "source": "ng-qbanks",
       "subjectCode": "IRS",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:50.301Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:islamic-religion-studies:2017",
@@ -55705,28 +55643,26 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:32.935Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:literature-in-english:2018",
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:52.518Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:literature-in-english:2017",
@@ -55825,28 +55761,26 @@
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:35.453Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:mathematics:2018",
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:54.677Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:mathematics:2017",
@@ -55945,28 +55879,26 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T11:52:37.488Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:physics:2018",
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "WAEC",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
-      "consecutiveBlocks": 1,
+      "nextPage": 2,
+      "totalHarvested": 20,
+      "status": "completed",
+      "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T10:14:04.493Z",
-      "lastError": "host blocked this run: vantelum.com"
+      "updatedAt": "2026-12-31T12:02:56.863Z"
     },
     {
       "cursorKey": "ngq:vantelum:waec:physics:2017",
@@ -55997,6 +55929,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52958608832_1",
+      "source": "all",
+      "itemsFetched": 5496,
+      "newCanonical": 1927,
+      "clonesLinked": 3569,
+      "keyConflicts": 689,
+      "status": "continuing",
+      "timestamp": "2026-12-31T12:09:16.649Z"
+    },
     {
       "runId": "gh_52955012761_1",
       "source": "all",
@@ -56236,16 +56178,6 @@
       "keyConflicts": 6,
       "status": "continuing",
       "timestamp": "2026-12-31T04:21:35.914Z"
-    },
-    {
-      "runId": "gh_52897500750_1",
-      "source": "all",
-      "itemsFetched": 25,
-      "newCanonical": 20,
-      "clonesLinked": 5,
-      "keyConflicts": 2,
-      "status": "continuing",
-      "timestamp": "2026-12-31T04:08:56.179Z"
     }
   ]
 }
