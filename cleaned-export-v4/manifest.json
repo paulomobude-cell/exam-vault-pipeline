@@ -1,0 +1,313 @@
+{
+  "schemaVersion": "5.0.0-wave4-latest-harvest",
+  "sourceSnapshot": {
+    "repo": "paulomobude-cell/exam-vault-pipeline",
+    "branch": "main",
+    "commit": "404301a67298875cab33c9b74677f4834b3c459a",
+    "harvestCommitTime": "2026-12-31T15:54:33Z",
+    "importedAtUTC": "2026-12-31T16:34:05Z"
+  },
+  "targetExamBodies": [
+    "JAMB",
+    "NECO",
+    "POST_UTME",
+    "WAEC"
+  ],
+  "totals": {
+    "rawTargetCandidates": 96329,
+    "rawObjCandidates": 94669,
+    "rawTheoryCandidates": 1601,
+    "rawPracticalCandidates": 59,
+    "netNewObjSurvivors": 13744,
+    "labeledObjQuestions": 13645,
+    "newlyLabeledObj": 12998,
+    "reusedWave3Labels": 647,
+    "brokenObjExcluded": 718,
+    "rehomedObj": 117,
+    "heldBackNoTaxonomyTdrObj": 99,
+    "excludedRenderedDuplicateObj": 1,
+    "importedObjQuestions": 12926,
+    "importedOptions": 53662,
+    "importedTags": 12926,
+    "netNewTheoryPracticalSurvivors": 220,
+    "passagesLinkedObj": 406,
+    "passagesLinkedTheory": 0,
+    "passagesSaved": 124,
+    "assetsUploadedAndVerified": 559,
+    "imagesUsedByImportedObj": 487
+  },
+  "subjects": [
+    {
+      "subjectCode": "ACC",
+      "labeledObjQuestions": 862,
+      "batchFiles": [
+        "batches/ACC-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "AGR",
+      "labeledObjQuestions": 234,
+      "batchFiles": [
+        "batches/AGR-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "ARB",
+      "labeledObjQuestions": 6,
+      "batchFiles": [
+        "batches/ARB-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "ART",
+      "labeledObjQuestions": 137,
+      "batchFiles": [
+        "batches/ART-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "BIO",
+      "labeledObjQuestions": 885,
+      "batchFiles": [
+        "batches/BIO-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "CHM",
+      "labeledObjQuestions": 1399,
+      "batchFiles": [
+        "batches/CHM-batch-001.json",
+        "batches/CHM-batch-002.json"
+      ]
+    },
+    {
+      "subjectCode": "CIV",
+      "labeledObjQuestions": 224,
+      "batchFiles": [
+        "batches/CIV-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "COM",
+      "labeledObjQuestions": 601,
+      "batchFiles": [
+        "batches/COM-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "CRS",
+      "labeledObjQuestions": 419,
+      "batchFiles": [
+        "batches/CRS-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "CSC",
+      "labeledObjQuestions": 250,
+      "batchFiles": [
+        "batches/CSC-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "DPR",
+      "labeledObjQuestions": 1,
+      "batchFiles": [
+        "batches/DPR-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "ECO",
+      "labeledObjQuestions": 774,
+      "batchFiles": [
+        "batches/ECO-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "ENG",
+      "labeledObjQuestions": 1508,
+      "batchFiles": [
+        "batches/ENG-batch-001.json",
+        "batches/ENG-batch-002.json"
+      ]
+    },
+    {
+      "subjectCode": "FDN",
+      "labeledObjQuestions": 91,
+      "batchFiles": [
+        "batches/FDN-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "FRE",
+      "labeledObjQuestions": 166,
+      "batchFiles": [
+        "batches/FRE-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "FUR_MTH",
+      "labeledObjQuestions": 45,
+      "batchFiles": [
+        "batches/FUR_MTH-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "GEO",
+      "labeledObjQuestions": 256,
+      "batchFiles": [
+        "batches/GEO-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "GOV",
+      "labeledObjQuestions": 679,
+      "batchFiles": [
+        "batches/GOV-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "HAU",
+      "labeledObjQuestions": 338,
+      "batchFiles": [
+        "batches/HAU-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "HIS",
+      "labeledObjQuestions": 124,
+      "batchFiles": [
+        "batches/HIS-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "HMG",
+      "labeledObjQuestions": 44,
+      "batchFiles": [
+        "batches/HMG-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "IGB",
+      "labeledObjQuestions": 214,
+      "batchFiles": [
+        "batches/IGB-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "IRS",
+      "labeledObjQuestions": 323,
+      "batchFiles": [
+        "batches/IRS-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "ISC",
+      "labeledObjQuestions": 232,
+      "batchFiles": [
+        "batches/ISC-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "LIT",
+      "labeledObjQuestions": 898,
+      "batchFiles": [
+        "batches/LIT-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "MKT",
+      "labeledObjQuestions": 116,
+      "batchFiles": [
+        "batches/MKT-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "MTH",
+      "labeledObjQuestions": 1292,
+      "batchFiles": [
+        "batches/MTH-batch-001.json",
+        "batches/MTH-batch-002.json"
+      ]
+    },
+    {
+      "subjectCode": "MUS",
+      "labeledObjQuestions": 54,
+      "batchFiles": [
+        "batches/MUS-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "PHE",
+      "labeledObjQuestions": 63,
+      "batchFiles": [
+        "batches/PHE-batch-001.json"
+      ]
+    },
+    {
+      "subjectCode": "PHY",
+      "labeledObjQuestions": 1128,
+      "batchFiles": [
+        "batches/PHY-batch-001.json",
+        "batches/PHY-batch-002.json"
+      ]
+    },
+    {
+      "subjectCode": "YOR",
+      "labeledObjQuestions": 282,
+      "batchFiles": [
+        "batches/YOR-batch-001.json"
+      ]
+    }
+  ],
+  "productionAfterImport": {
+    "questionTotal": 283114,
+    "poolNeedsAnswer": 232656,
+    "questionOptionTotal": 1148906,
+    "examVaultRows": 232656,
+    "publicUnchanged": 46508,
+    "rejectedUnchanged": 3942
+  },
+  "notes": [
+    "OBJ labels are manual_review validated against cleaned-export/eduprep-taxonomy-snapshot.json.",
+    "99 TDR items are held back because the 25-subject taxonomy has no Technical Drawing subject.",
+    "220 theory/practical survivors are included unlabeled and were not imported.",
+    "718 broken OBJ items and 1 rendered duplicate are excluded from the production import."
+  ],
+  "batchFiles": [
+    "batches/ACC-batch-001.json",
+    "batches/AGR-batch-001.json",
+    "batches/ARB-batch-001.json",
+    "batches/ART-batch-001.json",
+    "batches/BIO-batch-001.json",
+    "batches/CHM-batch-001.json",
+    "batches/CHM-batch-002.json",
+    "batches/CIV-batch-001.json",
+    "batches/COM-batch-001.json",
+    "batches/CRS-batch-001.json",
+    "batches/CSC-batch-001.json",
+    "batches/DPR-batch-001.json",
+    "batches/ECO-batch-001.json",
+    "batches/ENG-batch-001.json",
+    "batches/ENG-batch-002.json",
+    "batches/FDN-batch-001.json",
+    "batches/FRE-batch-001.json",
+    "batches/FUR_MTH-batch-001.json",
+    "batches/GEO-batch-001.json",
+    "batches/GOV-batch-001.json",
+    "batches/HAU-batch-001.json",
+    "batches/HIS-batch-001.json",
+    "batches/HMG-batch-001.json",
+    "batches/IGB-batch-001.json",
+    "batches/IRS-batch-001.json",
+    "batches/ISC-batch-001.json",
+    "batches/LIT-batch-001.json",
+    "batches/MKT-batch-001.json",
+    "batches/MTH-batch-001.json",
+    "batches/MTH-batch-002.json",
+    "batches/MUS-batch-001.json",
+    "batches/PHE-batch-001.json",
+    "batches/PHY-batch-001.json",
+    "batches/PHY-batch-002.json",
+    "batches/YOR-batch-001.json"
+  ]
+}
