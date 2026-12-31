@@ -36,7 +36,7 @@
 {"id":"q_bio_fe25598b-848","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv4n01332qqadky0jjp7","subTopicId":"cmve6bv4w01392qqa5rul7fod","wrongSubject":null}
 {"id":"q_bio_05ea6a39-8fc","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bva7016h2qqamxq1vbdv","subTopicId":"cmve6bvad016j2qqa9ws3f68b","wrongSubject":null}
 {"id":"q_bio_8707ec33-d66","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv8f01592qqakmsn9oyn","subTopicId":"cmve6bv8k015d2qqar8860dg6","wrongSubject":null}
-{"id":"q_bio_e0687506-dbe","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv1101112qqafa33ktfb","subTopicId":"cmve6bv1801172qqak00bepb8","wrongSubject":"BROKEN: ambiguous near-duplicate definitions in A/B/C; the textbook definition is C (aggregate of similar cells performing the same function), not verified B"}
+{"id": "q_bio_e0687506-dbe", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv1101112qqafa33ktfb", "subTopicId": "cmve6bv1801172qqak00bepb8", "wrongSubject": null}
 {"id":"q_bio_015cbc15-710","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv2v01212qqaf2vns5gh","subTopicId":"cmve6bv3801292qqa27g5tw48","wrongSubject":null}
 {"id":"q_bio_abc6c4e9-a9e","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv3z012v2qqap8q0bf75","subTopicId":"cmve6bv4l01312qqahkq2497z","wrongSubject":null}
 {"id":"q_bio_4ace5db1-3cf","subjectId":"cmuygfi460004zqrjkmhd7xmh","topicId":"cmve6bv1h01192qqa5gda317u","subTopicId":"cmve6bv1u011b2qqagc8znpef","wrongSubject":null}

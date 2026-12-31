@@ -6055,13 +6055,6 @@
     "stemPreview": "The graph shows a typical sigmoid growth curve. The lag phase, where growth is slow, is labelled"
   },
   {
-    "id": "q_bio_e0687506-dbe",
-    "currentSubjectCode": "BIO",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: ambiguous near-duplicate definitions in A/B/C; the textbook definition is C (aggregate of similar cells performing the same function), not verified B",
-    "stemPreview": "A tissue can best be defined as ____________"
-  },
-  {
     "id": "q_bio_e99d4c99-5aa",
     "currentSubjectCode": "BIO",
     "paperType": "PRACTICAL",
@@ -6615,13 +6608,6 @@
     "stemPreview": "Using the same table, which gas is chlorine?"
   },
   {
-    "id": "q_chm_5b7e7f7d-db5",
-    "currentSubjectCode": "CHM",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer B (definite proportion) wrong; a balanced chemical equation obeys the law of conservation of mass (A)",
-    "stemPreview": "A balanced chemical obeys the laws of ____________"
-  },
-  {
     "id": "q_chm_5ba0e90b-c9d",
     "currentSubjectCode": "CHM",
     "paperType": "OBJ",
@@ -6823,13 +6809,6 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a diagram of C5H12 structures that is not present",
     "stemPreview": "Which of the following is the correct order in the above diagram increasing boiling point, of the isomeric C5H12 compounds?"
-  },
-  {
-    "id": "q_chm_81c8c46a-2c0",
-    "currentSubjectCode": "CHM",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer B (+4) wrong; the oxidation number of sulphur in Na2S2O3 is +2 (A)",
-    "stemPreview": "What is the oxidation number of sulphur in Na₂S₂O₃?"
   },
   {
     "id": "q_chm_83d01b68-249",
@@ -8267,13 +8246,6 @@
     "stemPreview": "A company has current assets of N200,000, including inventory of N50,000, and current liabilities of N100,000. Calculate the quick ratio."
   },
   {
-    "id": "q_com_573eec86-314",
-    "currentSubjectCode": "COM",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer D wrong; 'Not Negotiable' means the holder has no better title than the transferor (C)",
-    "stemPreview": "\"Not Negotiable\" on a cheque means"
-  },
-  {
     "id": "q_com_583b8245-1c4",
     "currentSubjectCode": "COM",
     "paperType": "OBJ",
@@ -8589,13 +8561,6 @@
     "stemPreview": "A machine costing ₦2,000,000 depreciates at 10% per annum using the straight-line method. What is its value after 2 years?"
   },
   {
-    "id": "q_com_7d9c1c44-5d2",
-    "currentSubjectCode": "COM",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer B wrong; an ECOWAS objective is to promote trade within the region (C)",
-    "stemPreview": "One of the objectives of ECOWAS is to"
-  },
-  {
     "id": "q_com_7f474480-225",
     "currentSubjectCode": "COM",
     "paperType": "OBJ",
@@ -8869,13 +8834,6 @@
     "stemPreview": "Using the same Balance Sheet, what is the working capital?"
   },
   {
-    "id": "q_com_a5cfa0e7-995",
-    "currentSubjectCode": "COM",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer B wrong; the main concern of commerce is the exchange and distribution of goods and services (C)",
-    "stemPreview": "The main concern of commerce is?"
-  },
-  {
     "id": "q_com_a81b638d-bb9",
     "currentSubjectCode": "COM",
     "paperType": "OBJ",
@@ -8960,25 +8918,11 @@
     "stemPreview": "Ojo bought a bicycle for #20,000, and repaired it at a cost of #5,000. He then sold the bicycle for #30,000\nWhat was his net profit?"
   },
   {
-    "id": "q_com_b0d9072b-6ee",
-    "currentSubjectCode": "COM",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer A wrong; commerce is the distribution and exchange of goods and services (B)",
-    "stemPreview": "Commerce can be defined as the"
-  },
-  {
     "id": "q_com_b26ccf09-d16",
     "currentSubjectCode": "COM",
     "paperType": "OBJ",
     "wrongSubject": "Principles of Accounts: company net-profit calculation was in Commerce.",
     "stemPreview": "A fintech company earns ₦3,000,000 in monthly transaction fees with a 20% tax rate and ₦400,000 in operating expenses. Calculate the net pro"
-  },
-  {
-    "id": "q_com_b29047c9-3e8",
-    "currentSubjectCode": "COM",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer C wrong; an issuing house is an outlet for new shares and bonds (A)",
-    "stemPreview": "An issuing house is an outlet for"
   },
   {
     "id": "q_com_b3e02608-091",
@@ -9317,13 +9261,6 @@
     "stemPreview": "The unit through which result of a processed data are displayed is the?"
   },
   {
-    "id": "q_com_ed8a9b8d-092",
-    "currentSubjectCode": "COM",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer B wrong; commerce started as a result of specialization (C)",
-    "stemPreview": "commerce started as a result of?"
-  },
-  {
     "id": "q_com_f15f66b3-292",
     "currentSubjectCode": "COM",
     "paperType": "OBJ",
@@ -9401,25 +9338,11 @@
     "stemPreview": "A trader buys 250 units at ₦80 each and sells at ₦100 each, with ₦1,000 in expenses. What is the net profit?"
   },
   {
-    "id": "q_com_ff9f938d-edb",
-    "currentSubjectCode": "COM",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer A wrong; distribution creates place utility (B)",
-    "stemPreview": "The distribution of goods creates"
-  },
-  {
     "id": "q_crs_21cfd739-039",
     "currentSubjectCode": "CRS",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem names Elijah but Gehazi served Elisha; 2 Kings 5:26 'Did my spirit not go with you' (C) is Elisha's words",
     "stemPreview": "How did Elijah know of Gehazi’s covetous act?"
-  },
-  {
-    "id": "q_crs_3f7a99a7-413",
-    "currentSubjectCode": "CRS",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer C 'Ephraim and Reuben' wrong; Joshua was of Ephraim and Caleb of Judah, so D 'Judah and Ephraim' is correct (Num 13:6, 8)",
-    "stemPreview": "Joshua and Caleb were from the tribe of ____________"
   },
   {
     "id": "q_crs_4fd3aaa4-dd4",
@@ -9434,20 +9357,6 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem truncated (missing 'Against whom were the Israelites fighting when...') and key C wrong; original answer B 'The Ammonites' (2 Sam 11:1)",
     "stemPreview": "David committed adultery with Uriah’s wife"
-  },
-  {
-    "id": "q_crs_d0a050f8-feb",
-    "currentSubjectCode": "CRS",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer A wrong; Paul says he is the least of the apostles because he persecuted the church (B, 1 Cor 15:9)",
-    "stemPreview": "Paul says he is the least of the Apostles because he"
-  },
-  {
-    "id": "q_crs_e9534216-ec7",
-    "currentSubjectCode": "CRS",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer B 'Bethpage' wrong; Jesus lodged in Bethany (D, Matt 21:17; Mark 11:11)",
-    "stemPreview": "Where did Jesus lodge after he cleansed the temple?"
   },
   {
     "id": "q_csc_377e192a-93f",
@@ -10169,13 +10078,6 @@
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: purpose of a seam finish/edge finish was in ECO.",
     "stemPreview": "The main purpose of a seam finish is:"
-  },
-  {
-    "id": "q_eco_25d5e165-97e",
-    "currentSubjectCode": "ECO",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer A 'Increase production' wrong; a cartel's aim is to regulate output through a quota system (B)",
-    "stemPreview": "One major aim of a cartel is"
   },
   {
     "id": "q_eco_25decd9f-e2d",
@@ -24829,13 +24731,6 @@
     "stemPreview": "The first summit of the African Union took place"
   },
   {
-    "id": "q_gov_3ce1bdde-33f",
-    "currentSubjectCode": "GOV",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer B 'Legitimacy' wrong; the legal authority to govern is D 'Authority' (legitimacy is acceptance of that authority)",
-    "stemPreview": "What is the term for the legal authority to govern?"
-  },
-  {
     "id": "q_gov_3f6bf580-c3a",
     "currentSubjectCode": "GOV",
     "paperType": "OBJ",
@@ -24857,25 +24752,11 @@
     "stemPreview": "The Willink Commission of Enquiry was set up to"
   },
   {
-    "id": "q_gov_7258616d-4e0",
-    "currentSubjectCode": "GOV",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer B 'minority groups are equally benefited' is not a feature of federalism; D 'secession is constitutionally forbidden' is correct",
-    "stemPreview": "Which of these is a feature of Nigeria federalism?"
-  },
-  {
     "id": "q_gov_745505ac-1d0",
     "currentSubjectCode": "GOV",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem is a fragment (\"catered for the three regions of Nigeria\") and options are unrelated globalisation definitions; answer B is nonsensical",
     "stemPreview": "catered for the three regions of Nigeria"
-  },
-  {
-    "id": "q_gov_aab77a9a-679",
-    "currentSubjectCode": "GOV",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer D 'Cairo' wrong; NEPAD was adopted at the OAU summit in Lusaka (B)",
-    "stemPreview": "The OAU adopted NEPAD during its\nsummit held in ____"
   },
   {
     "id": "q_gov_ab3543e8-6e6",
@@ -29155,13 +29036,6 @@
     "stemPreview": "From the table of goals, in how many matches did the team score more than the mean number of goals?"
   },
   {
-    "id": "q_mth_7bd7d58a-8ab",
-    "currentSubjectCode": "MTH",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer B (3/2) is wrong; (2/3)^2 x 9/4 = 1 (option D)",
-    "stemPreview": "What is (2/3)² × (9/4)?"
-  },
-  {
     "id": "q_mth_7c2dee84-e1e",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
@@ -29869,13 +29743,6 @@
     "stemPreview": "From the table of scores, find the median score."
   },
   {
-    "id": "q_mth_b43921c4-9b6",
-    "currentSubjectCode": "MTH",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer C=4 is wrong; 5x=40x^-2 gives x^3=8, so x=2 (option B)",
-    "stemPreview": "Solve $5 x=40 x^{-2}$"
-  },
-  {
     "id": "q_mth_b45d322c-b8b",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
@@ -30007,13 +29874,6 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a pie chart that is not present",
     "stemPreview": "In the pie chart shown, what percentage is represented by the largest sector?"
-  },
-  {
-    "id": "q_mth_c1d6f063-294",
-    "currentSubjectCode": "MTH",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: verified answer D={1,2,3,...} is an infinite set; the finite set is C (names of colours)",
-    "stemPreview": "Which is a finite set?"
   },
   {
     "id": "q_mth_c270db26-cda",
