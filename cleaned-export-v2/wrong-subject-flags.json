@@ -1729,6 +1729,13 @@
     "stemPreview": "The cumulative frequency curve (Ogive) shows the distribution of waiting time of some customers at a filling station. *Use the curve to answ"
   },
   {
+    "id": "q_eng_122f4053-e4f",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: geometry (angles in isosceles triangles)",
+    "stemPreview": "In the diagram, *YT* is a straight line, | *XY* | = | *YZ* | , | *XZ* | = | *ZT* | and ∠ *XYZ* = 52°.\n\n Calculate ∠*ZTX*.\n\n \n \n \n \n \n \n Mark"
+  },
+  {
     "id": "q_eng_1814a26b-aed",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
@@ -1771,6 +1778,13 @@
     "stemPreview": "The government maintains monopoly over certain services for:"
   },
   {
+    "id": "q_eng_3a1ed199-507",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: circle geometry (angles)",
+    "stemPreview": "In the diagram, *O* is the centre of the circle *QRST*. ∠ *QRT* = 42° and ∠ *PQS* = 124°.\n\n *Use it to answer the question below*\n\n Find ∠ *"
+  },
+  {
     "id": "q_eng_4a51c641-c49",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
@@ -1790,6 +1804,41 @@
     "paperType": "OBJ",
     "wrongSubject": "Biology: blood vessels",
     "stemPreview": "In which of the following blood vessel is the pressure **highest** \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_780d562d-672",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: circle geometry (angles)",
+    "stemPreview": "The diagram shows a circle centre *O*. *Use it to answer the question below*.\n\n \n\n Find the value of *x*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
+  },
+  {
+    "id": "q_eng_78a5d691-55d",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: equation of a straight line from a graph",
+    "stemPreview": "The graph is for the relation: *y* = *d* - *x*.\n\n \n\n Find the value of *d*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
+  },
+  {
+    "id": "q_eng_82785cee-3a7",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: circle geometry (angles)",
+    "stemPreview": "In the diagram, *LMT* is a straight lne. If *O* is the centre of circle *LMN*, ∠ *OMN* = 20°, ∠ *LTN* = 32° and | *NM* | = | *MT* | , find ∠"
+  },
+  {
+    "id": "q_eng_8654dd4a-10b",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: angle geometry (angles)",
+    "stemPreview": "*Use the diagram to answer the question below*\n\n \n\n Find the value of *m*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
+  },
+  {
+    "id": "q_eng_941b50a0-4ed",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: circle geometry (angle RPT)",
+    "stemPreview": "Find the value of ∠ *RPT* in the diagram.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
   },
   {
     "id": "q_eng_9924d126-2d5",
@@ -1813,6 +1862,13 @@
     "stemPreview": "Ethanol may be preferred to mercury as a thermometric liquid because \n\n \n \n \n \n \n \n Mark"
   },
   {
+    "id": "q_eng_a30c634c-4a1",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: angle geometry (angles)",
+    "stemPreview": "*Use the diagram to answer the question below*\n\n \n\n Find the value of *n*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
+  },
+  {
     "id": "q_eng_aab123de-326",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
@@ -1832,6 +1888,20 @@
     "paperType": "OBJ",
     "wrongSubject": "Agriculture: mulching",
     "stemPreview": "One advantage of mulching is that it.\n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_b14ce022-5d4",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: geometry (angles of a rhombus)",
+    "stemPreview": "The diagram shows a rhombus *PQRS* with diagonals intersecting at *O*.\n\n If the ratio of ∠ *PQR* to ∠ *QPS* is 3 : 7, calculate the value of"
+  },
+  {
+    "id": "q_eng_d1c2f6aa-097",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: circle geometry (angles)",
+    "stemPreview": "The diagram shows a circle centre *O*. *Use it to answer the question below*.\n\n \n\n Find the value of *y*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
   },
   {
     "id": "q_eng_e498e431-d6d",
@@ -1874,6 +1944,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem garbled/missing gap and target word (compromising synonym)",
     "stemPreview": "The Senate President was impeached for being too compromising with the executive and will replace him with a more official."
+  },
+  {
+    "id": "q_eng_fb6b30c7-fc9",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: equation of a quadratic graph",
+    "stemPreview": "Find the equation of the graph in the diagram.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
   },
   {
     "id": "q_fdn_0055513b-e7a",

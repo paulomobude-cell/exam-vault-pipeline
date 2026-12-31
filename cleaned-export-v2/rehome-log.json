@@ -1742,6 +1742,19 @@
     "stemPreview": "The cumulative frequency curve (Ogive) shows the distribution of waiting time of some customers at a filling station. *Use the curve to answ"
   },
   {
+    "id": "q_eng_122f4053-e4f",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
+    "targetSubjectName": "Mathematics",
+    "targetSubjectSlug": "mathematics",
+    "targetTopicId": "cmve6bu1300ip2qqaj7qb45bj",
+    "targetTopicTitle": "Euclidean Geometry",
+    "targetSubTopicId": "cmve6bu1q00it2qqauj5enec8",
+    "targetSubTopicTitle": "Polygons: triangles, quadrilaterals and general polygons",
+    "note": "Mathematics: geometry (angles in isosceles triangles)",
+    "stemPreview": "In the diagram, *YT* is a straight line, | *XY* | = | *YZ* | , | *XZ* | = | *ZT* | and ∠ *XYZ* = 52°.\n\n Calculate ∠*ZTX*.\n\n \n \n \n \n \n \n Mark"
+  },
+  {
     "id": "q_eng_1814a26b-aed",
     "currentSubjectCode": "ENG",
     "targetSubjectId": "cmve6bwcg01p02qqae4vvdvmo",
@@ -1820,6 +1833,19 @@
     "stemPreview": "The government maintains monopoly over certain services for:"
   },
   {
+    "id": "q_eng_3a1ed199-507",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
+    "targetSubjectName": "Mathematics",
+    "targetSubjectSlug": "mathematics",
+    "targetTopicId": "cmve6bu1300ip2qqaj7qb45bj",
+    "targetTopicTitle": "Euclidean Geometry",
+    "targetSubTopicId": "cmve6bu1z00iv2qqar4qkdx75",
+    "targetSubTopicTitle": "Circles: angle properties, cyclic; quadrilaterals and intersecting chords",
+    "note": "Mathematics: circle geometry (angles)",
+    "stemPreview": "In the diagram, *O* is the centre of the circle *QRST*. ∠ *QRT* = 42° and ∠ *PQS* = 124°.\n\n *Use it to answer the question below*\n\n Find ∠ *"
+  },
+  {
     "id": "q_eng_4a51c641-c49",
     "currentSubjectCode": "ENG",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -1859,6 +1885,71 @@
     "stemPreview": "In which of the following blood vessel is the pressure **highest** \n\n \n \n \n \n \n \n Mark"
   },
   {
+    "id": "q_eng_780d562d-672",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
+    "targetSubjectName": "Mathematics",
+    "targetSubjectSlug": "mathematics",
+    "targetTopicId": "cmve6bu1300ip2qqaj7qb45bj",
+    "targetTopicTitle": "Euclidean Geometry",
+    "targetSubTopicId": "cmve6bu1z00iv2qqar4qkdx75",
+    "targetSubTopicTitle": "Circles: angle properties, cyclic; quadrilaterals and intersecting chords",
+    "note": "Mathematics: circle geometry (angles)",
+    "stemPreview": "The diagram shows a circle centre *O*. *Use it to answer the question below*.\n\n \n\n Find the value of *x*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
+  },
+  {
+    "id": "q_eng_78a5d691-55d",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
+    "targetSubjectName": "Mathematics",
+    "targetSubjectSlug": "mathematics",
+    "targetTopicId": "cmve6bu3g00jf2qqa50zaw7i0",
+    "targetTopicTitle": "Coordinate Geometry",
+    "targetSubTopicId": "cmve6bu3w00jn2qqag2jgdey4",
+    "targetSubTopicTitle": "Equations of straight lines.",
+    "note": "Mathematics: equation of a straight line from a graph",
+    "stemPreview": "The graph is for the relation: *y* = *d* - *x*.\n\n \n\n Find the value of *d*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
+  },
+  {
+    "id": "q_eng_82785cee-3a7",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
+    "targetSubjectName": "Mathematics",
+    "targetSubjectSlug": "mathematics",
+    "targetTopicId": "cmve6bu1300ip2qqaj7qb45bj",
+    "targetTopicTitle": "Euclidean Geometry",
+    "targetSubTopicId": "cmve6bu1z00iv2qqar4qkdx75",
+    "targetSubTopicTitle": "Circles: angle properties, cyclic; quadrilaterals and intersecting chords",
+    "note": "Mathematics: circle geometry (angles)",
+    "stemPreview": "In the diagram, *LMT* is a straight lne. If *O* is the centre of circle *LMN*, ∠ *OMN* = 20°, ∠ *LTN* = 32° and | *NM* | = | *MT* | , find ∠"
+  },
+  {
+    "id": "q_eng_8654dd4a-10b",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
+    "targetSubjectName": "Mathematics",
+    "targetSubjectSlug": "mathematics",
+    "targetTopicId": "cmve6bu1300ip2qqaj7qb45bj",
+    "targetTopicTitle": "Euclidean Geometry",
+    "targetSubTopicId": "cmve6bu1l00ir2qqanmsiy7z4",
+    "targetSubTopicTitle": "Properties of angles and lines",
+    "note": "Mathematics: angle geometry (angles)",
+    "stemPreview": "*Use the diagram to answer the question below*\n\n \n\n Find the value of *m*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
+  },
+  {
+    "id": "q_eng_941b50a0-4ed",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
+    "targetSubjectName": "Mathematics",
+    "targetSubjectSlug": "mathematics",
+    "targetTopicId": "cmve6bu1300ip2qqaj7qb45bj",
+    "targetTopicTitle": "Euclidean Geometry",
+    "targetSubTopicId": "cmve6bu1z00iv2qqar4qkdx75",
+    "targetSubTopicTitle": "Circles: angle properties, cyclic; quadrilaterals and intersecting chords",
+    "note": "Mathematics: circle geometry (angle RPT)",
+    "stemPreview": "Find the value of ∠ *RPT* in the diagram.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
+  },
+  {
     "id": "q_eng_9924d126-2d5",
     "currentSubjectCode": "ENG",
     "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
@@ -1883,6 +1974,19 @@
     "targetSubTopicTitle": "Types of thermometers",
     "note": "Physics: thermometric liquids",
     "stemPreview": "Ethanol may be preferred to mercury as a thermometric liquid because \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_a30c634c-4a1",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
+    "targetSubjectName": "Mathematics",
+    "targetSubjectSlug": "mathematics",
+    "targetTopicId": "cmve6bu1300ip2qqaj7qb45bj",
+    "targetTopicTitle": "Euclidean Geometry",
+    "targetSubTopicId": "cmve6bu1l00ir2qqanmsiy7z4",
+    "targetSubTopicTitle": "Properties of angles and lines",
+    "note": "Mathematics: angle geometry (angles)",
+    "stemPreview": "*Use the diagram to answer the question below*\n\n \n\n Find the value of *n*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
   },
   {
     "id": "q_eng_aab123de-326",
@@ -1922,6 +2026,32 @@
     "targetSubTopicTitle": "Weed control methods - weeding, mulching, cover cropping, tillage, herbicides and trap cropping",
     "note": "Agriculture: mulching",
     "stemPreview": "One advantage of mulching is that it.\n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_b14ce022-5d4",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
+    "targetSubjectName": "Mathematics",
+    "targetSubjectSlug": "mathematics",
+    "targetTopicId": "cmve6bu1300ip2qqaj7qb45bj",
+    "targetTopicTitle": "Euclidean Geometry",
+    "targetSubTopicId": "cmve6bu1q00it2qqauj5enec8",
+    "targetSubTopicTitle": "Polygons: triangles, quadrilaterals and general polygons",
+    "note": "Mathematics: geometry (angles of a rhombus)",
+    "stemPreview": "The diagram shows a rhombus *PQRS* with diagonals intersecting at *O*.\n\n If the ratio of ∠ *PQR* to ∠ *QPS* is 3 : 7, calculate the value of"
+  },
+  {
+    "id": "q_eng_d1c2f6aa-097",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
+    "targetSubjectName": "Mathematics",
+    "targetSubjectSlug": "mathematics",
+    "targetTopicId": "cmve6bu1300ip2qqaj7qb45bj",
+    "targetTopicTitle": "Euclidean Geometry",
+    "targetSubTopicId": "cmve6bu1z00iv2qqar4qkdx75",
+    "targetSubTopicTitle": "Circles: angle properties, cyclic; quadrilaterals and intersecting chords",
+    "note": "Mathematics: circle geometry (angles)",
+    "stemPreview": "The diagram shows a circle centre *O*. *Use it to answer the question below*.\n\n \n\n Find the value of *y*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
   },
   {
     "id": "q_eng_e498e431-d6d",
@@ -1987,6 +2117,19 @@
     "targetSubTopicTitle": "Conduction, convection and radiation as modes of heat transfer",
     "note": "Physics: thermal conductivity",
     "stemPreview": "A property of a material that makes it a good conductor of heat is its \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_fb6b30c7-fc9",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygffp80001zqrjf9pm6nom",
+    "targetSubjectName": "Mathematics",
+    "targetSubjectSlug": "mathematics",
+    "targetTopicId": "cmve6btxo00h72qqa1feectzu",
+    "targetTopicTitle": "Polynomials",
+    "targetSubTopicId": "cmve6bty900hl2qqajjbru9d8",
+    "targetSubTopicTitle": "Graphs of polynomials of degree not greater than 3.",
+    "note": "Mathematics: equation of a quadratic graph",
+    "stemPreview": "Find the equation of the graph in the diagram.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
   },
   {
     "id": "q_fdn_0055513b-e7a",
