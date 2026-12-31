@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T04:52:26.441Z",
+  "updatedAt": "2026-12-31T05:03:05.673Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1371264,
     "withAnswerKey": 1010675,
-    "keyConflicts": 54627,
+    "keyConflicts": 54331,
     "missingKey": 360589,
     "totalAppearances": 1912711,
     "deduplicatedClonesSaved": 541447,
@@ -12158,10 +12158,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "active",
-      "consecutiveBlocks": 1,
-      "nextRetryAfter": null,
-      "updatedAt": "2026-12-31T04:38:27.079Z"
+      "status": "blocked",
+      "consecutiveBlocks": 2,
+      "nextRetryAfter": "2026-12-31T07:02:11.578Z",
+      "updatedAt": "2026-12-31T05:02:11.579Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:marketing",
@@ -12734,6 +12734,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52904873263_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-31T05:02:53.155Z"
+    },
+    {
       "runId": "gh_52903627211_1",
       "source": "all",
       "itemsFetched": 0,
@@ -12972,16 +12982,6 @@
       "keyConflicts": 80,
       "status": "continuing",
       "timestamp": "2026-12-31T00:21:26.161Z"
-    },
-    {
-      "runId": "gh_52865210717_1",
-      "source": "all",
-      "itemsFetched": 759,
-      "newCanonical": 32,
-      "clonesLinked": 658,
-      "keyConflicts": 17,
-      "status": "continuing",
-      "timestamp": "2026-12-31T00:06:16.688Z"
     }
   ]
 }

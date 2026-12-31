@@ -11886,10 +11886,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "active",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T04:38:27.079Z"
+    "status": "blocked",
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T07:02:11.578Z",
+    "updatedAt": "2026-12-31T05:02:11.579Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:marketing",
