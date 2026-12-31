@@ -1703,6 +1703,19 @@
     "stemPreview": "The calendar (rhythm) method of family planning relies on"
   },
   {
+    "id": "q_crs_4fd3aaa4-dd4",
+    "currentSubjectCode": "CRS",
+    "targetSubjectId": "cmve6bylo02mg2qqa4jnsdhhg",
+    "targetSubjectName": "Government",
+    "targetSubjectSlug": "government",
+    "targetTopicId": "cmve6byol02nk2qqafikd6mwy",
+    "targetTopicTitle": "Political Ideologies",
+    "targetSubTopicId": "cmve6byoq02nm2qqaa4b4wxpn",
+    "targetSubTopicTitle": "Political Ideologies",
+    "note": "Government/political theory: social contract theory question was in CRS.",
+    "stemPreview": "Which philosopher is known for the social contract theory that emphasizes the necessity of obedience to authority?"
+  },
+  {
     "id": "q_eco_036eaada-395",
     "currentSubjectCode": "ECO",
     "targetSubjectId": "cmve6bwhf01q12qqaqeglj3mq",

@@ -72,6 +72,6 @@
 
 ## Post-audit snapshot state (2026-12-31)
 
-- Labels: 122,123 total (122,026 OBJ + 97 theory); remaining 39,420 OBJ + 7,647 theory.
-- Flags: 3,571 total = 1884 `BROKEN: ...` + 1687 non-BROKEN; `rehome-log.json` has 1687 entries = `crossSubjectRehomed` 1687.
+- Labels: 131,023 total (130,926 OBJ + 97 theory); remaining 30,520 OBJ + 7,647 theory.
+- Flags: 3,572 total = 1884 `BROKEN: ...` + 1688 non-BROKEN; `rehome-log.json` has 1688 entries = `crossSubjectRehomed` 1688.
 - Deferred GEO chunk labeled: 100 OBJ items added to `GEO-part-1.jsonl`; GEO backlog remaining 0.
