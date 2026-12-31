@@ -5439,6 +5439,27 @@
     "stemPreview": "Herbert Macaulay is considered as the founder of Nigerian Nationalism. He was a Nigerian nationalist, politician, engineer, architect, journ"
   },
   {
+    "id": "q_phy_cc78b213-d9c",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: focal length exponent garbled (1.0 x 10^-n m); image nature not determinable",
+    "stemPreview": "An object is placed at 5.6 x 10$^{-4}$m in front of a converging lens of focal length 1.0 x 10$^{-n}$m. The image formed is"
+  },
+  {
+    "id": "q_phy_efea828a-541",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: statements I-IV missing from stem; options reference unstated statements",
+    "stemPreview": "Which of the following statements about the process of melting of a solid are true? The temperature of the solid will"
+  },
+  {
+    "id": "q_phy_fc0bfa6b-ad3",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: situations I-IV missing from stem; options reference unstated statements",
+    "stemPreview": "In which of the following situations is photoelectric effect employed?"
+  },
+  {
     "id": "q_yor_0077d19d-566",
     "currentSubjectCode": "YOR",
     "paperType": "OBJ",
