@@ -20176,6 +20176,19 @@
     "stemPreview": "The distance s in metres covered by a particle in t seconds is $s = \\frac{3}{2}t^{2} - 3t$. Find its acceleration."
   },
   {
+    "id": "q_fur_mth_12cdf540-d01",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu9c00mj2qqaivw9mnbs",
+    "targetSubTopicTitle": "Linear motion",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "(a) Given that m = i - i, n = 2i + 3j and 2m + n - r = 0, find |r|\n\n\r\n\r\n (b) The distance, S metres of a moving particle at any time tsecond"
+  },
+  {
     "id": "q_fur_mth_142e12c6-97a",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -20215,6 +20228,32 @@
     "stemPreview": "A stone is thrown vertically upward and distance, S metres after t seconds is given by S = 12t + $\\frac{5}{2t^2}$ - t$^3$.\nCalculate the max"
   },
   {
+    "id": "q_fur_mth_19e2a8ba-91d",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu8r00m32qqau3zl53jz",
+    "targetSubTopicTitle": "Newton's laws of motion",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "** PART II**\n\n\r\n\r\n A particle of weight 12 N lying on a horizontal ground is acted by forces F$_1$ = (10 N, 090&ordm;), F$_2$ = (16 N, 180&o"
+  },
+  {
+    "id": "q_fur_mth_1bb59eb9-e5b",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu9v00mr2qqacey1ldze",
+    "targetSubTopicTitle": "Calculation of range, maximum height and time of flight from the ground and a height",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A stone is dropped vertically downwards from the top of a tower of height 45m with a speed of 20 ms$^{-1}$. Find the :\n\n\r\n\r\n (a) time it tak"
+  },
+  {
     "id": "q_fur_mth_1e2e1a6c-63c",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -20226,6 +20265,32 @@
     "targetSubTopicTitle": "Conservation of linear momentum",
     "note": "Physics (mechanics)",
     "stemPreview": "The initial and final velocities of an object of mass 5 kg are $u = \\begin{pmatrix} 1 \\\\ 3 \\end{pmatrix}$ and $v = \\begin{pmatrix} 4 \\\\ 7 \\e"
+  },
+  {
+    "id": "q_fur_mth_223e4abc-a7a",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu8x00m72qqa2mppb9lv",
+    "targetSubTopicTitle": "Conservation of linear momentum",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "(a) A boy runs in a line and his displacement at time t seconds after leaving the start point O is X metres, where 20X = 4t$^2$ + t$^3$. Fin"
+  },
+  {
+    "id": "q_fur_mth_251e1039-3f8",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8f00lv2qqaskuyz6i2",
+    "targetTopicTitle": "Scalars and Vectors",
+    "targetSubTopicId": "cmve6bu8i00lx2qqaxukmdfum",
+    "targetSubTopicTitle": "Definition of scalar and vector quantities",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Forces $F_{1} (18N, 330°), F_{2} (10N, 090°)$ and $F_{3} (25N, 180°)$ act on a body at rest. Find, correct to one decimal place, the magnitu"
   },
   {
     "id": "q_fur_mth_26981b42-233",
@@ -20319,6 +20384,19 @@
     "stemPreview": "The distance(s) in metres covered by a particle in motion at any time, t seconds, is given by S =120t - 16t$^2$. Find in metres, the distanc"
   },
   {
+    "id": "q_fur_mth_30cf3a2d-b0c",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bubq00nx2qqa4viinr4f",
+    "targetTopicTitle": "Friction",
+    "targetSubTopicId": "cmve6bubv00nz2qqajcp5wudi",
+    "targetSubTopicTitle": "Static and dynamic friction",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A body of mass 40 kg is placed on a rough inclined plane which makes an angle of 30$^0$ with the horizontal. If a force of 420 N is applied "
+  },
+  {
     "id": "q_fur_mth_325cb2a0-3e4",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -20345,6 +20423,19 @@
     "stemPreview": "A uniform beam, PQ. is 100 m long and weighs 35 N. It is placed on a support at a point 40 cm from P. If weights of 54 N and FN are attached"
   },
   {
+    "id": "q_fur_mth_332def14-77f",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8f00lv2qqaskuyz6i2",
+    "targetTopicTitle": "Scalars and Vectors",
+    "targetSubTopicId": "cmve6bu8i00lx2qqaxukmdfum",
+    "targetSubTopicTitle": "Definition of scalar and vector quantities",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "The magnitude of a force $xi + 15j$ is 17N. Find the :\n\n\r\n\r\n (a) possible values of x ; \n\n\r\n\r\n (b) directions of the forces, correct to the "
+  },
+  {
     "id": "q_fur_mth_3ac79b59-acc",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -20369,6 +20460,19 @@
     "targetSubTopicTitle": "Linear motion",
     "note": "Physics (mechanics)",
     "stemPreview": "A particle starts from rest accelerates at 4ms$^{-2}$. Find the distance covered after 4 seconds."
+  },
+  {
+    "id": "q_fur_mth_41a7f9e0-a44",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu9v00mr2qqacey1ldze",
+    "targetSubTopicTitle": "Calculation of range, maximum height and time of flight from the ground and a height",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "An object is projected vertically upwards. Its height, h m, at time t seconds is given by $h = 20t - \\frac{3}{2}t^{2} - \\frac{2}{3}t^{3}$. F"
   },
   {
     "id": "q_fur_mth_44b18c80-cac",
@@ -20410,6 +20514,19 @@
     "stemPreview": "A particle is acted upon by the forces $F_1=\\begin{pmatrix}7\\\\3\\end{pmatrix}N$, $F_2=\\begin{pmatrix}3\\\\-1\\end{pmatrix}N$ and $F_3=\\begin{pma"
   },
   {
+    "id": "q_fur_mth_48084aaa-b04",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu8r00m32qqau3zl53jz",
+    "targetSubTopicTitle": "Newton's laws of motion",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "The position vector of a particle of mass 3 kg moving along a space curve is given by $r = (4t^{3} - t^{2})i - (2t^{2} - t)j$ at any time t "
+  },
+  {
     "id": "q_fur_mth_4b5c96bd-2dd",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -20447,6 +20564,19 @@
     "targetSubTopicTitle": "Equilibrium of particles",
     "note": "Physics (mechanics)",
     "stemPreview": "In the diagram above, forces P, Q and 50N are acting on a body at M. If the system is in equilibrium, calculate, in terms of $\\theta$, the m"
+  },
+  {
+    "id": "q_fur_mth_4d8d87ff-80b",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6buat00nf2qqa39szdy7v",
+    "targetTopicTitle": "Equilibrium of Forces",
+    "targetSubTopicId": "cmve6bub200nh2qqa1atru6yg",
+    "targetSubTopicTitle": "Equilibrium of particles",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Forces(5N, 030$^o$), (PN, 060$^o$), (QN, 150$^o$), (3N, 180$^o$) and (5N, 270$^o$) act on a body . If the system is in quilibrium, find, cor"
   },
   {
     "id": "q_fur_mth_4ddb73eb-d75",
@@ -20527,6 +20657,19 @@
     "stemPreview": "A particle starts from rest and moves in a straight line such that its velocity, V ms$^{-1}$, at time t second is given by V = 3t$^2$ - 6t. "
   },
   {
+    "id": "q_fur_mth_5246de9d-271",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8f00lv2qqaskuyz6i2",
+    "targetTopicTitle": "Scalars and Vectors",
+    "targetSubTopicId": "cmve6bu8i00lx2qqaxukmdfum",
+    "targetSubTopicTitle": "Definition of scalar and vector quantities",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "The magnitude of two vectors u and v are 10N and 12N respectively. If the magnitude of their resultant is 15N, calculate the angle between t"
+  },
+  {
     "id": "q_fur_mth_5335f2a7-eb0",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -20592,6 +20735,19 @@
     "stemPreview": "A stone is projected vertically with a speed of 10 m/s from a point 8 metres above the ground. Find the maximum height reached. $[g = 10 ms^"
   },
   {
+    "id": "q_fur_mth_5c466da6-d84",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6buat00nf2qqa39szdy7v",
+    "targetTopicTitle": "Equilibrium of Forces",
+    "targetSubTopicId": "cmve6bub200nh2qqa1atru6yg",
+    "targetSubTopicTitle": "Equilibrium of particles",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A particle is under the action of forces $P = (4N, 030°)$ and $R = (10N, 300°)$. Find the force that will keep the particle in equilibrium."
+  },
+  {
     "id": "q_fur_mth_5e2ec421-441",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -20603,6 +20759,19 @@
     "targetSubTopicTitle": "Linear motion",
     "note": "Physics (mechanics)",
     "stemPreview": "A stone is dropped from a height of 45m. Find the time it takes to hit the ground. $[g = 10 ms^{-2}]$"
+  },
+  {
+    "id": "q_fur_mth_5ee80eb4-6b6",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8f00lv2qqaskuyz6i2",
+    "targetTopicTitle": "Scalars and Vectors",
+    "targetSubTopicId": "cmve6bu8i00lx2qqaxukmdfum",
+    "targetSubTopicTitle": "Definition of scalar and vector quantities",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Forces F$_1$(10N, 090°) and F$_2$(20N, 210$^o$) and (4N,330°) act on a particle, Find, correct to one decimal place, the magnitude of the re"
   },
   {
     "id": "q_fur_mth_5f6dc478-54f",
@@ -20774,6 +20943,19 @@
     "stemPreview": "A stone is thrown vertically upwards and its height at any time t seconds is $h = 45t - 9t^{2}$. Find the maximum height reached."
   },
   {
+    "id": "q_fur_mth_74467939-4a9",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6buat00nf2qqa39szdy7v",
+    "targetTopicTitle": "Equilibrium of Forces",
+    "targetSubTopicId": "cmve6bub200nh2qqa1atru6yg",
+    "targetSubTopicTitle": "Equilibrium of particles",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Three forces N, 14N and 16N acting on a particle keep it in equilibrium. Find the angle between the forces 10N and 16N."
+  },
+  {
     "id": "q_fur_mth_766111f9-073",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -20798,6 +20980,19 @@
     "targetSubTopicTitle": "Definition of scalar and vector quantities",
     "note": "Physics (mechanics)",
     "stemPreview": "ABCD is a square force of magnitude 14N, 4N, 2N, and 2$\\sqrt{2}$N act along the sides AB, BC, CD, and DA, respectively. Find in Newton, the "
+  },
+  {
+    "id": "q_fur_mth_7840804e-fa5",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8f00lv2qqaskuyz6i2",
+    "targetTopicTitle": "Scalars and Vectors",
+    "targetSubTopicId": "cmve6bu8i00lx2qqaxukmdfum",
+    "targetSubTopicTitle": "Definition of scalar and vector quantities",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A particle of mass 400g is moving under the action of two forces $F_{1} = (35N, 210°), F_{2} = (35\\sqrt{3} N, 300°)$ and a resistance of 40N"
   },
   {
     "id": "q_fur_mth_79d7d30c-f12",
@@ -20850,6 +21045,19 @@
     "targetSubTopicTitle": "Definition of scalar and vector quantities",
     "note": "Physics (mechanics)",
     "stemPreview": "Find the unit vector in the direction opposite to the resultant of forces. F$_1$ = (-2i - 3j) and F$_2$ = (5i - j)"
+  },
+  {
+    "id": "q_fur_mth_88fcf45d-983",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8f00lv2qqaskuyz6i2",
+    "targetTopicTitle": "Scalars and Vectors",
+    "targetSubTopicId": "cmve6bu8i00lx2qqaxukmdfum",
+    "targetSubTopicTitle": "Definition of scalar and vector quantities",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Given that p = (8N,030&ordm;) and q = (9N, 150&ordm;), find, in component from, the unit vector along(p - q)."
   },
   {
     "id": "q_fur_mth_8c40a2ec-4ac",
@@ -20982,6 +21190,19 @@
     "stemPreview": "The velocity, V, of a particle after t seconds, is $V = 3t^{2} + 2t - 1$. Find the acceleration of the particle after 2 seconds."
   },
   {
+    "id": "q_fur_mth_ace64727-fdf",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu9c00mj2qqaivw9mnbs",
+    "targetSubTopicTitle": "Linear motion",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A car travelling at a velocity of 50kmh$^{-1}$, covers a distance of 20km. If it was accelerating at 6kmh$^{-1}$, calculate, correct to one "
+  },
+  {
     "id": "q_fur_mth_b22f6be5-c33",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -20993,6 +21214,19 @@
     "targetSubTopicTitle": "Speed, velocity and acceleration",
     "note": "Physics (mechanics)",
     "stemPreview": "A particle starts from rest and moves in a straight line such that its velocity, v, at time t seconds is given by $v = (3t^{2} - 2t) ms^{-1}"
+  },
+  {
+    "id": "q_fur_mth_ba5e18b5-ba5",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu9g00ml2qqa0z3g2ch4",
+    "targetSubTopicTitle": "Speed, velocity and acceleration",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "The position vector of a body, with respect to the origin, is given by $r = 4ti + (12 - 3t)j$ at any time t seconds. \n\n\r\n\r\n (a) Find the vel"
   },
   {
     "id": "q_fur_mth_bb649538-a07",
@@ -21019,6 +21253,19 @@
     "targetSubTopicTitle": "Newton's laws of motion",
     "note": "Physics (mechanics)",
     "stemPreview": "A force of 32N is applied to an object of mass mkg, which is at rest on a smooth horizontal surface. If the acceleration produced is 8ms$^{-"
+  },
+  {
+    "id": "q_fur_mth_c05d47ee-f84",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu8x00m72qqa2mppb9lv",
+    "targetSubTopicTitle": "Conservation of linear momentum",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "The initial velocity of a particle of mass 0.1kg is 40 m/s in the direction of the unit vector j. The velocity of the particle changed to 30"
   },
   {
     "id": "q_fur_mth_c130f536-6a7",
@@ -21073,6 +21320,19 @@
     "stemPreview": "A particle accelerates at 12$ms^{-2}$ and travels a distance of 250m in 6 seconds. Find the initial velocity of the particle."
   },
   {
+    "id": "q_fur_mth_cc56d3de-d52",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu8r00m32qqau3zl53jz",
+    "targetSubTopicTitle": "Newton's laws of motion",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Three forces $-63j , 32.14i + 38.3j$ and $14i - 24.25j$ act on a body of mass 5kg. Find, correct to one decimal place, the :\n\n\r\n\r\n (a) magni"
+  },
+  {
     "id": "q_fur_mth_ce03ce30-8a0",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -21099,6 +21359,19 @@
     "stemPreview": "A body is acted upon by two forces $F_{1} = (5 N, 060°)$ and $F_{2} = (10 N, 180°)$. Find the magnitude of the resultant force."
   },
   {
+    "id": "q_fur_mth_d13dbdf5-2d9",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6buat00nf2qqa39szdy7v",
+    "targetTopicTitle": "Equilibrium of Forces",
+    "targetSubTopicId": "cmve6bub200nh2qqa1atru6yg",
+    "targetSubTopicTitle": "Equilibrium of particles",
+    "note": "Wrong subject: physics mechanics force-triangle item was in FUR_MTH; stem also lacks a question prompt.",
+    "stemPreview": "(a). $\\frac{T}{\\sin 90^o}$ = $\\frac{120}{sin 135^o}$ and found T = 169.71N\n\n\r\n\r\n (b) $\\frac{R}{\\sin 135^o}$ = $\\frac{120}{\\sin 135^o}$\n\n\r\n\r\n"
+  },
+  {
     "id": "q_fur_mth_d44a80e8-0cc",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -21110,6 +21383,32 @@
     "targetSubTopicTitle": "Definition of scalar and vector quantities",
     "note": "Physics (mechanics)",
     "stemPreview": "Find the magnitude of the resultant of the forces P(12 N, 35°) and R(8 N, 210°)."
+  },
+  {
+    "id": "q_fur_mth_d517b420-8c9",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu8r00m32qqau3zl53jz",
+    "targetSubTopicTitle": "Newton's laws of motion",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A body of mass 5 kg resting on a smooth horizontal plane, is acted upon by force 6i + 2j, 5i + 4j and 4i - j. Calculate the:\n\n\r\n\r\n (a) veloc"
+  },
+  {
+    "id": "q_fur_mth_d5f360b4-ced",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6buat00nf2qqa39szdy7v",
+    "targetTopicTitle": "Equilibrium of Forces",
+    "targetSubTopicId": "cmve6bub200nh2qqa1atru6yg",
+    "targetSubTopicTitle": "Equilibrium of particles",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A body of mass of 18kg is suspended by an inextensible string from a rigid support and is pulled by a horizontal force F until the angle of "
   },
   {
     "id": "q_fur_mth_d6fc980f-927",
@@ -21136,6 +21435,19 @@
     "targetSubTopicTitle": "Newton's laws of motion",
     "note": "Physics (mechanics)",
     "stemPreview": "A man of mass 80kg stands in a lift. If the lift moves upwards with acceleration 0.5$ms^{-2}$, calculate the reaction from the floor of the "
+  },
+  {
+    "id": "q_fur_mth_dd2fe341-aea",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8f00lv2qqaskuyz6i2",
+    "targetTopicTitle": "Scalars and Vectors",
+    "targetSubTopicId": "cmve6bu8i00lx2qqaxukmdfum",
+    "targetSubTopicTitle": "Definition of scalar and vector quantities",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Forces of magnitude 3N, 4N and 2N act along the vectors $j ; -i + j$ and $i + j$ respectively. Calculate, correct to one decimal place, the "
   },
   {
     "id": "q_fur_mth_e04b24b7-75c",
@@ -21216,6 +21528,32 @@
     "stemPreview": "A force (10i + 4j)N acts on a body of mass 2kg which is at rest. Find the velocity after 3 seconds."
   },
   {
+    "id": "q_fur_mth_ed2471bf-cb2",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6buat00nf2qqa39szdy7v",
+    "targetTopicTitle": "Equilibrium of Forces",
+    "targetSubTopicId": "cmve6bub700nl2qqa1mc2mi8j",
+    "targetSubTopicTitle": "Principles of moments",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A uniform beam, WX, of length 90 cm and weight 50N is suspended on a pivot, 35 cm from W. It is kept in equilibrum by a means of forces T an"
+  },
+  {
+    "id": "q_fur_mth_edbb5733-be1",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8f00lv2qqaskuyz6i2",
+    "targetTopicTitle": "Scalars and Vectors",
+    "targetSubTopicId": "cmve6bu8i00lx2qqaxukmdfum",
+    "targetSubTopicTitle": "Definition of scalar and vector quantities",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "(a) Write the following as column vectors: $r = (10N, 090°) ; q = (8N, 135°)$.\n\n\r\n\r\n (b) Use your answer in (a) to find $(r + q)$."
+  },
+  {
     "id": "q_fur_mth_ef736ad5-71d",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -21227,6 +21565,19 @@
     "targetSubTopicTitle": "Definition of scalar and vector quantities",
     "note": "Physics (mechanics)",
     "stemPreview": "Forces of magnitude 8N and 5N act on a body as shown above. Calculate, correct to 2 dp, the angle that the resultant makes with the horizont"
+  },
+  {
+    "id": "q_fur_mth_f0659838-f19",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu9v00mr2qqacey1ldze",
+    "targetSubTopicTitle": "Calculation of range, maximum height and time of flight from the ground and a height",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "An object is projected vertically upwards with a velocity of 80 m/s. Find the :\n\n\r\n\r\n (a) Maximum height reached\n\n\r\n\r\n (b) Time taken to ret"
   },
   {
     "id": "q_fur_mth_f1508851-6e7",
@@ -21281,6 +21632,19 @@
     "stemPreview": "The distance S metres moved by a body in t seconds is given by $S = 5t^3 - \\frac{19}{2} t^2 + 6t - 4$. Calculate the acceleration of the bod"
   },
   {
+    "id": "q_fur_mth_f6562f9c-6ae",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8f00lv2qqaskuyz6i2",
+    "targetTopicTitle": "Scalars and Vectors",
+    "targetSubTopicId": "cmve6bu8i00lx2qqaxukmdfum",
+    "targetSubTopicTitle": "Definition of scalar and vector quantities",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Forces $F_{1} = (10 N, 090°), F_{2} = (20 N, 210°)$ and $F_{3} = (4 N, 330°)$ act on a body at rest on a smooth table. Find, correct to one "
+  },
+  {
     "id": "q_fur_mth_f68933e6-9fb",
     "currentSubjectCode": "FUR_MTH",
     "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
@@ -21318,6 +21682,19 @@
     "targetSubTopicTitle": "Newton's laws of motion",
     "note": "Physics (mechanics)",
     "stemPreview": "Two forces (2i - 5j)N and (-3i + 4j)N act on a body of mass 5kg. Find in $ms^{-2}$, the magnitude of the acceleration of the body."
+  },
+  {
+    "id": "q_fur_mth_fe7726d1-deb",
+    "currentSubjectCode": "FUR_MTH",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6bu8n00m12qqad8dg976l",
+    "targetTopicTitle": "Motion",
+    "targetSubTopicId": "cmve6bu9c00mj2qqaivw9mnbs",
+    "targetSubTopicTitle": "Linear motion",
+    "note": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A car moving with an initial velocity, u, travels in a straight line with a constant acceleration of 3ms$^{-2}$ until it attains a velocity "
   },
   {
     "id": "q_fur_mth_fe941402-e66",

@@ -3241,6 +3241,20 @@
     "stemPreview": "To correct the error above, the journal entry is"
   },
   {
+    "id": "q_agr_0061c496-19d",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen G/H/I/J identities/images missing",
+    "stemPreview": "(a) ldentify specimens G H, l, and J.\n\n\r\n\r\n Specimen G; Specimen H; Specimen I; Specimen J;\n\n\r\n\r\n \n\n\r\n\r\n (b) State three factors that determ"
+  },
+  {
+    "id": "q_agr_008161bf-ee3",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: implement diagram missing",
+    "stemPreview": "Study the diagram below and use it to answer Questions (a) - (d)\n\n\r\n\r\n \n\n\r\n\r\n (a) ldentify the farm implement illustrated by diagram above\n\n"
+  },
+  {
     "id": "q_agr_00829984-36c",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
@@ -3253,6 +3267,34 @@
     "paperType": "OBJ",
     "wrongSubject": "Biology: pure ecology pyramid of numbers",
     "stemPreview": "An ecologist draws a pyramid of numbers for a woodland with 500 trees, 10,000 insects, 200 insect-eating birds and 20 hawks, and notes that "
+  },
+  {
+    "id": "q_agr_04fa7990-793",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen G/H/I/K identities/images missing",
+    "stemPreview": "(a) Identify each specimen G, H, I, and K.\n\n\r\n\r\n Specimen G; Specimen H; Specimen I; Specimen K;\n\n\r\n\r\n \n\n\r\n\r\n (b) Name two uses of each of s"
+  },
+  {
+    "id": "q_agr_067abce4-472",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen B/D identities/images missing",
+    "stemPreview": "(a) (i) Classify specimens B and D according to their mode of formation.\n\r\n(ii) Name two other rocks for each mode of formation.\n\n\r\n\r\n (b) G"
+  },
+  {
+    "id": "q_agr_06815724-585",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen F/G/H/I identities/images missing",
+    "stemPreview": "(a) ldentify specimens F, G, H, and, I\n\n\r\n\r\n \n\n\r\n\r\n (b) State three factors that determine the quality of specimen F\n\n\r\n\r\n (c) State six eff"
+  },
+  {
+    "id": "q_agr_06b9f049-77a",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen E/F/G/H identities/images missing",
+    "stemPreview": "(a) Identify specimens E, F. G and H. {2 marks}\n\n\r\n\r\n Specimen E, Specimen F; Specimen G; Specimen H;\n\n\r\n\r\n \n\r\n\n\r\n(b) Name the part of the p"
   },
   {
     "id": "q_agr_072f6d95-586",
@@ -3269,6 +3311,41 @@
     "stemPreview": "The type of soil with a particle size of 0.02 to"
   },
   {
+    "id": "q_agr_0a6f2d61-a91",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: experimental set-up A/B/C diagrams missing",
+    "stemPreview": "Study carefully the experimental set-ups labelled A, B and C. \n\n\r\n\r\n (a) What is the aim of the experiment for which the apparatus has been "
+  },
+  {
+    "id": "q_agr_0ae5ac2a-1a4",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen D/E/F/G identities/images missing",
+    "stemPreview": "(a) ldentify specimens D, E, F, and G.\n\n\r\n\r\n \n\n\r\n\r\n (b) What type of mouthparts is possessed by each of specimens D, E, F and G\n\n\r\n\r\n (c) St"
+  },
+  {
+    "id": "q_agr_0b71f891-164",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen R identity/image missing",
+    "stemPreview": "a)(i) ldentify specimens R. (1 mark)\n\n\r\n\r\n \n\n\r\n\r\n (ii) State two disadvantages of using specimen R in poultry house. (2 marks)\n\n\r\n\r\n (iii) S"
+  },
+  {
+    "id": "q_agr_0deea362-f49",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A/B identities missing",
+    "stemPreview": "a)(i) Give two examples of each of specimens A and B. (2 marks)\n\n\r\n\r\n (ii) State three advantages of the application of specimen Ain crop pr"
+  },
+  {
+    "id": "q_agr_0ff8210c-81a",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen N/O/P/Q identities/images missing",
+    "stemPreview": "(a) ldentify each of specimens N, O, P and Q. (4 marks)\n\n\r\n\r\n (b) Determine the plant population per hectare, if one seed of specimens N is "
+  },
+  {
     "id": "q_agr_143a244d-dab",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
@@ -3281,6 +3358,27 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing demand schedule",
     "stemPreview": "What is the price elasticity of demand of the commodity from the demand schedule above?"
+  },
+  {
+    "id": "q_agr_1aced3af-81c",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen D identity/image missing",
+    "stemPreview": "(a) State the collective name for specimens D, E (Secateurs), and F (Pruning saw).\n\n\r\n\r\n (b) Write three descriptive features of each of spe"
+  },
+  {
+    "id": "q_agr_1c39c0d3-09e",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen J-O identities/images missing",
+    "stemPreview": "(a) Using a table, classify specimens J, K, L, M, N and O into the following crops groups: Fruit, Leafy vegetable, Bulb and Root.\n\n\r\n\r\n (b) "
+  },
+  {
+    "id": "q_agr_1cca88f8-d1b",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen G-L identities/images missing",
+    "stemPreview": "(a)(i) Mention the field operation that could be performed Using specimens G, H, I and J\n\n\r\n\r\n (ii) Name three other pieces of equipment tha"
   },
   {
     "id": "q_agr_1f6ecec3-540",
@@ -3297,11 +3395,39 @@
     "stemPreview": "A farmer purchased a sprayer for N5,000. What is the salvage value?"
   },
   {
+    "id": "q_agr_271b8fec-04a",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: experimental set-up F diagram absent; aim/materials cannot be determined",
+    "stemPreview": "(a) What is the aim of the experimental set-up F?\n\n\r\n\r\n (b) List three materials that could be used in carrying out the experiment in the se"
+  },
+  {
     "id": "q_agr_2788ae11-85c",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing tapeworm diagram",
     "stemPreview": "A part of a tapeworm is illustrated below. Use it to answer questions 22 24.\n\nThe part of the tapeworm illustrated is"
+  },
+  {
+    "id": "q_agr_28072270-ce0",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen K/L/M/N identities/images missing",
+    "stemPreview": "(a) ldentify specimens K, L, M, and N\n\n\r\n\r\n Specimen K; Specimen L; Specimen M: Specimen N;\n\n\r\n\r\n \n\n\r\n\r\n (b) Give two similarities and three"
+  },
+  {
+    "id": "q_agr_2d89aa53-a95",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen J/K/L identities/images missing",
+    "stemPreview": "(a) ldentify specimen J, K, and L\n\n\r\n\r\n \n\n\r\n\r\n (b) State the method of propagation of specimens J and L.\n\n\r\n\r\n (c) (i) Name the principal fo"
+  },
+  {
+    "id": "q_agr_2e54f862-676",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen N/O/P/Q identities/images missing",
+    "stemPreview": "**(a) **ldentify specimens N,0, P and Q.\n\r\n**(b)** Name the classes of farm animals from which each of specimens N and O can be obtained.\n\r\n"
   },
   {
     "id": "q_agr_3155e083-62f",
@@ -3311,11 +3437,46 @@
     "stemPreview": "From the demand schedule above, what is the percentage change in price?"
   },
   {
+    "id": "q_agr_329c68c9-6a6",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen N/O/P identities/images missing",
+    "stemPreview": "(a) ldentify specimens N,O and P by their common and botanical names (6 marks)\n\n\r\n\r\n **specimen N;**\n\n\r\n\r\n \n\n\r\n\r\n **specimen O;**\n\n\r\n\r\n \n\n\r\n"
+  },
+  {
+    "id": "q_agr_34f4c2d6-edb",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen J/K/L/M identities/images missing",
+    "stemPreview": "(a) ldentify specimens J, K, L, and M.\n\n\r\n\r\n \n\n\r\n\r\n (b) Enumerate four types of damages done to crops by each of specimens K and L.\n\n\r\n\r\n (c"
+  },
+  {
+    "id": "q_agr_38276ba8-a58",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen M/N/O/P identities/images missing",
+    "stemPreview": "(a) ldentify specimens M, N, O, and P\n\n\r\n\r\n \n\n\r\n\r\n (b) State three uses each of specimens M, N, and O.\n\n\r\n\r\n (c) State one advantage each of"
+  },
+  {
     "id": "q_agr_3845fee4-1f7",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing illustration of poultry management practice",
     "stemPreview": "The illustrated management is usually carried on chicks from day old to"
+  },
+  {
+    "id": "q_agr_39278709-f40",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen O/P/Q/R identities/images missing",
+    "stemPreview": "(a) ldentify specimens O, P, Q, and R.\n\n\r\n\r\n Specimen O; Specimen P; Specimen Q; Specimen R;\n\n\r\n\r\n \n\n\r\n\r\n (b) Name three external features y"
+  },
+  {
+    "id": "q_agr_3b880e2a-7bc",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen M identity/image missing",
+    "stemPreview": "(a) (i) identify specimen M.\n\n\r\n\r\n Specimen M;\n\n\r\n\r\n \n\r\n(ii) Draw and label specimen M.\n\n\r\n\r\n (b) Explain the role of each of the parts of s"
   },
   {
     "id": "q_agr_3be2edd5-328",
@@ -3325,6 +3486,20 @@
     "stemPreview": "The layer labelled S in the soil profile is the"
   },
   {
+    "id": "q_agr_3cb468ab-7b2",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen C/D/F/G/M identities/images missing",
+    "stemPreview": "(a)Name specimens C, D, F, G and M\n\n\r\n\r\n Specimen C; Specimen D; Specimen F; Specimen G; Specimen M;\n\n\r\n\r\n \n\n\r\n\r\n (b) Name the fishing equip"
+  },
+  {
+    "id": "q_agr_3cb8ad30-ad3",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen I/J/K identities/images missing",
+    "stemPreview": "Observe specimens H, l, J, and K carefully.\n\n\r\n\r\n (a) State one method of propagation of each of the specimens \n\n\r\n\r\n (b) State four advanta"
+  },
+  {
     "id": "q_agr_3f572de3-ed6",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
@@ -3332,11 +3507,46 @@
     "stemPreview": "The part labelled X in the flower diagram is the"
   },
   {
+    "id": "q_agr_4015576b-68c",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen N/O/P/Q/M/S identities/images missing",
+    "stemPreview": "(a) Name specimens N, O and P.\n\n\r\n\r\n Specimen N: Specimen O; Specimen P;\n\n\r\n\r\n \n\n\r\n\r\n (b) List two products that can be made from specimens "
+  },
+  {
+    "id": "q_agr_42a00453-02c",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen O identity missing for part (a)(ii)",
+    "stemPreview": "(a) (i) Describe the physical properties of each of Specimens B (SAND), C (CLAY), and D (LOAM)\n\r\n(ii) To about 10ml each of the specimens B,"
+  },
+  {
+    "id": "q_agr_42eb1e92-ff8",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: implement diagrams I/II missing",
+    "stemPreview": "Study the diagrams below\n\n\r\n\r\n \n\n\r\n\r\n \n\n\r\n\r\n \n\n\r\n\r\n (a) ldentify the implements represented by diagrams l and ll above.\n\n\r\n\r\n (b) List three"
+  },
+  {
+    "id": "q_agr_43287506-6b1",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen J/K/L/M identities/images missing",
+    "stemPreview": "**(a)** ldentify specimens J, K , L and M\n\r\n**(b)** Enumerate four types of damages done to crops by each of specimens K and L.\n\r\n**(c)** St"
+  },
+  {
     "id": "q_agr_46664e2c-6e5",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing Punnett square/diagram showing offspring marked ?",
     "stemPreview": "If T is dominant for tallness, the offspring marked ? will be"
+  },
+  {
+    "id": "q_agr_4ae32db8-8dc",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: disease symptoms/leaf specimen images missing",
+    "stemPreview": "(a) State each of the disease condition observed on specimens J (MAIZE PLANT) and K (CASSAVA LEAF) and their causative agents.\n\n\r\n\r\n (b) Exp"
   },
   {
     "id": "q_agr_4b8eb691-22d",
@@ -3353,11 +3563,39 @@
     "stemPreview": "The illustrated management practice is usually carried out in chicks from day old to"
   },
   {
+    "id": "q_agr_4d8552f0-827",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: pH scale diagram/pointer reading missing",
+    "stemPreview": "The diagram illustrates a pH scale.\n\n\r\n\r\n (a) Comment on the pH status of a sample of soil as indicated by the reading of the pointer.\n\n\r\n\r\n"
+  },
+  {
     "id": "q_agr_50f8e5d0-400",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing table and question sentence",
     "stemPreview": "Study the table below and use it to answer the question"
+  },
+  {
+    "id": "q_agr_52cd32bd-d15",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: fishing-tool diagram missing",
+    "stemPreview": "Study carefully the fishing tool illustrated by the diagram below.\n\n\r\n\r\n \n\n\r\n\r\n (a) ldentify the fishing tool illustrated by the diagram.\n\n\r"
+  },
+  {
+    "id": "q_agr_56187346-1e2",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: citrus cross-section diagram missing",
+    "stemPreview": "The diagram below represents the cross-section of citrus fruit. Study it carefully and use it to answer the following questions.\n\r\n \n\r\n\n\r\n(a"
+  },
+  {
+    "id": "q_agr_562a0c47-1e5",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen G/H/J identities missing",
+    "stemPreview": "(a)(i) Name five processes involved in the production of specimen G (ii) Mention two uses of specimen G.\n\r\n(b). Give three ways in which spe"
   },
   {
     "id": "q_agr_56fa1e92-7f0",
@@ -3374,11 +3612,74 @@
     "stemPreview": "Identify the farm tool shown in the image below."
   },
   {
+    "id": "q_agr_58153bb2-e80",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A/B/C identities/images missing",
+    "stemPreview": "(a) ldentify specimens A, B, and C. \n\n\r\n\r\n Specimen A: Specimen B; Specimen C;\n\n\r\n\r\n \n\n\r\n\r\n (b) In a tabular form, compare three physical ch"
+  },
+  {
+    "id": "q_agr_5a067522-64d",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen D/E/F identities/images missing",
+    "stemPreview": "(a) Identify specimens D, E and F (3 marks)\n\n\r\n\r\n Specimen D;\n\n\r\n\r\n \n\n\r\n\r\n Specimen E;\n\n\r\n\r\n \n\n\r\n\r\n Specimen F;\n\n\r\n\r\n \n\n\r\n\r\n (b) Classify sp"
+  },
+  {
+    "id": "q_agr_5e6449b5-367",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen L identity missing",
+    "stemPreview": "(a) Name the primary source of each of specimens J (SAW DUST) and L\n\n\r\n\r\n (b) State four uses of each of specimens J and K(PIECE OF PLANK), "
+  },
+  {
+    "id": "q_agr_5e7be016-13c",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen H-M identities/images missing",
+    "stemPreview": "(a) identify specimens H, I, J, K, L and M. (3 marks)\n\n\r\n\r\n (b) State one major use of each of specimens H, I, J, K, L and M. (6 marks)\n\n\r\n\r"
+  },
+  {
     "id": "q_agr_5facc5a3-66a",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing diagram showing part labeled I",
     "stemPreview": "The part labeled I is made of"
+  },
+  {
+    "id": "q_agr_65b8db96-6b6",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: experimental set-up diagrams/water readings missing",
+    "stemPreview": "(a) State the title of the experimental set-up for specimens A, B, and C.\n\n\r\n\r\n (b) If 50cm$^{3}$ of water is added to each of specimens A, "
+  },
+  {
+    "id": "q_agr_678f6d42-b36",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A/B/C identities/images missing",
+    "stemPreview": "(a). Mention one use each of specimens A and C.\n\r\n(b). State four disadvantages of using specimen A in poultry production.\n\r\n(c) Give four r"
+  },
+  {
+    "id": "q_agr_68cd07b1-405",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen G/H identities missing",
+    "stemPreview": "(a) Mention three nutrients that could be found in specimen G.\n\n\r\n\r\n (b) List three ways of preserving specimen G.\n\n\r\n\r\n (c) State two funct"
+  },
+  {
+    "id": "q_agr_69f58e78-e3e",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen G/H/J identities/images missing",
+    "stemPreview": "(a) Mention the major nutrient in each of specimens G, H, and J.\n\r\n(b)(i) Give two benefits that could be derived from feeding livestock wit"
+  },
+  {
+    "id": "q_agr_6ab32fa1-f91",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen L/M/N identities missing",
+    "stemPreview": "(a)(i) Mention two products which could be obtained from specimen K (Fresh Milk) (ii) Name the method by which specimen K could be made whol"
   },
   {
     "id": "q_agr_6c68c5e8-135",
@@ -3395,11 +3696,46 @@
     "stemPreview": "Which of the following diseases of sheep is transmitted"
   },
   {
+    "id": "q_agr_70612265-952",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: implement diagrams D/E missing",
+    "stemPreview": "Study carefully the diagrams below marked D and E\n\n\r\n\r\n \n\n\r\n\r\n (a) (i) ldentify the farm implements D and E as as illustrated by the diagram"
+  },
+  {
+    "id": "q_agr_716fcf93-d4f",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: weed diagrams I-IV missing",
+    "stemPreview": "Study the weed plants illustrated by the diagrams below and use them to answer the following questions;\n\n\r\n\r\n \n\n\r\n\r\n (a) ldentify the weeds,"
+  },
+  {
+    "id": "q_agr_71aafe19-690",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen O/P identities/images missing",
+    "stemPreview": "(a) ldentify specimens O and P. \n\n\r\n\r\n Specimen O; Specimen P;\n\n\r\n\r\n \n\n\r\n\r\n (b) State three farm animals which do not possess specimen O\n\n\r\n"
+  },
+  {
     "id": "q_agr_71d487ca-e48",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing question sentence (only gives soil organic matter data)",
     "stemPreview": "In an experiment determine the percentage of organic matter in a soil sample, the following data was collected; weight of over-dried soil be"
+  },
+  {
+    "id": "q_agr_7262c598-832",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: equipment diagrams C/D missing",
+    "stemPreview": "The diagrams below represent two modern equipment used in commercial animal production. Use them to answer question (a), (b) and (c).\n\n\r\n\r\n "
+  },
+  {
+    "id": "q_agr_74141f80-c3c",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A-F identities/images missing",
+    "stemPreview": "(a). Identify specimens A, B, C, D, E, and F\n\n\r\n\r\n \n\n\r\n\r\n (b) State two uses of each of specimens A, B, C, E, and F."
   },
   {
     "id": "q_agr_7679bf9b-129",
@@ -3416,11 +3752,123 @@
     "stemPreview": "The background below illustrates an organ of a farm animal. Use it to answer the question below.\n\nThis synthesis of milk occurs in the part "
   },
   {
+    "id": "q_agr_7b82fa29-a6f",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen N/O/P/Q identities/images missing",
+    "stemPreview": "(a) ldentify specimen N, O, P and Q.\n\n\r\n\r\n \n\n\r\n\r\n (b) Name the classes of farm animals from which each of specimens N and O can be obtained\n"
+  },
+  {
+    "id": "q_agr_7d410a3b-8d8",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A-F identities/images missing",
+    "stemPreview": "(a) identify specimens A, B, C, D, E, and F.\n\n\r\n\r\n Specimen A; Specimen B, Specimen C; Specimen D; Specimen E; Specimen F;\n\n\r\n\r\n \n\n\r\n\r\n (b) "
+  },
+  {
+    "id": "q_agr_7ebca480-7b5",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen Q identity missing",
+    "stemPreview": "(a) Outline the steps involved in processing specimen P into blood meal.\n\n\r\n\r\n (b) Name two nutrients supplied by blood meal.\n\n\r\n\r\n (c) Name"
+  },
+  {
+    "id": "q_agr_7f76a83b-34a",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen J/K/L/M identities/images missing",
+    "stemPreview": "(a) ldentify specimen J, K, L, and M.\n\n\r\n\r\n \n\n\r\n\r\n (b) Name the organism which causes the damage observed on each of specimens J, K, L, and "
+  },
+  {
+    "id": "q_agr_815ba8c0-945",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen I-K identities/images missing",
+    "stemPreview": "(a) ldentify specimens I, J and K (3 marks)\n\n\r\n\r\n Specimen I;\n\n\r\n\r\n \n\n\r\n\r\n Specimen J;\n\n\r\n\r\n \n\n\r\n\r\n Specimen K;\n\n\r\n\r\n \n\n\r\n\r\n (b) State two u"
+  },
+  {
+    "id": "q_agr_820b725a-ffd",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen H/I identities/images missing",
+    "stemPreview": "Examine and study carefully specimen H and L.\n\n\r\n\r\n \n\n\r\n\r\n (a) Name the part of the body of farm animals from which either specimen H or I c"
+  },
+  {
+    "id": "q_agr_86131dbc-5f5",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A/D identities missing for experimental procedure",
+    "stemPreview": "Using specimens A, B (WATER), C (SODIUM CARBONATE).and D, carry out an experiment to show that soil is made up of different particle sizes\n\n"
+  },
+  {
     "id": "q_agr_87b6acdb-e87",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: truncated stem and missing supply table",
     "stemPreview": "quantity supplied (kg)"
+  },
+  {
+    "id": "q_agr_895afcf8-283",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: restraining-method diagrams I-IV missing",
+    "stemPreview": "Study the methods of restraining animals labelled I -IV as illustrated by the diagrams below and use them to answer questions (a) - (d)\n\n\r\n\r"
+  },
+  {
+    "id": "q_agr_89fcdbbe-7c0",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen D/E/F identities/images missing",
+    "stemPreview": "(a). Mention four activities that should be carried out on the farm before the arrival of specimen D.\n\r\n(b). State two observable reactions "
+  },
+  {
+    "id": "q_agr_8b004bb2-673",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: farm-tool diagrams I-VI missing",
+    "stemPreview": "Study the farm tools illustrated by diagrams I -VI below and use them to answer Questions 1(a) - (c).\n\n\r\n\r\n (a) Name the tools illustrated b"
+  },
+  {
+    "id": "q_agr_928f816c-8ac",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen I/J/K identities/images missing",
+    "stemPreview": "(a) ldentify specimens l, J, and K.\n\n\r\n\r\n Specimen I: Specimen J; Specimen K;\n\n\r\n\r\n \n\n\r\n\r\n (b) State three functions of each of specimens I,"
+  },
+  {
+    "id": "q_agr_934d1edf-b1d",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A/B/C identities/images missing",
+    "stemPreview": "(a) Identify specimens A, B and C\n\n\r\n\r\n Specimen A; Specimen B; Specimen C;\n\n\r\n\r\n \n\n\r\n\r\n (b) Give one function of each of Specimen A, B and "
+  },
+  {
+    "id": "q_agr_93e105d6-6fb",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: experimental set-up diagrams missing",
+    "stemPreview": "Study carefully the experimental set-ups below and use them to answe the following questions;\n\n\r\n\r\n \n\n\r\n\r\n (a) What is the aim of the experi"
+  },
+  {
+    "id": "q_agr_94cac084-68d",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen F-J identities/images missing",
+    "stemPreview": "(a) Which of specimens F, G, and H is the most common source of energy in livestock rations?\n\n\r\n\r\n (b) Mention one ingredient in specimen I "
+  },
+  {
+    "id": "q_agr_96d85b4e-d1b",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen J-M identities and damage images missing",
+    "stemPreview": "(a) Name the organism which causes the damage observe on each of specimen J, K, L and M.\n\n\r\n\r\n (b) State three ways in which the organism wh"
+  },
+  {
+    "id": "q_agr_980e9368-019",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen K/L identities/images missing",
+    "stemPreview": "(a) Identify specimens K and L.\n\n\r\n\r\n Specimen K; Specimen L;\n\n\r\n\r\n \n\n\r\n\r\n (b) List three crops commonly attacked by each of specimens K and"
   },
   {
     "id": "q_agr_98971d69-0f1",
@@ -3430,11 +3878,32 @@
     "stemPreview": "The annual depreciation of the implement is"
   },
   {
+    "id": "q_agr_99d4e527-75e",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen D-I identities/images missing",
+    "stemPreview": "(a) To what type of rock do each of specimens D, E, and F belong?\n\n\r\n\r\n (b) State the types of weathering caused by each of specimens G, H, "
+  },
+  {
     "id": "q_agr_9a64b458-c4f",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing table and question sentence",
     "stemPreview": "The data for feed consumption and weight gain of our four farm animals labelled P,Q,R and S are shown below."
+  },
+  {
+    "id": "q_agr_9d91ce0a-e3e",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen F identity/image missing",
+    "stemPreview": "(a) Name three other equipment that can perform similar functions as specimen F.\n\n\r\n\r\n (b) State five safety precautions to be taken when us"
+  },
+  {
+    "id": "q_agr_9efbad4b-600",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen F/G/H/I identities/images missing",
+    "stemPreview": "(a) ldentify specimens F, G, H, and I.\n\n\r\n\r\n \n\n\r\n\r\n (b) How is each specimen propagated?\n\n\r\n\r\n (c) State two economic importance of each of "
   },
   {
     "id": "q_agr_a911bac7-385",
@@ -3444,6 +3913,20 @@
     "stemPreview": "Which of the following statements about threshing of rice are true?"
   },
   {
+    "id": "q_agr_aae0fc6a-73e",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen B/C identities/images missing",
+    "stemPreview": "(a) ldentify specimens B and C.\n\n\r\n\r\n \n\n\r\n\r\n (b) Name the soil organisms which produce each of specimens B and C.\n\n\r\n\r\n (c) State four benef"
+  },
+  {
+    "id": "q_agr_ac902a2f-b2c",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen C/D identities missing for part (b)",
+    "stemPreview": "(a) (i) identify specimens **A**(Clayey soil) and **B**(Sandy soil) by the feel method. [2 marks]\n\n\r\n\r\n (ii) Name two crops that would thriv"
+  },
+  {
     "id": "q_agr_ade953d0-00c",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
@@ -3451,11 +3934,74 @@
     "stemPreview": "Use the information below to answer this question. In an experiment on soil porosity, the following results were obtained: Volume of dry soi"
   },
   {
+    "id": "q_agr_b11f0112-7f7",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen C/D/E/F identities/images missing",
+    "stemPreview": "(a)(i) State one use of specimen C in animal production. (ii) Name one nutrient which could be supplied by specimen C in livestock feed.\n\r\n("
+  },
+  {
+    "id": "q_agr_b1b64fa8-c63",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A/B/C identities/images missing",
+    "stemPreview": "**(a)** Identify specimens A, B, and C.**\n\r\n(b)** State the main nutrient(s) which can be released to the soil for crop&#39;s use by each of"
+  },
+  {
+    "id": "q_agr_bab737de-a3b",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen D-I identities/images missing",
+    "stemPreview": "(a) ldentify specimens D, E, F, G, H, and I.\n\n\r\n\r\n \n\n\r\n\r\n (b) State one function of each of specimens D, E, F G, H, and I\n\n\r\n\r\n (c) Mention "
+  },
+  {
+    "id": "q_agr_bf1084ff-1b7",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen J/K/L identities/images missing",
+    "stemPreview": "(a) ldenitity specimens J, K and L\n\n\r\n\r\n \n\n\r\n\r\n (b)(i) Name two animal hosts for each of specimens J and K\n\r\n(ii) In what part of the host i"
+  },
+  {
+    "id": "q_agr_bf1eda4b-4f3",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen C-F identities/images missing",
+    "stemPreview": "Study specimen C, D, E and F and answer the questions that follow.\n\n\r\n\r\n (a) Give the botanical names of each of specimens C,D, and E.\n\n\r\n\r\n"
+  },
+  {
+    "id": "q_agr_c023967a-30b",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: experimental set-up diagrams I/II missing",
+    "stemPreview": "Study the experimental setups illustrated by diagrams I and II below and use them to answer questions (a) - (e)\n\n\r\n\r\n (a) State the major di"
+  },
+  {
+    "id": "q_agr_c3331102-82e",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen H/I/J/K identities/images missing",
+    "stemPreview": "(a) (i) identify specimen **H**, **I**, **J** and **K** [4 marks]\n\n\r\n\r\n (ii) State two uses of each of specimens J and k [4 marks]\n\n\r\n\r\n (ii"
+  },
+  {
+    "id": "q_agr_c38dde5b-286",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A-E identities/images missing",
+    "stemPreview": "(a) identify specimens A, B, C, D, and E\n\n\r\n\r\n \n\n\r\n\r\n (b) name one source of each of specimens A, B, C, D, and E\n\n\r\n\r\n (c) Name a small farm"
+  },
+  {
     "id": "q_agr_c4e07616-46c",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing tapeworm diagram",
     "stemPreview": "A part of a tapeworm is illustrated below. Use it to answer questions** 24 to 26**.\n\nThe part of the tapeworm illustrated is"
+  },
+  {
+    "id": "q_agr_c99c332c-069",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: implement diagrams H/I missing",
+    "stemPreview": "Diagrams H and I illustrate tractor-coupled implements. Use them to answer questions (a) - (c)\n\n\r\n\r\n (a) Identify the implements illustrated"
   },
   {
     "id": "q_agr_cb714b07-eda",
@@ -3479,11 +4025,81 @@
     "stemPreview": "A lake produces 10,000 kJ per square metre of net primary production in a year, and the fish harvest that can be taken from the third trophi"
   },
   {
+    "id": "q_agr_d0aa8ff1-c81",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A/C/D/E/F identities/images missing",
+    "stemPreview": "(a) Using specimens A, C$_{1}$, C$_{2}$, D, E and F; carry out a test of a chemical property of the specimen labelled A and present your rep"
+  },
+  {
+    "id": "q_agr_d177880f-f05",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen K/L/M/N identities missing",
+    "stemPreview": "(a)(i) State three uses of specimen K in animal production. (ii) Mention three precautions that should be taken when using specimen K on liv"
+  },
+  {
+    "id": "q_agr_d3f58da9-1c3",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen D/E/F identities/images missing",
+    "stemPreview": "(a) State two uses of specimen D in animal production (b) Mention four activities which requires the use of specimen E in animal production."
+  },
+  {
+    "id": "q_agr_d5f2ae75-98a",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen G/H/I/C identities/images missing",
+    "stemPreview": "(a) ldentify specimens G, H and I.\n\r\n(b) Give two observable physical properties of each.\n\r\n(c) State two main nutrients supplied by each of"
+  },
+  {
     "id": "q_agr_d64e37a2-4b8",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing soil profile diagram showing layer labelled P",
     "stemPreview": "In the soil profile shown, the layer labelled P is rich in"
+  },
+  {
+    "id": "q_agr_dc48d7f3-595",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen E/F identities/images missing",
+    "stemPreview": "(a) State four effects of specimen E on farm animals\n\r\n(b) Name the primary and intermediate host of specimen E,\n\r\n(c) State three adaptive "
+  },
+  {
+    "id": "q_agr_dc64c89f-ad6",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: equipment diagrams D-G missing",
+    "stemPreview": "Study the diagrams below and use them to answer questions (a) to (c).\n\n\r\n\r\n \n\r\n\n\r\na) ldentify the equipment illustrated by diagrams D, E, F,"
+  },
+  {
+    "id": "q_agr_ddbc3f52-6a0",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen Q/R/S identities missing",
+    "stemPreview": "(a) ldentify specimens Q, R and S (3 marks)\n\n\r\n\r\n **Specimen Q;**\n\n\r\n\r\n \n\n\r\n\r\n **Specimen R;**\n\n\r\n\r\n \n\n\r\n\r\n **Specimen S;**\n\n\r\n\r\n \n\n\r\n\r\n (b)"
+  },
+  {
+    "id": "q_agr_dec017f3-c2e",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen D-I identities/images missing",
+    "stemPreview": "**(a)** ldentify specimens D, E, F, G, H and I.\n\r\n**(b)** State one function of each of specimens D, E, F, G, H and I.\n\r\n**(c)** Mention one"
+  },
+  {
+    "id": "q_agr_df9b758f-b38",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: soil-texture apparatus diagram missing",
+    "stemPreview": "The diagram below illustrates the experimental setup used to determine soil texture.\n\n\r\n\r\n \n\n\r\n\r\n (a) Name the parts labelled A to F on the "
+  },
+  {
+    "id": "q_agr_e05e8ac6-2c7",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A/B/C identities/images missing",
+    "stemPreview": "(a) State the major elements contained in each of specimens A, B and C.\n\n\r\n\r\n (b) Give three uses of specimens A and B.\n\n\r\n\r\n (c) Explain th"
   },
   {
     "id": "q_agr_e232cdba-0d3",
@@ -3493,11 +4109,74 @@
     "stemPreview": "The layer labelled R in the soil profile is mainly made up of"
   },
   {
+    "id": "q_agr_e2363599-ced",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen E identity/image missing",
+    "stemPreview": "(a) ldentify specimen E.\n\n\r\n\r\n Specimen E;\n\n\r\n\r\n \n\n\r\n\r\n (b) State four damages caused to crops by the specimen.\n\n\r\n\r\n (c) Briefly describe i"
+  },
+  {
+    "id": "q_agr_e2a3cb90-b90",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: cow reproductive-system diagram missing",
+    "stemPreview": "The diagram below illustrates the reproductive system of a cow\n\n\r\n\r\n \n\n\r\n\r\n (a) Name the parts labelled A to J in the diagram\n\n\r\n\r\n (b) Give"
+  },
+  {
+    "id": "q_agr_e3354483-b35",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: experimental set-ups A/B diagrams and readings missing",
+    "stemPreview": "Observe the experimental set-ups A and B in which 120ml of water was made to drain through each of the different soils contained in the funn"
+  },
+  {
+    "id": "q_agr_e45d3fdd-b74",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: fruit diagram missing",
+    "stemPreview": "(a) Identify the fruit illustrated by the diagram below\n\n\r\n\r\n \n\n\r\n\r\n (b) Name the parts labelled A to D.\n\n\r\n\r\n (c) Outline briefly the proce"
+  },
+  {
     "id": "q_agr_e5177181-934",
     "currentSubjectCode": "AGR",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: options do not match stem (asks for machinery to sow seeds and apply fertilizer)",
     "stemPreview": "The farm machinery used to sow seeds and apply fertilizer at the same time is"
+  },
+  {
+    "id": "q_agr_e7cfe653-b86",
+    "currentSubjectCode": "AGR",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: observed disease symptoms not provided (no image/passage)",
+    "stemPreview": "(a) (i) Name the disease associated with the observed symptoms. \n\r\n(ii) List three ways of controlling the disease named in 2(a)(i). \n\n\r\n\r\n "
+  },
+  {
+    "id": "q_agr_ed55c0bf-968",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: experimental set-up A diagram missing",
+    "stemPreview": "Study carefully the experimental set-up labelled A and use it to answer questions (a) - (d)\n\n\r\n\r\n (a) State the aim of the experimental set-"
+  },
+  {
+    "id": "q_agr_ef55b938-2ff",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen N/O/P identities/images missing",
+    "stemPreview": "(a) ldentify specimens N, O, and P.\n\n\r\n\r\n **Specimen N; Specimen O; Specimen P;**\n\n\r\n\r\n \n\n\r\n\r\n (b) State the relationship between specimens "
+  },
+  {
+    "id": "q_agr_f09e7f9f-2cc",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: disease symptoms/images for specimens C/D missing",
+    "stemPreview": "(a) State each of the disease conditions observed on specimens C and D and their causative agents.\n\r\n(b) Explain the mode of transmission of"
+  },
+  {
+    "id": "q_agr_f2811e15-2f7",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A image missing",
+    "stemPreview": "The image above represents specimen A. Study it carefully and use it to answer Questions (a) - (d)\n\n\r\n\r\n (a) List five advantages of using s"
   },
   {
     "id": "q_agr_f2d063af-575",
@@ -3519,6 +4198,41 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing flower diagram showing part labelled Z",
     "stemPreview": "After fertilisation, the part labelled Z in the flower diagram develops into the"
+  },
+  {
+    "id": "q_agr_f7d5f6ef-e81",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A/B/C identities/images missing",
+    "stemPreview": "(a) ldentify specimens A, B, and C.\n\n\r\n\r\n \n\n\r\n\r\n (b) State the main nutrient(s) which can be released to the soil for crop&#39;s use by each"
+  },
+  {
+    "id": "q_agr_f9d32dc8-e1a",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen K/L identities missing",
+    "stemPreview": "(a)(i) List four sources of specimen Kin animal production. (ii) State four ways in which specimen K could be used in poultry production.\n\r\n"
+  },
+  {
+    "id": "q_agr_faf9506b-1b0",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen I/J identities/images missing",
+    "stemPreview": "(a) ldentify specimens I and J.\n\n\r\n\r\n Specimen I; Specimen J;\n\n\r\n\r\n \n\n\r\n\r\n (b) To what group of forage does each belong?\n\n\r\n\r\n (c) State fou"
+  },
+  {
+    "id": "q_agr_fb7b704f-bcb",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen A/B identities/images missing",
+    "stemPreview": "(a)(i) Give the botanical names of Specimens A and B (ii) State four benefits of growing of specimens &Agrave; and B together in a pasture.\n"
+  },
+  {
+    "id": "q_agr_fdc2f75d-bd6",
+    "currentSubjectCode": "AGR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen L/N/Q identities/images missing",
+    "stemPreview": "(a) Identify specimens L, N, and Q\n\n\r\n\r\n Specimen L; Specimen N; Specimen Q; \n\n\r\n\r\n \n\n\r\n\r\n (b) State three agricultural uses of each specime"
   },
   {
     "id": "q_arb_01473402-34e",
@@ -4067,11 +4781,32 @@
     "stemPreview": "In the food web shown, the organisms that are primary consumers are"
   },
   {
+    "id": "q_bio_0772ea47-07d",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens D,E,G missing; habitats/teeth",
+    "stemPreview": "Study specimen D and E and answer questions\n\r\n (a) and (b).\n\r\n (a)i Name the specific habitats of each of specimens D and E.\n\r\n D:.........."
+  },
+  {
     "id": "q_bio_0a7eac00-92a",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a labelled blood vessel diagram that is not present",
     "stemPreview": "The blood in the vessel labelled X, compared with that entering the kidney, has"
+  },
+  {
+    "id": "q_bio_0ab35e9f-b56",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A-D missing; phylum/reproduction",
+    "stemPreview": "Study specimens A, B C and D carefully and use them to answer questions 1(a) to 1(d).\n\n\r\n\r\n (a)(i) Name tne phylum to which each of specimen"
+  },
+  {
+    "id": "q_bio_0bae549b-f9e",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens S,T,U,V,W missing; habitats/classes",
+    "stemPreview": "Answer all the questions in this section.\n\n\r\n\r\n Study specimen S, T, U, V and Wand answer questions 4 (a) to 4(e).\n\n\r\n\r\n (a) (i) Name the ha"
   },
   {
     "id": "q_bio_0ce9979a-000",
@@ -4109,6 +4844,13 @@
     "stemPreview": "In the growth curve shown, the rapid increase in numbers occurs in phase"
   },
   {
+    "id": "q_bio_12bc4426-6a7",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens F,H,K missing; plant parts",
+    "stemPreview": "Study specimens** F, H **and **K** and answer questions** 2(a)** to **2(d)**.\n\n\r\n\r\n (a) State **four** functions of specimen** H** to the pl"
+  },
+  {
     "id": "q_bio_12e3b1ce-cec",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4128,6 +4870,27 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a bar chart that is not present",
     "stemPreview": "From the bar chart, the percentage of students with blood group A is"
+  },
+  {
+    "id": "q_bio_164d8190-079",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens J,K missing; refuse/vectors",
+    "stemPreview": "Carefully study specimens J and K and answer questions 4(a) to 4(d).\n\n\r\n\r\n (a) Name the type of refuse in specimens: (i) J (ii) K.\n\n\r\n\r\n (b)"
+  },
+  {
+    "id": "q_bio_1685cc1b-b46",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: diagrams/specimens missing; mixed practical paper",
+    "stemPreview": "1.State two Structural differences between the nymph of cockroach and an adult cockroach.\n\n\r\n\r\n 2. List three characteristic features of cro"
+  },
+  {
+    "id": "q_bio_18e7ec01-746",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens L,M missing; classification",
+    "stemPreview": "Study specimens L and M and answer questions 4(a) to 4(e). (a) Classify each of specimens L and M into its: (i) Phylum L: ________ M: ______"
   },
   {
     "id": "q_bio_1a7444f4-f06",
@@ -4158,6 +4921,13 @@
     "stemPreview": "The approximate height of most cassava plants is"
   },
   {
+    "id": "q_bio_1dde79c0-056",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A,B missing; leaf morphology",
+    "stemPreview": "Study Specimens A and B carefully and use them to answer question 1 (a) to 1 (e).\n\n\r\n\r\n (a) Classify Specimen p no its division and class.\n\n"
+  },
+  {
     "id": "q_bio_1ec1b57e-746",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4177,6 +4947,20 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a valve labelled X in a diagram that is not present",
     "stemPreview": "The function of the valve labelled X is to"
+  },
+  {
+    "id": "q_bio_22f67d3a-ec4",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens H,J,K,L missing; fruits/propagation",
+    "stemPreview": "Study carerully Specimens H, J, Kand L and use them to answer the following question:\n\n\r\n\r\n (a) Make a drawing 8-10cm long of the longitudin"
+  },
+  {
+    "id": "q_bio_231ed2b6-3e1",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A,B missing; fruits/dispersal",
+    "stemPreview": "(a) Study carefully specimens A and B and use them to answer questions 1(a) to 1(c).\n\n\r\n\r\n (a)(i) Name the types of fruit in specimens A and"
   },
   {
     "id": "q_bio_240200f2-3ad",
@@ -4207,6 +4991,13 @@
     "stemPreview": "The function of the part labelled X in the flower is to"
   },
   {
+    "id": "q_bio_2a9b330d-108",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens B,D,E missing",
+    "stemPreview": "** SECTION A**\n\n\r\n\r\n Study specimens** B, D** and **E** and answer questions **1(a) **to **1(f).**\n\n\r\n\r\n (a) Name the phylum and class of th"
+  },
+  {
     "id": "q_bio_2ad8b2fd-652",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4226,6 +5017,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a nitrogen cycle diagram that is not present",
     "stemPreview": "In the nitrogen cycle diagram, process Q is carried out by"
+  },
+  {
+    "id": "q_bio_2ce36d2e-1b0",
+    "currentSubjectCode": "BIO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: organism diagram missing; development",
+    "stemPreview": "(a) Name the organism represented in the diagram above (b) Name the structure labelled x (c) Into what stage would the organism develop?\nThi"
   },
   {
     "id": "q_bio_2d0522c3-b81",
@@ -4256,6 +5054,13 @@
     "stemPreview": "The function of the lens used to correct this eye defect is to"
   },
   {
+    "id": "q_bio_316a3198-cb9",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens L-S missing; adaptations",
+    "stemPreview": "Study specimens L, M, N, P, Q, R and S carefully and use them to answer questions 4(a) to 4(d).\n\n\r\n\r\n (a) Name two specimens which can be us"
+  },
+  {
     "id": "q_bio_333bd2df-732",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4277,6 +5082,13 @@
     "stemPreview": "The graph shows two types of population growth. Curve A represents"
   },
   {
+    "id": "q_bio_3449b782-64f",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens E,F,G missing; surfaces/respiration",
+    "stemPreview": "Study specimens E, F, G1 and G2 carefully and use them to answer questions 2(a) to 2(d).\n\n\r\n\r\n (a)(i) Name the life process in mammals that "
+  },
+  {
     "id": "q_bio_37437698-bc9",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4289,6 +5101,48 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a climate graph that is not present",
     "stemPreview": "The climate graph shown would best suit which type of habitat?"
+  },
+  {
+    "id": "q_bio_39363ad4-a98",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: fruit specimens A-E missing",
+    "stemPreview": "(a) (i) identify specimens A. B, C, D and E (ii) To which class of fruits does each specimen belong? (iii) Give two reasons each for your an"
+  },
+  {
+    "id": "q_bio_3ebc186e-ba3",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A,B,C missing; habitats/adaptations",
+    "stemPreview": "Study specimens A, B and C carefully and use them to answer questions (a) to (d).\n\n\r\n\r\n (a) State the habitats specimens A, Band C.\n\n\r\n\r\n (b"
+  },
+  {
+    "id": "q_bio_429422c4-f51",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens P,Q,R missing; diffusion/olfaction",
+    "stemPreview": "Study Specimens P, Q and R and answer questions 4(a) to 4(d).\n\n\r\n\r\n (a) Use the information below to complete the following table. (i) Add t"
+  },
+  {
+    "id": "q_bio_459cbf68-4b5",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: diagrams/specimens missing; mixed practical paper",
+    "stemPreview": "SECTION A\n\n\r\n\r\n Answer all questions in this section\n\n\r\n\r\n 1. In what direction does translocation occur in plants?\n\n\r\n\r\n 2. Name two tissue"
+  },
+  {
+    "id": "q_bio_49a01fec-4da",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A,B missing; flower/fruit",
+    "stemPreview": "(a)(i) Specimen A is a flower. Remove all the stamens and three petals from specimen A leaving the special petal.\n\n\r\n\r\n Make a drawing 10-12"
+  },
+  {
+    "id": "q_bio_4b27e00a-e8a",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen G missing; food tests",
+    "stemPreview": "Specimen G is a paste made from a food material. Carry out the following tests to identify the food substances contained in specimen G. Wash"
   },
   {
     "id": "q_bio_4b8777b8-fbf",
@@ -4310,6 +5164,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a climate graph that is not present",
     "stemPreview": "The climate graph shown is most likely for a station in the"
+  },
+  {
+    "id": "q_bio_4de47693-4ff",
+    "currentSubjectCode": "BIO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: diagram of fruit section missing; placentation",
+    "stemPreview": "The diagram below represents the transverse section of a fruit (a) State the kind of placentation found in the fruit (b) Name one fruit that"
   },
   {
     "id": "q_bio_4ef143bc-0f4",
@@ -4340,11 +5201,32 @@
     "stemPreview": "The table compares two samples of air. Which sample is exhaled air?"
   },
   {
+    "id": "q_bio_510ee476-ad4",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens E,F missing; insects/economic importance",
+    "stemPreview": "Study carefully specimen E and F and use them to answer questions 2(a) to 2(d).\n\n\r\n\r\n (a) (i) What class of organism do specimen E and F bel"
+  },
+  {
+    "id": "q_bio_532c099c-f42",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens F,G,H,J missing; tubers",
+    "stemPreview": "Study specimens F and G carefully and answer questions 2(a) and 2(b).\n\n\r\n\r\n (a) State three observable features of biological importance in:"
+  },
+  {
     "id": "q_bio_53a13ca2-b4c",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a labelled plant cell diagram that is not present",
     "stemPreview": "In the plant cell shown, the part labelled X"
+  },
+  {
+    "id": "q_bio_5476a289-b17",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens P,Q missing; habitats/adaptations",
+    "stemPreview": "Study Specimens Y, amd Q and answer questions 4(a) to 4(e).\n\n\r\n\r\n (a)(i) State the sex of specimen P.\n\n\r\n\r\n (ii) Give one reason tor the ans"
   },
   {
     "id": "q_bio_552c9201-09e",
@@ -4361,6 +5243,13 @@
     "stemPreview": "What will be the colour of the solution in the test tube labelled II at"
   },
   {
+    "id": "q_bio_55ecfe97-7a4",
+    "currentSubjectCode": "BIO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: body-temperature graph missing",
+    "stemPreview": "The graph below illustrates the changes in the body temperature of two animal A and B at different environmental temperatures. Study the gra"
+  },
+  {
     "id": "q_bio_5600f41e-2a2",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4373,6 +5262,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a graph that is not present",
     "stemPreview": "From the graph, potato pieces placed in distilled water (0 mol dm-3)"
+  },
+  {
+    "id": "q_bio_577f588f-10b",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: diagrams/specimens missing; mixed practical paper",
+    "stemPreview": "1. (a) Name the organism illustrated in the diagram above (b) Name the structure labelled A.\n\n\r\n\r\n 2. List (a) two air pollutants (b) Three "
   },
   {
     "id": "q_bio_5897ddba-7cd",
@@ -4396,6 +5292,20 @@
     "stemPreview": "From the Punnett square shown, the genotypic ratio of the offspring is"
   },
   {
+    "id": "q_bio_5b1fdf32-a67",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen C missing; bird class/inheritance",
+    "stemPreview": "observe specimen C carefully and answer the following questions.\n\n\r\n\r\n (a)(i) State tne class to which specimen C belongs.\n\n\r\n\r\n (ii) Give t"
+  },
+  {
+    "id": "q_bio_5d18599b-e62",
+    "currentSubjectCode": "BIO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: diagram/labelled organism missing",
+    "stemPreview": "Study the diagram below (a) (i) ldentify the organism illustrated in the diagram (i) Give two reasons for your answer\n(b) (i) Name the parts"
+  },
+  {
     "id": "q_bio_5e21e6bf-070",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4410,11 +5320,32 @@
     "stemPreview": "Which pair of cells perform similar functions?"
   },
   {
+    "id": "q_bio_5fe06d74-352",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A-D missing; vegetative propagation",
+    "stemPreview": "(a) Study carefully specimens A, B, C, and D. copy and complete the table below\n\n\r\n\r\n \r\n \r\n \r\n Specimen \r\n Part modified to form specimen \r\n"
+  },
+  {
     "id": "q_bio_61fece51-94e",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a data table that is not present",
     "stemPreview": "If the field sampled in the table has an area of 200 square metres, the estimated total number of plant X is"
+  },
+  {
+    "id": "q_bio_67397e59-d59",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: diagrams/specimens missing; mixed practical paper",
+    "stemPreview": "1.Define the following terms: (i) Accommodation (ii) Metamorphosis \n\n\r\n\r\n 2. Why is the wall of the left ventricle of the heart thicker than"
+  },
+  {
+    "id": "q_bio_68635e13-677",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens T,V,W missing; crops/fruit section",
+    "stemPreview": "Study specimens T, V and W carefully and use them to answer questions 4(a) to 4(d)\n\n\r\n\r\n (a) Classify Specimen T,V and W according to the fo"
   },
   {
     "id": "q_bio_6e4fa42c-9b8",
@@ -4438,6 +5369,13 @@
     "stemPreview": "The cells labelled X in the leaf section"
   },
   {
+    "id": "q_bio_72b68136-70c",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens H,J,K missing; habitat/features",
+    "stemPreview": "Study carefully specimens H, Jand K and use them to answer questions 4(a) to 4(d).\n\n\r\n\r\n (a) State the habitat of specimen J. \n\n\r\n\r\n (b) Sta"
+  },
+  {
     "id": "q_bio_734c59a8-07d",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4452,11 +5390,25 @@
     "stemPreview": "The structure labelled X in the leaf section"
   },
   {
+    "id": "q_bio_742d0fc3-37d",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: diagrams/specimens missing; mixed practical paper",
+    "stemPreview": "1. Name the blood vessel which carries blood away from the kidney.\n\n\r\n\r\n 2.What part of the brain controls temperature regulation in the bod"
+  },
+  {
     "id": "q_bio_7571cdfd-201",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: administrative question asks which Biology question paper type was given, not an academic taxonomy item",
     "stemPreview": "Which Biology Question Paper Type is given to you?"
+  },
+  {
+    "id": "q_bio_788aeb28-7ac",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens B,C,D missing; food tests",
+    "stemPreview": "1. Study Specimens B, C and D and answer questions 1(a) To 1(f).\n\n\r\n\r\n (a) i) Place two drops of specimen B on a white tile and add two drop"
   },
   {
     "id": "q_bio_7905e87c-8af",
@@ -4473,11 +5425,39 @@
     "stemPreview": "The part labelled <b>a</b> in the above diagram is used for"
   },
   {
+    "id": "q_bio_7ddf95bb-089",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A-D missing; relationships",
+    "stemPreview": "Observe specimens A, B, C and D closely and use them to answer questions 1(a) to 1(e).\n\n\r\n\r\n (a)(i) Specimen A Into its division and class.\n"
+  },
+  {
     "id": "q_bio_7e61eb29-f96",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a labelled diagram of a plant cell that is not present",
     "stemPreview": "The part labelled X in this plant cell is made of"
+  },
+  {
+    "id": "q_bio_7fae5b2e-47a",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens C,D,E missing; phyla/nutrition",
+    "stemPreview": "Study carefully specimens C, D and E and use them to answer questions 2(a) to 2(c).\n\n\r\n\r\n (a) (i) State the mode of nutrition of specimen D."
+  },
+  {
+    "id": "q_bio_82b8f047-5a6",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens L,M,P,Q missing; vertebrae",
+    "stemPreview": "**SECTION B**\n\n\r\n\r\n Answer **all **the questions in this section\n\n\r\n\r\n Study specimens **L, M, P, and Q** and answer questions **3(a)** to *"
+  },
+  {
+    "id": "q_bio_830ec172-4f3",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens M,N missing; crops/pests",
+    "stemPreview": "(a)(i) State the agricultural classification of specimens M and N.\n\n\r\n\r\n (ii) What advantage does the cultivation of specimen M have over th"
   },
   {
     "id": "q_bio_8639c5da-148",
@@ -4515,6 +5495,20 @@
     "stemPreview": "The illustration below is a genetic diagram. Study it and answer the question E E E I II e III IV What is the genotypic ratio"
   },
   {
+    "id": "q_bio_8b5a8a81-85e",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens L,M,N missing; modes nutrition",
+    "stemPreview": "Study specimens L, M and N carefully and use them to answer questions 4(a) to 4(c).\n\n\r\n\r\n (a)(i) State the habitats of specimens L, M and N."
+  },
+  {
+    "id": "q_bio_8b9f0d92-994",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A,B missing",
+    "stemPreview": "(a) identify specimens A and B (b) (i) Name the group or class of animals to which each specimen belongs (ii) State the location of specimen"
+  },
+  {
     "id": "q_bio_8bf24456-2b2",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4536,11 +5530,32 @@
     "stemPreview": "The part labelled X in the animal cell is"
   },
   {
+    "id": "q_bio_8d6ead92-2c8",
+    "currentSubjectCode": "BIO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: diagrams D,E,F missing (ecological tools)",
+    "stemPreview": "Diagrams **D, E** and **F** are illustrations of tools used for ecological studies. *Study them and answer questions (a) to (c).*\n\n\r\n\r\n \n\n\r\n"
+  },
+  {
     "id": "q_bio_8f048a04-4d1",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a savanna climate graph that is not present",
     "stemPreview": "From the savanna climate graph shown, the number of months with no rainfall at all is"
+  },
+  {
+    "id": "q_bio_9094990e-c4b",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A,B,C,E missing; food tests",
+    "stemPreview": "(a)(i) Cut a pieces of specimen A, place it on the white tile. Add a few drops of iodine solution. Record the observation and result in a ta"
+  },
+  {
+    "id": "q_bio_910c4485-f9f",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A-D missing; stored food/pests",
+    "stemPreview": "Study specimens A,B, C and D carefully (a) ldentify specimens A and B without reason (b) Name the organism responsible for the damage observ"
   },
   {
     "id": "q_bio_921b5acb-b3f",
@@ -4627,6 +5642,20 @@
     "stemPreview": "Which statement about the part labelled X in this plant cell is correct?"
   },
   {
+    "id": "q_bio_a0166d39-511",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A,C missing; life cycle/germination",
+    "stemPreview": "specimens A and C and answer question 1(a) to 1(e).\n\n\r\n\r\n (a) Classify specimens A and C based on their life cycle.\n\n\r\n\r\n A;................"
+  },
+  {
+    "id": "q_bio_a1bdd16a-13e",
+    "currentSubjectCode": "BIO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: labelled plant diagram missing; food storage",
+    "stemPreview": "3. (a) Name the parts labelled I - IV\n(b) In which of the labelled parts is food stored?\nThis is a short or long answer (free choice) questi"
+  },
+  {
     "id": "q_bio_a3398369-1f5",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4648,6 +5677,27 @@
     "stemPreview": "Which Question Paper Type of Biology as indicated above is given to you?"
   },
   {
+    "id": "q_bio_a533f7e2-3b0",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens G,H missing; phylum/defence",
+    "stemPreview": "Study Specimen G and H carefully them to answer question 2 (a) to 2(c).\n\n\r\n\r\n (a) (i) Name the phylum of specimens G and H.\n\n\r\n\r\n (ii) State"
+  },
+  {
+    "id": "q_bio_a641677a-113",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens E-H missing; excretory organs",
+    "stemPreview": "(a) ldentify specimens E, F, G and H without reason (b) Name one excretory organ found in each o specimens E, F, G and H (c) (i) State the h"
+  },
+  {
+    "id": "q_bio_a6483524-c36",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens J,K,L missing; classes/adaptations",
+    "stemPreview": "Study carefully specimens J, K and L and use them to answer questions 4(a) to 4(d).\n\n\r\n\r\n (a)(i) State the class of each of specimens J, K a"
+  },
+  {
     "id": "q_bio_a7b3dd9a-f45",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4660,6 +5710,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to phase R of a growth curve but no figure/graph is present to identify phase R",
     "stemPreview": "At phase R of the growth curve, the"
+  },
+  {
+    "id": "q_bio_a89eacb1-6b1",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A,B missing; organisms/adaptations",
+    "stemPreview": "(a)(I)Name the organisms to which specimens A and B belong.\n\n\r\n\r\n (ii)) State the habitats of the organisms named n 1(a)) above.\n\n\r\n\r\n (b) S"
   },
   {
     "id": "q_bio_a94392eb-fca",
@@ -4690,6 +5747,13 @@
     "stemPreview": "The adult form of the organism labelled III is a vector of"
   },
   {
+    "id": "q_bio_ae1ff8d5-3ab",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A,B missing; developmental stages",
+    "stemPreview": ". Study specimens A and B and answer questions 1(a) to 1(c).\n\n\r\n\r\n (a)(i) Name the habitat of each of specimens A and B. (ii) Name the adult"
+  },
+  {
     "id": "q_bio_b2018bf3-568",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4697,11 +5761,25 @@
     "stemPreview": "From the table, sample R is most likely"
   },
   {
+    "id": "q_bio_b239ff93-9a4",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens H,J missing",
+    "stemPreview": "Study specimens H and J and answer questions 2(a) to 2(d).\n\n\r\n\r\n (a)i) Name the Kingdom and Class of organisms from which specimen H could b"
+  },
+  {
     "id": "q_bio_b3372666-e66",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a vertebra diagram that is not present",
     "stemPreview": "<img src='https://www.schoolngr.com/eattachments/54ff7771fdb9a2a5fe06c58983b8a29bd493d0b9' width='300'/>\n<b>Use the diagram to answer the qu"
+  },
+  {
+    "id": "q_bio_b37a6ce9-6e7",
+    "currentSubjectCode": "BIO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: leaf diagram missing; starch experiment",
+    "stemPreview": "The diagram above illustrates a leaf before and after an experiment stated below. The leaf shown in diagram I was detached from a potted pla"
   },
   {
     "id": "q_bio_b3b10a05-a2b",
@@ -4718,11 +5796,46 @@
     "stemPreview": "In the food chain shown, the secondary consumer is the"
   },
   {
+    "id": "q_bio_b56f8578-931",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens C-H missing; fruits/placentation",
+    "stemPreview": "Study specimens C, D, E, F,G and H carefully and use them to answer questions 2a to 2c\n\n\r\n\r\n (a) Name the fruit types of specimens C,D,E,F.G"
+  },
+  {
+    "id": "q_bio_b61a8e46-04f",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens I,J missing; plant xylem dye",
+    "stemPreview": "Specimens I and J are cross-sections of two plants whose cut ends were dipped in red ink or eosin (red dye) for at least 6 hours (a) Observe"
+  },
+  {
+    "id": "q_bio_b6903d96-52e",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: solution/specimen A missing; food tests",
+    "stemPreview": "In the following experiments wash the test tube and the measuring cylinder before each use. You are provided with Solution A (a) Place three"
+  },
+  {
     "id": "q_bio_b6dfb1d2-3e3",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "Physics: first law of thermodynamics/conservation of energy question was in BIO.",
     "stemPreview": "The first law of thermodynamics states that energy is?"
+  },
+  {
+    "id": "q_bio_b994bfb5-f56",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens/bones missing; fruit/bone practical",
+    "stemPreview": "1 (a) (i) identify specimens A and B without reasons (ii) Give four differences between specimens A and B .\n\n\r\n\r\n Using a sharp knife, scalp"
+  },
+  {
+    "id": "q_bio_bafdeca1-459",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A,B,C missing; flower/fruit",
+    "stemPreview": "You are provided with specimens A, B and C (a) identify specimens A, B and C without reason.\n\n\r\n\r\n (b) Make a labelled drawing 6-8 cm long o"
   },
   {
     "id": "q_bio_bd578d69-567",
@@ -4737,6 +5850,20 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to an experiment that is not present",
     "stemPreview": "The title which could be given to the above experiment is"
+  },
+  {
+    "id": "q_bio_c1ba090f-c9d",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens E,F,G missing; adaptations",
+    "stemPreview": "(a) Study specimens E and F carefully and use them to answer questions 2(a)(i) to 2(a)(ii).\n\n\r\n\r\n (i) State the Class to which each of speci"
+  },
+  {
+    "id": "q_bio_c4ef8ab2-a70",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens Q,R missing; microscope practical",
+    "stemPreview": "Observe Specimen Q, under a microscope and specimen R Carefully, Use them to answer questions 3 (a) to 3 (e).\n\n\r\n\r\n (a)(i) State the phylum "
   },
   {
     "id": "q_bio_c6095e49-639",
@@ -4758,6 +5885,20 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a histogram that is not present",
     "stemPreview": "From the histogram, the total number of students measured is"
+  },
+  {
+    "id": "q_bio_c7b589ff-e95",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens H,K,L,M missing; body organs/fluid",
+    "stemPreview": "Study specimens H, K, L and M and answer questions 2 (a) to 2 (e).\n\n\r\n\r\n (a) Name the location of each of the specimens H, K and M in the bo"
+  },
+  {
+    "id": "q_bio_cad63278-e31",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: beakers/seeds/seedlings missing; germination",
+    "stemPreview": "Beakers D, E, F and G contain seeds that have been sown for seven days. Carefully remove one seed/seedling from each of the beakers labelled"
   },
   {
     "id": "q_bio_cc7aa496-4f5",
@@ -4802,11 +5943,25 @@
     "stemPreview": "Process D in the carbon cycle diagram adds carbon dioxide to the air through the"
   },
   {
+    "id": "q_bio_d552c9f9-0b9",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: food specimens/reagents missing",
+    "stemPreview": "PART I\n\n\r\n\r\n *ANSWER ALL THE QUESTIONS*\n\n\r\n\r\n 1 (a)Specimens a A, B and C are different liquids of food materials. Cary out the Following te"
+  },
+  {
     "id": "q_bio_d5d97273-401",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a labelled leaf diagram that is not present",
     "stemPreview": "The layer labelled X in the leaf section is the"
+  },
+  {
+    "id": "q_bio_d620cadc-5cd",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A,B,C missing; vertebrae",
+    "stemPreview": "Study specimen A, B and C and answer questiions 1(a) to 1(c). (a)(i) Name the part of the body where specimens A, B and C would be found in "
   },
   {
     "id": "q_bio_d62c4306-97f",
@@ -4844,11 +5999,25 @@
     "stemPreview": "A tissue can best be defined as ____________"
   },
   {
+    "id": "q_bio_e99d4c99-5aa",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens A-F missing; biology tools",
+    "stemPreview": "Study specimens A, B, C, E and F and answer questions 1(a) to 1(e).\n\n\r\n\r\n (a) Name one branch of Biology D which involves the use ot specime"
+  },
+  {
     "id": "q_bio_ebbfcb39-306",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a numbered experiment diagram that is not present",
     "stemPreview": "The function of number 5 in the experiment is to eliminate"
+  },
+  {
+    "id": "q_bio_ebefd8ec-951",
+    "currentSubjectCode": "BIO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: nervous-system diagram missing; labelled parts",
+    "stemPreview": "5. (a) Name the parts labelled I - IV\n(b) Which number indicates a part of the peripheral nervous system?\nThis is a short or long answer (fr"
   },
   {
     "id": "q_bio_ec69cc59-ef7",
@@ -4879,6 +6048,20 @@
     "stemPreview": "The graph shows the numbers of two species grown together in the same culture. The result shows"
   },
   {
+    "id": "q_bio_efcb06e2-fac",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimen R missing; phylum/habitat",
+    "stemPreview": "Study specimen R and answer questions 4(a) to 4(c).\n\n\r\n\r\n (a) (i) Name the phylum of specimen R. (ii) State two reasons for the answer in 4("
+  },
+  {
+    "id": "q_bio_f208b1ef-1ff",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: diagrams/specimens missing; mixed practical paper",
+    "stemPreview": "SECTION A\n\n\r\n\r\n *Answer all the questions in both sections*\n\n\r\n\r\n 1. State the importance of the following elements to plants: (a) iron: (b)"
+  },
+  {
     "id": "q_bio_f3ec66b1-e4d",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4893,6 +6076,13 @@
     "stemPreview": "One example of fossil fuels is ____________"
   },
   {
+    "id": "q_bio_f60e0474-0ac",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens H-N missing; differences/adaptations",
+    "stemPreview": "Study specimens H,K,L,M and N and answer questions a to f\n\n\r\n\r\n {a} state two observable structural differences between:\n\n\r\n\r\n {i} specimens"
+  },
+  {
     "id": "q_bio_f6b2da1e-f82",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -4900,11 +6090,25 @@
     "stemPreview": "The opening labelled X in the leaf section is a"
   },
   {
+    "id": "q_bio_f90b8ae0-dbf",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens C,D,E missing; phylum/relationships",
+    "stemPreview": "Study specimens C, D and E carefully and answer questions 1(a) to 1(C).\n\n\r\n\r\n (a) (i) Name the phylum to which specimens C and E belong. (ii"
+  },
+  {
     "id": "q_bio_fb6870dc-311",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a labelled diagram that is not present",
     "stemPreview": "Which of the labelled parts is filled with cerebrospinal fluid?"
+  },
+  {
+    "id": "q_bio_fbc330c7-605",
+    "currentSubjectCode": "BIO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: specimens E,F,H missing; fruits/placentation",
+    "stemPreview": "Study Specimens E, F, and H and answer questions 2(a) to 2(f).\n\n\r\n\r\n (a) What types of fruits are specimens E, F, and H?\n\n\r\n\r\n E: _________ "
   },
   {
     "id": "q_chm_003077a1-c8a",
@@ -5061,6 +6265,13 @@
     "stemPreview": "A solution with 3.40g of salt (molar mass 101g/mol) in 250cm³ water is"
   },
   {
+    "id": "q_chm_24d951f3-4a0",
+    "currentSubjectCode": "CHM",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem truncated/garbled ('An acid and its conjugate vase') with no completed question",
+    "stemPreview": "An acid and its conjugate vase"
+  },
+  {
     "id": "q_chm_26540914-f21",
     "currentSubjectCode": "CHM",
     "paperType": "OBJ",
@@ -5178,6 +6389,13 @@
     "paperType": "OBJ",
     "wrongSubject": "General science: scientific method question was in CHM.",
     "stemPreview": "Which of the following is NOT a step in the scientific method?"
+  },
+  {
+    "id": "q_chm_3f8beeb6-ccb",
+    "currentSubjectCode": "CHM",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem truncated after 'occupies', with no data or question",
+    "stemPreview": "At 27^{o} C, a sample of nitrogen gas occupies"
   },
   {
     "id": "q_chm_43454ad1-b48",
@@ -5460,6 +6678,13 @@
     "stemPreview": "Compound with the general formula CnH <g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,-150) scale(0.707)\"><g><use href=\"#mjg-TEX"
   },
   {
+    "id": "q_chm_7b5a78f9-6c6",
+    "currentSubjectCode": "CHM",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: attached diagram is a PV gas-law graph unrelated to the cancer-treatment element question",
+    "stemPreview": "Use the following diagram to answer this question \n The element used in the treatment of cancer is"
+  },
+  {
     "id": "q_chm_7bec7495-e0c",
     "currentSubjectCode": "CHM",
     "paperType": "OBJ",
@@ -5535,6 +6760,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a structure image that is not present",
     "stemPreview": "Consider the structure below\n\nHow many carbon atoms does the parent chain contain?"
+  },
+  {
+    "id": "q_chm_87ddf76a-a5a",
+    "currentSubjectCode": "CHM",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem truncated mid-sentence after 'concentrated tetraoxosulphate', with no question",
+    "stemPreview": "When an unknown salt was warmed with copper turnings and few drops of concentrated tetraoxosulphate"
   },
   {
     "id": "q_chm_892ced70-432",
@@ -6004,6 +7236,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: molecular structure missing; text structure corrupted",
     "stemPreview": "H | CH, - CCH, - CH=CH: | CHa \nThe IUPAC nomenclature for the compound above is ____________"
+  },
+  {
+    "id": "q_chm_e2b44dd8-b13",
+    "currentSubjectCode": "CHM",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem truncated at 'resultant evolution of', with no product or question",
+    "stemPreview": "Copper metal dissolves is concentrated trioxonitrate [v]acid with the resultant evolution of"
   },
   {
     "id": "q_chm_e44d4690-3b6",
@@ -8106,6 +9345,13 @@
     "stemPreview": "Where did Jesus lodge after he cleansed the temple?"
   },
   {
+    "id": "q_csc_377e192a-93f",
+    "currentSubjectCode": "CSC",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: employee table to sort/delete/report referenced but no table or asset present",
+    "stemPreview": "INSTRUCTIONS: (a) Sort the table on SURNAME and FIRST NAME in ascending order.\n\n\r\n\r\n (b) Delete the record for employee 279.\n\n\r\n\r\n (c) Creat"
+  },
+  {
     "id": "q_csc_8202f239-c90",
     "currentSubjectCode": "CSC",
     "paperType": "OBJ",
@@ -8139,6 +9385,20 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing program code",
     "stemPreview": "Which of the following best represents the sequence of output from the program?"
+  },
+  {
+    "id": "q_csc_f162a1cb-f13",
+    "currentSubjectCode": "CSC",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: keyboard diagram referenced but no asset present",
+    "stemPreview": "(a) Convert 1011011$_2$ to its hexadecimal equivalent \n\n\r\n\r\n (b) State one difference a hacker and a scammer\n\r\n(c) identify the parts labele"
+  },
+  {
+    "id": "q_dpr_06d19317-801",
+    "currentSubjectCode": "DPR",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: Query By Example Figure 1 referenced but no asset present",
+    "stemPreview": "(a) Outline the steps involved in creating the Query By Example (QBE) in figure 1 assuming the table customer exist already.\n\n\r\n\r\n \n\n\r\n\r\n **"
   },
   {
     "id": "q_dpr_0d9793ba-3a7",
@@ -8218,6 +9478,13 @@
     "stemPreview": "Use Figure 1 to answer question 16"
   },
   {
+    "id": "q_dpr_6ce1167a-605",
+    "currentSubjectCode": "DPR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: Figure 2 application interface referenced but no asset present",
+    "stemPreview": "(a) Itoro was tasked with the responsibility of producing the report of hi group project He is to submit both the soft and hard copies of th"
+  },
+  {
     "id": "q_dpr_89660d06-943",
     "currentSubjectCode": "DPR",
     "paperType": "OBJ",
@@ -8230,6 +9497,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing Excel table",
     "stemPreview": "Which of the following formulas would calculate the total score of ONYEBUEKE DEBORAH in the five subjects"
+  },
+  {
+    "id": "q_dpr_95f5712d-cd5",
+    "currentSubjectCode": "DPR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: Figures 1-3 referenced but no assets present",
+    "stemPreview": "(a) Use the Fig 1 to answer questions (i) to (iv)\n\n\r\n\r\n \n\n\r\n\r\n (i) What does Fig 1 represent?\n\n\r\n\r\n (ii) Identify two output components in F"
   },
   {
     "id": "q_dpr_af72504b-032",
@@ -8253,6 +9527,13 @@
     "stemPreview": "The main function of the device in the part labeled II in Figure 2 is ____________"
   },
   {
+    "id": "q_dpr_bdb7de19-ee2",
+    "currentSubjectCode": "DPR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: Figure 3 word-processor document referenced but no asset present",
+    "stemPreview": "(a) Figure 3 is created using a Word processor. Use the figure to answer question 6(a)\n\n\r\n\r\n \n\n\r\n\r\n ** Figure 3**\n\n\r\n\r\n (a)(i) What is the n"
+  },
+  {
     "id": "q_dpr_bf7896e3-197",
     "currentSubjectCode": "DPR",
     "paperType": "OBJ",
@@ -8272,6 +9553,20 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: garbled/incomplete stem",
     "stemPreview": "The follwoing programming tools are employed by ____________"
+  },
+  {
+    "id": "q_dpr_ddc089c3-671",
+    "currentSubjectCode": "DPR",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: Figures 1-2 computer system parts referenced but no assets present",
+    "stemPreview": "a. Figure 1 illustrates a part of a computer system,\n\n\r\n\r\n \n\n\r\n\r\n (i) Identify the part labeled Y. \n\n\r\n\r\n (ii) Sate;\n\n\r\n\r\n I. The technology"
+  },
+  {
+    "id": "q_dpr_e0afb472-037",
+    "currentSubjectCode": "DPR",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: figure with parts I-V referenced but no asset present",
+    "stemPreview": "(ai) Outline the steps taken in MS words to:\n\r\n create a table with 4 columns and 6 rows\n\r\n(aii) Outline the steps taken in MS words to:\n\r\n "
   },
   {
     "id": "q_dpr_e838e97b-835",
@@ -8323,6 +9618,13 @@
     "stemPreview": "One major aim of a cartel is"
   },
   {
+    "id": "q_eco_31962058-119",
+    "currentSubjectCode": "ECO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: demand/supply diagram of maize referenced is missing (no asset/passage)",
+    "stemPreview": "The diagram above illustrates the demand for and supply of maize. Use the information in the diagram to answer the questions that follow\n(a)"
+  },
+  {
     "id": "q_eco_329ce570-46c",
     "currentSubjectCode": "ECO",
     "paperType": "OBJ",
@@ -8370,6 +9672,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: nutrition",
     "stemPreview": "Which statement correctly identifies the nutrient that can be described as the body's main immediate energy source can be described as _____"
+  },
+  {
+    "id": "q_eco_49ac773b-aee",
+    "currentSubjectCode": "ECO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: monopoly diagram referenced is missing (no asset/passage)",
+    "stemPreview": "Use the diagram below to answer the questions that follow.\n(b)(i) Which of the curves represents the monopoly demand curve?\n(ii) What is the"
   },
   {
     "id": "q_eco_54c5e771-bb3",
@@ -8421,6 +9730,20 @@
     "stemPreview": "Choose the correct answer: Food poisoning may result from eating food contaminated by harmful _____."
   },
   {
+    "id": "q_eco_73c2a323-26b",
+    "currentSubjectCode": "ECO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: maize subsidy diagram referenced is missing (no asset/passage)",
+    "stemPreview": "(ai) The diagram above shows the effects of the introduction of a subsidy on the production of maize. Study the diagram and answer the quest"
+  },
+  {
+    "id": "q_eco_79dae2e9-3a8",
+    "currentSubjectCode": "ECO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: perfectly competitive firm equilibrium diagram referenced is missing (no asset/passage)",
+    "stemPreview": "The diagram above represents the equilibrium position of a firm in a perfectly competitive industry. Study it carefully and answer the quest"
+  },
+  {
     "id": "q_eco_7a719a60-8b1",
     "currentSubjectCode": "ECO",
     "paperType": "OBJ",
@@ -8428,11 +9751,25 @@
     "stemPreview": "Select the most accurate completion: The practice of comparing quality and price before buying is _____."
   },
   {
+    "id": "q_eco_80d462f7-48e",
+    "currentSubjectCode": "ECO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: firm cost/revenue diagram referenced is missing (no asset/passage)",
+    "stemPreview": "Study the diagram below carefully and use the given information to answer the questions that follow:\n\n(a) Determine: (i) the profit maximizi"
+  },
+  {
     "id": "q_eco_86ba2945-46f",
     "currentSubjectCode": "ECO",
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: stain removal",
     "stemPreview": "Select the most accurate completion: A stain should generally be treated as soon as possible to prevent it from _____."
+  },
+  {
+    "id": "q_eco_8976bf65-f12",
+    "currentSubjectCode": "ECO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: age-distribution pie chart referenced is missing (no asset/passage)",
+    "stemPreview": "The pie chart below shows the age distribution of population in thousands of an island Y for the year 2000 The total population of the islan"
   },
   {
     "id": "q_eco_8bdfb717-5f7",
@@ -8447,6 +9784,20 @@
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: food labels",
     "stemPreview": "Select the most accurate completion: A label on packaged food provides information about ingredients and _____."
+  },
+  {
+    "id": "q_eco_a784b8d4-e5c",
+    "currentSubjectCode": "ECO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: firm cost/revenue diagram referenced is missing (no asset/passage)",
+    "stemPreview": "The diagram below represents the cost and revenue situation of a firm. Use the information in the diagram to\nanswer the questions that follo"
+  },
+  {
+    "id": "q_eco_a87a1298-faa",
+    "currentSubjectCode": "ECO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: perfectly competitive firm equilibrium diagram referenced is missing (no asset/passage)",
+    "stemPreview": "The diagram below represents the equilibrium position of a firm in a perfectly competitive industry. Study it and answer the questions that "
   },
   {
     "id": "q_eco_a9012ed3-d9f",
@@ -10857,6 +12208,13 @@
     "stemPreview": "The object used for cutting hair is commonly called:"
   },
   {
+    "id": "q_eng_481509f7-1cc",
+    "currentSubjectCode": "ENG",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: question refers to a reading passage/context that is missing (no passage, instruction or assets)",
+    "stemPreview": "The article published in student's paper criticized women for"
+  },
+  {
     "id": "q_eng_4832f569-c9f",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
@@ -11317,6 +12675,13 @@
     "paperType": "OBJ",
     "wrongSubject": "History: Portuguese first visit to Benin was in ENG.",
     "stemPreview": "The Portuguese first visited Benin in the reign of"
+  },
+  {
+    "id": "q_eng_55acbf22-703",
+    "currentSubjectCode": "ENG",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: question refers to a reading passage/context that is missing (no passage, instruction or assets)",
+    "stemPreview": "Mr. Richardson's daughter was bothered about Lumumba and thus wanted to go to"
   },
   {
     "id": "q_eng_55f176b8-54f",
@@ -12682,6 +14047,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Literature: fable definition question was in ENG.",
     "stemPreview": "A fable is professionally described as a story in which:"
+  },
+  {
+    "id": "q_eng_82f13d64-d8c",
+    "currentSubjectCode": "ENG",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: question refers to external context/reference material that is not present (no passage, instruction or assets)",
+    "stemPreview": "Who among the following emphasized the importance of cross-cultural breeding?"
   },
   {
     "id": "q_eng_831aeb0d-5db",
@@ -17220,6 +18592,13 @@
     "stemPreview": "The ecological role of saprophytes is to?"
   },
   {
+    "id": "q_fdn_79100ed1-46a",
+    "currentSubjectCode": "FDN",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: diagram of portion control equipment labelled I-IV referenced but no asset present",
+    "stemPreview": "The diagram below are portion control equipment. Study them and answer questions 4(a) and 4(b)\n\n\r\n\r\n \n\n\r\n\r\n (a) Name the equipment labelled "
+  },
+  {
     "id": "q_fdn_7a22e0b2-ee9",
     "currentSubjectCode": "FDN",
     "paperType": "OBJ",
@@ -17892,6 +19271,13 @@
     "stemPreview": "The distance s in metres covered by a particle in t seconds is $s = \\frac{3}{2}t^{2} - 3t$. Find its acceleration."
   },
   {
+    "id": "q_fur_mth_12cdf540-d01",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "(a) Given that m = i - i, n = 2i + 3j and 2m + n - r = 0, find |r|\n\n\r\n\r\n (b) The distance, S metres of a moving particle at any time tsecond"
+  },
+  {
     "id": "q_fur_mth_142e12c6-97a",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
@@ -17920,6 +19306,13 @@
     "stemPreview": "A stone is thrown vertically upward and distance, S metres after t seconds is given by S = 12t + $\\frac{5}{2t^2}$ - t$^3$.\nCalculate the max"
   },
   {
+    "id": "q_fur_mth_19e2a8ba-91d",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "** PART II**\n\n\r\n\r\n A particle of weight 12 N lying on a horizontal ground is acted by forces F$_1$ = (10 N, 090&ordm;), F$_2$ = (16 N, 180&o"
+  },
+  {
     "id": "q_fur_mth_1a44728a-4d8",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
@@ -17927,11 +19320,32 @@
     "stemPreview": "If α and β are roots of x$^2$ + mx - n = 0, where m and n are constants, form the"
   },
   {
+    "id": "q_fur_mth_1bb59eb9-e5b",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A stone is dropped vertically downwards from the top of a tower of height 45m with a speed of 20 ms$^{-1}$. Find the :\n\n\r\n\r\n (a) time it tak"
+  },
+  {
     "id": "q_fur_mth_1e2e1a6c-63c",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "The initial and final velocities of an object of mass 5 kg are $u = \\begin{pmatrix} 1 \\\\ 3 \\end{pmatrix}$ and $v = \\begin{pmatrix} 4 \\\\ 7 \\e"
+  },
+  {
+    "id": "q_fur_mth_223e4abc-a7a",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "(a) A boy runs in a line and his displacement at time t seconds after leaving the start point O is X metres, where 20X = 4t$^2$ + t$^3$. Fin"
+  },
+  {
+    "id": "q_fur_mth_251e1039-3f8",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Forces $F_{1} (18N, 330°), F_{2} (10N, 090°)$ and $F_{3} (25N, 180°)$ act on a body at rest. Find, correct to one decimal place, the magnitu"
   },
   {
     "id": "q_fur_mth_266d30a8-3ec",
@@ -18004,6 +19418,13 @@
     "stemPreview": "The distance(s) in metres covered by a particle in motion at any time, t seconds, is given by S =120t - 16t$^2$. Find in metres, the distanc"
   },
   {
+    "id": "q_fur_mth_30cf3a2d-b0c",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A body of mass 40 kg is placed on a rough inclined plane which makes an angle of 30$^0$ with the horizontal. If a force of 420 N is applied "
+  },
+  {
     "id": "q_fur_mth_325cb2a0-3e4",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
@@ -18023,6 +19444,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing die toss frequency table",
     "stemPreview": "Given the table above as the result of tossing a fair die 150 times, find the mode."
+  },
+  {
+    "id": "q_fur_mth_332def14-77f",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "The magnitude of a force $xi + 15j$ is 17N. Find the :\n\n\r\n\r\n (a) possible values of x ; \n\n\r\n\r\n (b) directions of the forces, correct to the "
   },
   {
     "id": "q_fur_mth_3708384f-31d",
@@ -18060,6 +19488,13 @@
     "stemPreview": "Evaluate \\(\\cos leaving the answer in surd form."
   },
   {
+    "id": "q_fur_mth_41a7f9e0-a44",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "An object is projected vertically upwards. Its height, h m, at time t seconds is given by $h = 20t - \\frac{3}{2}t^{2} - \\frac{2}{3}t^{3}$. F"
+  },
+  {
     "id": "q_fur_mth_44b18c80-cac",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
@@ -18079,6 +19514,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "A particle is acted upon by the forces $F_1=\\begin{pmatrix}7\\\\3\\end{pmatrix}N$, $F_2=\\begin{pmatrix}3\\\\-1\\end{pmatrix}N$ and $F_3=\\begin{pma"
+  },
+  {
+    "id": "q_fur_mth_48084aaa-b04",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "The position vector of a particle of mass 3 kg moving along a space curve is given by $r = (4t^{3} - t^{2})i - (2t^{2} - t)j$ at any time t "
   },
   {
     "id": "q_fur_mth_4b1e7c75-729",
@@ -18107,6 +19549,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "In the diagram above, forces P, Q and 50N are acting on a body at M. If the system is in equilibrium, calculate, in terms of $\\theta$, the m"
+  },
+  {
+    "id": "q_fur_mth_4d8d87ff-80b",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Forces(5N, 030$^o$), (PN, 060$^o$), (QN, 150$^o$), (3N, 180$^o$) and (5N, 270$^o$) act on a body . If the system is in quilibrium, find, cor"
   },
   {
     "id": "q_fur_mth_4ddb73eb-d75",
@@ -18151,6 +19600,13 @@
     "stemPreview": "A particle starts from rest and moves in a straight line such that its velocity, V ms$^{-1}$, at time t second is given by V = 3t$^2$ - 6t. "
   },
   {
+    "id": "q_fur_mth_5246de9d-271",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "The magnitude of two vectors u and v are 10N and 12N respectively. If the magnitude of their resultant is 15N, calculate the angle between t"
+  },
+  {
     "id": "q_fur_mth_5335f2a7-eb0",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
@@ -18163,6 +19619,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "Two bodies of masses 8 kg and 5 kg travelling in the same direction with speeds x m/s and 2 m/s respectively collide. If after collision, th"
+  },
+  {
+    "id": "q_fur_mth_56936c3c-069",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: diagram of string and points X,Y,O referenced but no asset present",
+    "stemPreview": "The diagram is that of a light inextensible string of length 4.2m, whose ends are attached to two fixed points X and Y, 3m apart, and on the"
   },
   {
     "id": "q_fur_mth_590bb5f6-4c0",
@@ -18186,11 +19649,25 @@
     "stemPreview": "A stone is projected vertically with a speed of 10 m/s from a point 8 metres above the ground. Find the maximum height reached. $[g = 10 ms^"
   },
   {
+    "id": "q_fur_mth_5c466da6-d84",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A particle is under the action of forces $P = (4N, 030°)$ and $R = (10N, 300°)$. Find the force that will keep the particle in equilibrium."
+  },
+  {
     "id": "q_fur_mth_5e2ec421-441",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "A stone is dropped from a height of 45m. Find the time it takes to hit the ground. $[g = 10 ms^{-2}]$"
+  },
+  {
+    "id": "q_fur_mth_5ee80eb4-6b6",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Forces F$_1$(10N, 090°) and F$_2$(20N, 210$^o$) and (4N,330°) act on a particle, Find, correct to one decimal place, the magnitude of the re"
   },
   {
     "id": "q_fur_mth_5f6dc478-54f",
@@ -18298,6 +19775,13 @@
     "stemPreview": "A stone is thrown vertically upwards and its height at any time t seconds is $h = 45t - 9t^{2}$. Find the maximum height reached."
   },
   {
+    "id": "q_fur_mth_74467939-4a9",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Three forces N, 14N and 16N acting on a particle keep it in equilibrium. Find the angle between the forces 10N and 16N."
+  },
+  {
     "id": "q_fur_mth_74bec070-c74",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
@@ -18317,6 +19801,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "ABCD is a square force of magnitude 14N, 4N, 2N, and 2$\\sqrt{2}$N act along the sides AB, BC, CD, and DA, respectively. Find in Newton, the "
+  },
+  {
+    "id": "q_fur_mth_7840804e-fa5",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A particle of mass 400g is moving under the action of two forces $F_{1} = (35N, 210°), F_{2} = (35\\sqrt{3} N, 300°)$ and a resistance of 40N"
   },
   {
     "id": "q_fur_mth_7865a096-2c4",
@@ -18380,6 +19871,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "Find the unit vector in the direction opposite to the resultant of forces. F$_1$ = (-2i - 3j) and F$_2$ = (5i - j)"
+  },
+  {
+    "id": "q_fur_mth_88fcf45d-983",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Given that p = (8N,030&ordm;) and q = (9N, 150&ordm;), find, in component from, the unit vector along(p - q)."
   },
   {
     "id": "q_fur_mth_8c40a2ec-4ac",
@@ -18466,6 +19964,13 @@
     "stemPreview": "The velocity, V, of a particle after t seconds, is $V = 3t^{2} + 2t - 1$. Find the acceleration of the particle after 2 seconds."
   },
   {
+    "id": "q_fur_mth_ace64727-fdf",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A car travelling at a velocity of 50kmh$^{-1}$, covers a distance of 20km. If it was accelerating at 6kmh$^{-1}$, calculate, correct to one "
+  },
+  {
     "id": "q_fur_mth_aef40c1d-357",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
@@ -18480,6 +19985,20 @@
     "stemPreview": "A particle starts from rest and moves in a straight line such that its velocity, v, at time t seconds is given by $v = (3t^{2} - 2t) ms^{-1}"
   },
   {
+    "id": "q_fur_mth_ba5e18b5-ba5",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "The position vector of a body, with respect to the origin, is given by $r = 4ti + (12 - 3t)j$ at any time t seconds. \n\n\r\n\r\n (a) Find the vel"
+  },
+  {
+    "id": "q_fur_mth_baf8c503-a87",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem ends at data table, no question/instruction",
+    "stemPreview": "The table shows the distribution of distance (in km) of 60 villages from a state capital.\n\n\r\n\r\n \r\n \r\n \r\n Distance (in km) \r\n 0 - 19 \r\n 20 - "
+  },
+  {
     "id": "q_fur_mth_bb649538-a07",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
@@ -18492,6 +20011,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "A force of 32N is applied to an object of mass mkg, which is at rest on a smooth horizontal surface. If the acceleration produced is 8ms$^{-"
+  },
+  {
+    "id": "q_fur_mth_c05d47ee-f84",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "The initial velocity of a particle of mass 0.1kg is 40 m/s in the direction of the unit vector j. The velocity of the particle changed to 30"
   },
   {
     "id": "q_fur_mth_c130f536-6a7",
@@ -18550,6 +20076,13 @@
     "stemPreview": "The table shows the distribution of marks obtained by some students in a test"
   },
   {
+    "id": "q_fur_mth_cc56d3de-d52",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Three forces $-63j , 32.14i + 38.3j$ and $14i - 24.25j$ act on a body of mass 5kg. Find, correct to one decimal place, the :\n\n\r\n\r\n (a) magni"
+  },
+  {
     "id": "q_fur_mth_ce03ce30-8a0",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
@@ -18564,11 +20097,32 @@
     "stemPreview": "A body is acted upon by two forces $F_{1} = (5 N, 060°)$ and $F_{2} = (10 N, 180°)$. Find the magnitude of the resultant force."
   },
   {
+    "id": "q_fur_mth_d13dbdf5-2d9",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "Wrong subject: physics mechanics force-triangle item was in FUR_MTH; stem also lacks a question prompt.",
+    "stemPreview": "(a). $\\frac{T}{\\sin 90^o}$ = $\\frac{120}{sin 135^o}$ and found T = 169.71N\n\n\r\n\r\n (b) $\\frac{R}{\\sin 135^o}$ = $\\frac{120}{\\sin 135^o}$\n\n\r\n\r\n"
+  },
+  {
     "id": "q_fur_mth_d44a80e8-0cc",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "Find the magnitude of the resultant of the forces P(12 N, 35°) and R(8 N, 210°)."
+  },
+  {
+    "id": "q_fur_mth_d517b420-8c9",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A body of mass 5 kg resting on a smooth horizontal plane, is acted upon by force 6i + 2j, 5i + 4j and 4i - j. Calculate the:\n\n\r\n\r\n (a) veloc"
+  },
+  {
+    "id": "q_fur_mth_d5f360b4-ced",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A body of mass of 18kg is suspended by an inextensible string from a rigid support and is pulled by a horizontal force F until the angle of "
   },
   {
     "id": "q_fur_mth_d6fc980f-927",
@@ -18583,6 +20137,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "A man of mass 80kg stands in a lift. If the lift moves upwards with acceleration 0.5$ms^{-2}$, calculate the reaction from the floor of the "
+  },
+  {
+    "id": "q_fur_mth_dd2fe341-aea",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Forces of magnitude 3N, 4N and 2N act along the vectors $j ; -i + j$ and $i + j$ respectively. Calculate, correct to one decimal place, the "
   },
   {
     "id": "q_fur_mth_dd91ab6a-5e9",
@@ -18641,11 +20202,32 @@
     "stemPreview": "A force (10i + 4j)N acts on a body of mass 2kg which is at rest. Find the velocity after 3 seconds."
   },
   {
+    "id": "q_fur_mth_ed2471bf-cb2",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A uniform beam, WX, of length 90 cm and weight 50N is suspended on a pivot, 35 cm from W. It is kept in equilibrum by a means of forces T an"
+  },
+  {
+    "id": "q_fur_mth_edbb5733-be1",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "(a) Write the following as column vectors: $r = (10N, 090°) ; q = (8N, 135°)$.\n\n\r\n\r\n (b) Use your answer in (a) to find $(r + q)$."
+  },
+  {
     "id": "q_fur_mth_ef736ad5-71d",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "Forces of magnitude 8N and 5N act on a body as shown above. Calculate, correct to 2 dp, the angle that the resultant makes with the horizont"
+  },
+  {
+    "id": "q_fur_mth_f0659838-f19",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "An object is projected vertically upwards with a velocity of 80 m/s. Find the :\n\n\r\n\r\n (a) Maximum height reached\n\n\r\n\r\n (b) Time taken to ret"
   },
   {
     "id": "q_fur_mth_f1508851-6e7",
@@ -18676,6 +20258,13 @@
     "stemPreview": "The distance S metres moved by a body in t seconds is given by $S = 5t^3 - \\frac{19}{2} t^2 + 6t - 4$. Calculate the acceleration of the bod"
   },
   {
+    "id": "q_fur_mth_f6562f9c-6ae",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "Forces $F_{1} = (10 N, 090°), F_{2} = (20 N, 210°)$ and $F_{3} = (4 N, 330°)$ act on a body at rest on a smooth table. Find, correct to one "
+  },
+  {
     "id": "q_fur_mth_f68933e6-9fb",
     "currentSubjectCode": "FUR_MTH",
     "paperType": "OBJ",
@@ -18695,6 +20284,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Physics (mechanics)",
     "stemPreview": "Two forces (2i - 5j)N and (-3i + 4j)N act on a body of mass 5kg. Find in $ms^{-2}$, the magnitude of the acceleration of the body."
+  },
+  {
+    "id": "q_fur_mth_fe7726d1-deb",
+    "currentSubjectCode": "FUR_MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "wrong-subject rehome: physics mechanics",
+    "stemPreview": "A car moving with an initial velocity, u, travels in a straight line with a constant acceleration of 3ms$^{-2}$ until it attains a velocity "
   },
   {
     "id": "q_fur_mth_fe941402-e66",
@@ -18730,6 +20326,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: garbled numeric options and explanation contradicts verified answer",
     "stemPreview": "If the temperature at sea level in a particular place is 200C, place 3500m above sea level in the same area will have a temperature of"
+  },
+  {
+    "id": "q_geo_04612253-082",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: Table X data and map of Oju District missing",
+    "stemPreview": "The Table X above shows the number of farm units in three villages of Oju District in the year 2010. Use the data in Table X to answer the q"
   },
   {
     "id": "q_geo_0a208992-858",
@@ -18772,6 +20375,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: truncated stem omits the actual question",
     "stemPreview": "Study the map of joja district and use it to answer this question"
+  },
+  {
+    "id": "q_geo_122bfbb3-8b4",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:50,000, and answer the following questions:\n\n\r\n\r\n (a) (i) In your answer book, enlarge the square mark"
   },
   {
     "id": "q_geo_122d03dd-310",
@@ -18865,6 +20475,13 @@
     "stemPreview": "In the levelling book shown, the height of collimation is"
   },
   {
+    "id": "q_geo_1c534ded-2c4",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: climatic data for Station X missing",
+    "stemPreview": "(a) Plot a combined rainfall and temperature graph for Station X\n\n\r\n\r\n (b) Calculate the (i) annual temperature range (ii) mean annual tempe"
+  },
+  {
     "id": "q_geo_1e21f79f-7d8",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -18877,6 +20494,20 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a traverse table and its values but no table asset is present",
     "stemPreview": "In the traverse table, the total length of the traverse ABCA is"
+  },
+  {
+    "id": "q_geo_208dc9e4-f7d",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map on a scale of 1:50,000 and answer the following questions\n\n\r\n\r\n (a) In your answer book, draw an outline of the map to the sca"
+  },
+  {
+    "id": "q_geo_20cb77bb-5f8",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: map extract for cross profile/intervisibility missing",
+    "stemPreview": "(a) (i) Draw an annotated cross profile from point A to point B.\n\r\n(ii) Are points A and B intervisible? (Give one reason for your answer) \n"
   },
   {
     "id": "q_geo_215103b8-e67",
@@ -18912,6 +20543,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
     "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question below\n\nWhat is the approximate distance between the settlements of <b>Damb"
+  },
+  {
+    "id": "q_geo_2f4d7c84-658",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:50,000 and attempt the following questions :\n\n\r\n\r\n (a)(i) In your answer booklet draw to one third, th"
   },
   {
     "id": "q_geo_2fa43121-b55",
@@ -19026,6 +20664,13 @@
     "stemPreview": "In the meander diagram, deposition mainly occurs at"
   },
   {
+    "id": "q_geo_46e760e0-3ab",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:100,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:100,000 and answer the following questions:\n\r\n(a) Draw an outline of the map using a scale of 1:300,00"
+  },
+  {
     "id": "q_geo_480eaa8f-2fb",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -19033,11 +20678,25 @@
     "stemPreview": "A cross-section drawn along the line X–Y on the map would show"
   },
   {
+    "id": "q_geo_48cf7fd2-294",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:100,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale 1:100,000 and answer the following questions:\n\n\r\n\r\n (a) Draw an outline of the area to a scale of 1:300,000"
+  },
+  {
     "id": "q_geo_4943f97f-9e0",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
     "stemPreview": "In the pie chart, the angle of the sector for yam is"
+  },
+  {
+    "id": "q_geo_4953af9c-7fd",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:50,000 and answer the following questions:\n\n\r\n\r\n (a) Calculate the distance \"as the crow flies\" from A"
   },
   {
     "id": "q_geo_4c0c97ab-6a6",
@@ -19059,6 +20718,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Economics:",
     "stemPreview": "The banking consolidation of 2005 required Nigerian banks to have a minimum capital base of"
+  },
+  {
+    "id": "q_geo_536b255f-3e2",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: attached Map B missing (data table present)",
+    "stemPreview": "The Table below shows the volume of air passenger traffic between Lagos and four other cities in Nigeria in 1985. Study the table and use th"
   },
   {
     "id": "q_geo_54903933-9c6",
@@ -19138,6 +20804,13 @@
     "stemPreview": "In the bar chart, the main source of electricity in the country is"
   },
   {
+    "id": "q_geo_63f0cb45-194",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: population/land-area data table missing",
+    "stemPreview": "The table below shows the population distribution and land area of five states of a country B in the year 2010. Use the data to answer the f"
+  },
+  {
     "id": "q_geo_649a9f0b-788",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -19145,11 +20818,32 @@
     "stemPreview": "On the sketch map, the road from P to Q measures 9 cm. The actual length of the road is"
   },
   {
+    "id": "q_geo_65f0d8a7-886",
+    "currentSubjectCode": "GEO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: country contribution amounts in Table X missing/blank",
+    "stemPreview": "The countries listed in Table X below contributed money as indicated for a joint project in the year 2017. Use the data in the table to answ"
+  },
+  {
+    "id": "q_geo_6694f1c8-0d8",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:50,000 and answer the following questions:\n\n\r\n\r\n (a) On the map, mark and name one example of each of "
+  },
+  {
     "id": "q_geo_67929b5f-fd4",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
     "stemPreview": "In the pie chart, maize forms what percentage of total output?"
+  },
+  {
+    "id": "q_geo_6a66d50e-5d0",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:50,000 and answer the following questions(a) On the map extract:(I) Print the letters shown in the bra"
   },
   {
     "id": "q_geo_6a9acb23-b9d",
@@ -19292,6 +20986,13 @@
     "stemPreview": "In the valley pattern shown, the lowest contour value is"
   },
   {
+    "id": "q_geo_82e93f00-072",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: attached map A missing (table data present)",
+    "stemPreview": "Use TABLE ll below and the attached map A for Nigeria to answer the questions that follow TABLE II: Volume of Rail Passenger Traffic Generat"
+  },
+  {
     "id": "q_geo_831e379f-580",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -19320,6 +21021,13 @@
     "stemPreview": "In the spur pattern shown, the land is highest"
   },
   {
+    "id": "q_geo_8552d903-943",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:100,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:100,000 and answer the following questions:(a) Draw an outline of the map using a scale of 1:300,000 O"
+  },
+  {
     "id": "q_geo_855a721c-ec5",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -19327,11 +21035,25 @@
     "stemPreview": "In the table, the country had a trade deficit in"
   },
   {
+    "id": "q_geo_8622f85c-9fa",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale 1:50,000 and answer the following questions(a) On the map(i) Write the letter in brackets over an example o"
+  },
+  {
     "id": "q_geo_87cfb7e6-67c",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to Station Q temperature data but no table or graph asset is present",
     "stemPreview": "The annual range of temperature at Station Q is"
+  },
+  {
+    "id": "q_geo_8b8df75f-fb5",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:50,000 and answer the following questions\n\n\r\n\r\n (a) On the map extract:\n\r\n(I) Print the letters shown "
   },
   {
     "id": "q_geo_8b958384-940",
@@ -19346,6 +21068,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a map symbol A950 north-east of IREWA but no map asset is present",
     "stemPreview": "The symbol <b>A950 </b>to the north-east of <b>IREWA </b>is"
+  },
+  {
+    "id": "q_geo_8d2056af-ff8",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: monthly temperature/rainfall statistics missing (only month headers)",
+    "stemPreview": "6. Use the statistics in the table below to answer the questions that follow:Months J F M A M J J A S O N D(a) Draw a Divergence Line Graph "
   },
   {
     "id": "q_geo_8f07a2a1-dc9",
@@ -19376,6 +21105,13 @@
     "stemPreview": "In the histogram shown, the modal class is"
   },
   {
+    "id": "q_geo_93a770ec-bae",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:100,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:100,000 and answer the following questions: (a) Draw an outline of the map on a scale of 1:300,000. On"
+  },
+  {
     "id": "q_geo_9631e1c9-f15",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -19395,6 +21131,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: references a diagram for the vertical interval but no diagram asset is present",
     "stemPreview": "If the horizontal distance from A to B on the diagram is 2 km, the average gradient between them is"
+  },
+  {
+    "id": "q_geo_99b11552-458",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:50,000, and answer the following questions:(a) (i) In your answer book, enlarge the square marked ABCD"
   },
   {
     "id": "q_geo_99c082a1-7bb",
@@ -19432,6 +21175,13 @@
     "stemPreview": "The temperature (<sup style='font-size: smaller;'>o</sup>C) and rainfall (mm) data above are true of"
   },
   {
+    "id": "q_geo_a02dc36d-69f",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract provided on a scale of 1:50,000and answers the questions that follow \n\n\r\n\r\n (a) draw an outline of the mapped area to "
+  },
+  {
     "id": "q_geo_a109dda5-281",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -19444,6 +21194,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a temperature graph and its values but no graph asset is present",
     "stemPreview": "The temperature graph shows that the annual range of temperature is"
+  },
+  {
+    "id": "q_geo_a4974b54-064",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:100,000 map extract missing",
+    "stemPreview": "Study the map extract provided on a scale of I 100,000 and answer the questions that follow. (Attach the topographical map extract to this a"
   },
   {
     "id": "q_geo_a609010c-461",
@@ -19467,11 +21224,32 @@
     "stemPreview": "The highest point in the area depicted on the map is just above"
   },
   {
+    "id": "q_geo_a9e731e1-2ec",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: appended climatic data table missing (soil-profile parts intact)",
+    "stemPreview": "(a) With the aid of a well-labelled diagram, describe a typical soil profile\n\n\r\n\r\n (b) Highlight the importance of soil Use the climatic dat"
+  },
+  {
     "id": "q_geo_ae4da637-128",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
     "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question below\n\nThe southeastern part of the map area is ____________"
+  },
+  {
+    "id": "q_geo_aed006a7-0cc",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: rainfall/temperature data table blank/missing",
+    "stemPreview": "Use the rainfall and temperature data below to answer the questions that follow temperature(°C) Rainfall (mm)\n\n\r\n\r\n (a) Draw a combined rain"
+  },
+  {
+    "id": "q_geo_b2115a2f-2ee",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: referenced map showing industrial zones missing",
+    "stemPreview": "(a) Name one cottage industry and o manufacturing industry in any one of the zones shown on your map\n\n\r\n\r\n (b) Account for the location of e"
   },
   {
     "id": "q_geo_b22c2d5c-1bb",
@@ -19486,6 +21264,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Economics: GDP definition",
     "stemPreview": "Which of the following best defines 'gross domestic product' (GDP)?"
+  },
+  {
+    "id": "q_geo_b3639da4-9e3",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:50,000 and attempt the following questions :(a)(i) In your answer booklet draw to one third, the origi"
   },
   {
     "id": "q_geo_b3d7df2a-ffd",
@@ -19579,6 +21364,13 @@
     "stemPreview": "The total annual rainfall of Station Y is"
   },
   {
+    "id": "q_geo_c62d7861-6cf",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale 1:50,000 and answer the following questions\n\n\r\n\r\n (a) On the map\n\r\n(i) Write the letter in brackets over an"
+  },
+  {
     "id": "q_geo_c700c26d-9ee",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -19598,6 +21390,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to Hom and Asa and mapped forest resources but no map asset is present",
     "stemPreview": "The commodity that can best be transported from Hom to Asa based on the forest resources and the mode of transportation is"
+  },
+  {
+    "id": "q_geo_cd8b1256-d7a",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:50,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale of 1:50,000 and answer the following questions:\n\n\r\n\r\n (a) Draw an outline of the area to a scale of 1:150,0"
   },
   {
     "id": "q_geo_ceac3f45-a14",
@@ -19633,6 +21432,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a bar chart and its values but no chart asset is present",
     "stemPreview": "In the bar chart, India and China together have about"
+  },
+  {
+    "id": "q_geo_d581007a-a60",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: 1:100,000 map extract missing",
+    "stemPreview": "Study the map extract on a scale 1:100,000 and answer the following questions:(a) Draw an outline of the area to a scale of 1:300,000.(b) On"
   },
   {
     "id": "q_geo_d70910e9-245",
@@ -19684,6 +21490,13 @@
     "stemPreview": "In the pie chart, the angle of the sector for organic matter is"
   },
   {
+    "id": "q_geo_e1678531-915",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: appended climatic data table missing (soil-profile parts intact)",
+    "stemPreview": "(a) With the aid of a well-labelled diagram, describe a typical soil profile(b) Highlight the importance of soil Use the climatic data in th"
+  },
+  {
     "id": "q_geo_e183a319-9bb",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -19731,6 +21544,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a rainfall chart and its values but no chart asset is present",
     "stemPreview": "The total rainfall for April and May on the chart is"
+  },
+  {
+    "id": "q_geo_eb801199-9da",
+    "currentSubjectCode": "GEO",
+    "paperType": "PRACTICAL",
+    "wrongSubject": "BROKEN: 1:100,000 map extract missing",
+    "stemPreview": "Study the map extract provided on a scale of I 100,000 and answer the questions that follow. (Attach the topographical map extract to this a"
   },
   {
     "id": "q_geo_ef60cd1b-e77",
@@ -19808,6 +21628,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Economics: definition of demand",
     "stemPreview": "Which of these describes buyers' willingness and ability to buy, which helps guide what businesses produce?"
+  },
+  {
+    "id": "q_geo_fdc06356-6ab",
+    "currentSubjectCode": "GEO",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: monthly temperature/rainfall statistics missing (only month headers)",
+    "stemPreview": "6. Use the statistics in the table below to answer the questions that follow:\n\n\r\n\r\n \r\n \r\n \r\n Months \r\n J \r\n F \r\n M \r\n A \r\n M \r\n J \r\n J \r\n A "
   },
   {
     "id": "q_geo_feffe71f-2f2",
@@ -21259,6 +23086,13 @@
     "stemPreview": "Twenty prophets were mentioned in the Qur&#39;an."
   },
   {
+    "id": "q_irs_93ec28a8-784",
+    "currentSubjectCode": "IRS",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem contains only Hadith text, no question/instruction",
+    "stemPreview": "Innal- Halala bayyinun wa innal- Harama bayyinun, wabaynahuma umurun mushtabihat la ya lamuhunna kathirun mina- Nas."
+  },
+  {
     "id": "q_irs_a329a794-37b",
     "currentSubjectCode": "IRS",
     "paperType": "OBJ",
@@ -22568,6 +24402,13 @@
     "stemPreview": "A retailer's cost and selling price for a bag of rice are N10,000 and N14,000 respectively."
   },
   {
+    "id": "q_mkt_4ca6d924-b8c",
+    "currentSubjectCode": "MKT",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem refers to \"the advert in Figure 1\" but no asset or passage is present",
+    "stemPreview": "Use the advert in Figure 1 below to answer the following questions\n\n\r\n\r\n \n\n\r\n\r\n a. List six items that would be found on the package of the "
+  },
+  {
     "id": "q_mkt_7f7ef92a-3d3",
     "currentSubjectCode": "MKT",
     "paperType": "OBJ",
@@ -22699,6 +24540,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem incomplete/ambiguous",
     "stemPreview": "The formula Q = 1.5 + 0.5n gives the cost Q(in Naira)of feeding n people one additional person"
+  },
+  {
+    "id": "q_mth_09ec1914-f4c",
+    "currentSubjectCode": "MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing circle tangent diagram (assets=0)",
+    "stemPreview": "In the diagram, $\\overline{RT}$ and $\\overline{RT}$ are tangent to the circle with centre O. < TUS = 68 °, < SRT = x, and < UTO = y. Find th"
   },
   {
     "id": "q_mth_0a3a2379-ab7",
@@ -23268,6 +25116,13 @@
     "stemPreview": "From the graph determine the roots of the equation y = 2x<sup style='font-size: smaller;'>2</sup> + x - 6"
   },
   {
+    "id": "q_mth_36bb922c-794",
+    "currentSubjectCode": "MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: part (b) diagram missing (assets=0)",
+    "stemPreview": "The force of attraction F, between two bodies, varies directly as the product of their masses, $m_1$ and m$_2$ and inversely as the square o"
+  },
+  {
     "id": "q_mth_38c66942-574",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
@@ -23378,6 +25233,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a diagram of triangle POR that is not present",
     "stemPreview": "The triangle POR is"
+  },
+  {
+    "id": "q_mth_405e56cb-927",
+    "currentSubjectCode": "MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: missing circle tangent diagram (assets=0)",
+    "stemPreview": "(a)\n\n\r\n\r\n \n\n\r\n\r\n In the diagram. $\\over{Rs}$ and $\\over{RT}$ are tangent to the circle with centre O, < TUS = 68$^o$, < SRT = x and < UTO = "
   },
   {
     "id": "q_mth_408472f3-c92",
@@ -24423,6 +26285,13 @@
     "stemPreview": "The figure above is a pie chart which represents the expenditure of a family in a year. If the total income of the family was Le 10,800,000."
   },
   {
+    "id": "q_mth_96aa0a1c-6dd",
+    "currentSubjectCode": "MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem refers to a diagram of isosceles triangle PQR with unknowns x and y but no diagram, asset, or passage is present",
+    "stemPreview": "In the diagram. PQR is an isosceles triangle. If the perimeter of the triangle is 28 cm, find the:\n\n\r\n\r\n a. values of x and y;\n\n\r\n\r\n b. leng"
+  },
+  {
     "id": "q_mth_96ef3cab-f27",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
@@ -25256,6 +27125,13 @@
     "stemPreview": "<img src='https://www.schoolngr.com/eattachments/2a40eb2e607acdcdff4c76f7ffd4fd991080b75f' width='300'/>\nIn this fiqure, PQ = PR = PS and SR"
   },
   {
+    "id": "q_mth_d571d6cc-225",
+    "currentSubjectCode": "MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem refers to a circle diagram (O, angle ACB, angle CBE) but no diagram, asset, or passage is present",
+    "stemPreview": "(a) If logo a = 1.3010 and log$_{10}$b - 1.4771. find the value of ab\n\n\r\n\r\n \n\n\r\n\r\n (b)\n\n\r\n\r\n \n\r\n\n\r\nIn the diagram. O is the centre of the ci"
+  },
+  {
     "id": "q_mth_d6108987-1fc",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
@@ -25501,6 +27377,13 @@
     "stemPreview": "The line graph shows noon temperatures for five days. On how many days was the temperature above $29^\\circ$C?"
   },
   {
+    "id": "q_mth_ec07f887-f76",
+    "currentSubjectCode": "MTH",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem refers to a circle diagram (O, |PQ|=|QR|, angle PSR) but no diagram, asset, or passage is present",
+    "stemPreview": "a. Find the range of values of x which satisfy the following inequalities simultaneously: 5 - x > 1 and 9 + x $\\geq$ 8\n\n\r\n\r\n \n\n\r\n\r\n In the d"
+  },
+  {
     "id": "q_mth_ec170df4-b3d",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
@@ -25730,6 +27613,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to transistor diagrams that are not present",
     "stemPreview": "Which of the following diagrams represents correctly an n-p-n transistor? i. ii. iii."
+  },
+  {
+    "id": "q_phy_04898577-d05",
+    "currentSubjectCode": "PHY",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem refers to an energy-level figure in part (d)(ii) but no asset or passage is present",
+    "stemPreview": "(a) Write Einstein&#39;s photoelectric equation and identh: each component of the equation.\n\n\r\n\r\n (b) For a photocell, star; one factor each"
   },
   {
     "id": "q_phy_0491511b-ef6",
@@ -26976,6 +28866,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a previous question that is not present",
     "stemPreview": "In the question above, the energy stored is"
+  },
+  {
+    "id": "q_phy_c2184715-f6c",
+    "currentSubjectCode": "PHY",
+    "paperType": "THEORY",
+    "wrongSubject": "BROKEN: stem refers to an illustrated rectangular glass prism diagram in part (c) but no asset or passage is present",
+    "stemPreview": "(a) On which day would sound wave travel faster: on a hot or cold day? Explain.\n\n\r\n\r\n (b) Why are megaphones shaped like funnels?\n\n\r\n\r\n (c) "
   },
   {
     "id": "q_phy_c285b893-a5b",
