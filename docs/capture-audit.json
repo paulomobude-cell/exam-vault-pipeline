@@ -1,16 +1,16 @@
 {
-  "auditedAt": "2026-12-31T15:28:00.546Z",
-  "totalCanonicalQuestions": 1392708,
-  "captureVerified": 1376139,
-  "missingDiagram": 2591,
+  "auditedAt": "2026-12-31T15:45:09.792Z",
+  "totalCanonicalQuestions": 1393076,
+  "captureVerified": 1376504,
+  "missingDiagram": 2594,
   "missingPassage": 521,
   "ocrCorrupted": 12646,
   "incompleteOptions": 811,
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "total": 402698,
-      "captureVerified": 401160,
+      "total": 402786,
+      "captureVerified": 401248,
       "missingDiagram": 40,
       "missingPassage": 446,
       "ocrCorrupted": 626,
@@ -18,8 +18,8 @@
     },
     {
       "subjectCode": "BIO",
-      "total": 264618,
-      "captureVerified": 264104,
+      "total": 264633,
+      "captureVerified": 264119,
       "missingDiagram": 348,
       "missingPassage": 5,
       "ocrCorrupted": 17,
@@ -27,9 +27,9 @@
     },
     {
       "subjectCode": "MTH",
-      "total": 176236,
-      "captureVerified": 170681,
-      "missingDiagram": 489,
+      "total": 176330,
+      "captureVerified": 170774,
+      "missingDiagram": 490,
       "missingPassage": 1,
       "ocrCorrupted": 4901,
       "incompleteOptions": 164
@@ -45,8 +45,8 @@
     },
     {
       "subjectCode": "CHM",
-      "total": 75860,
-      "captureVerified": 75566,
+      "total": 75916,
+      "captureVerified": 75622,
       "missingDiagram": 153,
       "missingPassage": 1,
       "ocrCorrupted": 129,
@@ -54,8 +54,8 @@
     },
     {
       "subjectCode": "PHY",
-      "total": 60479,
-      "captureVerified": 59896,
+      "total": 60551,
+      "captureVerified": 59968,
       "missingDiagram": 534,
       "missingPassage": 0,
       "ocrCorrupted": 40,
@@ -63,8 +63,8 @@
     },
     {
       "subjectCode": "GOV",
-      "total": 45140,
-      "captureVerified": 43060,
+      "total": 45150,
+      "captureVerified": 43070,
       "missingDiagram": 3,
       "missingPassage": 2,
       "ocrCorrupted": 2075,
@@ -81,9 +81,9 @@
     },
     {
       "subjectCode": "ECO",
-      "total": 27106,
-      "captureVerified": 26519,
-      "missingDiagram": 167,
+      "total": 27139,
+      "captureVerified": 26550,
+      "missingDiagram": 169,
       "missingPassage": 0,
       "ocrCorrupted": 416,
       "incompleteOptions": 4

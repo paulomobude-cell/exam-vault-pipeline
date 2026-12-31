@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-31T15:28:16.226Z",
+  "updatedAt": "2026-12-31T15:45:25.786Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
-    "canonicalQuestions": 1392708,
-    "withAnswerKey": 1033755,
-    "keyConflicts": 24311,
+    "canonicalQuestions": 1393076,
+    "withAnswerKey": 1034123,
+    "keyConflicts": 24458,
     "missingKey": 358953,
-    "totalAppearances": 1975222,
-    "deduplicatedClonesSaved": 582514,
+    "totalAppearances": 1976229,
+    "deduplicatedClonesSaved": 583153,
     "passages": 173772,
     "diagramAssets": 9570,
     "sqlBatchFiles": 375
   },
   "byExamBody": {
-    "JAMB": 498504,
+    "JAMB": 499511,
     "WAEC": 182900,
     "NECO": 35948,
     "POST_UTME": 1748,
@@ -40,24 +40,24 @@
   "bySubject": [
     {
       "subjectCode": "ENG",
-      "canonical": 402698,
-      "withAnswerKey": 228793,
+      "canonical": 402786,
+      "withAnswerKey": 228881,
       "keyConflicts": 0,
-      "appearances": 506849
+      "appearances": 507078
     },
     {
       "subjectCode": "BIO",
-      "canonical": 264618,
-      "withAnswerKey": 185631,
+      "canonical": 264633,
+      "withAnswerKey": 185646,
       "keyConflicts": 0,
-      "appearances": 323254
+      "appearances": 323324
     },
     {
       "subjectCode": "MTH",
-      "canonical": 176236,
-      "withAnswerKey": 154567,
+      "canonical": 176330,
+      "withAnswerKey": 154661,
       "keyConflicts": 0,
-      "appearances": 221328
+      "appearances": 221428
     },
     {
       "subjectCode": "ISC",
@@ -68,38 +68,38 @@
     },
     {
       "subjectCode": "CHM",
-      "canonical": 75860,
-      "withAnswerKey": 50837,
+      "canonical": 75916,
+      "withAnswerKey": 50893,
       "keyConflicts": 0,
-      "appearances": 106508
+      "appearances": 106588
     },
     {
       "subjectCode": "PHY",
-      "canonical": 60479,
-      "withAnswerKey": 37733,
+      "canonical": 60551,
+      "withAnswerKey": 37805,
       "keyConflicts": 0,
-      "appearances": 88437
+      "appearances": 88557
     },
     {
       "subjectCode": "GOV",
-      "canonical": 45140,
-      "withAnswerKey": 42419,
+      "canonical": 45150,
+      "withAnswerKey": 42429,
       "keyConflicts": 0,
-      "appearances": 85581
+      "appearances": 85731
     },
     {
       "subjectCode": "ECO",
-      "canonical": 27106,
-      "withAnswerKey": 25200,
+      "canonical": 27139,
+      "withAnswerKey": 25233,
       "keyConflicts": 0,
-      "appearances": 60607
+      "appearances": 60721
     },
     {
       "subjectCode": "CRS",
       "canonical": 21937,
       "withAnswerKey": 20275,
       "keyConflicts": 0,
-      "appearances": 57562
+      "appearances": 57650
     },
     {
       "subjectCode": "GEO",
@@ -120,7 +120,7 @@
       "canonical": 19727,
       "withAnswerKey": 17694,
       "keyConflicts": 0,
-      "appearances": 40519
+      "appearances": 40575
     },
     {
       "subjectCode": "SOC",
@@ -1024,9 +1024,9 @@
       "gapStrikes": 0,
       "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
       "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T15:10:16.015Z",
-      "updatedAt": "2026-12-31T07:10:16.015Z"
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2026-12-31T23:44:17.986Z",
+      "updatedAt": "2026-12-31T15:44:17.986Z"
     },
     {
       "cursorKey": "wayback:myschool-eco",
@@ -1191,9 +1191,9 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "status": "blocked",
-      "consecutiveBlocks": 6,
-      "nextRetryAfter": "2026-12-31T15:11:33.823Z",
-      "updatedAt": "2026-12-31T07:11:33.823Z"
+      "consecutiveBlocks": 7,
+      "nextRetryAfter": "2026-12-31T23:44:26.174Z",
+      "updatedAt": "2026-12-31T15:44:26.174Z"
     },
     {
       "cursorKey": "wp-portal:classnotes:waec",
@@ -11095,9 +11095,9 @@
       "totalHarvested": 30,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 4,
-      "nextRetryAfter": "2026-12-31T15:22:59.040Z",
-      "updatedAt": "2026-12-31T07:22:59.040Z"
+      "consecutiveBlocks": 5,
+      "nextRetryAfter": "2026-12-31T23:43:51.501Z",
+      "updatedAt": "2026-12-31T15:43:51.501Z"
     },
     {
       "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/social-studies-2020.json",
@@ -11320,13 +11320,12 @@
       "source": "public-classroom",
       "subjectCode": "ACC",
       "examBody": "WAEC",
-      "nextPage": 13,
-      "totalHarvested": 60,
-      "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
-      "consecutiveBlocks": 4,
-      "nextRetryAfter": "2026-12-31T15:11:33.731Z",
-      "updatedAt": "2026-12-31T07:11:33.731Z"
+      "nextPage": 16,
+      "totalHarvested": 78,
+      "status": "completed",
+      "consecutiveBlocks": 0,
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T15:44:25.960Z"
     },
     {
       "cursorKey": "gh-code-search:jamb-examtype-json",
@@ -28841,26 +28840,26 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:43:08.726Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:biology:1984",
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:41:03.924Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:biology:1985",
@@ -29361,26 +29360,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:43:08.994Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:chemistry:1984",
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:41:05.396Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:chemistry:1985",
@@ -30284,26 +30283,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:43:09.253Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:crk:1984",
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:41:05.624Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:crk:1985",
@@ -30791,26 +30790,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:43:09.525Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:economics:1984",
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:41:06.506Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:economics:1985",
@@ -31324,13 +31323,13 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:43:11.050Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:english:1985",
@@ -32130,65 +32129,65 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:43:11.381Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:government:1981",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:43:10.761Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:government:1982",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:43:10.434Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:government:1983",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:43:09.824Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:government:1984",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:41:06.508Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:government:1985",
@@ -33781,26 +33780,26 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:43:10.214Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:physics:1984",
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 2,
+      "totalHarvested": 10,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:08.417Z"
+      "updatedAt": "2026-12-31T15:41:06.778Z"
     },
     {
       "cursorKey": "ngq:skolra:jamb:physics:1985",
@@ -40619,13 +40618,13 @@
       "source": "ng-qbanks",
       "subjectCode": "BIO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:42:07.196Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:chemistry:2026",
@@ -41165,26 +41164,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 41,
-      "totalHarvested": 40,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T15:24:23.660Z"
+      "updatedAt": "2026-12-31T15:41:05.391Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:chemistry:1983",
       "source": "ng-qbanks",
       "subjectCode": "CHM",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:42:07.791Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:commerce:2025",
@@ -42114,26 +42113,26 @@
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 33,
-      "totalHarvested": 32,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T15:24:23.956Z"
+      "updatedAt": "2026-12-31T15:40:57.442Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:crk:1983",
       "source": "ng-qbanks",
       "subjectCode": "CRS",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:42:19.474Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:economics:2025",
@@ -42595,26 +42594,26 @@
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 7,
-      "totalHarvested": 6,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T15:24:24.247Z"
+      "updatedAt": "2026-12-31T15:41:18.306Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:economics:1983",
       "source": "ng-qbanks",
       "subjectCode": "ECO",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:42:51.292Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:government:2026",
@@ -43089,26 +43088,26 @@
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:40:34.569Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:government:1983",
       "source": "ng-qbanks",
       "subjectCode": "GOV",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:43:08.375Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:literature-in-english:2025",
@@ -43609,26 +43608,26 @@
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 16,
+      "totalHarvested": 15,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:39:50.613Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:literature-in-english:1983",
       "source": "ng-qbanks",
       "subjectCode": "LIT",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 42,
+      "totalHarvested": 41,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:42:58.177Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:mathematics:2026",
@@ -44168,26 +44167,26 @@
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:40:33.366Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:mathematics:1983",
       "source": "ng-qbanks",
       "subjectCode": "MTH",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:43:17.691Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:physics:2025",
@@ -44714,26 +44713,26 @@
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:40:46.780Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:physics:1983",
       "source": "ng-qbanks",
       "subjectCode": "PHY",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 51,
+      "totalHarvested": 50,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:43:33.902Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:principle-of-accounts:2025",
@@ -45663,39 +45662,39 @@
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 82,
-      "totalHarvested": 81,
-      "status": "active",
+      "nextPage": 101,
+      "totalHarvested": 100,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T15:24:23.437Z"
+      "updatedAt": "2026-12-31T15:40:01.452Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:use-of-english:1984",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 101,
+      "totalHarvested": 100,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:41:50.140Z"
     },
     {
       "cursorKey": "ngq:dantops:jamb:use-of-english:1983",
       "source": "ng-qbanks",
       "subjectCode": "ENG",
       "examBody": "JAMB",
-      "nextPage": 1,
-      "totalHarvested": 0,
-      "status": "active",
+      "nextPage": 101,
+      "totalHarvested": 100,
+      "status": "completed",
       "consecutiveBlocks": 0,
       "nextRetryAfter": null,
       "zeroYieldPages": 0,
-      "updatedAt": "2026-12-31T09:03:09.866Z"
+      "updatedAt": "2026-12-31T15:43:50.937Z"
     },
     {
       "cursorKey": "ngq:dantops:waec:agricultural-science:2025",
@@ -55697,6 +55696,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52990989594_1",
+      "source": "all",
+      "itemsFetched": 1025,
+      "newCanonical": 368,
+      "clonesLinked": 639,
+      "keyConflicts": 157,
+      "status": "continuing",
+      "timestamp": "2026-12-31T15:45:09.806Z"
+    },
+    {
       "runId": "gh_52986626661_1",
       "source": "all",
       "itemsFetched": 3590,
@@ -55935,16 +55944,6 @@
       "keyConflicts": 0,
       "status": "standby_cooldown",
       "timestamp": "2026-12-31T06:02:24.114Z"
-    },
-    {
-      "runId": "gh_52910602893_1",
-      "source": "all",
-      "itemsFetched": 60,
-      "newCanonical": 0,
-      "clonesLinked": 60,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-31T05:54:47.092Z"
     }
   ]
 }

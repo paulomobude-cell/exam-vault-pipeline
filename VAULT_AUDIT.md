@@ -1,14 +1,14 @@
 # 🔎 Capture Completeness Audit (Answer-Key Agnostic)
 
-* **Audited At:** `2026-12-31T15:28:00.546Z`
+* **Audited At:** `2026-12-31T15:45:09.792Z`
 * **Policy:** Answer keys and explanations are **not** required. Questions are audited strictly on stem integrity, option completeness, OCR health, and attached diagram/passage presence.
 
 ## Summary
 | Metric | Count |
 | :--- | ---: |
-| **Total Canonical Questions** | **1,392,708** |
-| **Capture Verified (Self-Contained)** | **1,376,139** |
-| **Missing Diagram (needs WebP asset)** | 2,591 |
+| **Total Canonical Questions** | **1,393,076** |
+| **Capture Verified (Self-Contained)** | **1,376,504** |
+| **Missing Diagram (needs WebP asset)** | 2,594 |
 | **Missing Passage (needs context)** | 521 |
 | **OCR Corrupted** | 12,646 |
 | **Incomplete Options** | 811 |
@@ -16,15 +16,15 @@
 ## By Subject
 | Subject | Total | Capture Verified | Missing Diagram | Missing Passage | OCR Corrupted | Incomplete Options |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **ENG** | 402,698 | 401,160 | 40 | 446 | 626 | 426 |
-| **BIO** | 264,618 | 264,104 | 348 | 5 | 17 | 144 |
-| **MTH** | 176,236 | 170,681 | 489 | 1 | 4,901 | 164 |
+| **ENG** | 402,786 | 401,248 | 40 | 446 | 626 | 426 |
+| **BIO** | 264,633 | 264,119 | 348 | 5 | 17 | 144 |
+| **MTH** | 176,330 | 170,774 | 490 | 1 | 4,901 | 164 |
 | **ISC** | 105,343 | 101,857 | 181 | 2 | 3,285 | 18 |
-| **CHM** | 75,860 | 75,566 | 153 | 1 | 129 | 11 |
-| **PHY** | 60,479 | 59,896 | 534 | 0 | 40 | 9 |
-| **GOV** | 45,140 | 43,060 | 3 | 2 | 2,075 | 0 |
+| **CHM** | 75,916 | 75,622 | 153 | 1 | 129 | 11 |
+| **PHY** | 60,551 | 59,968 | 534 | 0 | 40 | 9 |
+| **GOV** | 45,150 | 43,070 | 3 | 2 | 2,075 | 0 |
 | **SOC** | 34,525 | 34,466 | 4 | 1 | 48 | 6 |
-| **ECO** | 27,106 | 26,519 | 167 | 0 | 416 | 4 |
+| **ECO** | 27,139 | 26,550 | 169 | 0 | 416 | 4 |
 | **CRS** | 21,937 | 21,935 | 2 | 0 | 0 | 0 |
 | **PHE** | 21,230 | 21,217 | 6 | 1 | 0 | 6 |
 | **COM** | 20,140 | 19,749 | 12 | 0 | 376 | 3 |
