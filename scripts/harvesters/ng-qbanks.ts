@@ -1408,6 +1408,24 @@ export async function harvestNgQbanks(
     await Promise.all(Array.from({ length: Math.min(concurrency, candidates.length) }, () => worker()));
   }
   await ingestChain;
+
+  // Any cursor left active on a host that was blocked mid-run (WAF, repeated
+  // timeouts) must carry its own retry-after, otherwise the relay keeps
+  // counting it as runnable and spins through zero-yield legs.
+  for (const c of cursorMap.values()) {
+    if (c.source !== SOURCE || c.status !== "active") continue;
+    const meta = parseStreamKey(c.cursorKey);
+    if (!meta) continue;
+    const host = siteHost(meta.site);
+    if (hostBlocked.has(host)) {
+      markCursorBlocked(c, `host blocked this run: ${host}`, breaker.isOpen(meta.url));
+      changedSinceSave++;
+    } else if (breaker.isOpen(meta.url)) {
+      markCursorBlocked(c, `host circuit open: ${host}`, true);
+      changedSinceSave++;
+    }
+  }
+
   await breaker.flush();
   await persistCursors();
 
