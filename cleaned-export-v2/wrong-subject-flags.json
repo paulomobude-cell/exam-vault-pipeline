@@ -3843,6 +3843,13 @@
     "stemPreview": "In the table, the population density of state P is"
   },
   {
+    "id": "q_geo_1b42d42a-e35",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question below\n\nThe most population means of transportation in the mapped area is _"
+  },
+  {
     "id": "q_geo_1bd2f70d-f86",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3890,6 +3897,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a sketch map and its scale but no map asset is present",
     "stemPreview": "On the sketch map, the straight-line distance from P to Q is 8 cm. The distance on the ground is"
+  },
+  {
+    "id": "q_geo_2e7c5714-5b4",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question below\n\nWhat is the approximate distance between the settlements of <b>Damb"
   },
   {
     "id": "q_geo_2fa43121-b55",
@@ -4018,6 +4032,13 @@
     "stemPreview": "The banking consolidation of 2005 required Nigerian banks to have a minimum capital base of"
   },
   {
+    "id": "q_geo_54903933-9c6",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question below\n\nThe bearing of <b>ILO </b>from <b>Hume </b>is about ____________"
+  },
+  {
     "id": "q_geo_553b894f-13c",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4039,6 +4060,13 @@
     "stemPreview": "Using the table, the population density of Kano in 2006 was about"
   },
   {
+    "id": "q_geo_5899ea00-58f",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
+    "stemPreview": "The **most **probable reason for the construction of the road from **IREWA **through **Sasi **to the plantation is"
+  },
+  {
     "id": "q_geo_58f85b2d-cc7",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4051,6 +4079,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Government: African Union replaced the OAU in 2002",
     "stemPreview": "The continental organisation of African states, which replaced the OAU in 2002, is"
+  },
+  {
+    "id": "q_geo_60f62994-761",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
+    "stemPreview": "The <b>most </b>probable reason for the construction of the road from <b>IREWA </b>through <b>Sasi </b>to the plantation is"
   },
   {
     "id": "q_geo_62bd9ce3-8a9",
@@ -4114,6 +4149,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to Diagram I and Diagram II but no diagram asset is present",
     "stemPreview": "Spring tides occur when the Sun, Earth and Moon are in the position shown in"
+  },
+  {
+    "id": "q_geo_7319dac4-e70",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question below\n\nThe direction of <b>DAMBO </b>from <b>Hume </b>is ____________-"
   },
   {
     "id": "q_geo_76cf34ff-709",
@@ -4270,6 +4312,13 @@
     "stemPreview": "Which climate does the graph represent?"
   },
   {
+    "id": "q_geo_9ebdc1b5-efe",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to temperature and rainfall data above but no data asset is present",
+    "stemPreview": "The temperature (<sup style='font-size: smaller;'>o</sup>C) and rainfall (mm) data above are true of"
+  },
+  {
     "id": "q_geo_a109dda5-281",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4289,6 +4338,20 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a population table and its values but no table asset is present",
     "stemPreview": "The table shows that Lagos, though small in area, has"
+  },
+  {
+    "id": "q_geo_a87a6601-bda",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the highest point on a map but no map asset is present",
+    "stemPreview": "The highest point in the area depicted on the map is just above"
+  },
+  {
+    "id": "q_geo_ae4da637-128",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question below\n\nThe southeastern part of the map area is ____________"
   },
   {
     "id": "q_geo_b22c2d5c-1bb",
@@ -4424,6 +4487,13 @@
     "stemPreview": "The true bearing, to the nearest degree of the highest peak in the mapped area from the center of the bridge across River Obe is?"
   },
   {
+    "id": "q_geo_da15a1f9-7f7",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question below\n\nThe distance between <b>DAMBO</b> and <b>Ogoh</b> as the crow flies"
+  },
+  {
     "id": "q_geo_dadb1a5b-3b4",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4529,6 +4599,13 @@
     "stemPreview": "In the pie chart, the angle for the secondary sector is"
   },
   {
+    "id": "q_geo_f283f6f9-b77",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the map of DAMBO DISTRICT but no map asset is present",
+    "stemPreview": "Study the map of DAMBO DISTRICT and use it to answer the question below\n\nLine A - B in the mapped area can be best described as"
+  },
+  {
     "id": "q_geo_f936a60c-839",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4555,6 +4632,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Economics: definition of demand",
     "stemPreview": "Which of these describes buyers' willingness and ability to buy, which helps guide what businesses produce?"
+  },
+  {
+    "id": "q_geo_feffe71f-2f2",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: population and area figures give 2,300 persons/km², none of the options",
+    "stemPreview": "If the population of an area is 690 million and the land area is 300 000 km<sup style='font-size: smaller;'>2</sup>,the population density i"
   },
   {
     "id": "q_geo_ff8aad1b-9fd",
