@@ -1,5 +1,44 @@
 [
   {
+    "timestamp": "2026-12-31T03:42:48.764Z",
+    "changes": [
+      "Quarantined 5 unproxied datacenter cursor(s) for 24h.",
+      "Unlocked 1 cooled-down cursor(s) & rotated UA to #0."
+    ],
+    "resultingConfig": {
+      "updatedAt": "2026-12-31T03:42:48.764Z",
+      "cleanRevision": "3.8.0-clean-diagrams-phy",
+      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
+      "continuousLoopEnabled": true,
+      "loopBreakSeconds": 60,
+      "idleBreakSeconds": 300,
+      "userAgentIndex": 0,
+      "requestDelayMs": 650,
+      "maxPagesPerAdapter": 60,
+      "forcePlaywrightAdapters": [
+        "assure",
+        "public-classroom"
+      ],
+      "adapterPriorityOrder": [
+        "inbox",
+        "github-datasets",
+        "public-classroom",
+        "huggingface-datasets",
+        "global-exams",
+        "smartest-ng",
+        "kuulchat-wassce",
+        "ghlearner-wassce",
+        "acadmate-ng",
+        "schoolngr",
+        "wp-portals",
+        "passnownow",
+        "myschoolgist",
+        "assure"
+      ],
+      "lastTuningAction": "Quarantined 5 unproxied datacenter cursor(s) for 24h. | Unlocked 1 cooled-down cursor(s) & rotated UA to #0."
+    }
+  },
+  {
     "timestamp": "2026-12-31T03:34:09.024Z",
     "changes": [
       "Hunted 8 positive-DOM proxies (0 card-verified myschool.ng WAF-piercers across proxyscrape-v4,monosans,geonode).",
@@ -3067,43 +3106,6 @@
         "assure"
       ],
       "lastTuningAction": "Healed 3 zero-harvest captive-200 web cursor(s) back to 'active' p.1."
-    }
-  },
-  {
-    "timestamp": "2026-12-29T16:27:42.350Z",
-    "changes": [
-      "Healed 2 zero-harvest captive-200 web cursor(s) back to 'active' p.1."
-    ],
-    "resultingConfig": {
-      "updatedAt": "2026-12-29T16:27:42.350Z",
-      "cleanRevision": "3.8.0-clean-diagrams-phy",
-      "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
-      "continuousLoopEnabled": true,
-      "loopBreakSeconds": 60,
-      "idleBreakSeconds": 300,
-      "userAgentIndex": 3,
-      "requestDelayMs": 650,
-      "maxPagesPerAdapter": 60,
-      "forcePlaywrightAdapters": [
-        "assure",
-        "public-classroom"
-      ],
-      "adapterPriorityOrder": [
-        "inbox",
-        "huggingface-datasets",
-        "smartest-ng",
-        "kuulchat-wassce",
-        "ghlearner-wassce",
-        "acadmate-ng",
-        "github-datasets",
-        "schoolngr",
-        "public-classroom",
-        "wp-portals",
-        "passnownow",
-        "myschoolgist",
-        "assure"
-      ],
-      "lastTuningAction": "Healed 2 zero-harvest captive-200 web cursor(s) back to 'active' p.1."
     }
   }
 ]
