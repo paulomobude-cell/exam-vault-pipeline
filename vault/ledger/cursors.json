@@ -9558,9 +9558,9 @@
     "gapStrikes": 0,
     "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T02:24:42.337Z",
-    "updatedAt": "2026-12-30T18:24:42.337Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T10:28:32.862Z",
+    "updatedAt": "2026-12-31T02:28:32.862Z"
   },
   {
     "cursorKey": "classroom-archive:neco:hausa",
@@ -11862,10 +11862,11 @@
     "examBody": "MULTI",
     "nextPage": 2,
     "totalHarvested": 20,
-    "status": "active",
-    "consecutiveBlocks": 0,
-    "nextRetryAfter": null,
-    "updatedAt": "2026-12-31T02:17:14.774Z"
+    "lastError": "code_search_http_429",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T02:58:10.395Z",
+    "updatedAt": "2026-12-31T02:28:10.395Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:catering-craft-practice",
@@ -12171,5 +12172,102 @@
     "consecutiveBlocks": 2,
     "nextRetryAfter": "2026-12-31T04:19:40.594Z",
     "updatedAt": "2026-12-31T02:19:40.594Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:christian-religious-knowledge-crk",
+    "source": "public-classroom",
+    "subjectCode": "CRS",
+    "examBody": "JAMB",
+    "nextPage": 21,
+    "totalHarvested": 102,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:29:24.175Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:agricultural-science",
+    "source": "public-classroom",
+    "subjectCode": "AGR",
+    "examBody": "JAMB",
+    "nextPage": 16,
+    "totalHarvested": 79,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:29:40.094Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:geography",
+    "source": "public-classroom",
+    "subjectCode": "GEO",
+    "examBody": "JAMB",
+    "nextPage": 16,
+    "totalHarvested": 80,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:30:03.321Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:civic-education",
+    "source": "public-classroom",
+    "subjectCode": "CIV",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:30:06.809Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:further-mathematics",
+    "source": "public-classroom",
+    "subjectCode": "FUR_MTH",
+    "examBody": "JAMB",
+    "nextPage": 1,
+    "totalHarvested": 0,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:30:10.624Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:islamic-religious-knowledge-irk",
+    "source": "public-classroom",
+    "subjectCode": "IRS",
+    "examBody": "JAMB",
+    "nextPage": 16,
+    "totalHarvested": 79,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:30:57.171Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:history",
+    "source": "public-classroom",
+    "subjectCode": "HIS",
+    "examBody": "JAMB",
+    "nextPage": 16,
+    "totalHarvested": 79,
+    "status": "completed",
+    "consecutiveBlocks": 0,
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T02:31:15.305Z"
+  },
+  {
+    "cursorKey": "classroom-archive:jamb-y2025:computer-studies",
+    "source": "public-classroom",
+    "subjectCode": "CSC",
+    "examBody": "JAMB",
+    "nextPage": 38,
+    "totalHarvested": 185,
+    "lastError": "myschool_api_waf_or_network_block",
+    "status": "blocked",
+    "consecutiveBlocks": 1,
+    "nextRetryAfter": "2026-12-31T03:02:47.439Z",
+    "updatedAt": "2026-12-31T02:32:47.439Z"
   }
 ]
