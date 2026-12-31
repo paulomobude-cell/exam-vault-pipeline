@@ -1664,6 +1664,32 @@
     "stemPreview": "Select the most accurate completion: The process of preserving food by removing moisture is _____."
   },
   {
+    "id": "q_eng_0493f815-0bf",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Biology: liver and glycogen storage",
+    "stemPreview": "The structure in the human body which stores glycogen is \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_0bd28010-d29",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Music: pop culture",
+    "stemPreview": "Who is regarded as the king of pop?"
+  },
+  {
     "id": "q_eng_0c091cf1-92d",
     "currentSubjectCode": "ENG",
     "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
@@ -1690,6 +1716,32 @@
     "stemPreview": "The cumulative frequency curve (Ogive) shows the distribution of waiting time of some customers at a filling station. *Use the curve to answ"
   },
   {
+    "id": "q_eng_1814a26b-aed",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Geography: planetary winds",
+    "stemPreview": "The Easterlies are winds which blow. \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_1ceb4b61-b45",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Physics: electrical conductors",
+    "stemPreview": "The following materials are conductors of electricity **except** \n\n \n \n \n \n \n \n Mark"
+  },
+  {
     "id": "q_eng_2810a6ec-448",
     "currentSubjectCode": "ENG",
     "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
@@ -1701,6 +1753,58 @@
     "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
     "note": "Mathematics: circle geometry",
     "stemPreview": "h,p> \n\n In the diagram, *O* is the centre of the circle. If the radius of the circle is 12 cm and ∠ *PQR* = 45°, calculate, correct to the *"
+  },
+  {
+    "id": "q_eng_348bcb0e-a29",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Chemistry: hydrocarbons",
+    "stemPreview": "An example of a saturated hydrocarbon is \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_38aedecb-e29",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Physics: reflection by plane mirror",
+    "stemPreview": "The image formed by a plane mirror is \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_3928214c-3b1",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Government: state monopoly of services",
+    "stemPreview": "The government maintains monopoly over certain services for:"
+  },
+  {
+    "id": "q_eng_4a51c641-c49",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Physics: relative density",
+    "stemPreview": "The relatives density of a subtance has no units because it is \n\n \n \n \n \n \n \n Mark"
   },
   {
     "id": "q_eng_52b731e3-eff",
@@ -1716,6 +1820,19 @@
     "stemPreview": "The bar chart represents the distribution of marks scored by students in a Mathematics test.\n\n *Use the chart to answer the question below*\n"
   },
   {
+    "id": "q_eng_74b6a441-24e",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Biology: blood vessels",
+    "stemPreview": "In which of the following blood vessel is the pressure **highest** \n\n \n \n \n \n \n \n Mark"
+  },
+  {
     "id": "q_eng_9924d126-2d5",
     "currentSubjectCode": "ENG",
     "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
@@ -1729,6 +1846,32 @@
     "stemPreview": "The bar chart represents the distribution of marks scored by students in a Mathematics test.\n\n *Use the chart to answer the question below*\n"
   },
   {
+    "id": "q_eng_9fd3435b-6f1",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Physics: thermometric liquids",
+    "stemPreview": "Ethanol may be preferred to mercury as a thermometric liquid because \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_aab123de-326",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Government: civil service",
+    "stemPreview": "The recruitment or appointment of the permanent secretary is one of the duties of:"
+  },
+  {
     "id": "q_eng_abdcd2b4-1f9",
     "currentSubjectCode": "ENG",
     "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
@@ -1740,6 +1883,84 @@
     "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
     "note": "Mathematics: statistics/ogive",
     "stemPreview": "The cumulative frequency curve (Ogive) shows the distribution of waiting time of some customers at a filling station. *Use the curve to answ"
+  },
+  {
+    "id": "q_eng_af5ffe74-b8d",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Agriculture: mulching",
+    "stemPreview": "One advantage of mulching is that it.\n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_e498e431-d6d",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Agriculture: crop classification",
+    "stemPreview": "Yam is classified as a \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_e605b6f9-15f",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Biology: social insects",
+    "stemPreview": "Honeybees have two characteristics similar to humans.&nbsp;"
+  },
+  {
+    "id": "q_eng_e98170b5-9b9",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Government: US legislature",
+    "stemPreview": "The parliament of the USA is called ____________"
+  },
+  {
+    "id": "q_eng_ea668783-bd0",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Government: Nigerian army ranks",
+    "stemPreview": "Which of the following is not a rank among the army officers in Nigeria?"
+  },
+  {
+    "id": "q_eng_eb809de8-872",
+    "currentSubjectCode": "ENG",
+    "targetSubjectId": "cmuygfeog0000zqrjn92b9g8s",
+    "targetSubjectName": "Use of English",
+    "targetSubjectSlug": "use-of-english",
+    "targetTopicId": "cmve6btsq00ed2qqac3ei8asu",
+    "targetTopicTitle": "Comprehension and Summary",
+    "targetSubTopicId": "cmve6btti00ep2qqa760o9dv5",
+    "targetSubTopicTitle": "Comprehension of the whole or part of each passage.",
+    "note": "Physics: thermal conductivity",
+    "stemPreview": "A property of a material that makes it a good conductor of heat is its \n\n \n \n \n \n \n \n Mark"
   },
   {
     "id": "q_fdn_0055513b-e7a",
@@ -4626,6 +4847,19 @@
     "targetSubTopicTitle": "Definition, characteristics, functions, structure, control and problems of the civil service.",
     "note": "Industrial Relations: US Wagner Act",
     "stemPreview": "Which listed country modelled its 1944 wartime collective-bargaining regulations on the US Wagner Act?"
+  },
+  {
+    "id": "q_gov_e1888dae-981",
+    "currentSubjectCode": "GOV",
+    "targetSubjectId": "cmve6bylo02mg2qqa4jnsdhhg",
+    "targetSubjectName": "Government",
+    "targetSubjectSlug": "government",
+    "targetTopicId": "cmve6bz2002sq2qqamuvfrwxo",
+    "targetTopicTitle": "Nigeria's Relations with African",
+    "targetSubTopicId": "cmve6bz2b02ss2qqabwpc7iec",
+    "targetSubTopicTitle": "Africa as the \"centre piece\" of Nigeria's foreign policy - guiding principles, implementation and implications",
+    "note": "General knowledge: African geography",
+    "stemPreview": "How many countries are in Africa?"
   },
   {
     "id": "q_his_025e90e6-4cb",

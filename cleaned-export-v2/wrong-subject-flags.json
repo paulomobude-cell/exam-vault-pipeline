@@ -1491,6 +1491,20 @@
     "stemPreview": "Select the most accurate completion: The process of preserving food by removing moisture is _____."
   },
   {
+    "id": "q_eng_0493f815-0bf",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: liver and glycogen storage",
+    "stemPreview": "The structure in the human body which stores glycogen is \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_0bd28010-d29",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Music: pop culture",
+    "stemPreview": "Who is regarded as the king of pop?"
+  },
+  {
     "id": "q_eng_0c091cf1-92d",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
@@ -1505,6 +1519,20 @@
     "stemPreview": "The cumulative frequency curve (Ogive) shows the distribution of waiting time of some customers at a filling station. *Use the curve to answ"
   },
   {
+    "id": "q_eng_1814a26b-aed",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Geography: planetary winds",
+    "stemPreview": "The Easterlies are winds which blow. \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_1ceb4b61-b45",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: electrical conductors",
+    "stemPreview": "The following materials are conductors of electricity **except** \n\n \n \n \n \n \n \n Mark"
+  },
+  {
     "id": "q_eng_2810a6ec-448",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
@@ -1512,11 +1540,46 @@
     "stemPreview": "h,p> \n\n In the diagram, *O* is the centre of the circle. If the radius of the circle is 12 cm and ∠ *PQR* = 45°, calculate, correct to the *"
   },
   {
+    "id": "q_eng_348bcb0e-a29",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Chemistry: hydrocarbons",
+    "stemPreview": "An example of a saturated hydrocarbon is \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_38aedecb-e29",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: reflection by plane mirror",
+    "stemPreview": "The image formed by a plane mirror is \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_3928214c-3b1",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Government: state monopoly of services",
+    "stemPreview": "The government maintains monopoly over certain services for:"
+  },
+  {
+    "id": "q_eng_4a51c641-c49",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: relative density",
+    "stemPreview": "The relatives density of a subtance has no units because it is \n\n \n \n \n \n \n \n Mark"
+  },
+  {
     "id": "q_eng_52b731e3-eff",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
     "wrongSubject": "Mathematics: statistics/bar chart",
     "stemPreview": "The bar chart represents the distribution of marks scored by students in a Mathematics test.\n\n *Use the chart to answer the question below*\n"
+  },
+  {
+    "id": "q_eng_74b6a441-24e",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: blood vessels",
+    "stemPreview": "In which of the following blood vessel is the pressure **highest** \n\n \n \n \n \n \n \n Mark"
   },
   {
     "id": "q_eng_9924d126-2d5",
@@ -1533,11 +1596,67 @@
     "stemPreview": "The recent policy of the Central Bank about introducing higher denominations of the Naira has NOT allayed our fears about inflation; it has "
   },
   {
+    "id": "q_eng_9fd3435b-6f1",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: thermometric liquids",
+    "stemPreview": "Ethanol may be preferred to mercury as a thermometric liquid because \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_aab123de-326",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Government: civil service",
+    "stemPreview": "The recruitment or appointment of the permanent secretary is one of the duties of:"
+  },
+  {
     "id": "q_eng_abdcd2b4-1f9",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
     "wrongSubject": "Mathematics: statistics/ogive",
     "stemPreview": "The cumulative frequency curve (Ogive) shows the distribution of waiting time of some customers at a filling station. *Use the curve to answ"
+  },
+  {
+    "id": "q_eng_af5ffe74-b8d",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Agriculture: mulching",
+    "stemPreview": "One advantage of mulching is that it.\n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_e498e431-d6d",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Agriculture: crop classification",
+    "stemPreview": "Yam is classified as a \n\n \n \n \n \n \n \n Mark"
+  },
+  {
+    "id": "q_eng_e605b6f9-15f",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: social insects",
+    "stemPreview": "Honeybees have two characteristics similar to humans.&nbsp;"
+  },
+  {
+    "id": "q_eng_e98170b5-9b9",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Government: US legislature",
+    "stemPreview": "The parliament of the USA is called ____________"
+  },
+  {
+    "id": "q_eng_ea668783-bd0",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Government: Nigerian army ranks",
+    "stemPreview": "Which of the following is not a rank among the army officers in Nigeria?"
+  },
+  {
+    "id": "q_eng_eb809de8-872",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: thermal conductivity",
+    "stemPreview": "A property of a material that makes it a good conductor of heat is its \n\n \n \n \n \n \n \n Mark"
   },
   {
     "id": "q_eng_f7ddc301-4ac",
@@ -3477,6 +3596,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Industrial Relations: US Wagner Act",
     "stemPreview": "Which listed country modelled its 1944 wartime collective-bargaining regulations on the US Wagner Act?"
+  },
+  {
+    "id": "q_gov_e1888dae-981",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "General knowledge: African geography",
+    "stemPreview": "How many countries are in Africa?"
   },
   {
     "id": "q_hau_00c26c51-b01",
