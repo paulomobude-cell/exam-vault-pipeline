@@ -65,7 +65,13 @@
    - Audit display caveat: helper/audit option strings can be capped near 80 chars; verify raw question JSON before flagging truncation. Re-checked non-issues include `q_chm_bf7b3d4d-195`, `q_gov_6a29eeb3-131`, `q_gov_4996fc0c-002`, `q_gov_3af97498-174`, `q_gov_3db2c3cf-ff3`, `q_gov_1873d6ed-97d`, `q_com_2285c32f-3d9`, `q_crs_2e3a964d-5d5`, `q_eco_5e439eac-093`, `q_eco_de43270c-d57`.
    - CRS source artifact: `CRS-batch-005/006` append stray `there`/`fully` to some options; 95 tail items affected (62 in part 4, 33 in part 5). The suffix is semantically neutral and items remain answerable, so keep labels and do not rewrite text. `q_crs_65a8d6f5-1ff` ("first Gospel") remains under the closest CRS topic because the snapshot has no general-Gospels node.
 
+10. **Deferred GEO chunk (first 100 unlabeled OBJ items)**: all 100 hand-labeled with explicit question IDs (`.labeling-work/decisions/w2-obj-GEO-000-099.tsv`), using existing GEO taxonomy precedents.
+   - 5 items marked `BROKEN: ...`: `q_geo_044b609c-607` (garbled temperature options, explanation contradicts verified key), `q_geo_6e51b7e9-d61` (assertion stem with no explicit question and mismatched explanation), `q_geo_d70910e9-245` (missing River Obe map), `q_geo_92b7f965-a01` (population-density arithmetic inconsistent with all options), `q_geo_41aa22fd-031` (missing contour map).
+   - 1 true rehome: `q_geo_b65001ed-e99` (GDP definition) -> Economics `T11/S11.01`, note `Economics: GDP definition`.
+   - Clear-answer generated-template items were kept as normal labels (matching accepted-template precedent); the GEO backlog remains 5,992 unlabeled OBJ items.
+
 ## Post-audit snapshot state (2026-12-31)
 
-- Labels: 42,448 total (42,351 OBJ + 97 theory); remaining 119,095 OBJ + 7,647 theory.
-- Flags: 945 total = 399 `BROKEN: ...` + 546 non-BROKEN; `rehome-log.json` has 546 entries = `crossSubjectRehomed` 546.
+- Labels: 42,548 total (42,451 OBJ + 97 theory); remaining 118,995 OBJ + 7,647 theory.
+- Flags: 951 total = 404 `BROKEN: ...` + 547 non-BROKEN; `rehome-log.json` has 547 entries = `crossSubjectRehomed` 547.
+- Deferred GEO chunk labeled: 100 OBJ items added to `GEO-part-1.jsonl`; GEO backlog remaining 5,992.

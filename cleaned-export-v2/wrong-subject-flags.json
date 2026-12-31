@@ -3724,6 +3724,13 @@
     "stemPreview": "Given that r = (10 N , 200&ordm;) and n = (16 N , 020&ordm;), find (3r - 2n)."
   },
   {
+    "id": "q_geo_044b609c-607",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled numeric options and explanation contradicts verified answer",
+    "stemPreview": "If the temperature at sea level in a particular place is 200C, place 3500m above sea level in the same area will have a temperature of"
+  },
+  {
     "id": "q_geo_11a09147-3ac",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3745,6 +3752,13 @@
     "stemPreview": "Study the map of the Jada district and use it to answer this question"
   },
   {
+    "id": "q_geo_41aa22fd-031",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: references contour map shown but no map asset is present",
+    "stemPreview": "In the contour map shown, if a road is to be built from the foot to the summit with the least gradient, it should"
+  },
+  {
     "id": "q_geo_553b894f-13c",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3759,11 +3773,25 @@
     "stemPreview": "The table above shows the temperature and rainfall distribution of station Z. Study and use it to answer questions 11 to 13."
   },
   {
+    "id": "q_geo_6e51b7e9-d61",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is an assertion with no explicit question and explanation does not match the options",
+    "stemPreview": "Sunrise and sunset are not proofs that the Earth is spherical in shape, as they can be observed on other celestial bodies as well."
+  },
+  {
     "id": "q_geo_804bad0a-1ac",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "Government: derivation principle in revenue allocation",
     "stemPreview": "The principle by which oil-producing states receive at least 13% of revenue from their resources is called"
+  },
+  {
+    "id": "q_geo_92b7f965-a01",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: population and area figures give 2,300 persons/km², none of the options",
+    "stemPreview": "If the population of an area is 690 million and the land area is 300 000 km 2 ,the population density is approximately?"
   },
   {
     "id": "q_geo_a109dda5-281",
@@ -3773,11 +3801,25 @@
     "stemPreview": "The record of all a country's transactions with the rest of the world, including services and capital, is called"
   },
   {
+    "id": "q_geo_b65001ed-e99",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "Economics: GDP definition",
+    "stemPreview": "The geographical term for the total market value of all goods and services produced within a country over a specific period is"
+  },
+  {
     "id": "q_geo_bb4dc897-f12",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: truncated stem omits the actual question",
     "stemPreview": "Study the map of Jada districts and use it to answer this question"
+  },
+  {
+    "id": "q_geo_d70910e9-245",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: references mapped area and River Obe but no map asset is present",
+    "stemPreview": "The true bearing, to the nearest degree of the highest peak in the mapped area from the center of the bridge across River Obe is?"
   },
   {
     "id": "q_geo_dd532367-a69",

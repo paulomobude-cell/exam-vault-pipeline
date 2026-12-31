@@ -4823,6 +4823,19 @@
     "stemPreview": "The record of all a country's transactions with the rest of the world, including services and capital, is called"
   },
   {
+    "id": "q_geo_b65001ed-e99",
+    "currentSubjectCode": "GEO",
+    "targetSubjectId": "cmve6bxhw025x2qqax0d9k7i7",
+    "targetSubjectName": "Economics",
+    "targetSubjectSlug": "economics",
+    "targetTopicId": "cmve6bxoo028r2qqaid97hdxs",
+    "targetTopicTitle": "National Income",
+    "targetSubTopicId": "cmve6bxov028t2qqa6yvyomn6",
+    "targetSubTopicTitle": "The Concepts of GNP, GDP, NI, NNP",
+    "note": "Economics: GDP definition",
+    "stemPreview": "The geographical term for the total market value of all goods and services produced within a country over a specific period is"
+  },
+  {
     "id": "q_geo_dd532367-a69",
     "currentSubjectCode": "GEO",
     "targetSubjectId": "cmve6bylo02mg2qqa4jnsdhhg",
