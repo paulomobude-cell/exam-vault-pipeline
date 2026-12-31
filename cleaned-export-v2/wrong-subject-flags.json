@@ -1799,6 +1799,13 @@
     "stemPreview": "The bar chart represents the distribution of marks scored by students in a Mathematics test.\n\n *Use the chart to answer the question below*\n"
   },
   {
+    "id": "q_eng_56d56785-dd8",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to festivals attended by students but no passage or asset is present",
+    "stemPreview": "Which of the following festivals have the students attended? \n\n\r\n\r\n i. Calabar Carnival\n\n\r\n\r\n ii. Osun Oshogbo Festival\n\n\r\n\r\n iii. Argungu F"
+  },
+  {
     "id": "q_eng_74b6a441-24e",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
