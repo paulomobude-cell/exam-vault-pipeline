@@ -2534,3 +2534,8 @@
 {"canonicalId":"q_yor_4c987588-e86","exactHash":"ef7fcdfe88d53a1bea28bfe632dae79e","simhashHex":"716f8828dedc6fa4","numericSig":"N:[]|NEG:[]","tokens":["ni_tum","tum_aj","aj_ni","ni_gb","gb_ni","ni_ran","ran_ni"],"answerKey":"C"}
 {"canonicalId":"q_yor_dbfd8ab5-9e5","exactHash":"0f8868a9d1cd3c31e56020339a78c867","simhashHex":"e444613622e45642","numericSig":"N:[]|NEG:[]","tokens":["ni_aljgb","aljgb_fn","fn_awak"],"answerKey":"C"}
 {"canonicalId":"q_yor_3f036c43-de9","exactHash":"e48af3175dac0946630a9fb26ea01076","simhashHex":"04010144d01a491d","numericSig":"N:[]|NEG:[]","tokens":["kl_wo","wo_ni","ni_yk","yk_mu"],"answerKey":"C"}
+{"canonicalId":"q_yor_a88a4626-6e8","exactHash":"e732536d5dda91a2f956b0afa5227344","simhashHex":"036daa3594cc15b2","numericSig":"N:[]|NEG:[]","tokens":["ni_logun","logun_lk","lk_ni"],"answerKey":"B"}
+{"canonicalId":"q_yor_5acaef57-186","exactHash":"4036384e1aee4199a27ccfb7b7253c42","simhashHex":"0e5c05111c24c00c","numericSig":"N:[]|NEG:[]","tokens":["nk_lb","lb_rn","rn_kkiri","kkiri_lti"],"answerKey":"E"}
+{"canonicalId":"q_yor_7046c1d6-97e","exactHash":"88062b1d0bbcd23a027e042e7ff58cc4","simhashHex":"08b35507b559a7ae","numericSig":"N:[]|NEG:[]","tokens":["nk","da","______"],"answerKey":"D"}
+{"canonicalId":"q_yor_a2350b67-17b","exactHash":"a3432f66b6c114b622a0073a2729c7b9","simhashHex":"241b2152102b8306","numericSig":"N:[]|NEG:[]","tokens":["nk_fi","fi_hu","hu_ir","ir_ni"],"answerKey":"B"}
+{"canonicalId":"q_yor_b70885f1-f45","exactHash":"f5f2ebe5cfead07365d2c658d4ca970b","simhashHex":"1441044041028144","numericSig":"N:[]|NEG:[]","tokens":["kl_yk","yk_mu","mu_jl","jl_ni"],"answerKey":"B"}
