@@ -6472,7 +6472,7 @@
 {"id": "q_acc_bbd82ba4-986", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byj502lb2qqacirbi78q", "subTopicId": "cmve6byjt02lf2qqasru4buz4", "wrongSubject": null}
 {"id": "q_acc_4f63178d-b34", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byih02kx2qqaip2sm6ox", "subTopicId": "cmve6byio02kz2qqa39fqc5tk", "wrongSubject": null}
 {"id": "q_acc_f20fb462-dac", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6by9q02hd2qqa40ilnrjk", "wrongSubject": null}
-{"id": "q_acc_60105427-c65", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byd902ip2qqagwoxvdyj", "subTopicId": "cmve6bydj02it2qqahlh5fci4", "wrongSubject": "BROKEN: inventory purchase data needed for periodic weighted average is not provided"}
+{"id": "q_acc_60105427-c65", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byd902ip2qqagwoxvdyj", "subTopicId": "cmve6bydj02it2qqahlh5fci4", "wrongSubject": null}
 {"id": "q_acc_78a2f6cd-1aa", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byax02hx2qqauy2e68lz", "subTopicId": "cmve6bybk02i32qqabry4friw", "wrongSubject": null}
 {"id": "q_acc_ff5b2d6a-18f", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6by9k02hb2qqagqcmvuck", "wrongSubject": null}
 {"id": "q_acc_ab89c058-e70", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6by9t02hf2qqaw4qe4371", "wrongSubject": null}
@@ -6558,7 +6558,7 @@
 {"id": "q_acc_000adf01-e1b", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byfe02jr2qqapxorf5lq", "subTopicId": "cmve6byfr02jt2qqaj1j4wjsf", "wrongSubject": null}
 {"id": "q_acc_6c34a58d-7a8", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byg302k12qqapgp04k6y", "subTopicId": "cmve6byga02k52qqaq1ukcwaq", "wrongSubject": null}
 {"id": "q_acc_1cad8d48-c28", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6bygk02kb2qqaryiyg19y", "subTopicId": "cmve6byhe02kj2qqaa8yrwjph", "wrongSubject": null}
-{"id": "q_acc_a5209a41-95c", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byes02jh2qqac0klc10p", "subTopicId": "cmve6byfc02jp2qqa9lu18v37", "wrongSubject": "BROKEN: refers to a table above that is not present"}
+{"id": "q_acc_a5209a41-95c", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byes02jh2qqac0klc10p", "subTopicId": "cmve6byfc02jp2qqa9lu18v37", "wrongSubject": null}
 {"id": "q_acc_c8397906-b47", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by8m02gt2qqa75bxihnl", "subTopicId": "cmve6by8t02gv2qqa6hznynob", "wrongSubject": null}
 {"id": "q_acc_ba732717-8f5", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6bybr02i52qqakuq3axl8", "subTopicId": "cmve6bycd02id2qqa72btpd33", "wrongSubject": null}
 {"id": "q_acc_bc8f929e-294", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byci02ih2qqarwxwn2py", "subTopicId": "cmve6byd502in2qqa7gjxav5j", "wrongSubject": null}
@@ -6868,7 +6868,7 @@
 {"id": "q_acc_3ca78a68-404", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by8m02gt2qqa75bxihnl", "subTopicId": "cmve6by8x02gx2qqaj3yyp65o", "wrongSubject": null}
 {"id": "q_acc_b6405c36-ff1", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byci02ih2qqarwxwn2py", "subTopicId": "cmve6byd502in2qqa7gjxav5j", "wrongSubject": "BROKEN: machine cost and depreciation data needed to compute net book value are not provided"}
 {"id": "q_acc_159477b2-b87", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byj502lb2qqacirbi78q", "subTopicId": "cmve6byk102ll2qqam76wz00s", "wrongSubject": null}
-{"id": "q_acc_ce35ff25-3df", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byd902ip2qqagwoxvdyj", "subTopicId": "cmve6bydj02it2qqahlh5fci4", "wrongSubject": "BROKEN: stock purchase data needed for periodic simple average is not provided"}
+{"id": "q_acc_ce35ff25-3df", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byd902ip2qqagwoxvdyj", "subTopicId": "cmve6bydj02it2qqahlh5fci4", "wrongSubject": null}
 {"id": "q_acc_c5a55c6e-5c8", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byci02ih2qqarwxwn2py", "subTopicId": "cmve6byco02ij2qqak06tsyue", "wrongSubject": null}
 {"id": "q_acc_aa83a6fc-267", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by8m02gt2qqa75bxihnl", "subTopicId": "cmve6by9302h12qqab47bqsqh", "wrongSubject": null}
 {"id": "q_acc_a63914bf-022", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byih02kx2qqaip2sm6ox", "subTopicId": "cmve6byit02l32qqasz570zr6", "wrongSubject": null}
@@ -7443,7 +7443,7 @@
 {"id": "q_acc_c30218cb-1be", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6by9k02hb2qqagqcmvuck", "wrongSubject": null}
 {"id": "q_acc_0b91e29d-8c7", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6by9k02hb2qqagqcmvuck", "wrongSubject": null}
 {"id": "q_acc_8f16d217-a31", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6by9k02hb2qqagqcmvuck", "wrongSubject": null}
-{"id": "q_acc_a45d6147-eb2", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byes02jh2qqac0klc10p", "subTopicId": "cmve6byfc02jp2qqa9lu18v37", "wrongSubject": "BROKEN: refers to raw material stock data that is not present"}
+{"id": "q_acc_a45d6147-eb2", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byes02jh2qqac0klc10p", "subTopicId": "cmve6byfc02jp2qqa9lu18v37", "wrongSubject": null}
 {"id": "q_acc_33bc5831-850", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6by9v02hh2qqa6mop5lks", "wrongSubject": null}
 {"id": "q_acc_7b0da324-be6", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byax02hx2qqauy2e68lz", "subTopicId": "cmve6bybk02i32qqabry4friw", "wrongSubject": null}
 {"id": "q_acc_3490dbc2-b70", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byci02ih2qqarwxwn2py", "subTopicId": "cmve6byco02ij2qqak06tsyue", "wrongSubject": null}
@@ -7460,7 +7460,7 @@
 {"id": "q_acc_d75470fd-8b5", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byj502lb2qqacirbi78q", "subTopicId": "cmve6byjt02lf2qqasru4buz4", "wrongSubject": null}
 {"id": "q_acc_6924e4a6-224", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6by9k02hb2qqagqcmvuck", "wrongSubject": null}
 {"id": "q_acc_9c585ee0-e67", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byj502lb2qqacirbi78q", "subTopicId": "cmve6byjz02lj2qqalz6pey6p", "wrongSubject": null}
-{"id": "q_acc_ab08459e-0a5", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6by9v02hh2qqa6mop5lks", "wrongSubject": "BROKEN: no trial balance data provided"}
+{"id": "q_acc_ab08459e-0a5", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6by9v02hh2qqa6mop5lks", "wrongSubject": null}
 {"id": "q_acc_d46f0cc4-fdb", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byci02ih2qqarwxwn2py", "subTopicId": "cmve6byco02ij2qqak06tsyue", "wrongSubject": null}
 {"id": "q_acc_5cb74fc3-855", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byci02ih2qqarwxwn2py", "subTopicId": "cmve6byd502in2qqa7gjxav5j", "wrongSubject": null}
 {"id": "q_acc_b47155b3-c5e", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byci02ih2qqarwxwn2py", "subTopicId": "cmve6bycz02il2qqavy9q22b9", "wrongSubject": null}
@@ -7528,8 +7528,8 @@
 {"id": "q_acc_580fdaee-04c", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by8m02gt2qqa75bxihnl", "subTopicId": "cmve6by9302h12qqab47bqsqh", "wrongSubject": null}
 {"id": "q_acc_9bd77a62-eda", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by8m02gt2qqa75bxihnl", "subTopicId": "cmve6by9302h12qqab47bqsqh", "wrongSubject": null}
 {"id": "q_acc_6e2fde83-e1b", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6bya402hl2qqan0tdv6vt", "wrongSubject": null}
-{"id": "q_acc_7f608b98-b5c", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byci02ih2qqarwxwn2py", "subTopicId": "cmve6bycz02il2qqavy9q22b9", "wrongSubject": "BROKEN: no financial data provided to compute net current assets"}
-{"id": "q_acc_df537601-2b1", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6bye302j52qqad41bqu81", "subTopicId": "cmve6byed02jb2qqacctce8nw", "wrongSubject": "BROKEN: no financial data provided to compute opening capital"}
+{"id": "q_acc_7f608b98-b5c", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byci02ih2qqarwxwn2py", "subTopicId": "cmve6bycz02il2qqavy9q22b9", "wrongSubject": null}
+{"id": "q_acc_df537601-2b1", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6bye302j52qqad41bqu81", "subTopicId": "cmve6byed02jb2qqacctce8nw", "wrongSubject": null}
 {"id": "q_acc_37e5377c-ced", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byj502lb2qqacirbi78q", "subTopicId": "cmve6byjw02lh2qqah0wyoh8i", "wrongSubject": "BROKEN: no financial data provided to compute shareholders' fund"}
 {"id": "q_acc_beaf4f37-0b0", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byfe02jr2qqapxorf5lq", "subTopicId": "cmve6byfw02jx2qqarnlwctsw", "wrongSubject": "BROKEN: no financial data provided to compute the surplus"}
 {"id": "q_acc_444e4d4a-8e9", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byci02ih2qqarwxwn2py", "subTopicId": "cmve6byco02ij2qqak06tsyue", "wrongSubject": "BROKEN: refers to data that is not present"}
@@ -7573,7 +7573,7 @@
 {"id": "q_acc_7bff9c3e-55a", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byci02ih2qqarwxwn2py", "subTopicId": "cmve6byco02ij2qqak06tsyue", "wrongSubject": null}
 {"id": "q_acc_b173b576-e83", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by9d02h72qqayfdwvmg5", "subTopicId": "cmve6by9t02hf2qqaw4qe4371", "wrongSubject": null}
 {"id": "q_acc_7afe5241-f74", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6by8m02gt2qqa75bxihnl", "subTopicId": "cmve6by9302h12qqab47bqsqh", "wrongSubject": null}
-{"id": "q_acc_6c376ab2-786", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byax02hx2qqauy2e68lz", "subTopicId": "cmve6bybb02hz2qqay60r4r5q", "wrongSubject": "BROKEN: no cash book data provided to compute cash balance"}
+{"id": "q_acc_6c376ab2-786", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6bye302j52qqad41bqu81", "subTopicId": "cmve6byed02jb2qqacctce8nw", "wrongSubject": null}
 {"id": "q_acc_ab4c5b79-f47", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6bykw02m52qqa0wrj8w2z", "subTopicId": "cmve6byl802m72qqaqu9os06o", "wrongSubject": null}
 {"id": "q_acc_6910e158-e30", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byfe02jr2qqapxorf5lq", "subTopicId": "cmve6byfw02jx2qqarnlwctsw", "wrongSubject": null}
 {"id": "q_acc_94f332fd-305", "subjectId": "cmve6by8j02gr2qqaduwly9gs", "topicId": "cmve6byhr02kn2qqaivtylq0x", "subTopicId": "cmve6byhz02kp2qqaj3cnp7t9", "wrongSubject": null}

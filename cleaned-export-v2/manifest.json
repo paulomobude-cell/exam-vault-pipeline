@@ -15,13 +15,13 @@
     "passagesLinked": 318,
     "missingPassageRefs": 0,
     "quarantinedInvalid": 354,
-    "withAssets": 2604,
+    "withAssets": 2617,
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
     "manuallyLabeledObj": 161446,
     "remainingToLabelObj": 0,
-    "wrongSubjectFlags": 4730,
+    "wrongSubjectFlags": 4718,
     "manuallyLabeledTheoryPractical": 7744,
     "remainingToLabelTheoryPractical": 0,
     "manuallyLabeledTotal": 169190,
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T11:08:13.998249+00:00"
+  "updatedAt": "2026-12-31T11:39:15.630931+00:00"
 }

@@ -1260,13 +1260,6 @@
     "stemPreview": "The amount of capital expenditure for 1995 was"
   },
   {
-    "id": "q_acc_60105427-c65",
-    "currentSubjectCode": "ACC",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: inventory purchase data needed for periodic weighted average is not provided",
-    "stemPreview": "Calculate the price per unit of closing stock using the periodic weighted method."
-  },
-  {
     "id": "q_acc_606ac3f3-a5a",
     "currentSubjectCode": "ACC",
     "paperType": "OBJ",
@@ -1405,13 +1398,6 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a wages account that is not present",
     "stemPreview": "Using the wages account shown, the total wages for the quarter is"
-  },
-  {
-    "id": "q_acc_6c376ab2-786",
-    "currentSubjectCode": "ACC",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: no cash book data provided to compute cash balance",
-    "stemPreview": "What is the cash balance?"
   },
   {
     "id": "q_acc_6c4e8f3e-1c9",
@@ -1671,13 +1657,6 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: materials/inventory data needed to compute cost of materials available is not provided",
     "stemPreview": "What is the cost of materials available for use during the period?"
-  },
-  {
-    "id": "q_acc_7f608b98-b5c",
-    "currentSubjectCode": "ACC",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: no financial data provided to compute net current assets",
-    "stemPreview": "Determine the net current assets."
   },
   {
     "id": "q_acc_7f7d7297-1e0",
@@ -2142,13 +2121,6 @@
     "stemPreview": "In the case above, the insurance expense for the year (with no opening prepayment) is"
   },
   {
-    "id": "q_acc_a45d6147-eb2",
-    "currentSubjectCode": "ACC",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: refers to raw material stock data that is not present",
-    "stemPreview": "What is the closing stock of raw material?"
-  },
-  {
     "id": "q_acc_a46f162f-8b8",
     "currentSubjectCode": "ACC",
     "paperType": "OBJ",
@@ -2161,13 +2133,6 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to information that is not present",
     "stemPreview": "Use the following information to answer the questions below"
-  },
-  {
-    "id": "q_acc_a5209a41-95c",
-    "currentSubjectCode": "ACC",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: refers to a table above that is not present",
-    "stemPreview": "What is the closing stock of raw material with reference to the table above?"
   },
   {
     "id": "q_acc_a539584b-cea",
@@ -2245,13 +2210,6 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to Chika's account that is not present",
     "stemPreview": "Using Chika's account shown, the total debits are"
-  },
-  {
-    "id": "q_acc_ab08459e-0a5",
-    "currentSubjectCode": "ACC",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: no trial balance data provided",
-    "stemPreview": "Determine the total of the trial balance."
   },
   {
     "id": "q_acc_abe06871-380",
@@ -2751,13 +2709,6 @@
     "stemPreview": "If the scrap value is now N15, 000, what will be the yearly depreciation using straight line method?"
   },
   {
-    "id": "q_acc_ce35ff25-3df",
-    "currentSubjectCode": "ACC",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: stock purchase data needed for periodic simple average is not provided",
-    "stemPreview": "Using the periodic simple average method, the cost per unit is"
-  },
-  {
     "id": "q_acc_ce5f8608-d87",
     "currentSubjectCode": "ACC",
     "paperType": "OBJ",
@@ -2952,13 +2903,6 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a stock record table that is not present",
     "stemPreview": "Using the stock record shown and LIFO (perpetual), the cost of the 150 units issued on Jan 15 is"
-  },
-  {
-    "id": "q_acc_df537601-2b1",
-    "currentSubjectCode": "ACC",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: no financial data provided to compute opening capital",
-    "stemPreview": "What is the capital at the start?"
   },
   {
     "id": "q_acc_e0de4b94-94d",
@@ -5549,13 +5493,6 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a graph that is not present",
     "stemPreview": "From the graph, the number of moults shown is"
-  },
-  {
-    "id": "q_bio_8c62dfdf-e2c",
-    "currentSubjectCode": "BIO",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: refers to a labelled diagram of a flower that is not present",
-    "stemPreview": "The flower of plants belongs to the part labelled"
   },
   {
     "id": "q_bio_8c782fdf-4a3",
@@ -10948,13 +10885,6 @@
     "stemPreview": "The best method to preserve food at home is"
   },
   {
-    "id": "q_eco_641669cc-25c",
-    "currentSubjectCode": "ECO",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: refers to a table that is not present",
-    "stemPreview": "Use the table above to answer this question.\nThe table shows the wage distribution of workers.\nWhat is the median wage?"
-  },
-  {
     "id": "q_eco_64e21eea-c04",
     "currentSubjectCode": "ECO",
     "paperType": "OBJ",
@@ -11401,13 +11331,6 @@
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: sodium/mineral function in nutrition was in ECO.",
     "stemPreview": "The primary function of sodium in the body is:"
-  },
-  {
-    "id": "q_eco_872f21df-1b4",
-    "currentSubjectCode": "ECO",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: refers to a table that is not present",
-    "stemPreview": "The table above gives the various levels of output (Q) and its corresponding total cost (TC) and total revenue (TR) for a firm.\nWhich output"
   },
   {
     "id": "q_eco_87fa933f-8e1",
@@ -12241,13 +12164,6 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to missing production table/data",
     "stemPreview": "The marginal product at the fifth variable factor is"
-  },
-  {
-    "id": "q_eco_cd1bdf3b-044",
-    "currentSubjectCode": "ECO",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: refers to a table that is not present",
-    "stemPreview": "Use the table above to answer this question.\nThe table shows the wage distribution of workers.\nCalculate the mean wage."
   },
   {
     "id": "q_eco_cd2d2fc0-64a",
