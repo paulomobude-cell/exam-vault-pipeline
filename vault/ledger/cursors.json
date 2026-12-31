@@ -457,9 +457,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T06:42:27.084Z",
-    "updatedAt": "2026-12-31T04:42:27.084Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T15:14:17.498Z",
+    "updatedAt": "2026-12-31T07:14:17.498Z"
   },
   {
     "cursorKey": "assure:neco",
@@ -469,9 +469,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T06:42:57.707Z",
-    "updatedAt": "2026-12-31T04:42:57.707Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T15:14:54.577Z",
+    "updatedAt": "2026-12-31T07:14:54.577Z"
   },
   {
     "cursorKey": "assure:jamb",
@@ -553,9 +553,9 @@
     "nextPage": 2,
     "totalHarvested": 0,
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T06:40:05.006Z",
-    "updatedAt": "2026-12-31T04:40:05.006Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T15:12:31.153Z",
+    "updatedAt": "2026-12-31T07:12:31.153Z"
   },
   {
     "cursorKey": "myschoolgist:jamb-questions",
@@ -565,9 +565,9 @@
     "nextPage": 2,
     "totalHarvested": 0,
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T06:40:51.744Z",
-    "updatedAt": "2026-12-31T04:40:51.744Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T15:12:53.125Z",
+    "updatedAt": "2026-12-31T07:12:53.125Z"
   },
   {
     "cursorKey": "myschoolgist:waec-questions",
@@ -577,9 +577,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T06:41:45.760Z",
-    "updatedAt": "2026-12-31T04:41:45.760Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T15:13:24.796Z",
+    "updatedAt": "2026-12-31T07:13:24.796Z"
   },
   {
     "cursorKey": "gh-tree:sam-oye-json:__ALL__",
@@ -720,11 +720,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
+    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T06:54:56.582Z",
-    "updatedAt": "2026-12-30T22:54:56.582Z"
+    "nextRetryAfter": "2026-12-31T07:40:16.015Z",
+    "updatedAt": "2026-12-31T07:10:16.023Z"
   },
   {
     "cursorKey": "wayback:myschool-mth",
@@ -752,9 +752,9 @@
     "gapStrikes": 0,
     "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
-    "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T06:39:37.804Z",
-    "updatedAt": "2026-12-31T04:39:37.804Z"
+    "consecutiveBlocks": 3,
+    "nextRetryAfter": "2026-12-31T15:10:16.015Z",
+    "updatedAt": "2026-12-31T07:10:16.015Z"
   },
   {
     "cursorKey": "wayback:myschool-eco",
@@ -919,9 +919,9 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "status": "blocked",
-    "consecutiveBlocks": 5,
-    "nextRetryAfter": "2026-12-31T07:07:28.880Z",
-    "updatedAt": "2026-12-30T23:07:28.880Z"
+    "consecutiveBlocks": 6,
+    "nextRetryAfter": "2026-12-31T15:11:33.823Z",
+    "updatedAt": "2026-12-31T07:11:33.823Z"
   },
   {
     "cursorKey": "wp-portal:classnotes:waec",
@@ -8339,9 +8339,9 @@
     "totalHarvested": 25,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T06:20:23.829Z",
-    "updatedAt": "2026-12-31T05:50:23.829Z"
+    "consecutiveBlocks": 2,
+    "nextRetryAfter": "2026-12-31T09:09:52.912Z",
+    "updatedAt": "2026-12-31T07:09:52.912Z"
   },
   {
     "cursorKey": "gh-search:Kuino19/waec-cbt:data/past-questions/civic-education.json",
@@ -9542,10 +9542,10 @@
     "nextPage": 4,
     "totalHarvested": 2,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T07:03:42.076Z",
-    "updatedAt": "2026-12-30T23:03:42.076Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T07:09:03.375Z"
   },
   {
     "cursorKey": "wayback:myschool-phy",
@@ -10398,11 +10398,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "cdx_http_503",
+    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T06:41:15.452Z",
-    "updatedAt": "2026-12-31T05:40:40.758Z"
+    "nextRetryAfter": "2026-12-31T07:40:16.015Z",
+    "updatedAt": "2026-12-31T07:10:16.023Z"
   },
   {
     "cursorKey": "classroom-archive:neco:agricultural-science",
@@ -10812,8 +10812,8 @@
     "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T06:20:46.795Z",
-    "updatedAt": "2026-12-31T05:50:46.801Z"
+    "nextRetryAfter": "2026-12-31T07:40:16.015Z",
+    "updatedAt": "2026-12-31T07:10:16.023Z"
   },
   {
     "cursorKey": "gh-code-search:wassce-question-options",
@@ -10823,10 +10823,10 @@
     "nextPage": 3,
     "totalHarvested": 30,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T06:09:52.890Z",
-    "updatedAt": "2026-12-30T22:09:52.890Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T07:09:03.375Z"
   },
   {
     "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/social-studies-2020.json",
@@ -11012,10 +11012,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T06:18:06.983Z",
-    "updatedAt": "2026-12-30T22:18:06.983Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T07:09:03.375Z"
   },
   {
     "cursorKey": "classroom-archive:waec-theory:commerce",
@@ -11038,24 +11038,24 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "replay_rate_limited",
+    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T06:26:22.708Z",
-    "updatedAt": "2026-12-30T22:26:22.708Z"
+    "nextRetryAfter": "2026-12-31T07:40:16.015Z",
+    "updatedAt": "2026-12-31T07:10:16.023Z"
   },
   {
     "cursorKey": "classroom-archive:waec-theory:accounts-principles-of-accounts",
     "source": "public-classroom",
     "subjectCode": "ACC",
     "examBody": "WAEC",
-    "nextPage": 11,
-    "totalHarvested": 50,
+    "nextPage": 13,
+    "totalHarvested": 60,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T06:39:04.102Z",
-    "updatedAt": "2026-12-30T22:39:04.102Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T15:11:33.731Z",
+    "updatedAt": "2026-12-31T07:11:33.731Z"
   },
   {
     "cursorKey": "gh-code-search:jamb-examtype-json",
@@ -11065,10 +11065,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T06:54:30.634Z",
-    "updatedAt": "2026-12-30T22:54:30.634Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T07:09:03.375Z"
   },
   {
     "cursorKey": "wayback:myschool-agr",
@@ -11079,11 +11079,11 @@
     "totalHarvested": 0,
     "zeroYieldPages": 0,
     "gapStrikes": 0,
-    "lastError": "replay_rate_limited",
+    "lastError": "wayback_paused:cdx_error:TimeoutError: The operation was aborted due to timeout",
     "status": "blocked",
     "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T06:36:58.352Z",
-    "updatedAt": "2026-12-30T22:36:58.352Z"
+    "nextRetryAfter": "2026-12-31T07:40:16.015Z",
+    "updatedAt": "2026-12-31T07:10:16.023Z"
   },
   {
     "cursorKey": "classroom-archive:waec-theory:christian-religious-knowledge-crk",
@@ -11886,10 +11886,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T07:02:11.578Z",
-    "updatedAt": "2026-12-31T05:02:11.579Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T07:09:03.375Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:marketing",
@@ -12102,10 +12102,10 @@
     "nextPage": 2,
     "totalHarvested": 2,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T06:31:55.094Z",
-    "updatedAt": "2026-12-31T06:01:55.094Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T07:09:03.375Z"
   },
   {
     "cursorKey": "classroom-archive:jamb-y2025:economics",
