@@ -1785,6 +1785,13 @@
     "stemPreview": "In the diagram, *O* is the centre of the circle *QRST*. ∠ *QRT* = 42° and ∠ *PQS* = 124°.\n\n *Use it to answer the question below*\n\n Find ∠ *"
   },
   {
+    "id": "q_eng_3c4a7b84-80d",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a passage but no passage or asset is present",
+    "stemPreview": "In the passage, the headmaster's decision to keep the school open despite opposition mainly suggests that he was"
+  },
+  {
     "id": "q_eng_4a51c641-c49",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
@@ -1797,6 +1804,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Mathematics: statistics/bar chart",
     "stemPreview": "The bar chart represents the distribution of marks scored by students in a Mathematics test.\n\n *Use the chart to answer the question below*\n"
+  },
+  {
+    "id": "q_eng_55010c87-7f3",
+    "currentSubjectCode": "ENG",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a passage but no passage or asset is present",
+    "stemPreview": "Read the passage above and answer this question. Which of the following statements can be inferred from the passage?"
   },
   {
     "id": "q_eng_56d56785-dd8",
@@ -1841,13 +1855,6 @@
     "stemPreview": "*Use the diagram to answer the question below*\n\n \n\n Find the value of *m*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
   },
   {
-    "id": "q_eng_92c3096d-e12",
-    "currentSubjectCode": "ENG",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: refers to a passage but no passage or asset is present",
-    "stemPreview": "**This question is based on Bolaji Abdullahi&#39;s Sweet Sixteen**\n\r\n\n\r\n\n\r\nHow old was Aliya in the Novel?"
-  },
-  {
     "id": "q_eng_941b50a0-4ed",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
@@ -1881,13 +1888,6 @@
     "paperType": "OBJ",
     "wrongSubject": "Mathematics: angle geometry (angles)",
     "stemPreview": "*Use the diagram to answer the question below*\n\n \n\n Find the value of *n*.\n\n \n \n \n \n \n \n Mark \n \n \n Solution"
-  },
-  {
-    "id": "q_eng_a3c29123-0d6",
-    "currentSubjectCode": "ENG",
-    "paperType": "OBJ",
-    "wrongSubject": "BROKEN: refers to a passage but no passage or asset is present",
-    "stemPreview": "Choose the option opposite in meaning to the word in brackets\nThe chairman's remarks were (offensive)."
   },
   {
     "id": "q_eng_aab123de-326",
