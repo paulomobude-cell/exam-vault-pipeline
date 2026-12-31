@@ -14,7 +14,7 @@ import { loadRuntimeConfigSync } from "./lib/http.js";
 import { buildAndWritePublicTelemetry } from "./3-build-telemetry.js";
 import { linkSamOyeDiagrams } from "./link-sam-oye-diagrams.js";
 
-export const TARGET_CLEAN_REVISION = "3.8.0-clean-diagrams-phy";
+export const TARGET_CLEAN_REVISION = "3.8.1-ngq-clean";
 
 const BANNED_SOURCE_PREFIXES = [
   "gh-tree:Rila-JAMB-CBT:",
@@ -66,6 +66,9 @@ export function isQuestionQualityValid(q: CanonicalQuestionRecord): boolean {
   const stem = (q.stemMd ?? "").trim();
   if (stem.length < 6) return false;
   if (/\*{2,}\s*incomplete\b/i.test(stem)) return false;
+  // Placeholder-only stems such as "*-73-*" (the real question was a shared
+  // passage we never captured) are not answerable standalone.
+  if (/^\*-\s*\d+\s*-\*$/.test(stem)) return false;
 
   const nonEmptyOpts = (q.options ?? []).filter((o) => (o.textMd ?? "").trim().length > 0);
   const ans = (q.verifiedAnswer ?? "").trim().toUpperCase();
@@ -77,6 +80,51 @@ export function isQuestionQualityValid(q: CanonicalQuestionRecord): boolean {
 
   q.options = nonEmptyOpts;
   return true;
+}
+
+/**
+ * Deterministic cleanup of authoring artefacts in the new Nigerian question-bank
+ * sources (ng-qbanks). Never changes the meaning of a question or invents an
+ * answer — it only removes duplicated answer lines, Word line-break "rn"
+ * remnants and skolra's "From the novel; ****" placeholder header.
+ */
+function cleanNgqArtifactText(value: string): string {
+  let t = value;
+  if (/^\s*(?:Answer|Correct\s+answer)\s*:/i.test(t)) {
+    t = t.replace(/^\s*(?:Answer|Correct\s+answer)\s*:\s*[A-E](?:\b|[\.\)])[\.\)\-:]?\s*/i, "");
+  }
+  t = t.replace(/\s+rn(?=[A-Z])/g, " ");
+  return t.trim();
+}
+
+export function normalizeNgqQuestion(q: CanonicalQuestionRecord): boolean {
+  let changed = false;
+  if (q.explanationMd) {
+    const cleaned = cleanNgqArtifactText(q.explanationMd);
+    if (cleaned !== q.explanationMd) {
+      q.explanationMd = cleaned;
+      changed = true;
+    }
+  }
+  if (q.stemMd) {
+    let s = q.stemMd;
+    if (/^\s*From the novel;\s*\*+\s*/i.test(s)) {
+      s = s.replace(/^\s*From the novel;\s*\*+\s*/i, "");
+      s = s.replace(/\n[ \t]*\n(?:[ \t]*\n)+/g, "\n\n");
+    }
+    s = cleanNgqArtifactText(s);
+    if (s !== q.stemMd) {
+      q.stemMd = s;
+      changed = true;
+    }
+  }
+  const cleanedOptions = (q.options ?? []).map((o) => {
+    const textMd = cleanNgqArtifactText(o.textMd ?? "");
+    if (textMd !== o.textMd) changed = true;
+    return textMd === o.textMd ? o : { ...o, textMd };
+  });
+  if (changed) q.options = cleanedOptions;
+  return changed;
 }
 
 /**
@@ -265,6 +313,9 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
   purgedFingerprints: number;
   diagramsLinked: number;
   sqlBatchesRebuilt: number;
+  ngqQuestionsCleaned: number;
+  ngqAnswersBackfilled: number;
+  refreshedFingerprints: number;
 }> {
   const cfg = loadRuntimeConfigSync();
   if (!options.force && cfg.cleanRevision === TARGET_CLEAN_REVISION) {
@@ -276,6 +327,9 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
       purgedFingerprints: 0,
       diagramsLinked: 0,
       sqlBatchesRebuilt: 0,
+      ngqQuestionsCleaned: 0,
+      ngqAnswersBackfilled: 0,
+      refreshedFingerprints: 0,
     };
   }
 
@@ -303,8 +357,13 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
     }
   }
 
-  // 3. Filter appearances against banned prefixes AND qualityPassingIds
+  // 3. Filter appearances against banned prefixes AND qualityPassingIds.
+  // Also remember which canonicals are referenced by the new Nigerian question
+  // banks (ngq:*) and the answer keys they printed, so we can clean artefacts
+  // and backfill keys that earlier dedupe matches left empty.
   const validCanonicalIds = new Set<string>();
+  const ngqCanonicalIds = new Set<string>();
+  const ngqPrintedAnswers = new Map<string, Set<string>>();
   const appDir = path.resolve("vault/appearances");
   if (fsSync.existsSync(appDir)) {
     for (const file of (await fs.readdir(appDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
@@ -324,6 +383,18 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
         const validQuality = qualityPassingIds.has(a.canonicalQuestionId);
         if (banned || !validSubj || !validQuality) return false;
         validCanonicalIds.add(a.canonicalQuestionId);
+        if ((a.sourceId ?? "").startsWith("ngq:")) {
+          ngqCanonicalIds.add(a.canonicalQuestionId);
+          const printed = (a.printedAnswer ?? "").trim().toUpperCase();
+          if (printed) {
+            let set = ngqPrintedAnswers.get(a.canonicalQuestionId);
+            if (!set) {
+              set = new Set<string>();
+              ngqPrintedAnswers.set(a.canonicalQuestionId, set);
+            }
+            set.add(printed);
+          }
+        }
         return true;
       });
 
@@ -334,7 +405,17 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
     }
   }
 
-  // 4. Write sanitized canonical questions
+  const answerBackfill = new Map<string, string>();
+  for (const [cid, set] of ngqPrintedAnswers) {
+    if (set.size !== 1) continue;
+    const only = Array.from(set)[0];
+    if (/^[A-E]$/.test(only)) answerBackfill.set(cid, only);
+  }
+
+  // 4. Write sanitized canonical questions (+ clean ngq artefacts, backfill keys)
+  let ngqQuestionsCleaned = 0;
+  let ngqAnswersBackfilled = 0;
+  const changedQuestionById = new Map<string, CanonicalQuestionRecord>();
   if (fsSync.existsSync(qDir)) {
     for (const file of (await fs.readdir(qDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
       const full = path.join(qDir, file);
@@ -347,15 +428,39 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
         continue;
       }
 
-      const kept = rows.filter((q) => isQuestionQualityValid(q) && validCanonicalIds.has(q.id));
+      const kept: CanonicalQuestionRecord[] = [];
+      let modifiedInFile = 0;
+      for (const q of rows) {
+        if (!isQuestionQualityValid(q) || !validCanonicalIds.has(q.id)) continue;
+        let modified = false;
+        if (ngqCanonicalIds.has(q.id) && normalizeNgqQuestion(q)) {
+          modified = true;
+          ngqQuestionsCleaned++;
+        }
+        if (!(q.verifiedAnswer ?? "").trim() && answerBackfill.has(q.id)) {
+          q.verifiedAnswer = answerBackfill.get(q.id)!;
+          q.keyStatus = "verified";
+          modified = true;
+          ngqAnswersBackfilled++;
+        }
+        if (modified) {
+          modifiedInFile++;
+          changedQuestionById.set(q.id, q);
+        }
+        kept.push(q);
+      }
       if (kept.length !== rows.length) {
         purgedQuestions += rows.length - kept.length;
+      }
+      if (kept.length !== rows.length || modifiedInFile > 0) {
         await writeJsonlOrDeleteIfEmpty(full, kept);
       }
     }
   }
 
-  // 5. Sync SimHash fingerprints 1-to-1 with surviving canonical questions
+  // 5. Sync SimHash fingerprints 1-to-1 with surviving canonical questions and
+  // refresh fingerprints for any cleaned/backfilled canonical record.
+  let refreshedFingerprints = 0;
   const fpDir = path.resolve("vault/fingerprints");
   if (fsSync.existsSync(fpDir)) {
     for (const file of (await fs.readdir(fpDir)).filter((f) => f.endsWith(".jsonl")).sort()) {
@@ -369,9 +474,31 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
         continue;
       }
 
-      const kept = rows.filter((fp) => validCanonicalIds.has(fp.canonicalId));
+      const kept: QuestionFingerprint[] = [];
+      let modifiedInFile = 0;
+      for (const fp of rows) {
+        if (!validCanonicalIds.has(fp.canonicalId)) continue;
+        const q = changedQuestionById.get(fp.canonicalId);
+        if (q) {
+          const fresh = buildFingerprint(fp.canonicalId, q.stemMd, q.options, q.verifiedAnswer ?? "");
+          if (
+            fresh.exactHash !== fp.exactHash ||
+            fresh.simhashHex !== fp.simhashHex ||
+            fresh.answerKey !== fp.answerKey ||
+            fresh.numericSig !== fp.numericSig
+          ) {
+            kept.push(fresh);
+            modifiedInFile++;
+            refreshedFingerprints++;
+            continue;
+          }
+        }
+        kept.push(fp);
+      }
       if (kept.length !== rows.length) {
         purgedFingerprints += rows.length - kept.length;
+      }
+      if (kept.length !== rows.length || modifiedInFile > 0) {
         await writeJsonlOrDeleteIfEmpty(full, kept);
       }
     }
@@ -397,7 +524,7 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
 
   cfg.cleanRevision = TARGET_CLEAN_REVISION;
   cfg.updatedAt = new Date().toISOString();
-  cfg.lastTuningAction = `Sanitized v3.8 (${rerouteStats.movedAppearances} BIO->PHY rerouted, -${purgedQuestions} blank-option/incomplete Qs, +${diagStats.questionsLinked} WebP diagrams linked, ${sqlBatchesRebuilt} SQL batches rebuilt).`;
+  cfg.lastTuningAction = `Sanitized ${TARGET_CLEAN_REVISION} (${rerouteStats.movedAppearances} BIO->PHY rerouted, -${purgedQuestions} invalid Qs, ${ngqQuestionsCleaned} ngq Qs cleaned, ${ngqAnswersBackfilled} answer keys backfilled, ${refreshedFingerprints} fingerprints refreshed, +${diagStats.questionsLinked} WebP diagrams linked, ${sqlBatchesRebuilt} SQL batches rebuilt).`;
   const cfgPath = path.resolve("vault/ledger/runtime-config.json");
   await fs.mkdir(path.dirname(cfgPath), { recursive: true });
   await fs.writeFile(cfgPath, JSON.stringify(cfg, null, 2) + "\n", "utf8");
@@ -407,7 +534,7 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
   }
 
   console.log(
-    `[CleanVault] Complete (${TARGET_CLEAN_REVISION}): rerouted ${rerouteStats.movedAppearances} BIO->PHY, purged ${purgedQuestions} broken Qs / ${purgedAppearances} appearances, linked ${diagStats.questionsLinked} WebP diagrams, rebuilt ${sqlBatchesRebuilt} SQL batches.`
+    `[CleanVault] Complete (${TARGET_CLEAN_REVISION}): rerouted ${rerouteStats.movedAppearances} BIO->PHY, purged ${purgedQuestions} broken Qs / ${purgedAppearances} appearances, cleaned ${ngqQuestionsCleaned} ngq Qs, backfilled ${ngqAnswersBackfilled} answer keys, refreshed ${refreshedFingerprints} fingerprints, linked ${diagStats.questionsLinked} WebP diagrams, rebuilt ${sqlBatchesRebuilt} SQL batches.`
   );
 
   return {
@@ -418,6 +545,9 @@ export async function ensureVaultSanitized(options: { force?: boolean; updateTel
     purgedFingerprints,
     diagramsLinked: diagStats.questionsLinked,
     sqlBatchesRebuilt,
+    ngqQuestionsCleaned,
+    ngqAnswersBackfilled,
+    refreshedFingerprints,
   };
 }
 

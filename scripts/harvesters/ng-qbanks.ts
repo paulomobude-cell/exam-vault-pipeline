@@ -548,6 +548,36 @@ function cleanText(value: string): string {
   return value.replace(/\s+/g, " ").trim();
 }
 
+/**
+ * Removes site-authoring artefacts that some Nigerian question banks embed in
+ * their explanations/stems:
+ *  - a duplicated "Answer: A." / "Correct answer: C" line (the real key is
+ *    already stored in answerKey),
+ *  - literal "rn" line-break remnants from Word exports ("death. rnThe ..."),
+ *  - skolra's "From the novel; ****" placeholder header.
+ */
+function cleanNgqText(value: string): string {
+  let t = value;
+  if (/^\s*(?:Answer|Correct\s+answer)\s*:/i.test(t)) {
+    t = t.replace(/^\s*(?:Answer|Correct\s+answer)\s*:\s*[A-E](?:\b|[\.\)])[\.\)\-:]?\s*/i, "");
+  }
+  t = t.replace(/\s+rn(?=[A-Z])/g, " ");
+  return t.trim();
+}
+
+function cleanSkolraStem(value: string): string {
+  let t = value;
+  if (/^\s*From the novel;\s*\*+\s*/i.test(t)) {
+    t = t.replace(/^\s*From the novel;\s*\*+\s*/i, "");
+    t = t.replace(/\n[ \t]*\n(?:[ \t]*\n)+/g, "\n\n");
+  }
+  return t.trim();
+}
+
+function isPlaceholderStem(stem: string): boolean {
+  return /^\s*\*-\s*\d+\s*-\*\s*$/.test(stem);
+}
+
 function cleanHtml($: cheerio.CheerioAPI, el: cheerio.Cheerio<any>): string {
   if (!el.length) return "";
   return cleanHtmlFragmentToMd(el.html() ?? el.text() ?? "");
@@ -744,7 +774,7 @@ export function extractVantelumQuestionsFromHtml(html: string, pageUrl: string):
 
     const explanationParts: string[] = [];
     $q.find(".explanation .expl-text").each((_, expEl) => {
-      const t = cleanHtml($, $(expEl));
+      const t = cleanNgqText(cleanHtml($, $(expEl)));
       if (t) explanationParts.push(t);
     });
     const explanationMd = explanationParts.length ? explanationParts.join("\n\n") : null;
@@ -800,7 +830,7 @@ export function extractSkolraQuestionsFromHtml(html: string, pageUrl: string): R
 
     const $stem = $q.find(".q-stem").first().clone();
     $stem.find(".q-n").remove();
-    const stemMd = cleanHtmlFragmentToMd($stem.html() ?? "");
+    const stemMd = cleanSkolraStem(cleanNgqText(cleanHtmlFragmentToMd($stem.html() ?? "")));
     if (stemMd.length < 5) return;
 
     const imageUrls: string[] = [];
@@ -909,8 +939,8 @@ export function extractDantopsQuestionFromHtml(html: string, questionUrl: string
   const $ = cheerio.load(html);
   replaceKatexWithTex($);
   const $h1 = $("h1").first();
-  const stemMd = cleanHtml($, $h1);
-  if (stemMd.length < 5) return null;
+  const stemMd = cleanNgqText(cleanHtml($, $h1));
+  if (stemMd.length < 5 || isPlaceholderStem(stemMd)) return null;
 
   const imageUrls: string[] = [];
   addImagesFromRoot($, $h1, questionUrl, imageUrls);
@@ -940,7 +970,7 @@ export function extractDantopsQuestionFromHtml(html: string, questionUrl: string
 
   const $exp = $(".dt-explanation").first().clone();
   $exp.find(".dt-answer, h2").remove();
-  const explanationMd = cleanHtmlFragmentToMd($exp.html() ?? "") || null;
+  const explanationMd = cleanNgqText(cleanHtmlFragmentToMd($exp.html() ?? "")) || null;
 
   return {
     sourceId: `ngq:dantops:${examRaw}:${subjectSlug}:${examYear}:q${questionNumber}`,
@@ -1014,10 +1044,10 @@ export function extractVarsityQuestionsFromHtml(html: string, pageUrl: string): 
     let explanationMd: string | null = null;
     if (marker >= 0) {
       const after = bodyHtml.slice(marker).replace(/<strong>[^<]*Explanation[^<]*<\/strong>/i, "");
-      const t = cleanHtmlFragmentToMd(after);
+      const t = cleanNgqText(cleanHtmlFragmentToMd(after));
       if (t) explanationMd = t;
     } else {
-      const t = cleanHtml($, ansBody);
+      const t = cleanNgqText(cleanHtml($, ansBody));
       if (t) explanationMd = t;
     }
 
