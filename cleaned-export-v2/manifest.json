@@ -19,14 +19,14 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 154679,
-    "remainingToLabelObj": 6767,
-    "wrongSubjectFlags": 4288,
+    "manuallyLabeledObj": 161446,
+    "remainingToLabelObj": 0,
+    "wrongSubjectFlags": 4713,
     "manuallyLabeledTheoryPractical": 7744,
     "remainingToLabelTheoryPractical": 0,
-    "manuallyLabeledTotal": 162423,
-    "remainingToLabelTotal": 6767,
-    "crossSubjectRehomed": 1909
+    "manuallyLabeledTotal": 169190,
+    "remainingToLabelTotal": 0,
+    "crossSubjectRehomed": 2183
   },
   "subjects": [
     {
@@ -239,12 +239,12 @@
         "batches/ECO-batch-004.json"
       ],
       "brokenQuarantined": 51,
-      "manuallyLabeledObj": 1100,
-      "remainingToLabelObj": 6767,
+      "manuallyLabeledObj": 7867,
+      "remainingToLabelObj": 0,
       "manuallyLabeledTheoryPractical": 103,
       "remainingToLabelTheoryPractical": 0,
-      "manuallyLabeledTotal": 1203,
-      "remainingToLabelTotal": 6767
+      "manuallyLabeledTotal": 7970,
+      "remainingToLabelTotal": 0
     },
     {
       "subjectCode": "ACC",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T10:19:13.005708+00:00"
+  "updatedAt": "2026-12-31T10:22:53.861580+00:00"
 }
