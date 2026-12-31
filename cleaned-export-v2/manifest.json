@@ -19,13 +19,13 @@
     "yearZero": 103518,
     "brokenQuarantined": 807,
     "fixedDuplicateExtraOptions": 73,
-    "manuallyLabeledObj": 32919,
-    "remainingToLabelObj": 128527,
-    "wrongSubjectFlags": 869,
+    "manuallyLabeledObj": 33069,
+    "remainingToLabelObj": 128377,
+    "wrongSubjectFlags": 875,
     "manuallyLabeledTheoryPractical": 97,
     "remainingToLabelTheoryPractical": 7647,
-    "manuallyLabeledTotal": 33016,
-    "remainingToLabelTotal": 136174,
+    "manuallyLabeledTotal": 33166,
+    "remainingToLabelTotal": 136024,
     "crossSubjectRehomed": 493
   },
   "subjects": [
@@ -96,12 +96,12 @@
         "batches/MTH-batch-009.json"
       ],
       "brokenQuarantined": 367,
-      "manuallyLabeledObj": 600,
-      "remainingToLabelObj": 15644,
+      "manuallyLabeledObj": 750,
+      "remainingToLabelObj": 15494,
       "manuallyLabeledTheoryPractical": 0,
       "remainingToLabelTheoryPractical": 759,
-      "manuallyLabeledTotal": 600,
-      "remainingToLabelTotal": 16403
+      "manuallyLabeledTotal": 750,
+      "remainingToLabelTotal": 16253
     },
     {
       "subjectCode": "CHM",
@@ -612,5 +612,5 @@
       "remainingToLabelTotal": 0
     }
   ],
-  "updatedAt": "2026-12-31T01:13:04.219947+00:00"
+  "updatedAt": "2026-12-31T01:13:37.559241+00:00"
 }

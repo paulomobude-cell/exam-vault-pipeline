@@ -5362,6 +5362,48 @@
     "stemPreview": "KPKC Ltd bought 60 packs of beverages at # 150 each and sold them at a 20% mark-up"
   },
   {
+    "id": "q_mth_51548647-c43",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem \"Find the matrix A\" missing the given matrix equation",
+    "stemPreview": "Find the matrix A"
+  },
+  {
+    "id": "q_mth_82a1a0fc-037",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem ends at \"recorded in the table below\" with no question asked and the table missing",
+    "stemPreview": "The ages of students in a small primary school were recorded in the table below."
+  },
+  {
+    "id": "q_mth_82ec72e0-230",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem ends at \"recorded below\" with no question asked and the table missing",
+    "stemPreview": "The goals scored by 40 football teams from three league divisions are recorded below"
+  },
+  {
+    "id": "q_mth_84212f89-7b9",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem stops after the propositions p and q; the statement to be expressed is missing",
+    "stemPreview": "Consider the statements: p it is hot, q: it is raining"
+  },
+  {
+    "id": "q_mth_8795ef03-570",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is only \"Simplify\" with the expression missing (no assets)",
+    "stemPreview": "Simplify"
+  },
+  {
+    "id": "q_mth_8d0b6dc7-7ee",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem \"Find the values of x for which\" missing the inequality",
+    "stemPreview": "Find the values of x for which"
+  },
+  {
     "id": "q_mus_8c5327ea-e82",
     "currentSubjectCode": "MUS",
     "paperType": "OBJ",
