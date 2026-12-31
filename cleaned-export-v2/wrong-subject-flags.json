@@ -3724,6 +3724,13 @@
     "stemPreview": "Given that r = (10 N , 200&ordm;) and n = (16 N , 020&ordm;), find (3r - 2n)."
   },
   {
+    "id": "q_geo_0026242f-8ab",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a relief feature A-B in the mapped area but no map asset is present",
+    "stemPreview": "The relief feature marked A - B in the mapped area can best be described as a"
+  },
+  {
     "id": "q_geo_0217c8bc-6ae",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3822,6 +3829,13 @@
     "stemPreview": "In the table, the state with the lowest population density is"
   },
   {
+    "id": "q_geo_17285a2a-09e",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the direction of Hom from Tiko on a map but no map asset is present",
+    "stemPreview": "What is the direction of Hom from Tiko?"
+  },
+  {
     "id": "q_geo_17cac73e-766",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -3869,6 +3883,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a levelling book and its values but no table asset is present",
     "stemPreview": "In the levelling book shown, the height of collimation is"
+  },
+  {
+    "id": "q_geo_1e21f79f-7d8",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a feature marked P in the mapped area but no map asset is present",
+    "stemPreview": "The feature marked P in the mapped area can best be described as a"
   },
   {
     "id": "q_geo_1f83f3f4-d47",
@@ -3983,11 +4004,32 @@
     "stemPreview": "In the contour map shown, if a road is to be built from the foot to the summit with the least gradient, it should"
   },
   {
+    "id": "q_geo_422789c6-188",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks for the map scale in RF but no map asset is present",
+    "stemPreview": "What is the scale of the map in Representative Fraction (RF) form?"
+  },
+  {
     "id": "q_geo_42ff5be9-ef4",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a climate graph of Station B but no graph asset is present",
     "stemPreview": "The climate graph of Station B shows that the rainy season lasts about"
+  },
+  {
+    "id": "q_geo_45be49dc-c5b",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Tiko settlement on a map but no map asset is present",
+    "stemPreview": "Which of the following is the likely primary economic activity of the inhabitants of Tiko settlement?"
+  },
+  {
+    "id": "q_geo_45f7db86-b9d",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a symbol in the mapped area but no map asset is present",
+    "stemPreview": "Which of the following methods of showing relief is represented by the symbol •525 in the mapped area?"
   },
   {
     "id": "q_geo_4667c4d6-1a4",
@@ -4088,6 +4130,13 @@
     "stemPreview": "The continental organisation of African states, which replaced the OAU in 2002, is"
   },
   {
+    "id": "q_geo_5db8b9ce-0be",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station X climate data but no table or graph asset is present",
+    "stemPreview": "The type of climate represented by Station X is"
+  },
+  {
     "id": "q_geo_60f62994-761",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4128,6 +4177,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: stem omits the actual question and has no verified answer",
     "stemPreview": "The table above shows the temperature and rainfall distribution of station Z. Study and use it to answer questions 11 to 13."
+  },
+  {
+    "id": "q_geo_6dec3efc-849",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Station F temperature and rainfall table but no table asset is present",
+    "stemPreview": "The table below shows the temperature and rainfall distribution of Station F."
   },
   {
     "id": "q_geo_6e338f7d-13f",
@@ -4179,6 +4235,20 @@
     "stemPreview": "The total annual rainfall at Station P is"
   },
   {
+    "id": "q_geo_779b544a-5df",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the only road on the mapped area but no map asset is present",
+    "stemPreview": "Which of these is not a likely reason why the only road on the mapped area runs along the elevated feature ?"
+  },
+  {
+    "id": "q_geo_79abf21e-105",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the mapped area but no map asset is present",
+    "stemPreview": "In which part of the mapped area is farming a common economic activity?"
+  },
+  {
     "id": "q_geo_79fd06ca-656",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4200,11 +4270,32 @@
     "stemPreview": "Station B is most likely located in"
   },
   {
+    "id": "q_geo_7f9e03b5-014",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Station X rainfall data but no table or graph asset is present",
+    "stemPreview": "What is the annual rainfall recorded at Station X?"
+  },
+  {
     "id": "q_geo_804bad0a-1ac",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "Government: derivation principle in revenue allocation",
     "stemPreview": "The principle by which oil-producing states receive at least 13% of revenue from their resources is called"
+  },
+  {
+    "id": "q_geo_80a2b161-ae3",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks for the map scale in RF but no map asset is present",
+    "stemPreview": "The scale of the map in representative fraction (RF) is"
+  },
+  {
+    "id": "q_geo_8238068e-ab7",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled stem ('textual classification') and options list soil structure classes, not texture classes",
+    "stemPreview": "Which of these is a textual classification of soils?"
   },
   {
     "id": "q_geo_825384d0-cb2",
@@ -4282,6 +4373,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: garbled stem ('climate Stars occur in dusters') and questionable keyed answer Nebulas",
     "stemPreview": "climate Stars occur in dusters known as ____________"
+  },
+  {
+    "id": "q_geo_901b6d8d-b1e",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to line A-B in the mapped area but no map asset is present",
+    "stemPreview": "Line A - B in the mapped area can be best described as"
   },
   {
     "id": "q_geo_92b7f965-a01",
@@ -4466,11 +4564,25 @@
     "stemPreview": "Study the map of Jada districts and use it to answer this question"
   },
   {
+    "id": "q_geo_be251404-6f9",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks for the map scale in RF but no map asset is present",
+    "stemPreview": "What is the scale of the map in Representative Fraction?"
+  },
+  {
     "id": "q_geo_c0218855-8c0",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
     "stemPreview": "In the pie chart, water and air together make up"
+  },
+  {
+    "id": "q_geo_c134040c-982",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the distance from Tiko to Lao on a map but no map asset is present",
+    "stemPreview": "The distance in kilometres from Tiko to Lao as the crow flies is approximately"
   },
   {
     "id": "q_geo_c19ee4f4-603",
@@ -4499,6 +4611,20 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a compass rose with a hidden direction but no diagram asset is present",
     "stemPreview": "On the compass rose, the hidden direction marked '?' is"
+  },
+  {
+    "id": "q_geo_c833a5d0-6e0",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Hom and Asa and mapped forest resources but no map asset is present",
+    "stemPreview": "The commodity that can best be transported from Hom to Asa based on the forest resources and the mode of transportation is"
+  },
+  {
+    "id": "q_geo_ceac3f45-a14",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks for annual range of temperature but no data asset is present",
+    "stemPreview": "The annual range of temperature is"
   },
   {
     "id": "q_geo_d0b942b1-ff2",
@@ -4648,6 +4774,13 @@
     "stemPreview": "In the bar chart, renewable sources (hydro and solar) together supply"
   },
   {
+    "id": "q_geo_f172142e-a29",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to APASO town on a mapped area but no map asset is present",
+    "stemPreview": "APASO town can be described as a"
+  },
+  {
     "id": "q_geo_f1fb4fbd-b1b",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4667,6 +4800,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a sketch map and its scale but no map asset is present",
     "stemPreview": "On the sketch map, the distance along the railway from X to Y is 6 cm. The actual distance is"
+  },
+  {
+    "id": "q_geo_fbd94a48-8f1",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks for the predominant transport mode in the mapped area but no map asset is present",
+    "stemPreview": "Which of the following is the predominant mode of transportation in the mapped area?"
   },
   {
     "id": "q_geo_fbfafa7e-779",
