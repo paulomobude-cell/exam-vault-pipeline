@@ -3759,6 +3759,13 @@
     "stemPreview": "In the pie chart, agriculture contributes about what fraction of GDP?"
   },
   {
+    "id": "q_geo_0d5dd432-d35",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks to explain the growth of IREWA using a map but no map asset is present",
+    "stemPreview": "Which of the following best explains the growth of <b>IREWA</b>?"
+  },
+  {
     "id": "q_geo_0e0dea05-695",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4137,6 +4144,13 @@
     "stemPreview": "Sunrise and sunset are not proofs that the Earth is spherical in shape, as they can be observed on other celestial bodies as well."
   },
   {
+    "id": "q_geo_6e5f7c99-fcb",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks which route has least gradient and has a questionable keyed answer without map context",
+    "stemPreview": "Which of the following routes must have the least gradient?"
+  },
+  {
     "id": "q_geo_70ae25c0-046",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4193,6 +4207,13 @@
     "stemPreview": "The principle by which oil-producing states receive at least 13% of revenue from their resources is called"
   },
   {
+    "id": "q_geo_825384d0-cb2",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the direction between IREWA and Oki on a map but no map asset is present",
+    "stemPreview": "What is the direction of <b>IREWA </b> and <b>Oki?</b>"
+  },
+  {
     "id": "q_geo_82d4eeb1-588",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4247,6 +4268,20 @@
     "paperType": "OBJ",
     "wrongSubject": "Government: Africa Day and the OAU/African Union",
     "stemPreview": "Africa Day, marking the founding of the OAU, is observed on"
+  },
+  {
+    "id": "q_geo_8d16b33c-713",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a map symbol A950 north-east of IREWA but no map asset is present",
+    "stemPreview": "The symbol <b>A950 </b>to the north-east of <b>IREWA </b>is"
+  },
+  {
+    "id": "q_geo_8f07a2a1-dc9",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: garbled stem ('climate Stars occur in dusters') and questionable keyed answer Nebulas",
+    "stemPreview": "climate Stars occur in dusters known as ____________"
   },
   {
     "id": "q_geo_92b7f965-a01",
@@ -4340,6 +4375,13 @@
     "stemPreview": "The table shows that Lagos, though small in area, has"
   },
   {
+    "id": "q_geo_a779e1e7-736",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a feature marked H on a map but no map asset is present",
+    "stemPreview": "The feature marked <b>H</b> on the map can best be described as a"
+  },
+  {
     "id": "q_geo_a87a6601-bda",
     "currentSubjectCode": "GEO",
     "paperType": "OBJ",
@@ -4408,6 +4450,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a pie chart and its values but no chart asset is present",
     "stemPreview": "In the pie chart, the largest share of employment is in"
+  },
+  {
+    "id": "q_geo_ba20b96a-8b0",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: asks the occupation of people of Oki from a map but no map asset is present",
+    "stemPreview": "The most likely occupation of the people of <b>Oki </b>is"
   },
   {
     "id": "q_geo_bb4dc897-f12",
@@ -4555,6 +4604,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Economics: GDP sectoral contribution calculation",
     "stemPreview": "If a country's GDP is N200 trillion and agriculture contributes 24% of it, agriculture's contribution is"
+  },
+  {
+    "id": "q_geo_e6da6c00-148",
+    "currentSubjectCode": "GEO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the crowfly distance between Doba and Sasi but no map asset is present",
+    "stemPreview": "The crowfly distance from <b>Doba</b> to <b>Sasi </b>is approximately"
   },
   {
     "id": "q_geo_e7e15b42-c77",
