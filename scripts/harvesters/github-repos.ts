@@ -631,7 +631,23 @@ export function normalizeArbitraryJsonItem(
 
   const options: Array<{ key: string; textMd: string }> = [];
   const letters = ["A", "B", "C", "D", "E"];
-  const rawOpts = src.options ?? src.Options ?? src.choices ?? null;
+  // Some banks (e.g. ogunmuyiwajonathan/jamb-utme-prep-offline alocpack JSON)
+  // store choices under a singular `option: {a,b,c,d}` object. Prefer whichever
+  // candidate actually carries options so an empty `options: []` default never
+  // shadows the populated `option` object.
+  let rawOpts: any = null;
+  for (const cand of [src.options, src.Options, src.choices, src.option, src.Option]) {
+    if (cand === null || cand === undefined) continue;
+    const isEmpty =
+      (Array.isArray(cand) && cand.length === 0) ||
+      (!Array.isArray(cand) && typeof cand === "object" && Object.keys(cand).length === 0);
+    if (isEmpty) {
+      if (rawOpts === null) rawOpts = cand;
+      continue;
+    }
+    rawOpts = cand;
+    break;
+  }
   let flagCorrectKey: string | null = null;
 
   if (Array.isArray(rawOpts)) {

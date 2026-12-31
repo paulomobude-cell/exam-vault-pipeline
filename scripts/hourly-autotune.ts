@@ -58,8 +58,27 @@ async function main() {
 
   const compacted: CrawlCursorEntry[] = [];
   let removedBloat = 0;
+  let alocpackReset = false;
 
   for (const c of rawCursors) {
+    // One-time repair: the ogunmuyiwa alocpack JSON stores choices in a
+    // singular `option: {a,b,c,d}` object which the early importer ignored, so
+    // its questions were saved without options and later purged as invalid.
+    // The parser fix now reads `option`; reset the completed repo cursor once
+    // so those questions are re-harvested intact.
+    if (
+      preCfg.alocpackRepairRev !== "1" &&
+      c.cursorKey === "gh-tree:ogunmuyiwa-alocpack-v2:__ALL__" &&
+      c.status === "completed"
+    ) {
+      c.status = "active";
+      c.nextPage = 1;
+      c.totalHarvested = 0;
+      c.consecutiveBlocks = 0;
+      c.nextRetryAfter = null;
+      c.updatedAt = new Date(nowMs).toISOString();
+      alocpackReset = true;
+    }
     if (
       (c.source as string) === "nigerian-scholars" ||
       c.cursorKey.startsWith("nigerianscholars:") ||
@@ -208,6 +227,12 @@ async function main() {
 
   if (isFirstV38Boot) {
     cfg.proxyHunterBootstrapRev = PROXY_HUNTER_BOOTSTRAP_REV;
+  }
+  if (alocpackReset || preCfg.alocpackRepairRev !== "1") {
+    cfg.alocpackRepairRev = "1";
+    if (alocpackReset) {
+      changes.push("Reset ogunmuyiwa-alocpack repo cursor to re-harvest with the singular `option` object parser fix.");
+    }
   }
 
   if (healedZeroHarvestWeb > 0) {

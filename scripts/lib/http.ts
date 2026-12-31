@@ -26,6 +26,7 @@ export const USER_AGENT_POOL = [
 export interface RuntimeConfig {
   updatedAt: string;
   cleanRevision?: string;
+  alocpackRepairRev?: string;
   proxyHunterBootstrapRev?: string;
   continuousLoopEnabled: boolean;
   loopBreakSeconds: number;
@@ -133,6 +134,7 @@ export function loadRuntimeConfigSync(): RuntimeConfig {
     return {
       updatedAt: parsed.updatedAt ?? new Date().toISOString(),
       cleanRevision: parsed.cleanRevision,
+      alocpackRepairRev: parsed.alocpackRepairRev,
       proxyHunterBootstrapRev: parsed.proxyHunterBootstrapRev,
       continuousLoopEnabled: parsed.continuousLoopEnabled ?? true,
       loopBreakSeconds: parsed.loopBreakSeconds ?? 60,
