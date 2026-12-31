@@ -10296,9 +10296,9 @@
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T03:02:09.420Z",
-    "updatedAt": "2026-12-30T19:02:09.420Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T11:09:21.499Z",
+    "updatedAt": "2026-12-31T03:09:21.499Z"
   },
   {
     "cursorKey": "classroom-archive:neco:government",
@@ -10329,13 +10329,13 @@
     "source": "public-classroom",
     "subjectCode": "COM",
     "examBody": "NECO",
-    "nextPage": 3,
-    "totalHarvested": 10,
+    "nextPage": 7,
+    "totalHarvested": 30,
     "lastError": "myschool_api_waf_or_network_block",
     "status": "blocked",
-    "consecutiveBlocks": 3,
-    "nextRetryAfter": "2026-12-31T03:03:52.611Z",
-    "updatedAt": "2026-12-30T19:03:52.611Z"
+    "consecutiveBlocks": 4,
+    "nextRetryAfter": "2026-12-31T11:11:01.085Z",
+    "updatedAt": "2026-12-31T03:11:01.085Z"
   },
   {
     "cursorKey": "classroom-archive:neco:accounts-principles-of-accounts",
@@ -11593,10 +11593,10 @@
     "nextPage": 292,
     "totalHarvested": 1455,
     "lastError": "myschool_api_waf_or_network_block",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T03:06:10.062Z",
-    "updatedAt": "2026-12-31T01:06:10.062Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T03:08:32.357Z"
   },
   {
     "cursorKey": "gh-code-search:jamb-sql-dump",
@@ -11862,10 +11862,10 @@
     "nextPage": 2,
     "totalHarvested": 20,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T02:58:10.395Z",
-    "updatedAt": "2026-12-31T02:28:10.395Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T03:08:32.357Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:catering-craft-practice",
@@ -11912,10 +11912,10 @@
     "nextPage": 1,
     "totalHarvested": 0,
     "lastError": "code_search_http_429",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 2,
-    "nextRetryAfter": "2026-12-31T02:54:24.367Z",
-    "updatedAt": "2026-12-31T00:54:24.367Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T03:08:32.357Z"
   },
   {
     "cursorKey": "classroom-archive:waec-y2025:physical-education",
@@ -12263,10 +12263,10 @@
     "nextPage": 38,
     "totalHarvested": 185,
     "lastError": "myschool_api_waf_or_network_block",
-    "status": "blocked",
+    "status": "active",
     "consecutiveBlocks": 1,
-    "nextRetryAfter": "2026-12-31T03:02:47.439Z",
-    "updatedAt": "2026-12-31T02:32:47.439Z"
+    "nextRetryAfter": null,
+    "updatedAt": "2026-12-31T03:08:32.357Z"
   },
   {
     "cursorKey": "gh-search:OAEOFFICIAL/test.oae-web:Quizzes/data/history.json",

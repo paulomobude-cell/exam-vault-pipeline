@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31T03:01:27.954Z",
+  "updatedAt": "2026-12-31T03:11:33.307Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1371228,
     "withAnswerKey": 1010639,
-    "keyConflicts": 84773,
+    "keyConflicts": 84769,
     "missingKey": 360589,
-    "totalAppearances": 1912086,
-    "deduplicatedClonesSaved": 540858,
+    "totalAppearances": 1912106,
+    "deduplicatedClonesSaved": 540878,
     "passages": 173571,
     "diagramAssets": 8514,
     "sqlBatchFiles": 368
@@ -16,7 +16,7 @@
   "byExamBody": {
     "JAMB": 464355,
     "WAEC": 156510,
-    "NECO": 33633,
+    "NECO": 33653,
     "POST_UTME": 1751,
     "MMLU": 270574,
     "A_LEVEL": 468,
@@ -119,7 +119,7 @@
       "canonical": 19106,
       "withAnswerKey": 16468,
       "keyConflicts": 0,
-      "appearances": 39423
+      "appearances": 39443
     },
     {
       "subjectCode": "LIT",
@@ -10567,9 +10567,9 @@
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T03:02:09.420Z",
-      "updatedAt": "2026-12-30T19:02:09.420Z"
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2026-12-31T11:09:21.499Z",
+      "updatedAt": "2026-12-31T03:09:21.499Z"
     },
     {
       "cursorKey": "classroom-archive:neco:government",
@@ -10600,13 +10600,13 @@
       "source": "public-classroom",
       "subjectCode": "COM",
       "examBody": "NECO",
-      "nextPage": 3,
-      "totalHarvested": 10,
+      "nextPage": 7,
+      "totalHarvested": 30,
       "lastError": "myschool_api_waf_or_network_block",
       "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T03:03:52.611Z",
-      "updatedAt": "2026-12-30T19:03:52.611Z"
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2026-12-31T11:11:01.085Z",
+      "updatedAt": "2026-12-31T03:11:01.085Z"
     },
     {
       "cursorKey": "classroom-archive:neco:accounts-principles-of-accounts",
@@ -11864,10 +11864,10 @@
       "nextPage": 292,
       "totalHarvested": 1455,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T03:06:10.062Z",
-      "updatedAt": "2026-12-31T01:06:10.062Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T03:08:32.357Z"
     },
     {
       "cursorKey": "gh-code-search:jamb-sql-dump",
@@ -12133,10 +12133,10 @@
       "nextPage": 2,
       "totalHarvested": 20,
       "lastError": "code_search_http_429",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T02:58:10.395Z",
-      "updatedAt": "2026-12-31T02:28:10.395Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T03:08:32.357Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:catering-craft-practice",
@@ -12183,10 +12183,10 @@
       "nextPage": 1,
       "totalHarvested": 0,
       "lastError": "code_search_http_429",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 2,
-      "nextRetryAfter": "2026-12-31T02:54:24.367Z",
-      "updatedAt": "2026-12-31T00:54:24.367Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T03:08:32.357Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:physical-education",
@@ -12534,10 +12534,10 @@
       "nextPage": 38,
       "totalHarvested": 185,
       "lastError": "myschool_api_waf_or_network_block",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 1,
-      "nextRetryAfter": "2026-12-31T03:02:47.439Z",
-      "updatedAt": "2026-12-31T02:32:47.439Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T03:08:32.357Z"
     },
     {
       "cursorKey": "gh-search:OAEOFFICIAL/test.oae-web:Quizzes/data/history.json",
@@ -12726,6 +12726,16 @@
     }
   ],
   "recentRuns": [
+    {
+      "runId": "gh_52890829407_1",
+      "source": "all",
+      "itemsFetched": 20,
+      "newCanonical": 0,
+      "clonesLinked": 20,
+      "keyConflicts": 7,
+      "status": "continuing",
+      "timestamp": "2026-12-31T03:11:24.484Z"
+    },
     {
       "runId": "gh_52888897719_1",
       "source": "all",
@@ -12965,16 +12975,6 @@
       "keyConflicts": 0,
       "status": "continuing",
       "timestamp": "2026-12-30T22:29:04.176Z"
-    },
-    {
-      "runId": "gh_52850797696_1",
-      "source": "all",
-      "itemsFetched": 50,
-      "newCanonical": 0,
-      "clonesLinked": 50,
-      "keyConflicts": 0,
-      "status": "continuing",
-      "timestamp": "2026-12-30T22:20:15.043Z"
     }
   ]
 }
