@@ -1302,6 +1302,62 @@
     "stemPreview": "Figure 3 is a Microsoft Excel Worksheet. Use it to answer questions 20 and 21 ."
   },
   {
+    "id": "q_eco_036eaada-395",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: first aid",
+    "stemPreview": "Which statement correctly identifies the first step in treating a fresh minor burn can be described as to cool it with _____?"
+  },
+  {
+    "id": "q_eco_41ce3b78-c50",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: sewing",
+    "stemPreview": "Which statement correctly identifies the process of joining fabric pieces with stitches can be described as _____?"
+  },
+  {
+    "id": "q_eco_43e53527-33b",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: nutrition",
+    "stemPreview": "Which statement correctly identifies the nutrient that can be described as the body's main immediate energy source can be described as _____"
+  },
+  {
+    "id": "q_eco_86ba2945-46f",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: stain removal",
+    "stemPreview": "Select the most accurate completion: A stain should generally be treated as soon as possible to prevent it from _____."
+  },
+  {
+    "id": "q_eco_8bdfb717-5f7",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: consumer education",
+    "stemPreview": "Which statement correctly identifies the practice of comparing quality and price before buying can be described as _____?"
+  },
+  {
+    "id": "q_eco_cabf78c2-621",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: food preservation",
+    "stemPreview": "Which statement correctly identifies the process of preserving food by removing moisture can be described as _____?"
+  },
+  {
+    "id": "q_eco_cc5fd218-76e",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: home management",
+    "stemPreview": "Which statement correctly identifies the household activity of planning and organising resources can be described as _____?"
+  },
+  {
+    "id": "q_eco_e2846b3f-9d9",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "Home Economics: heat transfer",
+    "stemPreview": "Which statement correctly identifies the process of transferring heat through direct contact can be described as _____?"
+  },
+  {
     "id": "q_eng_9d224485-9e9",
     "currentSubjectCode": "ENG",
     "paperType": "OBJ",
