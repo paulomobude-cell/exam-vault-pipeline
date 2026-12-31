@@ -4823,11 +4823,25 @@
     "stemPreview": "From the table, urea is concentrated in the urine about"
   },
   {
+    "id": "q_bio_0f75dabc-5f9",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a genetics cross diagram that is not present",
+    "stemPreview": "The illustration below represents a cross between a colour-blind male and a normal female. Study it carefully and answer this question What "
+  },
+  {
     "id": "q_bio_0fdae8d3-941",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a Punnett square that is not present",
     "stemPreview": "From the Punnett square shown, if 400 offspring were produced, the expected number of tall plants is"
+  },
+  {
+    "id": "q_bio_1135a247-e77",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: question prompt is missing after the food-chain statement",
+    "stemPreview": "The illustration below is a food chain. Study it and answer questions 29 and 30. Grasses → Grasshoppers → Lizards → Hawks"
   },
   {
     "id": "q_bio_1233c7fc-344",
@@ -5089,6 +5103,13 @@
     "stemPreview": "Study specimens E, F, G1 and G2 carefully and use them to answer questions 2(a) to 2(d).\n\n\r\n\r\n (a)(i) Name the life process in mammals that "
   },
   {
+    "id": "q_bio_358de9b0-226",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a genetics cross diagram that is not present",
+    "stemPreview": "The illustration below represents a cross between a colour-blind male and a normal female. Study it carefully and answer this question Which"
+  },
+  {
     "id": "q_bio_37437698-bc9",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -5229,6 +5250,13 @@
     "stemPreview": "Study Specimens Y, amd Q and answer questions 4(a) to 4(e).\n\n\r\n\r\n (a)(i) State the sex of specimen P.\n\n\r\n\r\n (ii) Give one reason tor the ans"
   },
   {
+    "id": "q_bio_54fefc32-292",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of predator and prey populations that is not present",
+    "stemPreview": "The predator population in the graph shown is always smaller than the prey population because"
+  },
+  {
     "id": "q_bio_552c9201-09e",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -5367,6 +5395,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a leaf section diagram with cells labelled X that is not present",
     "stemPreview": "The cells labelled X in the leaf section"
+  },
+  {
+    "id": "q_bio_70c22050-b46",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to diagrams of an experimental set-up demonstrating a tropic response that are not present",
+    "stemPreview": "The diagrams below are illustration of an experimental set-up to demonstrate a type of tropic response in plants. Study them and answer ques"
   },
   {
     "id": "q_bio_72b68136-70c",
@@ -5733,6 +5768,13 @@
     "stemPreview": "Use the table below to answer the question.\nFrom the table high relative humidity will be expected in zones"
   },
   {
+    "id": "q_bio_ac289832-66c",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph beside the question showing an animal growth pattern that is not present",
+    "stemPreview": "The graph beside represents the growth pattern of an animal. Which of the following groups of animals shows this pattern of growth?"
+  },
+  {
     "id": "q_bio_acb09e87-26f",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -5859,6 +5901,13 @@
     "stemPreview": "(a) Study specimens E and F carefully and use them to answer questions 2(a)(i) to 2(a)(ii).\n\n\r\n\r\n (i) State the Class to which each of speci"
   },
   {
+    "id": "q_bio_c4eac653-b64",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of predator and prey populations that is not present",
+    "stemPreview": "From the graph of predator and prey populations, the predator numbers rise after the prey numbers rise because"
+  },
+  {
     "id": "q_bio_c4ef8ab2-a70",
     "currentSubjectCode": "BIO",
     "paperType": "PRACTICAL",
@@ -5922,6 +5971,13 @@
     "stemPreview": "In which of the cells is anaerobic respiration likely to take place?"
   },
   {
+    "id": "q_bio_ce9f3bab-eba",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of photosynthesis against light intensity that is not present",
+    "stemPreview": "From the graph, at low light intensity (below 2 units) the rate of photosynthesis is limited by"
+  },
+  {
     "id": "q_bio_d2ad9498-b3f",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
@@ -5941,6 +5997,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a carbon cycle diagram with process D that is not present",
     "stemPreview": "Process D in the carbon cycle diagram adds carbon dioxide to the air through the"
+  },
+  {
+    "id": "q_bio_d5036e1d-765",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of percentage change in mass of potato pieces in sucrose solutions that is not present",
+    "stemPreview": "The graph shows the percentage change in mass of potato pieces in sucrose solutions. The concentration of sucrose that is isotonic with the "
   },
   {
     "id": "q_bio_d552c9f9-0b9",
@@ -6088,6 +6151,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a labelled leaf diagram that is not present",
     "stemPreview": "The opening labelled X in the leaf section is a"
+  },
+  {
+    "id": "q_bio_f6de654f-e51",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of photosynthesis against light intensity and carbon dioxide concentration that is not present",
+    "stemPreview": "From the graph, increasing the carbon dioxide concentration from 0.04% to 0.1% at high light intensity"
   },
   {
     "id": "q_bio_f90b8ae0-dbf",
@@ -6636,6 +6706,13 @@
     "stemPreview": "What is the concentration of $H ^{+}$ion in mole's per $dm 3$ of the solution of _____________"
   },
   {
+    "id": "q_chm_69c7fed3-04d",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph above that is not present",
+    "stemPreview": "Choose the correct option from the graph above . 3Fe (S) + 4H² O (g) ⇌ Fe³ O 4(s) + 4H²(g) . The equilibrium constant, K, of the reaction ab"
+  },
+  {
     "id": "q_chm_6e0a75f9-318",
     "currentSubjectCode": "CHM",
     "paperType": "OBJ",
@@ -6711,6 +6788,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a graph that is not present",
     "stemPreview": "The graph below demonstrates the effect of"
+  },
+  {
+    "id": "q_chm_7fba35c5-2d5",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of gas volume against time that is not present",
+    "stemPreview": "The graph shows the volume of gas produced against time for two experiments X and Y using the same mass of reactant. Which experiment was fa"
   },
   {
     "id": "q_chm_80c5b615-50c",
@@ -6986,6 +7070,13 @@
     "stemPreview": "The oxidation of the compound below produces"
   },
   {
+    "id": "q_chm_aad1ea61-0a9",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of solubility curves that is not present",
+    "stemPreview": "The graph shows solubility curves for potassium nitrate (solid line) and sodium chloride (dashed line). At $40^\\circ\\text{C}$, the solubilit"
+  },
+  {
     "id": "q_chm_abc8c5ff-b47",
     "currentSubjectCode": "CHM",
     "paperType": "OBJ",
@@ -7252,6 +7343,13 @@
     "stemPreview": "A solution containing $25\\text{ g}$ of the salt above in $100\\text{ g}$ water at $25^\\circ\\text{C}$ (with no undissolved solid) is"
   },
   {
+    "id": "q_chm_e488a462-c3d",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph above that is not present",
+    "stemPreview": "In the graph above, y represents&nbsp;"
+  },
+  {
     "id": "q_chm_e4a9c7c7-36f",
     "currentSubjectCode": "CHM",
     "paperType": "OBJ",
@@ -7306,6 +7404,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a distillation apparatus diagram that is not present",
     "stemPreview": "In the distillation apparatus shown, the purpose of the condenser is to"
+  },
+  {
+    "id": "q_chm_f5d90b9e-d7c",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of reactant and product concentrations against time that is not present",
+    "stemPreview": "The graph shows the concentrations of a reactant (solid line) and a product (dashed line) against time in a closed vessel. Equilibrium is re"
   },
   {
     "id": "q_chm_f938978b-076",
@@ -9352,11 +9457,25 @@
     "stemPreview": "INSTRUCTIONS: (a) Sort the table on SURNAME and FIRST NAME in ascending order.\n\n\r\n\r\n (b) Delete the record for employee 279.\n\n\r\n\r\n (c) Creat"
   },
   {
+    "id": "q_csc_58d18d8a-765",
+    "currentSubjectCode": "CSC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Figure 12 showing a file access method that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/e2224162bcfad996746599918ade939e825fbcb7' width='300'/>\n\nThe file access method shown in Fi"
+  },
+  {
     "id": "q_csc_8202f239-c90",
     "currentSubjectCode": "CSC",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: missing image (Fig 1)",
     "stemPreview": "<b>Fig 1 is a logic gate. Use it to answer the question below</b>\n\nFig 1 represents ____________?"
+  },
+  {
+    "id": "q_csc_831c6afc-65b",
+    "currentSubjectCode": "CSC",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Figure 11 showing a computer component that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/ebc3fc55bdb588ff69f01dbd56809d2b5b164b5a' width='300'/>\n\nThe part of the computer system sh"
   },
   {
     "id": "q_csc_8ec8ae6b-428",
@@ -9462,6 +9581,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: options A and D truncated",
     "stemPreview": "**Figure 3** is a Microsoft Excel Worksheet. Use it to answer questions **20** and **21**.\n\r\n \n\n\r\n\r\n \r\n \r\n \r\n \r\n A \r\n B \r\n C \r\n D \r\n E \r\n \r\n"
+  },
+  {
+    "id": "q_dpr_5cc93412-a20",
+    "currentSubjectCode": "DPR",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an Excel worksheet in Figure 3 that is not present",
+    "stemPreview": "Use Figure 3 3 to answer question 16 \n\nThe shortcut key combination for adding a new tab in Figure 3 is ____________"
   },
   {
     "id": "q_dpr_5fe5b3f1-828",
@@ -11534,6 +11660,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: function of carbohydrates in the body was in ECO.",
     "stemPreview": "What is the primary function of carbohydrates in the human body?"
+  },
+  {
+    "id": "q_eco_92886191-d0a",
+    "currentSubjectCode": "ECO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a line graph of price over five months that is not present",
+    "stemPreview": "The line graph shows the price of a commodity over five months. The highest price was recorded in"
   },
   {
     "id": "q_eco_92905684-9f9",
@@ -27993,6 +28126,13 @@
     "stemPreview": "The bar chart shows the number of times the word a, and, in, it, he, to appear in a paragraph in a book. What is the ratio of the least freq"
   },
   {
+    "id": "q_mth_2cad821e-ec7",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a geometric figure whose dimensions are not present",
+    "stemPreview": "Find the area of the figure above\\n[π = 22/7]"
+  },
+  {
     "id": "q_mth_2cf9f492-295",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
@@ -28602,6 +28742,13 @@
     "stemPreview": "Find the perimeter of the sector shown. (Take $\\pi = \\frac{22}{7}$.)"
   },
   {
+    "id": "q_mth_61e52084-d2c",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present and the question prompt is incomplete",
+    "stemPreview": "The bar chart above shows the number of times the word \"a, and , in, it, the ,to\" appear in a paragraph in a book."
+  },
+  {
     "id": "q_mth_6317bd10-2ac",
     "currentSubjectCode": "MTH",
     "paperType": "OBJ",
@@ -29027,6 +29174,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a table that is not present",
     "stemPreview": "From the table of goals, find the median number of goals."
+  },
+  {
+    "id": "q_mth_80dd64d3-5a8",
+    "currentSubjectCode": "MTH",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circle geometry diagram that is not present",
+    "stemPreview": "\\nThe diagram above is a circle with centre C. P, Q and S are points on the circumference. PS and SR are tangents to the circle. ∠PSR = 36$^"
   },
   {
     "id": "q_mth_80f9b1de-990",
@@ -30786,6 +30940,13 @@
     "stemPreview": "For the spring above, the elastic energy stored at 5 cm extension is:"
   },
   {
+    "id": "q_phy_1f821444-4ab",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sketched heating curve for water that is not present",
+    "stemPreview": "The sketched graph above illustrates the heating curve of a 0.02 kg of water. Determine the approximate value of the specific latent heat of"
+  },
+  {
     "id": "q_phy_201a7b33-580",
     "currentSubjectCode": "PHY",
     "paperType": "OBJ",
@@ -30835,6 +30996,13 @@
     "stemPreview": "In the crossing above, how far downstream does the boat land?"
   },
   {
+    "id": "q_phy_2c184689-5fb",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure showing a current-carrying conductor and compass needle that is not present",
+    "stemPreview": "The figure above shows a conductor PQ carrying a current I in the direction shown. At a particular position near the conductor is a compass "
+  },
+  {
     "id": "q_phy_2e31ad95-f69",
     "currentSubjectCode": "PHY",
     "paperType": "OBJ",
@@ -30868,6 +31036,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a preceding question whose data is not present",
     "stemPreview": "In the question above, the Earth's total field at that place is"
+  },
+  {
+    "id": "q_phy_34370151-8f5",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an s.v.p. graph that is not present",
+    "stemPreview": "From the s.v.p. graph shown, how does the s.v.p. change with temperature?"
   },
   {
     "id": "q_phy_355f1fc2-d29",
@@ -30968,6 +31143,13 @@
     "stemPreview": "Just after the switch in the circuit shown is closed, the current in the circuit is"
   },
   {
+    "id": "q_phy_3a9a7bdf-485",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a circuit diagram that is not present",
+    "stemPreview": "What is the resultant resistance of the circuit in the image shown?\\n&nbsp;"
+  },
+  {
     "id": "q_phy_3b876adb-978",
     "currentSubjectCode": "PHY",
     "paperType": "OBJ",
@@ -30980,6 +31162,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to \"the question above\", which is missing",
     "stemPreview": "The value found in the question above is greater than the accepted value because"
+  },
+  {
+    "id": "q_phy_3d6dcd3c-b6c",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a heating-curve graph that is not present",
+    "stemPreview": "The graph above illustrates the variation of temperature θ with time t for a solid that is being heated. Which processes take place at segme"
   },
   {
     "id": "q_phy_3e99e336-91e",
@@ -31064,6 +31253,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to the stone/figure above that is not present",
     "stemPreview": "The stone above has a mass of $75\\text{ g}$. Its density is"
+  },
+  {
+    "id": "q_phy_4a044bdc-3d8",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a vector/phasor diagram that is not present; options are also garbled",
+    "stemPreview": "The vector diagram shown below represents the resistance R, the capacitive reactance X<sub style='font-size: smaller;'>c</sub>, the inductiv"
   },
   {
     "id": "q_phy_4d95257d-ea0",
@@ -31211,6 +31407,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: refers to a diagram that is not present",
     "stemPreview": "In the solenoid shown, ends P and Q are the left and right ends, and X and Y are points above and below the middle of the coil. If current f"
+  },
+  {
+    "id": "q_phy_622d9cf4-f80",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a figure showing a circular object with a section removed that is not present",
+    "stemPreview": "The figure above shows a uniform circular object, center R and diameter PS. A circular section 6 and Diameter PR is cut from it. if PQRS is "
   },
   {
     "id": "q_phy_635312f5-b23",
@@ -31794,6 +31997,13 @@
     "stemPreview": "<img src='https://www.schoolngr.com/eattachments/e8873e71112aaba7b6c26e0c0f0208822cc95e2a' width='300'/>\nIn which of the following diagrams "
   },
   {
+    "id": "q_phy_b7f3cb2f-79c",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is garbled and refers to an illustration of the stress-strain relationship that is not present",
+    "stemPreview": "The relationship between strain and stress is summarised by an illustration given by as"
+  },
+  {
     "id": "q_phy_ba48d017-843",
     "currentSubjectCode": "PHY",
     "paperType": "OBJ",
@@ -31981,6 +32191,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: the focal-length exponent is corrupted (\"1.0 x 10-nm\"), so the image nature cannot be determined",
     "stemPreview": "An object is placed at 5.6 x 10-4m in front of a converging lens of focal length 1.0 x 10-nm. The image formed is"
+  },
+  {
+    "id": "q_phy_db417744-4d8",
+    "currentSubjectCode": "PHY",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a spring-extension figure that is not present",
+    "stemPreview": "In the fig above W$_1$ = 200g, and W$_2$ =450g. Calculate the extension of the spring per unit load.\n\\n[g = 10ms$^{-2}$]"
   },
   {
     "id": "q_phy_dbaef5ab-c79",

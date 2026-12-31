@@ -4368,7 +4368,7 @@
 {"id": "q_phy_3d80a349-c45", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bui800qx2qqask2qmhvh", "subTopicId": "cmve6buih00r32qqalll2qwl3", "wrongSubject": null}
 {"id": "q_phy_93eaddee-727", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buat00nf2qqa39szdy7v", "subTopicId": "cmve6bub200nh2qqa1atru6yg", "wrongSubject": null}
 {"id": "q_phy_9b4153d7-557", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buc000o32qqao108wl61", "subTopicId": "cmve6bucu00oj2qqacrv1gnhn", "wrongSubject": null}
-{"id": "q_phy_b7f3cb2f-79c", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6budl00ot2qqaq6cxqsvt", "subTopicId": "cmve6budv00ov2qqakmmpjfit", "wrongSubject": null}
+{"id": "q_phy_b7f3cb2f-79c", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6budl00ot2qqaq6cxqsvt", "subTopicId": "cmve6budv00ov2qqakmmpjfit", "wrongSubject": "BROKEN: stem is garbled and refers to an illustration of the stress-strain relationship that is not present"}
 {"id": "q_phy_e6605ce2-c91", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bu8n00m12qqad8dg976l", "subTopicId": "cmve6bu9g00ml2qqa0z3g2ch4", "wrongSubject": null}
 {"id": "q_phy_bf02423a-72f", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buk200s32qqaywkcvnqv", "subTopicId": "cmve6buk700s52qqae7nfzm04", "wrongSubject": null}
 {"id": "q_phy_20d4804f-0f6", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bujm00rx2qqahq84oeck", "subTopicId": "cmve6bujv00rz2qqafca8g1so", "wrongSubject": null}
@@ -5427,7 +5427,7 @@
 {"id": "q_phy_2ecf995b-ec8", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bu8n00m12qqad8dg976l", "subTopicId": "cmw979hzb002ednqm1ux8ogyn", "wrongSubject": null}
 {"id": "q_phy_0ea43d3b-844", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buf700pj2qqa7j7ds1gk", "subTopicId": "cmve6bufc00pl2qqai1pu1aat", "wrongSubject": null}
 {"id": "q_phy_458765e2-bdd", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buf700pj2qqa7j7ds1gk", "subTopicId": "cmve6bufc00pl2qqai1pu1aat", "wrongSubject": null}
-{"id": "q_phy_34370151-8f5", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buh000qb2qqa026jt37j", "subTopicId": "cmve6buh300qd2qqazwrgmk2e", "wrongSubject": null}
+{"id": "q_phy_34370151-8f5", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buh000qb2qqa026jt37j", "subTopicId": "cmve6buh300qd2qqazwrgmk2e", "wrongSubject": "BROKEN: refers to an s.v.p. graph that is not present"}
 {"id": "q_phy_18a4b785-682", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buh000qb2qqa026jt37j", "subTopicId": "cmve6buh500qf2qqa5mgk752w", "wrongSubject": null}
 {"id": "q_phy_911b9066-0f2", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buh000qb2qqa026jt37j", "subTopicId": "cmve6buh300qd2qqazwrgmk2e", "wrongSubject": null}
 {"id": "q_phy_d404ad54-d7c", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buh000qb2qqa026jt37j", "subTopicId": "cmve6buh500qf2qqa5mgk752w", "wrongSubject": null}
@@ -10268,7 +10268,7 @@
 {"id": "q_phy_e4de5085-126", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bupk00ux2qqatxobu70k", "subTopicId": "cmve6bups00v12qqad26thx9v", "wrongSubject": null}
 {"id": "q_phy_169f8b12-69d", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bui800qx2qqask2qmhvh", "subTopicId": "cmve6buih00r32qqalll2qwl3", "wrongSubject": null}
 {"id": "q_phy_ccba0b40-102", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bu8f00lv2qqaskuyz6i2", "subTopicId": "cmve6bu8k00lz2qqa1dq4jf1e", "wrongSubject": null}
-{"id": "q_phy_2c184689-5fb", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bun900tn2qqaj4uqf9v2", "subTopicId": "cmve6bunk00tr2qqatl24svpi", "wrongSubject": null}
+{"id": "q_phy_2c184689-5fb", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bun900tn2qqaj4uqf9v2", "subTopicId": "cmve6bunk00tr2qqatl24svpi", "wrongSubject": "BROKEN: refers to a figure showing a current-carrying conductor and compass needle that is not present"}
 {"id": "q_phy_0941689c-6c5", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buc000o32qqao108wl61", "subTopicId": "cmve6buc500o52qqauw7j82aw", "wrongSubject": null}
 {"id": "q_phy_6b49169f-1ad", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buak00n92qqa5nbxw2r3", "subTopicId": "cmve6buap00nb2qqamircwdzr", "wrongSubject": null}
 {"id": "q_phy_0c2df06e-99c", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bu8n00m12qqad8dg976l", "subTopicId": "cmve6bu8x00m72qqa2mppb9lv", "wrongSubject": null}
@@ -10322,7 +10322,7 @@
 {"id": "q_phy_34c3785d-257", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bu8n00m12qqad8dg976l", "subTopicId": "cmve6bu8x00m72qqa2mppb9lv", "wrongSubject": null}
 {"id": "q_phy_b9668031-210", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bui800qx2qqask2qmhvh", "subTopicId": "cmve6buih00r32qqalll2qwl3", "wrongSubject": null}
 {"id": "q_phy_57d84bca-abb", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bui800qx2qqask2qmhvh", "subTopicId": "cmve6buih00r32qqalll2qwl3", "wrongSubject": null}
-{"id": "q_phy_622d9cf4-f80", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buat00nf2qqa39szdy7v", "subTopicId": "cmve6bubl00nt2qqa0egzmby3", "wrongSubject": null}
+{"id": "q_phy_622d9cf4-f80", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buat00nf2qqa39szdy7v", "subTopicId": "cmve6bubl00nt2qqa0egzmby3", "wrongSubject": "BROKEN: refers to a figure showing a circular object with a section removed that is not present"}
 {"id": "q_phy_ed8b673e-914", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buf700pj2qqa7j7ds1gk", "subTopicId": "cmve6bufc00pl2qqai1pu1aat", "wrongSubject": null}
 {"id": "q_phy_167c4ab5-43c", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bumw00th2qqahnetjqov", "subTopicId": "cmve6bun200tj2qqawsi2ohrs", "wrongSubject": null}
 {"id": "q_phy_ea93860f-6bf", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bu8n00m12qqad8dg976l", "subTopicId": "cmve6bu8x00m72qqa2mppb9lv", "wrongSubject": null}
@@ -11243,7 +11243,7 @@
 {"id": "q_phy_864661e3-787", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bumw00th2qqahnetjqov", "subTopicId": "cmve6bun200tj2qqawsi2ohrs", "wrongSubject": null}
 {"id": "q_phy_23bd41cf-8bf", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bu8n00m12qqad8dg976l", "subTopicId": "cmve6bu9v00mr2qqacey1ldze", "wrongSubject": null}
 {"id": "q_phy_95cecf21-2b6", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bupk00ux2qqatxobu70k", "subTopicId": "cmve6bupx00v32qqa0bu3143p", "wrongSubject": null}
-{"id": "q_phy_4a044bdc-3d8", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buoi00uf2qqa4aztmmy2", "subTopicId": "cmve6buox00ul2qqafp3f0gh8", "wrongSubject": null}
+{"id": "q_phy_4a044bdc-3d8", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buoi00uf2qqa4aztmmy2", "subTopicId": "cmve6buox00ul2qqafp3f0gh8", "wrongSubject": "BROKEN: refers to a vector/phasor diagram that is not present; options are also garbled"}
 {"id": "q_phy_075e60bb-ffb", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bupk00ux2qqatxobu70k", "subTopicId": "cmve6bupq00uz2qqai0nki3rp", "wrongSubject": null}
 {"id": "q_phy_25f5bb67-8f2", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bujm00rx2qqahq84oeck", "subTopicId": "cmve6bujv00rz2qqafca8g1so", "wrongSubject": null}
 {"id": "q_phy_679b6083-8ac", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bupk00ux2qqatxobu70k", "subTopicId": "cmve6bupq00uz2qqai0nki3rp", "wrongSubject": null}

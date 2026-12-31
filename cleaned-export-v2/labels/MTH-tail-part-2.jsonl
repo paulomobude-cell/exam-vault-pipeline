@@ -3,7 +3,7 @@
 {"id":"q_mth_b4fdea9d-4fb","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu6q00kx2qqal8oe2mpa","subTopicId":"cmve6bu6z00kz2qqa60811clb","wrongSubject":null}
 {"id":"q_mth_e5c0e8ac-010","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu7b00l72qqadzqzmui5","subTopicId":"cmve6bu7m00lb2qqan2vco973","wrongSubject":null}
 {"id":"q_mth_e85776de-f03","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu3700jb2qqald5425gb","subTopicId":"cmve6bu3d00jd2qqagrv04ddm","wrongSubject":null}
-{"id":"q_mth_80dd64d3-5a8","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu1300ip2qqaj7qb45bj","subTopicId":"cmve6bu1z00iv2qqar4qkdx75","wrongSubject":null}
+{"id": "q_mth_80dd64d3-5a8", "subjectId": "cmuygffp80001zqrjf9pm6nom", "topicId": "cmve6bu1300ip2qqaj7qb45bj", "subTopicId": "cmve6bu1z00iv2qqar4qkdx75", "wrongSubject": "BROKEN: refers to a circle geometry diagram that is not present"}
 {"id":"q_mth_37292eba-ed3","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btvy00fz2qqa3yi3vhah","subTopicId":"cmve6btwl00gd2qqawt0zsxb2","wrongSubject":null}
 {"id":"q_mth_62372395-3b1","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btxb00gz2qqa0sry0k1m","subTopicId":"cmve6btxl00h32qqa7toe8h93","wrongSubject":null}
 {"id":"q_mth_034cf843-a8c","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btz000hz2qqa1q3qvrlw","subTopicId":"cmve6btz500i12qqalr2cc2pj","wrongSubject":null}
@@ -69,7 +69,7 @@
 {"id":"q_mth_a88b4184-752","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btyb00hn2qqa368jh96h","subTopicId":"cmve6btyp00hr2qqavms4l8n8","wrongSubject":null}
 {"id":"q_mth_29a4283e-a42","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu1300ip2qqaj7qb45bj","subTopicId":"cmve6bu1z00iv2qqar4qkdx75","wrongSubject":null}
 {"id":"q_mth_c9ca482d-e2b","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu2h00iz2qqaooegy0wy","subTopicId":"cmve6bu2o00j12qqath9ga716","wrongSubject":null}
-{"id":"q_mth_61e52084-d2c","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu7b00l72qqadzqzmui5","subTopicId":"cmve6bu7k00l92qqa5x3v72zt","wrongSubject":null}
+{"id": "q_mth_61e52084-d2c", "subjectId": "cmuygffp80001zqrjf9pm6nom", "topicId": "cmve6bu5p00kl2qqaz6ha27jn", "subTopicId": "cmve6bu6800kp2qqac65b1jsa", "wrongSubject": "BROKEN: refers to a bar chart that is not present and the question prompt is incomplete"}
 {"id":"q_mth_88285ec6-8c6","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu4500jp2qqawt8ddkv6","subTopicId":"cmve6bu4d00jr2qqan25julhi","wrongSubject":null}
 {"id":"q_mth_c14fbd9e-0d0","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6bu4500jp2qqawt8ddkv6","subTopicId":"cmve6bu4h00jv2qqan4upiohn","wrongSubject":null}
 {"id":"q_mth_047572ec-bec","subjectId":"cmuygffp80001zqrjf9pm6nom","topicId":"cmve6btza00i52qqazs5tdpvv","subTopicId":"cmve6btze00i72qqazmicwy1r","wrongSubject":null}

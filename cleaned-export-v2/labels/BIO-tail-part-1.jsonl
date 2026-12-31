@@ -113,10 +113,10 @@
 {"id": "q_bio_779dd134-957", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv8f01592qqakmsn9oyn", "subTopicId": "cmve6bv8r015l2qqaupcyaalq", "wrongSubject": null}
 {"id": "q_bio_11b03dc3-12c", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv3z012v2qqap8q0bf75", "subTopicId": "cmve6bv4g012x2qqalyjubgkk", "wrongSubject": null}
 {"id": "q_bio_7215af7d-52b", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv1101112qqafa33ktfb", "subTopicId": "cmve6bv1601152qqa2tn4wg88", "wrongSubject": null}
-{"id": "q_bio_0f75dabc-5f9", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv9h01612qqatdfpk7pr", "subTopicId": "cmve6bva6016f2qqam88l8un0", "wrongSubject": null}
-{"id": "q_bio_70c22050-b46", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv4n01332qqadky0jjp7", "subTopicId": "cmve6bv4r01352qqa0yd9wb2u", "wrongSubject": null}
+{"id": "q_bio_0f75dabc-5f9", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv9h01612qqatdfpk7pr", "subTopicId": "cmve6bva6016f2qqam88l8un0", "wrongSubject": "BROKEN: refers to a genetics cross diagram that is not present"}
+{"id": "q_bio_70c22050-b46", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv4n01332qqadky0jjp7", "subTopicId": "cmve6bv4r01352qqa0yd9wb2u", "wrongSubject": "BROKEN: refers to diagrams of an experimental set-up demonstrating a tropic response that are not present"}
 {"id": "q_bio_9929973d-350", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv9h01612qqatdfpk7pr", "subTopicId": "cmve6bva6016f2qqam88l8un0", "wrongSubject": null}
-{"id": "q_bio_358de9b0-226", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv9h01612qqatdfpk7pr", "subTopicId": "cmve6bva6016f2qqam88l8un0", "wrongSubject": null}
+{"id": "q_bio_358de9b0-226", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv9h01612qqatdfpk7pr", "subTopicId": "cmve6bva6016f2qqam88l8un0", "wrongSubject": "BROKEN: refers to a genetics cross diagram that is not present"}
 {"id": "q_bio_86b660e8-89e", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv8f01592qqakmsn9oyn", "subTopicId": "cmve6bv8k015d2qqar8860dg6", "wrongSubject": null}
 {"id": "q_bio_e497cc50-46b", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv3a012b2qqahormed85", "subTopicId": "cmve6bv3l012j2qqav42j5yqj", "wrongSubject": null}
 {"id": "q_bio_60f5afcb-adc", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv6b01432qqaqyznl4zv", "subTopicId": "cmve6bv6f01452qqaj7rsr9e8", "wrongSubject": null}
@@ -124,10 +124,10 @@
 {"id": "q_bio_f014af4a-db9", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv1h01192qqa5gda317u", "subTopicId": "cmw979i8n0038dnqm8bjy65m9", "wrongSubject": null}
 {"id": "q_bio_78542aa4-19b", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv8u015p2qqafn7di4ls", "subTopicId": "cmve6bv9e015z2qqagrx0ap4b", "wrongSubject": null}
 {"id": "q_bio_f9697938-8af", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv4n01332qqadky0jjp7", "subTopicId": "cmve6bv4r01352qqa0yd9wb2u", "wrongSubject": null}
-{"id": "q_bio_ac289832-66c", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv5c013j2qqauj1bq9o6", "subTopicId": "cmve6bv5j013l2qqaywyn8tx0", "wrongSubject": null}
+{"id": "q_bio_ac289832-66c", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv5c013j2qqauj1bq9o6", "subTopicId": "cmve6bv5j013l2qqaywyn8tx0", "wrongSubject": "BROKEN: refers to a graph beside the question showing an animal growth pattern that is not present"}
 {"id": "q_bio_7648e935-b6f", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv63013z2qqawhjlp7nu", "subTopicId": "cmve6bv6a01412qqa4hv1dbrv", "wrongSubject": null}
 {"id": "q_bio_68d5a4c0-6fe", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv2v01212qqaf2vns5gh", "subTopicId": "cmve6bv3801292qqa27g5tw48", "wrongSubject": null}
-{"id": "q_bio_1135a247-e77", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv6b01432qqaqyznl4zv", "subTopicId": "cmve6bv6f01452qqaj7rsr9e8", "wrongSubject": null}
+{"id": "q_bio_1135a247-e77", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv6b01432qqaqyznl4zv", "subTopicId": "cmve6bv6f01452qqaj7rsr9e8", "wrongSubject": "BROKEN: question prompt is missing after the food-chain statement"}
 {"id": "q_bio_812c4d70-0f3", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv2v01212qqaf2vns5gh", "subTopicId": "cmve6bv3801292qqa27g5tw48", "wrongSubject": null}
 {"id": "q_bio_35388716-45d", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv9h01612qqatdfpk7pr", "subTopicId": "cmve6bv9o01632qqace2z3ekv", "wrongSubject": null}
 {"id": "q_bio_e081c755-72b", "subjectId": "cmuygfi460004zqrjkmhd7xmh", "topicId": "cmve6bv2v01212qqaf2vns5gh", "subTopicId": "cmve6bv3101232qqaz5hk31tx", "wrongSubject": null}

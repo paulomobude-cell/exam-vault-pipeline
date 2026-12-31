@@ -405,7 +405,7 @@
 {"id": "q_csc_67bb5ded-dd6", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvv501hx2qqa974qidx0", "subTopicId": "cmve6bvvb01hz2qqaix63q8z1", "wrongSubject": null}
 {"id": "q_csc_3636dbb5-01e", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bw0b01kp2qqalbiexh5j", "subTopicId": "cmve6bw0h01kt2qqapye4ma16", "wrongSubject": null}
 {"id": "q_csc_b1517b66-eb7", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvuh01hd2qqa5cwt962w", "subTopicId": "cmve6bvur01hl2qqalsgfdwp2", "wrongSubject": null}
-{"id": "q_csc_831c6afc-65b", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvuh01hd2qqa5cwt962w", "subTopicId": "cmve6bvuq01hj2qqagji5e4ig", "wrongSubject": null}
+{"id": "q_csc_831c6afc-65b", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvuh01hd2qqa5cwt962w", "subTopicId": "cmve6bvuq01hj2qqagji5e4ig", "wrongSubject": "BROKEN: refers to Figure 11 showing a computer component that is not present"}
 {"id": "q_csc_ed932eb7-a45", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvxy01jl2qqadutcru7n", "subTopicId": "cmve6bvy701jr2qqamjc1fcxb", "wrongSubject": null}
 {"id": "q_csc_f5596caa-89b", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvuh01hd2qqa5cwt962w", "subTopicId": "cmve6bvuq01hj2qqagji5e4ig", "wrongSubject": null}
 {"id": "q_csc_3f1c2c7b-b71", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bw5a01nb2qqa9ce4udl4", "subTopicId": "cmve6bw5q01nj2qqaea3lx6nm", "wrongSubject": null}
@@ -413,7 +413,7 @@
 {"id": "q_csc_5e5cc700-b1b", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bwb401op2qqa79xy89wf", "subTopicId": "cmve6bwbe01or2qqa1a74grfk", "wrongSubject": null}
 {"id": "q_csc_8e767918-cd0", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvyg01jx2qqabervhkd2", "subTopicId": "cmve6bvyr01k32qqaffod1dlu", "wrongSubject": null}
 {"id": "q_csc_a0dc43f8-f6c", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvv501hx2qqa974qidx0", "subTopicId": "cmve6bvvb01hz2qqaix63q8z1", "wrongSubject": null}
-{"id": "q_csc_58d18d8a-765", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvxy01jl2qqadutcru7n", "subTopicId": "cmve6bvy701jr2qqamjc1fcxb", "wrongSubject": null}
+{"id": "q_csc_58d18d8a-765", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvxy01jl2qqadutcru7n", "subTopicId": "cmve6bvy701jr2qqamjc1fcxb", "wrongSubject": "BROKEN: refers to Figure 12 showing a file access method that is not present"}
 {"id": "q_csc_54405d6d-b88", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bw2501lp2qqaga5igdta", "subTopicId": "cmw979iav003odnqmsm0mcdfl", "wrongSubject": null}
 {"id": "q_csc_2bd352d2-84c", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvyy01k72qqa36yv1qr7", "subTopicId": "cmve6bvzg01k92qqak8hoo948", "wrongSubject": null}
 {"id": "q_csc_6261172f-aa7", "subjectId": "cmve6bvts01gt2qqadpwdolsk", "topicId": "cmve6bvxy01jl2qqadutcru7n", "subTopicId": "cmve6bvyc01jv2qqaw1xeb93a", "wrongSubject": null}

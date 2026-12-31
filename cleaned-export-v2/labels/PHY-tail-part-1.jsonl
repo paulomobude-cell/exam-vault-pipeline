@@ -64,7 +64,7 @@
 {"id": "q_phy_cc78b213-d9c", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buk200s32qqaywkcvnqv", "subTopicId": "cmve6buk700s52qqae7nfzm04", "wrongSubject": null}
 {"id": "q_phy_9d0eb4f7-ad4", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buc000o32qqao108wl61", "subTopicId": "cmve6buc500o52qqauw7j82aw", "wrongSubject": null}
 {"id": "q_phy_1f98979d-e0e", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bumw00th2qqahnetjqov", "subTopicId": "cmve6bun200tj2qqawsi2ohrs", "wrongSubject": null}
-{"id": "q_phy_db417744-4d8", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6budl00ot2qqaq6cxqsvt", "subTopicId": "cmve6budv00ov2qqakmmpjfit", "wrongSubject": null}
+{"id": "q_phy_db417744-4d8", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6budl00ot2qqaq6cxqsvt", "subTopicId": "cmve6budv00ov2qqakmmpjfit", "wrongSubject": "BROKEN: refers to a spring-extension figure that is not present"}
 {"id": "q_phy_a4dbaeb1-68b", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bupk00ux2qqatxobu70k", "subTopicId": "cmve6bupq00uz2qqai0nki3rp", "wrongSubject": null}
 {"id": "q_phy_af0a5ac9-f0d", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6budy00ox2qqaf79vw35h", "subTopicId": "cmve6bue800p52qqanxzsnmxp", "wrongSubject": null}
 {"id": "q_phy_1277352a-651", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bujm00rx2qqahq84oeck", "subTopicId": "cmve6bujz00s12qqam9x16fc2", "wrongSubject": null}
@@ -120,7 +120,7 @@
 {"id": "q_phy_d1ecd53e-37f", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6budy00ox2qqaf79vw35h", "subTopicId": "cmve6bue300oz2qqaa7geevba", "wrongSubject": null}
 {"id": "q_phy_783640d2-7d6", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buo100u12qqazy4y32d2", "subTopicId": "cmve6buo800u52qqa2fzj0plz", "wrongSubject": null}
 {"id": "q_phy_f079f4d0-f74", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bul800sl2qqaeq7bsdxi", "subTopicId": "cmve6bulc00sn2qqa97yor8rb", "wrongSubject": null}
-{"id": "q_phy_3a9a7bdf-485", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bumk00tb2qqa99ltjy7s", "subTopicId": "cmve6bumt00tf2qqa4x3dp01a", "wrongSubject": null}
+{"id": "q_phy_3a9a7bdf-485", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bumk00tb2qqa99ltjy7s", "subTopicId": "cmve6bumt00tf2qqa4x3dp01a", "wrongSubject": "BROKEN: refers to a circuit diagram that is not present"}
 {"id": "q_phy_ceb2ce61-864", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6buiv00rd2qqafr9l4onb", "subTopicId": "cmve6buj000rf2qqa5lk2p9pf", "wrongSubject": null}
 {"id": "q_phy_8161bf3a-621", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bu8f00lv2qqaskuyz6i2", "subTopicId": "cmve6bu8i00lx2qqaxukmdfum", "wrongSubject": null}
 {"id": "q_phy_5642f0bf-f1e", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bu8n00m12qqad8dg976l", "subTopicId": "cmve6bu8r00m32qqau3zl53jz", "wrongSubject": null}

@@ -118,7 +118,7 @@
 {"id":"q_phy_62a51097-d2e","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6bu8n00m12qqad8dg976l","subTopicId":"cmve6bu8x00m72qqa2mppb9lv","wrongSubject":null}
 {"id":"q_phy_eeda36ae-e33","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6buet00pd2qqa58gmawcu","subTopicId":"cmve6buf000pf2qqasf8piu04","wrongSubject":null}
 {"id":"q_phy_11f0f60e-a61","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6bu8n00m12qqad8dg976l","subTopicId":"cmve6bu9y00mt2qqamgiwomao","wrongSubject":null}
-{"id":"q_phy_3d6dcd3c-b6c","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6bufe00pn2qqaa1crvywp","subTopicId":"cmve6bufv00pp2qqadnutusho","wrongSubject":null}
+{"id": "q_phy_3d6dcd3c-b6c", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bufe00pn2qqaa1crvywp", "subTopicId": "cmve6bufv00pp2qqadnutusho", "wrongSubject": "BROKEN: refers to a heating-curve graph that is not present"}
 {"id":"q_phy_cabfaa90-a52","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6bu7t00ld2qqaz950frmw","subTopicId":"cmve6bu8300lj2qqaqbk9vmg0","wrongSubject":null}
 {"id":"q_phy_e2b93f01-83c","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6bu8n00m12qqad8dg976l","subTopicId":"cmve6bu8r00m32qqau3zl53jz","wrongSubject":null}
 {"id":"q_phy_c6ef28e6-58a","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6buks00sf2qqaqel598dv","subTopicId":"cmve6bul400sj2qqab6ctx6s5","wrongSubject":null}
@@ -126,7 +126,7 @@
 {"id":"q_phy_35d6e059-97e","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6buoi00uf2qqa4aztmmy2","subTopicId":"cmve6buox00ul2qqafp3f0gh8","wrongSubject":null}
 {"id":"q_phy_c7d836e6-d69","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6bu8n00m12qqad8dg976l","subTopicId":"cmve6bu9y00mt2qqamgiwomao","wrongSubject":null}
 {"id":"q_phy_ce22fed0-e4b","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6bued00p92qqagah2l5eu","subTopicId":"cmve6buej00pb2qqa1d0odlxh","wrongSubject":null}
-{"id":"q_phy_1f821444-4ab","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6bufe00pn2qqaa1crvywp","subTopicId":"cmve6bufv00pp2qqadnutusho","wrongSubject":null}
+{"id": "q_phy_1f821444-4ab", "subjectId": "cmuygfgqp0002zqrjjv4dzb0e", "topicId": "cmve6bufe00pn2qqaa1crvywp", "subTopicId": "cmve6bufv00pp2qqadnutusho", "wrongSubject": "BROKEN: refers to a sketched heating curve for water that is not present"}
 {"id":"q_phy_fa4cedac-ade","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6buk200s32qqaywkcvnqv","subTopicId":"cmve6buk700s52qqae7nfzm04","wrongSubject":null}
 {"id":"q_phy_6f4f6274-ff3","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6bu8n00m12qqad8dg976l","subTopicId":"cmve6bu9y00mt2qqamgiwomao","wrongSubject":null}
 {"id":"q_phy_c2246bc5-4c6","subjectId":"cmuygfgqp0002zqrjjv4dzb0e","topicId":"cmve6buat00nf2qqa39szdy7v","subTopicId":"cmve6bub700nl2qqa1mc2mi8j","wrongSubject":null}
