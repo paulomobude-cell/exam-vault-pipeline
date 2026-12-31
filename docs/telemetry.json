@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T08:19:39.163Z",
+  "updatedAt": "2026-12-31T08:41:16.962Z",
   "lastRunStatus": "continuing",
   "lastSource": "all",
   "totals": {
     "canonicalQuestions": 1371489,
     "withAnswerKey": 1010900,
-    "keyConflicts": 31935,
+    "keyConflicts": 31892,
     "missingKey": 360589,
     "totalAppearances": 1913201,
     "deduplicatedClonesSaved": 541712,
@@ -1446,10 +1446,10 @@
       "examBody": "NECO",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
-      "consecutiveBlocks": 5,
-      "nextRetryAfter": "2026-12-31T08:20:57.402Z",
-      "updatedAt": "2026-12-31T00:20:57.402Z"
+      "status": "asn_quarantined",
+      "consecutiveBlocks": 6,
+      "nextRetryAfter": "2027-01-01T08:40:41.357Z",
+      "updatedAt": "2026-12-31T08:40:41.357Z"
     },
     {
       "cursorKey": "gh-repo-search:waec-past-questions",
@@ -1518,10 +1518,10 @@
       "examBody": "POST_UTME",
       "nextPage": 1,
       "totalHarvested": 0,
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 5,
-      "nextRetryAfter": "2026-12-31T08:31:52.678Z",
-      "updatedAt": "2026-12-31T00:31:52.678Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T08:40:20.252Z"
     },
     {
       "cursorKey": "gh-disc-repo:nasiru4177/My_project:__ALL__",
@@ -11192,9 +11192,9 @@
       "totalHarvested": 2,
       "lastError": "code_search_http_429",
       "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T08:28:55.448Z",
-      "updatedAt": "2026-12-31T00:28:55.448Z"
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2026-12-31T16:40:21.377Z",
+      "updatedAt": "2026-12-31T08:40:21.377Z"
     },
     {
       "cursorKey": "gh-search:ghwmelite-dotcom/ask-ozzy:knowledge-docs/education/wassce/integrated-science-2020.json",
@@ -11778,10 +11778,10 @@
       "zeroYieldPages": 0,
       "gapStrikes": 0,
       "lastError": "cdx_error:TimeoutError: The operation was aborted due to timeout",
-      "status": "blocked",
-      "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T08:29:18.462Z",
-      "updatedAt": "2026-12-31T00:29:18.462Z"
+      "status": "asn_quarantined",
+      "consecutiveBlocks": 4,
+      "nextRetryAfter": "2027-01-01T08:40:41.217Z",
+      "updatedAt": "2026-12-31T08:40:41.217Z"
     },
     {
       "cursorKey": "classroom-archive:waec-y2025:government",
@@ -11828,10 +11828,10 @@
       "nextPage": 2,
       "totalHarvested": 2,
       "lastError": "code_search_http_429",
-      "status": "blocked",
+      "status": "active",
       "consecutiveBlocks": 3,
-      "nextRetryAfter": "2026-12-31T08:39:32.994Z",
-      "updatedAt": "2026-12-31T00:39:32.994Z"
+      "nextRetryAfter": null,
+      "updatedAt": "2026-12-31T08:40:20.252Z"
     },
     {
       "cursorKey": "gh-code-search:waec-question-csv",
@@ -12774,6 +12774,16 @@
   ],
   "recentRuns": [
     {
+      "runId": "gh_52932360021_1",
+      "source": "all",
+      "itemsFetched": 0,
+      "newCanonical": 0,
+      "clonesLinked": 0,
+      "keyConflicts": 0,
+      "status": "continuing",
+      "timestamp": "2026-12-31T08:41:09.222Z"
+    },
+    {
       "runId": "gh_52929382913_1",
       "source": "all",
       "itemsFetched": 0,
@@ -13012,16 +13022,6 @@
       "keyConflicts": 90,
       "status": "continuing",
       "timestamp": "2026-12-31T02:33:28.871Z"
-    },
-    {
-      "runId": "gh_52884218315_1",
-      "source": "all",
-      "itemsFetched": 45,
-      "newCanonical": 0,
-      "clonesLinked": 45,
-      "keyConflicts": 15,
-      "status": "continuing",
-      "timestamp": "2026-12-31T02:20:04.562Z"
     }
   ]
 }
