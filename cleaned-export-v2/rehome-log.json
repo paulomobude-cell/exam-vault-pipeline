@@ -1066,6 +1066,58 @@
     "stemPreview": "Which event marks the migration of the Prophet to Medina?"
   },
   {
+    "id": "q_bio_282d50de-776",
+    "currentSubjectCode": "BIO",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6budy00ox2qqaf79vw35h",
+    "targetTopicTitle": "Pressure",
+    "targetSubTopicId": "cmve6bue500p12qqa8s5xklyu",
+    "targetSubTopicTitle": "Definition of atmospheric pressure",
+    "note": "Physics: barometer/atmospheric pressure question was in BIO.",
+    "stemPreview": "Atmospheric pressure is measured using a"
+  },
+  {
+    "id": "q_bio_b6dfb1d2-3e3",
+    "currentSubjectCode": "BIO",
+    "targetSubjectId": "cmuygfgqp0002zqrjjv4dzb0e",
+    "targetSubjectName": "Physics",
+    "targetSubjectSlug": "physics",
+    "targetTopicId": "cmve6buc000o32qqao108wl61",
+    "targetTopicTitle": "Work, Energy and Power",
+    "targetSubTopicId": "cmve6buc500o52qqauw7j82aw",
+    "targetSubTopicTitle": "Definition of work, energy and power",
+    "note": "Physics: first law of thermodynamics/conservation of energy question was in BIO.",
+    "stemPreview": "The first law of thermodynamics states that energy is?"
+  },
+  {
+    "id": "q_bio_bd578d69-567",
+    "currentSubjectCode": "BIO",
+    "targetSubjectId": "cmuygfhfp0003zqrjh2d70ltt",
+    "targetSubjectName": "Chemistry",
+    "targetSubjectSlug": "chemistry",
+    "targetTopicId": "cmve6burt00w52qqavio9jjqo",
+    "targetTopicTitle": "Atomic Structure and Bonding",
+    "targetSubTopicId": "cmve6bury00w72qqaem0ownqy",
+    "targetSubTopicTitle": "(i)The concept of atoms, molecules and ions, the works of Dalton, Millikan, Rutherford, Moseley, Thompson and Bohr",
+    "note": "Chemistry: electronic configuration/unpaired electrons question was in BIO.",
+    "stemPreview": "How many unpaired electrons are there in an atom of an element with the following electronic configuration $1S^2S^22P^2$?"
+  },
+  {
+    "id": "q_bio_ee51d723-737",
+    "currentSubjectCode": "BIO",
+    "targetSubjectId": "cmuygfhfp0003zqrjh2d70ltt",
+    "targetSubjectName": "Chemistry",
+    "targetSubjectSlug": "chemistry",
+    "targetTopicId": "cmve6burt00w52qqavio9jjqo",
+    "targetTopicTitle": "Atomic Structure and Bonding",
+    "targetSubTopicId": "cmve6bury00w72qqaem0ownqy",
+    "targetSubTopicTitle": "(i)The concept of atoms, molecules and ions, the works of Dalton, Millikan, Rutherford, Moseley, Thompson and Bohr",
+    "note": "Chemistry: atomic mass number question was in BIO.",
+    "stemPreview": "The mass number of an atom of an element is sum of its _____________"
+  },
+  {
     "id": "q_chm_0ccbb615-5dc",
     "currentSubjectCode": "CHM",
     "targetSubjectId": "cmuygfi460004zqrjkmhd7xmh",

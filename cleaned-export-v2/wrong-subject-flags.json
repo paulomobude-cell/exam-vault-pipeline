@@ -4060,11 +4060,781 @@
     "stemPreview": "Ben Claude used the term \"environment\" in his book, \"The Two Cultures and the Scientific Revolution\" in what year?"
   },
   {
+    "id": "q_bio_01f61099-777",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a food web diagram that is not present",
+    "stemPreview": "In the food web shown, the organisms that are primary consumers are"
+  },
+  {
+    "id": "q_bio_0a7eac00-92a",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled blood vessel diagram that is not present",
+    "stemPreview": "The blood in the vessel labelled X, compared with that entering the kidney, has"
+  },
+  {
+    "id": "q_bio_0ce9979a-000",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled plant-cell diagram that is not present",
+    "stemPreview": "The large structure labelled X in the plant cell is the"
+  },
+  {
+    "id": "q_bio_0da01e92-4da",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of concentrations that is not present",
+    "stemPreview": "From the table, urea is concentrated in the urine about"
+  },
+  {
+    "id": "q_bio_0fdae8d3-941",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Punnett square that is not present",
+    "stemPreview": "From the Punnett square shown, if 400 offspring were produced, the expected number of tall plants is"
+  },
+  {
+    "id": "q_bio_1233c7fc-344",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a food chain that is not present",
+    "stemPreview": "In the food chain shown, the tertiary consumer is the"
+  },
+  {
+    "id": "q_bio_129d6df2-66d",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a growth curve that is not present",
+    "stemPreview": "In the growth curve shown, the rapid increase in numbers occurs in phase"
+  },
+  {
+    "id": "q_bio_12e3b1ce-cec",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a food web that is not present",
+    "stemPreview": "How many food chains in the food web shown end with the hawk?"
+  },
+  {
+    "id": "q_bio_150b7586-116",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a blood typing results table that is not present",
+    "stemPreview": "The table shows the results of mixing a blood sample with anti-A and anti-B serum. The blood group is"
+  },
+  {
+    "id": "q_bio_150f91f2-cbd",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, the percentage of students with blood group A is"
+  },
+  {
+    "id": "q_bio_1a7444f4-f06",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to root system diagrams that are not present",
+    "stemPreview": "The classes of plants the root systems in diagrams I and II above represent respectively are _____________"
+  },
+  {
+    "id": "q_bio_1b041f66-e5d",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pyramid of energy diagram that is not present",
+    "stemPreview": "In the pyramid of energy illustrated above, the organism with the least amount of transferred energy is ____________"
+  },
+  {
+    "id": "q_bio_1b615ab4-9fb",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pyramid diagram that is not present",
+    "stemPreview": "The pyramid shown is inverted at the base because"
+  },
+  {
+    "id": "q_bio_1b64ba38-05c",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of cassava plant height that is not present",
+    "stemPreview": "The approximate height of most cassava plants is"
+  },
+  {
+    "id": "q_bio_1ec1b57e-746",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a vertebra diagram that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/54ff7771fdb9a2a5fe06c58983b8a29bd493d0b9' width='300'/>\n\n<b>Use the diagram to answer the q"
+  },
+  {
+    "id": "q_bio_20f840e9-967",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a population graph with curves that is not present",
+    "stemPreview": "From the graph, the carrying capacity for the population shown by curve B is about"
+  },
+  {
+    "id": "q_bio_21656ea6-8b5",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a valve labelled X in a diagram that is not present",
+    "stemPreview": "The function of the valve labelled X is to"
+  },
+  {
+    "id": "q_bio_240200f2-3ad",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an aquatic food chain shown that is not present",
+    "stemPreview": "In the aquatic food chain shown, the primary consumer is"
+  },
+  {
+    "id": "q_bio_27103233-a1b",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pyramid of energy diagram with labelled levels that is not present",
+    "stemPreview": "The diagram is a pyramid of energy. Which level contains the primary consumers?"
+  },
+  {
+    "id": "q_bio_282d50de-776",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: barometer/atmospheric pressure question was in BIO.",
+    "stemPreview": "Atmospheric pressure is measured using a"
+  },
+  {
+    "id": "q_bio_29cf2ec2-d3c",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled flower diagram that is not present",
+    "stemPreview": "The function of the part labelled X in the flower is to"
+  },
+  {
+    "id": "q_bio_2ad8b2fd-652",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of mixed culture populations that is not present",
+    "stemPreview": "From the graph, species B in mixed culture"
+  },
+  {
+    "id": "q_bio_2b256d85-75d",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to quadrat count data that are not present",
+    "stemPreview": "Using the quadrat counts shown (each quadrat 1 m²), the estimated number of plants in a field of 250 m² is"
+  },
+  {
+    "id": "q_bio_2bb27b9f-8ec",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a nitrogen cycle diagram that is not present",
+    "stemPreview": "In the nitrogen cycle diagram, process Q is carried out by"
+  },
+  {
+    "id": "q_bio_2d0522c3-b81",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of inhaled and exhaled air that is not present",
+    "stemPreview": "From the table, the percentage of carbon dioxide in exhaled air is about"
+  },
+  {
+    "id": "q_bio_2ff3f525-d59",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a food web that is not present",
+    "stemPreview": "In the food web shown, the snake feeds at"
+  },
+  {
+    "id": "q_bio_305ba000-183",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pyramid of numbers diagram that is not present",
+    "stemPreview": "In the pyramid of numbers shown, the secondary consumers are the"
+  },
+  {
+    "id": "q_bio_3062fa1c-0ed",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of an eye defect that is not present",
+    "stemPreview": "The function of the lens used to correct this eye defect is to"
+  },
+  {
+    "id": "q_bio_333bd2df-732",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a bar chart that is not present",
+    "stemPreview": "From the bar chart, the most common blood group among the students is"
+  },
+  {
+    "id": "q_bio_3348d2b8-4d2",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of soil samples that is not present",
+    "stemPreview": "From the table, the sample most likely to be sandy is"
+  },
+  {
+    "id": "q_bio_336d0e92-fd3",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph shows two types of population growth. Curve A represents"
+  },
+  {
+    "id": "q_bio_37437698-bc9",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled leaf section diagram that is not present",
+    "stemPreview": "The layer labelled X in the leaf section contains most of the"
+  },
+  {
+    "id": "q_bio_384f050d-338",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a climate graph that is not present",
+    "stemPreview": "The climate graph shown would best suit which type of habitat?"
+  },
+  {
+    "id": "q_bio_4b8777b8-fbf",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "From the histogram, the number of students taller than 175 cm is"
+  },
+  {
+    "id": "q_bio_4c350d1a-0b6",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled diagram of a neuron/cell body that is not present",
+    "stemPreview": "The structure labelled X inside the cell body is the"
+  },
+  {
+    "id": "q_bio_4c8ce51d-bc0",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a climate graph that is not present",
+    "stemPreview": "The climate graph shown is most likely for a station in the"
+  },
+  {
+    "id": "q_bio_4ef143bc-0f4",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an animal diagram that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/1cce70bb83f2561bf8d341baae8eb434c5b5a0af' width='300'/>\n\n<b>Use the diagram to answer the q"
+  },
+  {
+    "id": "q_bio_4f937faa-6a0",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a predator-prey population graph that is not present",
+    "stemPreview": "The graph shows the populations of a predator and its prey over time. Which curve represents the prey?"
+  },
+  {
+    "id": "q_bio_5074452e-0a3",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a climate graph that is not present",
+    "stemPreview": "Which vegetation type would you expect at the station whose climate graph is shown?"
+  },
+  {
+    "id": "q_bio_50ce7933-e43",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table compares two samples of air. Which sample is exhaled air?"
+  },
+  {
+    "id": "q_bio_53a13ca2-b4c",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled plant cell diagram that is not present",
+    "stemPreview": "In the plant cell shown, the part labelled X"
+  },
+  {
+    "id": "q_bio_552c9201-09e",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a digestive system diagram with part X that is not present",
+    "stemPreview": "The main function of the part labelled X in the digestive system is to"
+  },
+  {
+    "id": "q_bio_55d199df-54a",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a test tube labelled II/diagram that is not present",
+    "stemPreview": "What will be the colour of the solution in the test tube labelled II at"
+  },
+  {
+    "id": "q_bio_5600f41e-2a2",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a food chain that is not present",
+    "stemPreview": "In the food chain shown, the producer is"
+  },
+  {
+    "id": "q_bio_56390921-a51",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "From the graph, potato pieces placed in distilled water (0 mol dm-3)"
+  },
+  {
+    "id": "q_bio_5897ddba-7cd",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: administrative question asks which Biology question paper type was given, not an academic taxonomy item",
+    "stemPreview": "Which Question Paper Type of Biology is given to you?"
+  },
+  {
+    "id": "q_bio_5a490bb6-599",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled animal cell diagram that is not present",
+    "stemPreview": "The part labelled X in the animal cell makes"
+  },
+  {
+    "id": "q_bio_5b08ed56-21b",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Punnett square that is not present",
+    "stemPreview": "From the Punnett square shown, the genotypic ratio of the offspring is"
+  },
+  {
+    "id": "q_bio_5e21e6bf-070",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ecological zones table that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/7af18ea578f7ad608bbf5315f0921afef5fcedd4' width='300'/>\n\n<b>Use the table below to answer t"
+  },
+  {
+    "id": "q_bio_5fcb4254-7f5",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a cell diagram/table that is not present",
+    "stemPreview": "Which pair of cells perform similar functions?"
+  },
+  {
+    "id": "q_bio_61fece51-94e",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a data table that is not present",
+    "stemPreview": "If the field sampled in the table has an area of 200 square metres, the estimated total number of plant X is"
+  },
+  {
+    "id": "q_bio_6e4fa42c-9b8",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a leaf section diagram with space labelled X that is not present",
+    "stemPreview": "The space labelled X in the leaf section"
+  },
+  {
+    "id": "q_bio_6e9fec1e-513",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a nephron diagram with part labelled X that is not present",
+    "stemPreview": "The part labelled X of the nephron is the"
+  },
+  {
+    "id": "q_bio_702749cd-1ba",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a leaf section diagram with cells labelled X that is not present",
+    "stemPreview": "The cells labelled X in the leaf section"
+  },
+  {
+    "id": "q_bio_734c59a8-07d",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled kidney diagram that is not present",
+    "stemPreview": "Bowman's capsule are located in the part labelled"
+  },
+  {
+    "id": "q_bio_738a8696-c31",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled leaf diagram that is not present",
+    "stemPreview": "The structure labelled X in the leaf section"
+  },
+  {
+    "id": "q_bio_7571cdfd-201",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: administrative question asks which Biology question paper type was given, not an academic taxonomy item",
+    "stemPreview": "Which Biology Question Paper Type is given to you?"
+  },
+  {
+    "id": "q_bio_7905e87c-8af",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "From the histogram, the modal height class is"
+  },
+  {
+    "id": "q_bio_7c000659-eb5",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram that is not present",
+    "stemPreview": "The part labelled <b>a</b> in the above diagram is used for"
+  },
+  {
+    "id": "q_bio_7e61eb29-f96",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled diagram of a plant cell that is not present",
+    "stemPreview": "The part labelled X in this plant cell is made of"
+  },
+  {
+    "id": "q_bio_8639c5da-148",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an ecological zones table that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/7af18ea578f7ad608bbf5315f0921afef5fcedd4' width='300'/>\n\n<b>Use the table to answer the que"
+  },
+  {
+    "id": "q_bio_865be914-eb5",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of quadrat data that is not present",
+    "stemPreview": "From the table, the percentage frequency of plant X (the percentage of quadrats in which it occurs) is"
+  },
+  {
     "id": "q_bio_880e6cf1-608",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: both A (bacteria break down proteins) and B (bacteria fix nitrogen gas) are valid roles in the nitrogen cycle; two valid options",
     "stemPreview": "In the nitrogen cycle, what do bacteria do?"
+  },
+  {
+    "id": "q_bio_889f494c-5e3",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled nitrogen cycle diagram that is not present",
+    "stemPreview": "In the nitrogen cycle diagram, the process labelled P is"
+  },
+  {
+    "id": "q_bio_8a3d35f7-f86",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a genetic cross diagram that is not present",
+    "stemPreview": "The illustration below is a genetic diagram. Study it and answer the question E E E I II e III IV What is the genotypic ratio"
+  },
+  {
+    "id": "q_bio_8bf24456-2b2",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "From the graph, the number of moults shown is"
+  },
+  {
+    "id": "q_bio_8c62dfdf-e2c",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled diagram of a flower that is not present",
+    "stemPreview": "The flower of plants belongs to the part labelled"
+  },
+  {
+    "id": "q_bio_8c782fdf-4a3",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an animal cell diagram with part labelled X that is not present",
+    "stemPreview": "The part labelled X in the animal cell is"
+  },
+  {
+    "id": "q_bio_8f048a04-4d1",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a savanna climate graph that is not present",
+    "stemPreview": "From the savanna climate graph shown, the number of months with no rainfall at all is"
+  },
+  {
+    "id": "q_bio_921b5acb-b3f",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled animal cell diagram that is not present",
+    "stemPreview": "The function of the part labelled X in this animal cell is to"
+  },
+  {
+    "id": "q_bio_92bac0cf-7cb",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a food web diagram that is not present",
+    "stemPreview": "In the food web shown, the number of food chains that end with the hawk and begin with grass is"
+  },
+  {
+    "id": "q_bio_9371d1ab-a94",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sigmoid growth curve graph that is not present",
+    "stemPreview": "On the sigmoid growth curve shown, the point at which growth is fastest (exponential phase) is"
+  },
+  {
+    "id": "q_bio_93f11378-24c",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "In the graph shown, curve B levels off because"
+  },
+  {
+    "id": "q_bio_96fb5359-5db",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled diagram/nephron with part X that is not present",
+    "stemPreview": "The process that occurs in the part labelled X is"
+  },
+  {
+    "id": "q_bio_97b4377c-1fa",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of bird feet labelled III that is not present",
+    "stemPreview": "The foot labelled III is strong and has blunt claws"
+  },
+  {
+    "id": "q_bio_98a32149-115",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "From the table, the volume of water retained by sample R is"
+  },
+  {
+    "id": "q_bio_98da815d-b27",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to labelled parts in a diagram that is not present",
+    "stemPreview": "The essential parts of the flower are labelled ___________"
+  },
+  {
+    "id": "q_bio_9bf95d08-3f4",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled leaf diagram that is not present",
+    "stemPreview": "Name the layer labelled X in the leaf section."
+  },
+  {
+    "id": "q_bio_9d94779f-9a4",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a food web diagram that is not present",
+    "stemPreview": "In the food web shown, the hawk obtains food from"
+  },
+  {
+    "id": "q_bio_9f2a449c-341",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to organisms labelled I-IV in a list/diagram that is not present",
+    "stemPreview": "Which of the following organisms are notable agricultural pests?"
+  },
+  {
+    "id": "q_bio_9fd5b038-45a",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a plant cell diagram with part X that is not present",
+    "stemPreview": "Which statement about the part labelled X in this plant cell is correct?"
+  },
+  {
+    "id": "q_bio_a3398369-1f5",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a food web diagram that is not present",
+    "stemPreview": "In the food web shown, the snake is both a secondary and a tertiary consumer because it feeds on"
+  },
+  {
+    "id": "q_bio_a378bac9-e77",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "From the graph, potato pieces in 0.8 mol dm-3 sucrose solution"
+  },
+  {
+    "id": "q_bio_a5194224-131",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: administrative question asks which Biology question paper type was given, not an academic taxonomy item",
+    "stemPreview": "Which Question Paper Type of Biology as indicated above is given to you?"
+  },
+  {
+    "id": "q_bio_a7b3dd9a-f45",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a carbon cycle diagram that is not present",
+    "stemPreview": "In the carbon cycle diagram, process A is"
+  },
+  {
+    "id": "q_bio_a7e9b6f0-0e4",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to phase R of a growth curve but no figure/graph is present to identify phase R",
+    "stemPreview": "At phase R of the growth curve, the"
+  },
+  {
+    "id": "q_bio_a94392eb-fca",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a genetic diagram that is not present",
+    "stemPreview": "The illustration below is a genetic diagram. Study it and answer the question below E E E I II e III IV What do the labels I, II, III, and I"
+  },
+  {
+    "id": "q_bio_aa7d22ea-87f",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of climatic zones that is not present",
+    "stemPreview": "Use the table below to answer the question.\nFrom the table high relative humidity will be expected in zones"
+  },
+  {
+    "id": "q_bio_acb09e87-26f",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an energy pyramid diagram that is not present",
+    "stemPreview": "In the pyramid of energy shown, the amount of energy lost between level A and level B is"
+  },
+  {
+    "id": "q_bio_ad5d5c65-9fb",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the organism labelled III in a diagram/figure that is not present",
+    "stemPreview": "The adult form of the organism labelled III is a vector of"
+  },
+  {
+    "id": "q_bio_b2018bf3-568",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of soil samples that is not present",
+    "stemPreview": "From the table, sample R is most likely"
+  },
+  {
+    "id": "q_bio_b3372666-e66",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a vertebra diagram that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/54ff7771fdb9a2a5fe06c58983b8a29bd493d0b9' width='300'/>\n<b>Use the diagram to answer the qu"
+  },
+  {
+    "id": "q_bio_b3b10a05-a2b",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled animal-cell diagram that is not present",
+    "stemPreview": "The part labelled X in the animal cell is the site of"
+  },
+  {
+    "id": "q_bio_b4558623-b13",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a food chain that is not present",
+    "stemPreview": "In the food chain shown, the secondary consumer is the"
+  },
+  {
+    "id": "q_bio_b6dfb1d2-3e3",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: first law of thermodynamics/conservation of energy question was in BIO.",
+    "stemPreview": "The first law of thermodynamics states that energy is?"
+  },
+  {
+    "id": "q_bio_bd578d69-567",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "Chemistry: electronic configuration/unpaired electrons question was in BIO.",
+    "stemPreview": "How many unpaired electrons are there in an atom of an element with the following electronic configuration $1S^2S^22P^2$?"
+  },
+  {
+    "id": "q_bio_c011fecb-4be",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an experiment that is not present",
+    "stemPreview": "The title which could be given to the above experiment is"
+  },
+  {
+    "id": "q_bio_c6095e49-639",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Punnett square that is not present",
+    "stemPreview": "From the Punnett square shown, the fraction of tall offspring that are homozygous is"
+  },
+  {
+    "id": "q_bio_c6f8ac51-54c",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled plant cell diagram that is not present",
+    "stemPreview": "The part labelled X in the plant cell contains"
+  },
+  {
+    "id": "q_bio_c7b0bc47-edd",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a histogram that is not present",
+    "stemPreview": "From the histogram, the total number of students measured is"
+  },
+  {
+    "id": "q_bio_cc7aa496-4f5",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a food chain that is not present",
+    "stemPreview": "In the food chain shown, the organism at the fourth trophic level is the"
+  },
+  {
+    "id": "q_bio_ccd08326-e10",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled plant-cell diagram that is not present",
+    "stemPreview": "Identify the thin layer labelled X in the plant cell."
+  },
+  {
+    "id": "q_bio_ce88e771-8c8",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of cells labelled I, III, IV and V that is not present",
+    "stemPreview": "In which of the cells is anaerobic respiration likely to take place?"
+  },
+  {
+    "id": "q_bio_d2ad9498-b3f",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a leaf section diagram with layer labelled X that is not present",
+    "stemPreview": "The layer labelled X in the leaf section"
+  },
+  {
+    "id": "q_bio_d31b160d-79b",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a growth curve that is not present",
+    "stemPreview": "In the growth curve shown, phase P is the"
+  },
+  {
+    "id": "q_bio_d4b3e2fb-d07",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a carbon cycle diagram with process D that is not present",
+    "stemPreview": "Process D in the carbon cycle diagram adds carbon dioxide to the air through the"
+  },
+  {
+    "id": "q_bio_d5d97273-401",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled leaf diagram that is not present",
+    "stemPreview": "The layer labelled X in the leaf section is the"
+  },
+  {
+    "id": "q_bio_d62c4306-97f",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a flower diagram that is not present",
+    "stemPreview": "The diagramis an illustration of a part of a flower. Study it and answer the question below;\nThe function of the part labeled I is"
+  },
+  {
+    "id": "q_bio_d805304d-281",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a placentation diagram that is not present",
+    "stemPreview": "The type of placentation shown is"
+  },
+  {
+    "id": "q_bio_dc10960c-617",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sigmoid growth curve diagram with labelled phases that is not present",
+    "stemPreview": "On the sigmoid growth curve shown, the stationary (plateau) phase is labelled"
+  },
+  {
+    "id": "q_bio_deca62b2-e93",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a sigmoid growth curve graph that is not present",
+    "stemPreview": "The graph shows a typical sigmoid growth curve. The lag phase, where growth is slow, is labelled"
   },
   {
     "id": "q_bio_e0687506-dbe",
@@ -4074,11 +4844,67 @@
     "stemPreview": "A tissue can best be defined as ____________"
   },
   {
+    "id": "q_bio_ebbfcb39-306",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a numbered experiment diagram that is not present",
+    "stemPreview": "The function of number 5 in the experiment is to eliminate"
+  },
+  {
+    "id": "q_bio_ec69cc59-ef7",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a leaf diagram with numbered parts that is not present",
+    "stemPreview": "Which parts of the leaf tested positive for starch at the end of the experiment?"
+  },
+  {
+    "id": "q_bio_ed5658a8-c10",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "Using the test results in the table, the donor's blood group is"
+  },
+  {
+    "id": "q_bio_ee51d723-737",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "Chemistry: atomic mass number question was in BIO.",
+    "stemPreview": "The mass number of an atom of an element is sum of its _____________"
+  },
+  {
+    "id": "q_bio_ef339f42-9d3",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of two species grown together that is not present",
+    "stemPreview": "The graph shows the numbers of two species grown together in the same culture. The result shows"
+  },
+  {
+    "id": "q_bio_f3ec66b1-e4d",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of quadrat counts that is not present",
+    "stemPreview": "The table shows the number of plant X in five 1 m2 quadrats. The mean density of plant X is"
+  },
+  {
     "id": "q_bio_f51cca39-33f",
     "currentSubjectCode": "BIO",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: garbled options ('Ilmestone', 'Flrewood') and verified B wrong; coal (D) is the fossil fuel",
     "stemPreview": "One example of fossil fuels is ____________"
+  },
+  {
+    "id": "q_bio_f6b2da1e-f82",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled leaf diagram that is not present",
+    "stemPreview": "The opening labelled X in the leaf section is a"
+  },
+  {
+    "id": "q_bio_fb6870dc-311",
+    "currentSubjectCode": "BIO",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a labelled diagram that is not present",
+    "stemPreview": "Which of the labelled parts is filled with cerebrospinal fluid?"
   },
   {
     "id": "q_chm_003077a1-c8a",
