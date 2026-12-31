@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-31T10:37:44.971Z",
-  "cleanRevision": "3.8.0-clean-diagrams-phy",
+  "updatedAt": "2026-12-31T11:00:36.399Z",
+  "cleanRevision": "3.8.1-ngq-clean",
   "proxyHunterBootstrapRev": "3.8.0-positive-dom-proof",
   "continuousLoopEnabled": true,
   "loopBreakSeconds": 60,
   "idleBreakSeconds": 300,
-  "userAgentIndex": 0,
+  "userAgentIndex": 1,
   "requestDelayMs": 650,
   "maxPagesPerAdapter": 60,
   "forcePlaywrightAdapters": [
@@ -29,5 +29,5 @@
     "myschoolgist",
     "assure"
   ],
-  "lastTuningAction": "Unlocked 3 cooled-down cursor(s) & rotated UA to #0."
+  "lastTuningAction": "Sanitized (0 BIO->PHY rerouted, -6665 invalid Qs, 18 ngq Qs cleaned, 1637 answer keys backfilled, 1642 fingerprints refreshed, +243 WebP diagrams, 368 SQL batches). | Unlocked 2 cooled-down cursor(s) & rotated UA to #1."
 }
