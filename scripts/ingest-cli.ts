@@ -9,7 +9,7 @@ import { harvestSmartestNg } from "./harvesters/smartest-ng.js";
 import { harvestKuulchatWassce } from "./harvesters/kuulchat-wassce.js";
 import { harvestGhLearnerWassce } from "./harvesters/ghlearner-wassce.js";
 import { harvestAcadmateNg } from "./harvesters/acadmate-ng.js";
-import { harvestNgQbanks } from "./harvesters/ng-qbanks.js";
+import { closeNgQbanksBrowser, harvestNgQbanks } from "./harvesters/ng-qbanks.js";
 import { harvestSchoolNgrClassroom } from "./harvesters/schoolngr-classroom.js";
 import { harvestWaecElearning } from "./harvesters/waec-elearning.js";
 import { harvestWaybackArchive } from "./harvesters/wayback-archive.js";
@@ -334,6 +334,7 @@ async function main() {
     await buildAndWritePublicTelemetry("degraded", sourceMode);
     throw err;
   } finally {
+    await closeNgQbanksBrowser().catch(() => undefined);
     await closeSharedBrowser();
   }
 }

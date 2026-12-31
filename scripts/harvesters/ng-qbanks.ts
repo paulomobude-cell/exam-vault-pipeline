@@ -1,5 +1,6 @@
 import * as cheerio from "cheerio";
 import pLimit from "p-limit";
+import { Browser, BrowserContext, chromium } from "playwright";
 import { CrawlCursorEntry, ExamBody, RawHarvestedQuestion } from "../lib/types.js";
 import { isUnproxiedAzureRunner, USER_AGENT_POOL } from "../lib/http.js";
 import { cleanHtmlFragmentToMd, normalizeExamBody, normalizeSubjectCode } from "../lib/normalize.js";
@@ -183,12 +184,104 @@ type FetchResult = {
   error?: string;
 };
 
+// Cloudflare in front of vantelum.com returns 403 to plain undici fetches
+// from GitHub-hosted runner IPs. A real headless Chromium passes the browser
+// check (and keeps the clearance cookie in one shared context).
+let vantelumBrowser: Browser | null = null;
+let vantelumContext: BrowserContext | null = null;
+let vantelumUseBrowserOnly = false;
+
+async function fetchVantelumViaBrowser(url: string, breaker: HostCircuitBreaker, timeoutMs: number): Promise<FetchResult> {
+  try {
+    if (!vantelumBrowser || !vantelumBrowser.isConnected()) {
+      vantelumBrowser = await chromium.launch({
+        headless: true,
+        args: ["--disable-blink-features=AutomationControlled", "--no-sandbox"],
+      });
+      vantelumContext = await vantelumBrowser.newContext({
+        userAgent: firstUa(0),
+        locale: "en-GB",
+        viewport: { width: 1366, height: 768 },
+      });
+      await vantelumContext.addInitScript(() => {
+        Object.defineProperty(navigator, "webdriver", { get: () => false });
+      });
+    }
+    const ctx = vantelumContext!;
+    const page = await ctx.newPage();
+    try {
+      let resp = await page.goto(url, { waitUntil: "domcontentloaded", timeout: timeoutMs + 8_000 });
+      let status = resp?.status() ?? 0;
+      await page.waitForTimeout(2_200);
+      let html = await page.content();
+      if (/just a moment|checking your browser|cf-browser-verification|challenge-platform/i.test(html.slice(0, 8000))) {
+        await page.waitForTimeout(4_500);
+        const retry = await page.reload({ waitUntil: "domcontentloaded", timeout: timeoutMs + 8_000 }).catch(() => null);
+        if (retry) status = retry.status();
+        html = await page.content();
+      }
+      const kind = classifyHttpResponse(status, html.slice(0, 4096));
+      const ok = status >= 200 && status < 300 && kind === "ok";
+      if (ok) {
+        vantelumUseBrowserOnly = true;
+        breaker.recordOutcome(url, "ok", status);
+      } else if (kind === "waf_block" || kind === "rate_limited") {
+        breaker.recordOutcome(url, kind, status, `browser_http_${status}`);
+      }
+      return {
+        ok,
+        status,
+        text: html,
+        kind,
+        error: ok ? undefined : `browser HTTP ${status}`,
+      };
+    } finally {
+      await page.close().catch(() => undefined);
+    }
+  } catch (err) {
+    return {
+      ok: false,
+      status: 0,
+      text: "",
+      kind: "transient_error",
+      error: `browser: ${String((err as Error)?.message ?? err).slice(0, 140)}`,
+    };
+  }
+}
+
+export async function closeNgQbanksBrowser(): Promise<void> {
+  try {
+    await vantelumContext?.close();
+  } catch {
+    // ignore
+  }
+  try {
+    await vantelumBrowser?.close();
+  } catch {
+    // ignore
+  }
+  vantelumContext = null;
+  vantelumBrowser = null;
+}
+
 async function fetchPage(
   url: string,
   breaker: HostCircuitBreaker,
   uaIndex: number,
   timeoutMs = 20_000
 ): Promise<FetchResult> {
+  let hostname = "";
+  try {
+    hostname = new URL(url).hostname.toLowerCase();
+  } catch {
+    // ignore
+  }
+
+  if (hostname === "vantelum.com" && vantelumUseBrowserOnly) {
+    const browserRes = await fetchVantelumViaBrowser(url, breaker, timeoutMs);
+    if (browserRes.ok || browserRes.status !== 0) return browserRes;
+  }
+
   try {
     const res = await fetch(url, {
       headers: HTML_HEADERS(firstUa(uaIndex)),
@@ -200,6 +293,9 @@ async function fetchPage(
     // A plain fetch without browser Accept headers gets 406 from dantops; treat
     // any 406 as a host-level block rather than a per-paper failure.
     if (res.status === 406) kind = "waf_block";
+    if (hostname === "vantelum.com" && (kind === "waf_block" || kind === "rate_limited")) {
+      return await fetchVantelumViaBrowser(url, breaker, timeoutMs);
+    }
     if (kind === "ok") {
       breaker.recordOutcome(url, "ok", res.status);
     } else if (kind === "waf_block" || kind === "rate_limited") {
@@ -207,6 +303,9 @@ async function fetchPage(
     }
     return { ok: res.ok, status: res.status, text, kind };
   } catch (err) {
+    if (hostname === "vantelum.com") {
+      return await fetchVantelumViaBrowser(url, breaker, timeoutMs);
+    }
     return {
       ok: false,
       status: 0,
