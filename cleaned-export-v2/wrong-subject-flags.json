@@ -840,11 +840,613 @@
     "stemPreview": "One example of fossil fuels is ____________"
   },
   {
+    "id": "q_chm_003077a1-c8a",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of water samples that is not present",
+    "stemPreview": "The table shows how four water samples lather with soap before and after boiling. Which sample contains only temporary hardness?"
+  },
+  {
+    "id": "q_chm_01d2e615-8a7",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an outline periodic table that is not present",
+    "stemPreview": "In the outline periodic table shown, elements X and Y would combine to form a compound with formula"
+  },
+  {
+    "id": "q_chm_0454c98d-117",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a rate graph that is not present",
+    "stemPreview": "In the rate graph shown, both curves reach the same final volume because"
+  },
+  {
+    "id": "q_chm_04db4b64-605",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a dot-and-cross diagram that is not present",
+    "stemPreview": "The dot-and-cross diagram shows the bonding in a molecule of"
+  },
+  {
+    "id": "q_chm_05c18f01-4fd",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of samples that is not present",
+    "stemPreview": "From the same table, which sample contains permanent hardness?"
+  },
+  {
+    "id": "q_chm_0959552b-290",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a displayed compound structure that is not present",
+    "stemPreview": "IUPAC name for the compound (structure-based) is"
+  },
+  {
+    "id": "q_chm_0a60506e-002",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: administrative question asks which Chemistry question paper type was given, not an academic taxonomy item",
+    "stemPreview": "Which Chemistry Question Paper Type is given to you?"
+  },
+  {
+    "id": "q_chm_0a93f5f7-c9e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a solubility curve above that is not present",
+    "stemPreview": "The solubility curve of a solid X (molecular mass = 160) is as show above 1,000 cm3 of a saturated solution of X at 80oC. The weight of X cr"
+  },
+  {
+    "id": "q_chm_0ae9a640-ccd",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a compound diagram that is not present",
+    "stemPreview": "The compound below exhibits"
+  },
+  {
+    "id": "q_chm_0c6a88c5-1d3",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a structure image that is not present",
+    "stemPreview": "The compound\n[image]\nwhen refluxed with dilute $HCl$, is hydrolysed to give ____________"
+  },
+  {
+    "id": "q_chm_0ccbb615-5dc",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: mineral nutrition question was in CHM.",
+    "stemPreview": "Which of the following is a mineral required by the body?"
+  },
+  {
+    "id": "q_chm_0cd62126-71b",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to solubility curves of L and K that are not present",
+    "stemPreview": "At what temperature are the solubility of L and K the same?"
+  },
+  {
+    "id": "q_chm_0fb09db8-e61",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an energy profile diagram that is not present",
+    "stemPreview": "Adding a catalyst to the reaction whose profile is shown would"
+  },
+  {
+    "id": "q_chm_15ad23b8-daa",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to graphs that are not present",
+    "stemPreview": "Study the graphs below and use them to answer the question below\n\nWhich of the graphs illustrates the variation of the<i> p</i>H of a given "
+  },
+  {
+    "id": "q_chm_18d7d1b3-2df",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: incomplete stem; no second solution/volume specified, pH not determinable",
+    "stemPreview": "The pH of a solution obtained by mixing 100cm<sup style='font-size: smaller;'>3</sup> of a 0.2M solution of NaOH is?"
+  },
+  {
+    "id": "q_chm_1b1bb78a-2d7",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a reaction scheme that is not present",
+    "stemPreview": "The reaction above is"
+  },
+  {
+    "id": "q_chm_1c11413f-665",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "<img src='https://www.schoolngr.com/eattachments/f9b194fa0b32586b0417425ca1fd63092550165f' width='300'/>\nWhich of the gas laws does this gra"
+  },
+  {
+    "id": "q_chm_1fe9851a-759",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing mass/amount of CaC2 needed for the calculation",
+    "stemPreview": "What is the mass of C2H2 produced from CaC2 + 2H2O at STP? [C=12, Ca=40, GMV=22.4 dm³]"
+  },
+  {
+    "id": "q_chm_20289f04-b76",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an equilibrium from the preceding question that is not present",
+    "stemPreview": "In the equilibrium of the question above, adding acid makes the solution"
+  },
+  {
+    "id": "q_chm_2263e2e0-490",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to structural forms that are not present",
+    "stemPreview": "Which of the structural forms above is ethanoic acid is"
+  },
+  {
+    "id": "q_chm_23e7a666-f87",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a displayed compound structure that is not present",
+    "stemPreview": "The IUPAC nomenclature of the compound below is"
+  },
+  {
+    "id": "q_chm_2404a5ad-d3b",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: solubility data and temperature are not given to determine saturation",
+    "stemPreview": "A solution with 3.40g of salt (molar mass 101g/mol) in 250cm³ water is"
+  },
+  {
+    "id": "q_chm_26540914-f21",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a heating/melting graph that is not present",
+    "stemPreview": "How long does it take all the solid to melt?"
+  },
+  {
+    "id": "q_chm_269453c9-595",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "General science: scientific law/theory question was in CHM.",
+    "stemPreview": "A scientific law is different from a theory because a law:"
+  },
+  {
+    "id": "q_chm_28bf6060-9cc",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics/measurement: mass unit conversion question was in CHM.",
+    "stemPreview": "The mass of an object is 50 g. Its mass in kilograms is:"
+  },
+  {
+    "id": "q_chm_29d2f3d8-aa5",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an energy profile diagram that is not present",
+    "stemPreview": "Consider the following energy profile diagram and use it to answer the question that follows\n\nThe energy profile diagram illustrates _______"
+  },
+  {
+    "id": "q_chm_2a383eba-b61",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a lettered periodic table diagram that is not present",
+    "stemPreview": "Which of the letters represents an alkaline earth metal?"
+  },
+  {
+    "id": "q_chm_2a88f264-300",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: transpiration/transport question was in CHM.",
+    "stemPreview": "The process by which plants lose water vapour through their leaves is"
+  },
+  {
+    "id": "q_chm_2d347335-6aa",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to graphs that are not present",
+    "stemPreview": "Study the graphs below and use them to answer the question below\n\nWhich of the graphs illustrates the variation of the solubility of a salt "
+  },
+  {
+    "id": "q_chm_2ef42989-db6",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to tabulated titration results that are not present",
+    "stemPreview": "The tabulated results below were obtained by titration 10.0 cm<sub style='font-size: smaller;'>3</sub> of water with soup. The titration was"
+  },
+  {
+    "id": "q_chm_309424c0-b42",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of curves that is not present",
+    "stemPreview": "In the graph shown, which curve corresponds to the experiment with the smaller final volume of gas?"
+  },
+  {
+    "id": "q_chm_325df0be-222",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an energy profile diagram that is not present",
+    "stemPreview": "In the exothermic energy profile shown, the arrow labelled $E_{a}$ represents"
+  },
+  {
+    "id": "q_chm_33375d29-a2e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "From the same table, metal Y is most likely"
+  },
+  {
+    "id": "q_chm_34a08624-c3c",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an outline periodic table that is not present",
+    "stemPreview": "In the outline periodic table shown, which element has the smallest atomic radius among W, X and Y?"
+  },
+  {
+    "id": "q_chm_358aac23-457",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a periodic table diagram that is not present",
+    "stemPreview": "In the outline periodic table shown, which letter represents a noble gas?"
+  },
+  {
+    "id": "q_chm_36f3ce6c-58b",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram/structures above that are not present",
+    "stemPreview": "Use the above graph above to answer this question . CH3-C = CH $\\frac{Na}{liq NH_3}$> P, Compound P, in the above reaction, is"
+  },
+  {
+    "id": "q_chm_38162955-4a0",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a solubility graph that is not present",
+    "stemPreview": "From the graph above, it may be concluded that"
+  },
+  {
+    "id": "q_chm_39a4eea9-df6",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to graphs that are not present",
+    "stemPreview": "The graph that describes a zero order reaction is"
+  },
+  {
+    "id": "q_chm_3a6698ba-dfd",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "General science: scientific method question was in CHM.",
+    "stemPreview": "Which of the following is NOT a step in the scientific method?"
+  },
+  {
+    "id": "q_chm_43454ad1-b48",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "In the graph shown, experiment P produced twice as much gas as experiment Q. Compared with P, Q most likely used"
+  },
+  {
+    "id": "q_chm_4499c57f-33e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: thermometer/temperature measurement question was in CHM.",
+    "stemPreview": "Which of the following is used to measure temperature?"
+  },
+  {
+    "id": "q_chm_46d052ad-afd",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the chemical structure to be named",
+    "stemPreview": "What is the IUPAC name of <g transform=\"scale(1,-1)\"><g><g><g><g><use href=\"#mjg-TEX-N-43\"></use><use href=\"#mjg-TEX-N-48\" transform=\"transl"
+  },
+  {
+    "id": "q_chm_46d37ea4-859",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a periodic table section diagram that is not present",
+    "stemPreview": "Using the periodic table section above, which element can form a covalent compound?"
+  },
+  {
+    "id": "q_chm_47db8e9f-62e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: condensed structural formula is malformed/missing double-bond notation",
+    "stemPreview": "The IUPAC name of H₃CCH(CH₃)CHCHCH₃ is"
+  },
+  {
+    "id": "q_chm_48800c18-b02",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the nuclear reaction and answer options are blank",
+    "stemPreview": "<g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,369.2) scale(0.707)\"><g><use href=\"#mjg-TEX-N-32\"></use><use href=\"#mjg-TEX-N-33"
+  },
+  {
+    "id": "q_chm_48c71828-8c8",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics/measurement: SI base unit of mass question was in CHM.",
+    "stemPreview": "What is the SI base unit for mass?"
+  },
+  {
+    "id": "q_chm_4aa44952-08c",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the reaction equation",
+    "stemPreview": "The reaction <g transform=\"scale(1,-1)\"><g><g><g><g><use href=\"#mjg-TEX-N-43\"></use></g><g transform=\"translate(755,-150) scale(0.707)\"><g><"
+  },
+  {
+    "id": "q_chm_4b999607-f07",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a dot-and-cross diagram that is not present",
+    "stemPreview": "The dot-and-cross diagram shows the bonding in"
+  },
+  {
+    "id": "q_chm_4dbb3512-d0d",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a decay graph that is not present",
+    "stemPreview": "The graph shows the decay of a radioactive sample. The fraction of the sample left after $15$ years is"
+  },
+  {
+    "id": "q_chm_4ed698d2-1b3",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph above that is not present",
+    "stemPreview": "If in the graph above 1 dm3 of a saturated solution of KCL is cooled from 80oC, the mass of crystals deposited will be [K = 39, Cl = 35.5]"
+  },
+  {
+    "id": "q_chm_4efb4ecd-516",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "General science: hypothesis/scientific method question was in CHM.",
+    "stemPreview": "A hypothesis in science is best described as:"
+  },
+  {
+    "id": "q_chm_50bbca62-812",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: biosphere/ecology question was in CHM.",
+    "stemPreview": "The part of the Earth where living things exist, overlapping the atmosphere, lithosphere and hydrosphere, is the"
+  },
+  {
+    "id": "q_chm_527a9f34-3d9",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a dot-and-cross diagram that is not present",
+    "stemPreview": "The dot-and-cross diagram shows a molecule containing a double bond. The molecule is"
+  },
+  {
+    "id": "q_chm_52ed9f09-701",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a solubility curve that is not present",
+    "stemPreview": "The curve above represents the solubility curve of $KClO _{3}$. The number of moles of $KClO _{3}$ crystals produced by cooling $200 cm ^{3}"
+  },
+  {
+    "id": "q_chm_53678c95-665",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "General science: quantitative observation/scientific method question was in CHM.",
+    "stemPreview": "Which of the following is a quantitative observation?"
+  },
+  {
+    "id": "q_chm_55e027b6-70b",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to solubility curves that are not present",
+    "stemPreview": "From the curves shown, at about what temperature do the two salts have the same solubility?"
+  },
+  {
+    "id": "q_chm_563d4b06-9ea",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: options A, B, D and E are blank/missing",
+    "stemPreview": "Which of the following gases will bleach moist litmus paper?"
+  },
+  {
+    "id": "q_chm_56ad722e-d79",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph for activation energy that is not present",
+    "stemPreview": "Activation energy of the catalyzed reaction (graph-based) is"
+  },
+  {
+    "id": "q_chm_5a570d4c-cff",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: administrative question asks which Chemistry paper type was given, not an academic taxonomy item",
+    "stemPreview": "Which chemistry paper type is given to you"
+  },
+  {
+    "id": "q_chm_5b3babcf-78c",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of gas properties that is not present",
+    "stemPreview": "Using the same table, which gas is chlorine?"
+  },
+  {
     "id": "q_chm_5b7e7f7d-db5",
     "currentSubjectCode": "CHM",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: verified answer B (definite proportion) wrong; a balanced chemical equation obeys the law of conservation of mass (A)",
     "stemPreview": "A balanced chemical obeys the laws of ____________"
+  },
+  {
+    "id": "q_chm_5ba0e90b-c9d",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing solubility data for substance L at 60°C and 25°C",
+    "stemPreview": "If 1dm³ of saturated solution of L at 60°C is cooled to 25°C what amount in mole will separate out?"
+  },
+  {
+    "id": "q_chm_5cb0a4b4-ec0",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics: see-saw equilibrium/moments question was in CHM.",
+    "stemPreview": "Two boys balanced steadily on a see-saw is an example of"
+  },
+  {
+    "id": "q_chm_610baf10-400",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: isotope mass numbers are missing/duplicated",
+    "stemPreview": "An element X has two isotopes, <sup style='font-size: smaller;'>20</sup><sub style='font-size: smaller;'>10</sub>X and <sup style='font-size"
+  },
+  {
+    "id": "q_chm_6198d709-997",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an energy profile diagram that is not present",
+    "stemPreview": "The energy profile diagram shown represents"
+  },
+  {
+    "id": "q_chm_61cd84ec-be1",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph above and diagram options A-D that are not present",
+    "stemPreview": "Choose the correct option from the graph above. 3Fe(S) + 4H2O(g) ⇌ Fe3O4(s) + 4H2(g). The equilibrium constant, K, of the reaction above is "
+  },
+  {
+    "id": "q_chm_621d3c82-42d",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to solubility curves below that are not present",
+    "stemPreview": "Use the solubility curves below to answer questions. If 1 dm3 of a saturated solution of L at 600C is cooled to 250C, what amount in mole wi"
+  },
+  {
+    "id": "q_chm_65a5d82a-16d",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to structures/options (Q46 dehydration product) that are not present",
+    "stemPreview": "Dehydration product (Q46)"
+  },
+  {
+    "id": "q_chm_65db048a-f5b",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an energy profile diagram that is not present",
+    "stemPreview": "Consider the following energy profile diagram and use it to answer the question that follows\n\nThe enthalpy change of the reaction is _______"
+  },
+  {
+    "id": "q_chm_668d13da-7e2",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a potential-energy profile diagram above that is not present",
+    "stemPreview": "The above diagram gives the potential energy profile of the catalyst and uncatalysed reactions of X<sub style='font-size: smaller;'>(g)</sub"
+  },
+  {
+    "id": "q_chm_68991e57-616",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the expression referred to",
+    "stemPreview": "<g transform=\"scale(1,-1)\"><g><g><use href=\"#mjg-TEX-I-1D44B\"></use></g><g transform=\"translate(1129.8,0)\"><use href=\"#mjg-TEX-N-3D\"></use><"
+  },
+  {
+    "id": "q_chm_68cce4f1-286",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a missing image",
+    "stemPreview": "[image]\n\nHow many isomers of the compound above can be obtained?"
+  },
+  {
+    "id": "q_chm_696a4a0a-a9e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: solution identity/concentration omitted from stem",
+    "stemPreview": "What is the concentration of $H ^{+}$ion in mole's per $dm 3$ of the solution of _____________"
+  },
+  {
+    "id": "q_chm_6e0a75f9-318",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Geography: largest source of Earth surface water question was in CHM.",
+    "stemPreview": "Which source of water is the largest and covers approximately 71% of the Earth's surface?"
+  },
+  {
+    "id": "q_chm_6f846ab3-26e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a chemical structure (Q41) that is not present",
+    "stemPreview": "IUPAC name for the structure (Q41)"
+  },
+  {
+    "id": "q_chm_704bba3a-891",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: iron deficiency disease question was in CHM.",
+    "stemPreview": "The deficiency of iron causes:"
+  },
+  {
+    "id": "q_chm_757a2505-b6f",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a decay curve diagram that is not present",
+    "stemPreview": "From the decay curve shown, the mass of the isotope remaining after $12$ days is"
+  },
+  {
+    "id": "q_chm_77c36745-02e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "For $\\mathrm{A \\rightleftharpoons B}$ with the equilibrium concentrations from the graph shown ($0.35$ and $0.65$), $K_{c}$ is about"
+  },
+  {
+    "id": "q_chm_796a29b0-ba9",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: general formula is incomplete/missing subscripts",
+    "stemPreview": "Compound with the general formula CnH <g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,-150) scale(0.707)\"><g><use href=\"#mjg-TEX"
+  },
+  {
+    "id": "q_chm_7bec7495-e0c",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph shows the activity of a radioactive sample against time. The half-life is"
+  },
+  {
+    "id": "q_chm_7c99aea9-401",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a reaction energy diagram that is not present",
+    "stemPreview": "In the reaction diagram, X represents"
+  },
+  {
+    "id": "q_chm_7e7c4e3f-b5f",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a reaction from the preceding question that is not present",
+    "stemPreview": "In the reaction above, the blue colour of the solution fades because"
+  },
+  {
+    "id": "q_chm_7ed792c0-397",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "The graph below demonstrates the effect of"
+  },
+  {
+    "id": "q_chm_80c5b615-50c",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the compound identity and solution volume",
+    "stemPreview": "A solution is prepared by dissolving I .96g of <g transform=\"scale(1,-1)\"><g><g><g><g><use href=\"#mjg-TEX-N-48\"></use></g><g transform=\"tran"
+  },
+  {
+    "id": "q_chm_80d1e9ee-847",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a reaction energy diagram that is not present",
+    "stemPreview": "In a reaction diagram, Z represents"
+  },
+  {
+    "id": "q_chm_815f6c03-b6f",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics/measurement: SI unit of time question was in CHM.",
+    "stemPreview": "What is the SI unit for time?"
+  },
+  {
+    "id": "q_chm_81c4d0e5-e55",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram of C5H12 structures that is not present",
+    "stemPreview": "Which of the following is the correct order in the above diagram increasing boiling point, of the isomeric C5H12 compounds?"
   },
   {
     "id": "q_chm_81c8c46a-2c0",
@@ -854,11 +1456,151 @@
     "stemPreview": "What is the oxidation number of sulphur in Na₂S₂O₃?"
   },
   {
+    "id": "q_chm_83d01b68-249",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: solubility data for KClO3 at 45°C and 20°C is not provided",
+    "stemPreview": "What mass of KClO₃ was crystallized out when cooling from 45°C to 20°C?"
+  },
+  {
+    "id": "q_chm_8582629e-ac2",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a structure image that is not present",
+    "stemPreview": "Consider the structure below\n\nHow many carbon atoms does the parent chain contain?"
+  },
+  {
+    "id": "q_chm_892ced70-432",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of mass against time that is not present",
+    "stemPreview": "The graph shows how the mass of a radioactive isotope changes with time. The half-life of the isotope is"
+  },
+  {
+    "id": "q_chm_898d854b-b97",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is missing",
+    "stemPreview": "In the question above, if the relative molecular mass is $30$, the molecular formula is"
+  },
+  {
+    "id": "q_chm_8ace7614-52e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "In the rate graph shown, curve X could have been obtained from curve Y's experiment by"
+  },
+  {
+    "id": "q_chm_8b3b9f7a-882",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a compound diagram that is not present",
+    "stemPreview": "The compound below is an"
+  },
+  {
+    "id": "q_chm_8c3b8ce0-7b3",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: leaf abscission/hormonal control question was in CHM.",
+    "stemPreview": "The natural shedding of leaves from a plant is known as:"
+  },
+  {
+    "id": "q_chm_8cd34ba5-20c",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Geography: Earth surface water coverage question was in CHM.",
+    "stemPreview": "About what fraction of the Earth's surface is covered by water?"
+  },
+  {
+    "id": "q_chm_8dc1e1b9-d2f",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: answer options are blank/missing",
+    "stemPreview": "The number of hydrogen ions in 1.0dm <g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,363) scale(0.707)\"><use href=\"#mjg-TEX-N-33"
+  },
+  {
+    "id": "q_chm_8e4807b8-565",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a titration curve that is not present",
+    "stemPreview": "The titration curve depicts the reaction between"
+  },
+  {
+    "id": "q_chm_8f60c35c-0f9",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Bohr diagram that is not present",
+    "stemPreview": "The Bohr diagram shown represents a particle with 12 protons. The particle is"
+  },
+  {
+    "id": "q_chm_930e0116-41e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph that is not present",
+    "stemPreview": "In the graph shown, the equilibrium concentrations of reactant and product are about"
+  },
+  {
+    "id": "q_chm_93e8214b-986",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to Arrhenius law curves/graphs that are not present",
+    "stemPreview": "Curve illustrating Arrhenius law is"
+  },
+  {
+    "id": "q_chm_94a1c5bc-53d",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a solubility curve that is not present",
+    "stemPreview": "In the solubility curve above, water at 98<sup style='font-size: smaller;'>o</sup>C is saturated with KCL and KCIO <sub style='font-size: sm"
+  },
+  {
     "id": "q_chm_964bc691-5b8",
     "currentSubjectCode": "CHM",
     "paperType": "OBJ",
     "wrongSubject": "Home Economics: nutrition and health (scurvy/vitamin C)",
     "stemPreview": "Scurvy is caused by lack of _____ in the body"
+  },
+  {
+    "id": "q_chm_9689570d-ede",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a missing image",
+    "stemPreview": "The compound\n[image]\nis the product of oxidation of ____________"
+  },
+  {
+    "id": "q_chm_98c66caf-cc5",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the equilibrium/reaction mixture referred to",
+    "stemPreview": "What change will occur to the equilibrium mixture\n <g transform=\"scale(1,-1)\"><g><g><use href=\"#mjg-TEX-N-32\"></use></g><g transform=\"transl"
+  },
+  {
+    "id": "q_chm_9c1b6688-253",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is not present",
+    "stemPreview": "In the question above, the mass of water formed is"
+  },
+  {
+    "id": "q_chm_9cbe35e5-904",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a periodic table section diagram that is not present",
+    "stemPreview": "Which letter in the periodic table section represents a non-metal that is solid at room temperature?"
+  },
+  {
+    "id": "q_chm_9d8bfacb-457",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a periodic table diagram that is not present",
+    "stemPreview": "In the outline periodic table shown, which letter represents an alkali metal?"
+  },
+  {
+    "id": "q_chm_9e4b3432-957",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to elements labelled A-G whose identities/data are not present",
+    "stemPreview": "Which of the following pairs of letters denotes elements containing the same number of electron in their outermost shells?"
   },
   {
     "id": "q_chm_9e5bd025-a57",
@@ -868,11 +1610,438 @@
     "stemPreview": "How long does it take all the solid to melt?"
   },
   {
+    "id": "q_chm_9ea91871-52e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: no mass or amount of trioxocarbonate specified",
+    "stemPreview": "What volume of CO<sub style='font-size: smaller;'>2</sub> at s.t.p would be obtained by reacting trioxocarbonate (IV) with excess acid?\n(G.M"
+  },
+  {
+    "id": "q_chm_9f623af7-3b8",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an outline periodic table diagram that is not present",
+    "stemPreview": "In the outline periodic table shown, which letter represents a halogen?"
+  },
+  {
+    "id": "q_chm_a0720394-d82",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a chemical structure below that is not present",
+    "stemPreview": "The functional groups present in the compound below are"
+  },
+  {
+    "id": "q_chm_a2487fc8-907",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: amount/mass of trioxocarbonate(IV) is missing from the stem",
+    "stemPreview": "What volume of CO2 at s.t.p would be obtained by reacting trioxocarbonate (IV) with excess acid?(G.M.V at s.t.p = 22.4 dm3)"
+  },
+  {
+    "id": "q_chm_a2548b61-d2b",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to curves/graphs (X, Y, Z, R) that are not present",
+    "stemPreview": "Curve for O~2~ evolution in 2KClO~3~ → 2KCl + 3O~2~"
+  },
+  {
+    "id": "q_chm_a28bfe66-817",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: iodine deficiency disease question was in CHM.",
+    "stemPreview": "The deficiency of iodine causes:"
+  },
+  {
+    "id": "q_chm_a28e9284-8bc",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: ATP energy transfer/respiration question was in CHM.",
+    "stemPreview": "ATP is a molecule that:"
+  },
+  {
+    "id": "q_chm_a3252a27-ae3",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Mathematics: significant figures question was in CHM.",
+    "stemPreview": "The number 0.003050 has how many significant figures?"
+  },
+  {
+    "id": "q_chm_a5160168-2d6",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Physics/measurement: SI unit of length question was in CHM.",
+    "stemPreview": "Which of the following is the SI unit for length?"
+  },
+  {
+    "id": "q_chm_a63788ed-6e0",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: vitamin nutrition question was in CHM.",
+    "stemPreview": "Which of the following is NOT a vitamin?"
+  },
+  {
+    "id": "q_chm_aa24e0b4-af0",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a displayed compound structure that is not present",
+    "stemPreview": "The oxidation of the compound below produces"
+  },
+  {
+    "id": "q_chm_abc8c5ff-b47",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a provided grid that is not present",
+    "stemPreview": "Which of the letters indicate elements which exist as diatomic gases? (Using provided grid)"
+  },
+  {
+    "id": "q_chm_acc28667-9ea",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an energy profile diagram that is not present",
+    "stemPreview": "Consider the following energy profile diagram and use it to answer the question that follows\n\nThe activation energy of the reaction is"
+  },
+  {
     "id": "q_chm_ad42fae4-c06",
     "currentSubjectCode": "CHM",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: zinc has a more positive oxidation potential than both iron (A) and copper (B); two valid options",
     "stemPreview": "Zinc has a more positive oxidation potential than"
+  },
+  {
+    "id": "q_chm_adcf6af0-a71",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to graphs that are not present",
+    "stemPreview": "Study the graphs below and use them to answer the question below\n\nWhich of the following illustrates the variation of the rate of evolution "
+  },
+  {
+    "id": "q_chm_af6113ea-a43",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to graph/curves L, M, N and P that are not present",
+    "stemPreview": "2HCL<sub style='font-size: smaller;'>(ag)</sub> + CaCO<sub style='font-size: smaller;'>3(ag)</sub> â†’ CaCL<sub style='font-size: smaller;'>"
+  },
+  {
+    "id": "q_chm_b39cbee7-ac1",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a Bohr diagram that is not present",
+    "stemPreview": "The Bohr diagram shown represents an atom of"
+  },
+  {
+    "id": "q_chm_b44e55ef-e3c",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a structure that is not present; methyl branch position cannot be determined",
+    "stemPreview": "The name of the compound is (structure shown with 4-carbon chain ending in OH, with methyl branch)"
+  },
+  {
+    "id": "q_chm_b59435ed-588",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a pressure-volume graph that is not present",
+    "stemPreview": "The graph shows pressure against volume for a fixed mass of gas at constant temperature. The value of $PV$ for this gas is"
+  },
+  {
+    "id": "q_chm_b6d59c92-bfe",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to the Q34 fountain experiment setup/indicator that is not present",
+    "stemPreview": "Color of fountain water (Q34)"
+  },
+  {
+    "id": "q_chm_b8056c4b-3ec",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a P–V graph that is not present",
+    "stemPreview": "Using the $P$–$V$ graph shown (constant temperature), the pressure when the volume is $4\\text{ dm}^3$ is"
+  },
+  {
+    "id": "q_chm_b8ce8463-6b7",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to solubility curves that are not present",
+    "stemPreview": "From the solubility curves shown, which salt's solubility is least affected by temperature?"
+  },
+  {
+    "id": "q_chm_ba62e106-ef8",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an experiment/diagram that is not present",
+    "stemPreview": "In the experiment below, X is a mixture of nitrogen, carbon(iv)oxide and"
+  },
+  {
+    "id": "q_chm_baef6eb4-a9a",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding reaction/question that is missing",
+    "stemPreview": "In the same reaction, the average rate of decomposition of $\\mathrm{H_{2}O_{2}}$ is"
+  },
+  {
+    "id": "q_chm_bb5d8726-cc2",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: hormone regulating blood glucose question was in CHM.",
+    "stemPreview": "The hormone regulating blood glucose is:"
+  },
+  {
+    "id": "q_chm_bcb4db38-f70",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a decay curve that is not present",
+    "stemPreview": "Using the decay curve shown, the time taken for the activity to fall from $400$ to $100$ counts per minute is"
+  },
+  {
+    "id": "q_chm_bcf84f04-e9d",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the reaction equation",
+    "stemPreview": "What is the change in the oxidation number of phosphorus in the following reaction?\n <g transform=\"scale(1,-1)\"><g><g><use href=\"#mjg-TEX-N-"
+  },
+  {
+    "id": "q_chm_be71766f-113",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Geography: solar radiation/climate energy budget question was in CHM.",
+    "stemPreview": "The primary source of energy for Earth’s climate system is"
+  },
+  {
+    "id": "q_chm_c1d88b8b-a5e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a solubility curve above that is not present",
+    "stemPreview": "In the solubility curve above, water at 98oC is saturated with KCL and KCIO3 What is the percentage of KCL impurity in the crystals formed w"
+  },
+  {
+    "id": "q_chm_c8bc0b9b-abc",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing lithium isotope abundance/mass data",
+    "stemPreview": "Naturally occurring lithium consists of 90% <g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,369.2) scale(0.707)\"><use href=\"#mjg"
+  },
+  {
+    "id": "q_chm_c9e37a69-43a",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to electron-shell diagrams above that are not present",
+    "stemPreview": "The elections or two atoms Y and Z are arranged in shes as shown above. The bond formed between the atoms of Y and Z is"
+  },
+  {
+    "id": "q_chm_cb127e4e-660",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the nuclear equation referred to",
+    "stemPreview": "<g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,369.2) scale(0.707)\"><g><use href=\"#mjg-TEX-N-32\"></use><use href=\"#mjg-TEX-N-33"
+  },
+  {
+    "id": "q_chm_cf4a0fe5-df3",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an above-cell diagram that is not present",
+    "stemPreview": "In the electrolysis of aqueous solution of K<sub style='font-size: smaller;'>2</sub>SO <sub style='font-size: smaller;'>4</sub> in the above"
+  },
+  {
+    "id": "q_chm_d227cdfa-c6d",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to curves that are not present",
+    "stemPreview": "CO₂ production curve when HCl is added to CaCO₃ is"
+  },
+  {
+    "id": "q_chm_d369d4f0-bd7",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the compound/formula referred to",
+    "stemPreview": "What kind of bond exist between carbon and oxygen in <g transform=\"scale(1,-1)\"><g><g><use href=\"#mjg-TEX-I-1D436\"></use></g><g transform=\"t"
+  },
+  {
+    "id": "q_chm_d371fc6a-aca",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table of gas properties that is not present",
+    "stemPreview": "The table shows the properties of four gases. Which gas is ammonia?"
+  },
+  {
+    "id": "q_chm_d3f82028-3bf",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the reactant and equation data",
+    "stemPreview": "What volume of carbon (IV) oxide in <g transform=\"scale(1,-1)\"><g><g><g><use href=\"#mjg-TEX-N-64\"></use><use href=\"#mjg-TEX-N-6D\" transform="
+  },
+  {
+    "id": "q_chm_d483b687-f6c",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a missing image",
+    "stemPreview": "The I.U.P . A . C . name for the compound [image] is ____________"
+  },
+  {
+    "id": "q_chm_d576bb68-3dd",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a nuclear reaction above that is not present",
+    "stemPreview": "What is the value of x in the nuclear reaction above?"
+  },
+  {
+    "id": "q_chm_d738012e-ac1",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: volume/concentration data for the H2SO4 solution is missing from the stem",
+    "stemPreview": "Zn + H2 SO4 → ZnSO4 + H2 In the above reaction how much Zinc will be left of 1.0 M of H2SO? Zn =65, s = 32, O = 16, H = 1,"
+  },
+  {
+    "id": "q_chm_d848a696-ef1",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a table that is not present",
+    "stemPreview": "The table shows how four metals react. The order of reactivity, most reactive first, is"
+  },
+  {
+    "id": "q_chm_ddd1e636-4ee",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a hydrocarbon structure that is not present",
+    "stemPreview": "The IUPAC nomenclature for the hydrocarbon below is"
+  },
+  {
+    "id": "q_chm_de587642-15e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the electronic configuration of element X",
+    "stemPreview": "An atom of element X has an electronic configuration of <g transform=\"scale(1,-1)\"><g><g><use href=\"#mjg-TEX-N-31\"></use></g><g transform=\"t"
+  },
+  {
+    "id": "q_chm_e04b6fcb-dc2",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an energy profile diagram that is not present",
+    "stemPreview": "In the energy profile diagram below, which letter represents the activation energy for the reverse reaction?"
+  },
+  {
+    "id": "q_chm_e1898182-885",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to solubility curves that are not present",
+    "stemPreview": "From the solubility curves shown, at $20^\\circ\\text{C}$, which salt is more soluble?"
+  },
+  {
+    "id": "q_chm_e1bdb24a-09e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question whose data is not present",
+    "stemPreview": "In the question above, the heat released when $1\\text{ g}$ of hydrogen burns is"
+  },
+  {
+    "id": "q_chm_e29c856c-8e5",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: molecular structure missing; text structure corrupted",
+    "stemPreview": "H | CH, - CCH, - CH=CH: | CHa \nThe IUPAC nomenclature for the compound above is ____________"
+  },
+  {
+    "id": "q_chm_e44d4690-3b6",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to 'the salt above' but no preceding salt data is present",
+    "stemPreview": "A solution containing $25\\text{ g}$ of the salt above in $100\\text{ g}$ water at $25^\\circ\\text{C}$ (with no undissolved solid) is"
+  },
+  {
+    "id": "q_chm_e4a9c7c7-36f",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the structural formula of the C/H/O compound",
+    "stemPreview": "C <g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,-150) scale(0.707)\"><use href=\"#mjg-TEX-N-36\"></use></g></g></g></g> H <g tran"
+  },
+  {
+    "id": "q_chm_e74adbde-547",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a chemical structure that is not present",
+    "stemPreview": "IUPAC nomenclature of the structure is?"
+  },
+  {
+    "id": "q_chm_e7e7104a-05b",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a graph of undecayed nuclei against time that is not present",
+    "stemPreview": "The graph shows the number of undecayed nuclei (in thousands) of a radioactive isotope. The half-life is"
+  },
+  {
+    "id": "q_chm_ebdd4d84-ace",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing the reaction equation/substances",
+    "stemPreview": "In the reaction <g transform=\"scale(1,-1)\"><g><g><use href=\"#mjg-TEX-N-32\"></use></g><g transform=\"translate(500,0)\"><g><g><use href=\"#mjg-T"
+  },
+  {
+    "id": "q_chm_ee2fd34b-340",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a preceding question that is missing",
+    "stemPreview": "In the question above, the ring forms at about what distance from the ammonia end?"
+  },
+  {
+    "id": "q_chm_eedbcb44-db2",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: option E is blank/missing",
+    "stemPreview": "The electrode potential in volts of 2H <g transform=\"scale(1,-1)\"><g><g><g transform=\"translate(33,363) scale(0.707)\"><use href=\"#mjg-TEX-N-"
+  },
+  {
+    "id": "q_chm_ef7bb0f2-a7a",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: stem is garbled and the composition of the gas mixture is not given",
+    "stemPreview": "What is the volume of energy required to burn 45cm³ of mixture at S.T.P"
+  },
+  {
+    "id": "q_chm_f4834c05-34e",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a distillation apparatus diagram that is not present",
+    "stemPreview": "In the distillation apparatus shown, the purpose of the condenser is to"
+  },
+  {
+    "id": "q_chm_f938978b-076",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: missing zinc mass/acid volume data needed to calculate",
+    "stemPreview": "Zn + H<sub style='font-size: smaller;'>2</sub> SO<sub style='font-size: smaller;'>4</sub> â†’ ZnSO<sub style='font-size: smaller;'>4</sub> +"
+  },
+  {
+    "id": "q_chm_fa9511c0-565",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: stomach muscle contraction/digestion question was in CHM.",
+    "stemPreview": "The contraction of the stomach muscle resulting from the emptiness of the bowel is known as _____"
+  },
+  {
+    "id": "q_chm_fda0fa55-e4a",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a dot-and-cross diagram that is not present",
+    "stemPreview": "In the dot-and-cross diagram of ammonia shown, the number of bonding pairs is"
+  },
+  {
+    "id": "q_chm_fe75d746-d8d",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to an experimental setup diagram that is not present",
+    "stemPreview": "The gas removed by water in the flask is"
+  },
+  {
+    "id": "q_chm_fe8fa9bc-f29",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "Biology: onion storage-organ question was in CHM.",
+    "stemPreview": "Onions mainly store their food reserves in the:"
+  },
+  {
+    "id": "q_chm_ff0ed38a-f33",
+    "currentSubjectCode": "CHM",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: refers to a diagram that is not present",
+    "stemPreview": "The diagram represents the formation of"
   },
   {
     "id": "q_civ_00d74422-f45",
