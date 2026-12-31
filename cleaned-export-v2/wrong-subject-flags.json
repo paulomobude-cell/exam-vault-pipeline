@@ -14168,11 +14168,25 @@
     "stemPreview": "The bar graph shows that cocoa output was lowest in"
   },
   {
+    "id": "q_gov_0dab3423-0c1",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "Geography: West African population question was in GOV.",
+    "stemPreview": "Which of these countries has the highest population in West Africa?"
+  },
+  {
     "id": "q_gov_10228cbf-45a",
     "currentSubjectCode": "GOV",
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: malformed stem ('defined as arbitrary ___') and no option is a valid definition of the rule of law; verified A 'Absence of government' wrong",
     "stemPreview": "The rule of law is defined as arbitrary ____________"
+  },
+  {
+    "id": "q_gov_125133c3-894",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "BROKEN: malformed/incomplete stem (\"Which of the following of government?\"); missing predicate, though options suggest a democracy principle",
+    "stemPreview": "Which of the following of government?"
   },
   {
     "id": "q_gov_1f12afc3-312",
@@ -14194,6 +14208,13 @@
     "paperType": "OBJ",
     "wrongSubject": "BROKEN: both B (ICPC) and D (EFCC) are Nigerian bodies that investigate and prosecute corruption; two valid options",
     "stemPreview": "Which body in Nigeria prosecutes corruption cases?"
+  },
+  {
+    "id": "q_gov_519c7a1d-972",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "History: Ghanaian military regime/AFRC question was in GOV.",
+    "stemPreview": "Which Ghanaian Head of State was executed under the AFRC?"
   },
   {
     "id": "q_gov_5467bf3d-b96",
@@ -14245,6 +14266,13 @@
     "stemPreview": "Where and when was the African Union\ninaugurated?"
   },
   {
+    "id": "q_gov_c868e9ff-c13",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "Geography/ECOWAS: Anglophone West African member-states question was in GOV.",
+    "stemPreview": "The following are Anglophone West African countries except"
+  },
+  {
     "id": "q_gov_d9464066-dae",
     "currentSubjectCode": "GOV",
     "paperType": "OBJ",
@@ -14264,6 +14292,13 @@
     "paperType": "OBJ",
     "wrongSubject": "Geography: number of countries in Africa",
     "stemPreview": "How many countries are in Africa?"
+  },
+  {
+    "id": "q_gov_ff385b9f-abb",
+    "currentSubjectCode": "GOV",
+    "paperType": "OBJ",
+    "wrongSubject": "Geography: climate classification question was in GOV.",
+    "stemPreview": "The average afternoon temperature is over 40<sup style='font-size: smaller;'>0</sup>C with a total rainfall of 250mm or less, occasional thu"
   },
   {
     "id": "q_hau_00c26c51-b01",

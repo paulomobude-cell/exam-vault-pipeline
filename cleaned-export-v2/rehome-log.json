@@ -19071,6 +19071,45 @@
     "stemPreview": "Which of these describes buyers' willingness and ability to buy, which helps guide what businesses produce?"
   },
   {
+    "id": "q_gov_0dab3423-0c1",
+    "currentSubjectCode": "GOV",
+    "targetSubjectId": "cmve6bwcg01p02qqae4vvdvmo",
+    "targetSubjectName": "Geography",
+    "targetSubjectSlug": "geography",
+    "targetTopicId": "cmw979ir3008ednqmb5jp84y9",
+    "targetTopicTitle": "Population",
+    "targetSubTopicId": "cmw979irc008gdnqmo03yltw2",
+    "targetSubTopicTitle": "World population with particular reference to the Amazon Basin, N.E. U.S.A., India, Japan and the West Coast of Southern Africa.",
+    "note": "Geography: West African population question was in GOV.",
+    "stemPreview": "Which of these countries has the highest population in West Africa?"
+  },
+  {
+    "id": "q_gov_519c7a1d-972",
+    "currentSubjectCode": "GOV",
+    "targetSubjectId": "cmve6bz7g02um2qqavpty9ky6",
+    "targetSubjectName": "History",
+    "targetSubjectSlug": "history",
+    "targetTopicId": "cmve6bzsa034k2qqahx75q6zc",
+    "targetTopicTitle": "Problems of Nation-building in Africa",
+    "targetSubTopicId": "cmve6bzsl034s2qqawtzw8lkv",
+    "targetSubTopicTitle": "Military intervention and political v. examine the role instability. Africa",
+    "note": "History: Ghanaian military regime/AFRC question was in GOV.",
+    "stemPreview": "Which Ghanaian Head of State was executed under the AFRC?"
+  },
+  {
+    "id": "q_gov_c868e9ff-c13",
+    "currentSubjectCode": "GOV",
+    "targetSubjectId": "cmve6bwcg01p02qqae4vvdvmo",
+    "targetSubjectName": "Geography",
+    "targetSubjectSlug": "geography",
+    "targetTopicId": "cmw979ivw00a6dnqmf2ce0xop",
+    "targetTopicTitle": "ECOWAS",
+    "targetSubTopicId": "cmw979iwb00aadnqmj9rhz28h",
+    "targetSubTopicTitle": "Member states",
+    "note": "Geography/ECOWAS: Anglophone West African member-states question was in GOV.",
+    "stemPreview": "The following are Anglophone West African countries except"
+  },
+  {
     "id": "q_gov_e1888dae-981",
     "currentSubjectCode": "GOV",
     "targetSubjectId": "cmve6bwcg01p02qqae4vvdvmo",
@@ -19082,6 +19121,19 @@
     "targetSubTopicTitle": "The earth in the solar system, rotation and revolution",
     "note": "Geography: number of countries in Africa",
     "stemPreview": "How many countries are in Africa?"
+  },
+  {
+    "id": "q_gov_ff385b9f-abb",
+    "currentSubjectCode": "GOV",
+    "targetSubjectId": "cmve6bwcg01p02qqae4vvdvmo",
+    "targetSubjectName": "Geography",
+    "targetSubjectSlug": "geography",
+    "targetTopicId": "cmw979ilf006gdnqmiegi3byo",
+    "targetTopicTitle": "Weather and climate",
+    "targetSubTopicId": "cmw979im3006qdnqmvnibwb1j",
+    "targetSubTopicTitle": "Major climate types (Koppen), their characteristics and distribution.",
+    "note": "Geography: climate classification question was in GOV.",
+    "stemPreview": "The average afternoon temperature is over 40<sup style='font-size: smaller;'>0</sup>C with a total rainfall of 250mm or less, occasional thu"
   },
   {
     "id": "q_his_025e90e6-4cb",
